@@ -42,7 +42,7 @@ Connect each needed rule to the activity it supports and an action participants 
 
 #### CB.8:4.1 - Explain the expectations needed for the activity
 
-Begin with the useful participation and a concrete way it can fail. Whose action, access or information would be affected? Which part of the activity should a rule protect, and what room must remain for disagreement?
+Follow a participant through the activity they came for. Imagine a step omitted, access blocked or a confidence betrayed. Where participation would suffer, draft a rule about the conduct responsible. Test its wording on a sharp but relevant objection as well as the conduct you want to prevent.
 
 State what a participant should do, the relevant boundary and why it matters. Show participants how the expectation applies on both sides of a difficult boundary (§5.1). For an exception, what would a participant have to recognise before acting? If they cannot tell the cases apart in time, arrange a way to ask in advance or choose a rule that works across them. Consider what a blanket restriction would cost the activity.
 
@@ -66,7 +66,7 @@ Match the number, preparation and availability of the people needed to the likel
 
 #### CB.8:4.3 - Establish what happened and what needs action now
 
-Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Provide any immediate protection needed under the terms below. Use the available evidence when it suffices for the next decision. Otherwise ask what context, testimony or direct observation would settle the remaining question. Seek it by a permitted means that protects those involved. If it cannot be obtained in time, limit the finding to what the evidence supports and keep the protection the circumstances still require (§§5.1–5.2).
+Receive the concern without deciding its truth from the reporter's status or tone. Recover the relevant action, context, time, affected participation and requested help. Provide any immediate protection needed under the terms below. Use the available evidence when it suffices for the next decision. Otherwise compare accounts still consistent with the report that would call for different responses or findings. Trace a difference to someone who could have witnessed it, the surrounding exchange or a result you can inspect directly. Seek it by a permitted means that protects those involved. If it cannot be obtained in time, limit the finding to what the evidence supports and keep the protection the circumstances still require (§§5.1–5.2).
 
 Separate what was observed, what someone reports, their interpretation and what remains disputed. Retain enough context for later review. Restrict access to sensitive material and avoid reproducing it in a public discussion of the case.
 
@@ -122,7 +122,7 @@ Keep a proportionate account sufficient to explain consequential decisions, supp
 
 Inspect whether the response restored the wanted participation or displaced its burden. Ask which obstacles could also make the problem less visible. If people stopped reporting problems, restoring the channel can help while the cause remains open. If the cause matters to the response or to an explanation you owe, [check which obstacles in the organisation could account for the change](../oce/32-oce-10---choose-a-response-to-participation-or-working-cultu.md#oce1042---distinguish-explanations-that-imply-different-actions). Seek any missing accounts you need from affected participants through a route they can still use (§§5.2, 5.5).
 
-When cases reveal an unclear rule, incompatible decisions or missing support, repair that condition through its owner. Compare similar relevant cases while preserving their consequential differences. Prepare moderators on the revised expectation and confirm that participants can discover and use it.
+When cases reveal an unclear rule, incompatible decisions or missing support, establish who can clarify the rule, reconcile the decisions or provide the missing support. Take the cases to them for action. Compare similar relevant cases while preserving their consequential differences. Prepare moderators on the revised expectation and confirm that participants can discover and use it.
 
 Explain a community-wide change at the level people need: the working difficulty, the changed expectation, when it applies and how to ask or challenge. Protect case details that are unnecessary for that explanation.
 

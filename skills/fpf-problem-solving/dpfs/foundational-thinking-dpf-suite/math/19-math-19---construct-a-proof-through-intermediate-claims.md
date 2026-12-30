@@ -18,7 +18,7 @@ Use a supplied theorem directly when its premises are met and its conclusion ans
 
 ### MATH.19:2 - Problem
 
-Forward calculation can produce true statements without approaching the wanted conclusion. Working backward can produce a useful-looking requirement that is stronger than the available assumptions. Combining the two requires discovering a statement that is both obtainable and sufficient for the next inference.
+Forward calculation can produce true statements without approaching the wanted conclusion. Working backward can suggest a premise that would suffice for one proof but is stronger than the available assumptions. Combining the two requires discovering a statement that is both obtainable and sufficient for the next inference.
 
 The difficulty can be hidden in a parameter or an order of composition. A proof for one selected object may be used as if it covered all objects; an auxiliary claim may quietly assume the theorem being proved. A recursive step can demand a result for a changed parameter even though the induction hypothesis fixes it.
 
@@ -95,11 +95,11 @@ Inspect any apparent cycle. Induction can justify use of a smaller case under it
 
 For cases, establish the target for every admitted branch. For an implication, discharge its temporary assumption when returning to the outer argument. For a contradiction argument, retain the logical principle that turns the contradiction into the requested conclusion; extracting a witness can remain a further question.
 
-Write enough of the completed argument for another prepared reader to recover the decisive inference. A proof assistant can check a formal derivation and its dependencies when that is useful. Compare the checked statement with the intended statement before using the result.
+Write enough of the completed argument for another prepared reader to recover the decisive inference. A proof assistant can check a formal derivation and its dependencies when that is useful. Read the checked statement back in the terms of the original problem. Compare the allowed objects, order of choices, assumptions and result. Try a case the work needs but the formal statement might exclude, such as a nonempty accumulator in §5.3 when that generalization is required.
 
 #### MATH.19:4.6 - Return the result to its use
 
-A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the work of constructing the proof is at issue, distinguish a lemma supplied in the problem, a step proposed by a collaborator or by proof search, and the inference the contributor selected, developed or checked. Use the evidence of that work to attribute the decisive step. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
+A completed proof supplies its conclusion under the stated assumptions. Use that result in the next mathematical construction, model argument or algorithmic design. When a changed premise invalidates a lemma, reopen its dependent steps and retain arguments that still apply. When the work of constructing the proof is at issue, distinguish a lemma supplied in the problem, a step proposed by a collaborator or by proof search, and the inference the contributor selected, developed or checked. To attribute the decisive step, look for an earlier draft or search history showing the proposed lemma and which suggestions had reached the contributor by then. If only the final proof survives, its validity can still be assessed while authorship of that step remains open. A supplied proof can settle whether a theorem holds. Explaining why its particular premises suffice, or finding a proof under changed assumptions, calls for the corresponding inferences.
 
 An incomplete proof plan can still locate useful work: name the remaining lemma, its available premises, and the step it would close. These details can be passed to whoever continues the proof. If a counterexample defeats the claim, return it and the failed premise or implication.
 
@@ -175,7 +175,7 @@ The proof establishes equality of the two list results. A claim that one impleme
 
 ### MATH.19:6 - Bias-Annotation
 
-A short final proof can hide the search that found its auxiliary claim. To explain how the proof was found, show which expression or missing premise suggested the lemma, as in :5.2. If the reader is learning to find that connection, let them compare what they have with what the next step needs. Supplying the lemma can still leave its proof or application to the reader.
+A short final proof can hide the search that found its auxiliary claim. To teach a way to find the proof, show which expression or missing premise suggests the lemma, as in :5.2. For an account of the actual discovery use evidence from that search (§4.6). If the reader is learning to find that connection, let them compare what they have with what the next step needs. Supplying the lemma can still leave its proof or application to the reader.
 
 Successful instances can guide that search. The universal conclusion still needs an argument covering its admitted objects; the noncommuting maps in :5.2 show why one successful calculation could miss the decisive premise.
 

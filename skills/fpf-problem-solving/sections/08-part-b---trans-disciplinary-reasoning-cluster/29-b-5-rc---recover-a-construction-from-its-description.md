@@ -10,7 +10,7 @@ Use this pattern when a description points to a result you need, but you cannot 
 
 Here, a **construction** is a way of obtaining an object by applying operations to given objects. In a mathematical construction, those operations form mathematical objects. In an assembly method, they may produce a design or a physical assembly; identify which result the description promises. The relevant practice supplies the operations and their application conditions.
 
-**First useful move.** What must the recipient be able to use? Find where the description first takes that result for granted. Go back to the last point where it was missing. What changed between those two points, and which operation could make that change?
+**First useful move.** What must the recipient be able to use? Look for the first step that needs the result. Try that step with what the description has supplied so far. See which inputs or instructions you still lack. If the result is assumed from the start or only its desired properties are stated, compare what the task supplies with what the recipient needs (§4.4). Look for a permitted operation that could supply the difference (§§4.1–4.3).
 
 This method needs access to the description and enough subject knowledge to interpret its objects and rules. Use an adequate known construction. If you must invent a method, start from the first effect the missing operation must supply ([C.39.INV §4](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv4---solution)).
 
@@ -18,7 +18,7 @@ This method needs access to the description and enough subject knowledge to inte
 
 A reader can recognize the name of a result and repeat its desired properties while remaining unable to construct it. The source may compress several operations into one verb, leave a prerequisite implicit or describe a property without giving a procedure that produces an instance.
 
-Execution then fails at the first unprovided intermediate result. Guessing a plausible step can make the example work while changing the method being recovered. Repeating the requirement leaves the difficulty in place.
+Execution then fails at the first unprovided intermediate result. Guessing a plausible step can make the example work while changing the method being recovered. Repeating what the result should be leaves the difficulty in place.
 
 The result is a recovered construction that can be performed for the intended case, or a localized missing contribution that makes the next source return, specialist request or method-development move possible.
 
@@ -40,7 +40,7 @@ Work backward from the required result to its prerequisites, then forward from t
 
 #### B.5.RC:4.1 - Fix the result and starting situation
 
-Say what the next user needs to obtain and what they will do with it. Vary the starting material, the way of making the object and the form of the result in turn. Which changes would prevent that use or violate the commission? Keep the corresponding conditions (§§5.1–2).
+State what you need to obtain. Where a further use matters, say what the recipient must be able to do with it. Vary the starting material, the way of making the object and the form of the result in turn. Which changes would defeat the construction, violate the commission or prevent an intended use? Keep the corresponding conditions (§§5.1–2).
 
 Identify what the task supplies and what it leaves you to construct. For an exact reproduction, recover which objects, operations or resulting features must be the same. When an equivalent result is allowed, work back from the property its recipient needs. Follow a proposed substitution through every operation that uses the changed object. A substitute can fit one operation and defeat another. If proving existence settles the question, the proof can finish the work. If a particular object is due, locate the operation that can produce it.
 
@@ -54,7 +54,7 @@ Read the description for ways of forming, transforming or combining the objects.
 - the conditions under which it can be used;
 - what it produces.
 
-This information can appear in a definition, diagram, earlier construction or convention used by the source. A verb such as “combine” is enough only when its operation is recoverable. Otherwise ask which parts are combined and how.
+This information can appear in a definition, diagram, earlier construction or convention used by the source. A verb such as “combine” is enough only when its operation is recoverable. Otherwise ask which parts are combined and how. In a drawing, follow a mark back to the convention that put it there. Does a crossing mean contact? To build or examine the device, check what actually links the parts, using the design or the assembly as the question requires.
 
 In a mathematical account, include the formation and equality rules that the construction uses. A rule for forming an object and a claim about its properties do different work: the first supplies an object for a later operation, while the second may justify applying that operation. Both can be needed.
 
@@ -84,7 +84,7 @@ Begin with the available inputs. Apply an operation when its prerequisites and c
 
 If the construction uses a notation you can read but cannot operate with, use A.6.3.RT to prepare a usable expression under its rules. If interpreting the notation remains the difficulty, obtain that missing preparation. A more legible expression helps only when it preserves the relation required by the operation.
 
-If the source guarantees existence, can you obtain a suitable object? For one use an object already at hand may suffice. To recover a repeatable procedure, look for the first choice made in a worked construction. Which features of the input direct that choice? Can the performer obtain them before choosing? Follow the proposed rule for an arbitrary permitted input. Establish that each step is available, that it preserves the conditions needed later and that the procedure reaches the promised result. A successful trial can suggest a rule while leaving its generality and the author's actual choice open.
+If the source guarantees existence, can you obtain a suitable object? For one use an object already at hand may suffice. To recover a repeatable procedure from a worked construction, start with its first choice or, if the steps are fixed, the first step you cannot perform. If only the required property is given, try it as a constraint on the output of a permitted operation. Work back to inputs that could meet it (§4.3), then try the operation and check the result. This gives a choice to examine. Which features of the input direct that choice? Can the performer obtain them before choosing? Follow the proposed rule for an arbitrary permitted input. Establish that each step is available, that it preserves the conditions needed later and that the procedure reaches the promised result. A successful trial can suggest a rule while leaving its generality and the author's actual choice open.
 
 ##### B.5.RC:4.4.1 - Who gets to choose the result of an operation?
 
@@ -99,7 +99,7 @@ If you can choose how to ask, fix one way to form the request from what the send
 
 **Can we recover all the results from one?** Look for a change that preserves the defining conditions and takes one permitted result to another. Can the recipient perform it with what remains? For two results, retaining the reply and applying a known operation that exchanges them gives both from either. For a finite family of reusable results with decidable equality and a finite list of single-input transformations with decidable applicability and definite outputs, start with the reply. Apply each transformation to each newly obtained result where it applies, retaining only new results. This stops because each result needs processing once. A first missing result along any sequence would have been obtained when we processed its predecessor. The collection therefore contains everything reachable by these transformations. Does it exhaust the required family from every permitted start? Where operations consume their inputs, check that one execution can supply the required collection (§4.3).
 
-**When may we discard a duplicate?** Before treating two results as the same, check that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
+**When may we discard a duplicate?** Before discarding one result as a duplicate, check what the recipient must still be able to tell apart, including which objects they must receive. Check also that each transformation is available on both or neither and gives equal results where available (MATH.2 §4.3). Two reports can agree even when only one of the underlying objects allows the next step. In that case keep the objects distinct.
 
 **What must we prepare before the reply?** Suppose one choice of extra inputs has to serve a finite list of possible replies, all distinguishable in time to choose how to finish. The preparation leaves the possible replies unchanged. Under the conditions in §4.3, find the alternative sets of additions for each reply. If one reply has no sets, that reply defeats the guarantee. Otherwise take one set for each reply and form the union, trying every combination. Again drop duplicates and strict supersets. Any preparation that works must contain one sufficient set for each reply, hence one of these unions. Covering a union suffices because the recipient can choose the corresponding construction on receiving the reply (§5.2).
 
@@ -115,7 +115,7 @@ Separate any operation you devised from what the description supplied. Did the r
 
 #### B.5.RC:4.5 - Establish the property and continue
 
-Recover why the constructed object has the property the next use requires. An auxiliary construction can make the argument possible; an established property can permit the next construction step. Use B.5.RA when the argument is present but its reasoning remains unclear.
+Recover why the constructed object has the property specified in the task or needed for the next use. If both matter, establish both. An auxiliary construction can make the argument possible; an established property can permit the next construction step. Use B.5.RA when the argument is present but its reasoning remains unclear.
 
 The stopping point can be:
 
@@ -160,11 +160,11 @@ One additional yes or no suffices, even if recorded before calling. With shared 
 
 A team receives a drawing of a display stand and a base, upright and panel. The organizer wants a stand made to the drawing and asks whether its complete packed kit meets a 10 kg carrying limit. The drawing shows how to join the upright to the base and attach the panel to the mounted upright. Each operation requires matching fittings.
 
-Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. Two panels can fit the same upright yet put different loads on its base. An adapter adds a part and a joint. Check each changed connection and any load requirement it affects under the proposed arrangement.
+Work back from the mounted panel. It requires a compatible panel and an upright already connected to the base. Work forward on the supplied parts. The base and upright fit, but the supplied panel has a different fitting. That prevents assembly with this set. If the drawing specifies a particular panel, obtain the matching specified part. If the organizer permits alternatives, a compatible panel or an adapter may also be considered. Two panels can fit the same upright yet put different loads on its base. An adapter adds a part and a joint. Check each changed connection. Trace the load from the panel through the proposed joints to the base. Compare the load at each with what it can carry in that arrangement. Check any separate limits in the drawing as well.
 
-Suppose the specified panel arrives and its fittings match. The team can now give the assembly sequence. For the carrying decision, identify everything that must travel together. Suppose the verified upper bounds for the base, upright, replacement panel, fittings and case sum to 9.5 kg and cover the complete kit. This establishes the mass requirement before packing, even if the exact packed mass is unknown. A request confined to how the parts connect can end with the sequence. Delivery of an assembled stand still requires someone to assemble and deliver it.
+Suppose the specified panel arrives and its fittings match. The team can now give the assembly sequence. For the carrying decision, identify everything that must travel together. Suppose the verified upper bounds for the base, upright, replacement panel, fittings and case sum to 9.5 kg and cover the complete kit. This shows before packing that the kit is within the 10 kg limit, even if the exact packed mass is unknown. A request confined to how the parts connect can end with the sequence. Delivery of an assembled stand still requires someone to assemble and deliver it.
 
-**Change the supply agreement.** The organizer now accepts either of two panels. The supplier sends one. The crew must pack the adapters before learning which panel will arrive. Either panel fits with a universal adapter. Each also fits with its own dedicated adapter. These are the only ways to fit the parts. Assume all three adapter designs meet the load requirement, all kits under consideration meet the carrying limit, and the crew can recognize the panel before fitting.
+**Change the supply agreement.** The organizer now accepts either of two panels. The supplier sends one. The crew must pack the adapters before learning which panel will arrive. Either panel fits with a universal adapter. Each also fits with its own dedicated adapter. These are the only ways to fit the parts. Assume every fitting combination of panel and adapter keeps the loads within the limits at the joints and base, all kits under consideration meet the carrying limit, and the crew can recognize the panel before fitting.
 
 For each panel, either the universal adapter or its own adapter suffices. Combining the lists for both panels gives two ways to pack with nothing to spare. Take the universal adapter alone or both dedicated adapters (§§4.3, 4.4.1). Now suppose the crew must permanently fit exactly one adapter before seeing the panel. Packing both dedicated adapters no longer solves the problem. Only the universal one can be fitted in advance with a guarantee of success.
 
@@ -211,7 +211,7 @@ Backward recovery and forward construction answer complementary questions. The b
 
 The method follows the construction's dependency structure. One intermediate object can support several later steps, and several objects can be required jointly. Preserving these relations makes the construction intelligible and helps divide its execution among performers. The receiving operation determines what a collaborator needs to supply.
 
-Construction and reasoning about properties remain connected. In the triangle case, the construction creates a common point and the circle properties establish equal sides. In the stand case, fitting conditions permit assembly, while load and carrying requirements can lead to design revision. This relation warrants cooperating methods for construction recovery and argument recovery.
+Construction and reasoning about properties remain connected. In the triangle case, the construction creates a common point and the circle properties establish equal sides. In the stand case, matching fittings permit assembly, while the loads on the joints and base or the carrying limit on the packed kit can lead to design revision. This relation warrants cooperating methods for construction recovery and argument recovery.
 
 B.5 coordinates these contributions within inquiry. C.39.INV develops a missing operation from the effect needed and the means at hand. C.29.2 develops a computational formulation, and A.6.3.RT prepares an operative expression.
 

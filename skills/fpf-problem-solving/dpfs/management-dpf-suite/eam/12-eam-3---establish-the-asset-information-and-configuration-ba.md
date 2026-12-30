@@ -7,7 +7,7 @@
 
 Use this pattern when a choice depends on matching asset, condition, cost and intervention records. Two records have the same station label but concern different installed units, or a proposal uses a description that no longer applies.
 
-Start with the decision and identify which differences would change its answer. Return a usable information basis for those assets, with unresolved matches and their consequences. An adequate current basis can be reused.
+What does the recipient need to establish or choose from these records? Reuse an adequate current basis. Otherwise, for the condition, work or cost in question, check which unit and period the record covers. Compare the configurations still consistent with the evidence, including possible combinations of changes (§4). Do they support the same answer? If you must commit now, is there a choice that works across them? Return a usable basis for the assets in question, with unresolved matches and their consequences.
 
 For practice with record dates, installed state and quotation validity, use [the first-use task](12-eam-3---establish-the-asset-information-and-configuration-ba.md#eam341---first-use-with-two-quotations).
 
@@ -21,7 +21,7 @@ Stable identifiers support continuity while changing configuration changes appli
 
 ### EAM.3:4 - Solution
 
-Name the receiving decision and select the information it requires. Identify the actual assets or intended asset referents, their locations and the configuration boundaries whose differences matter. Use [SYSE.13](../../engineering-dpf-suite/syse/38-syse-13---establish-configuration-identity-variants-and-effe.md) when identity, description edition or effectivity needs a fuller account.
+Start with the claim or choice the records must support. For an observation, quotation or proposed intervention, read which asset and location it covers and what installed parts and connections it assumes. Compare those assumptions with what was or could be in place at the time in question. Use [SYSE.13](../../engineering-dpf-suite/syse/38-syse-13---establish-configuration-identity-variants-and-effe.md) when identity, description edition or effectivity needs a fuller account.
 
 For each relied-on record, recover its subject, source and applicable interval. Distinguish what was designed, observed, installed or proposed. A current database entry is evidence only to the extent that its source and maintenance support the claim being used.
 
@@ -29,7 +29,7 @@ Match the condition and performance observations to the actual unit, duty and me
 
 Resolve conflicting records at their sources. A later timestamp alone does not make a record more applicable. An inspection, installation record or responsible specialist's reconciliation may settle the conflict. Preserve a known mismatch rather than averaging incompatible values.
 
-Consider the admissible configurations of the asset. Uncertainties that make little difference separately can change price or eligibility in combination, for instance when replacing two components together requires a different interface. Do the grounds for each remaining configuration give the same answer to the commissioned question? Distinct prices can all meet the specified budget. Return that supported decision. To commit before identifying the configuration, find an option that will work across the possibilities left at commitment, with only the changes still available later. Different affordable quotations can require incompatible early choices. Only a question whose answer still depends on the configuration requires another distinction or a conditional answer.
+Consider the admissible configurations of the asset. Uncertainties that make little difference separately can change price or eligibility in combination, for instance when replacing two components together requires a different interface. Do the grounds for each remaining configuration give the same answer to the commissioned question? Distinct prices can all meet the specified budget. Report the conclusion the evidence supports across those configurations. To commit before identifying the configuration, compare what you must order or reserve now under each possible configuration. Try the same commitment across them. At each later choice, group all the cases still possible by what the person choosing can tell in time. Try the same response throughout each group. Check that the plan works through to completion on time after every possible outcome. Different affordable quotations can require incompatible early choices. If the answer or its required grounds still depend on the configuration, resolve the difference or give the conditional answer. Carry out any prescribed verification.
 
 Return the information needed for the choice in a form its recipient can inspect. A small table can suffice. Identify the configuration, duty or source change that would reopen it. An enterprise data-model redesign belongs in [EAM.14](23-eam-14---decide-whether-and-how-to-change-the-asset-manageme.md) only when that arrangement is the recurring problem being addressed.
 

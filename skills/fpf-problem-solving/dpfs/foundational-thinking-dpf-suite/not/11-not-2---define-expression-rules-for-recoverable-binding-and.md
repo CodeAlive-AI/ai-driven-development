@@ -38,7 +38,7 @@ A printed formula can conceal two groupings. The same letter can name an externa
 
 #### NOT.2:4.1 - Identify the expression constructors and their operands
 
-Take the needed operation and distinctions from the working question or NOT.1. Describe the elementary expressions and the ways to construct a larger expression from them. For each construction, identify the required parts and what may occupy each place.
+Take the needed operation and distinctions from the working question or NOT.1. Follow the operation from its inputs. Try changing one input or exchanging two where the operation permits it, including two of the same type. If inputs must vary together, change them together and follow the effect of each role. Give separately replaceable parts places of their own and distinguish any roles the exchange affects. Describe the resulting elementary expressions and how to combine them. For each construction, identify the required parts and what may occupy each place.
 
 For example, a summation expression needs an index declaration, bounds and a body. A two-input transformation needs both inputs and a way to distinguish their roles. A repeated sequence needs a repeat count and the sequence being repeated.
 
@@ -54,7 +54,7 @@ Choose the structural distinctions needed by the operation. Some schemes identif
 
 #### NOT.2:4.3 - Define which declaration or external value a reference uses
 
-Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. For a moving label, decide when to resolve it. A stored referent may stay fixed across uses while a lookup at use can follow the label. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
+Identify the constructions that introduce local names and the parts in which those names apply. State how a name occurrence reaches its declaration or an input supplied from outside. For a moving label, try transferring it between two uses. Establish from the intended operation whether the second use should follow the label or still address the original item. Place the lookup accordingly (§5.4). A stored referent may stay fixed across uses while a lookup at use can follow the label. The visible extent of a box or line becomes a scope boundary only through an established rule of the notation.
 
 For a notation with lexical scope, a common rule resolves a name at its nearest enclosing declaration with that name; if there is none, the value must come from the declared external context. Adopt that rule only when it fits the intended interpretation. Other schemes can make references available through earlier statements, explicit identifiers or connections. Define their resolution accordingly.
 

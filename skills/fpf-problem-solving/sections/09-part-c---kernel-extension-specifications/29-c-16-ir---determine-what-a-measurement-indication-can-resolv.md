@@ -8,7 +8,7 @@
 
 Use this pattern when an available measurement relation leaves open what can be inferred from an indication. A loaded voltmeter reading can fit several source voltages. A saturated sensor can establish that a quantity exceeds one threshold while leaving a higher threshold unresolved. A stored counter remainder can correspond to several event counts.
 
-**First useful move.** Try to construct two cases that fit the same indication and stated conditions but give different answers to the receiving question. If an ideal instrument reports the square of a signed displacement, a reading of 9 square metres fits both +3 and -3 metres. It determines the magnitude but leaves the direction unresolved. Restricting displacement to nonnegative values would resolve that difference only when the subject conditions support the restriction.
+**First useful move.** Start with the reported indication. Work back through the procedure to a value that could give it (§4.2). Try changing the value enough to affect the requested answer. Could an unknown offset, the response of the instrument or a change during the measurement still give that same indication? Test both cases against all the stated conditions. If an ideal instrument reports the square of a signed displacement, a reading of 9 square metres fits both +3 and -3 metres. It determines the magnitude but leaves the direction unresolved. Restricting displacement to nonnegative values would resolve that difference only when the subject conditions support the restriction.
 
 The Method determines what the indication resolves under the available relation, domain and uncertainty assumptions. Its result can be a value, a compatible range, a settled comparison, two remaining alternatives or an incompatibility among the premises. C.16 supplies the subject, Characteristic, Scale, performed measurement and result meanings. C.16.MR constructs a missing measurement relation.
 
@@ -235,7 +235,7 @@ The same reasoning connects physical measurement, mathematical inverse relations
 
 **Practice question.** What does an indication determine when an available relation has influential unknowns, lost distinctions or consequential input uncertainty?
 
-Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. In §5.1 a 5 V reading gives the open-circuit voltage for one source and hides 10 V for the other. Even for changing voltage a bound on the change can suffice. In §5.2 a measurement settles a threshold question while the exact value remains open.
+Prefer an adequate calibration or estimate with uncertainty. Otherwise use compatible cases or bounds. In §5.1 the same 5 V reading fits two sources. With zero internal resistance the open-circuit voltage is 5 V. With an internal resistance of 1 MΩ and the 1 MΩ meter, it is 10 V. Even for changing voltage a bound on the change can suffice. In §5.2 a measurement settles a threshold question while the exact value remains open.
 
 **Measurement-model contribution.** [JCGM GUM-6:2020, §11.4 and §§13.5–13.6](https://www.bipm.org/documents/20126/2071204/JCGM_GUM_6_2020.pdf) distinguishes calibration and analysis functions, permits directly estimating an analysis function, and retains implicit measurement models under a stated local-uniqueness assumption. **Adapt** that direction distinction in :4.1–4.3. When uniqueness is unavailable, :4.4 returns the alternatives needed by the question. The document supplies quantitative measurement-model practice.
 

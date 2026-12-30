@@ -37,7 +37,7 @@ Keep original passages distinguishable from the engineer's explanation. A genera
 
 **Which parts must travel together?** For each consequential choice, start with what the recipient already knows. Add the proposed delivery and the other information they can obtain and use together by the decision. Allow for the effort and permissions needed to obtain and read it all. Check that at least one situation fits. If none does, resolve the conflict before relying on the conclusion. Try to change the warranted conclusion while keeping all that information fixed. A surviving difference tells us what the delivery or the return to the source still has to distinguish. For an action, try to defeat each permitted move in some situation that still fits. If that succeeds for every move, no one instruction can serve throughout. Work back to [what to obtain before access ends](22-kcae-change---keep-source-reading-and-derived-views-coherent.md#kcaechange45---handle-deletion-and-permission-change-explicitly).
 
-A finding can be enough to choose an action and still leave an assigned reading or an independent judgement outstanding. Supply the grounds and access those tasks require. If the recipient must learn to design the arrangement, give them the receiving need, source conditions and constraints while the design choices are still open. Ask them to make the choices and trace what the next reader can do. Use [KCAE.EVAL §4.3](25-kcae-eval---compare-access-arrangements-by-useful-results-an.md#kcaeeval43---observe-the-complete-useful-result-and-full-cost) to distinguish earlier capability, help supplied and gain attributable to teaching. [Try changing who has to check the source](21-kcae-deliver---put-sufficient-source-material-within-the-rea.md#kcaedeliver5---archetypal-grounding).
+A finding can be enough to choose an action and still leave an assigned reading or an independent judgement outstanding. Supply the grounds and access those tasks require. If the recipient must learn to design the arrangement, give them the receiving need, source conditions and constraints while the design choices are still open. Let them choose first and trace what the next reader can do. If they get stuck, return to a choice the next reader must make. Show how to change an omitted condition while holding the excerpt fixed (§4.2), then let them select material on a new request. Use [KCAE.EVAL §4.3](25-kcae-eval---compare-access-arrangements-by-useful-results-an.md#kcaeeval43---observe-the-complete-useful-result-and-full-cost) to distinguish earlier capability, help supplied and gain attributable to teaching. [Try changing who has to check the source](21-kcae-deliver---put-sufficient-source-material-within-the-rea.md#kcaedeliver5---archetypal-grounding).
 
 #### KCAE.DELIVER:4.3 - Read complete bounded units through a pinned sequence
 
@@ -73,7 +73,7 @@ Check data boundaries on every transfer, including what the provider can retain 
 
 Return the contribution at the level the recipient needs. Include the conclusion, grounds, conditions and next operation as required. For execution, distinguish a recommended action from an action already performed. For later use, include sufficient edition and dependency information to detect staleness. For human adoption, a readable explanation or small first useful exercise can reduce the burden. Check what the recipient would have to read to reach the next choice.
 
-Confirm receipt at the point named in the commission. Who acknowledged what, at which point in the chain? For a claim about inspection or use, connect the intended recipient’s work to the relevant material. Where receipt or use remains unobserved, give the conclusion that the available evidence supports. If the recipient cannot recover a needed distinction, repair the representation, preparation or access implicated by that failure. [What does a service acknowledgement establish?](21-kcae-deliver---put-sufficient-source-material-within-the-rea.md#kcaedeliver51---room-for-the-qualifying-note)
+Confirm receipt at the point named in the commission. Who acknowledged what, at which point in the chain? For a claim about inspection or use, look for the relevant passage in the recipient’s notes, reasoning or instructions at that time (KCAE.ASSESS §4.2). A copy can attest to access. To establish use, trace a premise or a step to the passage, allowing for other sources of the same answer. Where receipt or use remains unobserved, give the conclusion that the available evidence supports. If the recipient cannot recover a needed distinction, repair the representation, preparation or access implicated by that failure. [What does a service acknowledgement establish?](21-kcae-deliver---put-sufficient-source-material-within-the-rea.md#kcaedeliver51---room-for-the-qualifying-note)
 
 ### KCAE.DELIVER:5 - Archetypal Grounding
 
@@ -93,7 +93,7 @@ An acknowledgement from the receiving service can establish delivery to that ser
 
 ### KCAE.DELIVER:6 - Bias-Annotation
 
-Authors and powerful models may fill missing connections from their own knowledge and mistake that for sufficient delivery. Test whether the intended reader can recover those connections using the material and aids supplied for that use. Conversely, excessive precaution can overload a simple use. Ask which omitted distinction can change the result before adding another source bundle.
+Authors and powerful models may fill missing connections from their own knowledge and mistake that for sufficient delivery. Before explaining a missing step, let the intended reader try it with just the material and aids supplied for that use. For a test of what the passage itself adds, compare equally prepared readers on a comparable first attempt with the passage omitted or replaced. Keep the other aids available and check how they reached their answers. Conversely, excessive precaution can overload a simple use. Ask which omitted distinction can change the result before adding another source bundle.
 
 ### KCAE.DELIVER:7 - Conformance Checklist
 
@@ -109,7 +109,7 @@ The arrangement can save main-context capacity while moving some reading work el
 
 ### KCAE.DELIVER:10 - Architectural Rationale
 
-C.2.8 makes recoverable structure relative to a reader and support. This construction turns that distinction into source expansion, bounded reading, runtime choice and receipt checks. Discovery and application packets differ because they support different operations.
+In C.2.8, what a reader can recover from a representation depends on their preparation and available help. Here, for example, can the analyst tell from the returned excerpt and the sources they can open which destination can suppress repeats, and under what conditions? This construction turns that distinction into source expansion, bounded reading, runtime choice and receipt checks. Discovery and application packets differ because they support different operations.
 
 ### KCAE.DELIVER:11 - SoTA-Echoing
 

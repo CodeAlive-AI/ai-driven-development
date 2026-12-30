@@ -8,7 +8,7 @@
 
 Use this pattern when reasoning, ontology analysis, choice, or reconciliation relies on a broad constructive claim and another reader must be able to recover which claim, receiving claim or result, posture, scope, work occurrence, and interval carried that reliance.
 
-The first useful move is to name the dated reasoning work, each claim-bearing result or receiving decision it is forming, the `A7CP-*` claim IDs used for that result, and whether each use is an `adoptedPremise` or `conditionalAssumption`. Leave the other compact claims latent.
+Name the dated reasoning work and each claim-bearing result or receiving decision it is forming. Trace each result back to the premises used to reach it (§4.4). Give the corresponding `A7CP-*` claim IDs and say whether each use is an `adoptedPremise` or `conditionalAssumption`. Leave the other compact claims latent.
 
 **Not this pattern when.** Use the relevant subject pattern for citation, publication, shared vocabulary, ordinary `A.7` category-error repair, source currentness, or domain/evidence questions when no compact claim is used in reasoning. No reasoning-basis occurrence obtains in that case.
 
@@ -65,7 +65,7 @@ The compact carries these stable claim contents:
 9. **`A7CP-09 Structure and wholeness`.** A description of structure is not the structure; not every construction is mereology, and `C.13` alone defines constructional mereology.
 10. **`A7CP-10 Time, identity, and currentness`.** World-side temporal qualification, occurrence identity, claim/publication currentness, and source supersession are separate questions.
 11. **`A7CP-11 Subject-pattern separation`.** Capability, state, architecture, role, method, work, evidence, permission, and relation families retain their subject patterns even when an ontology method diagnoses a conflict among them.
-12. **`A7CP-12 Formal projection non-reversal`.** CT2R and formalization may preserve, collapse, or omit structure. Logical validity or representation form alone establishes no unique world construction.
+12. **`A7CP-12 Formal projection non-reversal`.** With CT2R and formalization, several participants can appear as one. Two different relations can receive the same sign or one can disappear. To find out which you can still tell apart, check how the representation was made. For example, a graph with an edge for each pipe connection can show a connected path even when a closed valve prevents flow. For a claim about flow, take the premises of the flow model, including what drives the flow and which route is open. Check which of these the edges encode and establish the rest for the installation at the time in question. Logical validity or representation form alone establishes no unique world construction.
 
 The twelve IDs form a stable closed compact in this pattern. They are not steps, completeness criteria for every ontology use, or twelve intrinsic premise kinds.
 
@@ -130,11 +130,11 @@ The same claim can have different postures in different Work or for different re
 #### A.7.CP:4.4 - Use the cheapest truthful path
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
-2. For each receiving result, cite only the compact IDs that are load-bearing.
+2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, check the argument as made at the time or ask the performer how they reached that result. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
-6. Stop when every load-bearing receiving result points to its premise-use occurrences. Do not inspect unused compact entries.
+6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). Do not inspect unused compact entries.
 
 ### A.7.CP:5 - Archetypal Grounding
 

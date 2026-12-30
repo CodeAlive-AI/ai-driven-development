@@ -6,15 +6,15 @@
 
 ### B.5.QD.CF:1 - Problem frame
 
-**Use this when** an account makes needed outcomes appear incompatible and you need to find what could change without losing the purpose of the work. Two requirements may concern different operating conditions, yet the model gives them one setting. A familiar means of obtaining one result may obstruct another result, although that means has never been shown necessary.
+**Use this when** an account makes needed outcomes appear incompatible and you need to find what could change without losing the purpose of the work. Two uses may call for different settings, yet the model assigns the same setting to both. A familiar means of obtaining one result may obstruct another result, although that means has never been shown necessary.
 
-**First useful move.** Identify which demands must hold together for the wanted result, and what makes you think they conflict. A shared condition may rule out the whole combination while every pair is compatible. For example, a setting must reach at least 6 during work and stay at most 2 during quiet operation. A third demand, using the same setting for both, makes the three incompatible. Whether the device may change settings between conditions is a question about its design and use.
+**First useful move.** If you start with a disagreement, follow each reading into the work. If anyone has proposed a change, imagine supplying exactly what it would give the participants. Follow what they could then do. If the work stops, compare what the next step uses with what the participant can obtain. Use that comparison to propose a test of success. Establish which results and limits have to hold together. Trace them back to any step, part or resource they depend on. Check what forces the apparent conflict. A common way forward may suffice unless settling the disagreement is itself required ([C.22.2 §2.1](../09-part-c---kernel-extension-specifications/44-c-22-2---problemcard.md#c22221---thin-first-use-form)). A choice that several uses share can prevent serving them all even when each pair of premises is consistent. For example, a setting must reach at least 6 during work and stay at most 2 during quiet operation. Suppose the designer has allowed only one fixed setting. Either limit alone allows a fixed setting. The two together allow different settings in the two periods, if the device can switch in time. The conflict arises only with all three premises. Check whether the job or the proposed design rules out switching.
 
-State the requirements in ordinary language. Obtain help with an unfamiliar inference. Give the retained requirements, the premise you changed and any remaining obstacle. Sometimes the useful result is an impossibility under the retained conditions, followed by a decision about which requirement can change. Use an adequate existing solution. If all that remains is to choose an accepted trade-off, compare the options.
+Say what each participant needs to achieve and what limits the work. Obtain help with an unfamiliar inference. Explain which results and limits you kept, which premise you changed and what still stands in the way. An impossibility proof can help whoever sets the terms decide whether to change them. Use an adequate existing solution. If all that remains is to choose an accepted trade-off, compare the options.
 
 ### B.5.QD.CF:2 - Problem
 
-An incompatibility identifies a limit of the statements used together. It does not identify the repair. A requirement may have been mistaken for a means, two situations may have been collapsed into one, or the desired result may be impossible under conditions that must remain.
+An incompatibility identifies a limit of the statements used together. It does not identify the repair. The account may treat something the user needs in its own right as a replaceable means. It may leave out a prescribed step or make a familiar one compulsory. It may represent two situations as one. The desired result may also be impossible under the circumstances.
 
 Two shortcuts lose the useful question. Continuing with the proposed means can make an avoidable conflict look inevitable. Relaxing a condition until the account has a solution can make a different task look like a solution of the original one.
 
@@ -25,7 +25,7 @@ The work is to reconstruct why the conflict follows, find a consequential premis
 | Force | Tension |
 | --- | --- |
 | Needed outcome and familiar means | A proven way is valuable, but familiarity can conceal an unsupported necessity claim. |
-| Clear conflict and hidden conditions | A small conflicting set is easier to inspect; other requirements can defeat its proposed repair. |
+| Clear conflict and hidden conditions | A small conflicting set is easier to inspect. The repair can still prevent someone from obtaining another result. |
 | Exploration and commitment | A temporary relaxation can reveal a possibility before anyone has the means or authority to realize it. |
 | Precision and effort | A formal construction can settle a consequential inference; ordinary reasoning may locate the question. |
 | Continuity and change | A narrower question may produce useful work while leaving the original need partly unanswered. |
@@ -38,7 +38,7 @@ Enter at the unresolved step. A short explanation beside the model can carry the
 
 #### B.5.QD.CF:4.1 - State what must be obtained and where the conflict arises
 
-Say what result is needed, for whom or for what later operation, and under which conditions. Separate that result from the proposed means of obtaining it. Keep a requirement that the work cannot change visible throughout the attempt.
+Establish which results are due in their own right. Where a result is to serve another operation, try that operation with what would reach it, then without that contribution. If it still works, find out whether it drew on something else or could do without the effect. Where preferences matter, find out what the people affected value in the result or in the way it is obtained. Check your interpretation with them where possible. Compare proposals that serve different preferences. Try varying the contribution and its timing to see when their work would suffer. State what you propose as a means. Derive any limits imposed by the way the system operates. Check separately what a rule or agreement prescribes, for whom and when. A limit may have both grounds. Preserve those grounds throughout the attempt.
 
 What conflicts? Two statements may contradict each other, two operations may compete for the same resource at the same time, or participants may disagree about a premise or a priority. A trade-off can permit both outcomes to some degree. Recover the conflict that matters for the construction.
 
@@ -46,49 +46,49 @@ Identify the participants and conditions shared by the conflicting statements. D
 
 #### B.5.QD.CF:4.2 - Recover the inference and the status of its premises
 
-Work backward from the conflict to the statements that produce it. Use B.5.RA if the argument needs reconstruction. Keep their different roles understandable: what the work requests, what was observed, what the model assumes, and which proposed operation is supposed to supply a result.
+Work backward from the conflict to the statements that produce it. Use B.5.RA if the argument needs reconstruction. Distinguish what someone asked for from what the work depends on. Identify what was observed, what the model assumes and which proposed operation is supposed to supply a result.
 
-Pay attention to necessity. “To obtain A, D is necessary” means A implies D. “Doing D under conditions K obtains A” is a sufficiency claim. Success with D alone supplies no argument that every way of obtaining A requires D. The question may be whether another operation E obtains A while avoiding the condition that obstructs the other requirement.
+Pay attention to necessity. “To obtain A, D is necessary” means A implies D. “Doing D under conditions K obtains A” is a sufficiency claim. Success with D alone supplies no argument that every way of obtaining A requires D. The question may be whether another operation E obtains A while avoiding the condition that prevents the other result.
 
-Work back from the incompatible consequences. Which statements supplied each premise? With finitely many constraints, hold the requirements fixed and try dropping an assumption. A solution to the remaining constraints shows that dropping it would remove the conflict in this account. What would let you replace that assumption in the work itself? Several assumptions may have to change together (§4.3).
+Work back from the incompatible consequences. Which statements supplied each premise? With finitely many constraints, keep the intended results and applicable limits fixed and try dropping a modelling assumption. A solution to the remaining constraints shows that dropping it would remove the conflict in this account. What would let you replace that assumption in the work itself? Several assumptions may have to change together (§4.3).
 
-Look for a minimal conflicting set when asked for one or when the smaller explanation would help you find or justify a change. “Subset-minimal” means that removing any member of that set removes its inconsistency. It does not mean that the set is the smallest possible, that repairing it is cheapest, or that no other conflict remains outside it.
+Look for a minimal conflicting set when asked for one or when the smaller explanation would help you find or justify a change. “Subset-minimal” means that removing any member of that set removes its inconsistency. For a finite list of simultaneous constraints, start with a proven conflict. Put each constraint aside in turn for diagnosis. Leave it out if the rest still conflict. Otherwise restore it. Once removing a constraint admits a solution, removing others too cannot spoil that solution. So one pass suffices if each test is settled. If an earlier test was inconclusive, try dropping that constraint again from the final set. With fewer conditions to meet you may now find a solution, showing that the constraint is needed. Drop it if you can still prove a conflict without it. If its necessity remains unknown, leave minimality open. Subset minimality does not mean that the set is the smallest possible, that repairing it is cheapest, or that no other conflict remains outside it.
 
 #### B.5.QD.CF:4.3 - Turn the consequential premise into a constructive question
 
 Choose a premise whose change could matter and whose status is open to examination. Work the corresponding question:
 
 - **An assumed necessary means creates the conflict.** Find the first step that actually uses the means. What does it take from it? If you can, compare work in which the means was absent. How far did the work get? [Look for a different way to provide that contribution](../09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3943---construct-an-explained-candidate). For a replacement, [match an available effect to what the next operation needs](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv43---where-could-the-two-searches-meet).
-- **One value is imposed across different conditions.** Do the requirements concern distinguishable participants, times or situations? If so, what construction permits the required values in those conditions? If they concern the same participant and condition, a second name supplies no new possibility.
+- **One value is imposed across different conditions.** Which values would serve each use? Can one value serve them all? If none can, find what varies with the use. Can the mechanism itself respond to that difference? Otherwise find out who could tell the cases apart in time to adjust the setting. Allow time to make the change (§4.4). If both values concern the same participant and condition, a second name supplies no new possibility.
 - **A restriction belongs to the representation or construction.** Describe the two uses without the name of the object said to serve both. Which relationships have to remain? B.5.FM constructs the relation. B.5.RR carries its change through the affected reasoning.
 
-**How could I build the difference?** Take a combination that fails. What can you do for each demand on its own? Where you lack a way, try designing it with the other demands temporarily set aside. If that fails, start with that missing means. Otherwise combine the demands until the first loss. Trace each effect to the operation that needs it. Where does a shared decision, part or resource force the loss? Try changing how the effects reach their uses.
+**How could I build the difference?** Take a combination that fails. For this analysis, try to design a way to obtain each result separately. Keep any limits that still apply. If you lack a way to obtain one result, try the next operation with what you can already supply. Trace the first shortfall to a contribution you could change or replace (§4.3, first entry). Otherwise try the proposed ways together and locate the first loss. Trace each effect to the operation that needs it. Where does a shared decision, part or resource force the loss? Try changing how the effects reach their uses.
 
 * **At different times.** Work back from the second use through the switch and any recovery. Is the first use over by the time the switch must start? Where the order varies, find an event that could start the switch in time. Include who can notice and act on it.
 * **At different places or for different recipients.** Where do the paths from a shared source divide? Try changing one path after that point. If changing the source will destroy what the other use needs, obtain that contribution before the change and carry it separately (§5.2). Can a copy serve, or does the work require the original?
 * **In the whole and its parts.** Must every part do both jobs? Try giving different parts different jobs. Trace each result the whole must supply to the parts able to supply it. When responsibility changes, what must the next part have before the first can stop? Work back through the transfer. Check what can still be supplied during it, including any contribution that only the departing part can make ([§5.4](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf54---can-everyone-take-a-break-while-service-continues)).
 
-A difference in the description can suggest a place to intervene. Put the proposed change back into the work. Who makes the copy, switches settings or takes over? What else do they need then? Return to all the demands, including conflicts that arise only when three or more act together. If the same object really must have incompatible properties in the same respect at the same time, dividing the description cannot help. Return to the supposed necessity of each property or explain what the fixed requirements rule out.
+A difference in the description can suggest a place to intervene. Put the proposed change back into the work. Who makes the copy, switches settings or takes over? What else do they need then? Check all the intended results together, including conflicts that arise only when three or more contributions have to work together. If the same object really must have incompatible properties in the same respect at the same time, dividing the description cannot help. Return to the supposed necessity of each property or explain what the fixed limits rule out.
 
 These are common entries. State what would answer the selected question: an alternative operation, a condition-dependent construction, a counterexample to necessity, or a derivation of impossibility.
 
-A tentative assumption change lets you explore that question. Keep the conclusion conditional until the replacement premise or operation has the support its use needs. Reconsider a requirement explicitly when that is the selected change; a convenient answer to the changed requirement leaves the original one open.
+A tentative assumption change lets you explore that question. Keep the conclusion conditional until the replacement premise or operation has the support its use needs. If you propose revising the task itself, say what would change. A solution on those terms can leave the original job undone.
 
-**Which decisions must we allow to differ?** Suppose every required result must stand. List the decisions and mark where the current design requires the same answer for two of them. Call that requirement a tie. Keep the compulsory ties with the other fixed requirements. Which optional ties could you release? Removing this tie alone neither requires different answers nor guarantees that equal ones meet the remaining demands.
+**Which decisions must we allow to differ?** Keep the intended results fixed. List the decisions and mark where the design forces two choices to agree. Call each such equality a tie. Separate equalities imposed by the job from those the designer is free to drop. Keep the former with the other fixed constraints. Releasing one tie removes just that reason for making the choices agree. Check whether the remaining ties or other constraints still force agreement. The choices may still agree wherever that works.
 
-* Find a group of ties that would make the requirements impossible even if you released all other optional ties. Every successful design must use different answers across at least one tie in that group. Keep the argument that shows why. Failure of one proposed design alone gives no such group.
-* Select ties to release so that your selection includes at least one from each group found so far. One release can serve several groups. Try constructing a design under all the requirements and all remaining ties.
-* If you can prove that no such design exists, the remaining ties themselves form another conflicting group. Narrow it if a shorter explanation helps. Reconsider the selection across **all** the groups. You may want to restore an earlier tie and release a different one. If even releasing every optional tie leaves the requirements impossible, examine the fixed premises or the available operations. If you simply ran out of time, the construction remains open.
+* Test whether a design can deliver all the intended results within the fixed limits while respecting every tie. If one works, no release is needed. If you can prove that no design works with all the ties, take all the optional ties as a first group. If this group is empty or becomes empty as you narrow it, no release can help. Go back to the fixed premises or available operations. To narrow it, release ties one at a time while you can still establish impossibility (§4.2). A group qualifies if its ties force failure even when all other optional ties are released. Every successful design must use different answers across at least one tie in that group. Keep the argument that shows why. Failure of one proposed design alone gives no such group.
+* Select ties to release so that your selection includes at least one from each group found so far. One release can serve several groups. Try constructing a design that obtains all the intended results within the fixed limits and respects all remaining ties.
+* If you can prove that no such design exists, the remaining ties themselves form another conflicting group. Narrow it if a shorter explanation helps. Reconsider the selection across **all** the groups. You may want to restore an earlier tie and release a different one. If even releasing every optional tie leaves no way to obtain the results together within the fixed limits, examine the fixed premises or the available operations. If you simply ran out of time, the construction remains open.
 
 For the fewest releases, find a smallest selection covering the known groups. Pick an uncovered group and branch on releasing each of its ties in turn. Each covering selection must include at least one such choice. Continue on the groups still uncovered. Once you have a cover, skip branches already as large as that cover if you only need one smallest cover. A new conflict can make a different choice preferable, so reconsider all the groups together.
 
 The smallest cover gives a lower bound on the number of releases in any successful design. A design that works with that allowance attains the bound. Each new conflict rules out the selection just tested. With finitely many ties and a decisive feasibility test the process ends. For one adequate design stop as soon as it works.
 
-Use this argument only while each release adds freedom under the same requirements and operations. Include limits on providing and exercising that freedom from the outset. If enabling different answers consumes scarce means, compare whole designs, including what each must provide even when it gives equal answers ([§5.1](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf51---distinguish-operating-conditions-without-inventing-a-machine)). A design can then become infeasible on releasing more ties. If the available operations change, revisit the arguments that depended on them.
+Use this argument only when releasing a tie keeps every previously feasible choice available, with the intended results, other constraints and operations unchanged. Include limits on providing and exercising that freedom from the outset. If enabling different answers consumes scarce means, compare whole designs, including what each must provide even when it gives equal answers ([§5.1](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf51---distinguish-operating-conditions-without-inventing-a-machine)). A design can then become infeasible on releasing more ties. If the available operations change, revisit the arguments that depended on them.
 
 #### B.5.QD.CF:4.4 - Construct a small answer and return it to the whole need
 
-Return the change to the complete need. Show how the **same arrangement** meets all retained requirements together. Which newly enabled action would defeat another requirement? Check what must persist, what must cease to be available and what must still be possible during the change. Reuse grounds that still apply ([§5.2](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf52---replace-an-assumed-means-while-retaining-two-outcomes)).
+Try the change in the work that prompted it. Show how the **same arrangement** delivers all the intended results together within the applicable limits. For each new freedom, find out who can use it and when. If you control the choice, show how to make it in time. For a guarantee, check the choices left to others under its terms. Could any of them defeat another result or break a rule or agreement? Check what must persist, what must cease to be available and what must still be possible during the change. Reuse grounds that still apply ([§5.2](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf52---replace-an-assumed-means-while-retaining-two-outcomes)).
 
 **When must the choices separate?** Follow each proposed commitment to the choices it would leave open. If it would foreclose a required response, [return that consequence to the planner](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality). When a later signal will tell you which result is needed, work back from the time the result is due. Include receiving, interpreting and acting on the signal (C.27.RTA:4.4).
 
@@ -104,11 +104,11 @@ Use a sufficient answer. Otherwise identify what remains and what an attainable 
 
 Start with available arguments, results and specialist contributions. Compare the likely gain from further work with its cost, including any retrofit, new capability and work displaced. Use C.11.DUA for the worth of seeking more evidence.
 
-A contributor may recover the disputed necessity, construct a replacement or decide whether the replacement meets the need. Pass on the retained requirements and the grounds for the answer. B.1.5 identifies prescribed submethods. B.1.5.EW helps establish who actually performed the work. A designer can use an earlier analysis without performing it again.
+A contributor may recover the disputed necessity, construct a replacement or decide whether the replacement meets the need. Tell the next participant which results and limits you kept fixed, why and what supports your answer. B.1.5 identifies prescribed submethods. B.1.5.EW helps establish who actually performed the work. A designer can use an earlier analysis without performing it again.
 
 #### B.5.QD.CF:4.6 - Separate recognition from assurance
 
-An asserted conflict and a premise worth examining can be enough to start. An implication needs a valid argument, a construction its subject grounds, and a change of requirement an actual decision by someone authorized to make it. Reopen affected inferences when requirements, premises, operations or use change. Retain independent results.
+An asserted conflict and a premise worth examining can be enough to start. An implication needs a valid argument, a construction its subject grounds, and a change to a binding rule or agreed terms a decision by those authorised to make it. Reopen affected inferences when the task, premises, operations or use change. Retain independent results.
 
 ### B.5.QD.CF:5 - Archetypal Grounding
 
@@ -116,7 +116,7 @@ The following constructed cases supply the conditions needed for their reasoning
 
 #### B.5.QD.CF:5.1 - Distinguish operating conditions without inventing a machine
 
-A proposed device has one fixed setting p. The task requires p to be at least 6 during work and at most 2 during quiet operation. In the proposed design, both requirements constrain the same fixed value; no such value exists.
+A proposed device has one fixed setting p. Work calls for a setting of at least 6 and quiet operation for one of at most 2. No fixed value can serve both uses.
 
 Recover the extra premise: the setting is fixed across those operating conditions. Let p_work and p_quiet describe the two values. The account is:
 
@@ -126,13 +126,13 @@ Recover the extra premise: the setting is fixed across those operating condition
 
 Release just the equality. The pair (6,2) fits. If both inequalities concern the same operation at the same time, the equality must stand and `6 ≤ p ≤ 2` remains impossible.
 
-**How early must the controller know which value to supply?** Suppose the next period starts in T seconds. The device starts at 2 and either setting can be requested. During preparation it can move freely between 2 and 6 at any speed up to r units per second (r > 0) in either direction, reversing instantly. The setting must meet the new requirement from the deadline onwards. A reliable signal first tells the controller which one to supply h seconds before the deadline, with `0 ≤ h ≤ T`.
+**How early must the controller know which value to supply?** Suppose the next period starts in T seconds. The device starts at 2. The next period may be work or quiet operation. During preparation it can hold its setting or move freely between 2 and 6 at any speed up to r units per second (r > 0) in either direction, reversing instantly. For this example the same range applies throughout the next period. The limits above therefore leave only 6 for work and 2 for quiet operation. A reliable signal first tells the controller which period is coming h seconds before the deadline, with `0 ≤ h ≤ T`.
 
 Even with advance knowledge, reaching 6 needs `rT ≥ 4`. Until the signal, either destination is possible. The setting then must be within `rh` of each, yet they are four units apart. Thus `2rh ≥ 4`.
 
 **Both conditions together suffice.** Hold at 2 until `4/r` seconds remain. Move to 4 at full speed. At 4 there are `2/r` seconds left. By then the signal has arrived, since `h ≥ 2/r`. If the message arrived early, retain it until this choice. Continue to 6 for work or reverse to 2 for quiet. The controller can start preparing before it knows the destination.
 
-If the full trip takes three seconds and T ≥ 3, one second of notice still fails. A second and a half suffices. **Change one condition.** Suppose the quiet requirement holds until the signal arrives. The device must wait at 2. Now the controller needs all three seconds of notice.
+If the full trip takes three seconds and T ≥ 3, one second of notice still fails. A second and a half suffices. **Change one condition.** Suppose the quiet limit of 2 still applies until the signal arrives. The device must wait at 2. Now the controller needs all three seconds of notice.
 
 **An example with several ties.** Suppose a designer can choose a setting for each of four successive periods A, B, C and D. A and D require at least 6, C at most 2. B allows either value. The controller initially holds one setting throughout. At which boundaries must the designer enable a change? If a separate control draws power even when left idle, the power budget could cap the number of changes we can enable. For this calculation assume there is no such limit, that a change at any boundary is instantaneous and that all settings between 2 and 6 are available.
 
@@ -166,22 +166,22 @@ The result can end the construction search under these premises. If the work ins
 
 Two operators can each handle all ordinary arrivals alone. For one to take over, both must work together for ten minutes before the break. Can they stagger their breaks? [Work back from the handover](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md#b5qdcf43---turn-the-consequential-premise-into-a-constructive-question). Each break must leave room for those ten minutes on duty together before the next. Suppose the two operators can still answer ordinary calls during the briefing and the shifts allow those overlaps, including before the first break. With one operator on duty throughout and no other demands on their time, this settles ordinary coverage.
 
-Now include urgent calls that only the first operator can answer. A call during that operator’s break needs an immediate answer. Even a longer overlap before the break would leave no one to answer. Could they use the overlap to prepare the second operator to handle **every** such call? If the response needs a personal authorization that cannot pass to the second, find another authorized substitute or take the conflict back to whoever can change the conditions.
+Now include urgent calls that at present only the first of these two operators can answer. A call during that operator’s break needs an immediate answer. Even a longer overlap before the break would leave no one to answer. Could they use the overlap to prepare the second operator to handle **every** such call? If the first operator’s personal authorisation cannot pass to the second, training alone will not cover the break. Establish whether another authorised operator can take over in time. If none can, show the scheduling team which calls would go unanswered and establish who could revise the staffing, break arrangements or service promise.
 
 ### B.5.QD.CF:6 - Bias-Annotation
 
-The familiar means can dominate the description of a need. Recovering the result it supplies helps make a replacement thinkable. Conversely, a wish for a harmonious answer can lead the practitioner to relax the condition that mattered. Returning to all retained requirements exposes that loss.
+The familiar means can dominate the description of a need. Recovering the result it supplies helps make a replacement thinkable. Conversely, a wish for a harmonious answer can lead the practitioner to relax the condition that mattered. Test the revised design against the original uses and limits to expose that loss.
 
 The easiest premise to remove may be the one with the strongest physical or practical basis. Diagnose its role without treating mathematical removability as permission to discard it.
 
 ### B.5.QD.CF:7 - Conformance Checklist
 
 - The needed result and the scope of the incompatibility are recoverable.
-- The inference distinguishes requirements, observations, modeling assumptions and proposed means where their different roles change the answer.
+- The inference distinguishes intended results, binding terms, observations, modeling assumptions and proposed means where their different roles change the answer.
 - A claimed necessity has its direction and basis; a proposed replacement supplies the result previously attributed to that means.
 - A changed participant or condition corresponds to the intended situation, rather than merely changing a name.
 - A proposed repair has grounds for the joint result required of the same arrangement, including relevant conditions outside the diagnosed conflict.
-- A compatible account, conditional construction, obtained result and authorized requirement change retain their different meanings.
+- A compatible account, conditional construction, obtained result and authorised change to a binding rule or agreed terms retain their different meanings.
 - A sufficient answer or impossibility can complete the question it settles. Any separate result owed, or decision to revise it, remains identifiable.
 
 ### B.5.QD.CF:8 - Common Anti-Patterns and How to Avoid Them
@@ -189,11 +189,11 @@ The easiest premise to remove may be the one with the strongest physical or prac
 | Failure invited by conflict repair | Better move |
 | --- | --- |
 | “This way has always worked, so the result requires it.” | Recover what the way supplies and ask whether another operation supplies that contribution. |
-| A solver returns a solution after a hard requirement is removed. | State the changed requirement and return to the original need; the witness answers the relaxed problem. |
+| A solver returns a solution after a constraint is removed. | Identify the omitted constraint and test the proposed solution against it. If the solution fails the omitted constraint, explain what change the relaxed problem represents and whether anyone can make that change. |
 | Two names are introduced for one quantity in one condition. | Establish the distinction or retain the incompatibility, as in :5.1. |
-| The small conflicting set is repaired while another affected requirement is ignored. | Reapply the retained requirements; inspect the transition time or lost information that the change can affect. |
+| The small conflicting set is repaired while another affected use is ignored. | Test all the intended uses together. Inspect the transition time or lost information that the change can affect. |
 | A consistent description is presented as an implemented repair. | State the operation and support needed to obtain the result. |
-| Every conflict is promised a solution that preserves every demand. | Return the supported limit or requirement-change question when no warranted repair exists. |
+| The author promises that a change of design will always let the participants achieve all their aims. | If no repair is justified, explain what you can rule out or specify the change to consider and who can decide on it. |
 
 ### B.5.QD.CF:9 - Consequences
 
@@ -211,7 +211,7 @@ For the question **“How can incompatible demands reveal an alternative means?�
 
 **Which gain?** [Ge et al.](https://doi.org/10.1017/S0890060425100097) found more proposals with brainstorming and greater elaboration with TRIZ in their design comparison. [Čok et al., §§5–6](https://doi.org/10.1017/pds.2026.10409) found no consistent improvement in solution quality on difficult problems from adding language model assistance to the TRIZ contradiction matrix. These comparisons do not isolate the moves above. Compare arrangements on what the recipient can actually do under the same constraints. When the proposed change creates extra work, compare what it displaces with the gain.
 
-**Reject** a guarantee of preserving every demand and a mandatory experiment for every case. The selected return to retained requirements can cost more than choosing a side, but is warranted when another construction could change that choice. Reopen this comparison if a stronger method finds such constructions with less burden or reveals a missing class of consequential assumptions.
+**Reject** a guarantee of preserving every demand and a mandatory experiment for every case. Checking the complete proposed arrangement against its intended uses and limits can cost more than choosing a side, but is warranted when another construction could change that choice. Reopen this comparison if a stronger method finds such constructions with less burden or reveals a missing class of consequential assumptions.
 
 For **“What does a diagnosed formal conflict establish?”**, **adopt** the distinction between an inconsistent subset and a correction subset from Gamba, Bogaerts and Guns, [*Efficiently Explaining CSPs with Unsatisfiable Subset Optimization*](https://arxiv.org/html/2303.11712v2), Definitions 1–3. Against treating a returned correction as the practical repair, :4.2 and :4.4 preserve its narrower meaning: removing those constraints permits consistency in that formal problem. **Adapt** the distinction to optional diagnosis here; subset minimality and optimization are required only when their extra result matters.
 

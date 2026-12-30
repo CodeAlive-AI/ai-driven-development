@@ -29,7 +29,7 @@ Choose the quantity over which the decision changes expenditure. For a purchase 
 
 #### ECO.2:4.2 - Construct feasible responses
 
-When a response is needed, consider what changes the work permits. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use.
+When a response is needed, consider what changes the work permits. Trace the input to the operation that uses it. Try cutting the input or delaying it. What would the operation lose? Look for a way to supply that contribution with less of the input, at another time or with something else the operator or a supplier can provide. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use.
 
 For each proposed response, establish the contributions it requires. A substitute may need another tool, skill, inspection or delivery arrangement. Check that it supplies the required function under the conditions of use (§5.1). When that engineering result is missing, use SYSE.9 to obtain and apply it. Use OPS.14 to compare operating alternatives and transition costs, MA.1 for a missing resource account and FIN.6 for an investment comparison if a longer commitment is involved.
 
@@ -41,7 +41,7 @@ For comparable outputs, subtract the new variable bill from the old one at the s
 
 For a small reversible change, an applicable offer and a sufficient functional account may settle the question. For a long commitment, identify whether uncertainty about persistence, access or substitution could change the comparison or the grounds for relying on it. Seek further information when it is worth the cost, or give the conditional plan the evidence supports.
 
-A price may rise because of supply loss, demand growth, altered quality, taxes or market power. If the question concerns the cause, examine which explanations the evidence supports. If it concerns the response, applicable terms can already justify reducing use or substituting. When proposing or selecting an action, state which conditions support it and what change would call for reconsideration.
+A price may rise because of supply loss, demand growth, altered quality, taxes or market power. For a causal question, compare offers and transactions on like terms. Follow the change back from the bill. Separate changes in the quantities, grades and charges it covers. For an unchanged specification, compare orders and available supply before and after the change. A fall in deliveries against unchanged orders gives a reason to investigate supply, though it need not identify the cause. Check those differences against records for the period. Leave the cause open where the evidence cannot distinguish the accounts. If the question concerns the response, applicable terms can already justify reducing use or substituting. When proposing or selecting an action, state which conditions support it and what change would call for reconsideration.
 
 ### ECO.2:5 - Archetypal Grounding
 
@@ -89,6 +89,6 @@ A detailed market model can be worth the work when the question concerns future 
 
 ### ECO.2:12 - Relations
 
-Use ECO.1 for a disputed calculation basis and ECO.3 to explore a new exchange when current offers no longer meet the need. Use OPS.14 for operating comparisons, MA.1 for resource accounts, FIN.6 for investment and SYSE.9 for an unresolved engineering requirement. Use ECO.10 when the effect on total activity or resource use depends on the demand response.
+Use ECO.1 for a disputed calculation basis and ECO.3 to explore a new exchange when current offers no longer meet the need. Use OPS.14 for operating comparisons, MA.1 for resource accounts, FIN.6 for investment and SYSE.9 when you need a specialist to establish whether a proposed change will work under the conditions of use. Use ECO.10 when the effect on total activity or resource use depends on the demand response.
 
 ### ECO.2:End

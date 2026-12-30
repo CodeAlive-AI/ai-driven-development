@@ -31,7 +31,7 @@ Coordinate the work and control actions that can alter that condition, including
 
 Define the bounded permission for the actual intervention: permitted scope, configuration, protection conditions and the material change that requires a hold or revised decision. During work, respond to a loss of protection or an unexpected condition using the applicable safe hold, restoration or reassessment procedure. Testing that needs an energized or otherwise changed state has its own controlled transition; initial isolation does not authorize any later test state.
 
-If a requirement's merits are disputed, use a separate appraisal. Identify the protected bearer, relevant harm and causal basis, baseline and incremental protection, whole burden and displaced harms. Compare harmful relaxation with harmful retention or tightening, and name who may amend the requirement. Until an authorized change applies, preserve current force. This separation permits substantive criticism without turning a framework discussion into permission to bypass a control.
+If a requirement's merits are disputed, use a separate appraisal. Use the comparison in MNT.Reference §4. Trace how the harm could arise and whom or what it could affect. Compare the two arrangements on paper under the same operating conditions, keeping the other provisions in view. Account for what each provision adds, the whole burden and any harm shifted elsewhere. Compare harmful relaxation with harmful retention or tightening, and name who may amend the requirement. Until an authorized change applies, preserve current force. This separation permits substantive criticism without turning a framework discussion into permission to bypass a control.
 
 When communicating an existing permission, identify the authorized work, applicable conditions and granting authority. When entrusted with the decision, grant permission only for the work and conditions that the evidence supports, or state what is missing. Keep evidence proportionate to the actual reliance and applicable requirements.
 
@@ -49,7 +49,7 @@ OSHA 29 CFR 1910.147 provides a US jurisdiction-bounded illustration of energy-c
 
 ### MNT.8:6 - Bias-Annotation
 
-A familiar machine can make practitioners underestimate changed stored energy, configuration or shared work. A permit's visible completion can also displace attention from the condition it is meant to establish. Recover the actual protection at the point where it matters.
+A familiar machine can make practitioners underestimate changed stored energy, configuration or shared work. A completed permit can also distract the crew from checking whether the protections it specifies are actually in place. Recover the actual protection at the point where it matters.
 
 ### MNT.8:7 - Conformance Checklist
 

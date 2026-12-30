@@ -55,7 +55,7 @@ Recalculate paid blocks, reserves and commitments at each step. A change of mix 
 
 Ask what changed each consequential component. Compare operating evidence, terms and relevant conditions. Higher material use per accepted unit might follow a harder product mix, failed attempts, a measurement change or a process defect.
 
-Distinguish association and assigned arithmetic effect from a supported causal explanation. Test plausible alternatives that could change the explanation you owe, the response or its justification. What would distinguish them in the operating records? If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
+Distinguish association and assigned arithmetic effect from a supported causal explanation. If you still need an explanation to test, trace the figures back to the transactions or work they represent. Compare the steps or terms behind the two figures. Where they differ, try explaining how that difference could affect the amount. Could recording the same events differently produce it too? For each plausible explanation that matters to the finding, the response or its justification, work out what you would expect to see. Look for a point where those expectations differ and check it against operating records or observations. If evidence could disappear before the inquiry, find out what you are allowed and required to keep. Secure the evidence you need within those limits. If adequate evidence is unavailable, return the bounded uncertainty and the next observation or specialist result that could resolve it.
 
 #### MA.7:4.4 - Return the explanation and appropriate response question
 
@@ -116,7 +116,7 @@ A zero residual means the components account for the whole numerical difference 
 
 ### MA.7:8 - Common Anti-Patterns and How to Avoid Them
 
-**Calling a usage variance waste before checking mix.** Recover the actual resource requirement and alternative explanations.
+**Calling a usage variance waste before checking mix.** Apply the reference rules for consumption to the actual mix. Use quantities per product unit where they apply and account for shared setups and batch sizes (§4.2). Compare the predicted consumption with measured use and examine other explanations for any difference.
 
 **Counting a variance and its subdivisions together.** Replace the parent component when the more detailed explanation is used.
 

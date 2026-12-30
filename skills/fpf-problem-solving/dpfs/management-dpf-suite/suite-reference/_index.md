@@ -4,7 +4,7 @@
 
 > First Suite edition.
 
-This Suite explains how direction, commitments, resources and collective work fit together. Its methods can support the Library’s [canon for a shared human–AI culture of thinking and acting](../../../library/reference/02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference13---a-canon-for-shared-humanai-culture), oriented toward the open-ended development of people, AI agents and their joint practice. Management brings participants’ contributions together under the conditions each requires. The working arrangement supplies roles and authority. Community participation, human employment and AI provision have different conditions. The repertoire becomes culture through its use, continuation and improvement in actual work.
+This Suite explains how direction, commitments, resources and collective work fit together. Its methods can support the Library’s [canon for a shared human–AI culture of thinking and acting](../../../library/reference/02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference13---a-canon-for-shared-humanai-culture), oriented toward the open-ended development of people, AI agents and their joint practice. To bring the contributions together, establish what each participant can supply, what they need to do so and what terms apply. Use the working arrangement to establish each participant’s role and authority to act. The terms of community participation, human employment and AI provision can differ. The repertoire becomes culture through its use, continuation and improvement in actual work.
 
 ---
 

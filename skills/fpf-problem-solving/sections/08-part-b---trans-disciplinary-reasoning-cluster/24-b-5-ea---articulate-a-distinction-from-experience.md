@@ -64,7 +64,7 @@ If a second occasion comes to mind, let its details suggest a relation of their 
 
 1. **Does that say what I meant?** Try continuing the account. What would you keep or correct?
 2. **What did the recipient understand?** When it matters, ask them to use the distinction. What would they now examine or change, and why?
-3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Use the grounds the claim requires. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
+3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Try describing the action in the participant’s words. Vary how it could have happened while keeping that description true. Where the accounts diverge, look for grounds that could distinguish them. A rule may settle what was permitted. For what happened, seek a witness, a surviving trace or a record. If a suggestion could have supplied the answer, seek evidence from before it. Keep the participant’s meaning even if the diagnosis remains open. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
 
 #### B.5.EA:4.5 - Carry the contribution into the work
 
@@ -74,7 +74,7 @@ For help with wording, a phrase the participant can use and correct may suffice.
 
 **When will I need this distinction again?** Find what you relied on to tell the cases apart. What did the available help supply? Separate access to a fact, noticing its relevance and drawing the conclusion. Keep the fact available while leaving the choice in question to the participant. If the choice has already been supplied, use another occasion to examine recognition. The later response cannot settle who made the earlier choice.
 
-If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv431---how-could-i-make-the-difference-observable). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
+If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv431---how-could-i-make-the-difference-observable). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. If you have only one occasion, keep the familiar sign and imagine changing what the participant could do or learn there (§4.3). Would the same response still help? How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
 
 Stop when the contribution is usable or further articulation cannot help. If the participant cannot recover enough to continue, say what remains open. Locating the question more precisely can itself help.
 
@@ -90,9 +90,9 @@ Asked whether another occasion helps explain that phrase, the designer recalls s
 
 The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both took what I said as a comment. I wanted my proposal to become a third option.” The meeting prompts the designer to ask about the form. “Who could put a suggestion from the comment box on the list before the decision?” If the reviewer could do that, the two fields limited what the designer could enter directly. The proposal could still reach the list. If the decision used only the two fields and nobody could add an option, the form closed that route.
 
-The initial contradiction separates into two conditions: permission to speak and the possibility of changing the set being considered. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
+The designer could speak. What they wanted was a way to get their proposal considered alongside the other two. That would take someone able to add it to the choice before the decision. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
 
-If the chair explains that the third option was already considered and was excluded by a constraint, the next question concerns that constraint and whether it applies. Repeating the claim that speaking was ineffective would lose the new condition.
+If the chair explains that the third option was already considered and was excluded by a constraint, ask which feature of the proposal led to its exclusion and check the grounds the chair gives. A proposal can reach the comparison and lose there. The chair’s account gives the listener a reason to check whether that happened.
 
 The designer's request to explain what “no room” meant can end with that distinction. Suppose the review owner asks whether the standing procedure allows a third option. Follow how a proposal becomes an option for decision. If the applicable procedure gives the chair discretion to add an eligible proposal, that provision can settle the permission question. Whether this proposal qualified and why the chair continued with two options concern the particular review.
 

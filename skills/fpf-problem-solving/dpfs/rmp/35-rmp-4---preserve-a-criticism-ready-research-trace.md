@@ -58,7 +58,7 @@ Identify the part of the study, sources, encounters, specimens or computation in
 
 #### RMP.4:4.2 - Preserve what the critic needs to distinguish the accounts
 
-Work back from each claim that the critic must assess. Could the plan, the information available at the time, the work done or the reason for a choice have differed while leaving the same records? Which difference would matter to this examination? Find what would reveal it to that critic. A record that identifies the source may leave its use open. A record of use may leave open why someone relied on it.
+Start with the choice, operation or claim under examination. Try changing the plan, the information available at the time, the work done or the reason for a choice while keeping the proposed or surviving records unchanged. If this could change the critic’s answer or the grounds for it, trace the difference to an event someone could have observed. Look for a record or an account of that event that the critic could use. A record that identifies the source may leave its use open. A record of use may leave open why someone relied on it.
 
 Consider proposed omissions together. If records substitute for each other, retain an adequate available source. If they work only together, preserve their connection, including identifiers, times and definitions. To minimise what you keep, compare the permitted ways of [distinguishing the relevant accounts](33-rmp-12---design-studies-that-can-challenge-one-another.md#rmp1244---protect-the-comparison-before-committing-the-work). Specify what retention costs and show why no less costly arrangement suffices. Check the deadline for each part of the record. When a choice determines which traces will survive, establish what to record before making that choice. [What would let a critic distinguish a missed observation from one later excluded?](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp452---pump-p4-distinguish-absence-exclusion-and-interpretation)
 
@@ -109,9 +109,9 @@ Identify the researchers, teams, AI agents or service providers that actually co
 
 - The model or service, its known version or configuration, and the time it was used.
 - The relevant input context and the output used, to the extent permitted by the applicable protection and access conditions.
-- What was checked against which source, who or what performed the check, what was accepted, rejected or revised, and how that affected the work. Where applicable guidance assigns responsibility to a human researcher, distinguish what that researcher was required to verify or decide from what the available evidence establishes they did. Include delegated checks and how their results were used when that matters to the requirement.
+- What was checked against which source, who or what performed the check, what was accepted, rejected or revised, and how that affected the work. Where guidance recommends that a human researcher verify or decide something, identify the recommended task. Establish any actual duty from the rules or commitments governing this study. Report what the evidence shows the researcher did, including which checks they delegated and how they used the results when that bears on the assessment.
 
-Preserve the wording of a prompt when it can change how a reader understands the research choice. Determine which assistance affected that choice. If a service withholds its internal state, describe what can be examined from the inputs and outputs that survive.
+Preserve the wording of a prompt when it can change how a reader understands the research choice. To determine which assistance affected that choice, compare what had already been proposed with the advice available in time and the changes actually made. Look for evidence of reliance, such as a reason given when adopting the suggestion. The same change could have been planned independently. If a service withholds its internal state, describe what can be examined from the inputs and outputs that survive.
 
 Distinguish evidence of a suggestion, its examination and the resulting decision from evidence for the scientific claim. Recover the actual source used and what it supports. [Whose check can we establish?](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp453---a-computation-with-a-research-shaping-ai-suggestion)
 
@@ -199,7 +199,7 @@ To study how former workers understood the closure, retain the encounters, permi
 
 ### RMP.4:6 - Bias-Annotation
 
-Identify missing cases, sources, encounters or failed runs where their absence could affect the question. For example, a record restricted to successful runs cannot establish how often runs failed unless it can be linked to an adequate record of all attempts.
+Trace how cases, sources, encounters or runs enter the account. What could drop out before or during selection? Compare what survives with the plan or with evidence from before that point. If the same records fit different answers, look for evidence where the accounts diverge or report the limit (§§4.2–4.5). For example, a list of successful runs alone leaves the failure rate open. Can a log establish how many runs began and what happened to the others?
 
 Later knowledge can influence a witness’s account of an earlier reason. Preserve the grounds for the reconstruction, including what contemporaneous records and later reports establish about timing.
 

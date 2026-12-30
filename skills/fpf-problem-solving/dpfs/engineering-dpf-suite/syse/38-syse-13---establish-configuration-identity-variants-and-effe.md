@@ -59,7 +59,7 @@ What would settle your question or change your decision?
    supported—for example, installed realizations or parameter values?
 6. To which subjects and conditions does each description or change apply—for example, units, lots, sites,
    intervals, or operating conditions?
-7. What does each cross-tool mapping preserve or lose, what evidence supports it, and is that loss acceptable for
+7. After transfer to another tool, can you still identify which units, connections or settings a claim covers? What supports the match, what else could fit and what would that change for
    receiving Work such as build, integration, release, operation, service, or modernization?
 8. Who, if anyone, can settle a disputed identity or mapping? What work relies on the answer and what
    change reopens it?
@@ -103,7 +103,7 @@ Use [the record-and-time explanation](38-syse-13---establish-configuration-ident
 
 #### SYSE.13:4.1 - Perform the Move
 
-1. **Which differences could change the answer?** What do you need to establish, about which system, unit or description, for what use and over what interval? For a decision, identify who decides and what it depends on. What identifies the unit? What determines the property or makes the action possible? Follow the relevant contributions into the system. What can vary under one design name? Even when a test passes, what differences in build, fit or settings could the result hide? To explore what else could work, consider a substitution or new use that [depends on one of those differences](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd422---what-can-i-ask-when-everything-works). Would the change work in each configuration? What would tell you before you make the change? A change to one part can affect some claims and leave others intact. Check separately which distinctions an agreement or rule calls for. Use existing item boundaries where they suffice.
+1. **Which differences could change the answer?** What do you need to establish, about which system, unit or description, for what use and over what interval? For a decision, identify who decides and what it depends on. Identify the unit or intended assembly. Trace the operation through its inputs and settings to the part that supplies each. Match that part to the design or to the unit and its installation history (§4.4). What can vary under one design name? Even when a test passes, what differences in build, fit or settings could the result hide? To explore what else could work, consider a substitution or new use that [depends on one of those differences](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd422---what-can-i-ask-when-everything-works). Would the change work in each configuration? What would tell you before you make the change? A change to one part can affect some claims and leave others intact. Check separately which distinctions an agreement or rule calls for. Use existing item boundaries where they suffice.
 
 2. **Identify actual and intended subjects.** Name the subjects of the inquiry—for example, an actual
    unit, part, site, or possible-future referent. State needed part–whole and structure relations; a product code
@@ -163,13 +163,13 @@ retain the reference baseline for its stated comparison.
 
 Which state, event or period does the record support? What do you want to establish? An adequate established correspondence can be used directly.
 
-What actual or intended subject does the record describe? Check the edition, identifier assignment and conditions that tie it to the subject of the claim. A matching name or a later date does not establish that link. Different identifiers can refer to the same unit. What evidence of installation is there beyond a design, plan or status label? Could the same installation have done the job with different parts active? Trace the operation through the connections and settings that selected its path. Which component supplied each relevant setting and which applied it? If you replaced a part, which value would then apply? What response would show which component actually contributed? A selection command alone may leave execution open.
+What actual or intended subject does the record describe? Check the edition, how the identifier was assigned and what ties this record to the subject of the claim. A matching name or a later date does not establish that link. Different identifiers can refer to the same unit. What evidence of installation is there beyond a design, plan or status label? Could the same installation have done the job with different parts active? Trace the operation through the connections and settings that selected its path. Which component supplied each relevant setting and which applied it? If you replaced a part, which value would then apply? Use the evidence about the configuration and its connections to find which sources or combinations could actually have supplied the setting. Work out what response each could produce. Keep the possibilities consistent with the trace of the operation. If several remain, seek a record of selection and execution or leave the source open. If none fit, check the configuration, prediction and trace. A selection command alone may leave execution open.
 
 **Distinguish three questions about time.** When was the record made or the account entered? When did the reported state or event obtain? At what time, or over what interval, must the claim apply? The answers can coincide, but one answer does not establish the others. Recover only the distinctions needed by your claim.
 
 An entry date helps recover the history of an account. Use evidence of installation to establish or bound when it occurred. A quotation has its own subject and conditions: it can be written before installation yet cover the subsequently installed configuration, or be written later and still cover a different configuration. Its issue date does not establish the period for which its terms apply.
 
-Place the relevant states and events on the interval in question. Attach an observation to the supported state at its observation time. To use that observation over a longer interval, identify the grounds for that extension. Split an interval at a configuration change that affects the claim. Keep unsupported parts qualified.
+Place the relevant states and events on the interval in question. Attach an observation to the supported state at its observation time. To extend that observation, look for a replacement, reset or change of setting that could have altered the property. Use an operating constraint or evidence covering those changes to justify the extension. A blank history helps only if a relevant change would have been recorded. Split an interval at a configuration change that affects the claim. Keep unsupported parts qualified.
 
 When a later record supplies a supported correction of the earlier account, revise the affected correspondence and retain the earlier account as history. Entry of that correction is not another physical installation. When the sources do not settle the state or event, state what remains possible and which conclusions that uncertainty affects.
 
@@ -269,8 +269,8 @@ These recurring failures can change the engineering decision:
 | Treat a variant as an installed unit | Keep the variant description and unit separate and require realization evidence. |
 | Treat latest as applicable | Name the edition and effectivity; current publication does not establish compatibility with the unit. |
 | Treat a baseline or green status as reality | Keep the reference or status episteme separate from the observed configuration. |
-| Make one product-data system the ontology | Use it as a resource and recover Systems, parts, epistemes, relations, schemes, and losses outside its schema when needed. |
-| Inventory everything before deciding | Select item boundaries and claims sufficient for the receiving decision, accounting for their maintenance burden. |
+| Make one product-data system the ontology | Trace one change of part or connection in the installation and the records it produces. If the same entries fit different installations, seek the missing distinction in build, inspection or service evidence (§4.4). |
+| Inventory everything before deciding | Start with what the engineer must locate, replace, authorize or explain. Could changing a connection, position or installation date change the answer without changing the inventory (§4.1)? Distinguish items only as far as the answer or traceability obligations require. Where either approach suffices, compare the effort of checking once with that of maintaining and correcting records over the required period. |
 
 ### SYSE.13:9 - Consequences
 

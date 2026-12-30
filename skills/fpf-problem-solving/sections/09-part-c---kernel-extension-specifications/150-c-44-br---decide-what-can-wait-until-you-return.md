@@ -1,7 +1,7 @@
 ## C.44.BR - Decide What Can Wait Until You Return
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 
 ### C.44.BR:1 - Problem frame
@@ -40,7 +40,7 @@ For each outstanding job work back from the effect still needed. When will you n
 
 #### C.44.BR:4.2 - Can these jobs wait together?
 
-Try the most useful proposal first. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
+Try the proposal that would protect the opportunity you most need. If you have no proposal yet, first test whether every action the break would prevent could wait until your return. If they cannot all wait and the break is otherwise feasible, use §4.3 to find which options to restore. Leave out **all** the actions you propose to defer until the points when each could be taken up again. Keep the other actions available. Can you still finish the work, including what takes you away? Follow an actual way through, from the present choice to the last affected commitment. Include what happens to a message or an instruction already on its way.
 
 Where you can rely on a familiar arrangement, check just what could defeat it this time. Otherwise look for the first loss that you could not put right afterwards. Work back to when you could still save the evidence, book help, intervene or change the break. [Would action at the limit still work](151-c-45---design-how-signs-guide-thought-and-action.md#c4542---work-back-from-a-choice-that-can-still-help)? Try another way of protecting the result. Two individually timely interventions may require the same opportunity. Try them together.
 
@@ -121,7 +121,7 @@ On return establish what the others took up, what has already happened, what is 
 
 **Can a producer go on air?** During a live interview the producer cannot respond to the studio desk. A contributor may call to correct a name. The correction matters for a caption due after the interview. There is time to replay a recorded call and amend the caption before publication. Arm the recorder before going on air if it is the only way to retain the correction. The decision can wait. The means of hearing the correction cannot.
 
-Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. A recording will establish the error later. It cannot prevent it. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](150-c-44-br---decide-what-can-wait-until-you-return.md#c44br43---which-actions-must-we-keep-available)).
+Now the caption could also appear during the interview. If a correction arrives, the desk must stop that display. Work back from the required stop through the time to listen and intervene. To prevent even a first appearance, the desk would need the correction that much earlier or permission to delay the caption. After the interview you can play the recording to check what the caller said. To stop a caption in time someone must notice the error during the interview. A colleague can listen and stop the display in time. Confirm that they will do so or keep the caption off air if that is allowed. With the display required and no automatic stop, the producer can still turn away once the colleague has taken over. We cannot promise to defer **all** action on corrections. On a day without a call nobody need stop the display ([§4.3](150-c-44-br---decide-what-can-wait-until-you-return.md#c44br43---which-actions-must-we-keep-available)).
 
 Before amending the caption, find out which correction reached the desk and which version is already in use. A note that the colleague agreed to listen leaves both questions open ([§4.6](150-c-44-br---decide-what-can-wait-until-you-return.md#c44br46---leave-the-work-and-take-it-up-again)).
 

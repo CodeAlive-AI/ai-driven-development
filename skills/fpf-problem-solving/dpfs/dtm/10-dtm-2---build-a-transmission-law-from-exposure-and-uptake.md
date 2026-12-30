@@ -78,7 +78,7 @@ If competing variants or mechanisms could explain the same uptake, retain those 
 
 #### DTM.2:4.4 - Describe what the recipient obtains
 
-After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Keep the change conditional on the source, receiving conditions and chosen event.
+After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. To distinguish two procedures in use, try a task on which they call for different moves. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
@@ -92,7 +92,7 @@ This does not require copying fidelity or a fixed biological analogue. A revised
 
 #### DTM.2:4.5 - Connect observation and further transmission
 
-State which observed records estimate each event or term. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
+Trace a recorded view or attempt to what triggered the entry. Check who could have made it, whether retries create more entries and which attempts could go unrecorded. State which records support each count or estimate. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
 
 If uptake changes the recipient's ability or incentive to transmit, hand that dependence to DTM.3. If recipients stop using the variant, represent that transition separately from failure to adopt. The output is the event account plus the resulting law and its source of uncertainty; it is not a requirement to estimate every possible parameter.
 
@@ -158,7 +158,7 @@ Do not treat every reconstruction as decay. Compare what the new variant enables
 
 **Uptake means copying.** Add the resulting-variant rule after uptake; do not hide it inside a contact count.
 
-**A fitted rate explains the mechanism.** Retain rival mechanisms when they imply different effects of the proposed change.
+**A fitted rate explains the mechanism.** Trace the events behind the rate. Could different chances of reaching each step give the same total (§4.2)? Keep accounts that predict different effects of the proposed change.
 
 ### DTM.2:9 - Consequences
 

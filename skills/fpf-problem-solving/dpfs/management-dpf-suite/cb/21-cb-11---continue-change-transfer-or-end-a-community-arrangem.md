@@ -64,7 +64,7 @@ Retain a worthwhile but not yet used possibility when there is a reason and prop
 
 #### CB.11:4.3 - Compare feasible continuations and endings
 
-Construct alternatives that answer the change at hand. The following forms have different practical consequences:
+For a new aim, start with what participants would like to do, compare it with what the arrangement already supports and try adapting or adding a contribution (CB.1 §4.3). Take each use from §4.2 that the change puts at risk. Try replacing the contribution it would lose, providing it separately to those who need it, or keeping only the uses that still have support. Check what each proposal leaves to settle. The following forms have different practical consequences:
 
 | Alternative | What must become true for it to work |
 | --- | --- |

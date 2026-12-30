@@ -21,7 +21,7 @@ Acquisition uses capacity that also serves current work. Whole-task practice sup
 
 #### GOALS.9:4.1 - Define the contribution the practice must supply
 
-Start with the receiving task. What would the performer have to notice, construct or decide, and what help will be available? A particular forthcoming assignment can be supported by comparable earlier work. For a claim spanning different tasks or conditions, identify a variation that could change the needed contribution and what justifies carrying the capability across it. Distinguish the operation a person has to supply from one you will supply for them ([§5](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md#goals95---archetypal-grounding)).
+Start with the receiving task. What would the performer have to notice, construct or decide, and what help will be available? A particular forthcoming assignment can be supported by comparable earlier work. For a claim spanning different tasks or conditions, take the way of working used or proposed for one task. In each new setting compare what that way requires at each step with what the performer can obtain there. At a shortfall, identify the replacement work or help needed and follow the revised method through the remaining steps. Check what supports performance of the whole task with the help available there, using comparable attempts or, where needed, a trial (§4.3). State what the evidence covers. Distinguish the operation a person has to supply from one you will supply for them ([§5](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md#goals95---archetypal-grounding)).
 
 Inspect available results first. A skilled team with an adequate current practice may already supply the required contribution. Reuse it and address any remaining gap. When a result is missing, distinguish a subject-method omission, a human capability gap, unavailable provision, an ineffective assignment or a participation/consequence conflict. OCE.10 supplies the organizational investigation when rival explanations change the remedy.
 
@@ -35,7 +35,7 @@ For human development, HCD.2 supplies the programme comparison. Identify the ope
 
 Give the participant access to the receiving work and let them exercise the choice being developed. If the aim is to choose a goal, give the participant the actual use and its conditions before suggesting an objective. If the objective is fixed and designing evidence is entrusted, let them decide what evidence would distinguish success and why. A supplied objective and test can still leave the participant a judgement about whether this case passed. Let the participant use the consequences of the attempt or other accessible grounds to judge and revise it. Supply a demonstration, explanation or feedback when it contributes something the learner needs. HCD.9 supplies the practice episode. A comparable earlier attempt can also show a choice the participant made.
 
-Choose variation from the intended work. Find a change in the kind of result or in who must produce it that calls for a different judgement even when the reported numbers stay the same. Would the learner notice the change and choose accordingly? Would the same [negative finding](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals15---archetypal-grounding) fulfil a commitment to investigate, to deliver an improvement or to learn how to investigate? [Try changing the aim while keeping the delivered report](15-goals-6---make-a-professional-goal-workable-for-the-person-p.md#goals65---archetypal-grounding). HCD.10 supplies selection of variation, spacing and progression; HCD.11–12 qualify performance and transfer when those claims matter. Retain suitable guidance and tools if later work permits them. Which operations must the person perform independently for the work or for their own learning aim? Observe those choices while they are still open.
+Choose variation from the intended work. To practise changing course, look for a change in the result required, who must produce it or the means available that would call for a different judgement even with the same reported numbers. To practise holding course, keep the grounds fixed and vary a cue the learner might mistake for a reason to switch. Can the learner tell which response is warranted? Would the same [negative finding](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals15---archetypal-grounding) fulfil a commitment to investigate, to deliver an improvement or to learn how to investigate? [Try changing the aim while keeping the delivered report](15-goals-6---make-a-professional-goal-workable-for-the-person-p.md#goals65---archetypal-grounding). HCD.10 supplies selection of variation, spacing and progression; HCD.11–12 qualify performance and transfer when those claims matter. Retain suitable guidance and tools if later work permits them. Which operations must the person perform independently for the work or for their own learning aim? Observe those choices while they are still open.
 
 Place the practice in useful work when the conditions support both results. Protect the recipient's result with the needed competent assistance. Count learner and provider time and revise current allocation where necessary. A task can serve delivery and learning together, but successful delivery is not sufficient evidence for every claimed human contribution.
 
@@ -47,7 +47,7 @@ Arrange access to the method, current definitions and help. Provide continuing s
 
 #### GOALS.9:4.5 - Revise the practice by its contribution and full burden
 
-Observe whether the practice addresses the original difficulty and which condition causes a failure. Repair the method, learning, tools, assignment or consequence arrangement at its actual owner. A repeated failure after the same correction calls for reconsidering the explanation of its cause. More sessions or a larger goal template are useful only if they supply the missing contribution.
+Return to occasions when the practice was needed, including those on which nobody used it. Trace what the participants could do, what they did and what reached the recipient. Compare possible causes of any shortfall (§4.1). Work with whoever can change the method, training, tools, assignment or incentives involved. A repeated failure after the same correction calls for reconsidering the explanation of its cause. More sessions or a larger goal template are useful only if they supply the missing contribution.
 
 Compare the new arrangement with the competent baseline. For a forecast, include the work expected to cease, its replacement where its functions are still needed, and the grounds for those assumptions. To report savings already realized, establish what actually ceased and what effort the replacement, transition and continuing support required. Include checking and interruptions even where the direct effort falls (§5).
 
@@ -63,7 +63,7 @@ Retain, simplify, extend, replace or end the practice according to its useful co
 
 ### GOALS.9:6 - Bias-Annotation
 
-A successful enthusiastic team can conceal requirements absent elsewhere. State retained help, available data, participation and workload conditions when extending the practice. Access to an AI or a course is an enabling condition, while the needed contribution and evidence depend on how it is used.
+A team’s success can depend on help, access or spare time another team lacks. Trace how the first team carried out a difficult step and check what the next team could use there. State retained help, available data, participation and workload conditions when extending the practice. Access to an AI or a course is an enabling condition, while the needed contribution and evidence depend on how it is used.
 
 ### GOALS.9:7 - Conformance Checklist
 
@@ -78,7 +78,7 @@ A successful enthusiastic team can conceal requirements absent elsewhere. State 
 
 **Rollout completion as capability:** observe the actual goal-work contribution and its required variation.
 
-**Training for an authority or resource failure:** obtain the missing condition or change the arrangement at its owner.
+**Training for an authority or resource failure:** trace the blocked step to the permission or resource it needs. Obtain it from those who can supply it in time or agree on a different way to do the work with those entitled to decide.
 
 **Mandatory independent mastery:** retain competent assistance when it meets the actual goal; establish independence where that is the required result.
 

@@ -51,7 +51,7 @@ Keep this token-status split explicit:
 
 When the receiving use depends on the source set, search space and outcome space together, recover the following facts from the existing account. Add only what is missing; an adequate paragraph or model declaration needs no duplicate form.
 
-First recover:
+Trace a candidate from what the search could vary to what the recipient would observe or assess (§4.5). From a report alone, work back through the procedure that produced it. For example, use run identifiers to match times to the procedures actually tested. Several procedures can yield the same time. Recover:
 
 1. Name the source set, or the contributing source sets and their composition.
 2. Point `SearchSpaceRef` and `OutcomeSpaceRef` to declared `CharacteristicSpace`.
@@ -175,14 +175,14 @@ Use one of these ordinary profiles:
 When declaring one substrate-bearing line, proceed in this order:
 
 0. **Entry test.** Confirm that the line needs source-set plus search/outcome-space plus relation/posture discipline. If it only needs `CharacteristicSpace` typing, use `A.19`. If it only needs publication or policy, apply the governing pattern that carries that publication or policy question.
-1. **Choose or recover the source basis.** Derive the eligible members and necessary coverage from the question. If the work prescribes an archive, use its identity and membership for the stated edition. If several sets contribute, use `SourceSetComposition` to identify them, their families and how their members contribute, including overlaps where they alter the answer. Designate a primary source when the receiving use singles one out. Add `SourceSetRef` or a citation where needed to fix the identity. If the question concerns who chose the coverage, distinguish a prescribed archive from a set or inclusion rule the investigator selected. Use grounds for that choice. A member list can establish the composition regardless of who chose it.
+1. **Choose or recover the source basis.** Start with the alternatives the terms of the task allow. For a design search without a starting candidate, work back from the required effect to operations that could supply it (C.39.INV §4.4.1). Vary a permitted choice, follow the changes it requires elsewhere and check the combination against the terms. For a claim about the search actually made, trace starting candidates, permitted edits and records of attempts, including rejections. Derive the necessary coverage from the claim. If the work prescribes an archive, use its identity and membership for the stated edition. If several sets contribute, use `SourceSetComposition` to identify them, their families and how their members contribute, including overlaps where they alter the answer. Designate a primary source when the receiving use singles one out. Add `SourceSetRef` or a citation where needed to fix the identity. If the question concerns who chose the coverage, distinguish a prescribed archive from a set or inclusion rule the investigator selected. Use grounds for that choice. A member list can establish the composition regardless of who chose it.
 
    **What would warrant a conclusion about the full set?** Follow eligibility through generation, examination and retention. At the first loss, could an omitted member supply a missing result, complete a combination or generate a successor that would change the answer? A bound on all omitted members can settle the first question while leaving the others open. For continued search, [trace what the retained alternatives can generate](../09-part-c---kernel-extension-specifications/34-c-18---open-ended-search-archive-and-front-stewardship.md#c18443---can-i-build-the-next-front-just-from-this-one). Failure to find a member rules out existence only over the domain covered by the argument.
 
    When joining several views, match entries through the underlying participants and how each entry was derived. Respect shared sources and restrictions on reuse. If the correspondence was lost, retain every jointly possible matching. If no consistent matching exists, recheck the assumptions and data before drawing a conclusion. A conclusion shared by all surviving matchings can settle the use even when the pairing is unknown.
-2. **Recover the space refs.** Point `SearchSpaceRef` and `OutcomeSpaceRef` to already-declared `CharacteristicSpace`.
+2. **Recover the space refs.** Point `SearchSpaceRef` and `OutcomeSpaceRef` to the declared spaces for the choices or descriptors used in search and the results used in judgement. If either declaration is missing, construct it first (A.19 §0). For §1, the order of tests can be varied while the durations on two workloads are the results to compare.
 3. **Choose the ref-to-ref relation kind.** Declare `sameDeclaredSpaceAs` when both references resolve to the same A.19 space by value, and `distinctDeclaredSpaceFrom` when their defining contents establish distinct values. If that identity question is unresolved, retain the uncertainty rather than inferring difference from two declarations.
-4. **State the source-to-outcome relation.** Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
+4. **State the source-to-outcome relation.** Follow the calculation, simulation or trial from the chosen inputs to the reported outcome. For a proposal, construct that step from the observations or predictions the comparison needs. For §1, compare the procedures on the same two workloads under comparable conditions. For each workload specify the start and finish events and what an unfinished run can tell you. A timeout can bound the time to completion without giving it exactly. Distinguish a time predicted for those events from one observed. Give direction, mode, and carrier. If one named `OutcomeMapRef` or another declared interpretive qualifier carries the relation, cite that qualifier. Otherwise state the relation definition or supplying operation in prose.
 5. **State the qualifications.** Identify the loss, model or metric dependence, transition dependence, uncertainty, adaptation or refresh limit that affects the use. A transparency claim needs a basis. Retain every material condition; use a primary token when useful for indexing or required by a selected interface.
 6. **Add only needed fields.** Add composition, derived-view, base-palette, metric, transition, or bridge qualifiers only when the case depends on them.
 7. **Run the boundary check.** If the line starts deciding publication metadata, shortlist identity, live candidate policy, enactment policy, or interpretive-view organization, stop and apply the pattern that governs that question.
@@ -285,7 +285,7 @@ DistanceDefRef          = ArchiveNeighborhoodDistance@ed=4
 SpaceMetricRef          = ArchiveNeighborhoodMetric@ed=4
 ```
 
-The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Which changes could produce one (§4.8)? If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Start with a candidate that could undergo the change. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
+The archive identifies the candidate members, and both space references resolve to the same declared `CharacteristicSpace`. The descriptor map and metric let the reader assess coverage by those members under the specified neighborhood rule. To rule out filling a gap, establish what excludes every candidate that could fill it. Use the allowed edits or transition rule to work back from the missing behaviour to possible preceding candidates (§4.8). Include several edits if the search permits them. If selection determines which parents can undergo those changes, follow the choices that actually enable them (C.40 §4.8.3). Check whether any such route starts from the available material. Include all the parents an edit needs and establish whether they can be available together. If every possible starting candidate has a property that the gap excludes and all available changes preserve it, even repeated use of those changes cannot fill the gap.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.2 - Episteme
 
@@ -300,14 +300,14 @@ SearchSpaceRef         = TraditionComparisonSpace@ed=3
 OutcomeSpaceRef        = AdoptionOutcomeSpace@ed=2
 SpaceRefRelationKind   = distinctDeclaredSpaceFrom
 SourceToOutcomeRelation = for each retained tradition profile, AdoptionEstimate@ed=1
-                          uses its integration requirements and the named team's
+                          uses the prerequisites for adopting the profile's techniques and the named team's
                           capability and workload facts to estimate adoption cost
                           and expected benefit in AdoptionOutcomeSpace@ed=2
 DistortionPosture      = metric/model-dependent; the estimate is conditional on those
                          team and workload facts and omits unmodelled adoption effects
 ```
 
-Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. An atlas may rearrange the presentation while preserving the mapping and its limits.
+Estimate adoption for those survivors. Their front derives from the recoverable palette. `AdoptionEstimate@ed=1` uses the team’s capabilities and workload. For a best choice under the team’s adoption rule, establish that it is at least as good as every eligible profile, including any outside the front. Check which prerequisites the team already meets. Two familiar prerequisites can cost less to satisfy than a single unfamiliar one. An atlas may rearrange the presentation while preserving the mapping and its limits.
 
 #### A.19.SOURCE-SET-SPACE-SUBSTRATE:5.3 - Boundary anti-case
 

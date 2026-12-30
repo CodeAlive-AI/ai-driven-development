@@ -63,7 +63,7 @@ Use `U.Signature` as the dependent durable U-kind for a reusable law-governed de
 
 In FPF terms, the subject is identified by `EntityOfConcernRef`; `SubjectKind`, `RangedValueKind`, and optional `ResultKind` state the declared subject and range; and `Vocabulary`, `Laws`, and `Applicability` state the reusable terms, regularities, and use boundary. Add A.6.5 SlotSpecs only when a reusable `RelationSignature` must preserve the same participant meanings and types. Add A.6.1 operation arguments or results only for a current mechanism declaration. Add `SliceSet` and `ExtentRule` only when the same declared kind can have different members at selected context slices. Declare a dependency only when another signature relies on imported or provided names or laws.
 
-If the named reuse still works without an optional addition, leave that addition out.
+Try the intended reuse without each optional addition in turn. Before leaving several out, try it without all of them together. Could two meanings, results or applications that must be distinguished now fit the same account? Keep what is needed to settle the difference.
 
 Mechanism implementations and realizations remain under A.6.1, evaluations under their direct evaluation patterns, work under A.15.1, and publication under E.24.PUB.
 
@@ -103,7 +103,7 @@ G.11 currentness and every later work or use likewise remain neighboring judgmen
 
 #### A.6.0:4.2 - Write the minimum declaration content
 
-The four content groups are semantic components, not a mandatory visual table. A publication form may present them as paragraphs, a table, formal declarations, or another representation. A publication occurrence makes a selected episteme edition available through that form without changing its content.
+Start from the inference or operation that another use must be able to repeat (§1). Trace it back to the things it concerns, the values that can enter and the results that can follow. Which meanings and rules justify each step? For a first use, try stating a rule that would let the recipient derive the result from the proposed inputs. Trace each premise to what the recipient can establish in the intended use. Try changing the inputs or circumstances, including changes that can occur together. Where would the step lose its grounds? Use the answer to delimit the proposed declaration and check it against the governing account. The four content groups are semantic components, not a mandatory visual table. A publication form may present them as paragraphs, a table, formal declarations, or another representation. A publication occurrence makes a selected episteme edition available through that form without changing its content.
 
 | Content group | Content and use |
 |---|---|
@@ -166,7 +166,7 @@ Those operation parameters do not become `RelationSignature` SlotSpecs or SlotKi
 
 #### A.6.0:4.5 - Declare dependencies
 
-Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
+Trace the justification of a law back through the terms and other laws it uses. Where does this declaration first rely on another for their meaning? Test those sources, including any combinations proposed for removal. Open a `SignatureManifest` only after this test. Add an import when removing one named provider would leave this declaration unable to interpret a required non-local term or unable to replay one of its stated laws; name the provider and the exact required term or law.
 
 Add a provide entry when this declaration introduces a named term or law and one named dependent declaration relies on it. A background citation, similar vocabulary, shared publication, list membership, or convenient replay order is not a dependency.
 
@@ -205,7 +205,7 @@ A signature profile is a constrained use of the same `U.Signature` kind. The pro
 
 **`profile = FormalSubstrate`.** Declare vocabulary and terms, inference kinds, formal laws, applicability, and the declaration dependencies carried in the signature's claim content. A.6.1 separately governs `OperationAlgebra`, operation designators, typed argument and result positions, admission conditions, application, and realization. An A.6.1 declaration may cite the FormalSubstrate signature. When a mathematical object is selected as a lens for another entity, C.29 governs the lens-use claim.
 
-**`profile = PrincipleFrame`.** Write the postulates and invariants, then name the observable distinction each one requires: what must be observed or compared to tell whether the frame's claim holds. Cite a separately identified characteristic or measurement declaration when it is needed to state or check that distinction; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
+**`profile = PrincipleFrame`.** State the postulates and invariants. For each, identify what it constrains and under which conditions. Trace the quantities or relations it constrains to readings, records or observations of the subjects involved. Name the comparison they would allow. Could a violation and a conforming case within those conditions yield the same observation? Use the difference between them to identify what else to observe or compare. State what the observations leave open. Cite a separately identified characteristic or measurement declaration when needed to state or check the observable distinction between compliance and violation; units, scales, `CHR:ReferencePlane` values, comparators, and normalizations remain under A.17, A.18, C.16, CHR, A.19.CPM, and A.19.UNM.
 
 If the text decides whether a proposed operation application, run, or gate may proceed, move that decision to A.6.1 or the direct evaluation and gate pattern, including A.21 for the gate. Use C.11 for a separate choice among options. A PrincipleFrame may state what a decision must respect, but it is not that admission decision.
 
@@ -243,7 +243,7 @@ Candidate sufficiency is a separate operation: it asks whether a basis can suppo
 
 Existing R7 actual-use assertions retain their exact definition and use pins. R8 inherits no acceptance, actual use or reliance merely from succession.
 
-For one analysis question and temporal cell under E.4.PFR §3.6, take a finite candidate universe V and its supported open/closed state. Each candidate is a finite nonempty conjunctive set of semantic-base subgraphs.
+For one analysis question and temporal cell under E.4.PFR §3.6, take a finite candidate universe V and its supported open/closed state. Each candidate is a finite nonempty conjunctive set of semantic-base subgraphs. To propose one, work back from the proposition through a rule that could yield it, or from the evaluation through its required criteria and facts. Seek those premises in the allowed sources. Keep premises needed together in one candidate. Try other rules or sources for alternatives. A successful route alone leaves the search open (E.4.PFR §3.6).
 
 The receiving contract fixes which axes are required before evaluation. Exactness, applicability and sufficiency are always required; acceptance and witness join that conjunction only when the receiving contract requires them. Each axis has an independently supported true/false result or remains unknown.
 
@@ -253,7 +253,7 @@ The receiving contract fixes which axes are required before evaluation. Exactnes
 
 Minimality is an additional result: a candidate is inclusion-minimal when no proper sub-basis in the stated comparison domain is sufficient under the same rules. Unknown or false optional minimality does not remove an established candidate. A request for a minimal family qualifies that additional answer separately.
 
-Let F contain all and only established candidates. Keep independently sufficient alternatives even when a required overlapping pair has incompatible consequences. A required pair is one whose compatibility can change the cell disposition or named receiver action; its result is compatible, established incompatible, or unresolved. Apply conflict precedence, then exactly one row:
+Let F contain all and only established candidates. Keep independently sufficient alternatives even when a required overlapping pair has incompatible consequences. A required pair is an overlapping pair of established candidates whose compatibility can change the cell disposition, a named receiver action, the requested family, its use or the grounds required for either (E.4.PFR §3.6); its result is compatible, established incompatible, or unresolved. Apply conflict precedence, then exactly one row:
 
 | Family and candidate-universe condition | Disposition |
 | --- | --- |
@@ -317,13 +317,13 @@ When entries, branches, returns, or stops form one reusable structure, apply A.2
 | Current claim | Direct governed use |
 |---|---|
 | Author, select, or cite a formal declaration | Use `U.Signature(profile=FormalSubstrate)` with its subject, vocabulary, inference kinds, laws, applicability, and dependencies. |
-| Use a mathematical object to preserve selected structure while hiding other structure | Use C.29 and state the mathematical-lens relation. |
+| Use a mathematical object to reason about a dependency in the work or in another subject | Use C.29 §4.1. Trace the conclusion back to each mathematical object and operation it relies on. Match these to the work, identifying any used only in the calculation. Check that the relation used in each step holds in the work and supports the inference in the required direction. State what the calculation leaves open. |
 | Declare, apply, or realize an operation | Use A.6.1 for the `OperationAlgebra`, typed argument and result positions, admission conditions, application, and realization; cite a FormalSubstrate signature only when that named dependency is current. |
 | Use a distinction from an accepted problem in later work | Use E.18.1 to show how it affects the question, choice or interpretation. |
 
 The same independently identified formal object or episteme can participate in these different uses while retaining its own identity and kind. State the applicable declaration, dependency, operation or lens. When starting from a problem, identify the claim the next use depends on.
 
-For a `PrincipleFrame`, write one postulate or invariant together with the observable difference that would count for or against it. Cite a characteristic, measurement, unit, scale, reference plane, comparator, or normalization declaration only when that declaration is needed to state or check that difference; an informative citation is not a dependency.
+For a `PrincipleFrame`, write one postulate or invariant together with the observable difference that would count for or against it (§4.6). Cite a characteristic, measurement, unit, scale, reference plane, comparator, or normalization declaration only when that declaration is needed to state or check that difference; an informative citation is not a dependency.
 
 Do not put an operation-admission, run-acceptance, or gate-passage verdict into the frame.
 
@@ -494,8 +494,8 @@ Each worked declaration has its own C.2.1 identity, which remains independent of
 |---|---|---|
 | Signature as publication template | Visual rows and publication metadata become signature identity. | Recover the declaration content and C.2.1 identity; govern publication separately. |
 | Relation signature as relation occurrence | Declaring participant meanings and laws is treated as evidence that the relation obtains. | Evaluate the direct predicate for the participants, state affirmative or negative assertion polarity under the direct claim family, keep supported, refuted, or unresolved reliance with `A.10` or the receiving evaluation, and use A.6.REL when a count or a particular occurrence matters. |
-| Applicability as context label | One undefined context word hides reference scheme, claim scope, time, selected `CHR:ReferencePlane`, and model use. | Recover each current qualifier under its direct kind or relation. |
-| Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Remove the candidate provider: if the consumer can still interpret every required term and replay every stated law, keep a citation rather than an import. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
+| Applicability as context label | One undefined context word hides reference scheme, claim scope, time, selected `CHR:ReferencePlane`, and model use. | Try applying the law where one condition differs. Which assumption, reading of a term or measurement basis would you lose? Recover each relevant qualifier under its direct kind or relation (§§4.2, 4.6). |
+| Citation as declaration dependency | A bibliography entry, shared term, or manifest row is treated as proof that one declaration depends on another. | Try removing the candidate provider, then all the providers you propose to omit together (§4.5). A citation alone suffices if the dependent declaration can still interpret every required term and justify every law it states. Otherwise name the provider, exact term or law, direct dependency predicate, and named dependent use. |
 | Mandatory maximum form | Every sentence receives SlotSpecs, dependencies, editions, and occurrence records. | Name the receiving use and include only the declaration or occurrence-identity objects it needs. |
 | Mnemonic as executable sequence | Imperative wording is treated as a runnable continuation structure. | Keep mnemonic wording as Plain recall. Use A.22.CGUS's ordinary branch to clarify continuation conditions; continue to formal qualification only when the receiving use needs structure identity or replayable results. |
 | PrincipleFrame as admission verdict | A postulate, invariant, measurement threshold, or comparator result is treated as permission for an operation, run, or gate to proceed. | Keep the postulate and observable distinction in the PrincipleFrame; cite any measurement or comparison declaration needed for that distinction; use A.6.1 for operation admission and A.21 for gate passage. Use C.11 for a separate choice among available options. |

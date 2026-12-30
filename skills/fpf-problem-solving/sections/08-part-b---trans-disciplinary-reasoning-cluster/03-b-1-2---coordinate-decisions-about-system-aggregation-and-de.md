@@ -64,7 +64,7 @@ When these distinctions are missed:
 
 Which parts, allocations or external relations could make a difference to the whole?
 
-Use an established fact about the whole directly when it settles the decision. To compare designs, hold their common requirements fixed and follow each proposed allocation or crossing to its consequence for the intended use. You can group designs with the same relevant consequence and grounds. Establish the facts for an actual assembly. Use the rows below as needed.
+Use an established fact about the whole directly when it settles the decision. Compare designs for the same intended use under the limits that apply to them all. Follow each proposed allocation or crossing to its effects in that use. Check separately which limits the design itself introduces. You can group designs with the same relevant consequence and grounds. Establish the facts for an actual assembly. Use the rows below as needed.
 
 #### B.1.2:4.1 - Recover Each Result Or Blocker
 
@@ -88,11 +88,11 @@ The selected structure is non-agentive. Selecting it does not establish systemho
 
 #### B.1.2:4.3 - Make Interface Choices About Crossing Relations
 
-Which external contribution does the system need? What can the recipient specify and what may the provider decide? Identify the endpoints, the relation and the conditions of provision. Distinguish an obligation, a working means of fulfilling it and an actual delivery. Apply §4.1 when choosing whether to expose a crossing, give it a namespace, bring the work inside, exclude it or keep the current arrangement. Who will meet each obligation and deliver the information to the right endpoint?
+Trace the recipient’s work to the step that uses an outside contribution. Try continuing without it, then with what the provider could supply. Note what the recipient could do in each case and when the contribution would have to arrive to help. Identify the endpoints, what each party can choose and what could prevent delivery. Distinguish an obligation, a working means of fulfilling it and an actual delivery. Apply §4.1 when choosing whether to expose a crossing, give it a namespace, bring the work inside, exclude it or keep the current arrangement. Who will meet each obligation and deliver the information to the right endpoint?
 
 **Can the recipient secure what the job requires?** Suppose the recipient knows the job and can make just one request. For each available request find what the provider might deliver, including late or missing delivery where possible. Count items delivered together as one outcome. Use nonempty lists for a small menu. For a larger one try the intended request first. A bound covering its entire range can establish a guarantee. A bound that allows a violation leaves the question open until we know whether the violation can actually occur.
 
-Mark the outcomes that meet the requirement. A request secures the result if its whole list is marked. One possible failure defeats its guarantee. A missing fact about an outcome matters if it could change the answer.
+State what the recipient is trying to achieve. Mark each outcome that would suffice for that job. For a promise, make a separate set of marks against its terms. Read each set of marks for its own question. For a request to guarantee the result in question, every possible outcome of that request must have the corresponding mark. If all have it, that guarantee holds. One possible failure defeats its guarantee. A missing fact about an outcome matters if it could change the answer.
 
 **What must we agree before committing the whole?** Work back from each promise to the outside contributions it needs and when. Keep alternative ways of meeting the promises together (B.1 §4.4). For requests drawing on one supply, ask the provider which combinations it can accept and which deliveries can result together. Include capacity already held for other work and any change triggered by the requests themselves. A guarantee for each request made alone leaves their joint fulfilment open.
 
@@ -116,14 +116,14 @@ Use the way the constituents contribute to decide what to calculate (B.1 §4.4).
 
 - For an additive quantity, identify what contributes once and what contributes on each use. Add non-overlapping contributions to the same total ([§5.1](03-b-1-2---coordinate-decisions-about-system-aggregation-and-de.md#b1251---pump-skid)).
 - For a limiting quantity trace what each indispensable element must withstand or supply to support the proposed performance. Where all must carry the same load, the smallest rating bounds it. Where the load can be shared, find a feasible distribution.
-- For a logical property such as emergency stop availability, which combinations of states make it hold? Can any admissible combination defeat it? For a capability, find which sets of functions suffice together. A common dependency can disable several alternatives at once. Establish who can select and engage a working alternative in time.
+- For a logical property such as emergency stop availability, trace each way of obtaining the result back to the states of the parts and any outside contributions it depends on. Use the rule for the whole to check which combinations suffice. To show possible failure, find one admissible combination in which the property is false. If success requires at least one working alternative, look for a single situation in which each alternative lacks something indispensable. Check the whole rule too. If it calls for exactly one response, two simultaneous responses can also defeat it. For a capability, check which functions suffice together under the circumstances in question. A common dependency can disable several alternatives at once. Establish who can select and engage a working alternative in time.
 - For an architecture characteristic identify which change in connections or allocation could alter the result even with the same parts.
 
 Use C.16 and A.19 for the characteristic, scale and aggregation rule. Retain the assumptions, correspondence and limits of any mathematical lens (C.29). For capability, check the whole's coordinated performance conditions (A.2.2 §8). Reconsider whole identity under B.2 only if changed facts leave that question open and consequential.
 
 #### B.1.2:4.5 - Functional Elements And Bearers
 
-A functional element in a functional view is not automatically a system part. Recover the functional claim and its intended behavior, the bearer under its kind and identity rule, the independently established realization or allocation relation, and any obtaining parthood relation. C.2.1 identifies a claim episteme when one must be cited; C.30.ASV qualifies an architecture structural view when that is the use.
+A functional element in a functional view is not automatically a system part. Start with the behaviour claimed for the function. Trace the response back to the operations and connections it needs. Use the design to locate proposed bearers. For an installed system, follow those connections on the equipment or in evidence of its operation. Compare any installation records with what you find. If the response fails, distinguish the assigned function from what each part still does. Identify each bearer under its own identity rule. Establish the allocation or realization and any claimed parthood separately. C.2.1 identifies a claim episteme when one must be cited; C.30.ASV qualifies an architecture structural view when that is the use.
 
 Use A.6.F only to resolve an unclear function expression and A.6.M only to resolve module or interface wording. Neither pattern admits the bearer or establishes allocation or parthood. One bearer can realize several functions and one function can require several bearers when the domain relations support those claims.
 
@@ -135,7 +135,7 @@ A team can order one executable test, choosing input 9 or 10. Each test includes
 
 Apply [§4.3](03-b-1-2---coordinate-decisions-about-system-aggregation-and-de.md#b1243---make-interface-choices-about-crossing-relations) to the smaller promise. To exercise the runner, either test suffices. If the supplier already sees the scheduled input for each run and must supply it, one request to deliver the scheduled test can secure either input under that schedule. Can the team itself change the schedule in time? If it must also take over from the supplier, [how will it obtain the expected answer](06-b-1-5---gamma-method---order-sensitive-method-composition-an.md#b1541---recover-parts-before-composition)?
 
-Under the first agreement, suppose the team must order the same input again tomorrow but will have no record of today’s choice. If it merely needs to exercise the runner twice on the same input, it can agree in advance to request 9 on both days. If it must accept either choice from a customer today, that agreement gives up a promised option. How could it recover the choice tomorrow ([§4.3](03-b-1-2---coordinate-decisions-about-system-aggregation-and-de.md#b1243---make-interface-choices-about-crossing-relations))?
+Under the first agreement, suppose the team must order the same input again tomorrow but will have no record of today’s choice. If it merely needs to exercise the runner twice on the same input, it can agree in advance to request 9 on both days. If it must accept either choice from a customer today, that agreement gives up a promised option. Try arranging for the customer or supplier to report today’s order before tomorrow’s deadline. If both choices can still look alike then, the team cannot guarantee the repeat ([§4.3](03-b-1-2---coordinate-decisions-about-system-aggregation-and-de.md#b1243---make-interface-choices-about-crossing-relations)).
 
 #### B.1.2:5.1 - Pump Skid
 

@@ -13,7 +13,7 @@ For each relevant concern, identify who holds it or bears the consequence, the s
 
 An objective expresses what is wanted. A measure describes a characteristic. A preference orders consequences, while a protected condition limits the permissible trade-offs. Use the governing basis for a duty and for any affected party’s rights. Establish whether a change or exception is permitted and, if so, who can authorize it. A preference or weight grants no such power.
 
-Use a current, qualified value account directly when it answers the comparison. For a missing measure, use the relevant measurement practice. For a condition’s current force, use the applicable rule, decision or domain evidence. For a disputed requirement’s justification, use `C.11.DUA`. A later choice, if needed, belongs to its authorized holder.
+Use a current, qualified value account directly when it answers the comparison. For a missing measure, use the relevant measurement practice. Check the applicable rule or decision to establish what is binding. Use domain evidence to establish whether it applies in this case. To appraise a proposed or existing safeguard, use §4.4 and `C.11.DUA`. A later choice, if needed, belongs to its authorized holder.
 
 ### PSDA.6:2 - Problem
 
@@ -45,7 +45,7 @@ Use a qualified source for a needed concern or binding condition. Where one stay
 
 #### PSDA.6:4.2 - Distinguish ends, means, and repeated consequences
 
-Ask “Why does this matter here?” to identify the consequence sought. Ask “How might it be achieved?” to expose possible means. Would the way of achieving the result still matter if the outcome were identical? If so, find out what participants value in the process itself. See §5.2.
+Ask “Why does this matter here?” to identify the consequence sought. To find possible means, follow one use of the result back to what makes it possible. Try changing who provides that contribution or how (§4.2 of PSDA.5). Would the way of achieving the result still matter if the outcome were identical? If so, find out what participants value in the process itself. See §5.2.
 
 Organize objectives only as far as the structure helps. For a small decision, a few attributed statements may be enough. A hierarchy or means–ends map is useful when several levels or overlaps would otherwise be lost. Ask those affected, separately where appropriate, which consequences distinguish the proposals and which would matter even if the current proposals offer the same result. Trace each proposed means to the ends it is meant to serve. A means leading to several ends can reveal an omitted effect. For an end worth pursuing, look for a missing or better means in [PSDA.5 §4.2](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents).
 
@@ -55,7 +55,7 @@ Retain a material value, protected condition or distinction that matters to the 
 
 #### PSDA.6:4.3 - Give each measure a usable meaning
 
-For every consequential measure, state the characteristic, subject or participant tuple, scale and unit where applicable, direction of preference, horizon, source, and missingness rule. Distinguish a direct measure from a proxy and say what the proxy cannot establish.
+For every consequential measure, state the characteristic, subject or participant tuple, scale and unit where applicable, direction of preference, horizon, source, and missingness rule. Trace a recorded value to the event or judgement that produced it. Try keeping that value while changing the consequence the person cares about. If this can happen, show what the proxy leaves open.
 
 Use `C.16` for measurement and `A.19` where the inquiry needs a declared multi-characteristic space or reusable predicate. `A.19` defines coordinate and scale meanings. Scoring, aggregation and selection need their respective rules.
 
@@ -63,13 +63,13 @@ Keep the raw consequences alongside the value transformation. An ordinal judgeme
 
 #### PSDA.6:4.4 - Separate conditions from compensable objectives
 
-Distinguish a binding condition from an aspiration and from an unresolved claim about a condition. Identify its subject, scope and source. A requested service minimum may express a value. An existing legal or safety requirement can govern whether compensation is permitted.
+Establish what is at stake for whom and where the limit would apply. For a proposed service minimum, trace what people could do at that level and what they would lose just below it. Establish whose interests the minimum expresses and whether the people affected share that judgement. Check any applicable agreement, law or safety rule for the activity and period it covers and whether a gain elsewhere can offset a shortfall. Keep aspirations, binding limits and disputed claims about those limits distinct.
 
 Exclude compensation for a failed binding condition. If its meaning or applicability is disputed, use an applicable governing interpretation. Where a new ruling is needed, seek it from the authorized holder or identify the outstanding question. A narrower comparison can remain useful while the whole decision stays blocked.
 
-When the live question is whether the requirement itself should be retained or changed, use `C.11.DUA` §4.3 with the competent domain contribution. Identify the protected person or System and interest, unwanted outcome, governed quantity or activity, conditions and horizon. Distinguish background, attributable increment and total exposure where they affect the judgement. Examine the causal and measurement basis, uncertainty, threshold or precision choice, marginal protection, full burden and displaced protective work. Compare retention, tightening, revision, replacement or removal only where they are meaningful alternatives. A safety label does not supply that basis, and expense alone does not defeat a protective requirement.
+When deciding whether to recommend adopting, retaining or changing a safeguard, use `C.11.DUA` §4.3 with the competent domain contribution. Identify the protected person or System and interest, unwanted outcome, governed quantity or activity, conditions and horizon. Distinguish background, attributable increment and total exposure where they affect the judgement. Examine the causal and measurement basis, uncertainty, threshold or precision choice, marginal protection, full burden and displaced protective work. Compare retention, tightening, revision, replacement or removal only where they are meaningful alternatives. The name of the safeguard cannot establish how much protection it gives. Its cost alone cannot establish that the protection is dispensable.
 
-For a requirement appraisal, return the conclusion or recommendation the evidence supports and any important limit. Identify the condition’s current force. If amendment is at issue, identify authority and timing. When no acceptable alternative or timely amendment is feasible, state the impasse. A later correction may leave an earlier opportunity lost. An ordinary value account can finish without a separate appraisal.
+Give the finding or recommendation about the safeguard that the evidence supports, with its limits. Say whether it is proposed or already binding and on what grounds. If amendment is at issue, identify authority and timing. When no acceptable alternative or timely amendment is feasible, state the impasse. A later correction may leave an earlier opportunity lost. An ordinary value account can finish without a separate appraisal.
 
 Some thresholds are preference choices rather than prohibitions: an aspiration level, budget preference, or tolerated inconvenience. Say which they are and whose judgement they express. A threshold crossing is not automatically a decision or permission to act.
 
@@ -112,7 +112,7 @@ For a finite comparison with an admitted additive form, use the distinct consequ
 
 Define `U(x) = sum_i q_i(x_i)`, with higher value preferred. Each no-worse statement `x` versus `y` adds `U(x) >= U(y)`; indifference adds equality; strict preference adds `U(x) > U(y)`. Add elicited bounds or comparisons of value differences only with their own meaning and source. All rows constrain the same contributions. Solving them jointly supplies a family of additive value functions, rather than independently chosen intervals for each criterion. Weak monotonicity permits a flat contribution; require strict increase only where the holder's judgement supports it.
 
-This construction leaves unevaluated levels open. Add a new level with its monotonicity and preference constraints, or use an explicitly justified interpolation. Equal spacing on an ordinal performance scale is not equal spacing in value. A family that is feasible at the represented levels establishes compatibility there; use beyond them needs an applicable shape assumption or evidence of preferences at the additional levels.
+This construction leaves unevaluated levels open. Add a new level with its monotonicity and preference constraints, or use an explicitly justified interpolation. If an endpoint changes, apply the origin and scale choices to the enlarged ranges. Keep earlier judgements that still apply (§4.5.5). For a bound on a value difference in old units, measure the old value span on the new scale. For a value level, allow for the old origin as well. For instance, a quarter of the old total span means a quarter of the sum of the new contributions’ differences between the old best and worst levels, provided that span remains positive. Fixing both old and new maxima at one could force an unintended tie. Equal spacing on an ordinal performance scale is not equal spacing in value. A family that is feasible at the represented levels establishes compatibility there; use beyond them needs an applicable shape assumption or evidence of preferences at the additional levels.
 
 The constraints are linear in the unknown contributions. Use direct algebra for a small family or a linear-programming solver for the finite system. When strict comparisons are present, a solver can replace each strict difference by a common positive slack `epsilon` and maximize that slack under the normalization: a feasible result with `epsilon > 0` witnesses joint strictness. A fixed arbitrary margin can exclude compatible models. Preserve weak equalities and numerical error limits when interpreting a computation. `MMP.10` and `MMP.11` supply the general formulation, representation and obtaining-method work; the consequence meanings and preference assumptions supplied here govern this instance.
 
@@ -171,7 +171,7 @@ Return the supported preference, conditional alternatives or unresolved comparis
 
 #### PSDA.6:4.6 - Return the account and its exact incompleteness
 
-Give the attributed concerns, consequence meanings and measures, applicable protections, preference rules and their grounds. Include any material interaction, dissent, unsupported transformation or condition that would change the result. If the merits of a requirement were at issue, include §4.4’s appraisal and the limit imposed by its current force.
+Give the attributed concerns, consequence meanings and measures, applicable protections, preference rules and their grounds. Include any material interaction, dissent, unsupported transformation or condition that would change the result. If the merits of a safeguard were at issue, include the appraisal under §4.4 and say which restrictions, if any, still apply.
 
 For a numerical construction, include the chosen form and its assumptions, the profiles and judgements constraining it, the joint compatible family or identified conflict, and the scope of any necessary or possible preference. `PSDA.8` may use it only for the named comparison. The account can support a partial order or leave a comparison unresolved. Missing preference information is not automatically missing empirical evidence: a further experiment may estimate consequences without deciding how they should be valued.
 
@@ -266,7 +266,7 @@ Fix the cost at 52 instead. Against A a saving of 8 buys least extra time at 20 
 
 Consider a different continuation from the original `[10,20]` family. Keeping both earlier judgements, the manager says that `(20,5)` is no worse than `(44,2)`. In the affine form this yields `20 + 5r <= 44 + 2r`, or `r <= 8`. That row and the first original row `r >= 10` cannot hold together. Either bound alone admits its own endpoint. This pair therefore gives a minimal conflict under the assumed form (§4.5.4); the former comparison no longer has a compatible affine basis.
 
-Does the manager value the hour saved from two to one more than any single hour saved between five and two? Try a loss `c + h(t)` with `h` equal to `0,20,28,36,44` at times `1,2,3,4,5`. The first increment costs 20 and each later one 8. All three comparisons hold (`60 <= 64`, `56 <= 80` and `64 <= 64`). This proves their compatibility. We have yet to elicit the manager’s curve.
+Does the manager value the hour saved from two to one more than any single hour saved between five and two? Try a loss `c + h(t)`. The new judgement allows at most 24 for the three hours from two to five. Give each 8. The first judgement requires at least 40 for all four hours, leaving at least 16 for the hour from one to two. Try 20. Starting from zero gives `h` equal to `0,20,28,36,44` at times `1,2,3,4,5`. The first increment costs 20 and each later one 8. All three comparisons hold (`60 <= 64`, `56 <= 80` and `64 <= 64`). This proves their compatibility. We have yet to elicit the manager’s curve.
 
 If the manager withdraws constant time increments but retains addition, §4.5.3 constructs the whole compatible monotone family at the relevant levels. If the manager instead states a noncompensatory rule (§4.5.1), specify it before using it. Suppose the manager prefers a wait of at most two hours to any longer wait and favours lower cost within each class. This rule favours A over B and C but reverses two comparisons. Does the manager now prefer `(60,2)` to `(20,4)` and `(44,2)` to `(20,5)`? If no clarification is available, retain the attributed comparisons, D's independently established exclusion and the exact failed form. Return the numerical ranking as unresolved.
 
@@ -300,7 +300,7 @@ Template bias imports irrelevant criteria. Proxy bias rewards what is easy to co
 - [ ] Objectives and means are distinguishable at the level needed for the comparison.
 - [ ] Repeated consequences are not counted twice; correlation alone does not justify deletion.
 - [ ] Measures retain subject, scale, unit, horizon, evidence, proxy limits, and missingness.
-- [ ] Binding conditions, aspirations and unresolved authority questions are distinguished. Where the merits of a requirement were in question, the appraisal identifies protection, burden, the supported conclusion and the requirement’s current force.
+- [ ] Binding conditions, aspirations and unresolved authority questions are distinguished. Where the merits of a safeguard were in question, the appraisal identifies its contribution, burden, the supported conclusion and what remains binding, if anything.
 - [ ] Value transformations and weights have declared ranges and identifiable grounds, such as attributable preferences, an applicable rule or stated analytical assumptions. The grounds for the chosen form are separate from the fitted parameters.
 - [ ] The numerical family preserves the joint judgements, has a checked feasibility result, and distinguishes incomplete information from contradictory judgements or a failed form.
 - [ ] Necessary and possible comparisons retain their quantifiers, ties and dependence on the same compatible model. A changed judgement reopens only dependent results unless it changes the form itself.
@@ -314,7 +314,7 @@ Template bias imports irrelevant criteria. Proxy bias rewards what is easy to co
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Everyone agrees safety is important, so give it twenty percent.” | Identify the condition, its source, and whether compensation is permitted. |
+| “Everyone agrees safety is important, so give it twenty percent.” | Establish whose safety is at stake and what harm the participants want to prevent. Check which rules apply and whether the comparison permits any trade-off (§4.4). |
 | “Equal weights are neutral.” | State the consequence ranges and inspect how criterion splitting changes the result. |
 | “These two measures correlate, so one is redundant.” | Examine whether they represent the same valued consequence. |
 | “Normalize everything to zero–one.” | Establish value meaning and admissible operations before any transformation. |

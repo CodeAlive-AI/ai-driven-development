@@ -1,7 +1,7 @@
 ## C.32.MWA.RL - Choose Which Changes to Release Together
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 
 ### C.32.MWA.RL:1 - Problem frame
@@ -24,13 +24,13 @@ A small release can start useful work earlier. It can also use up the one opport
 
 ### C.32.MWA.RL:4 - Solution
 
-*Whose work could change first? What would they need together? Who could go on using the old way? What could we still deliver after that? What would we lose by waiting? What would we pay twice by going ahead? Which next offer and continuation serve the people concerned? What could change that choice?*
+*Whose work could change first? Trace each offer to what someone could gain or lose, including choices they could no longer make. Work back to what those people need together. Check who could still use the old way. Follow each possible first offer through what we could deliver next. Weigh the loss from waiting against what an early release could cost, including work people would have to do twice. Which offer and continuation serve the people concerned? What could change that choice?*
 
 #### C.32.MWA.RL:4.1 - Find the first use that matters
 
 Start with the work to be served and the period over which the choice matters. Which results and freedoms are required, which would be valuable, and who can decide between them? Include earlier commitments, deadlines and obligations that would outlast the period. Establish what each recipient could do if you continued as planned without the proposed early release.
 
-For each proposed gain find the first occasion when someone could obtain it. Work back to the changes, earlier provisions and actions needed together by then. What has to be delivered, understood, qualified and available for that occasion? Could another contribution supply the same need? Find [sets sufficient for use](87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately). If a further change is needed before any such use, try including it, supplying the missing contribution temporarily, or delaying the offer.
+If no gain has been identified, take each change in turn. Follow it to a task it could enable or simplify, or to a choice the recipient could make earlier. Try changes together where one supplies what another needs. For each proposed gain find the first occasion when someone could obtain it. Work back to the changes, earlier provisions and actions needed together by then. What has to be delivered, understood, qualified and available for that occasion? Could another contribution supply the same need? Find [sets sufficient for use](87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately). If a further change is needed before any such use, try including it, supplying the missing contribution temporarily, or delaying the offer.
 
 A release here makes a specified change available on stated terms. Establish when the recipient could take it up and what they could then achieve. Count earlier access itself where it secures a valued choice. Count a gain from use only to the extent that such use is warranted. If the gain is learning what to do next, identify [which observation could still change which decision](24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua422---what-should-i-find-out-before-i-give-advice). Would a smaller trial reveal the same difficulty for the people concerned while you can still change the offer? Compare what would go untried or unused if you waited for the result.
 
@@ -46,7 +46,7 @@ Carry the consequences forward. What work, means, rights and opportunities would
 
 **Construct a course of action.** For the finite search assume finitely many dates, offers, preparations, responses and observations. Try the feasible first moves of §4.2. Include the preparations each needs. At each later choice allow a different decision only where the person choosing can distinguish the occasions by then. A change of date, access or uptake can change what they know. Check which occasions can arise under the proposed earlier decisions. Keep one rule for each participant across all the occasions that person could still confuse ([C.32.LCA §4.4](80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence)). Compare the orders in the different continuations. Which earlier promise would be broken by a reversal? Which new information allows the person choosing to distinguish the cases in time?
 
-For a guarantee, require success after every permitted response. With one fully informed chooser, work back from the acceptable endings. Keep a move if all its possible outcomes admit a continuation already found. Any such move can be followed by the continuation for the observed outcome. Every successful plan must offer one. With divided information, compare complete sets of instructions if necessary. Two locally successful continuations may require incompatible decisions from someone who cannot tell which to use.
+For a guarantee, require success after every permitted response, including no reply by the time of a decision if that can happen. With one fully informed chooser and a finite sequence of decisions, work back from the acceptable endings. Keep a move if all its possible outcomes admit a continuation already found. Any such move can be followed by the continuation for the observed outcome. Every successful plan must offer one. With divided information, compare complete sets of instructions if necessary. Two locally successful continuations may require incompatible decisions from someone who cannot tell which to use.
 
 **What is the first release worth?** For each remaining first move compare the complete courses still possible from it. Use [the same circumstances and horizon](22-c-11-crc---configuration-relative-contribution-comparison.md#c11crc4---solution). Who would gain from earlier work, earlier feedback or a choice kept open? Who bears the preparation, repeated assessment, relearning, rework, temporary support and displaced work? Include the consequences of delays and failures. Count the loss from waiting once, either as use forgone or through the difference in use gained.
 
@@ -58,7 +58,7 @@ When gains and burdens are commensurable, compare net benefits **including the f
 
 **When the order is fixed.** Suppose all changes are required. Each release covers a nonempty run of consecutive changes. Every way of completing the same initial stretch leaves the same conditions for the rest (§4.3). For each possible run establish whether it can be released next and its additional cost, including any loss of use. Use one additive measure. Include any costs due after the last release. [§5.2](88-c-32-mwa-rl---choose-which-changes-to-release-together.md#c32mwarl52---can-we-just-merge-two-of-the-releases) shows how to obtain the costs from users' work.
 
-Start with zero cost before the first change. For each successive end position, try every feasible last run up to that position from an end already reachable. Add the cost of that run to the least cost of reaching its start. Keep the smallest sum and the choices giving it. With no such run the position cannot be an end. Every way to that position must have a last run. Replacing its earlier part by a cheapest way there preserves the run and cannot increase the cost. Thus tracing the choices back from the final position gives a least-cost plan if there is one.
+Start with zero cost before the first change. For each successive end position, try every feasible last run up to that position from an end already reachable. Add the cost of that run to the least cost of reaching its start. Keep the smallest sum and the choices giving it. With no such run the position cannot be an end. Every way to that position must have a last run. By assumption the last run can still go ahead at the same cost if we take a cheapest way to its start. The total cannot increase. Thus tracing the choices back from the final position gives a least-cost plan if there is one.
 
 **How much would it cost to insist on a boundary?** Calculate the cheapest continuation from each position in the same way, starting at the final position and going backwards. Add the least cost up to the required boundary and the least cost from there. The difference from the unrestricted minimum is the loss. For several required boundaries, find the cheapest way between each successive pair, including the start and finish. If any stretch is impossible, the promise fails. Two boundaries can each occur in a best plan and still have no best plan in common.
 
@@ -120,7 +120,7 @@ The provider sees the work of each dispatch. Ask the people doing the old work w
 
 * What useful difference could each offer make, for whom and from when?
 * Could the participants carry on under all the terms left open, including earlier commitments?
-* What other feasible first move and continuation did you compare? Which effects of the first move did you carry through the comparison?
+* Which other first moves did you consider? Show what ruled any of them out, or compare what the people concerned could achieve after each. Include the effects of the first move on later work.
 * If you claim an optimum, which plans does your argument cover? What could change the choice?
 
 ### C.32.MWA.RL:8 - Common Anti-Patterns and How to Avoid Them

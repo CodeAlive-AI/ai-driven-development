@@ -45,7 +45,7 @@ Check the source against the subject, condition and evidence window. If a requir
 
 #### PSDA.4:4.2 - Recover candidate Methods as ways of doing
 
-Describe what each candidate would have its performers do, which inputs they need and what result the operations are meant to produce under which conditions. Use `A.3.1` when the reusable way needs identification and these operations are already recoverable.
+If no candidate has been proposed, take a finding the inquiry needs. Look for work that has produced one like it, or ask who could supply it and how. Try that way on the present material. For a missing operation use C.39. Describe what each candidate would have its performers do, which inputs they need and what result the operations are meant to produce under which conditions. Use `A.3.1` when the reusable way needs identification and these operations are already recoverable.
 
 If evidence of performances leaves the reusable way unidentified, `A.3.1.MR` can recover provisional candidates linked to their sources, a distinguishing question or a bounded account of what remains unknown. Identifying a Method from a sufficiently developed candidate uses `A.3.1`. For documentary guidance, use `A.3.1.DR` where the meaning or status of what the source proposes is unclear.
 
@@ -57,7 +57,7 @@ A source description can explain a Method without demonstrating its effectivenes
 
 #### PSDA.4:4.3 - Assess a candidate and compare the available alternatives
 
-Assess the candidate against the required result. When two or more are in contention, compare them on the conditions that matter to that result. Ask:
+Assess the candidate against the required result. When two or more are in contention, compare them on the conditions that matter to that result. Try each method with a disputed claim or a missing input the inquiry could face. Follow who could supply or challenge it, how that contribution would reach the answer and when. Compare the results with the help and time actually available. Use these questions to locate a gap.
 
 - Does the Method reveal the material interpretations, or does it require agreement that is absent?
 - Can it use the available evidence without manufacturing precision?
@@ -72,7 +72,7 @@ If an important premise cannot be established in time, identify the supported pr
 
 #### PSDA.4:4.4 - Combine contributions through explicit joins
 
-For one adequate answer, use a sufficient method directly. When choosing the best approach, include combinations that could improve on it. Honour any required combination. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
+For one adequate answer, use a sufficient method directly. If no single method suffices or you need the best approach, trace the conclusion or action the inquiry must support back to what a single method leaves missing or could do better. Which other method could supply that evidence, judgement or operation? Try adding it or replacing the weaker part. When choosing the best approach, include promising combinations in the comparison. Honour any required combination. For a proposed combination, identify what each operation or outside provider must supply for the whole result. The method may require a result and permit it to come from earlier work. If the brief requires fresh performance, commission or carry out that work. For an independent opinion, establish who formed it and on what basis. An earlier opinion may qualify when the brief permits reuse and its grounds still apply. Some parts pass an output to another part. Others contribute separately under a rule that combines their results. Establish which relation the whole requires, what makes the results usable together and how a failed contribution affects the answer. Compare the remaining preparation, time and expertise with what is available.
 
 An attributed concern map can supply candidate objectives. To turn them into numerical weights, use weights set by the authorized rule or decision where they apply. If the intended weights must express the participants’ preferences, establish the relevant value assumptions and use qualified elicitation evidence. A qualitative scenario supplies an analysis condition. Its probability needs separate grounds. Where a conversion lacks those inputs, keep the results in their original meanings.
 

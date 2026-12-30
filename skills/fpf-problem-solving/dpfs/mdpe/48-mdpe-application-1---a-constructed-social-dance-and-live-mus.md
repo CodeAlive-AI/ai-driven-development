@@ -68,7 +68,7 @@ the round order reversed, offering practice to the two pairs who used a teacher 
 and stopping the social trial while retaining the showcase. It considers partner readability
 and safety, performer effort, the time available and what another observation could
 change for the intended social use. It chooses one unfamiliar-partner transfer trial,
-retains the twenty-minute block for a month and defers buying the slot. Give the revised arrangement first. Reconsider expansion if new pairings respond without the teacher. If the teacher settled the timing before the partner could respond, what can we learn from this attempt? Even waiting for help could reveal when to enter. Find a comparable occasion when the partners can safely choose for themselves and the teacher can let them do so. Where the cue or the response failed, work on that part of the exchange.
+retains the twenty-minute block for a month and defers buying the slot. Give the revised arrangement first. Reconsider expansion if new pairings respond without the teacher. If the teacher settled the timing before the partner could respond, report what the pair did with that help. Their independent choice is still untested. Even waiting for help could reveal when to enter. Find a comparable occasion when the partners can safely choose for themselves and the teacher can let them do so. Where the cue or the response failed, work on that part of the exchange.
 
 
 

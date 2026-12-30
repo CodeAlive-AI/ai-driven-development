@@ -12,11 +12,11 @@ NOT.4 permits the transformation `q + q + b` to `2*q + b` under that interpretat
 
 ### NOT.Reference:4.2 - Translate only as far as the receiving question allows
 
-NOT.5 translates the rule at b=1 into the table `(0,1), (1,3), (2,5)`. Lookup at those three inputs survives. The table alone does not determine the value at q=3: both `2*q + 1` and `2*q + 1 + q*(q-1)*(q-2)` agree on its rows, but give 7 and 13 respectively at q=3.
+NOT.5 translates the rule at b=1 into the table `(0,1), (1,3), (2,5)`. Lookup at those three inputs survives. To test whether the table determines the value at q=3, change the rule by adding a term that vanishes on its three rows. Use one factor per listed input. For example, both `2*q + 1` and `2*q + 1 + q*(q-1)*(q-2)` agree on its rows, but give 7 and 13 respectively at q=3.
 
 Suppose the team has independently established that at b=1 the output has a constant slope over all the q values under consideration. With exact values, the rise from 1 to 3 between inputs 0 and 1 fixes the slope at 2. The intercept is 1, the third pair fits, and the output at q=3 is 7 for b=1. The table together with that constant-slope premise determines the rule in q at this setting. Joining the points by straight segments supplies no premise about the slope beyond the plotted inputs.
 
-To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. At b=2, the reader can then certify an output of at least 7. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. For a requested setting, check whether the proposed b reaches the requested output under every rule still possible.
+To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. Together with the value 7 established at q=3, b=1, this gives a lower bound of 7 at q=3, b=2. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. To find a setting that guarantees a requested output, substitute the specified q in one possible rule and solve for the values of b that meet the request. Only those values remain candidates. For a proposed b, establish that it works under every rule still possible.
 
 For lookup at the three listed inputs, the table alone suffices. When the order calls for the generating rule itself, supply it in the agreed form.
 

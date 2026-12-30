@@ -39,7 +39,7 @@ Start with the construction and its use. Vary an ingredient that could change th
 
 #### MATH.23:4.1 - Recover what makes the starting construction work
 
-Write the inputs and the operations that produce the result. Identify a relation the result satisfies and where that relation is used. Separate what has been proved from what has only occurred in inspected cases.
+Write the inputs and the operations that produce the result. To find a relation, apply the last operation once more if possible, or change one input. Compare the expressions before and after the change. Look for terms that cancel, repeat or depend only on earlier results. Identify a relation the result satisfies and what that relation could help establish. Separate what has been proved from what has only occurred in inspected cases.
 
 Look inside the operation. Repeated updates may expose a recurrence. Combining two constructions may expose closure or an order dependence. A successful quotient may reveal which distinctions can be discarded. MATH.17 helps make the operations themselves available for this investigation.
 
@@ -96,7 +96,7 @@ Use the failure to choose the next mathematical change. Three common returns are
 
 A sufficient condition can be worth developing before necessity is known. Label that difference: a proof that uniform convergence preserves continuity does not show that every continuous limit was obtained uniformly.
 
-A counterexample can itself become a constructive ingredient. Ask what class it belongs to, which transformations preserve its obstruction, and which related conjectures it can test. The new question can concern the method of generating cases as well as the cases themselves.
+A counterexample can itself become a constructive ingredient. Locate the premises and the failed condition in the example. Vary one feature while keeping those premises true, then check whether the same obstruction remains. Try the resulting family on a conjecture that uses the disputed step. For several examples, compare the conditions under which the obstruction persists. The new question can concern the method of generating cases as well as the cases themselves.
 
 Retain the result that survived. Changing the theorem should not erase a valid construction or an earlier unresolved requirement.
 
@@ -154,7 +154,7 @@ It is also sufficient for defining a combining operation on attained summaries: 
 
 For means alone, take u=[0], u'=[0,0], and v=v'=[6]. The input summaries match, but the concatenated means are 3 and 2. The necessary condition fails. Sum and count repair it by an explicit operation.
 
-Now ask whether median and count suffice. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
+Now ask whether median and count suffice. Hold the middle of a sorted triple fixed and vary its largest entry. Try appending two copies of a number larger than the middle. The new median is the smaller of that number and the old maximum. Take u=[0,1,100] and u'=[-100,1,2]. Each has count 3 and median 1. Append the same list [50,50]. The resulting five-element medians are respectively 50 and 2. This new conjecture is refuted by the same method.
 
 The next useful problem concerns what more to retain. Sorted full lists are sufficient and can be merged, while a use requiring less storage can ask for a restricted input class or an approximate median with a stated error. To begin the restricted-class inquiry, take lists whose entries can only be 0, 1 or 2 and whose combined length is odd. Keep the count of each value. Adding the two lists’ counts gives the counts for their concatenation. The first value whose cumulative count reaches the middle rank is its median. This answers the restricted question and gives a concrete alternative to retaining both full lists.
 
@@ -205,7 +205,7 @@ For the conjecture being developed:
 
 A result becomes material for developing another mathematical problem. A failure can yield a condition, a construction or a new object of study. A success can reveal a family of operations and a way to transfer the result.
 
-A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. Completing its proof, obtaining a computational procedure, learning the method and applying it to a physical subject have their own requirements.
+A proposal can stop at a well-formed conjecture, its grounds and a plan for a feasible first attempt. If asked to start the inquiry, report what the first attempt yielded. For a proof, derive each claim needed for the conclusion from the admitted premises. For computation, show how to obtain the result from the available inputs. To assess present skill, examine what the learner can do with the intended help. To establish a gain, compare the learner’s own contribution with what they could do before on comparable work, taking changes in help into account. For a physical application, establish how the mathematical premises apply to that system.
 
 ### MATH.23:10 - Architectural Rationale
 

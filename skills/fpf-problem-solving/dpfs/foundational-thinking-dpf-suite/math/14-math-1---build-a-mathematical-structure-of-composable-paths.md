@@ -55,7 +55,7 @@ Construct only the paths needed for the immediate question, or describe a family
 
 For paths `p:x→y` and `q:y→z`, write `p;q` for the path obtained by putting the list of `q` after the list of `p`. Here the semicolon is read in execution order: first `p`, then `q`.
 
-Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. When the receiver needs to reach a target, examine another permitted path or find a connecting arrow that the rules permit.
+Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. To find a connection on a finite graph, mark the end of the first path. Follow the permitted arrows from marked objects, marking new objects and keeping the first arrow that reached each. Stop at the required start of the second path or when no new object can be marked. Retrace the arrows to recover a connection. You can also seek another route to the target.
 
 Concatenation gives two laws:
 
@@ -74,7 +74,7 @@ If each generator has a supplied additive cost, obtain a path's cost by adding t
 
 If a representation hides an intermediate object, test the attempted composition that made the distinction matter. Refine the objects or retain the paths until the subsequent operation is well defined. MATH.2 constructs an identification that preserves selected operations; it can reduce the structure when those distinctions are no longer needed.
 
-An interpretation can associate generators with transformations in another setting. The mathematical path then specifies their composition. Whether those transformations are available and adequate in that setting is the application's question, using such common methods as FPF C.29 and B.5.MPC.
+An interpretation can associate generators with transformations in another setting. The mathematical path then specifies their composition. Use FPF C.29 and B.5.MPC to check how each transformation can occur and what enables the next. For a promised route, distinguish a step the traveller can choose from an outcome controlled by someone else. A path through a permission grant can establish possibility while leaving a guarantee open.
 
 One permitted path settles reachability. A failed join settles whether those particular paths compose. To conclude that the target is unreachable, give a reason covering every permitted route. If the available rules leave an essential connection undecided, identify it and say which conclusion is still open. When the recipient needs a rule for constructing paths, give the formation and composition rules with their conditions. Reuse an established concatenation law while its definitions hold.
 
@@ -142,7 +142,7 @@ The construction also favors retaining history. This is useful while the role of
 
 **Use a path value as a substitute for a path.** The same length can describe `a;b` and `b;a`. Return the list when order matters; return the value when the question only consumes that value.
 
-**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. To exchange generators, establish that they commute where used.
+**Read associativity as permission to reorder.** Parentheses choose grouping. They leave generator order unchanged. For a proposed exchange, check that both orders are allowed. To preserve the whole transformation, establish that they commute on the required inputs. If only cost matters, a proof of equal cost can suffice.
 
 ### MATH.1:9 - Consequences
 

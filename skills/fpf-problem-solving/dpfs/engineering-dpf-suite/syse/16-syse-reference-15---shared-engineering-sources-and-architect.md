@@ -1,7 +1,7 @@
 ## SYSE.Reference:15 - Shared engineering sources and architectural choices
 
 
-When adapting a Method from another field, recover the question it helped answer there. Which part of the reasoning still applies to this System and which result depends on the local equipment, people, services or conditions of use? Check the proposed arrangement in the receiving practice. The sources below illustrate how to make this choice.
+When adapting a Method from another field, recover the question it helped answer there. Trace a step that delivered the result there. Find what could perform it here and compare what it would receive, produce and let the next participant do. Where equipment, people, services or timing differ, use the receiving practice to establish the effect or limit the claim. The sources below illustrate how to make this choice.
 
 [ISO/IEC/IEEE 15288:2023](https://www.iso.org/standard/81702.html) supplies process scope that includes acquisition
 and supply within or outside an organization. The historical
@@ -20,7 +20,7 @@ physical means and information-use conditions. Carry over the inquiry into what 
 DORA and CNCF's platform lines, detailed below, provide a direct task-and-product treatment of internal
 software provision, including composition over existing capability providers. `SYSE.12` adopts that answer
 where it fits and compares it with retaining competent local provision. For mixed physical and software Work,
-check who can supply each capability and what evidence supports the proposed use. Include the work of keeping those checks useful. For example, in the pump case in `SYSE.12:5` the team spent six person-hours on manual evidence assembly and two and a half with the revised platform. The platform team agreed to maintain the links for the campaign. The support provider arranged for recovery on the planned shifts. To estimate total savings, find out how often the assembly saving is likely to recur and compare it with any extra work of maintenance and recovery over the same period.
+check who can supply each capability and what evidence supports the proposed use. Include the work of keeping those checks useful. For example, in the pump case in `SYSE.12:5` the team spent six person-hours on manual evidence assembly and two and a half with the revised platform. The platform team agreed to maintain the links for the campaign. The support provider arranged for recovery on the planned shifts. To estimate total savings, use the planned trials or records of comparable work to estimate how often each kind of run will occur. Where the mix is uncertain, compare the totals for plausible workloads and keep the estimate conditional. Which differences in the work could explain the gap in assembly effort, and how often could that saving recur? Compare total person-hours with and without the platform over the same period, including setup, maintenance and recovery by users and providers.
 
 The software profile connects build, environment, data, deployment and observation Methods with source procedures where applicable. For example, SLSA's procedure addresses consumer verification under a configured trust basis. To judge application correctness, use evidence about application behaviour. To establish deployment, check what was installed and observed at runtime. For the release decision, identify what the authorized agent approved for use. The source table indicates which of these contributions each source supports.
 

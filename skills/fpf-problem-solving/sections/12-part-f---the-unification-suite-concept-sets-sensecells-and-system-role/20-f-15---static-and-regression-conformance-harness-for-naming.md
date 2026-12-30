@@ -213,7 +213,7 @@ A cited F.9 Bridge has two exact endpoint cells, one exact relation-semantic pro
 
 For a claimed use of the Bridge identify the direction, correspondence rule and loss tolerance. A C.2.1 suitability claim can be affirmed or denied. Where neither is warranted leave the question open. Use A.10 for ordinary reliance and B.3 for a named assurance claim.
 
-For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the receiver’s decision. Two signed shifts of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
+For a use through several Bridges, follow F.9:14.7. State the direction of use at each link, the rule for using them together and the cumulative effect on the required conclusion, action or grounds. On one additive scale with the same unit and direction, two successive offsets of +0.4 satisfy a local tolerance of 0.5 each and exceed a final tolerance of 0.5 together. Established cancellation may meet the final tolerance. The chain can thus support a particular use. A claim that a direct A-to-C Bridge obtains has its own predicate test.
 
 **SCR-F15-S13 (Cross-local locality).**
 Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and one named current correspondence use. Same-projection expression reuse stays with designation; different projections do not themselves establish a relation; when no current correspondence use exists, add no Bridge or bounded-use claim.
@@ -222,7 +222,7 @@ Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and 
 A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, target, scope, window, source condition, and intended use. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
 
 **SCR-F15-S15 (System-role-kind relation preservation).**
-Every exact incompatibility, monotonic kind order, residual qualification, bundle, requirement, or selected `SystemRoleKindRelationStructure` remains an independently identified relation occurrence or selected structure. A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.
+Keep each admission substitution, incompatibility, monotonic kind order, residual qualification or joint-admission bundle as an independently identified relation occurrence. Preserve any selected `SystemRoleKindRelationStructure` as a structure. Keep the entry rule that calls for an assignment distinct from a rule allowing a substitute (A.2.7 §4.2). A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.
 
 **SCR-F15-S16 (Rule and locator boundary for non-naming claims).**
 Assignment, work, result, evidence, source, publication, currentness, assurance, gate, decision, method, capability, policy, structure, and subject-relation claims cite the rule that defines or tests each exact claim and the PatternID that locates it. When a rule fails, re-evaluate that subject claim under the rule; an F.15 result neither decides nor absorbs the claim.
@@ -238,7 +238,7 @@ Use these checks when the F.18 naming result records both a Tech and a Plain des
 Both expressions resolve through the same current NameCard to the same governed value, effective scheme, local-sense claim, and admitted naming use. The NameCard, expressions, value, and any F.17 cell remain distinct.
 
 **SCR-F15-T2 (Same governed kind).**
-The Plain expression does not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence, or permission from the Tech expression's exact governed object.
+Try the Plain expression with the wording readers will encounter, including any instruction, heading or display and the gloss available there. Check what the reader could now take it to name or establish. It must not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence or permission from the Tech expression’s exact governed object (F.18 §4.3.1).
 
 **SCR-F15-T3 (Ambiguous head guarded).**
 At first use in a document or screen, check the Plain twin, its Tech designation and local gloss together (E.10 §6.2.2). Require the explicit head wherever that rule calls for it. The gloss explains the selected name.
@@ -301,7 +301,7 @@ A later equivalence claim requires an exact Equivalence profile, true predicate,
 Compare the exact status family and value definitions, target, scope, window, source condition, and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
 
 **RSCR-F15-E12 (System-role-kind relation stability).**
-Preserve, retire, or restate each exact incompatibility, monotonic kind order, residual qualification, bundle, requirement, or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.
+Preserve, retire, or restate each entry rule and each distinct admission substitution, incompatibility, monotonic kind order, residual qualification, joint-admission bundle or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.
 
 #### F.15:11.7 - Public naming, publication, and currentness
 
@@ -360,7 +360,7 @@ Suppose `CheckRun-17` is dated assessment `U.Work`, `CheckMethod-17` is its sema
 
 First recover Evaluator-17's A.13 core for this action, including declared assignment species `EvaluatorAssignmentSpecies-17` and one obtaining occurrence `EvaluatorAssignment-17` with every required participant value, Evaluator-17 as holder, and interval coverage.
 
-A.15.1 then independently admits `CheckRun-17` from its performance history, enacted Method, interval, and containing-System relation. Because this example also claims performance under `EvaluatorAssignment-17`, F.6 afterward links the already admitted Work to that same assignment.
+A.15.1 then independently admits `CheckRun-17` from its performance history, enacted Method, interval, and containing-System relation. To test performance under `EvaluatorAssignment-17`, trace that assignment’s request to the check actually undertaken. Suppose the request and run history establish that `CheckRun-17` carried it out. Those facts support the further link to that same assignment under F.6 §4.2.
 
 `ApplySCR-S12-17` is the exact A.6.1 rule application and bindings. `BridgeRuleResult-17` is a separate C.2.1 result claim; `WitnessTrace-17` and its A.10 path are separate again. The record `UnificationConformanceRecord-17` cites these independently admitted items. Publishing the record requires an E.24.PUB publication occurrence with a particular expression borne by a carrier. If a reusable publication form is selected, check that expression’s conformance to it.
 
@@ -395,7 +395,7 @@ F.15 result:
 * RSCR-F15-E9 keeps the prior occurrence fixed and identifies the exact later endpoint/profile candidate.
 * RSCR-F15-E10 requires the Equivalence predicate and dependencies to be true for a separately identified occurrence; new witnesses or `CL` do not suffice.
 * The constrained-fragment substitution is a separate bounded-use claim with its own rule, tolerance, polarity, and reliance.
-* C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
+* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model before treating the inclusion as evidence of a meaningful restriction. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
 
 #### F.15:13.5 - Peak-hours status proposal
 
@@ -405,7 +405,7 @@ F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
 * RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
-* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, state it with the existing status. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
+* Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, keep the family. Establish the applicable value from results for the new window and state that window with it. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 
 ### F.15:13.6 - Bias-Annotation
 

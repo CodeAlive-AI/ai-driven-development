@@ -20,7 +20,7 @@
 
 **Primary EntityOfConcern in plain terms.** One actual correspondence or difference between two exact local senses. This pattern concerns the direct `Bridge` occurrence, not a card, context, transport chain, work process, local system-role kind, assignment occurrence, evidence item, or global meaning layer.
 
-**First move.** What difference between the source and receiving interpretations could change the requested answer or its grounds? Use that to choose the senses and the correspondence to test. Establish the relation under its own predicate. If the question concerns a proposed use of that relation, judge the use separately, with its direction, correspondence rule and tolerated loss.
+**First move.** Find the words in each source that matter to the requested answer or its grounds (F.0.1). To propose a correspondence, compare what each meaning requires. Could one apply where the other does not (§6.1)? For meanings of different kinds, look for an action, participant, property or condition with a counterpart in both accounts (§6.2). Establish the relation under its own predicate. If the question concerns a proposed use of that relation, judge the use separately, with its direction, correspondence rule and tolerated loss.
 
 For that bounded-use claim, check ordinary reliance under A.10; use B.3 only when an actual named assurance claim is current. If the use happened, recover its Work, assertion, publication, relation, operation application, or other object under its subject pattern. Add a Bridge Card only when a reusable package is worth maintaining.
 
@@ -124,7 +124,7 @@ A later applicability or as-of basis changes the profile and therefore opens ano
 
 #### F.9:4.2 - Judge a bounded use separately
 
-When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Which differences in the source can the receiving rule merge while still giving a warranted answer? Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
+When the question is whether an established Bridge `b` suits a particular use, work back from the recipient’s intended inference or action. Take a step the recipient must justify. Trace the distinctions it needs back to the source. Use the agreed limits on error or omission. To propose a tolerance, try dropping or blurring one of those distinctions. Which cases could then look alike to the recipient? Check losses together. When larger losses can only remove information, look for a bound within which the step remains justified. Otherwise specify which combinations it tolerates. Keep any proposed limit separate from one already accepted. Try source cases that the receiving expression treats alike. Can the same answer with the required grounds serve all the cases still possible, within the permitted loss? If so, check that the proposed rule actually gives such an answer. Otherwise preserve the distinction, restrict the use to a range for which the rule works, or reject that use. Name the finding that must survive translation. One counterexample can refute a universal guarantee. To warrant it show how the rule preserves the finding over the stated range. Leave suitability open where neither conclusion follows.
 
 **Which answer can you infer in each direction?** Suppose every case that passes a narrower test also passes a broader one. A pass on the narrower test entails a pass on the broader one. A definite failure on the broader test therefore rules out a pass on the narrower one. If some cases pass both tests and others pass only the broader one, a pass on the broader test alone leaves the narrower result open. Apply these rules to the same case under the conditions that warrant the inclusion. To rule out the property itself, establish that every case with that property would have passed the broader test. Check also that a reported failure was an actual negative result. A missing report alone tells you neither outcome. Judge each inference as a separate use. The orientation of the Bridge stays the same.
 
@@ -159,7 +159,7 @@ If a later claim says the use happened, recover the actual Work, assertion epist
 * **Relation orientation** - how the Bridge kind orders or symmetrically relates its endpoint slots; it is not a use licence.
 * **Use direction** - the ordered `<UseSourceSenseCell, UseReceivingSenseCell>` designated inside one bounded-use claim.
 * **Observed semantic loss** - a difference or counterexample found in evidence. It can bear on a bounded-use claim but is not the use's permitted-loss tolerance.
-* **Permitted-loss tolerance** - the maximum named loss accepted by one proposed use; it is content of that use's C.2.1 claim.
+* **Permitted-loss tolerance** - the losses or combinations of losses that a proposed use accepts, expressed as a bound where applicable; it is content of that use's C.2.1 claim.
 * **Bridge occurrence description** - an independently constituted C.2.1 episteme whose exact EntityOfConcern is one already individuated Bridge occurrence. It describes; it neither makes the predicate true nor supplies occurrence identity.
 * **Bridge Card** - optional claim-bearing packaging. A filled Card may itself be a Bridge description episteme when its C.2.1 triple concerns an actual occurrence; a candidate Card instead modally describes the admitted relation kind and proposed endpoints. The reusable Card layout, registry row, publication form, and carrier remain separate.
 * **CL (Congruence Level)** - optional F.9-local shorthand for the strength of evidence about a stated correspondence. It is not a participant. F.9 sets no use threshold, and the level alone never grants a use.
@@ -167,7 +167,7 @@ If a later claim says the use happened, recover the actual Work, assertion epist
 
 ### F.9:6 - Bridge kinds
 
-A Bridge kind classifies the direct semantic relation tested by a profile. It says what correspondence or difference obtains; it does not settle any proposed use.
+To choose a test, try applying both source definitions to one kind of case. If both classify entries in the same register, for example, compare the conditions for including an entry (§6.1). If one describes an operation and the other a result that operation could supply, trace the connection (§6.2). Establish which comparison the local meanings support before choosing a profile. A Bridge kind classifies the direct semantic relation tested by a profile. It says what correspondence or difference obtains; it does not settle any proposed use.
 
 #### F.9:6.1 - Same-family relation kinds
 
@@ -183,7 +183,7 @@ For inclusion use §4.2 to check which finding can travel. Reversing direction m
 
 These kinds state semantic correspondence across different `senseFamily` readings. They explain a connection; they do not create substitution, evidence authority, policy force, or a receiving occurrence.
 
-**How do I find the correspondence?** Recover [what each source says](01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning) about its subject. Which action, property, participant or condition in one meaning has a counterpart in the other? State the conditions under which the subjects or their properties correspond. Which condition could fail while both expressions still apply in their own sources? Use that difference to bound the correspondence. For a rule and an activity, recover who would be bound to do what and when. Can the activity still fit its description while falling outside the rule? Give grounds from both sources for the connection within that scope. Then use §4.2 to decide which conclusion can travel.
+**How do I find the correspondence?** Recover [what each source says](01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning) about its subject. Compare what each account says about a common subject, participant or condition. If the accounts describe different aspects of one thing, identify it under each description and trace how the aspects are related. For an action, follow it to a participant, property or condition on which the second account relies. For a required property, work back to what could establish it. Try the proposed match with the participants each source actually allows. State the conditions under which the subjects or their properties correspond. Which condition could fail while both expressions still apply in their own sources? Use that difference to bound the correspondence. For a rule and an activity, recover who would be bound to do what and when. Can the activity still fit its description while falling outside the rule? Give grounds from both sources for the connection within that scope. Then use §4.2 to decide which conclusion can travel.
 
 6. **Design-spec-to-run-occurrence** - a design sense corresponds to a run-time occurrence sense while remaining different in temporal and realization status.
 7. **Measurement-evidence-for** - a measurement sense corresponds to the measured aspect of another sense. The kind is semantic; actual evidential support remains with A.10 or B.3.
@@ -282,7 +282,7 @@ When a state, metric, option, causal reading, or viability claim crosses the sem
 
 The labels below are readable aliases. An actual case resolves exact F.17 cells and tests one profile before asserting suitability for a proposed use.
 
-1. **Participant versus Agent.** A `Partial-overlap` Bridge may obtain between the exact BPMN and PROV senses. A separate claim may affirm use of the label "actor" in one orientation table under a rule that preserves the stated participation distinction. That claim creates no local system-role kind or assignment occurrence.
+1. **Participant versus Agent.** To test `Partial-overlap`, compare the parties represented in the BPMN collaboration with those bearing the responsibilities in PROV, under readings that identify parties in a common population. Establish all three cases in §6.1. The diagram element itself may represent a responsible party. A separate claim may affirm use of the label "actor" in one orientation table under a rule that preserves the stated participation distinction. That claim creates no local system-role kind or assignment occurrence.
 2. **Process design versus Activity occurrence.** A `Design-spec-to-run-occurrence` Bridge may explain the semantic connection. A separate claim can bound an explanatory use; it does not identify a run occurrence from a design artefact.
 3. **Observation versus SLO fulfilment.** A `Measurement-evidence-for` Bridge can relate the exact senses. A separate claim asks whether the observation sense is suitable for interpreting one named SLO comparison. A.10 handles ordinary evidence reliance; when an actual named assurance claim is current, B.3 supplies its bounded result for that use.
 4. **Subtype across OWL and a curated taxonomy.** An `Equivalence` Bridge obtains only under a profile whose relation condition includes the required class-level invariants. A separate claim asks whether one exact type-structure row may use that Bridge under its stated rule and zero material-loss tolerance.
@@ -320,7 +320,7 @@ Because this is an ordinary bounded evidence use and no assurance claim is made,
 
 #### F.9:12.2 - Behavioral participant and access role
 
-In a given population and period compare parties represented as BPMN participants with parties assigned the named RBAC role. Use those two readings for the cells. For `Partial-overlap` establish that one party belongs to both groups, another only to the first and a third only to the second. A separate bounded-use claim proposes the label "actor" for one glossary row, in the stated direction, under a rule that preserves assignment moment, enforcement locus, multiplicity, and accountability differences, with zero tolerance for reading the label as a local system-role kind or assignment occurrence. Current evidence can support that label use under A.10.
+In a given population and period compare parties represented as BPMN participants with parties assigned the named RBAC role. Use those two readings for the cells. Recover which parties each participant designation covers. If it names only a partner role, seek the evidence identifying the parties in the period or leave their identities open. Independently recover the parties assigned the access role. Match in both directions, keeping unmatched parties on each side. For `Partial-overlap` establish that one party belongs to both groups, another only to the first and a third only to the second. For each exclusion, check that the relevant source would have shown membership or establish absence on other grounds. A separate bounded-use claim proposes the label "actor" for one glossary row, in the stated direction, under a rule that preserves assignment moment, enforcement locus, multiplicity, and accountability differences, with zero tolerance for reading the label as a local system-role kind or assignment occurrence. Current evidence can support that label use under A.10.
 
 When a later claim uses the RBAC source word *role*, apply `E.10.ROLE` and first say whether it concerns access, permission, authority, a work-facing classification, an assignment, or performed Work. For access, permission, or authority, use the direct pattern for that relation. Use A.2.8.PER for granted permission while keeping actual access separate. If access wording still hides the subject or relation, use A.6.P:4.11a; if the participants and predicate are clear but no direct pattern defines the relation, return A.6.RCD `missing-governor[direct access relation]`.
 
@@ -334,9 +334,9 @@ Use F.6 only when the Bridge account or receiving use explicitly represents prec
 
 #### F.9:12.3 - Subtype notions in one structural row
 
-The endpoint senses are `OWL2:SubClassOf` under a cited OWL profile and curated-taxonomy `is-a` under one named taxonomy edition. To test `Equivalence`, align the domain and class interpretation, compare which inclusions each sense admits, and test the relevant intensional criteria in §6.1. If the profile also requires acyclicity and antisymmetry, check both. When the full equivalence test passes and its dependencies are current, the Bridge obtains.
+The endpoint senses are `OWL2:SubClassOf` under a cited OWL profile and curated-taxonomy `is-a` under one named taxonomy edition. To test `Equivalence`, align the domain and class interpretation, compare which inclusions each sense admits, and test the relevant intensional criteria in §6.1. If the profile also requires acyclicity and antisymmetry, specify the objects and relation for each check. Under [OWL 2 Direct Semantics, §2.3.1](https://www.w3.org/TR/owl2-direct-semantics/#Class_Expression_Axioms), subclass inclusion allows a class to include itself and distinct names to have equal extensions. Try a path back to the starting class. A cycle among names need not be a cycle of strict inclusions. Check what grouping equal extensions would lose before using that grouping. When the full equivalence test passes and its dependencies are current, the Bridge obtains.
 
-A second premise is still required. The C.2.1 claim names the proposed type-structure row, its source-to-receiving direction, the rule that preserves the three invariants, and zero material-loss tolerance. Only an affirmative current claim with passing A.10 reliance, or, when an actual named assurance claim is current, a B.3 `AssuranceResult` for the same use with `disposition=supported-for-use`, supports relying on the row.
+A second premise is still required. The C.2.1 claim names the proposed type-structure row, its source-to-receiving direction, the rule for carrying class inclusion and any further properties this profile prescribes for the relation, such as acyclicity and antisymmetry, and zero material-loss tolerance. Only an affirmative current claim with passing A.10 reliance, or, when an actual named assurance claim is current, a B.3 `AssuranceResult` for the same use with `disposition=supported-for-use`, supports relying on the row.
 
 A contradicted relation invariant makes the Bridge predicate false; a use-specific tolerance failure can instead make the bounded-use claim negative while the Bridge remains unchanged.
 
@@ -354,7 +354,7 @@ Suppose the controller’s `setpoint` gives a physical reference value for this 
 | AP-4 | Symmetry grants two directions | An `Equivalence` Bridge is treated as two approved substitutions. | State and test each proposed use direction separately. |
 | AP-5 | Inclusion grants the reverse use | A broader sense is silently substituted for a narrower one. | Test the reverse use on its own rule and loss tolerance. If a positive use requires refined endpoint meanings or an inverse relation, test that new Bridge separately. |
 | AP-6 | Assessment score grants use | `CL=3` is cited instead of the exact rule, tolerance, and reliance path. | Treat the score as optional evidence shorthand; write and warrant the bounded-use claim. |
-| AP-7 | Loss note becomes tolerance | An observed difference is treated as automatically acceptable. | Put observed loss in evidence and the accepted maximum in the claim's `t`. |
+| AP-7 | Loss note becomes tolerance | An observed difference is treated as automatically acceptable. | Put observed loss in evidence and the accepted limits in the claim's `t`. |
 | AP-8 | Card creates relation or permission | An approved or published card is cited as obtaining or authorization. | Test the Bridge independently and recover authorization under its direct governor. |
 | AP-9 | Named proposed use becomes an actual occurrence | The claim says “publication use” or “comparison use”, so a publication or comparison is presumed. | Recover a publication occurrence under E.24.PUB; recover any comparison or other receiving object under A.15.1, C.2.1, A.6.1, or its direct domain-relation pattern. |
 | AP-10 | Evidence failure erases the Bridge | A stale evidence path is said to make the semantic relation disappear. | Recheck the claims that relied on that path. If it supplied the only grounds for an endpoint or the predicate, the relation itself may now be unresolved. Keep independently supported findings. |
@@ -428,7 +428,7 @@ A `narrowed` disposition supports only its stated narrower use. `abstain`, `evid
 Bridge b obtains
 and C is affirmative for proposed use u
 and current reliance supports C for u
-=> no Work, assertion, publication, relation, or operation application follows.
+=> these premises alone do not establish that anyone carried out the use through Work, an assertion, a publication, a relation or an operation application.
 ```
 
 A claim about an actual receiving object needs the participants or arguments, obtaining or performance facts, and identity supplied by its subject pattern.
@@ -469,8 +469,8 @@ The card concerns the admitted direct Bridge relation kind and places proposed e
 * **A.2.6.** Scope translation may use an obtaining Bridge only together with an affirmative claim naming the exact direction, scope-correspondence rule, and loss tolerance. Use A.2.6 for the translated scope and membership.
 * **A.6.1.** Use it to identify any actual operation application. The `u` designation in a Bridge claim names a proposed use and is not an application binding.
 * **A.6.5.** Relation-position labels and SlotSpec claims remain governed by slot discipline.
-* **C.29.** Mathematical-lens use may cite a Bridge and bounded-use claim; C.29 still governs its mathematical object, preserved and lost structure, and actual lens use.
-* **C.34.** Structural correspondence or morphism adequacy may cite an obtaining Bridge and a bounded-use claim but states its own preserved and lost architecture structure.
+* **C.29.** Mathematical-lens use may cite a Bridge and bounded-use claim; C.29 still governs the mathematical object, how its elements represent the subject, which operations or inferences that representation supports, what it leaves out and any actual use of it.
+* **C.34.** Structural correspondence or morphism adequacy may cite an obtaining Bridge and a bounded-use claim but must establish which relations and constraints still warrant the intended architectural inference or operation in the proposed direction. Distinguish a lost connection from one the description leaves open.
 * **A.6.REL.** Applies the F.9 recurrence and occurrence-identity rule only when a receiver must distinguish or reference the occurrence.
 * **C.2.1.** Independently constitutes assertions, modal proposals, occurrence-description epistemes, and filled Cards; none supplies the Bridge predicate or occurrence identity.
 * **E.24.PUB.** Use it for any `EpistemePublicationRelation` occurrence, particular expression, any selected reusable publication form, and actual presentation carrier for a selected description/Card edition. Publishing creates neither Bridge nor receiving use.
@@ -512,7 +512,7 @@ The card concerns the admitted direct Bridge relation kind and places proposed e
 * **RSCR-F9-E03 (Required but missing assurance claim).** If a direct domain rule requires an assurance claim and none is current, return `RelianceDisposition=assurance-needed` or block the use. Do not manufacture a positive claim or a generic safety-case record.
 * **RSCR-F9-E04 (Profile change).** A changed relation condition or endpoint reading identifies another profile and occurrence candidate.
 * **RSCR-F9-E05 (Packaging change).** A changed card, registry entry, publication, form, or carrier leaves the Bridge and fixed bounded-use claim unchanged unless their own discriminators changed.
-* **RSCR-F9-E06 (Positive proposal versus occurrence).** An affirmative claim with passing reliance proves no comparison Work, assertion, publication, direct relation, or operation application.
+* **RSCR-F9-E06 (Positive proposal versus occurrence).** An affirmative claim with passing reliance does not by itself establish an actual comparison, assertion, publication, direct relation or operation application carrying out the proposed use.
 * **RSCR-F9-E07 (Polarity versus reliance).** Negative claim polarity and a non-passing reliance disposition remain different facts.
 * **RSCR-F9-E08 (Reliance versus authorization).** A.10 `pass` or B.3 `supported-for-use` does not imply permission.
 * **RSCR-F9-E09 (No inverse or composition).** Neither an asymmetric inverse nor a direct A-to-C Bridge follows without its own profile and obtaining test.
@@ -607,7 +607,7 @@ A reusable description/Card states its mode and exact C.2.1 identity. An actual 
 
 On a Card, distinguish an intended use `<u,d,r,t>` from a judgement about it. For a judgement, give its polarity, evidence, observed loss where known, currentness and nearest non-use. For reliance give the A.10 disposition or, for an actual named assurance claim, its B.3 `AssuranceResult`.
 
-If availability matters, E.24.PUB publishes the selected episteme edition for one declared audience and bounded use through its independently governed publication occurrence, form, and carrier.
+If availability matters, use E.24.PUB to establish how the declared audience can obtain the selected edition for the bounded use. Check the particular expression on its carrier and any required form.
 
 #### F.9:25.2 - One occurrence, several claims and descriptions
 
@@ -625,7 +625,7 @@ When a quality-family claim crosses contexts, observed loss may bear on its boun
 
 ### F.9:27 - C.29 mathematical-lens use relation
 
-When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. Use C.29 for the mathematical object, `LensMappingMode`, preserved and lost structure, and judgement of adequacy for the declared use. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
+When a mathematical-lens use relies on cross-local meaning, first recover an actual F.9 Bridge. Then state the exact bounded-use claim for the lens direction, correspondence rule, and tolerated loss, and recover current reliance. If the mathematics is still to be chosen, take the intended inference back to what it depends on in the work and try representing that dependence (C.29 §4.2b). Identify the mathematical object and `LensMappingMode`. Trace what each part of the representation stands for. Carry out the proposed operation and interpret its result for the recipient. Which distinctions has the representation lost? Where it leaves a condition open, vary it. If the required answer or its necessary grounds change, restore the distinction, obtain the missing grounds elsewhere or narrow the use. For a positive judgement establish why the representation supports the inference over the claimed range. For a claim about actual use, establish who used what and when (A.15.1, and A.1.1 for use of a model in assigned work). A Bridge can make a lens interpretable without making any lens use occur.
 
 ### F.9:28 - Review matrix
 

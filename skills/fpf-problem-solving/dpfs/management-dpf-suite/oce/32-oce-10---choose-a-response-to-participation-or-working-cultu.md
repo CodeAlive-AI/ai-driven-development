@@ -43,7 +43,7 @@ An initial helpful conversation also differs from cultural continuation. A pract
 
 #### OCE.10:4.1 - Recover one consequential participation gap
 
-Identify a contribution that was missed, distorted or supplied at a burden that matters to the receiving work or its participants. For a question about an episode, recover the request, participant, situation, timing and what happened from an observation or documented account. For a question about a group or period, use records that cover it and establish the difference or threshold needed for the finding or decision. Where a participant’s experience matters, ask about that particular occasion if a suitable account is missing.
+Identify a contribution that was missed, distorted or supplied at a burden that matters to the receiving work or its participants. For one episode, recover from observations or accounts who was expected to act, what might have prompted action, including any request or standing duty, what was happening and what each participant could see in time. Check what they did, including any action before a request. For a question about a group or period, use records that cover it and establish the difference or threshold needed for the finding or decision. Where a participant’s experience matters, ask about that particular occasion if a suitable account is missing.
 
 Use the affected participant’s account to understand what they believed, attempted, expected, hoped to accomplish or protect, or stood to lose. Seek it when that perspective is consequential and still missing. Compare it with permitted evidence of the work, including a successful occasion where one is known. Weigh a manager’s explanation on the same grounds as another relevant account.
 
@@ -51,7 +51,7 @@ Keep work-relevant evidence and personal information separate. Obtain the approp
 
 #### OCE.10:4.2 - “Distinguish explanations that imply different actions”?
 
-Keep explanations that could change the next action, the requested finding or the grounds for either. Restoring access, for instance, can help before you know why participation stopped. Work back from the missing contribution. Could the participant act, did they recognize the occasion, and what followed when they tried? Several obstacles can operate together. Restoring one condition can reveal a further limit (§5.1).
+Keep explanations that could change the next action, the requested finding or the grounds for either. Restoring access, for instance, can help before you know why participation stopped. Work back from the missing contribution. Locate the last time an attempt could have helped. Check access, time and permission then. Compare the signs available with what the participant noticed before anyone prompted them. Trace any attempt to the response it received, allowing for a lost message. Several obstacles can operate together. Restoring one condition can reveal a further limit (§5.1).
 
 | Possible obstacle | Discriminating question | Response to consider |
 | --- | --- | --- |
@@ -77,7 +77,7 @@ If a role-understanding difficulty requires clarification with the participant, 
 
 For a challenge norm, jointly construct a usable challenge-and-response practice. Name what evidence may be challenged, how a concern reaches the receiving decision, who can respond, what protects a legitimate question, and how useful challenge will be recognized. Practise an actual difficult case so participants can test the challenge, response, and protection conditions.
 
-For a burden, incentive, access or authority conflict, use the applicable conditions. If a change is warranted, obtain the decision or provision from the party able to supply it. For a missing contribution, consider an available qualified provider or a repair to a tool or working condition. Where development of a person is selected, obtain the demonstration, practice, feedback and later-use evidence needed for the target. A genuinely new Method account returns through OCE.15 and Method Engineering qualification.
+For a conflict over workload, incentives, access or authority, compare what participants could do in time and what followed their attempts with the applicable assignments, rules and resource allocations. Identify which change could remove the obstacle. For advice, identify who could authorize or supply that change. When action is due, obtain the decision or provision from the party able and authorised to supply it. For a missing contribution, consider an available qualified provider or a repair to a tool or working condition. Where development of a person is selected, obtain the demonstration, practice, feedback and later-use evidence needed for the target. A genuinely new Method account returns through OCE.15 and Method Engineering qualification.
 
 #### OCE.10:4.4 - Perform the intervention and observe both use and cost
 
@@ -137,7 +137,7 @@ If available interviews instead showed that people already challenge freely but 
 
 **What if all we have are office counts (§4.5)?** Suppose the same four offices had reason to challenge evidence each month. In each of three months exactly three offices did so. Each month one office made no challenge. If a different office missed each month, just one office challenged evidence in every month. If the same office missed each time, three did. We can count on at least one, but cannot name it from the totals. Any of the four could have missed the first month. Suppose permitted records also show that the office missing in month two was the same one as in month one. At most two different offices could then have missed a month. At least two challenged in every month, but we still cannot name either from this information.
 
-Who could teach the practice? The reviewer who spotted the problem is one possible teacher. Another colleague might be able to teach the judgement even if someone else noticed the problem first. For either candidate, can they help a learner recognize a new problem, observe the attempt and give useful feedback (OCE.18 §4.3)? The sponsor may have stopped prompting while still being the only person able to obtain the records.
+Who could teach the practice? The reviewer who spotted the problem is one possible teacher. Another colleague might be able to teach the judgement even if someone else noticed the problem first. For each candidate, look for evidence of helping a learner tackle a new problem. Check how they left room for the learner to notice it, observed the attempt and gave feedback the learner could use (OCE.18 §4.3). The sponsor may have stopped prompting while still being the only person able to obtain the records.
 
 #### OCE.10:5.2 - Participation without common employment authority
 
@@ -177,7 +177,7 @@ Sponsor-centred inquiry can turn valid objections into resistance. Fear of conse
 
 | Anti-pattern | Better action |
 | --- | --- |
-| “People resist change; communicate more.” | Recover one episode and distinguish the causes that imply different repairs. |
+| “People resist change; communicate more.” | What was missing, distorted or too costly in the work? For a claim about a group, use evidence covering the group and period (§4.1). For one occasion, compare what the person could see and do before the deadline with what they noticed and tried. Follow the attempt through to what reached the intended recipient. Compare explanations that could change what you do, what you conclude or why. If one response works across them, keep it. Say what remains open (§4.2). |
 | Commission training for an access, authority or workload defect. | Repair that condition and reassess the remaining human target. |
 | Declare culture changed after a workshop. | Follow practice transmission, receiving consequences and later peer use. |
 | Suppress objections to protect momentum. | Test whether the objection exposes a design, protection or contribution problem. |

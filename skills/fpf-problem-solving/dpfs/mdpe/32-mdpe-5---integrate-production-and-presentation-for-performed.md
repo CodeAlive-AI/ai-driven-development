@@ -69,7 +69,7 @@ its participants need. A stage-front view suited to theatre can miss their excha
 
 ### MDPE.5:2 - Solution
 
-Connect the production arrangement to the performance or performances it must serve. Identify the part of the programme whose conditions can change the answer and the resources and cues those performances rely on together. Work from its requirements when planning. In performance, coordinate the contributions on which the music or dance depends. Use evidence of the occasion when reporting what happened.
+Connect the production arrangement to the performance or performances it must serve. Identify the part of the programme whose conditions can change the answer and the resources and cues those performances rely on together. When planning, trace each entry or interaction back to what the performers and recipients need to hear, see, feel or do. Test whether the proposed arrangement makes that possible. In performance, coordinate the contributions on which the music or dance depends. Use evidence of the occasion when reporting what happened.
 
 #### MDPE.5:2.1 - Identify the performance and the use in question
 
@@ -112,8 +112,8 @@ already be answerable from a drawing, operating limit or observation. Examples i
 - Does recording or streaming preserve the relation needed by its later use, or only a visually or audibly
   convenient fragment?
 
-Follow the movement, cue or variant through the proposed arrangement. Where would it be blocked, hidden or late? For a design commission, revise that part and check what the change displaces. Compare feasible
-alternatives and identify the relevant artistic authority, safety requirement, permission and participant rights.
+Follow the movement or signal from its source to where someone needs it. Compare the space, view or time required with what is available there. To design an alternative, work back from the shortfall. Try moving the source, changing the route or freeing a shared resource. Check who would lose space, attention or a cue as a result. If you have to choose, compare the alternatives you could carry out.
+Establish who may make the artistic decisions, what safe performance entails, which rules and permissions apply and what rights the participants have.
 
 For an ending or invitation to voluntary partnered performance, [MDPE.27](30-mdpe-27---end-voluntary-partnered-performance.md) helps identify how the dance ended and [MDPE.28](31-mdpe-28---receive-a-declined-invitation-and-find-an-availabl.md) how a declined invitation was received. A record of the exchange may show that the partners disengaged, yet the exit remained blocked. Examine the floor, a place to pause or available support when the practical question concerns event provision.
 
@@ -126,11 +126,11 @@ A floor trial may show whether dancers could change direction at the intended de
 at event volume. A camera test can show whether the frame includes the live code, and an existing recording can show whether the rhythmic event
 required for a later lesson was captured. Claims about what an audience saw or a learner understood need evidence about those recipients.
 
-Report what the available evidence establishes under its conditions, including the result of any probe. A production decision can use that finding alongside the artistic and practical requirements. The authorized decision maker may accept the arrangement, request a change or stop.
+Report what the available evidence establishes under its conditions, including the result of any probe. For a production decision, compare what performers and audiences could do or perceive with the artistic aim. Check what the crew can provide and which terms and permissions apply (§2.3). The authorized decision maker may accept the arrangement, request a change or stop.
 
 #### MDPE.5:2.5 - Carry out the performance or establish what happened
 
-When delivering the performance, coordinate the performers’ music or dance work with the operation of the agreed production arrangement. Respond to conditions during
+For delivery, agree how the people operating sound, lights or other support will recognise when to act and how performers can tell the support is ready. Follow a change into the next affected entry. If a cue fails, use a fallback the participants can coordinate or stop as agreed (MDPE.3 §2.6). Respond to conditions during
 the work within the relevant scope of authority. A plan specifies intended actions. A missed cue, an unsafe floor or someone declining
 to continue can change what should happen next. To study an earlier occasion, examine its records and other suitable evidence.
 
@@ -177,7 +177,7 @@ Comparative cost, recognition of a style, a production method’s wider applicab
 
 A production director examining a dance premiere can ask what the dancers could enact and the spectators could encounter only once several contributions worked together. For the NDT production of *Tell Your Mom You Love Your Skin*, choreographer Alan Lucien Øyen, the dancers, costumers, lighting and sound teams, stage crew and other contributors brought different parts to the stage. The costumes and hanging wooden elements had to serve the work’s aesthetic and movement requirements, withstand use and travel to the next venue. The final rehearsal brought light, sound, stage and dance together before the premiere.
 
-The company’s film and archive document parts of that production. A critic’s review or the artistic director’s judgement can support a different inquiry into the resulting performance (MDPE.12). Suppliers, venue, touring, organization and operations each retain their own requirements.
+The company’s film and archive document parts of that production. A critic’s review or the artistic director’s judgement can support a different inquiry into the resulting performance (MDPE.12). Check what the suppliers, the venue and the company each undertake to provide. For a tour, work back from running the show at the next venue through setup and transport. Would those arrangements give each party what it needs in time for its part of the work?
 
 #### MDPE.5:4.3 - A social-dance integration trial
 
@@ -272,7 +272,7 @@ participating group, specialist contribution or intended use leaves a question a
 | Yamaha, [*Seven Ways to Ensure a Smooth Sound Check*](https://hub.yamaha.com/proaudio/livesound/seven-ways-to-ensure-a-smooth-sound-check/) (2022) | The engineer and performers can prepare an input list and stage plot, communicate during setup, save a console scene, check monitor and house mixes, listen in the room and use a show checklist. | A completed sound check can establish particular signal or listening conditions. A conclusion about an artistic relation or the performance and its use depends on what was actually checked or observed. |
 | World Swing Dance Council, [*Social Etiquette for Swing Dancers*](https://worldsdc.com/social-etiquette/), and Country Dance and Song Society, [*Community Culture and Safety Toolkit*](https://cdss.org/wp-content/uploads/resources/ccs-toolkit/CCS-Toolkit-Full.pdf), especially Part 5 (2024) | WSDC addresses partner attention, floor conduct and safe use of a shared floor. CDSS gives organizers ways to examine access, acoustics, sound, capacity, staffing, equipment safety, responsibilities and contingencies. | The guidance helps prepare an event. Assess a particular pair’s timing, their performance, its artistic value or safety across the community from evidence with the corresponding coverage. |
 | Los Angeles Department on Disability, [*Accessible Public Meetings and Events Toolkit*](https://resources.disability.lacity.gov/guidance/events) | Plan accommodations for performers and audiences, captions, transcripts, audio description, accessible media and technical checks. Correct recorded or streamed material where necessary. | An accommodation can establish access to a particular feature. To assess whether the musical, movement or participation relation survived, examine the arrangement or the material. For actual recognition or value, use evidence about its recipients. |
-| FPF A.15.1, A.15.7, A.22 and E.24.PUB | Identify actual work, steer it in response to conditions within the relevant authority, describe the relevant structure through constituents, relations, constraints and use, or account for publication of a claim-bearing edition. | Use the music or dance requirements to assess a production choice. Each general method contributes where the task needs its operation. |
+| FPF A.15.1, A.15.7, A.22 and E.24.PUB | Identify actual work, steer it in response to conditions within the relevant authority, describe the relevant structure through constituents, relations, constraints and use, or account for publication of a claim-bearing edition. | To assess a production choice, check what it would let performers and recipients do or perceive across the performances and later uses it affects (§§2.1–2.4). Each general method contributes where the task needs its operation. |
 | Systems Engineering, Operations Management and production practice | These practices can supply configurations, services, operating results, specialist evidence and performed work. | Use their results directly or examine the combination where the artistic or participatory use depends on it. |
 
 The following examples connect specialist results with questions about one performance. Apply the available result directly
@@ -282,8 +282,8 @@ when it answers the question. Where several results must work together, examine 
 | --- | --- | --- | --- |
 | Live music sound checks and Algorave event programming | An input list, stage plot, checked signals and monitors, plus a programme and brief | Can recipients encounter the intended sound or see how a code change shapes it under the assembled conditions? | Use MDPE.5:2.3–2.5 to inspect the arrangement and existing observations. If an important condition remains uncertain and a trial is justified, test that condition. Use evidence of the occasion for a report of performance or reception. |
 | WSDC social-floor guidance and CDSS event preparation | Slot orientation, adaptation, partner attention, freedom to refuse and stop, and provision for floor, access, sound, capacity, staffing, equipment and contingencies | At the intended density, can the partners hear the timing, read and respond to one another’s movement, and use their slot safely? | Under MDPE.5:2.4, use an applicable floor, sound or pair-work result. When their interaction still leaves an important question open, consider a representative check. Report the extent of any observation. |
-| Accessible live, recorded and online provision | Accommodations, media forms, technical checks, captions, transcripts or audio description | Which relation does this recipient need and has the chosen medium preserved it? | In MDPE.5:2.1 identify the use. In MDPE.5:2.5 distinguish access to the relevant material from evidence of a recipient’s actual use or recognition. |
-| NDT guest-choreographer production | A premiere and results from costume, set, light, sound, stage, touring, film and archive work | How did these choices affect what the dancers could do and the audience could encounter? | Use MDPE.5:2.2–2.4 to compare the relevant specialist results with the requirements of the dance and the available evidence from the production. |
+| Accessible live, recorded and online provision | Accommodations, media forms, technical checks, captions, transcripts or audio description | Which relation does this recipient need and has the chosen medium preserved it? | In MDPE.5:2.1 identify the use. Try recovering the needed difference from what the medium supplies. For a comparison of when two voices enter, for instance, a transcript may name both voices yet omit their overlap. In MDPE.5:2.5 distinguish access to the relevant material from evidence of a recipient’s actual use or recognition. |
+| NDT guest-choreographer production | A premiere and results from costume, set, light, sound, stage, touring, film and archive work | How did these choices affect what the dancers could do and the audience could encounter? | Use MDPE.5:2.2–2.4 to trace how set, costume and stage arrangements could support or restrict the dancers’ movements and the audience’s view. Compare those expectations with the evidence from the production. |
 
 
 

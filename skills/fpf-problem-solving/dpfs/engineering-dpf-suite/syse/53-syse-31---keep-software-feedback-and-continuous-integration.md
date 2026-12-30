@@ -31,7 +31,7 @@ The aim is to distinguish a usable change from a product regression, a broken te
 
 #### SYSE.31:4.1 - Connect a check to the decision
 
-Name the changed behavior, the assertion under test and the result consumer. Ask what the user needs to do and how the change might help. Check what the parties have agreed to accept. A proposed improvement may need a trial with users even when every agreed check passes. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
+Identify who needs the answer. Follow the proposed change to a step in the user’s task. Vary what reaches the user there and trace what the user can still do. Involve the people who know that work where possible. Follow the change beyond the caller to anyone who relies on the result or could be affected by it. State any improvement sought and what people must still be able to do or have protected. Vary the timing, load or other circumstances that can put that outcome at risk. Describe what you would observe if the changed system supported the intended use in each case. Check separately what the parties have agreed to accept. When the changed version is available, compare its behaviour with that prediction. A proposed improvement may need a trial with users even when every agreed check passes. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
 
 Bind each result to the source or artifact actually exercised, relevant configuration, test input and conditions. Distinguish a test description from a completed run. A missing run, lost observation or wrong artifact cannot be reported as a pass.
 
@@ -73,9 +73,9 @@ If a test must be quarantined, identify the claim whose evidence was lost, its c
 
 Continuous integration is a way of keeping separately developing changes usable together. A server that builds isolated branches supplies feedback but does not create that combined result. The [DORA CI Method](https://dora.dev/capabilities/continuous-integration/) is a directly usable starting treatment; the construction here explains its joins with the artifact, environment and recovery Methods in this framework.
 
-First choose the integration boundary that matters to the application. Name the shared mainline and the components whose combination must work. One repository can contain independently deployable components, and several repositories can still contain a tightly coupled application. Choose checks for the behavior, interfaces and conditions those components must preserve together. A repository boundary is not evidence that two changes can be released independently.
+Trace one supported operation through the components it uses. Try updating one end of each exchange first. Include components that must change together. Also try the updates in combination. Trace which options remain available to the caller and whether they still work in time. Include components whose changes together could defeat the operation, violate a condition of use or take away a promised option, even if each change passes alone (§4.1). Name the shared mainline and the components whose combination must work. One repository can contain independently deployable components, and several repositories can still contain a tightly coupled application. Choose checks for the behavior, interfaces and conditions those components must preserve together. A repository boundary is not evidence that two changes can be released independently.
 
-Break a large change into increments that leave the mainline usable under its existing supported behavior. A preparatory increment may add an unused adapter; a later increment may switch one caller to it; removal waits until no supported caller needs the old route. Each increment should preserve the agreed behavior or openly change it under its acceptance conditions. A feature flag can separate installation from activation only if the disabled state really preserves the required behavior and the enabled path can be qualified. A dormant flag does not make an incompatible schema change harmless.
+Find the earliest operation a partial change would break. Try supplying its new prerequisite alongside the old one before changing the operation, or move the interdependent changes together. Use these trials to split a large change into increments that leave the mainline usable under its existing supported behavior. A preparatory increment may add an unused adapter; a later increment may switch one caller to it; removal waits until no supported caller needs the old route. Check what each increment lets users do and whether it preserves the agreed behavior. Before relying on a change to that agreement, establish who can approve it and obtain the necessary consent. A feature flag can separate installation from activation only if the disabled state really preserves the required behavior and the enabled path can be qualified. A dormant flag does not make an incompatible schema change harmless.
 
 For one increment, take a current mainline base, construct the intended combined change, and run the relevant fast feedback against that combination. Resolve any incompatibilities in that combination before integration. When another change advances the mainline, update the candidate combination and re-establish the affected feedback. A merge queue is one possible implementation: it serializes or rebuilds candidate combinations against the current mainline state they are intended to join.
 
@@ -102,7 +102,7 @@ Measure the interval to an actionable result across all the checks the change ne
 
 Use evidence from a known passing case, a meaningful failing change and a failure of the feedback mechanism. Exercise any missing case. Check that the responsible participants or systems can distinguish the outcomes and recover the tested subject. Inspect late-discovered defects: did the arrangement omit a needed question, use the wrong conditions, or fail to deliver its result in time?
 
-Return the checks, the questions and conditions they cover, any missing evidence and how each failure will be handled, including who can act and which use must wait. Judge an improvement by the failures detected and repaired in time for use.
+Return the checks, the questions and conditions they cover, any missing evidence and how each failure will be handled, including who can act and which use must wait. Compare when the old and proposed checks expose and help repair comparable faults, including faults first seen in use. Follow changes that received no answer in time too. If the mix of changes or repair resources also changed, separate their effects or limit the claim about the new checks.
 
 ### SYSE.31:5 - Archetypal Grounding
 
@@ -145,7 +145,7 @@ Teams can optimize the measured feedback time by excluding slow but necessary qu
 
 | Misuse | Repair |
 | --- | --- |
-| Rerun until green. | Preserve and explain the failed observation; use repetition diagnostically. |
+| Rerun until green. | Keep the failure and its conditions. For varying outcomes, compare inputs, order, timing and shared state. Where a difference could explain the failure, try varying it under otherwise comparable conditions (§4.3). Explain what the evidence establishes and what remains open. |
 | Delete the slowest test to meet a time target. | Recover the claim it answered and retain an adequate result or explicit limitation. |
 | Two green branches imply a green mainline. | Exercise the current combined revision and restore it when the integration fails. |
 | Infrastructure failure is reported as product success because no assertion failed. | Mark the product observation missing and repair the feedback mechanism. |

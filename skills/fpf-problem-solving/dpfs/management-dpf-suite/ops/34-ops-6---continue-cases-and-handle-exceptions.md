@@ -9,9 +9,9 @@ Use this pattern during one admitted continuing case when current facts, an exce
 
 Return the result the recipient needs. Who may act now can be decided from current authority and operating conditions. Whether the case has changed calls for evidence of the subject at the relevant time. To establish what the selected action achieved, connect its performance to the observed result.
 
-> **Continuation and its result:** for case subject `S` at horizon `H`, permission `P` and Method `M` can support Work `W` by performer `R`, with fallback `F` and evidence `E` expected at the next return. Report execution when the evidence establishes it. For the state at that return, use evidence of the subject and relevant external conditions. Attribute a change to `W` when its performance and contribution are established.
+> **Continuation and its result:** For this case and period, say who can do what, by which method and under what authority. State when to stop or use a fallback and what evidence to expect at the next review. Report execution when the evidence establishes it. For the state at that return, use evidence of the subject and relevant external conditions. Attribute a change to the selected action when its performance and contribution are established.
 >
-> **Blocker:** condition `K` is missing, stale, contradicted, unauthorized, unsafe, unsupported, or unavailable; the result needed from source `O` is specified; the safe fallback or stop is `F`; reconsider when `T` makes that useful.
+> **Blocker:** Identify the unmet condition and why you cannot rely on it now. Say what you need from whom and what can safely continue or must stop. Specify the event or time at which to reconsider.
 
 Before acting, establish the permission and conditions for the proposed work. At the next return, establish the subject’s state from evidence for that time. An event outside the selected work can change the state in the meantime.
 
@@ -33,7 +33,7 @@ Do not use OPS.6 to design one universal workflow or case lifecycle, reconstruct
 | Work occurrence | Dated performance under the relevant configuration. An execution record, a qualified observation or a known rule tied to an established event can supply evidence of that performance. Establish which action the evidence covers. |
 | evidence expected from performance | The observations, produced results, or records needed to judge what occurred. State the claim each supports, including any claim of a changed subject state or a failure. |
 | record update | A change to a ticket, file, plan or dashboard. It may enact an authorized decision, report what occurred or leave the underlying state open. |
-| unmet condition | The exact missing, stale, contradicted, unauthorized, unsafe, unsupported, or unavailable condition that prevents a truthful next action or progressed state, together with its return or stop. |
+| unmet condition | What prevents the next action or a justified claim of progress. Distinguish a prerequisite known to have failed from one you cannot verify, for instance because the evidence is stale. State what can resolve the obstacle or where to stop. |
 | progression result | A warranted next action, evidence of the work actually performed, the supported state at the relevant time, or a missing condition with its owner, fallback and return, as required. |
 
 ### OPS.6:1 - Problem Frame
@@ -76,7 +76,7 @@ For a proposed action, identify who can decide and perform it, the required auth
 
 #### OPS.6:4.4 - Use the least elaborate adequate steering branch
 
-Apply the direct mandatory branch when a current rule and facts determine the next permissible Work. Use recognition when one current situation clearly matches a governed action. Adapt within the applicable domain Method when a bounded variation is authorized. Use `C.11` only when several admissible live actions genuinely require comparison. Select a bounded probe when its expected result could improve the decision or its grounds enough to warrant the burden. When no permissible action is available, report the stop and its basis. Seek another candidate or a missing contribution through the relevant practice if it can give the recipient a useful continuation.
+Apply the direct mandatory branch when a current rule and facts determine the next permissible Work. Use recognition when one current situation clearly matches a governed action. Adapt within the applicable domain Method when a bounded variation is authorized. Use `C.11` only when several admissible live actions genuinely require comparison. Carry out a required check or report what prevents it. Choose an optional probe when its likely contribution to the decision or its grounds warrants the cost, risk, delay and work it would displace. When no permissible action is available, report the stop and its basis. Seek another candidate or a missing contribution through the relevant practice if it can give the recipient a useful continuation.
 
 #### OPS.6:4.5 - Specify the executable continuation contract
 
@@ -84,7 +84,7 @@ State the selected next Work, responsible performer, permission and effective co
 
 #### OPS.6:4.6 - Admit performance and update state separately
 
-For a claim that selected Work changed the case, establish its performance and contribution under the conditions that applied. For the state of the subject, use sufficient evidence about that state. An independent event, an effective decision recorded in the case system or the same conclusion under all histories still possible can settle it. If the selected Work did not occur, report that result when relevant and use the remaining evidence for the state. An expired claim about earlier conditions requires fresh grounds before it can support a current decision.
+For a claim that selected Work changed the case, establish its performance and contribution under the conditions that applied. For the state of the subject, use sufficient evidence about that state. An independent event or an effective decision recorded in the case system can settle it. Check when the decision took effect. Where the facts are uncertain, compare the histories consistent with the evidence and applicable rules, varying disputed as well as missing events and times. If at least one history fits, report what holds in all of them. If none fits, revisit the conflicting evidence or assumptions. If the selected Work did not occur, report that result when relevant and use the remaining evidence for the state. An expired claim about earlier conditions requires fresh grounds before it can support a current decision.
 
 #### OPS.6:4.7 - Return one usable result
 

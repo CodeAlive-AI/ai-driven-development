@@ -6,7 +6,7 @@
 
 **Author:** Anatoly Levenchuk, with AI-assisted development and review
 
-Management Accounting develops and uses economic knowledge of an organization's activity: what its results require, whom its resource use and commitments affect, and how different arrangements can sustain the intended work. It helps a controller, accountant or manager explain what happened, anticipate consequences, construct economically supportable changes, and arrange the use of information in decisions. A small account can be sufficient. A cost ceiling defines a condition; participants still need a feasible way of doing the work.
+Management Accounting develops and uses economic knowledge of an organization's activity: what its results require, whom its resource use and commitments affect, and how different arrangements can sustain the intended work. It helps a controller, accountant or manager explain what happened, anticipate consequences, construct economically supportable changes, and arrange the use of information in decisions. A small account can be sufficient. A cost ceiling can express what the activity may cost at a proposed price and margin. A spending limit can come from a funding decision. In either case participants still need a way to do the work within the limit.
 
 # Table of Contents
 
@@ -39,7 +39,17 @@ Management Accounting develops and uses economic knowledge of an organization's 
 | 7 | [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) | Stable | Variance; intermediate accounts; mix; volume; usage; price; causal explanation | MA.1–MA.4 for comparable meanings; the relevant response method. |
 | 8 | [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) | Stable | Cohort age; calendar time; acquisition; product life; later obligations; future difference | MA.1–MA.5; FDM for missing financial terms; finance for valuation. |
 | 9 | [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) | Stable | Decision information; shared consequences; reporting timing; unit-cost target; incentive | MA.1–MA.8 for consequences; OCE for a wider organizational change. |
-| 10 | [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment under changing demand (§4.2.1); whole-life consequence. What can we spend on a redesign or a booking? | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
+| 10 | [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment under changing demand (§4.2.1); whole-life consequence. What can we spend on a redesign or a booking? | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
+
+## Links from earlier editions
+
+### “MA.10 - Develop an Activity Design from an Economic Requirement”
+
+In this edition, [work back from a spending limit or target margin to a feasible way of doing the work](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md).
+
+### “MA-E5 — The required economics has no supported design”
+
+In this edition, [look for a way to do the work within budget or at an acceptable margin](_index.md#ma-e5--can-we-afford-to-deliver-what-we-propose).
 
 # Management Accounting Readme
 
@@ -137,15 +147,15 @@ The calculations below are constructed cases under supplied operating, contractu
 
    Suppose both 24 and 28 hours remain possible when we must book the month-3 block, and we cannot cancel or recover the charge. To guarantee service we must cover 28. Even if the work takes only 24 hours we pay the 180. The balance at the start of month 3 falls from 540 to 360 and the closing balance from 960 to 780. If reliable information arrives **before booking** and establishes that 26 hours suffice, we can avoid that 180. A later report can explain the unused hours. Apply [MA.5 §4.3](12-ma-5---construct-and-update-an-operating-forecast.md#ma543---carry-the-outlook-through-work-and-monetary-accounts) and check both the authority to book (MA.6) and the supplier’s ability to deliver when we act.
 
-### MA-E5 — The required economics has no supported design
+### MA-E5 — Can we afford to deliver what we propose?
 
-- **Situation:** A product has a credible price and required margin, or a service has a funding ceiling, but no supported arrangement yet delivers the required result within those conditions.
+- **Situation:** We have yet to find a workable way to supply a product at a margin worth pursuing or run a service within its funding. The selling price and likely orders may still be open.
 - **Question:** Which changes in the offer, work and provision could produce an economically supportable arrangement?
-- **First useful result or blocker:** Joint activity-design alternatives with their whole consequences and remaining conditions, or a supported conflict between the required result and available means.
-- **Start with:** [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md). It connects the requirement to changeable dependencies and helps the responsible participants construct and examine alternatives.
-- **Stop or return:** If supported alternatives already exist, use the adequate account and receiving comparison directly. Return an unresolved technical, market, resource or funding condition to the practice that can establish it.
+- **First useful result or blocker:** Joint activity-design alternatives with their whole consequences and remaining conditions, or grounds for concluding that the result is out of reach with the means available.
+- **Start with:** [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md). Work out what we can spend under the proposed terms. Trace any excess to the work or terms that cause it and test changes with those who could make them.
+- **Stop or return:** If supported alternatives already exist, use the adequate account and receiving comparison directly. For an unresolved premise, seek the evidence from those who can establish technical feasibility, likely orders and prices, available resources or funding. Take any change in funding authority to those entitled to decide.
 
-MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes. A specialist’s schedule shows when we can take another order without reducing the total hours needed for the same output. Could shortening later work free an earlier hour? [Try rearranging the work and compare the cost of any help still needed with what the order can cover](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md#ma10421---which-work-would-we-have-to-cut-to-take-another-order). See [MA.10 §5.3](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md#ma1053---which-day-needs-the-hour) when a customer can name the day later and [§5.4](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md#ma1054---does-sharing-a-preparation-save-money) when a change in preparation also changes pay.
+MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes. A specialist’s schedule shows when we can take another order without reducing the total hours needed for the same output. Could shortening later work free an earlier hour? [Try rearranging the work and compare the cost of any help still needed with what the order can cover](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma10421---which-work-would-we-have-to-cut-to-take-another-order). See [MA.10 §5.3](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma1053---which-day-needs-the-hour) when a customer can name the day later and [§5.4](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma1054---does-sharing-a-preparation-save-money) when a change in preparation also changes pay.
 
 ### MA-E6 — Information needed before a joint commitment
 
@@ -183,7 +193,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) (152 lines)
 - [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) (176 lines)
 - [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) (158 lines)
-- [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md) (245 lines)
+- [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) (249 lines)
 
 ### Management Accounting Principles Framework Sources and Edition Notes
 

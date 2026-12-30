@@ -8,7 +8,7 @@
 
 **Plain name.** Keep, reuse, or strengthen a name.
 
-Use F.8 after the subject is known and a project must choose the least burdensome adequate naming treatment for one expression and one use. Start only when these four facts are available: the expression, the governed value or relation, its subject pattern, and the proposed naming use.
+Use F.8 after the subject is known and a project must choose the least burdensome adequate naming treatment for one expression and one use. Before deciding, establish the expression, the governed value or relation, its subject pattern and the proposed naming use. If you still have to propose the wording or identify the use, start at §4.
 
 Typical triggers include:
 
@@ -75,7 +75,7 @@ Treat mint-or-reuse as a decision about an already recovered subject, not a vote
 3. the subject pattern that defines or tests that value or relation; and
 4. the proposed naming use.
 
-Recover missing facts through the pattern that governs the subject. Where several expressions seem adequate, try each in the instructions and citations the readers will use. Can they still identify the right subject, distinguish its uses and find the grounds they need? Retain only treatments that preserve those distinctions. A local phrase may suffice.
+If the expression or use is missing, look at the instruction or citation the name must serve, or ask the requester for their proposed wording and use. When the wording is yours to devise, form a candidate from the distinction the reader needs in that sentence (F.18 §4.3). For an unsettled subject, use §0. To find the pattern that defines or tests it, use E.11.FIND. Try even a single candidate in the instructions and citations the readers will use. Can they still identify the right subject, distinguish its uses and find the grounds they need? Retain only treatments that preserve those distinctions. A local phrase may suffice.
 
 **When is a maintained name worth the work?** Compare the same expected uses over the same period. Count the work of settling the name once, learning it for each new reader who needs it, resolving ambiguity at each use, and finding and revising affected uses at each change. Include the cost of moving existing users to a different name. A shared definition can spare many explanations while adding work to keep its references current.
 
@@ -333,13 +333,13 @@ If the expression still hides the governed object—for example, whether it is a
 
 The `ReviewerRole` case closes with one readable result. The recovered kind is a local `U.Kind` for `U.System` candidates, distinguished by its stable review contribution and tested by its `KindSignature`; any assignment remains separate. The result is:
 
-> Under `PatternReviewReferenceScheme-2026`, use `ReviewerRole` as the Plain designation of `ReviewerSystemRole` for local review-method prose. Independent authors must keep the designation stable across review manuals. No existing name or alias serves, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
+> Under `PatternReviewReferenceScheme-2026`, start from the expression `ReviewerRole`. For the local review manuals propose **reviewer (system role)** [`ReviewerSystemRole`]. Under the criterion in F.4 §7.2 the system compares the pattern claims with each selected scale and returns a reasoned judgement. Independent authors must keep the designation stable across review manuals. No existing name or alias serves, so select `openDurableNamingSettlement`: A.2 and C.3 continue to govern the kind, F.5 governs its designation, and F.18 supplies the durable settlement. Reopen it if the proposed use becomes evidential, status-bearing, access-related, source-facing, published, or cross-local, or if another change of use or audience exceeds this local settlement's scope.
 
 This naming result needs no decision occurrence or result episteme. If a later claim must cite, replay, or assign accountability to the decision, use §4.5. No naming-decision governor is available in this case, so that branch returns `missing-governor` rather than inventing `ReviewerSystemRoleNamingDecision-2026-07-31`.
 
 C.11 applies only to a genuine local choice among available options. To identify who made a naming decision, establish the deciding System or the participants who jointly made it at the scale of the claim. Use A.13 for the performers, A.15.1 for the dated decision Work and F.6 for any precise attribution of a contribution to its performer's assignment.
 
-`EvidenceRole` stops earlier and does not enter F.8. The known subject is `ReviewReport-82 : U.Episteme`, proposed for evidence use concerning an adequacy claim. Still missing are the target claim and polarity, the evidence-use relation and relation kind, the provenance and any assurance or reliance use, including a validity window when that use depends on it, and one subject pattern that defines the relation. Apply that pattern and keep the wording local until those facts are recovered.
+`EvidenceRole` stops earlier and does not enter F.8. The known subject is `ReviewReport-82 : U.Episteme`, proposed for evidence use concerning an adequacy claim. Still missing are the target claim and polarity, the evidence-use relation and relation kind, the provenance and any assurance or reliance use, including a validity window when that use depends on it, and one subject pattern that defines the relation. Look in the request and the passage citing the report for the conclusion at issue. If you are proposing a use, find a judgement the reviewer made and propose a claim about the subject they assessed, within the scope of their comparison. Check separately whether anyone offered the report for that claim. Trace what in the report could support or challenge it, and under which conditions (F.5 §5.3, A.2.4). Apply the relevant pattern and keep the wording local until the required facts are recovered.
 
 `PatternReviewReferenceScheme-2026` may interpret the source wording, but the review label creates no evidence relation, system-role kind, description, assignment, authority, or publication. No `SchemeSenseCell`, `LocalSenseBasisRelation`, or selected Structure is needed merely to record this stop.
 

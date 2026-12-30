@@ -3,7 +3,7 @@
 | Working question | Start or return | First result |
 | --- | --- | --- |
 | How can the required contributions supply the receiving answer together? [Which records may we send and who can act?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain) | `SIE.13` | `SemanticIntegrationPackage@Use`, a permitted partial result, or the question still unresolved or the condition that requires a stop |
-| What use and loss boundary govern the integration? | `SIE.1` | `SemanticIntegrationUseContract@Use` |
+| What must the recipient establish or do? Which distinctions can we omit without changing that result or its required grounds? | `SIE.1` | `SemanticIntegrationUseContract@Use` |
 | What does each source mean and own? | `SIE.2` | `SourceSemanticInventory@Use` |
 | Are the available models adequate, or what content must change? | `SIE.3` when adequacy is unsettled | `UseFitSemanticModel@Use` or the condition preventing a model result |
 | Which endpoints correspond or remain incompatible? | `SIE.4` | `QualifiedCorrespondenceSet@Use` |

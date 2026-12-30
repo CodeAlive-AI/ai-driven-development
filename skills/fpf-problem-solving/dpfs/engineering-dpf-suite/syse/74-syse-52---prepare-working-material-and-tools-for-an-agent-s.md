@@ -23,7 +23,7 @@ Unabridged source material can preserve distinctions that a summary loses, but c
 
 #### SYSE.52:4.1 - Recover the next use and its consequential inputs
 
-Start from what the performer will do with the material and who will use the result. Which decisions are settled for this work? Which are still theirs to make? For each open decision ask what could lead to a different answer or a different reason for the same answer. Find what the performer already knows and what they could still find out before choosing.
+Start from what the performer will do with the material and who will use the result. Which decisions are settled for this work? Which are still theirs to make? Try the first operation still due, including any requested explanation or reconstruction. Trace the result back to the facts and earlier choices it uses. Vary one within the assignment and check whether the answer, the action or a reason for it would change. Find what the performer already knows and what they could still find out before choosing.
 
 Recover the instructions, facts, source and tool results, outstanding attempts and permissions that matter to those questions. Include subject, source, time, edition and uncertainty where they affect use. Keep a decision already made with the grounds for carrying it forward. If the performer is to decide independently, preserve what lets them make the judgement. A previous choice can be useful evidence about earlier work. When making notes for yourself, include what would lead you to reopen the decision and where you could check it.
 
@@ -33,7 +33,7 @@ For explanatory or Method material, EXD.1 can identify the receiving question an
 
 #### SYSE.52:4.2 - Choose what remains exact, summarized, reachable or absent
 
-Try the proposed summary against the assignment. Could it describe two situations in which the performer would need different actions or different grounds? Keep what distinguishes them or provide a way to recover it in time. Where actions can substitute for each other, try the whole range of situations that still look alike to this performer ([SYSE.43:4.1](65-syse-43---maintain-external-memory-for-continuing-work.md#syse4341---choose-the-receiving-use-and-retained-content)). If the sources themselves leave alternatives open, preserve that uncertainty and the means to investigate it.
+To make a first short version, retain the assignment and try continuing with only the contributions §4.1 showed you would need. Compare with the original, trying omissions together as well as separately. Could it describe two situations in which the performer would need different actions or different grounds? Keep what distinguishes them or provide a way to recover it in time. Where actions can substitute for each other, try the whole range of situations that still look alike to this performer ([SYSE.43:4.1](65-syse-43---maintain-external-memory-for-continuing-work.md#syse4341---choose-the-receiving-use-and-retained-content)). If the sources themselves leave alternatives open, preserve that uncertainty and the means to investigate it.
 
 Compare two ways of shortening a model request. In one, hide only older tool returns, retaining the rest of each turn. In the other, summarize earlier work and retain recent turns in full. Can the model still tell what was requested, what happened and what remains unknown? A short record of those facts can suffice when neither the full history nor an interpretation of it is needed.
 
@@ -60,7 +60,7 @@ Put the selected material and usable tools within reach of the named performer. 
 
 #### SYSE.52:4.4 - Exercise, revise and localize loss
 
-Try the task with what the performer can actually see and do. An existing observation can suffice. When the result is uncertain and consequential, compare the prepared view with a feasible fuller view or a simpler record of the needed fields. Can the performer recover what bears on the choice, make it on those grounds and recognize when to stop? Check where an answer came from. If the performer supplied a missing fact from memory, the next person or a fresh run of the model might lack it.
+Try the task with what the performer can actually see and do. An existing observation can suffice. When the result is uncertain and consequential, compare the prepared view with a feasible fuller view or a simpler record of the needed fields. Can the performer recover what bears on the choice, make it on those grounds and recognize when to stop? Check where an answer came from. When you need to establish what the material itself supplies, compare otherwise similar attempts with the passage present, absent or replaced by a plausible alternative. Check which reading the performer used before pointing to the difference. Account for clues in the rest of the material and avoid giving away a later answer (§§4.1–4.2, SYSE.46 §4.2). If the performer supplied a missing fact from memory, the next person or a fresh run of the model might lack it.
 
 Include a source revision, a consequential exception, an unresolved effect and a lost-fallback challenge where they matter. Supplying the missing exact field can distinguish input loss from a bad assistance rule or ignored model proposal. Restore the material needed for the supported continuation, then re-exercise the dependent step.
 
@@ -106,7 +106,7 @@ A second challenge changes which procedure edition the service identifies for th
 
 ### SYSE.52:6 - Bias-Annotation
 
-A familiar author may reconstruct an omitted condition from memory and miss the actual input's defect. A strong model may invent a reasonable operation that the supplied text never taught. Check whether the needed grounds and permitted actions can be recovered, including rare exceptions that would change the next step.
+A familiar author may reconstruct an omitted condition from memory and miss the actual input's defect. A strong model may invent a reasonable operation that the supplied text never taught. Check access to the grounds and permitted actions. If the passage’s own contribution is in doubt, compare what the performer can recover with and without the passage, or after replacing it (§4.4). Include rare exceptions that can change the next step. Separate what the passage supplied from what the performer already knew or devised.
 
 ### SYSE.52:7 - Conformance Checklist
 

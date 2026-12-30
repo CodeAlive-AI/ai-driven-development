@@ -63,7 +63,7 @@ team chooses the subsequent engineering or development work.
 
 #### MDPE.11:2.2 - Recover what exists before Work
 
-For the performance in question, recover the relevant starting conditions.
+Take the passage at issue. For a past performance match the score, settings, rehearsal or players’ recollection to that occasion. Check what the performer had learned or could consult by the time of the entry. For a proposal, walk through the entry and locate the material, support and latitude each performer would need. Use the questions below to fill any gaps.
 
 | Before-Work position | Question |
 | --- | --- |
@@ -105,7 +105,7 @@ To explain a past choice, compare what was fixed, left open and available to the
 
 #### MDPE.11:2.5 - Identify what interpretation or material was realized or changed
 
-At a significant point in the passage or after it, examine the questions that bear on the receiving use.
+At a significant point or afterwards, compare what was prepared (§2.2) with what reached the performers and what they produced. Follow any difference back to where it arose. Check when an edit took effect, for instance, before crediting it with a change you hear (§4.2). Use the questions that bear on the task.
 
 1. Which prepared material was used or interpreted?
 2. What material or operative constraints, if any, were generated, selected, transformed or revised during the performance?

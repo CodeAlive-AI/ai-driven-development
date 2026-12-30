@@ -1,6 +1,6 @@
 ## Engineering.Reference:5 - What should a small engineering team develop, obtain, or delegate?
 
-When you decide which operations to keep and which to entrust to others, work back from what you want to be able to do afterwards. Which decisions will you face again? What will you need to know or be able to change then? Include the means of doing so in the alternatives you compare.
+When you decide which operations to keep and which to entrust to others, work back from what you want to be able to do afterwards. Try the next order without the current supplier. Also try a change in how the customer works, even if the order stays the same. If the change could coincide with the supplier’s departure, try handling it without that supplier. If the customer asks for something different, check what would help in use and what the team has already promised. Follow the choices the team would have to make again and trace the information, skills and permissions each would need. Include the means of doing so in the alternatives you compare.
 
 For example, a startup wants better engineering results and a stronger ability to compete. It is considering staff development, recruitment, providers, a method or platform change, and a different allocation of work among people, AI and robots.
 

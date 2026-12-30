@@ -11,7 +11,7 @@ RMP.1 first distinguishes:
 - an unresolved question about road-salt transport, groundwater, an outfall change, seasonality or sensor drift. If the inquiry satisfies all four research conditions, frame it in a ResearchQuestionBrief.
 - a missing measurement, source, site condition or permission that prevents a research-boundary judgement still needed. State which judgement remains open and what would settle it.
 
-For a qualifying brief, use sufficient existing evidence. If the explanatory question remains open, compare an attainable field study across places and times, a synthesis of sources or a justified combination with the course of commissioning no new study. Apply a routine monitoring or instrument-repair method directly when it supplies the needed result.
+For a qualifying brief, use sufficient existing evidence. If the explanation remains open, trace the proposed sources to where and when they could affect the stream. Look for comparable sites or times outside one source’s reach. If a change in the sensor could mimic the pattern, seek an independent measurement of the same water. Check which explanations each comparison could still leave open. Compare an attainable field study across places and times, a synthesis of sources or a justified combination with the course of commissioning no new study. Apply a routine monitoring or instrument-repair method directly when it supplies the needed result.
 
 | Changed supplied value | RMP.2 disposition |
 | --- | --- |
@@ -26,7 +26,7 @@ Citizen researchers can use any of these branches. Obtain permission for site en
 
 ### RMP.Application:2.1 - Preserve the comparison when the field situation changes
 
-For the selected field design, RMP.3 specifies the reach and sample location, hydrological condition and time, requirements for the measurement and records of access, weather and calibration. Use a qualified existing measurement that fits those requirements, or define the operation needed to obtain one. The residents can use an applicable laboratory result directly.
+For the selected field design, use RMP.3 to specify the reach, sampling point, hydrological conditions and time. Use the salinity differences the study must distinguish to establish how much measurement uncertainty the comparison allows and which measurement procedures stay within that limit. Specify which records of access, weather and calibration will let others interpret the readings. Use a qualified existing measurement if it supports that comparison, or define how to obtain one. The residents can use an applicable laboratory result directly.
 
 Suppose the reference reach becomes inaccessible during an informative thaw while a downstream observation remains possible. Check whether an existing measurement covers the needed reference site, time and conditions. If none does, the original pair is incomplete. Preserve the downstream observation and the reason the reference is missing. If a new design is needed, use RMP.2. A dry-weather sample requires its own comparability grounds.
 

@@ -31,7 +31,7 @@ Diagnosis can also become an uncontrolled sequence of restarts and configuration
 
 #### SYSE.38:4.1 - Establish the failed task and actual impact
 
-Recover the requested result, what the service agreed to provide, the attempt identifier, the relevant configuration and the time of the observations. Compare the user’s report with the controller’s account and the state of the target. Ask which result would help now. Someone trying to finish an interrupted task may be able to use an alternative. Someone investigating what the first attempt changed needs evidence about that attempt.
+Recover the requested result, what the service agreed to provide, any attempt identifier, the relevant configuration and the time of the observations. If no reference came back, match the caller’s request and timing against provider records and possible effects. Keep competing matches open (SYSE.26 §4.3). Compare the user’s report with the controller’s account and the state of the target. Ask which result would help now. Someone trying to finish an interrupted task may be able to use an alternative. Someone investigating what the first attempt changed needs evidence about that attempt.
 
 Check whether the original request is still in force. A late result can still be useful even though the service missed its promised time. If the user has since cancelled the request, find out what may still run and what the cancellation terms allow you to stop, retain or undo.
 
@@ -41,7 +41,7 @@ Use the shared operating account when several participants need a common underst
 
 #### SYSE.38:4.2 - Reduce impact within a known boundary
 
-Select a useful mitigation within the applicable risk limits, granted permission and current state. It may restrict new work, preserve an old serving path, isolate a failed component or use an already qualified alternative. State what remains unavailable or degraded.
+Work back from what would still help (§4.1). For a missing contribution try restoring it, substituting an available one or postponing work that competes for it. Follow the effect on other users too. Select a useful mitigation within the applicable risk limits, granted permission and current state. It may restrict new work, preserve an old serving path, isolate a failed component or use an already qualified alternative. State what remains unavailable or degraded.
 
 Before repeating work, look for a result you can already return. If work is unfinished, identify the last change you can confirm and ask which pending operations could still take effect. For the repair you are considering, what would happen if the earlier operation finished just before it? What if it finished afterwards? Include partial changes and anything another user has done since.
 
@@ -51,7 +51,7 @@ Use SYSE.34 for uncertain data effects and SYSE.41 for partial deployment. Befor
 
 #### SYSE.38:4.3 - Discriminate plausible explanations
 
-Form competing explanations for the observed failure and identify what would distinguish them. Use available read-only evidence when it suffices. A bounded, qualified experiment may be worthwhile when it could improve the recovery decision or the grounds for a needed causal claim.
+To propose explanations, follow the user’s attempt through the operations it requires (§4.7). At each step, could the input, the work, the result or the report have failed despite what you can confirm? Which observations could still distinguish those possibilities? Use available read-only evidence when it suffices. A bounded, qualified experiment may be worthwhile when it could improve the recovery decision or the grounds for a needed causal claim.
 
 Compare observations at the relevant path boundaries. Long queue waiting and short execution suggest a different problem from immediate admission followed by a dependency timeout. A correlation with a recent change is a lead, not proof that the change caused the failure.
 
@@ -85,7 +85,7 @@ Use SYSE.25 when the platform's supported path needs a product improvement and S
 
 Use the task's causal path to choose observations. An accepted request may wait before dispatch, execute on a worker, call a dependency, commit an effect and return a result. A missing result can arise at any of those boundaries. Find the last boundary at which the particular attempt is known to have progressed and the next boundary for which evidence is missing or adverse.
 
-Build competing explanations at that boundary. If a worker has started but no dependency response arrives, consider a call that was never sent, an unavailable route, refused access, slow execution and lost response. Choose an observation that separates consequential alternatives. A local successful ping cannot establish that the application identity can perform the required database operation. A diagnostic call through the application's actual route can be more informative, but its side effects and added load must be acceptable. Keep suggestive evidence distinguishable from an observation that rules out an explanation.
+Build competing explanations at that boundary. If a worker has started but no dependency response arrives, consider a call that was never sent, an unavailable route, refused access, slow execution and lost response. Trace each explanation to a result it predicts at the next relevant handover. Look for independent evidence there. Check whether any missing record would have been made and retained if the event had occurred. A local successful ping cannot establish that the application identity can perform the required database operation. A diagnostic call through the application's actual route can be more informative, but its side effects and added load must be acceptable. Keep suggestive evidence distinguishable from an observation that rules out an explanation.
 
 Use reduction when the path is large. Compare a known working and failing population for one consequential difference, or inspect a boundary dividing the path into two regions. A successful response from the middle can eliminate some upstream explanations only for the work the response establishes for that attempt. A failing response from a substitute environment may expose a defect while leaving the production incident unexplained. Preserve a bounded repeatable case when one exists, so invasive experiments can move to a suitable environment under SYSE.33.
 
@@ -93,7 +93,7 @@ Choose mitigation by what it can restore, not by the elegance of its diagnosis. 
 
 If losing a reply prevents recovery, [compare ways to resume](47-syse-26---design-a-supported-platform-use-path.md#syse2643---make-progress-result-and-uncertainty-distinguishable). Can the caller retrieve the original outcome, or can the provider ensure that an authorised repeat completes the work without duplicating its effects? Keep the link from the attempt to its effects and result as long as recovery or a required account of the attempt needs it. Test duplicate requests and concurrent callers. An identifier in a log alone neither prevents duplicate execution nor recovers the result.
 
-Build recovery procedures from observed states and allowed transitions. For each relevant partial state, determine what can be inspected, which continuation is safe, which prior state remains usable and what evidence completes the user's task. Use applicable exercises of interruption states, including loss of the controller while the target continues, and exercise any consequential state they leave uncovered. Keep access, dependency availability and recovery capacity within the supported operating arrangement. A dormant script with expired credentials cannot provide a return. Use the exercise results to improve the procedure and the observations it needs.
+Build recovery procedures from observed states and allowed transitions. Group partial states by what the responder can establish in time. Try the same first instruction throughout each group (§4.2). Follow its possible effects, update the groups as observations become available and check that a permitted continuation or return can still deliver the result and its evidence. Use applicable exercises of interruption states, including loss of the controller while the target continues, and exercise any consequential state they leave uncovered. Keep access, dependency availability and recovery capacity within the supported operating arrangement. A dormant script with expired credentials cannot provide a return. Use the exercise results to improve the procedure and the observations it needs.
 
 Use the rules of the operation itself to establish which effects can still occur and when a repeat would be permissible.
 

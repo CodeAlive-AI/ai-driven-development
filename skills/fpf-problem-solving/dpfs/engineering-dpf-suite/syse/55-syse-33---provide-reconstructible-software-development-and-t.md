@@ -57,7 +57,7 @@ For either mechanism, define the operation's bounded target, permitted changes a
 
 #### SYSE.33:4.4 - Provide isolation, lifetime and assistance
 
-Give each independent attempt enough isolation to protect the meaning of its work. This may concern files, database rows, queues, network names or whole resources. Shared use is possible when the interference conditions are understood and controlled.
+Follow each attempt’s reads, changes and cleanup into shared resources. Try interleaving them so one attempt changes what another reads. Separate or schedule the conflicting operations unless that interaction is part of the test. This may concern files, database rows, queues, network names or whole resources. Shared use is possible when the interference conditions are understood and controlled.
 
 Before resetting an environment, identify what starts anew and what the user expects to resume. For an independent attempt, use fresh resources or restore the agreed starting state. Isolate earlier effects that could change the answer. Keep the previous attempt’s evidence separately where authorized. For a test of recovery after interruption, preserve the partial effects the next operation will encounter. Check the starting state before attributing an outcome to the candidate.
 
@@ -77,7 +77,7 @@ Give the recipient the description and procedure, lifetime and support arrangeme
 
 #### SYSE.33:4.6 - Choose a fidelity boundary and make reconstruction converge
 
-Could two different faults give the same observation here but call for different repairs? Find where their effects would differ and make that difference observable. For each interaction, check which differences matter. For a data store these can include how it compares values, which concurrent changes a reader can see and what survives a restart. Choose the actual dependency, a substitute that preserves the relevant behaviour or, where the answer is independent of it, neither. Keep a simpler environment for the questions it can settle.
+Follow one input to the result the test must establish and then to the observation. At each handover try a change that could spoil the result or hide its loss. If two accounts fit the observation but call for different repairs, compare what each predicts before the next handover. Arrange a separate observation there if it distinguishes them. For each interaction, check which differences matter. For a data store these can include how it compares values, which concurrent changes a reader can see and what survives a restart. Choose the actual dependency, a substitute that preserves the relevant behaviour or, where the answer is independent of it, neither. Keep a simpler environment for the questions it can settle.
 
 When several tests need the same conditions, make them available as a supported environment profile. State what the tests can establish there. Derive profiles from shared configuration where feasible and retain the differences that affect the conclusion. Compare the cost of one environment for all the tests with the risk that differences between environments invalidate a comparison.
 
@@ -99,7 +99,7 @@ For environment t7 the team identifies the application package, browser, runtime
 
 The provisioner creates the resources and loads two addresses that differ only by a final line feed. The team observes the effective runtime and database settings. On each record the operator changes only the street number. The test compares the intended text with the submission, reads back the acknowledged version and reopens it in a fresh session. The form indicates whether a break follows the first line, as in SYSE.34 §5.1. At each observation both texts match the expected edit, including which one ends in a line feed. The team repeats the test in a fresh environment t8 from the same initial values without copying the developer’s home directory or t7’s modified rows.
 
-Controlling both suspected differences can restore a usable test while leaving the cause of the original failure open. To distinguish those explanations, examine the original runtime records and the order of writes, or vary one condition at a time where that can settle the question. The two environments let the team make the same comparison despite their different resource identifiers. A later performance claim would need a new qualification of capacity and load; this successful functional test does not supply it.
+Controlling both suspected differences can restore a usable test while leaving the cause of the original failure open. Examine the original runtime records and the order of writes. Vary one condition at a time in a new trial if that can separate their effects. To explain the earlier failure, establish which conditions and sequence applied then or show why the same explanation holds across the remaining possibilities. The two environments let the team make the same comparison despite their different resource identifiers. A later performance claim would need a new qualification of capacity and load; this successful functional test does not supply it.
 
 A fast local substitute compares text differently from the production database. Keep it for splitting and rejoining text in memory. To test persistence, use a database with the intended comparison rules and include text on which the two comparisons disagree.
 
@@ -107,7 +107,7 @@ The team next changes the configured test-service endpoint from one authorized s
 
 | Adverse observation | Correct interpretation | Bounded response |
 | --- | --- | --- |
-| Creation times out; a check of this attempt confirms that the worker exists and the database has not been created. | The attempt partially took effect. | Reuse the identified worker and create the missing database only under qualified replay conditions. |
+| Creation times out; a check of this attempt confirms that the worker exists and the database has not been created. | The attempt partially took effect. | Reuse the identified worker and create the missing database only under qualified replay conditions that also cover any original request still able to take effect. |
 | Lookup itself is unavailable. | Resource state is unknown. | Restore observation or obtain assistance before another potentially duplicating creation. |
 | The database exists but the fixture-loading permission is absent. | Infrastructure exists; the test environment is not usable for its named task. | Return the permission gap. |
 | A declaration requests the new endpoint, but the process uses the old one. | Desired and actual state differ. | Repair the application/reconciliation step and re-exercise the dependency. |
@@ -119,7 +119,7 @@ The next user can reconstruct the environment and exercise the task without depe
 
 ### SYSE.33:6 - Bias-Annotation
 
-A familiar workstation can become an accidental standard, while a production-like environment can be assumed necessary for every task. Inspect which conditions affect the question. Automation can also make provision failures less visible by reporting success before access, fixture loading or a dependent service has been exercised.
+A familiar workstation can become an accidental standard, while a production-like environment can be assumed necessary for every task. Follow the task to the result the user needs. Could this setup hide a difference that matters there (§§4.1, 4.6)? Automation can also make provision failures less visible by reporting success before access, fixture loading or a dependent service has been exercised.
 
 ### SYSE.33:7 - Conformance Checklist
 

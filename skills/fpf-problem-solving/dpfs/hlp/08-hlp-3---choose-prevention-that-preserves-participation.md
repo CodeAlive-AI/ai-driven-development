@@ -1,7 +1,7 @@
 ## HLP.3 - Choose Prevention That Preserves Participation
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.3:1 - Problem frame
 
@@ -27,7 +27,7 @@ If the relevant action is the same for all findings, consider making it availabl
 
 #### HLP.3:4.2 - Keep the outcome observable when contact changes
 
-Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Which contact might success remove? Which contact might a burden make impossible? Which new participants might access bring in?
+Begin with the people and activities the measure could affect, including people who would never seek the service. Specify when they enter the comparison and whose later experience is relevant. Follow the route by which a benefit or a difficulty would become known under each alternative. Start with a source you could use and trace what would bring each person to its notice. A class attendance list, for instance, can lose sight of someone who changes classes, no longer needs help or cannot return. Check whose later experience the source would miss and who might appear for the first time.
 
 Before the last contact that could disappear, seek an acceptable independent way to learn about later health and participation. Agree with the person what can be learned, by whom, when and with what right to decline. Check access and burden for the very groups likely to go missing. If contact itself supplies help, specify that help in the comparison. Preserve a route to needed care irrespective of participation in evaluation.
 
@@ -43,7 +43,7 @@ Test what the separate counts already settle [on the unit that matters](../../se
 
 Count a confirmed joint success only with evidence that both conditions held together as required. For bounds on actual successes with incomplete follow-up, start with the known joint successes. For the upper limit add at most the unresolved cases that could still meet both criteria. With only separate totals on the same population, use confirmed successes on each criterion in the lower bound above. For the upper bound, allow every unknown to be favourable. A missing report establishes neither loss of opportunity nor harm.
 
-What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, what could raise the lower bound to that minimum or bring the upper bound below it? Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
+What do the bounds settle for each decision and each question about health and participation? A minimum is met if the lower bound reaches it and missed if the upper bound falls short. Otherwise, for counts, work out how many more successes the lower bound would need to reach the minimum. For a negative finding, work out how many possibilities must be excluded to bring the upper bound below it. Check what a further report could settle before asking for it. Seek only the evidence still needed for a decision, a separate finding or a required check. Link observations only when necessary and permitted for that purpose. Respect each person's choice about further contact. If the answer remains open, limit the claim to what the bounds establish.
 
 #### HLP.3:4.4 - Return to the choice of protection
 

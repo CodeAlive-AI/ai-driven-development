@@ -39,7 +39,7 @@ Establish what the participant wants to do and what conditions affect it. Offer 
 
 #### CB.3:4.1 - Recover where entry becomes difficult
 
-Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only what could affect participation or help establish what you need to know about the attempt.
+Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they understood or need to know, and where they stopped or expect difficulty. For a first visit, trace how someone could reach the activity from the invitation or other point of entry. Use an existing demonstration where it suffices (§4.3). If a trial is due or a doubt remains that it could settle, walk through the relevant path with the person’s permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only what could affect participation or help establish what you need to know about the attempt.
 
 Compare the person's account with the arrangement they actually encounter. A link can work for the organiser and fail for an outside participant. A newcomer can understand the instructions yet expect that a basic question will be mocked. A returning member can have a valid account but no longer have the time required by an old responsibility.
 
@@ -67,7 +67,7 @@ For each available option, make the requested effort and available response conc
 
 Trace an entry demand to the action it protects. A technical intervention may require demonstrated competence and permission. A private case discussion may require an agreed disclosure boundary. A requirement to publish a long biography before reading an ordinary reference may add no useful protection.
 
-Remove or reduce unnecessary effort. Put the first action near the invitation, explain unfamiliar terms with an example, avoid asking for the same information repeatedly, and let people obtain the relevant material in a usable form. Preserve requirements whose removal would make the contribution unfit or impermissible. If the organiser does not control a needed access condition, obtain a decision from its owner or return the limitation.
+Remove or reduce unnecessary effort. Put the first action near the invitation, explain unfamiliar terms with an example, avoid asking for the same information repeatedly, and let people obtain the relevant material in a usable form. Keep safeguards needed for the work and respect the rules and agreements in force. Trace a restriction on access to what prevents entry or who set the terms. If a change is beyond the organiser’s authority, seek it from those who can make it or explain what still prevents entry.
 
 Establish whether the path works under the participant’s conditions. Can they find the material, understand the first request and reach the promised help? Include the language, device, schedule, physical access or confidentiality condition that caused the difficulty. An existing demonstration may cover the participant’s situation if the relevant access and action are available on the same grounds. Try the participant’s own path when a remaining difference can change the answer, or a trial was commissioned.
 
@@ -117,7 +117,7 @@ A second repairer wants help but cannot publish the customer's material. A willi
 
 A third newcomer is experienced in diagnosis and offers to lead a discussion. The organiser establishes that the person has not facilitated a case clinic before. They prepare a small session with an experienced host, practise the clarification/advice boundary and agree which work the host will retain. Subject expertise makes a valuable contribution without proving readiness for every organising responsibility.
 
-The repaired entry is a set of relevant choices. The organiser establishes which routes are available. If they promise several people support at once, their separately usable routes must still work together with the help available. Counting three public profiles would conceal the different results.
+The repaired entry is a set of relevant choices. The organiser establishes which routes are available. If they promise several people support at once, place each helper’s preparation and participation on the same timetable (CB.9 §4.2). Check that one host can serve both newcomers if both count on that host. Counting three public profiles would conceal the different results.
 
 #### CB.3:5.2 - A first error can lead to another attempt
 
@@ -127,13 +127,13 @@ In a changed case, an established member has mocked newcomers' mistakes. The hos
 
 #### CB.3:5.3 - Return and handover preserve a choice
 
-A volunteer who used to welcome newcomers returns after three months with less available time. The old role included both introductions and checking unanswered questions. The group now has another person for introductions, while question checking remains unsupported. They agree a smaller fortnightly contribution and revise the advertised response window. The returning volunteer receives only the changed material and current contact details.
+A volunteer who used to welcome newcomers returns after three months with less available time. The old role included both introductions and checking unanswered questions. The group now has another person for introductions, while question checking remains unsupported. They agree a smaller fortnightly contribution and revise the response window for new requests. For outstanding requests, they check what the old terms still require and arrange cover or agree a change. The returning volunteer receives only the changed material and current contact details.
 
 If nobody accepts the remaining work, the organiser reduces the offer or obtains another provider. The previous volunteer's membership does not supply an unlimited continuing commitment.
 
 ### CB.3:6 - Bias-Annotation
 
-A growth-oriented account can treat quiet participants as an unfinished version of active contributors. The method instead starts from the person's wanted use and the arrangement's legitimate requirements. Organisers who know the space well can also underestimate unfamiliarity; checking a real entry from the participant's conditions exposes that difference.
+A growth-oriented account can treat quiet participants as an unfinished version of active contributors. The method instead starts from what the person wants to do, the safeguards that use calls for and the rules and agreements in force (§4.3). Organisers who know the space well can also underestimate unfamiliarity; checking a real entry from the participant's conditions exposes that difference.
 
 ### CB.3:7 - Conformance Checklist
 

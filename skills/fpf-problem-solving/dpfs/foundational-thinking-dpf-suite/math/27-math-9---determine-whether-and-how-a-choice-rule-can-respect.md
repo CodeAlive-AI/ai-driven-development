@@ -10,7 +10,7 @@ Use this pattern when a mathematical rule must choose an answer and transforming
 
 Start with one transformation that leaves the supplied input unchanged. Ask which permitted answers it leaves unchanged too. This can exclude a candidate or expose an impossible choice before a selector is implemented. To use a surviving answer across the orbit, check that it respects every symmetry fixing the input and remains permitted on transport to each related input.
 
-The method then constructs a rule from one suitable answer for each represented input orbit. When the symmetries of an input preserve its solution set, uniqueness restricts the solution to their fixed points. A useful result is a compatible choice rule, a restricted candidate to calculate, or a requirement that must change.
+The method then constructs a rule from one suitable answer for each represented input orbit. When the symmetries of an input preserve its solution set, uniqueness restricts the solution to their fixed points. A useful result is a compatible choice rule, a smaller set of candidates to check, or a proof that no rule works. To rule out a selector on an orbit, show that each answer permitted at a representative is moved by some symmetry fixing that input or is carried by some transformation to an answer forbidden at the transformed input (§§4.2–4.3).
 
 The reader needs sets, functions, composition and elementary algebra. MATH.8 supplies group actions, orbits and stabilizers; the definitions needed for the choice argument are restated here. The plane example uses vector length and rotation. If a supplied rule already has the required correspondence, apply it. If the task accepts any answer in the given coordinates and requires no symmetry relation, use an ordinary selection method.
 
@@ -29,7 +29,7 @@ The task is to determine which permitted outputs respect the symmetries of the s
 | One answer and indistinguishable alternatives | A deterministic output may require a distinction absent from the input. |
 | A symmetric problem and its individual solutions | Symmetry preserves the solution set; uniqueness supplies the additional step that fixes an individual solution. |
 | Reduced input and returned coordinates | The transformation used for normalization can affect an output even when the normalized input is unchanged. |
-| Pointwise consistency and other requirements | A rule can satisfy the transformation law while its evaluation is expensive or its values change discontinuously. |
+| Equivariance, cost and continuity | A rule can satisfy the transformation law while its evaluation is expensive or its values change discontinuously. |
 
 ### MATH.9:4 - Solution
 
@@ -63,7 +63,7 @@ For every g in `K_d`, equivariance requires `f(d)=g*f(d)`. This gives the local 
 
 To construct B(d), first obtain the transformations fixing the supplied data, then solve their fixed-point conditions together with membership in A(d). For a finite supplied group and a finite decidable answer set, enumerate those elements and test them. When either is infinite, use an algebraic description or another available construction; a failed finite search leaves the unsearched range open.
 
-If B(d) is empty, no deterministic equivariant rule can answer this input under these requirements. Return the input symmetry and the fixed-output condition that permitted answers fail. This result concerns the supplied data and output requirement; it identifies what a repair must change.
+If B(d) is empty, no deterministic equivariant rule can answer this input under the stated choice law. Give the grounds for emptiness. If there are permitted answers, show that for each of them some symmetry fixing the input moves that answer. The symmetry can differ from one answer to the next. This rules out keeping the same input, permitted answers and choice law together. Check which of them the use allows you to change (§4.5).
 
 If the original problem has a unique permitted answer y and the relation carries it to a permitted answer for each g in `K_d`, uniqueness forces each `g*y` to equal y. The fixed-point equations can therefore restrict or find that answer. Establish existence and uniqueness on the range used by this deduction. With several permitted answers, the fixed-point calculation gives candidates at this input. Test their transport in :4.3 to find a choice compatible throughout its orbit.
 
@@ -89,11 +89,11 @@ If a normalization procedure instead supplies h with `h*d=d0`, return `h^-1*y0`.
 
 If a direct formula works, check membership in A(d) and equivariance. For a finite input set closed under the action, try constructing the rule **from a finite set of group generators**. Link each input d to its image under each generator g. Choosing y at d forces `g*y` at the other end. With a bijection, use its inverse to go back. Connected components are orbits. The links give the entire law since respecting each generator and its inverse gives the law for every product.
 
-**How much has to agree?** In each component start anywhere. Try one permitted answer there. Follow a spanning tree, carrying that answer to each input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. With no survivor, that component alone defeats the rule. Try the other starting answers before concluding that none works. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
+**How much has to agree?** In each component start anywhere. Try one permitted answer there. Use a spanning tree to carry that answer to each input. If you need to build the tree, follow the links from each newly reached input, starting with the chosen one. Keep the first link by which you reach each new input. Check permission at every input and agreement on every link, including loops and other ways to reach the same input. A failure excludes this starting answer since every step was forced. A pass gives the rule throughout the component. If no starting answer survives, that component alone defeats the rule. To establish this, check a complete finite list or give an argument covering every permitted starting answer. The survivors are exactly T(d0) in :4.3. In :5.4 two routes disagree on how to name two positions but agree on the one we need.
 
-This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, find a root from which all sites in the component are reachable in the given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
+This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, start at a site from which all sites in the component are reachable in the given directions. If you need to find such a root, try each site in turn, following links only in their given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Start another tree at an unreached site until the trees cover the component. Try the permitted root answers together and check every link, including those between trees. The number of combinations can grow as a product of the menu sizes. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
-For V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
+For one tree per connected component, V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
 
 **What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. This suffices mathematically. Draw once and propagate. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
 
@@ -103,7 +103,7 @@ For a larger or infinite range give a formula or other grounds for the compatibl
 
 
 
-A supplied distinguished attribute can reduce the stabilizer. Include the attribute and its transformation in the new input, then check the fixed-output and orbit-admissibility conditions affected by that change under :4.2–4.3. The marked-cycle case below constructs such a rule.
+If there is no permitted answer at an input, check what excludes the candidates. If a proposed answer fails on transport, identify the transformed input and the restriction its transported value violates (§4.3). Try any remaining candidates before concluding that none works. Check which restrictions the task allows you to revise. To repair a failure caused by a symmetry that fixes the input but moves a proposed answer, look for an attribute that changes under that symmetry, such as a physical mark on one position. Establish that the chooser is allowed and able to use it in time. This can reduce the stabilizer. Include the attribute and its transformation in the new input, then check the fixed-output and orbit-admissibility conditions affected by that change under :4.2–4.3. The marked-cycle case below constructs such a rule.
 
 A different output may retain the alternatives the input leaves open. When the full solution relation is preserved as in :4.1, returning A(d) respects its induced transformation. A uniform distribution on finite nonempty A(d) then does too, if a distribution is the requested result. Sampling a single value is a further calculation with its own randomness and comparison requirement.
 
@@ -202,7 +202,7 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 A fixed-output calculation can prevent work on an impossible selector and identify what information or output change would make it possible. Where a compatible answer exists, the orbit construction turns it into a reusable rule for related inputs.
 
-Different representatives can support different valid rules. Their evaluation cost, continuity and usefulness for a receiving task can differ even when each satisfies equivariance. The mathematical construction supplies a comparison basis; the receiving requirements select the rule.
+Even at one representative, different admissible choices that pass the transport test can give different valid rules. Their evaluation cost, continuity and usefulness for a receiving task can differ even when each satisfies equivariance. Rule out any that violate a stated restriction. If a further choice matters in use, compare the remaining rules on the intended inputs, checking how their cost and sensitivity affect the next operation. Several can still serve.
 
 ### MATH.9:10 - Architectural Rationale
 

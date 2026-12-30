@@ -4,7 +4,7 @@
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, stop without folding. Make the actual contributors recoverable. A separate ContributorSet result is optional.
+**Use this when** you need an aggregate such as total mass, an overall risk measure or a mean score. State what the aggregate must mean and which contributors it covers. Resolve the fold and its conditions, then check the inputs. If separate measures already answer the receiving question, omit the fold unless the aggregate or the calculation itself is also required. Make the actual contributors recoverable. A separate ContributorSet result is optional.
 
 ### A.19.ULSAM:0 - At a glance (didactic, informative)
 
@@ -128,7 +128,7 @@ For example, sum the admitted masses of boxes A and B twice under the same group
 
 - **Identify the fold and its governing conditions.** The fold is the aggregation rule; ΓFoldRef identifies the selected rule. `GammaFoldSlot` MUST be resolvable to `CGSpecSlot.Γ_fold` routing or a pinned override. A calculation can still have occurred without that citation, but its conformance and reuse basis remain unresolved until the rule is recovered.
 - **Comparability of the inputs.** If the fold needs normalized readings, recover them and what normalization preserves. Where needed, apply UNM upstream to available source readings and cite the effective pins in Audit. UNM cannot supply a missing observation.
-- **Keep separate measures when sufficient.** If separate measures answer the receiving question, keep them separate. Use `CPM` for a needed comparison and `SelectorMechanism` for a needed selection, under their declared partial-order and set-return rules. A fold can discard distinctions; state which distinctions the declared fold preserves and loses.
+- **Keep separate measures when sufficient.** If separate measures answer the receiving question, keep them separate. Check independently whether an aggregate is also due. Use `CPM` for a needed comparison and `SelectorMechanism` for a needed selection, under their declared partial-order and set-return rules. A fold can discard distinctions; state which distinctions the declared fold preserves and loses.
 - **Recover the actual contributors.** The bound input and the selection rule used in the calculation may already establish which entries the application folded. Use the optional ContributorSet output when it supplies needed recoverability. Suppose the maximum was taken over entries A = 5 and B = 3. Computing the maximum on A alone gives 5 again. An account of the original operands includes both entries. If the question is which entry attained the maximum, A answers it. An implementation may use an index to find the maximum over a specified collection. Which records it physically accessed is a separate question about the execution. Equal numbers from different contributors remain distinct measures: two boxes each measured as 2 kg contribute twice to their total, rather than collapsing to the bare set {2}. Conversely, copying the assertion about one box does not make two boxes or authorize counting its mass twice. Any ordering, multiplicity or weight consumed by the fold must be declared in its grouping basis or rule. Excluding a contributor may change a total into a partial total; retain that distinction in the result instead of treating missing input as zero.
 - **Time-fold is a specialization, not a loophole.** The base ULSAM declares `Γ_timePolicy` and allows time-fold only via explicit windowing policy. If a project needs an explicit `FoldTime_Γ` operator, declare it with its additional operation and arguments, preserve inherited meanings and test the claimed extension under A.6.1 §4.8. The local `⊑⁺` label alone establishes no preservation result.
   - Use the suite lexicon token `GammaTimeRuleSlot` for the additional windowing rule input; do not overload `GammaFoldSlot` or invent a generic context input to carry time semantics.
@@ -137,14 +137,14 @@ For example, sum the admitted masses of boxes A and B twice under the same group
 
 #### A.19.ULSAM:5.1 - Tell
 
-For a `U.System`, what do the contributions establish about the whole under the declared membership and fold policy? For a `U.Episteme`, what model of the quantity and dependence between sources warrants the aggregation? Reliability-like wording alone supplies no weakest-link law. Before using either result for another comparison, test what it preserves (A.19.CHR:4.5.1).
+For a `U.System`, start with the property you want to establish for the whole and the rule for including parts. Follow a contribution through the work. Could another part supply or report the same contribution? Use the resulting account to check the proposed fold (A.9 §4). Count a parcel once for dispatch even if two stations processed it. For a `U.Episteme`, trace the claims to their observations and assumptions. Two reports can repeat the same test. Count it once when the model calls for distinct tests and check the model’s dependence assumptions even for separate tests (A.9, B.3). Reliability-like wording alone supplies no weakest-link law. Before using either result for another comparison, test what it preserves (A.19.CHR:4.5.1).
 
 #### A.19.ULSAM:5.2 - Show
 
 **Does adding the reported counts answer the readiness question?**
 A team has admitted measurements or scores. It wants one readiness measure for comparison or selection. What counts as ready, for which set and at what time? Identify the fold and edition, check the scale and admissibility rules, then apply the evidence policy (§4.1). Record the actual contributors or how to recover them. If no justified fold answers the question, keep the measures and their criteria separate.
 
-At the same cutoff two stations report 18 and 12 ready parcels under the same criterion. Their lists cover the dispatch, use a common scheme with a unique identifier per parcel and contain no internal repeats. The supervisor needs the number of distinct ready parcels. Add the counts when the lists are disjoint. With three shared identifiers subtract the overlap once, giving 27. Without knowing the overlap, the counts alone leave the total open.
+At the same cutoff two stations report 18 and 12 ready parcels under the same criterion. Their lists cover the dispatch, use a common scheme with a unique identifier per parcel and contain no internal repeats. The supervisor needs the number of distinct ready parcels. Add the counts when the lists are disjoint. With three shared identifiers subtract the overlap once, giving 27. The sum 30 counts every shared parcel twice. With only those counts, take any number from zero to twelve of the second list’s identifiers from the first list and make the rest new. Varying the overlap gives every total from 18 to 30. This guarantees at least 18. To report an exact total, match the identifiers or use other evidence fixing the overlap.
 
 **Do the proposed contributions have a common basis for aggregation?**
 - Suppose the team wants to combine measures with different bearers, membership rules, scales, comparison bases, or reference planes. The team first checks whether one admitted set and lawful fold can be stated. If the conclusion relies on an F.9 Bridge, kind relation, aggregation or membership relation, or plane relation, the team cites that obtaining relation and its loss. If a required relation is absent or unresolved, keep independently supported folds separate or abstain from the dependent fold.
@@ -198,7 +198,7 @@ This pattern biases CHR authoring toward **explicit aggregation boundaries** and
 
 ### A.19.ULSAM:10 - Rationale (didactic, informative)
 
-Aggregation is a **semantic commitment**: it changes a set/vector of measures into a single measure, and therefore changes what later comparison/selection can legitimately claim. In CHR, that commitment must be explicit, admissibility-gated, and auditable.
+Aggregation is a **semantic commitment**: it changes a set/vector of measures into a single measure, and can change what a later comparison or selection can establish. The maximum suffices to check a common upper limit but can hide which contributor exceeded it. In CHR, that commitment must be explicit, admissibility-gated, and auditable.
 
 Keeping ULSAM as its own mechanism preserves:
 - the boundary between **method choice** (SoTA packs) and **operation declaration**,

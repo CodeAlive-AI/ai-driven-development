@@ -80,7 +80,7 @@ Attribute capability to a pair or ensemble when it is an identified whole and th
 #### MDPE.10:2.2 - Set the target from representative Work
 
 Work from the actual performance question. Identify the material, configuration, required
-result, protected conditions and musical or technical criterion. Relate them to representative
+result and musical or technical criterion. Trace what the change could cost the performer or others and what must be preserved while pursuing it (§2.3). Relate these to representative
 work. Specify a period of qualification or a currentness condition if the claim needs one.
 
 “Know Balboa” leaves the target unclear. Can this pair maintain continuous movement while placing a
@@ -94,7 +94,7 @@ MDPE.9 can supply the demands of candidate material and MDPE.3 the performing co
 
 #### MDPE.10:2.3 - Find the limiting contribution and protected trade-offs
 
-Which demand of this passage exceeds what the performer can do with the intended support? Compare where the performance holds with where it breaks, retaining any interaction the passage requires. For work on cue, find when the performer could tell what to do. If that leaves too little time, change the cue or preparation (RHY.11). Otherwise see whether the response fails in its own right or only as part of the phrase.
+Even before a first attempt, trace each entry or change back to what the performer must perceive, prepare and do. Compare those demands with their demonstrated range under the intended support. Mark untested demands separately from difficulties. Where attempts differ, compare successes and breakdowns, retaining any interaction the passage requires. For work on cue, find when the performer could tell what to do. If that leaves too little time, change the cue or preparation (RHY.11). Otherwise see whether the response fails in its own right or only as part of the phrase.
 For a past performance, a finding about what happened may be sufficient even when its cause is unknown. The relevant condition or contribution may concern one of the following.
 
 - perception, attention, anticipation, pulse, rhythm, timing, or recovery;
@@ -127,7 +127,7 @@ For human learning, find the first difficulty under the conditions that matter. 
 
 If the learner can play an accent wherever asked but has trouble finding a place, help them hear what each choice does to the other part. If the learner can play the answering part and the partner can reproduce the accent the learner proposes, let them exchange parts. Otherwise keep the parts with their players. Ask the learner to compare what comes through with and without the accent. Ask whoever played the reply whether the accent made it harder to enter or continue, and where. Then have the learner shape their own part in a fresh passage [without a suggested placement](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md#mdpe1046---learn-to-vary-accents-over-a-continuing-pulse).
 
-If the learner will teach others, let them decide what to demonstrate and what to leave open. What can the next performer recognise and change when the demonstrated solution would fail? Trace what came through the teaching and what the performer supplied ([MDPE.17 §3.5](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md#mdpe1735---establish-what-the-receiver-did)).
+If the learner will teach others, let them decide what to demonstrate and what to leave open. To help after that choice, take a condition the demonstration relied on. Change it so copying the result would fail. Show the learner how to let the next performer notice the problem and try a correction before supplying one (§4.6). Check what the next performer can recognise and change. Trace what came through the teaching and what the performer supplied ([MDPE.17 §3.5](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md#mdpe1735---establish-what-the-receiver-did)).
 
 Hohagen and Immerz (2024) report mixed findings for internal and external focus in music. Silang, Zhou and Gao (2026) found uneven evidence for comparing teacher-led and learner-led dance instruction across outcomes. A demonstration or direct correction may help with a technical difficulty. To develop a choice, compare what the performer can find through exploration, reflection or feedback from peers. Returning attention to an automatic movement might make a correction possible or interrupt the phrase. Judge the intervention on the musical or dance task with the help the performance will allow.
 
@@ -238,7 +238,7 @@ the target phrase and an already familiar walking phrase, returning to the simpl
 attempt the brush still misleads Owen; they reduce that free-leg accent and repeat the actual partnered task.
 
 Next day the pair performs two three-minute takes, one per recording, without the teacher’s count. A synchronized record of loading under Lina’s feet locates weight arrival independently of Owen’s report. Across twelve entries Owen signals arrival at the recorded transfer, even when the brush comes earlier. Both report comfortable contact. They keep their balance and continuous movement until they stop and redirect at the agreed musical break.
-For stronger evidence of reading by contact, hold sound and count fixed. When arrival shifts, does Owen’s response shift with it, after he could feel the change? The observations support using this pair and phrase in rehearsal under
+For stronger evidence of reading by contact, hold sound and count fixed. Vary arrival within the agreement. See whether his response shifts with the transfer. Compare the time left after Owen could first feel a difference with the time he needs to signal it. If he signals at arrival, he may have anticipated it from an earlier change. Look for other cues, including visible motion, that could guide him too. The observations support using this pair and phrase in rehearsal under
 the stated conditions. Claims about long-run success, an entire public evening, a new
 partner, other recordings or a wider tempo range need evidence for those additional demands.
 

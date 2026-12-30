@@ -17,9 +17,9 @@ Use it also when **project system-of-interest** wording leaves unclear whether t
 
 A claim of locality to one actual project requires a direct relation to its performed project Work, as section 4.5 states; an `@Project` name supplies only a label.
 
-**First useful move.** If the project focus is unresolved, state the sought outside difference, relying use, comparison-and-acceptance conditions and receiving decision. Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
+**First useful move.** If the project focus is unresolved, follow the work to those who use its result and to others it affects. What would each need to obtain, preserve or avoid? State who needs which effect and how the project result would be used. For each alternative, compare what those affected could gain or lose and when. Identify who can choose among them, whose preferences count and which limits a choice must respect. If the problem or options still need developing, follow §4.0a before choosing. To develop different ways of achieving the same result, try changing who supplies a necessary contribution and when (C.38 §4.1). Include any conflicting interests, evidence horizon or uncertainty that can change the choice or qualify its use. Compare candidate project subjects and materially different solution forms before designating a project system-of-interest or Method-of-interest.
 
-Otherwise ask what the next decision is about: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
+Otherwise start with what someone needs to establish or decide. A request to describe how a team investigated a failure may call for the history even when nobody has to choose a response. Identify the subject: the Work that happened, the reusable way of doing, the organization of Method-side objects and relations, a TransformationFlowStructure, the referent being changed, or the System whose change or later use organizes the project.
 
 
 In the process branch, identify whether the question concerns `U.Method`, a `U.Structure` selected under `A.22`, or `TransformationFlowStructure`. Then choose any representation needed for that question.
@@ -118,7 +118,7 @@ Shared chooser, performers, organization, budget source, label, or calendar alon
 
 Proceed by logical dependency, not by a compulsory Work sequence:
 
-1. problematize the situation and comparison basis. B.5.PI can expose a consequential question through an ordinary work occasion or a suitable mantra before a difficulty is felt;
+1. compare what a participant is trying to do with what the present arrangement lets them do. At a mismatch, trace the operation to what is missing and propose a change the participant could recognize as overcoming the difficulty. Test the comparison too. For whose work would the proposed improvement count, against which feasible alternative and under what conditions? For instance, a late report might prevent a repair before restart. Check whether the team would still have time for the repair if the report arrived earlier. B.5.PI can expose a consequential question through an ordinary work occasion or a suitable mantra before a difficulty is felt;
 2. recover the result or use that makes the decision matter. For a systemic project question, A.1.STM first follows intended receiving changes at the operating time, including a possible future use, and moves from the system boundary to the larger whole and the joint functioning of its parts. A non-system or non-project question retains its own subject and grounds;
 3. compare candidate subjects for the current decision. Distinguish the common product SoI from a local system-in-hand, including an organization being engineered. Distinct usable product supplies can have their own SoIs under A.1.STM:4.1; a separate organizational project retains the product-use basis. Then investigate construction and creation using that basis. Keep functioning, behaviour, interaction, causal participation, intended Work, actual Work, and Method enactment under their own governors;
 4. compare materially different solution forms, which may be Systems, Methods, epistemes, arrangements, or combinations;
@@ -129,7 +129,7 @@ Inspect the account through the lightest optional view that changes the decision
 
 | View | Working question | First useful result | Boundary |
 | --- | --- | --- | --- |
-| Problem factory | Which problem merits attention and resources, for whom, and under what comparison and acceptance conditions? | A lawful C.11 `ChoiceResult` over bounded problem options. | A lawful problem choice may leave its later direct subject unresolved. |
+| Problem factory | Which problem merits attention and resources given the effects on those concerned, the alternatives, the limits on the choice and the rule for weighing those effects? | A lawful C.11 `ChoiceResult` over bounded problem options. | A lawful problem choice may leave its later direct subject unresolved. |
 | Solution factory | Which materially different System, Method, episteme, arrangement, or combined candidates should remain, be selected, or be rejected? | A `ChoiceResult` with the current alternatives and the grounds supporting the result; include evidence needs and a reopen condition when the choice or its receiving use requires them. | The result records the choice. Candidate realization, an actual selecting Work occurrence, and any Method claim each need their own grounds. |
 | Factory of factories | Which provider Systems, Methods, capabilities, tools, assignments, organization arrangements, and cultural practices enable or distort the first two views? | One bounded platform or organization-change `ChoiceResult` and its receiving contribution claim. | A platform improvement is not project success without receiving contribution and outside consequence. |
 
@@ -186,7 +186,7 @@ When the System is only intended, agree the SoI role, required holder characteri
 
 After inception, relate the actual System to the earlier description through the applicable reference or identity claim, then test project designation, participation, local system-role classification, and any assignment at their own times.
 
-For a series or family, keep the common requirements and the later individual holders distinct; a specification or collection does not become one System. A.1.STM:4.2 develops this case.
+For a series or family, distinguish the properties specified for all members from the individual holders that may later exist. A specification or a collection does not by itself constitute one System. A.1.STM:4.2 develops this case.
 
 Project designation, local system-role classification, and system-role assignment are separate claims. The ordinary explanation is sufficient while participants only need to understand the system's place in the cooperation. When classification matters, identify the local system-role kind and its feature criterion under A.2, then test the actual System against it. A local `SystemOfInterestSystemRole` using this Library meaning must express the named extended enterprise, its agreements for the product's creation, change, sustaining in use or retirement, the intended use or withdrawal from use and designation grounds under A.1.STM:4.1. A criterion selecting whatever an observer investigates or engineers answers a different question. Calling an organization that kind does not replace the product SoI in organizational work.
 
@@ -226,13 +226,13 @@ For a method-side `U.Structure`, identify the constituents, the selected obtaini
 
 A Work occurrence supports only facts grounded in its history and relations. For Method enactment, establish A.15.1 `enactsMethod` for that Work and Method. For an operation application, identify its A.6.1 declaration, application and argument/result bindings. A trace or record may supply evidence; a shared label, compatible result or record presence alone establishes neither predicate and does not retype Work as a Method or structure.
 
-Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. The selection is a modeling decision.
+Do not force multi-object event data into one preselected case key or one flattened sequence. Preserve the relevant object and event relations, then select a process execution, grouping, query, or constraint only when the use needs it. Work back from the question to the links that would settle it. To check which pumps a test covered, follow the test to each unit it included. To count tests, follow the links back and count the same test once, even if the log gives it one row per unit. Check which tests could be missing, including runs with no recorded unit (A.15.1 §12). A list without test identities may conceal whether the units were tested together.
 
 Identify any selection-result episteme under C.2.1 from what its claim-bearing whole concerns: observed material, a selected structure, a rule or another independently identified subject. Its use as evidence requires an obtaining evidence-use relation. Method identity retains its own grounds. Stop when the reusable way, selected organization, or transformation-flow question has been answered.
 
 #### A.15.6:4.3 - Recover a case concern through one named subject or claim
 
-A case label is a cue to read the closure question. Recover:
+If all you have is a case label, trace it to the request, incident or rule that opened the case. Check what would discharge the undertaking or settle the question and for whom. Where the terms leave that open, trace what the recipient still needs from the case. Propose a result and evidence that would meet that need. Check who may set the rule for closure and obtain any agreement it calls for. If you can settle the question yourself, state your grounds. Recover:
 
 1. the named subject or claim and the rule that identifies or defines it;
 2. only the Work, changes, conditions, measurements, evidence, decisions, and references used by this closure question;
@@ -341,10 +341,10 @@ In each example assume the finite effort qualifies as project Work under §4.1, 
 
 * **Construction.** Vasya builds a wall by laying bricks. The plan, resources and completion criterion guide the job. To account for a defect, ask whether an existing brick changed, something went wrong in production or the wall changed later. Use A.3.4 for a change to a continuing object. Establish when the wall first existed before attributing changes to it. Completion needs its own grounds.
 * **Medicine.** A hospital introduces and evaluates a care arrangement. The clinical pathway describes a way to deliver care across many episodes. To close one case, follow the patient's condition if that is what the question concerns. A diagnosis, the treatment performed and the decision made on the evidence answer different questions. The improvement plan, care team and patient record have their own identities.
-* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner actually mastered separately.
+* **Learning.** A team redesigns a course. Compare the teaching Method across cohorts. To judge one learner's mastery, follow that learner. What the learner could read in the syllabus, progress card or dashboard depends on the content and publications available (C.2.1, E.24.PUB). Establish what the learner can do from their own work under the conditions in question. For an independent choice of Method, look at what the learner tried on a fresh task before anyone suggested how to proceed. Check the help already available. A completed exercise that named the Method can leave that choice untested.
 * **Research.** A materials team prepares alloy specimens, performs load tests and analyses measurements. Follow each specimen through preparation and testing. The same experimental Method may survive a revision of the protocol. Apply A.3.2 before treating that episteme as its MethodDescription. Distinguish the hypothesis, preregistered claims and measurement results (C.2.1) from their publication in an article (E.24.PUB). A specimen can be much stronger than expected. Is that a Problem? Establish the condition and the criterion’s applicability, then check whether the value falls on its adverse side (C.22.PFR:4.3). A sound rejection of the hypothesis can satisfy the research commission while leaving product fitness or a creator's capability to be established.
 
-**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which one does the next decision require?
+**Return to the claim.** Finishing the project, improving the Method and closing the case can come apart. Which of these does the recipient need, and how would it bear on any decision they must make?
 
 **Situation-wording contrast.** The Plain word *situation* does not select one common kind.
 

@@ -5,9 +5,9 @@
 
 ### CUST.2:1 - Problem frame
 
-Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. You need a supported basis, an intended or observed customer result, and access to participants or material that can reveal the consequential work.
+Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. Use a supported comparison where one exists or construct a provisional one (§4.1). Start with an intended or observed customer result and access to participants or material that can reveal the consequential work.
 
-The first useful move is to compare the result and the conditions for obtaining it with the supported offering. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
+The first useful move is to compare what the customer needs and what it would take to supply it with the result and means available under the supported offering or envisaged in the proposal. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
 
 If an established configuration already explains the case and its obligations, use that configuration. A label such as “enterprise” or “special customer” is not a reason to reconstruct all its details.
 
@@ -30,15 +30,15 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 
 Name the supported offering or method from which this case differs. Include the version or effective conditions when they change use. Recover the conditions ordinary delivery relies on for inputs, participants, skills, access, timing, acceptance and support. A marketing description can locate the offering but may not expose its operating basis.
 
-Describe the customer's intended result in their work. Separate what is explicitly required from your inference and from a proposed solution. Ask what the customer will do with the requested change and how long the result must remain available. Could the same request serve uses needing different provision ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding))?
+Describe the customer's intended result in their work. Separate what participants have asked for, what the parties have agreed, what you infer and what you propose. Trace how the customer would use the result and how long it must remain available (CUST.1 §4.1). Could the same request serve uses needing different provision ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding))?
 
-When there is no supported predecessor, state the proposed basis clearly enough to compare alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
+When there is no supported predecessor, start with what the customer needs to receive and any agreed acceptance test. Look for work that already supplies the same kind of result. Compare its output with what the customer needs and try changing the step that would have to produce any missing feature. If there is no comparable work, take a property the result must have. Look for a way of producing it with the available means. Try that step on paper or ask a practitioner to show how it could be done and checked. Work back to the inputs each step needs, who could supply them and on what terms. Use that proposal as the basis for comparing alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
 
 #### CUST.2:4.2 - Recover changes backward and forward
 
-Work backward from the agreed use and acceptance. Identify the operations and conditions whose differences could change the answer, its grounds or the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, the agreed requirements and a design for the proposed work may establish what it needs before it has ever been performed. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
+Work back from the intended use and how the participants would recognise a satisfactory result. Keep any agreed basis for acceptance. Identify the operations and conditions whose differences could change the answer, its grounds or the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, rehearse the proposed work with the inputs, access and help the parties could supply. Compare what would reach the user with what they could use and with any terms already agreed. This can reveal a dependency before anyone has performed the work. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
 
-For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. Which other causes would lead to the same intervention? For a remedy alone, one that works across the remaining possibilities can suffice. If the remedy depends on the cause or the assignment calls for an explanation, seek evidence that distinguishes the causes and report what remains open ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
+For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. Compare what the worker received, what the rule required and what the available procedure could handle. Try explaining the intervention first by a difference in the input or rule, then by a limitation of the procedure (§5). For a remedy alone, one that works across the remaining possibilities can suffice. If the remedy depends on the cause or the assignment calls for an explanation, seek evidence that distinguishes the causes and report what remains open ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
 
 Inspect meaning where a mismatch changes the answer. [SIE.1 — Bound the Receiving Use and Semantic Contract](../../engineering-dpf-suite/sie/21-sie-1---bound-the-receiving-use-and-semantic-contract.md) supplies a bounded semantic-use question; [SIE.4 — Judge Cross-Source Correspondences and Their Permitted Uses](../../engineering-dpf-suite/sie/24-sie-4---judge-cross-source-correspondences-and-their-permitt.md) qualifies cross-source correspondences and their permitted uses. Receive what can be mapped, under which interpretation and with what loss or restriction. Use that result to change the delta and the proposed action. A matching field name is insufficient.
 
@@ -48,7 +48,7 @@ Split a difference when the decision about one part can change while the decisio
 
 Keep coupled effects visible. Follow a changed condition through all the operations that rely on it. Where several decisions depend on the same continuing condition, establish how it can be met for all of them together.
 
-Apply each still admissible interpretation to the current order. If the required answers and their grounds agree, that can finish this order. To reuse the rule, find a permitted order on which the answers could differ. Take that condition to whoever can settle the rule, or establish why it cannot occur in the promised range. If different rules agree on the present order but require different preparation, the choice can wait only as long as one preparation still lets you fulfil either rule. If the order itself requires participants to settle the rule, agreement on the answer leaves that task open.
+Apply each still admissible interpretation to the current order. If the required answers and their grounds agree, that can finish this order. Before reusing the rule, look for an input one interpretation excludes, a condition only one requires or a quantity they compute differently. Vary that part of a permitted order, taking linked conditions with it. Where a threshold applies, try values close to it. Follow each interpretation through to the answer and its grounds. Take any consequential difference to whoever can settle the rule. To rely on agreement throughout the promised range, establish why no permitted order can reveal such a difference. If different rules agree on the present order but require different preparation, the choice can wait only as long as one preparation still lets you fulfil either rule. If the order itself requires participants to settle the rule, agreement on the answer leaves that task open.
 
 Use the material already needed for the work. Keep the evidence for each difference, what remains uncertain, whom it commits and what would let the parties decide ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
 
@@ -64,7 +64,7 @@ Then distinguish three choices:
 - How will the contribution be realized and provided? Consider configuration, code, hardware, a procedure, training or an assisted service, and whether a partner should supply it.
 - What is promised, to whom, for how long and with which support?
 
-Combine the answers explicitly. How much local work remains under the proposed common provision? Who will perform it on each occasion, and what would have to change to use a different provider?
+Combine the answers explicitly. Follow an order from preparation through support. Where the common provision stops short, allow for the work left at each site and check who can do it each time. To change providers, compare what the replacement needs and supplies at each handover (§4.5).
 
 For a candidate common change, identify the property or operation expected to transfer and the difference that could defeat it. Send that question to CUST.3 with the recovered cases and their limits. For a known permitted variation, send the fit question to CUST.4. For an unresolved causal or transfer question, ask CUST.5 for a discriminating answer.
 
@@ -148,7 +148,7 @@ The method organizes comparison around consequential work rather than artifact s
 
 ### CUST.2:11 - SoTA-Echoing
 
-Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST uses it to inspect requirements, integration, deployment and continuing help.
+Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST follows how the parties work out what the customer will use, integrate it into the work, put it into service and obtain continuing help.
 
 A request tracker can record a feature before its meaning or the work needed to supply it is clear. The SIE and Implementation Facilitation methods help resolve these questions before assigning the feature. CUST adopts those results and adds the particular local/shared disposition and recombination. Reopen the recovery method if repeated cases reveal a consequential class of difference it cannot expose.
 

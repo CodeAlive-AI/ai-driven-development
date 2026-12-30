@@ -84,9 +84,9 @@ For the commissioned comparison, identify the following inputs. A full edition u
 - the corresponding carriers and publication occurrences only when their identities affect the comparison; and
 - every predecessor expression whose continuity, replacement, retirement, split, merge, or use change is claimed.
 
-Complete the accepted input set for the declared assembly or comparison.
+Complete the accepted input set for the declared assembly or comparison. Start from the decisions that established what to include, amend or leave out. Trace each accepted change to its sources and each contribution you propose to include back to those decisions. One decision may cover only part of a file.
 
-If one source contribution changes a public entry, required input, result, field meaning, action order, stop, return, or another consumed interface, either include the affected public entries and direct consumers in this candidate or leave that contribution out until they can be updated with it.
+If one source contribution changes a public entry, required input, result, field meaning, action order, stop, return, or another consumed interface, either include the affected public entries and direct consumers in this candidate or leave that contribution out until they can be updated with it. To find them, trace what changed to the tasks that use it and to the people or systems performing them. Follow the earlier instructions for those tasks, including summaries and examples that relied on the former rule without citing it (E.8 §4.1.2).
 
 For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, follow the former reader’s path through the candidate with the information and help now available. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
 
@@ -108,7 +108,7 @@ After assembly, inspect each contribution in every required expression and at th
 
 For each contribution, ask whether the candidate preserves the selected claim, action, result, boundary, relation, structure, or other content that made the contribution acceptable. Classification by filename, heading, or copied wording is insufficient when the receiving use changed.
 
-For each such use classify incorporation separately before combining the findings.
+For each such use classify incorporation separately before combining the findings. Where contributions must work together, follow their joint use across all the assembled expressions needed for that job. Can the reader obtain each premise in time and on the terms the other instructions assume?
 
 - incorporated as accepted;
 - incorporated with an accepted content change;
@@ -131,7 +131,7 @@ A pair is eligible only when both expressions have the same declared bounded use
 
 The same broad use alone does not pair two forms when several forms serve that use.
 
-Before concluding preservation, select one complete, form-appropriate comparison inventory. The inventory names every predecessor claim, instruction, boundary, field, relation, cue, or selected structure required for the declared use.
+Before concluding preservation, select one complete, form-appropriate comparison inventory. Follow each way into the predecessor that the declared use covers. Work back from what the reader could establish or do to the premises, instructions and connections that made it possible. Check the whole expression for further contributions within scope, including those a reader on one path would miss. The inventory names every predecessor claim, instruction, boundary, field, relation, cue, or selected structure required for the declared use.
 
 Beside each entry, record why it matters—the FPF pattern that defines or constrains the form, or another accepted comparison basis—and any candidate correspondence.
 
@@ -141,14 +141,14 @@ For comparable text expressions, deletion and replacement spans expose independe
 
 For a card, diagram, retrieval form, or another expression without shared span coordinates, inventory the claims or selected structures required for the declared use. Use the FPF pattern that defines or constrains that form and, when applicable, `C.33` to state captured and lost structure or `C.34` to state a bounded structural correspondence.
 
-Traverse the entire predecessor inventory. For each named item of content or selected structure, record one outcome:
+Traverse the entire predecessor inventory. Where several entries together supported an inference or action, try it again with their proposed counterparts and the help now available (§4.1). For each named item of content or selected structure, record one outcome:
 
 - matched by content or selected structure in one or more named candidate expression parts;
 - intentionally changed or retired by an accepted content decision;
 - accidentally lost; or
 - blocked because the correspondence or decision cannot be established.
 
-Classify candidate content or selected structure without a predecessor correspondence as an accepted or unexpected addition.
+Examine the candidate in the reverse direction too. Which claims, instructions or connections does the reader now find that the predecessor did not supply? Classify candidate content or selected structure without a predecessor correspondence as an accepted or unexpected addition.
 
 If no applicable FPF pattern or accepted comparison basis makes a complete inventory selectable for the declared use, stop at `missing form-comparison basis`. Carrier identity, visual similarity, or a successful build cannot complete the comparison.
 

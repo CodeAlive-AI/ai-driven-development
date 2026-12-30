@@ -32,6 +32,6 @@ distributed storage, identity and secret infrastructure, comprehensive security 
 to their own Methods. Part VIII supplies tool use, external memory, work division, qualified experience,
 procedure and operator construction, assistance decisions, adaptive effort and working-material preparation.
 Its human and technical realizations keep their own mechanisms; SYSE.45 supplies bounded LLM policy learning.
-For human capability development, ML evaluation, robot control or the subject of the task itself, use the appropriate practice when the decision needs its result.
+For human capability development, ML evaluation, robot control or the subject of the task itself, use the appropriate practice when the engineering work or a required finding depends on its result.
 
-For each open question, consider which answer would change the decision and when the answer could still be used. Check who could obtain it with an applicable Method, the needed inputs and permission to do the work. Carry the answer back to the decision. If it settles only part of the question, keep that conclusion and identify the choice still open. Continue work independent of the missing result.
+For each open question, check what the parties have agreed to establish or perform and by when. For optional work, consider which findings could change the choice or its justification in time. Who has the method, inputs and permission to do the work? Return the result to whoever needs it. If it settles only part of the question, retain that conclusion and identify what remains open. Continue work independent of the missing result.

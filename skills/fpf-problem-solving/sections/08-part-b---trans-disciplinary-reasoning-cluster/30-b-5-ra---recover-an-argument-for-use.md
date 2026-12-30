@@ -10,7 +10,7 @@ Use this pattern when you need to recover or challenge the reasoning behind a re
 
 The **argument** is the reasoning that connects premises to a conclusion. It may use a mathematical construction, a calculation or a subject inference from observations. The relevant practice supplies the permitted inference and the grounds for its premises.
 
-**First useful move:** state what you want to do with the conclusion, then identify the main reason offered for it. If the reasoning is already clear and you need to challenge it, start with a question that could alter its support (§4.4a.5). Where the reasoning is unclear, follow the needed intermediate claims until you can explain the decisive transition and its conditions.
+**First useful move:** state what you want to do with the conclusion, then ask which of the speaker’s or writer’s claims they offer as a reason. Try removing one. What support would the conclusion lose? If the claim or the reason remains unclear, return to the exchange (§4.4a.1). If the reasoning is already clear and you need to challenge it, start with a question that could alter its support (§4.4a.5). Where the reasoning is unclear, follow the needed intermediate claims until you can explain the decisive transition and its conditions.
 
 The reader needs the subject preparation assumed by the source, or access to the missing explanation. Use an adequately understood result when its conditions fit the task. A request to understand the argument can stop before re-proving every established result it uses. A separate obligation to validate the entire proof or underlying observations selects the corresponding checking work.
 
@@ -58,11 +58,11 @@ Read a claim about a whole back onto its subject. Which parts have to work toget
 
 Distinguish a supplied premise, an earlier result and a temporary assumption. Recover where the argument discharges the assumption and what follows then. If this reasoning is unfamiliar, obtain an explanation before using the assumption as a fact.
 
-**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Keep the requirements fixed. A successful construction without the step settles that it was optional. To prove necessity, derive a condition every successful construction must meet and show why omitting the step would violate it. Make sure the argument excludes replacements as well.
+**Did the author have to choose that way?** Removing a step can break this proof while leaving the result attainable. Keep the intended result and limits on permitted constructions fixed. A successful construction without the step settles that it was optional. To prove necessity, derive a condition every successful construction must meet and show why omitting the step would violate it. Make sure the argument excludes replacements as well.
 
-**When the requirement just attains a bound**, recover where each inequality could become strict. If the result must equal both ends of a chain of inequalities, every link must be an equality. Read those equalities back as restrictions on the choices. Where a condition applies only at certain stages, derive what must hold at each of them. What can still vary in between? To describe all solutions, show both that every permitted variation works and that no solution escapes the description (§5.1). An enforced property may still leave several ways to obtain it.
+**When the target value equals a bound**, recover where each inequality could become strict. If the result must equal both ends of a chain of inequalities, every link must be an equality. Read those equalities back as restrictions on the choices. Where a condition applies only at certain stages, derive what must hold at each of them. What can still vary in between? To describe all solutions, show both that every permitted variation works and that no solution escapes the description (§5.1). An enforced property may still leave several ways to obtain it.
 
-**What did the performer actually do?** Keep the surviving observations fixed. Could another allowed construction have produced them? If so, find where the alternatives first differ and what could still carry evidence of that difference. An argument from the required result alone needs grounds that the performer met the requirement.
+**What did the performer actually do?** Keep the surviving observations fixed. Could another way of doing the work have produced them, even one the rules would forbid? Check which restrictions the performer actually observed. If alternatives remain, find where they first differ and what could still carry evidence of that difference. Before inferring a step from the intended result, check that the performer actually obtained that result.
 
 A lemma's statement and conditions may suffice to apply it. To change a proof, recover the reasoning affected by the change.
 
@@ -108,9 +108,9 @@ A missing scheme premise gives a question, not permission to invent its answer. 
 
 ##### B.5.RA:4.4a.3 - Recover the intermediate conclusions and missing grounds
 
-Work backward from the proposed conclusion and forward from its offered reasons. Ask at each join what these reasons, if accepted, support immediately. A booking report may establish availability; availability together with a claim about the rehearsal's requirements may establish feasibility; feasibility needs a choice rationale before it supports selecting the venue. Write an intermediate conclusion when this distinction changes what can be challenged or reused. It has both roles: the result of one inference and a premise of another.
+Work backward from the proposed conclusion and forward from its offered reasons. Ask at each join what these reasons, if accepted, support immediately. A booking report may establish availability; comparing the hall, time and facilities available with what the cast will need may establish feasibility; feasibility needs a choice rationale before it supports selecting the venue. Write an intermediate conclusion when this distinction changes what can be challenged or reused. It has both roles: the result of one inference and a premise of another.
 
-To find a hidden premise, explain why the stated reason bears on its target. Look for the condition, comparison, generalization or value judgement that would license that move. Ask whether the supplied reason could hold while the conclusion fails; the resulting counterexample can reveal an omitted qualification. For “the hall is available, so use it”, a hall too small for the cast exposes a requirement that availability alone cannot answer. An unfamiliar subject inference needs its subject method, not a sentence invented merely to make the arrow look complete.
+To find a hidden premise, explain why the stated reason bears on its target. Look for the condition, comparison, generalization or value judgement that would license that move. Ask whether the supplied reason could hold while the conclusion fails; the resulting counterexample can reveal an omitted qualification. For “the hall is available, so use it”, a hall too small for the cast shows why the organizer must check how much space the cast needs. An unfamiliar subject inference needs its subject method, not a sentence invented merely to make the arrow look complete.
 
 Retain the different grounds for an addition. A context-supported implicit premise belongs to the recovered interpretation, with the supporting context made clear. An unresolved candidate premise remains a question about which premise, if any, the source supports. A premise you independently investigate or introduce belongs to your repaired argument. One bracket style is optional; these distinctions are not. Do not add a premise equivalent to “these premises establish this conclusion” as an explanation of why they do.
 
@@ -182,7 +182,7 @@ For the sum of n odd terms beginning at 3, remove the first term from the longer
 
 Mark zero, n and each intermediate position at which the square total is required. The sets forced at consecutive marks tell us exactly which terms go between them. Permute those terms freely. Every resulting order works and every valid order arises this way. A block of length d allows `d!` orders (d choices, then d−1, down to one), so multiply the factorials of the block lengths. For example, with n = 4, requiring 4 after two steps and 16 after four allows `2! × 2! = 4` orders, including 3, 1, 7, 5. Requiring the square at every step forces increasing order.
 
-**Back to the argument.** The extra requirement did the forcing. If only the recorded totals at positions two and four survive, even perfect agreement there cannot establish which order the procedure used. Was the incoming list already sorted, did the procedure sort it, or did someone sort the record later? Compare the input and the emitted order before any editing. If the input was already sorted, matching output leaves open whether a sorting step ran. That claim needs evidence of the step itself.
+**Back to the argument.** It was the square total at every step that forced the order. If only the recorded totals at positions two and four survive, even perfect agreement there cannot establish which order the procedure used. Was the incoming list already sorted, did the procedure sort it, or did someone sort the record later? Compare the input and the emitted order before any editing. If the input was already sorted, matching output leaves open whether a sorting step ran. That claim needs evidence of the step itself.
 
 #### B.5.RA:5.2 - Understanding a drawing-recovery argument
 
@@ -194,7 +194,7 @@ Suppose the key is unavailable. The backup count leaves the decoding route incom
 
 Now suppose a separate plaintext copy in a readable format is available. That gives a different route to the drawing and permits the team to continue without recovering the encryption key for this use. The original encrypted route remains conditional.
 
-The result is a usable recovery choice or a focused request for a missing contribution. A later claim that the opened drawing describes the present equipment requires its own comparison; the file-opening argument answers the immediate recovery question.
+The result is a usable recovery choice or a focused request for a missing contribution. A later claim that the opened drawing describes the present equipment requires identifying the installation and date, then comparing the features relied on in the drawing with the fitted parts and their actual connections. If these cannot be checked, keep that claim open. For now, the file-opening argument answers the immediate recovery question.
 
 #### B.5.RA:5.3 - A projection argument with two grounds and one shared condition
 
@@ -209,7 +209,7 @@ The following outline is an argument map. Braces group premises used together; a
 ```text
 R1: {Dana has relevant expertise; Dana says the rehearsal configuration can display this PDF at 1080p; S}
     --expert-opinion inference--> C
-R2: {the organizer observed the current PDF displayed correctly on P/L/D; S}
+R2: {the organizer saw every page of this PDF displayed correctly at 1080p on P/L/D; the technical assessment accepts that trial as adequate for this use; S}
     --applicable rehearsal result--> C
 ```
 
@@ -261,11 +261,11 @@ A provisional structure makes the missing intermediate result and grounds visibl
     --practical inference--> C: use the hall for this rehearsal
 ```
 
-A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the stronger conditional. D is an exposed need for evidence, not a fact extracted from “waste”. The practical argument remains conditional on it and on the other requirements in F. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
+A is not the premise about the required hours, and F is not another independent reason alongside Noor's report. F depends on the availability claim and the stronger conditional. D is an exposed need for evidence, not a fact extracted from “waste”. To justify the recommendation, the group would need grounds for the comparison D, for the feasibility of the full rehearsal F and for using the suggested preference V in this choice. The map therefore recovers both the plausible offered reasoning and what it has not supplied.
 
 **Use the structure to ask the next question.** The availability claim affects every later step, so ask Noor for the interval before making a booking. She replies: “The hall is unbooked from 18:00 to 20:00; another group has it after that.” The actors need 18:00 to 21:00 for the complete run. Preserve Noor's narrower claim; do not revise it into a false claim that the hall is occupied all evening. Replace A's uncertain scope with the two-hour interval. That interval does not supply the required three-hour premise, so the route to F and C fails for the intended session. It is unnecessary to settle the cost comparison to reach this result.
 
-B.5.RR follows that affected route while retaining the usable booking information and last week's explanation. A shorter rehearsal, a different time or the studio can become alternatives, but each changes a condition or opens another argument. The source has not justified any of them merely by losing its first recommendation. If the group changes the task to a two-hour scene rehearsal, reassess the conditional's remaining requirements and the practical comparison for that new use.
+B.5.RR follows that affected route while retaining the usable booking information and last week's explanation. Moving the rehearsal changes the time. Hiring the studio calls for evidence of its availability, suitability and cost. If the group agrees to rehearse a scene for two hours instead, the slot Noor reported is long enough. Check whether the group could actually use the hall for that scene and whether the studio would offer anything worth paying for. The loss of the first recommendation alone settles none of these choices.
 
 **Separate reconstruction from a repair.** Suppose the reader checks room capacity, access for every actor and both venues' charges. Those findings may help construct a better choice argument. They are new grounds obtained by the reader. They do not make the original message complete or turn its ambiguous “free” into a statement about price.
 
@@ -287,7 +287,7 @@ Ask, “Did Noah receive or see this parcel, or infer its arrival from the troll
 
 Noah can be a credible witness to the trolley while the inference about the parcel lacks support. Ask what else moves the trolley and whether this delivery was due to use it. Suppose today's dispatch record explains the trolley’s return after an outgoing delivery. If a witness had seen the parcel and we doubted the report, we would have to examine the testimony. Here the observation stands. The disputed step is from trolley position to arrival.
 
-For a question about what Noah saw, his report suffices. For arrival, seek a receiving record or inspect the parcel. Receipt can settle readiness for collection if it makes the parts available immediately and they stay available. If the parts may have been issued, held or moved, check current availability, for example in the collection record.
+If the report is credible for that observation, it can settle what Noah saw. It can establish what he reported even if you still doubt the observation. For arrival, seek a receiving record or inspect the parcel. Receipt can settle readiness for collection if it makes the parts available immediately and they stay available. If the parts may have been issued, held or moved, check current availability, for example in the collection record.
 
 ### B.5.RA:6 - Bias-Annotation
 
@@ -303,7 +303,7 @@ For the argument and use being recovered:
 
 1. The intended use and the conclusion's domain and conditions are recoverable.
 2. The explanation states the main reason for the result and connects it to the decisive steps.
-3. The decisive transitions identify the premises, inference or operation and result. A claim that a choice was compulsory accounts for the alternatives the requirements allow.
+3. The decisive transitions identify the premises, inference or operation and result. For a claim that no other construction would work, rule out each permitted alternative for the same result. For a claim that the author was obliged to choose that way, identify the rule or undertaking that bound them.
 4. Joint premises, sufficient alternatives, shared assumptions and temporary assumptions retain their different roles.
 5. The reader can perform the intended use or identify the missing transition or premise that prevents it.
 6. A general conclusion has grounds covering its stated domain. Any instance used supports the claim made on its basis.

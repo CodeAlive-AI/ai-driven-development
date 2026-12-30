@@ -25,8 +25,8 @@ A successful delayed attempt can reflect continued use. A warm-up or earlier pro
 | --- | --- |
 | Realistic delay and feasible observation | Use the interval that matters for work while accounting for time, assessor and access costs. |
 | Retention and continued development | Describe intervening practice and instruction instead of treating every elapsed week as non-use. |
-| Equipped work and independent contribution | Preserve required means and test a separately justified reduced-support target when the question calls for one. |
-| Differential evidence and probe reactivity | A reference return can distinguish rivals, but the probe can itself teach, prime or fatigue the person. |
+| Equipped work and independent contribution | Let people use the equipment the job requires. If they also have to work with less help, assess that task separately. |
+| Differential evidence and probe reactivity | Trying the earlier conditions again may help explain a failure. The test itself can teach, suggest an answer or tire the person. |
 | Useful local claims and causal restraint | Return what the comparison supports without inventing a memory mechanism or programme effect. |
 
 ### HCD.13:4 - Solution
@@ -35,25 +35,25 @@ A successful delayed attempt can reflect continued use. A warm-up or earlier pro
 
 For retention, recover the person, contribution, criterion, earlier observations, relevant task variation, permitted means and evidence window. A recollection that the person could do the work needs supporting observations before it can serve as the baseline. If the evidence is inadequate for comparison, state the limit. Use suitable current evidence or assess now when the receiving use needs a current finding or a starting point for later comparison.
 
-Establish the interval that matters to the work. For a planned observation, consider when the contribution will be needed, how long it may go unused, which support will remain available and the consequence of failure. For a past interval, recover its duration and conditions. An infrequent high-consequence task may warrant a different observation and assurance basis from routine work.
+Use the interval the question concerns. If you need to choose one, start with the time from the last demonstration to the next occasion for relying on that contribution. For work that recurs irregularly, examine the gaps between calls, including those long enough to cause concern. For a planned observation, consider when the contribution will be needed, how long it may go unused, which support will remain available and the consequence of failure. For a past interval, find how long it was and what use, practice and support the person had during it. An infrequent high-consequence task may warrant a different observation and assurance basis from routine work.
 
-Establish intervening use, practice, instruction, changes in sources and which tools the person used, to the extent the evidence permits. Distinguish continued use from an interval without practice. An uncertain history limits the comparison.
+Check completed jobs, practice attempts, source revisions, tool use and the person’s account of any further instruction or practice between observations. A blank training calendar can coexist with frequent use on the job. Distinguish continued use from an interval without practice. An uncertain history limits the comparison.
 
 #### HCD.13:4.2 - Compare delay under reference conditions
 
-For a planned comparison, choose a delayed task that elicits the same contribution at a comparable demand and criterion. For an existing attempt, establish that comparability from the evidence. Use the earlier qualified support conditions for the reference comparison, or identify a material difference and its effect on the inference. Compare [what triggered any reminder](22-hcd-6---design-representative-practice-tasks.md#hcd643---separate-demonstration-first-attempt-and-help) on each occasion. The same words can now supply a judgement the learner used to make. Preserve the access required by the task.
+To choose a delayed task, trace the earlier success to the decisions and actions required of the person. Try the new material with the same criteria. Check that it still requires that work at a comparable difficulty and that the old answer alone will not suffice where a fresh choice matters. For an existing attempt, establish that comparability from the evidence. Use the earlier qualified support conditions for the reference comparison, or identify a material difference and its effect on the inference. Compare [what triggered any reminder](22-hcd-6---design-representative-practice-tasks.md#hcd643---separate-demonstration-first-attempt-and-help) on each occasion. The same words can now supply a judgement the learner used to make. Preserve the access required by the task.
 
-When the question concerns performance before remedial teaching, use an observation made under that condition. Identify help, incomplete work, material errors and subsequent corrections. A changed criterion or source may change the requirement. Assess that requirement if the question calls for it and identify the original comparison it limits.
+When the question concerns performance before remedial teaching, use an observation made under that condition. Identify help, incomplete work, material errors and subsequent corrections. If a criterion or source changes, try the earlier response against the new criterion and trace what the person could now obtain from the source. A different score can reflect a new rule. A revised source may supply a choice the person previously had to make. Assess the contribution now needed if asked, and say which part of the comparison with earlier work still holds.
 
 Compare earlier and delayed performance under the stated reference conditions. The result can establish retention across the tested interval and practice history. An explanation of the change needs evidence that distinguishes the relevant intervening influences.
 
 #### HCD.13:4.3 - Test support dependence as a separate question
 
-State which support matters and why. A tool contrast is useful when the question concerns working without it, the suitability of a fallback, or what the person contributed with the tool available.
+Follow the person through the work. Locate a step at which they consult a source, depend on equipment or expect someone to help. Try that step with the proposed change in support and identify which part of the work the person would have to do differently. A tool contrast is useful when the question concerns working without it, the suitability of a fallback, or what the person contributed with the tool available.
 
 For work under reduced support, identify the contribution required, data, permitted means, time and criteria. Preserve the accessibility aids and current sources required by that task. If the intended work requires unaided recall, state and justify that separate demand.
 
-**When did the conditions diverge?** Compare [what help the learner expected while preparing](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/23-a-15-8---work-performance-configuration-and-recovery-testing.md#a158421---recover-the-past-and-remember-what-to-do-in-time) as well as what arrived. Can they still cope when an expected reminder fails? Look for that condition on both sides of the interval. What if the work is normally done without reminders? Compare occasions when they knew in time to prepare without one. If expectations changed, report performance under each condition. Silence on both occasions does not by itself make them comparable.
+**When did the conditions diverge?** Compare [what help the learner expected while preparing](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/23-a-15-8---work-performance-configuration-and-recovery-testing.md#a158421---recover-the-past-and-remember-what-to-do-in-time) as well as what arrived. Check what the earlier instructions and service arrangements led the person to expect. For an unexpected failure, compare occasions on both sides of the interval when the person expected a reminder that never came. For planned work without reminders, compare occasions when they knew in time to prepare without one. If expectations changed, report performance under each condition. Silence on both occasions does not by itself make them comparable.
 
 | Comparison | What it can answer |
 | --- | --- |
@@ -61,13 +61,13 @@ For work under reduced support, identify the contribution required, data, permit
 | Matched current attempts with a support difference material to the contribution | How performance varied. To attribute the difference to support, consider order, rehearsal and earlier learning. |
 | Only a delayed attempt with support also withdrawn | What happened in that combined condition; delay and withdrawal are not separately identified. |
 
-Account for order, cueing, rehearsal and fatigue to the extent they affect the inference. In a planned comparison, control material effects where feasible. Use fresh comparable material or separate occasions when an earlier task could supply the answer. For a completed sequence, report material order effects and any remaining uncertainty. A reduced-support result covers the contributions tested under those conditions.
+Account for order, cueing, rehearsal and fatigue to the extent they affect the inference. For a judgement about the very first attempt under a particular condition, observe it before the other test supplies a clue. When comparing performance across people, vary which task comes first across comparable groups where feasible. Check whether the difference depends on the order. Use fresh comparable material or separate occasions when an earlier task could supply the answer. For a completed sequence, report material order effects and any remaining uncertainty. A reduced-support result covers the contributions tested under those conditions.
 
 #### HCD.13:4.4 - Investigate apparent loss when its explanation matters
 
 Check whether the current demand falls within the earlier claim. If it does not, state which condition has changed. If configuration or access already explains this interruption, use that finding for the question it answers.
 
-When competing explanations matter to the requested finding or response, use an existing qualified comparison if it distinguishes them. If a new E.23.CAE differential is safe, permitted and worth its cost, use a previously successful or separately qualified reference condition without teaching the answer and vary the smallest condition that distinguishes the explanations. A reference–changed-condition–reference sequence can expose an order or transition effect.
+When competing explanations matter to the requested finding or response, use an existing qualified comparison if it distinguishes them. For a new comparison (E.23.CAE §4.2), try to account for the failure in each proposed way. Find the first step at which the explanations predict different actions. Look for a small change in the task or support that would reveal the difference. Check that it is safe, authorised and worth the cost. Use a setting where the person succeeded before or one independently shown to fit the task. Avoid teaching the answer. Returning to that setting after the change can expose an effect of the order or transition. If an initial attempt there would cue the choice you need to observe, obtain the uncued observation first.
 
 Use observations to distinguish recognition, access, adaptation, enactment and result where they support those inferences. An incorrect final product can leave the location and cause of the failure unresolved.
 
@@ -103,15 +103,15 @@ At T0 and follow-up, the main task permits the framework and technical sources, 
 
 | Selected contribution | Qualified observation at T0 | Constructed observation eight weeks later |
 | --- | --- | --- |
-| F.1: select sources that can change the current answer | L17 retains the exact configuration report and relevant resource/throughput evidence, explains each contribution, and excludes a general product brochure from the compatibility answer. | With a fresh comparable case and normal source access, L17 again selects the answer-changing sources and preserves the report's configuration limit. |
-| C.16: preserve units, conditions and the distinction between a modelled quantity and an observed result | L17 distinguishes modelled hours per proposed batch plan from observed changes per week, and refuses to treat the former as measured throughput. | L17 preserves units, observation periods and the same distinction; a missing observed value remains unknown. |
+| F.1: select sources that can change the current answer | L17 retains the exact configuration report and relevant resource/throughput evidence, explains each contribution, and excludes a general product brochure from the compatibility answer. | With a fresh comparable case and normal source access, L17 again selects the relevant reports and uses the test result only for the configuration covered. |
+| C.16: give units, the work counted and the period covered and distinguish a prediction from a result established from records of the work | L17 reports the hours a proposed batch plan would require and the number of changes recorded as accepted each week. L17 declines to use the plan alone as a measure of actual throughput. | L17 again states the units and observation periods and distinguishes what the plan predicts from what the records establish. Where a count is missing, L17 leaves it unknown. |
 | C.11: support a bounded comparison of existing options | L17 identifies the release manager as chooser, compares the given options against current compatibility and time conditions, and states the remaining check or queue consequence. | L17 gives the corresponding bounded recommendation without replacing a failed constraint by financial rank. |
 
 The comparison covers these selected contributions from F.1, C.16 and C.11.
 
 The same assignment starts with a fifteen-minute handoff in which the approved AI service is unavailable, but an accessible offline packet and calculator are available. L17 must still identify the required configuration, notice an unsupported report and reconstruct a feasible time-limited proposal for the release manager. That working requirement justifies the separate core; the later full recommendation can use normal sources and AI.
 
-At both T0 and follow-up, the fifteen-minute core uses the supplied tables and calculator, with required accessibility aids, but no AI or teacher cue. In both constructed observations, L17 distinguishes the configuration and time constraints and explains why ten cannot be promised at 22 hours. Did L17 know to prepare for offline work both times? Without that history, report the two performances. They establish neither retention under planned offline conditions nor readiness for an unexpected outage.
+At both T0 and follow-up, the fifteen-minute core uses the supplied tables and calculator, with required accessibility aids, but no AI or teacher cue. In both constructed observations, L17 distinguishes the configuration and time constraints and explains why ten cannot be promised at 22 hours. Check when L17 learnt that the service would be unavailable on each occasion. If the preparation history is unknown, report the two performances. They establish neither retention under planned offline conditions nor readiness for an unexpected outage.
 
 The reduced-support exercise precedes the source-dependent task on different material. Neither exercise includes corrective teaching before both are complete. This order supports a conclusion about the core under its conditions and equipped performance after that core. A claim about an entirely unwarmed first attempt requires an observation in that condition.
 
@@ -125,7 +125,7 @@ Report the verified access failure and identify what this attempt leaves unasses
 
 #### HCD.13:5.3 - Recovery after a cue narrows an apparent-loss claim
 
-In a separate constructed comparison, the person does not select a familiar Method for the current problem. Without teaching its content, the assessor supplies a previously qualified task cue; the person then produces the familiar response. If that cue is a legitimate reference condition and the contrast addresses the live rival, the result supports availability under that condition and a possible selection difficulty.
+In a separate constructed comparison, the assessor sees no sign that the person has chosen a familiar Method. Suppose the person normally receives a reminder to review the order before accepting a change. The assessor restores that reminder. It identifies the check but gives neither the method for making it nor the answer. The person then selects and applies the familiar Method. This shows what they could do with the usual reminder. Check whether they had already selected the Method but could not consult the order before the reminder arrived. If the order was available throughout and the person had overlooked the occasion for the check, consider a difficulty in recognising when to act.
 
 The observation supports performance with the cue. Uncued selection, unfamiliar transfer and the mechanism of remembering each require their own evidence. If the cue also teaches the solution, the resulting response cannot distinguish access to an earlier capability from relearning after a loss.
 
@@ -152,8 +152,8 @@ Repeated probes can favour people who learn from the test itself. Use the practi
 | --- | --- |
 | “Eight weeks passed, so this is retention without practice.” | Recover the use history and qualify the conclusion. |
 | “The delayed no-tool test failed, so the person forgot.” | Separate delay from support withdrawal or report the combined condition. |
-| “The answer returned after coaching, so there was no loss.” | Distinguish a qualified no-relearning return from newly taught performance. |
-| “The fifteen-minute core proves the whole course.” | State its selected contributions and preserve untested coverage. |
+| “The answer returned after coaching, so there was no loss.” | Check what the person did when the usual conditions returned, before anyone taught the step again. If it was already taught, report what the person did after that help. |
+| “The fifteen-minute core proves the whole course.” | State what the person demonstrated in those fifteen minutes and which parts of the work the test left out. |
 | “The follow-up is in the plan, so resources exist.” | Verify that the planned observation has the time, assessor and access it requires. Obtain any missing provision if the observation is to proceed. |
 
 ### HCD.13:9 - Consequences

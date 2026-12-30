@@ -29,7 +29,7 @@ Construct the connection from the recipient's situation through the message and 
 
 ### MKT.3:4 - Solution
 
-*Whose response would let us do what next? Where can we reach them in time? What could they take us to be offering in each version they might see? Can they respond on those terms, and can we act on the response? What did we learn, and which connection should we repair?*
+*What do we want to find out or do next? Whose response could help? Where can we reach them in time? What could they take us to be offering in each version they might see? Can they respond on those terms, and can we act on the response? What did we learn, and which connection should we repair?*
 
 #### MKT.3:4.1 - “Choose whose response could change the next action”?
 
@@ -55,7 +55,7 @@ Build the message around a recognizable situation and a supported contribution. 
 
 Check the actual expression in its intended format. A heading, illustration, category or omitted condition can imply more than the literal sentence. Compare what the recipient is likely to infer with the offer and supplier's actual ability. Replace an overstated implication or change the contribution through its responsible practice. See §5.1.
 
-Which versions can the recipient act on? Find a condition whose omission or reassignment changes what they can reasonably expect. For each point of decision, trace the claim and its qualification through every permitted selection, omission, substitution and ordering up to that point. Include what the recipient can already know. Can a version still invite reliance on the claim without giving them the condition in time?
+Which versions can the recipient act on? Take the limits in the offer and try the message without each one, then with it attached to a different claim. Try dropping several together if the format permits. Compare what the recipient could now plan on with what the provider can deliver. For each point of decision, trace the claim and its qualification through every permitted selection, omission, substitution and ordering up to that point. Include what the recipient can already know. Can a version still invite reliance on the claim without giving them the condition in time?
 
 For each such version, find what lets it through. Can you require the qualification wherever the claim appears, prevent the combination or narrow the claim? If you only restrict the available choices, exclude every way to produce a misleading version and keep a usable invitation. One surviving way to produce it defeats the assurance. When you rewrite material, examine the new meanings as well. Check the recipient's grounds after the last transformation before each action (§5.1).
 
@@ -115,7 +115,7 @@ The instructor then changes a superficial cue and presents another pair, so succ
 
 ### MKT.3:6 - Bias-Annotation
 
-Teams can overvalue the channel they know, treat every reply as interest, or attribute silence to insufficient pressure. Start with a response that would change a real decision and include informed refusal among useful outcomes. Existing familiarity, prior contact and self-selection can all help an invitation work; preserve those conditions when interpreting the attempt.
+Teams can overvalue the channel they know, treat every reply as interest, or attribute silence to insufficient pressure. Start with what you need to learn or decide. Which condition of use or participation can the recipient clarify in time (§4.1)? An informed refusal can be useful. Existing familiarity, prior contact and self-selection can all help an invitation work; preserve those conditions when interpreting the attempt.
 
 ### MKT.3:7 - Conformance Checklist
 

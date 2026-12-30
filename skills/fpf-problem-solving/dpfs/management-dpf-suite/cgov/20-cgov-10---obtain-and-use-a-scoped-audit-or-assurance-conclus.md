@@ -69,7 +69,7 @@ Carry assumptions and limitations into the board paper or other receiving commun
 
 Give the conclusion and any limits on its use to the participants responsible for the corporate response. They can use supported information, require a control correction, narrow the proposed act, defer a dependent decision or seek a further contribution.
 
-Distinguish a decision already required by an established finding from an unresolved inquiry. A further engagement is useful when its achievable answer can change the response and warrants the full burden, or when the applicable rule requires it.
+Distinguish a decision already required by an established finding from an unresolved inquiry. Arrange any further engagement the applicable rules require. For discretionary work, compare the gap in the existing report with what a qualified provider can still establish in time. Would the result change what the recipient can conclude, rely on or do? Commission the work when that gain warrants the full burden of the engagement.
 
 Preserve the provider's conclusion even when the corporation makes a different permissible business choice. A corporate decision does not retrospectively change the audit result. Return the resulting action through CGOV.11 or the existing authorized procedure; use CGOV.13 for the follow-up that matters.
 

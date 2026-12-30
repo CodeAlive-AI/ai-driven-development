@@ -43,7 +43,7 @@ Reuse an existing scenario set where its population, assumptions, horizon and co
 
 Start from the developments and dependencies that can change the comparison. Which required conditions lie outside the decision maker’s control? Whose choices would alter them?
 
-**Which futures would change the decision?** Start with a proposed direction. What change would first make it infeasible, favour an alternative or call for a different response? Work back from that boundary to events that could move the relevant conditions far enough and soon enough. Combine changes that are small separately. Check that they can occur together and follow their effects on all the options. Look on both sides of the boundary and at equality where it matters. Distinguish what is already observed, what extends a trend and what you deliberately suppose to test the direction.
+**Which futures would change the decision?** Start with a proposed direction. Trace it to a required input, a protected limit or a reason to prefer it. Vary the availability of that input, the margin left under the limit or the advantage over a rival within plausible ranges. Include changes that can occur together even if none would matter alone. Follow their effects on all the options. Where the proposal could fail, lose its advantage or need a different response, work back to events that could bring this about in time. Test both sides of a boundary and equality where they matter. Distinguish what is already observed, what extends a trend and what you deliberately suppose to test the direction.
 
 Before treating two developments as separate futures, check whether they could occur together. If the joint change calls for a different response, retain it. To test a proposed grouping, try to vary what the description leaves open. If this changes which action to take or what to observe in time, distinguish the situations or give the reader a conditional rule (§§5.1–5.2).
 
@@ -55,7 +55,7 @@ Do not confine generation to a fixed list when a new beneficiary, problem or fea
 
 #### STR.4:4.3 - Explain how each situation could arise
 
-Explain how the material changes interact with the starting conditions to produce the situation at the selected horizon. State the assumptions that make the account work. Include only detail that changes interpretation, feasibility, consequences or recognition of the condition.
+Work back from a condition that would affect the choice. Identify an event or action that could produce it, then what would have to happen first. Start again from the present and follow the proposed sequence forward, allowing for responses and delays. Explain how the changes together could produce the situation at the selected horizon. State the assumptions that make the account work. Include only detail that changes interpretation, feasibility, consequences or recognition of the condition.
 
 Then challenge the account. Could the proposed sequence occur within the time available? Do its assumptions fit together? Does it count the same resource twice, rely on an unavailable right or combine incompatible customer behaviours? Identify the mechanisms for which support is still missing.
 
@@ -85,7 +85,7 @@ Name the observations that would make a condition more or less relevant, and whe
 
 When an early commitment has to work across several futures, compare feasible preparations using what is known then. For each, keep only the continuations it allows. Which choices stay open until the relevant observations arrive? Can we prescribe a response using only what the person responding will know in time? It must be the same for situations that person cannot yet distinguish. Leave open every choice the agreement puts at a participant’s discretion, including any right to decline. Try every combination those choices allow. Can the parties still fulfil the commitment under these rules in every future it covers? One feasible preparation and set of rules that pass this test suffice for that guarantee. [STR.16 §4.4.1](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str16441---what-can-each-branch-change-on-its-own) checks what each participant can still choose. If none works, reconsider the scope, timing or conditions of the commitment.
 
-Stop when further credible conditions would add too little to the decision or its grounds to justify their examination. Return to STR.5 for responsive directions or STR.9 for comparison when those are the next missing contributions. A probability-based decision remains available when its probability claims have a suitable basis; the scenario count supplies none.
+Complete the comparisons the commission requires. Stop adding scenarios when further credible conditions would add too little to the decision or its grounds to justify their examination. Return to STR.5 for responsive directions or STR.9 for comparison when those are the next missing contributions. A probability-based decision remains available when its probability claims have a suitable basis; the scenario count supplies none.
 
 ### STR.4:5 - Archetypal Grounding
 
@@ -113,7 +113,7 @@ A procurement notice that only delays one customer by a week does not establish 
 
 An adviser presents “rapid digitalization” and “AI everywhere” as different futures for a professional's next-year practice. Both assume the same clients, available time, tools and willingness to pay; neither changes a direction or inquiry. Their names add no useful diversity.
 
-If one instead introduces a client requirement for human accountability that changes the delivery arrangement, the distinction becomes material. The practitioner retains that condition and its basis.
+Now suppose that in one future clients will buy only if a person takes responsibility for the advice. If the practitioner would have to arrange such a role, keep this scenario and explain what could lead clients to insist on it. Distinguish that supposition from any responsibility already accepted for current work.
 
 #### STR.4:5.3 - A provider's promise can leave its later choice unchanged
 

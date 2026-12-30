@@ -23,7 +23,7 @@ Generality can reduce repeated work while concealing unsupported cases. More ope
 
 #### SYSE.48:4.1 - Recover the reusable contribution and compare direct work
 
-Identify the work that recurs and the result needed each time. Use successful and failed attempts to find an operation that might supply it. Before copying the steps, ask which choices someone had already made for that occasion. How did they know which operation to use? What would another performer have to establish before using it again?
+Take one occasion for the work. Trace the result the next step needs back to an operation that could supply it. If no attempt exists yet, try composing available operations as in SYSE.47 §4.2. Compare any successful and failed attempts to find what recurs or is missing. Before copying the steps, ask which choices someone had already made for that occasion. How did they know which operation to use? What would another performer have to establish before using it again?
 
 Vary an input and follow the effect through the operation. If the same way of working still gives the intended result, provide for that input. If a change calls for a different calculation or decision, give the performer a way to recognize when to use each or restrict the aid to the cases it covers. Keep a judgement with the responsible practitioner when the aid cannot make it. A past success suggests a candidate. Test the proposed range separately. Use F.0.2.MA when there is a further question of reconciling or allocating the contributions already recovered.
 
@@ -35,7 +35,7 @@ Compare construction, discovery, selection, execution, repair and maintenance wi
 
 Give the inputs that vary a place in the operation. These might include a subject identifier, measurement, unit or source edition. Check the meaning against the work itself. If a choice was settled by the original assignment, recover what settles it on this occasion. Check the state before acting and keep track of uncertain effects of earlier actions.
 
-Compose supported primitives, design the physical layout or packaged instructions, or generate a software candidate and inspect it. Check dependencies, hidden constants, access needs and failure paths. For a packaged procedure or worksheet, make the variable inputs, steps and completion conditions available in a form the assigned performer can use. Establish which means that performer will need to carry out the steps. A software operator can supply the missing operation while the model that invokes it stays fixed.
+Match the output of each available operation to the input needed by the next. In a layout or procedure put the varying value where the performer will need it and show which operation supplies it. In software pass the value to the corresponding argument. Inspect the candidate, including any generated code. Check dependencies, hidden constants, access needs and failure paths. For a packaged procedure or worksheet, make the variable inputs, steps and completion conditions available in a form the assigned performer can use. Establish which means that performer will need to carry out the steps. A software operator can supply the missing operation while the model that invokes it stays fixed.
 
 State accepted inputs, effects or supported actions, outputs, error returns and compatibility. Use SYSE.26/SYSE.27 for the software operator's supported interaction and recovery. Reject missing or unsupported inputs with a useful return. For an effectful operation, preserve attempt identity and recovery; do not turn a lost reply into an automatic replay.
 
@@ -49,7 +49,7 @@ Use SYSE.46 for reliance on the complete configured agent, including discovery, 
 
 #### SYSE.48:4.4 - Expose an edition that the next task can use
 
-Supply the supported operator with a concise applicability entry, invocation example, required inputs, outcome interpretation and failure return. Use A.15.8.MS to make it reachable in the selected support configuration. Where the receiving procedure needs it, expose it in the working material or tool view through SYSE.52 and connect it to the relevant step through SYSE.47. Use SYSE.42 for the selected aid or invocation.
+Start the short entry with work the user can recognize before knowing the name of the aid. Point to the condition that makes it usable and how to check it. Give an invocation example, required inputs, outcome interpretation and failure return. Use A.15.8.MS to make it reachable in the selected support configuration. Where the receiving procedure needs it, expose it in the working material or tool view through SYSE.52 and connect it to the relevant step through SYSE.47. Use SYSE.42 for the selected aid or invocation.
 
 For a claim about receiving use, establish whether the performer found the operator, chose it under its conditions, supplied valid inputs and used the result in the receiving task. Use an adequate existing observation or observe a representative use. If a step failed, locate it as far as the observations allow. Poor discovery, mistaken selection, binding failure, bad arithmetic and ignored output require different repairs.
 
@@ -59,7 +59,7 @@ Retain source provenance and relevant failure evidence separately from the calla
 
 When assumptions, primitives or interfaces change, identify the affected edition and supported uses. A.3.1.MV distinguishes Method-semantic changes, implementation editions, variants and retirement. Apply that distinction before relabeling a changed operator as the same result.
 
-When two aids appear to overlap, try them on the same work. Where they prescribe different actions, find out which fact or decision changes the answer. Can the proposed replacement obtain it in time? Test cases on both sides and one in which the fact is unavailable. Consolidate when the combined implementation preserves useful distinctions and improves total use. Keep a fallback where it cannot serve a needed case.
+When two aids appear to overlap, try them on the same work. Vary a condition from one aid’s instructions that the other leaves open. Compare the actions, effects and evidence each supplies. Where they differ, trace the difference to the fact or decision the replacement would need. Can the proposed replacement obtain it in time? Test cases on both sides and one in which the fact is unavailable. Consolidate when the combined implementation preserves useful distinctions and improves total use. Keep a fallback where it cannot serve a needed case.
 
 Withdraw the affected uses of a callable edition when their required assumptions no longer hold. Withdraw the edition when it has no remaining supported use. Retain historical evidence and unaffected primitives; direct specialist help may remain available. Update discovery to the supported edition and its limits. Stop when the receiving question is settled by a qualified aid, continued direct work or withdrawal of an unsupported use. Otherwise identify the missing operation, meaning or evidence.
 
@@ -115,9 +115,9 @@ Successful traces favor familiar cases and hide failures that never produced a r
 
 ### SYSE.48:8 - Common Anti-Patterns and How to Avoid Them
 
-**Publish the successful trace as a universal skill.** Recover what varies and which conditions made that attempt work.
+**Publish the successful trace as a universal skill.** Which choices had already been made for that attempt? Trace the result to the inputs and conditions it depended on. Try an allowed variation. Can the next performer recognise when the operation must change (§4.1)? Test the range you claim (§4.3).
 
-**Verify only that no exception escaped.** Check the requested result and effects against an independent predicate.
+**Taking the absence of an exception as proof of success.** Start with what the recipient has to establish or do. From the original inputs and the rules of that work, derive the answer or a property any acceptable answer must have, independently of the aid. An answer that lacks a necessary property fails. Having that property can leave other checks open. For a change, compare the effect you predict with what actually happened. Try a case that would expose a skipped operation (§4.3).
 
 **Merge functions with similar names.** Compare their actual supported situations, results and defeating conditions.
 

@@ -47,7 +47,7 @@ For a fixed datum d, retain only transformations with `g*d=d`. These form its st
 
 Show that `S(d,x)` implies `S(g*d,g*x)` for every transformation and candidate in the claimed range. Applying the same implication to the inverse gives the converse. The transformation therefore pairs the two solution sets.
 
-For an equation, substitute the transformed variables and data. For several constraints, preserve each one used by the solution. An optimization result needs both transformed feasibility and the corresponding criterion: if feasible candidates are paired bijectively and `J_(g*d)(g*x)=J_d(x)`, a better transformed candidate would return a better original candidate. Thus a minimizer transfers.
+For an equation, substitute the transformed variables and data. Derive each required target constraint from the source conditions. A permutation can exchange two constraints while preserving their joint effect. An optimization result needs both transformed feasibility and the corresponding criterion: if feasible candidates are paired bijectively and `J_(g*d)(g*x)=J_d(x)`, a better transformed candidate would return a better original candidate. Thus a minimizer transfers.
 
 Preservation for generating transformations and their inverses extends to every finite composition by applying the implications successively. Use MATH.4's finite-construction argument when that extension needs explanation. A check on a few candidate values establishes only those cases unless a general argument is also available.
 
@@ -77,7 +77,7 @@ Choose one transformation h0 in H. All transformations returning the answer `h0*
 
 To obtain the orbit of a solution x under the stabilizer of d when the full G-orbit of `(d,x)` is finite, you can also generate that full orbit by the procedure above and retain the pairs with first entry d. If you use reports, check that you can recover exactly the solutions paired with d, even when a report also covers other data. Discarding a generator as soon as it changes d may lose compositions that return to d. One orbit contains exactly the answers reachable from its starting member under H. To claim all solutions, establish that every solution belongs to a represented orbit. This can use a complete finite classification, a mathematical reduction, or an argument that H acts transitively on the solution set, meaning that every solution is reachable from the starting solution. Finding no new member in the current orbit proves its closure, not that another orbit is absent.
 
-When another solution lies outside the family, use it as the starting member of another orbit. A property unchanged by every transformation can show that two candidates cannot belong to the same orbit. Such a property can also suggest what a wider transformation group would need to change.
+To seek another orbit, keep the solution conditions and exclude the orbits already reached. On a finite list try the remaining candidates. For a symbolic search, try a value of an invariant absent from the current family (MATH.11) and solve with that extra condition. Use any solution found outside the family to start another orbit. A property unchanged by every transformation can show that two candidates cannot belong to the same orbit. Such a property can also suggest what a wider transformation group would need to change.
 
 #### MATH.8:4.5 - Use an orbit representative without losing the requested result
 

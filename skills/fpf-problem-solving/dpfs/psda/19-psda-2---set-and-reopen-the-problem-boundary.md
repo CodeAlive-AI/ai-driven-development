@@ -86,7 +86,7 @@ Give exclusions the attention their possible consequence warrants. A high-conseq
 
 #### PSDA.2:4.4 - Challenge the cut before accepting it
 
-Use the challenges that could expose a consequential error in this cut.
+Hold the facts inside your proposed boundary fixed. Follow an action or resource across it and try changing what happens on the other side. Bring back any change that would upset the answer or its grounds. If the facts cannot vary separately, follow the constraint that links them. Use the challenges below where they could expose an error.
 
 1. **bearer challenge:** could a participant or affected System outside the cut undergo a material change?
 2. **formulation challenge:** would another retained formulation include a different mechanism, value, horizon, or intervention family?
@@ -151,7 +151,7 @@ A laboratory test claim already has a declared `U.ClaimScope` with population, c
 
 An analyst and a maintenance lead already share the formulation “why are the authorized pump checks late?” Their immediate clarification is whether to examine this week's check queue or expand into redesigning the whole maintenance organization. The available queue and assignment facts support the first cut. The analyst describes the scope as “this week's authorized checks, their staffing and access dependencies, and the late returns.” This scope answers the local question.
 
-The board later asks whether the district is ready for flood season. Apply its readiness rule to the seasonal checks left outside the weekly inquiry. If all checks were due yesterday and one was still undone, the completion condition failed. For a future deadline, use the outstanding work and the time available if the board wants a forecast. If readiness depends on the outcome of a completed check, use its recorded outcome. The weekly inquiry can still explain the delays it covered. Authority to operate comes from the applicable authorization rule.
+The board later asks whether the district is ready for flood season. Apply its readiness rule to the seasonal checks left outside the weekly inquiry. If all checks were due yesterday and one was still undone, the completion condition failed. For a future deadline, place the outstanding checks in the times when the inspector and site are both available, allowing for travel, if the board wants a forecast. If readiness depends on the outcome of a completed check, use its recorded outcome. The weekly inquiry can still explain the delays it covered. Authority to operate comes from the applicable authorization rule.
 
 The lead had set aside simultaneous checks because only one inspector had been assigned. That assignment explains an exclusion in the weekly inquiry. It does not establish that the district has to accept the same restriction next season. Can the board still commission another inspector? The answer changes which staffing proposals the seasonal inquiry must consider (§4.4).
 
@@ -185,7 +185,7 @@ The lead had set aside simultaneous checks because only one inspector had been a
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Everything is connected, so include everything.” | Include only what can change the named receiving use; preserve material exclusions and triggers. |
+| “Everything is connected, so include everything.” | Follow the recipient’s work to the activities and resources it depends on. Could the same overall result conceal a difference between parts the recipient must explain or act on (§4.2)? Keep what matters to the agreed use and record significant exclusions and when to revisit them. |
 | “Outside scope means irrelevant.” | State outside-for-now, consequence of error, and reopen condition. |
 | “The model boundary is the problem boundary.” | Let formulations and concerns challenge available variables and model convenience. |
 | “Draw the system boundary.” | Name the problem-structuring cut; establish any System-boundary or exact contextual-membership claim through its direct pattern. |

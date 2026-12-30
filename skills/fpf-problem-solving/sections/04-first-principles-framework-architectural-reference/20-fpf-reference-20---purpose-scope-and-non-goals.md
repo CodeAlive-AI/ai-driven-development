@@ -6,4 +6,4 @@ The Core Specification defines conceptual patterns, distinctions, publication fo
 
 Use the domain knowledge and evidence needed for the task, including applicable mathematical results and standards. FPF helps make their contributions to reasoning inspectable and comparable across contexts; practical judgment remains with the responsible practitioner.
 
-Use FPF as guidance for the current question and finish with a sufficient direct answer when one is available. Evidence and accountable decisions retain their own requirements.
+Use FPF as guidance for the current question and finish with a sufficient direct answer when one is available. Check what remains to be established and what evidence you owe. If a decision is still due, check who can make it and on what grounds.

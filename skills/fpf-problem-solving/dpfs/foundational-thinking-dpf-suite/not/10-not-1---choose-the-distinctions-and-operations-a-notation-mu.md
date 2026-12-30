@@ -8,7 +8,7 @@
 
 **Use this when** you are choosing or designing a notation and cannot yet say what its users must be able to express, recognize or do with an expression. A candidate may name all the right objects while hiding their order, dependence or duration. Another may express the distinction but make a frequent change require rebuilding the whole description.
 
-Start from the user's work. If the operation is unclear, compare how two similar entries arose and what the user might need to do with each. Which difference could change the next step? Which cases would look alike to the user? For an exact answer, check whether it could differ within such a group. If any one acceptable action will do, find one the user can take throughout the group. If the user must be free to choose later, preserve the means to identify and take each promised option. The proposed expressions and the knowledge available to their reader may already suffice.
+Start from the user's work. If the operation is unclear, compare how two similar entries arose and what the user might need to do with each. Without entries, sketch the information the user has (§4.1). Group cases the user cannot tell apart with the signs and help available at the time. Within a group, try varying how an entry arose, the order of events or how long they lasted. Follow the consequences for the next step. For an exact answer, check whether it could differ within such a group. If any one acceptable action will do, find one the user can take throughout the group. If the user must be free to choose later, preserve the means to identify and take each promised option. The proposed expressions and the knowledge available to their reader may already suffice.
 
 The reader needs enough knowledge of the practice to explain why the cases differ and what a useful result would be. The designer can supply that knowledge or obtain the needed distinctions and inferences from a collaborator or an established source.
 
@@ -34,7 +34,7 @@ A list of concepts leaves the work underdetermined. The same concepts can enter 
 
 ### NOT.1:4 - Solution
 
-**Choose the operation and its conditions → identify the distinctions it needs → find what carries them → establish how the proposed convention supports the work → retain or revise the requirement.**
+**Start with the operation and what the reader will have at that point → identify the distinctions it needs → find what carries them → establish what the reader can do across the intended uses (§4.4) → keep what works or revisit the signs or the operation where a use fails.**
 
 #### NOT.1:4.1 - Choose an operation and the conditions for performing it
 
@@ -46,7 +46,7 @@ Specify the preparation and access on which the operation relies. A mathematicia
 
 Give the next reader the means to perform the operation. If finding the grouping is their task, keep the original entries available for a first attempt before showing the comparison.
 
-One operation can settle a commission limited to that use. For a family of uses, trace each promised use to the distinctions and reading rule it needs. A composition or decoding rule can cover an entire family of expressions. Use contrasting cases when they help uncover a requirement or test a disputed distinction. For a shared expression, vary a local part while keeping the proposed summary fixed. Can another reader still recover the needed effect on their part or on the whole? When several readers can edit the expression, determine which choices they can make separately and which must identify the same item, revision or agreed change. One argument about the shared convention can cover several uses.
+One operation can settle a commission limited to that use. For a family of uses, trace each intended use and any separately promised use to the distinctions and reading rule it needs. A composition or decoding rule can cover an entire family of expressions. Use contrasting cases when they help discover a distinction the reader needs or test a disputed distinction. For a shared expression, vary a local part while keeping the proposed summary fixed. Can another reader still recover the needed effect on their part or on the whole? When several readers can edit the expression, determine which choices they can make separately and which must identify the same item, revision or agreed change. One argument about the shared convention can cover several uses.
 
 #### NOT.1:4.2 - Find cases whose difference changes the work
 
@@ -64,7 +64,7 @@ A deliberately unfinished choice can itself matter. If the work permits an unspe
 
 #### NOT.1:4.3 - Locate the information and operations behind the marks
 
-Follow the user through the proposed operation. Which part of the expression identifies a participant, establishes a relation or permits a transformation? Which part is supplied by a convention, the surrounding account or an interaction with a tool?
+Follow the user through the proposed operation. At the first step that uses a name, a relation or a transformation, trace how the reader can recover it from the marks, conventions, surrounding account or tools. If the contribution of a cue is unclear, try hiding or replacing it while keeping the task and other support fixed. Can the reader still recover what that step needs? Trace any remaining ambiguity to the first step it affects.
 
 This examination can reveal three different needs:
 
@@ -90,11 +90,11 @@ Compare candidate notations on the selected operations under comparable conditio
 
 **Would one form suffice?** Try the required operations with each form alone. Try them together where one supplies something the other lacks. Can the reader move between corresponding parts when needed, including after a change? Keep both with a usable correspondence if only the combination supports the work ([NOT.6 §§4.3–4.5](15-not-6---coordinate-complementary-representations-through-sha.md#not643---construct-the-relations-that-let-results-be-combined)). When one form already suffices, what would the second add? Weigh that gain against the cost of adopting it, moving between forms and keeping them in agreement.
 
-State what will decide the choice and compare the alternatives on the characteristics that matter for it. One contrast can settle a local choice when only one candidate preserves a required answer and meets the other requirements.
+State what will decide the choice and compare the alternatives on the characteristics that matter for it. One contrast can settle a local choice when it rules out every candidate but one and you have shown that the remaining form supports the intended operations with the available preparation and access and meets any agreed terms.
 
 Another designer can reuse a documented observation when the notation, operation and working conditions still match. To compare two admitted profiles under a declared comparator, use A.19.CPM. A.19.SelectorMechanism governs selecting a set from those results. One notation may make a needed expression easier to read while another makes its next alteration easier to perform. Establish each advantage in the intended work. If the effort for one operation is still unknown and could change the ordering, indicate what remains open. Whoever holds the choice can use an established trade-off to select a notation for the intended work, or retain both for their different uses. A trade-off vocabulary helps identify what to examine. Ground a claim about the reader’s ability in evidence of the operation under its intended conditions.
 
-Trying a candidate can reveal that the original question was incomplete. Revise the selected operations or cases when the newly visible distinction changes a useful next move. Then test the affected requirement again. This is a development of the problem and its proposed solution, for which C.40.CD supplies the common method.
+Trying a candidate can reveal that the original question was incomplete. Revise the selected operations or cases when the newly visible distinction changes a useful next move. Try the revised operation with the proposed notation on the affected cases. If the convention is meant for a class of uses, repeat the argument for that class (§4.4). This is a development of the problem and its proposed solution, for which C.40.CD supplies the common method.
 
 #### NOT.1:4.6 - Retain the decision at the scale needed for the next construction
 
@@ -173,7 +173,7 @@ Establishing a notation requirement can take analysis of an existing rule, const
 
 A notation provides ways to form and use expressions. What to support depends on what the user needs to obtain or change. Starting with that operation connects the subject matter, reader preparation and representation.
 
-To see whether an omitted distinction matters, try to construct a contrast. If the same available representation is compatible with different required answers, a reader relying on it cannot be guaranteed the right answer in both cases. Recover the difference, obtain additional information or qualify the use. A decoding or cost argument can establish what the representation permits under its assumptions. For a claim about what intended readers actually did and what it cost them, use evidence of their work under the relevant conditions.
+To see whether an omitted distinction matters, try to construct a contrast. If cases indistinguishable to the reader require different exact answers, no rule on that information can always answer correctly. When any acceptable action will do, test for one that works throughout each such group. If the reader must be free to choose, check every promised option (§4.2). Where the information falls short, recover the difference, obtain additional information or qualify the use. A decoding or cost argument can establish what the representation permits under its assumptions. For a claim about what intended readers actually did and what it cost them, use evidence of their work under the relevant conditions.
 
 The method derives a notation requirement from the work the expression must support. A general argument, a decisive contrast or observations of use supply different grounds for choosing a scheme. NOT.2-.4 develop formation, interpretation and transformation rules. A.6.3.RT.OE addresses a different starting condition: the scheme is available and an operative expression must be built under it. C.2.8 characterizes what a prepared observer can extract; the present method uses that question to construct or choose a scheme.
 

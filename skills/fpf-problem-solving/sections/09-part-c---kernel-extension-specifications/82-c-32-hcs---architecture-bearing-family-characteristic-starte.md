@@ -22,7 +22,7 @@ Typical entry phrases:
 
 The primary `EntityOfConcern` is one architecture-bearing family starter pack for beginning to turn broad architecture-characteristic names into project criteria rows. A starter head is only a possible characteristic head before project bearer, scale, use class, proxy risk, and protected counter-characteristics are bound. Carry admitted starter heads to ACS. Keep Q-Bundles, measurements, eval programs, candidate palettes, comparison rules, G.5 result declarations, actual publications, and architecture decisions as separate objects handled by their applicable patterns.
 
-Ordinary working move: choose the starter pack for the admitted holon family or recovered architecture-bearing family, keep only the heads that plausibly fit the project, ask the first project question for each head, then hand those heads to `C.32.ACS` for bearer, scale, and use-class binding.
+For a first choice, take one job and trace what in the arrangement lets the user do it. Look for characteristics of those parts or connections in the starter pack for that family, or propose a missing one (§4.1). Take each plausible characteristic and its first project question to `C.32.ACS` to establish what it describes, on what scale and for what use.
 
 The first useful result is a small set of plausible characteristic heads and the questions needed to bind them to the project. An ordinary account can suffice. Use the following optional `ArchitectureBearingFamilyCharacteristicStarterPack@FPF` record when a reusable family guide helps. Its suggestions remain candidate heads; project criteria and stronger uses need their own grounds:
 
@@ -82,17 +82,17 @@ A function depends on what performs it, while a functional demand may also depen
 
 ### C.32.HCS:4 - Solution
 
-Identify the entity whose organization might affect the result. Use the starter pack for that kind of entity to find candidate characteristics. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
+Identify the entity whose organization might affect the result. If there is a starter pack for that kind of entity, use it to find candidate characteristics. To develop one, start from the work as in §4.1. For each one, ask how a change in that characteristic could alter what the recipient obtains. Carry the questions with a plausible connection into `C.32.ACS` to specify the project criteria.
 
 #### C.32.HCS:4.1 - Starter pack construction
 
 Build or use a starter pack in this order:
 
 1. Name the admitted holon family or recovered architecture-bearing family. If the source label is method, role, practice, culture, tradition, style, or evidence practice, recover the bearer before choosing heads. A Method admitted by A.3.1 is itself a non-agentive holon; its description, a Work occurrence under A.15.1, and the performing System remain separate. When the label is only a description-side family, name the source-bearing episteme or publication context. Record only the recovery patterns used.
-2. For a single project, propose characteristics from the work the recipient needs and the relation that could change it. To recommend a question across a family, establish the conditions under which it helps, using a common requirement or evidence covering the intended projects. A locally useful characteristic can remain a candidate for wider use.
+2. For a single project, follow a task the recipient needs to perform. Who or what supplies each required contribution (C.30 §4.5)? Try varying a connection or a shared limit. What property of the arrangement could explain a resulting difference in the work? Propose it as a characteristic. To recommend a question across a family, show how the same dependence could affect the work across the intended projects, identify an applicable rule that calls for the assessment throughout, or give evidence of its usefulness across that range. A locally useful characteristic can remain a candidate for wider use.
 3. For each head, name the likely bearer or selected structure.
 4. Record likely C.25 Q-Bundle boundaries when a head is usually composite.
-5. State the first project question. Which design choice could the answer change? Use that to decide whether to carry the head to `C.32.ACS`.
+5. Turn the possible effect in step 2 into a question for this project. Ask what the arrangement has to permit or how much of a burden it would impose, and under which conditions. If the evidence allows different answers, try two. Take the characteristic to `C.32.ACS` if the difference could affect a design, a required assessment or its grounds. Include characteristics the project must document even if the answer is already known.
 6. Hand the resulting starter heads to `C.32.ACS`; do not optimize or measure inside HCS.
 
 Choose with four distinct considerations: the common characterization method, the bearer kind, the domain or practice, and the concrete use and interests. These considerations intersect. A software-development Method and an instructional Method share a bearer kind but serve different work; a biological system and Work performed in the same project share a domain but have different bearers. Neither domain membership nor a shared quality name supplies the missing structure, value meaning or observation.
@@ -115,7 +115,7 @@ A commissioning team may need a single archived reading before releasing an inst
 
 #### C.32.HCS:4.3 - Rebinding rule
 
-When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. State which part of the source construction survives and which part needs replacement. The reusable item is a candidate head, not an already valid project row.
+When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. If the source gives a way to judge the property, try it on the new subject. With just a name, use §4.1 to find a question about the new work. Trace what you would have to observe and what you could infer. Reuse the steps their grounds still support and propose replacements where those grounds fail. The reusable item is a candidate head, not an already valid project row.
 
 Example: `availability` for an engineered service may use time-window and service-scope measures. A method-side case may ask whether a particular System can access a Method description and evidence relation in the working situation. A kind case may ask whether A.2.7 admits substitution; an assignment case may ask whether holder replacement or assignment continuity obtains; a responsibility case needs its own relation. These are different bearers, predicates, and scales.
 
@@ -169,9 +169,9 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 
 | Failure | Symptom | Repair |
 |---|---|---|
-| `CatalogueAsStarterPack` | Hundreds of terms are copied into the project. | Choose the architecture-bearing family and keep only first heads that can change the next narrowing into project criteria rows. |
+| `CatalogueAsStarterPack` | Hundreds of terms are copied into the project. | Identify what is being organized and for whom (§4.1). Carry the characteristics needed for the design or the requested assessment, with their first project questions, to C.32.ACS (§4.1, step 5). |
 | `SoftwarePackOverfit` | Code-module terms are used for a method, role, practice, culture, or tradition without resolving the source label and rebinding bearer and scale. | Recover the described holon or the source-bearing episteme or publication context for a description-side family; name any recovery pattern used, then recover the likely bearer and first project question. Carry an unresolved scale to ACS. Retain only source wording where no such use is identified. |
-| `FunctionalHeadAsArchitectureHead` | A domain function is used as the starter architecture characteristic. | Keep the function as functional demand; name the architecture characteristic that makes it sustainable. |
+| `FunctionalHeadAsArchitectureHead` | A domain function is used as the starter architecture characteristic. | Keep the user’s task fixed. Try supplying the same function after a change of part, load or staffing. Trace any difference back to the arrangement and propose a characteristic that would expose it (§4.1). |
 | `QBundleHeadAsScalar` | Maintainability, trustworthiness, or teachability is treated as one scalar without a composition rule. | If one specified measure answers the question, state its meaning and conditions. For a wider quality, use C.25 to recover its components and the grounds for any combination. Pass an unresolved boundary to ACS. |
 | `CatalogueCueAsStarterHead` | Catalogue maturity, benchmark performance, or dashboard cleanliness is used to admit a starter head without a recoverable architecture concern, likely bearer or first ACS question. | Recover the architecture concern and likely bearer. Carry a plausible head with its first ACS question, including an unresolved scale or composite boundary; keep decorative vocabulary as source wording. |
 

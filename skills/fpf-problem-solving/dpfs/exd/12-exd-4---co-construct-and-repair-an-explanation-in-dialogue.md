@@ -42,7 +42,7 @@ Make the explanation accessible through an available channel. A pause, an editab
 
 #### EXD.4:4.2 - Interpret the recipient's contribution in context
 
-Start with the recipient’s actual words or actions. What could they have heard or seen? What did they make of it? Which premise, inference, purpose or decision do they question? Use the preceding exchange to identify the readings still possible. A person can understand a proposal and oppose it.
+Start with the recipient’s actual words or actions. Reconstruct the exchange up to that moment from their side. Check which version reached them and what they repeated, used or corrected. A later clarification may give them the distinction they lacked then. Which premise, inference, purpose or decision do they question? Use the preceding exchange to identify the readings still possible. A person can understand a proposal and oppose it.
 
 Address the point they raised. Restore access to a missing contribution. For a disputed step, check both the relation and how it was expressed. Examine a challenged premise against its subject grounds. If the intended use has changed, reconsider the question. Treat understanding, agreement and willingness to act as separate conclusions.
 
@@ -107,7 +107,7 @@ An engineer explains that a proposed service reduces response time from eight mi
 
 Take up the correction the colleague supplied. “You need someone available throughout the night. Let’s look at who can take the call during each shift and at the handover.” Compare the coverage the colleague needs with the duty arrangement. That gives the colleague a way to accept the coverage, identify a gap or ask for a different arrangement.
 
-If asked where the conversation went off course, point to the substitution of speed for coverage. If asked why that substitution recurs, examine the grounds for it across the relevant exchanges. A request to change the practice calls for finding what would bring the staffing question into the next decision. Agree who will do that and check whether the question entered the decision. Use the correction in §4.2 to select the work the colleague actually requested.
+If asked where the conversation went off course, point to the substitution of speed for coverage. To investigate recurrence, compare how each concern was raised, summarised and put to the people deciding. Find where coverage dropped out. A form that asks only for speed could explain the loss if people actually used it that way. For a requested change, try putting the night rota beside the response times at that step. Agree who will do that and check whether the question entered the decision. Use the correction in §4.2 to select the work the colleague actually requested.
 
 ### EXD.4:6 - Bias-Annotation
 
@@ -135,7 +135,7 @@ These criteria support conclusions about the exchange. Retention, transfer and a
 | Failure visible in the exchange | Repair |
 | --- | --- |
 | Repeating the original derivation after the recipient changes the statistic | Use the new weighting rule if it is clear, or clarify it where needed. Can you give both averages, just one or neither? Check permission for this request. What could the recipient infer from your whole reply, including both figures if sent together, and other information available to them (EXD.1 §4.4, CONF.1 §4.3)? Supply the new result within those limits. Keep any earlier answer still due. |
-| Treating “yes” as proof of an inference the reply does not show | Use an existing response that shows the inference, or ask a focused question when its answer can change the conclusion. |
+| Treating “yes” as proof of an inference the reply does not show | Use an existing response that shows the inference, or, if a further answer could change the conclusion, invite the recipient to show the step they took or what follows from it. Choose a question that lets them reveal where the readings differ (§§4.2–4.3). |
 | Correcting a recipient who understands the account but rejects its policy | Recover the decision or preference disagreement and return it to the appropriate work. |
 | Making an unsupported AI explanation more fluent | Check the facts or mechanism against a qualified source. Give the supported account and identify any unresolved premise. |
 | Continuing until the recipient agrees | Close the supported explanatory result and distinguish agreement from that result. |

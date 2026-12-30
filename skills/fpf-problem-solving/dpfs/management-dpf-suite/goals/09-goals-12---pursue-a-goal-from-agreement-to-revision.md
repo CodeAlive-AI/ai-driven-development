@@ -1,7 +1,7 @@
 ## GOALS.12 - Pursue a goal from agreement to revision
 
 **Type:** Method pattern.
-**Status:** Draft.
+**Status:** Stable.
 
 ### GOALS.12:1 - Problem frame
 
@@ -25,7 +25,7 @@ Giving the performer room to choose can make a promise feasible. A recipient may
 
 #### GOALS.12:4.1 - Start with the reliance the work must support
 
-What will you do differently if you get the result, get only part of it or have to wait? When someone else will use it, ask them. What condition must hold for that use and when? Include what must stay as it is, for whom and for how long. If participants give different answers, find where the difference matters to the result, its grounds or the action. Use [GOALS.1 §4.2](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals142---distinguish-the-uses-of-the-statement) to settle which claim each person is making.
+Take the job that depends on the result. Compare what the user can do with the whole result, with part of it and after a delay. Trace the first step that would change back to what it needs and by when. Ask the user if you can. Where the use is still uncertain, check the aim with GOALS.1 §4.1. Include what must stay as it is, for whom and for how long. If participants give different answers, find where the difference matters to the result, its grounds or the action. Use [GOALS.1 §4.2](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals142---distinguish-the-uses-of-the-statement) to settle which claim each person is making.
 
 A forecast gives a reason to expect an outcome. A commitment can give someone grounds to build their own work around it. A shortfall against an ambition can justify trying something different even while the forecast holds and the obligations are being met. Take the commitments in force, including those outside the improvement effort, into the choice of means. For an inquiry, specify the question that a well-founded finding would help to settle. The answer may still be uncertain after competent work. Who needs the investigation, who needs a definite answer, and what could each do if the answer remained open?
 
@@ -36,7 +36,7 @@ Start with how the work would actually produce the wanted condition. Who can do 
 Now follow that **same work** in two directions.
 
 * **Afterwards, what would establish achievement?** Start with the people or cases the goal covers. Could all the proposed signs be present and the result still be missing for some of them? Use [GOALS.2 §4.3](11-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md#goals243---test-the-key-results-together) to test the signs together. Can this way of working hide exceptions, remove the evidence or change who gets counted? If so, change the work or obtain evidence that will survive it. Ask whether making success on this test an advantage in [selecting the next job](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) would change what gets attempted.
-* **In time to act, what could warn us?** Start from the harm a late correction could no longer prevent. Which change of plan could prevent it? When could somebody still arrange and carry out that change? Work back through the time to act, decide, pass on the news and notice the danger. If you need an earlier indication, consider what would happen if it were wrong. A warning can justify preparing a substitute before it justifies abandoning the original plan. A later confirmation may still be essential for acceptance.
+* **In time to act, what could warn us?** Start from the harm a late correction could no longer prevent. Trace the likely failure back to a step someone could still change. Try securing its missing input, substituting another way to do it or protecting the recipient directly. Find the latest time each remedy could still work. Work back through the time to act, decide, pass on the news and notice the danger. If you need an earlier indication, consider what would happen if it were wrong. A warning can justify preparing a substitute before it justifies abandoning the original plan. A later confirmation may still be essential for acceptance.
 
 Place both observations and the work they require into the proposed course of action. Can they still be made and used at the right times? If asking, waiting or preparing changes what is possible, compare the changed courses. Where [planning and correction run at different rates](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43415---control-between-plan-updates-multirate-layers-and-internal-feedback), check what the people doing the work can still correct before the next revision takes effect. Return a shortfall to the timing of that revision or to the means they need now. [Trace the warning and the proof of delivery](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals125---archetypal-grounding).
 
@@ -76,7 +76,7 @@ When you hand over the work, try the next decision with what the successor will 
 
 #### GOALS.12:4.5 - Follow the work back to the aim
 
-Carry out the work by the chosen subject methods. What has changed for the recipient? Check what was attempted and what it produced, including partial results, people left waiting and effects on other commitments. For a claim of improvement, what was the alternative? For a claim of achievement, apply the agreed test to the work actually covered. For a claim that the method caused the improvement, compare with what would have happened without it.
+Carry out the work by the chosen subject methods. What has changed for the recipient? Check what was attempted and what it produced, including partial results, people left waiting and effects on other commitments. For a claim of improvement, use the agreed comparison where there is one. Otherwise identify what you claim to have improved on. Check how differences in the work, population or period affect that comparison. For a claim of achievement, apply the criterion for that goal to the work it covers. Use the agreed test where one applies. For a claim that the method caused the improvement, compare with what would have happened without it.
 
 At a warning or a change in what matters, use [GOALS.4](13-goals-4---use-progress-evidence-to-continue-change-or-end-a.md) to decide what to continue, correct, replace or end. Which grounds changed? If a substitute has become available, try §4.3 again before renewing the reserve. If the warning no longer reaches anyone able to respond, change the way work is assigned or protected. If the result is no longer wanted, find out who still relies on it. A changed aim can make a new promise sensible while the old one remains in force.
 

@@ -7,7 +7,7 @@
 
 Use this pattern when a request such as “get the owners' approval”, “the group will guarantee it”, or “improve governance” leaves unclear whose act is needed and which rules make it effective. It helps a director, company secretary, owner, executive or adviser turn that request into a corporate matter that the relevant participants can decide or investigate.
 
-When the action is already specified, start with it and the corporation whose rights, obligations or arrangements it affects. For a request such as “improve governance”, first establish what decision or use the participants need to enable or repair. Who needs to do what, and what could prevent it? A missing corporate decision, a missing operational arrangement and a decision already taken can call for different work. Use the information that distinguishes those situations to select the matter. A purchase covered by an effective delegation may need only ordinary execution.
+When the action is already specified, start with it and the corporation whose rights, obligations or arrangements it affects. For a request such as “improve governance”, ask participants to show a recent difficulty or describe a result they want to obtain. Work back from it to the action someone needs to take. Compare what that person needs with what the current arrangement lets them do. A missing corporate decision, a missing operational arrangement and a decision already taken can call for different work. Use the information that distinguishes those situations to select the matter. A purchase covered by an effective delegation may need only ordinary execution.
 
 ### CGOV.1:2 - Problem
 

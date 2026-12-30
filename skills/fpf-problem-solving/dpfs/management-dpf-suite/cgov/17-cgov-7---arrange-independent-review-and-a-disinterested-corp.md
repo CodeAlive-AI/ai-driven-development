@@ -31,7 +31,7 @@ Recover the matter, the decision maker's powers and the conflict conditions. Und
 
 **Whose interests must the decision makers consider?** Establish this from their duties and the rights at stake. When testing the case for a transaction, compare its consequences with those of the available alternatives, including refusal where that choice remains open. What terms could the company obtain from an unrelated party, if any? Trace who gains, who gives up an opportunity and who bears the risk. Which differences might the proposer have an interest in leaving out (§5.3)?
 
-Start with a reason for taking the proposed action. Which difference in fact, assumption or available alternative could defeat that reason? Who could know it, including someone whose interests differ from the proposer’s? Ask how they could bring it to the attention of an eligible participant while the choice is open. Set the question for the reviewer accordingly. State what they must assess independently, what they may take as given and which decision the corporation reserves (§5.1).
+Take a reason offered for acting or reconstruct one from the claimed benefit and the alternatives. Trace it back to the facts and assumptions it needs. Vary a doubtful one or restore an omitted alternative and see whether the reason still holds. Look for someone who could witness or verify the difference, including someone with different interests from the proposer’s. Check how they could reach an eligible participant while the choice is open. Set the question for the reviewer accordingly. State what they must assess independently, what they may take as given and which decision the corporation reserves (§5.1).
 
 Reuse an existing result when its qualifications meet the need and the applicable rules allow it. For optional additional review, compare what it could add to the finding, the decision or the grounds for either with its full burden, including access, interpretation, delay and displaced work. Further inquiry can be declined without treating an unresolved material condition as satisfied.
 
@@ -79,7 +79,7 @@ Suppose the proposed valuer would receive the entire fee only if the purchase we
 
 Return to the original fee and an independently selected set of sales. After the valuation one of the two eligible directors discloses a newly acquired interest in the seller. Suppose the same exclusion applies and the quorum remains two. The other director cannot decide alone. An unaffected valuation can still inform a properly constituted board. Suppose instead the interest existed earlier and that director restricted the sales the valuer could see. Restoring the quorum would still leave the comparison open. Restore access and have a qualified independent valuer make the selection afresh.
 
-Alternatively, retain the adequate first opinion and suppose a participant asks for a second one “for assurance.” No rule requires it, and the existing result already answers the valuation question under sufficient conditions. The eligible directors can use the first valuation and proceed to the decision.
+Alternatively, retain the adequate first opinion and suppose a participant asks for a second one “for assurance.” No rule or accepted assignment requires it, and the existing result already answers the valuation question under sufficient conditions. The eligible directors can use the first valuation and proceed to the decision.
 
 #### CGOV.7:5.3 - The parent saves interest. Who bears the risk?
 

@@ -21,7 +21,7 @@ Frequent observation can permit timely action while consuming attention or inter
 
 #### GOALS.4:4.1 - Choose an occasion that can change the work
 
-Recover the goal, achievement criterion, forecast, commitment and means in force. Which observation could change what you do next? When could a correction still protect the recipient? Work back from its effect to the latest time to act, communicate, decide and obtain the warning. A finding about achievement may come too late. Use a periodic review, an event signal or another arrangement that can reach someone able to act in time ([C.43 §4.5.1](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43451---coordinate-recurring-work-and-separately-timed-actions)).
+Recover the goal, achievement criterion, forecast, commitment and means in force. Suppose a contribution is lost or the recipient can no longer use it as planned. Trace the work to the earliest sign someone could observe. Compare the time left with what it takes to restore or replace the contribution or protect the recipient another way (GOALS.12 §4.2). Work back from when the response must take effect to when someone can still act, communicate, decide and obtain the warning. Check whether acting at the limit counts. A finding about achievement may come too late. Use a periodic review, an event signal or another arrangement that can reach someone able to act in time ([C.43 §4.5.1](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43451---coordinate-recurring-work-and-separately-timed-actions)).
 
 **How long could we leave between checks?** Start from the event that could call for action and the time by which the response must take effect. How long could each warning wait from when it becomes available to the cutoff of a review that includes it? Bound the wait before the first cutoff too. Make sure even a warning from the last event in scope can reach a review within that bound. Between successive cutoffs, a warning that just misses one waits at most one interval if it remains available and the next review includes it. Check how the rule treats arrival at the cutoff.
 
@@ -41,7 +41,7 @@ Look for the earliest point at which the plausible accounts differ. What could s
 | --- | --- |
 | Evidence is missing, stale or refers to another population. | Repair or qualify the observation before making the dependent judgement. |
 | An action called for by the plan was missed. | Find what prevented it. If provision failed, obtain what was missing, change the allocation or seek a change in the commitment from whoever can authorize it. |
-| The action was performed and the expected result did not follow. | Establish what that outcome shows about the goal and the method under the agreed conditions. Report it. If another decision remains, consider continuing, changing the method, investigating the cause or stopping on the grounds available. |
+| The action was performed and the expected result did not follow. | Compare the circumstances of the attempt with those the plan assumed. Establish what this outcome shows about the goal and the method in the actual circumstances and what carries over to any circumstances covered by a promise. Report it. If another decision remains, consider continuing, changing the method, investigating the cause or stopping on the grounds available. |
 | The goal remains difficult and worthwhile, and useful means are available. | Keep a justified next action or revise the action, help or provision where the evidence warrants a change. |
 | The recipient's need or governing priority changed. | Reconsider the goal with the authorized owner and affected participants. |
 | The result meets the achievement criteria for the specified population and period. | Apply the agreed terms for closing the finite goal or accepting this period of service. Continue any outstanding or recurring duties. |
@@ -92,7 +92,7 @@ Visible targets can focus attention away from people who bear the cost or from o
 
 **Automatic carryover:** preserve a worthwhile unresolved aim and the reason progress stalled. Before renewing the work, check whether the benefit, priority and provision still justify it.
 
-**Target repair for every red signal:** determine whether evidence, means, resources or purpose changed before choosing the repair.
+**Target repair for every red signal:** compare what you know about progress with what was due or expected by now. Could the evidence be incomplete or late? Check for changes in the means, resources or purpose (§§4.1–2). While the cause is uncertain, what could you still do in time to protect the recipient across the remaining possibilities?
 
 **Erased history:** retain the original basis needed to interpret a miss while using the new agreement for future reliance.
 

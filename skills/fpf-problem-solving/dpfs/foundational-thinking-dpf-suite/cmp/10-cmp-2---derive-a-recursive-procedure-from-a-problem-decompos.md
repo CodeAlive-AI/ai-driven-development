@@ -51,7 +51,7 @@ Distinguish what the caller still has from what it must recover. It may be able 
 
 #### CMP.2:4.3 - Strengthen the returned result when the join needs more
 
-Write out the expression for the whole. Pick out any term that depends on just one part and cannot be obtained cheaply from what the caller has. Give the term a meaning on an arbitrary subproblem and ask that subproblem to return it too. For a term that depends on several parts, first try to factor it into contributions each part can compute. If a decision depends on context, pass the context down when it is known or delay the decision until the contributions meet.
+Write out the expression for the whole. Pick out any term that depends on just one part and cannot be obtained cheaply from what the caller has. Give the term a meaning on an arbitrary subproblem and ask that subproblem to return it too. For a term that depends on several parts, follow its operands back to the split. Try returning what each part can supply on its own. If a choice in one part restricts the others, try separate returns for each relevant restriction, as for the lengths in §5.1. If a decision depends on context, pass the context down when it is known or delay the decision until the contributions meet.
 
 Now apply the same decomposition to **each added result**. Derive its base values and its expression in terms of the smaller results and available local data. Continue until every call can build the entire promised result for its caller. At the root take the answer originally requested. This is the computational use of strengthening an induction hypothesis (MATH.4). If the extra requirements keep growing or cost too much, reconsider the split, the work done locally or the form of the answer returned by a call.
 

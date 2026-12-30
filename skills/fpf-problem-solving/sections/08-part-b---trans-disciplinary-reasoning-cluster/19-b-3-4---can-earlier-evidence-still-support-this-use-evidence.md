@@ -89,7 +89,7 @@ Trace a changed premise to the conclusions that use it. Check their subjects, co
 
 **Will the successor have to run the test again?** Separate the observation, the rule for interpreting it and the right to rely on it. If the rule changed, what performances fit the record? If at least one fits and all give the same revised verdict, the record can settle it now (A.6.0 §4.10.1). For a changed method, establish whether the answer carries over on that input (B.3.5 §4.1). A qualification that has since lapsed may cover the original measurement. Check whether the intended use requires qualification at measurement, at decision or both.
 
-If access will end, can an authorized participant secure the needed records and rights before the supplier leaves? For a new trial, who can specify the input, when will the result reach the chooser, and can the old support expire first (B.1.2 §4.3, B.1.4 §2.1)? If the required configuration is no longer available, can another supply the evidence? When the choice of configuration depends on what each participant can distinguish, price access and that information together (C.40 §4.11.3).
+If access will end, can an authorized participant secure the needed records and rights before the supplier leaves? For a new trial, who can specify the input, when will the result reach the chooser, and can the old support expire first (B.1.2 §4.3, B.1.4 §2.1)? If the original configuration is no longer available, work back from the claim to the settings and connections the test must cover. Check whether another configuration reproduces them or supports a bound that settles the question. If the terms require testing the original configuration itself, use §4.4 for that obligation. When the choice of configuration depends on what each participant can distinguish, price access and that information together (C.40 §4.11.3).
 
 Distinguish a review due, a defeated premise and a restricted use. Assess adverse findings now. Establish what a displayed status records before using it to decide any of these questions (B.3 §4.6).
 
@@ -125,11 +125,11 @@ A release recipient who would otherwise assume the affected security property ne
 
 | Anti-pattern | Failure in use | Repair |
 | --- | --- | --- |
-| Old therefore invalid | An unchanged qualified library result is discarded because its report crossed a generic date. | Check the condition that matters; retain applicable support without automatic renewal. |
+| Old therefore invalid | An unchanged qualified library result is discarded because its report crossed a generic date. | Trace the result to the library version, use and evidence it covers. Check what changed there and whether a rule or commitment calls for review (§4.4). Retain support that still applies. |
 | Unchanged file therefore safe | A newly relevant dependency vulnerability is ignored because the library bytes are unchanged. | Reopen the affected security claim and communicate its unsupported reach. |
 | Green therefore assured | Fresh reports or zero overdue reviews hide an unresolved performance failure. | Assess relevance and adverse results for the target claim; report dashboard meaning. |
 | Status as risk acceptance | Lowering a badge or obtaining a senior signature is treated as permission to expose others to harm. | Establish the rule, authority and permitted response; restrict unsupported use where needed. |
-| Maintenance by forced experiment | A repeat test consumes the only opportunity for a protective inspection without changing any relevant conclusion. | Compare the benefit of repetition with the work it would displace. Retain the binding condition in the plan. Seek or refer an amendment when the commission or an applicable duty calls for it. |
+| Maintenance by forced experiment | A repeat test consumes the only opportunity for a protective inspection without changing any relevant conclusion. | Compare the benefit of repetition with the work it would displace. Check which work the rules or agreements make binding and for whom. If both jobs are due, check whether one inspection can meet both sets of terms. If they conflict, alert those who can secure another opportunity or change the terms while there is still time. Seek or refer an amendment when that duty is yours. Keep each obligation while it applies and restrict use where support or permission is missing (§§4.4, 10). |
 
 ### B.3.4:7 - Consequences
 

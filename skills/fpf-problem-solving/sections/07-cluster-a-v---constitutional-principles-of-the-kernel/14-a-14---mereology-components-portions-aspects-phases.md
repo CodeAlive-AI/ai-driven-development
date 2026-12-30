@@ -14,7 +14,7 @@
 
 ### A.14:1 - Problem frame
 
-Before choosing a relation, identify the candidate part and whole, or the entity and collection. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
+Start with the use of the word in the sentence. To count spares, trace how the inventory includes or drops an item. To replace a failed part, locate it in the assembly and inspect its connections. These inquiries may lead to the same item and different wholes or collections. Identify each candidate part and whole, or entity and collection, before choosing a relation. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
 
 Four recurring questions then matter:
 
@@ -106,7 +106,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Intent.** Capture “the same holon during a sub‑interval”, preserving identity through change.
 
-**Applicability.** Any `U.Holon` that persists across time with a recognised **holon identity**.
+**Applicability.** An enduring `U.Holon` with a recognised **holon identity** whose rule admits this restriction. Exclude Methods and use A.15.1 for Work (CC‑PHA‑5).
 
 **Primitive.** `PhaseOf(x, y)` means: *x is y itself restricted to a proper time interval*. Identify that temporal part of the holon; a time-limited use of y or a claim about y retains its own applicability rule.
 
@@ -137,7 +137,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Obtaining conditions and properties (A14-ASP-*).**
 
-- **ASP-1 (Identified occurrence).** Name x, y, f, the relation occurrence, and the aspect-identity rule. The facet rule states what distinguishes x from the rest of y and what change preserves or ends this aspect.
+- **ASP-1 (Identified occurrence).** To look for x, start with the property or contribution at issue. Follow how y makes that contribution or comes to have that property. In thought, change a part or how the parts fit together. Trace the effect to locate a possible structural part x. Check how x depends on this bearer. Using the proposed facet rule, say what has to persist for x to continue. Where the bearer could remain the same through different changes, try to distinguish a change that would preserve this part from one that would end it (§5.3, ThermalEnvelope-7). Name x, y, f, the relation occurrence, and the aspect-identity rule. The facet rule states what distinguishes x from the rest of y and what change preserves or ends this aspect.
 - **ASP-2 (Structural dependence).** `AspectOf(x,y;f)` implies `ut:StructPartOf(x,y)`, `x != y`, and asymmetry for that occurrence. It implies none of ComponentOf, ConstituentOf, PortionOf, PhaseOf, collection belonging, or independent systemhood.
 - **ASP-3 (Facet-local and non-transitive).** An occurrence under f gives no occurrence under another facet. `AspectOf` is not assumed transitive through another bearer or facet; state every relied-on relation directly.
 - **ASP-4 (Bearer and aspect identity).** If the bearer is reidentified, or f and the aspect-identity rule no longer identify x, the old occurrence ends. A changed view, diagram, name, or measurement does not by itself change the world-side occurrence.
@@ -145,13 +145,13 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 
 **Didactic tests.**
 
-- ✓ In this constructed case, Reactor-7 and ThermalEnvelope-7 are independently admitted holons. The thermal-boundary rule distinguishes ThermalEnvelope-7 as the connected enclosure of insulation panels, seals, and boundary interfaces that constrains heat transfer across the reactor boundary. ThermalEnvelope-7 is identified by the continuing enclosure under that rule, not by a fixed panel list. `AspectOf(ThermalEnvelope-7, Reactor-7; thermal-boundary)` obtains while that enclosure and Reactor-7 continue. Replacing one panel under the same rule preserves the aspect; dismantling the enclosure, replacing the facet rule with a different boundary, or reidentifying Reactor-7 ends the occurrence. A changed temperature reading or dashboard view does not.
+- ✓ To find what limits heat loss from Reactor-7, follow the paths heat can take across its boundary. Inspect what limits transfer along those paths and how the pieces fit together. In this constructed case, Reactor-7 and ThermalEnvelope-7 are independently admitted holons. Here the thermal-boundary rule requires an enclosure without gaps. It distinguishes ThermalEnvelope-7 as the enclosure of insulation panels, seals, and boundary interfaces that constrains heat transfer across the reactor boundary. `AspectOf(ThermalEnvelope-7, Reactor-7; thermal-boundary)` obtains while that enclosure and Reactor-7 continue. Compare two changes under that rule. If the enclosure remains gap-free throughout a panel replacement, the aspect persists even though the panel list changes. If a gap opens, that occurrence of the aspect relation ends even if the panels remain connected elsewhere and the gap is later closed. Dismantling the enclosure, replacing the facet rule with a different boundary or reidentifying Reactor-7 also ends it. A changed temperature reading or dashboard view does not.
 - ✗ “Safety is an aspect of the design” when *safety* is only a Characteristic, concern, viewpoint, or heading. Recover that claim first.
 - ✗ “Pump-7 during warm-up is its thermal aspect.” Use `PhaseOf` for the proper temporal restriction and `A.19` for a measured thermal Characteristic when those claims obtain.
 
 #### A.14:5.4 - CT2R-LOG and Compose-CAL handshake
 
-- A direct structural parthood claim is usable without this assurance handshake. If the publication elects B.3.5 or a named current requirement demands it, link the claim through `tv:groundedBy` to its applicable current C.2.1 `Γ_m.sum` or `Γ_m.slice` construction-trace episteme and declare `validationMode=axiomatic`.
+- A direct structural parthood claim is usable without this assurance handshake. For each assertion check whether B.3.5 is prescribed or someone with authority to choose it has done so. The terms can give that choice to the recipient. If the profile covers this claim, link the claim through `tv:groundedBy` to its applicable current C.2.1 `Γ_m.sum` or `Γ_m.slice` construction-trace episteme and declare `validationMode=axiomatic`.
 
   The direct relation pattern decides whether the occurrence obtains and how it is identified; the relevant entity pattern decides identity through change. The trace only reports that basis.
 - **PortionOf** uses the measured-portion `slice` account in `C.13:4.1.1` when B.3.5 is elected: identify the portion and whole, delimiting boundary, same-stuff/content basis, extensive measure and compatible unit. The aspect profile of `slice` has different conditions.
@@ -159,7 +159,7 @@ Either object may also support a separate PortionOf claim when it satisfies the 
 - **PhaseOf** is temporal parthood and shall not be grounded through `Γ_m`. Its assurance follows the same-holon and proper-interval criteria, the separately declared selected-partition rule when one is claimed, and `Γ_time` ordering (`B.1.4`).
 - A collection's own belongs-to relation remains distinct from constructive parthood (`CC-MEM-2`). State its participants, what makes it obtain, and whether later belonging is the same occurrence or a new one under the collection's pattern. A direct claim needs no B.3.5 fields.
 
-  If B.3.5 assurance is elected, link `validationMode=axiomatic` to one current `C.13 set` trace that reports the relation that already obtains. The trace supports neither a ComponentOf inference nor a universal prohibition on separately grounded parthood.
+  If B.3.5 covers the assertion of belonging, declare `validationMode=axiomatic` and link the assertion through `tv:groundedBy` to one current `C.13 set` trace that reports the relation that already obtains. The trace supports neither a ComponentOf inference nor a universal prohibition on separately grounded parthood.
 
 Two identity tests apply before relying on a trace. The same listed constituents can form a different whole when their direct assembly relations or rule differ. Conversely, a permitted constituent replacement can preserve the same whole. An equal input list, a repeated trace, or `validationMode=axiomatic` decides neither case.
 
@@ -238,8 +238,8 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
-| **CC-GND-1** | A direct `ut:StructPartOf` assertion is usable without this assurance profile. When its publication elects B.3.5 or a named current requirement demands that profile, the assertion must use `validationMode=axiomatic` and link through `tv:groundedBy` to its applicable current C.2.1 `sum` or `slice` construction trace. The trace reports independently grounded participants, direct relation occurrences, the construction rule, and identity or reidentification conditions. | Makes an elected assurance basis inspectable without making it the relation's truth-maker. |
-| **CC-GND-2** | For epistemic edges (`ut:EpiPartOf` and its sub-types), retain the independently established content-part basis. When a publication choice or named current requirement elects B.3.5, supply the support references and `validationMode` required by the applicable epistemic branch. Preserve any evidence reference independently required by the receiving use. | Harmonises evidence treatment for epistemic edges. |
+| **CC-GND-1** | A direct `ut:StructPartOf` assertion is usable without this assurance profile. When a party entitled to choose the profile selects B.3.5 for this assertion, or an applicable rule, agreement or commission prescribes it, the assertion must use `validationMode=axiomatic` and link through `tv:groundedBy` to its applicable current C.2.1 `sum` or `slice` construction trace. The trace reports independently grounded participants, direct relation occurrences, the construction rule, and identity or reidentification conditions. | Makes an elected assurance basis inspectable without making it the relation's truth-maker. |
+| **CC-GND-2** | For epistemic edges (`ut:EpiPartOf` and its sub-types), retain the independently established content-part basis. When a party entitled to choose the profile selects B.3.5 for the edge, or an applicable rule, agreement or commission prescribes it, supply the support references and `validationMode` required by the applicable epistemic branch. Preserve any evidence reference independently required by the receiving use. | Harmonises evidence treatment for epistemic edges. |
 | **CC-GND-3** | The public query Standard remains `?x ut:PartOf+ ?y`; to infer a relation between endpoints, check each edge and the composition rule. Paths through `AspectOf` give no automatic `AspectOf` conclusion (ASP-3). Alias, trace, or validation mode creates or reidentifies no occurrence. | Preserves one query surface without moving authority into assurance apparatus. |
 
 *Note.* Property names and trace semantics are defined in CT2R-LOG and Compose-CAL.
@@ -256,7 +256,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 | ID                 | Requirement                                                                                                                                                              | Purpose                                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------- |
-| **CC-A14-10** | A published direct relation may remain usable without B.3.5 fields. When its publication elects B.3.5, follow the relation's branch: structural parthood links its current `sum` or `slice` construction trace, while collection belonging links one current `C.13 set` trace under the collection's own rule; both declare `validationMode=axiomatic`. The direct relation and identity tests remain decisive. | Keeps direct use lightweight while making an elected assurance posture inspectable. |
+| **CC-A14-10** | A published direct relation may remain usable without B.3.5 fields. When B.3.5 covers that assertion by prescription or authorised choice, link the assertion to the grounds for its branch and declare the corresponding mode (B.3.5 §9.2, S‑3). For structural parthood, use the applicable current `sum` or `slice` construction trace. For collection belonging, use one current `C.13 set` trace under the collection's own rule. Both branches require `validationMode=axiomatic`. The direct relation and identity tests remain decisive. | Keeps direct use lightweight while making an elected assurance posture inspectable. |
 | **CC‑A14‑11**      | **PhaseOf** edges **SHALL NOT** use Γ_m for grounding. The relation record **SHALL** provide identity and proper-interval criteria per **CC‑PHA‑1/2**; a selected exhaustive partition additionally follows **CC‑PHA‑3** and references **Γ_time** when ordering matters. | Keeps temporal parthood distinct from construction and partition-specific constraints.       |
 
 #### A.14:9.8 - Relation-use decision procedure
@@ -267,7 +267,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 **Step 2 — Does the claim concern a discrete integrated or conceptual part?** Establish integration in this structure or incorporation in this content (§4). Use **ComponentOf** or **ConstituentOf** accordingly. Do not use PortionOf merely because the part can also be measured.
 
-**Step 3 — Is it the same holon during a proper sub-interval?** If yes, use **PhaseOf** after the holon-identity and interval tests. Another episteme or Work occurrence uses its own identity and relation patterns.
+**Step 3 — Does §5.2 admit this holon during a proper sub-interval?** If yes, use **PhaseOf** after the holon-identity and interval tests. Another episteme or Work occurrence uses its own identity and relation patterns.
 
 **Step 4 — Is it a bearer-dependent structural aspect?** Use **AspectOf** only after naming the aspect, bearer, facet rule, relation occurrence, and aspect-identity rule. If the source names only a Characteristic, viewpoint, view, projection, selected partition, concern, or time window, return that claim instead.
 
@@ -289,7 +289,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 | Receiving use | Mereological hooks (what A.14 supplies) | Key effect |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
 | **System aggregation decision (B.1.2:4)** | Add measures of disjoint portions only under :5.1 and the selected whole-characteristic rule in B.1.2:4.4. Establish ComponentOf and boundary integration separately. AspectOf remains facet-local structural parthood; PhaseOf requires its own holon identity and temporal restriction. | Supports justified quantitative roll-up while preserving the distinct component, aspect and phase claims. |
-| **Γ\_epist (B.1.3)** | ConstituentOf composes claim-bearing parts such as arguments or sections. Measure text or data extent on its selected expression or carrier; a separate PortionOf claim requires :5.1. AspectOf is available only for an independently admitted episteme-dependent structural aspect under a declared facet rule. A viewpoint, view, heading, or projection remains with E.17 or C.29. PhaseOf may restrict one unchanged episteme to a proper interval. | Preserves provenance and prevents description choices from creating episteme parts. |
+| **Γ\_epist (B.1.3)** | ConstituentOf composes claim-bearing parts such as arguments or sections. Measure text or data extent on its selected expression or carrier; a separate PortionOf claim requires :5.1. For an AspectOf proposal, first apply CC-A14-0a. A describing episteme there can enter this composition through its content. Where AspectOf is admissible it requires an independently admitted episteme-dependent structural aspect under a declared facet rule. A viewpoint, view, heading, or projection remains with E.17 or C.29. PhaseOf may restrict one unchanged episteme to a proper interval. | Preserves provenance and prevents description choices from creating episteme parts. |
 | **Γ\_ctx / Γ\_time (B.1.4)** | **PhaseOf** supplies proper temporal restrictions, including nested or overlapping windows. A separately selected partition supplies non-overlap and coverage only for its own cells. Order/dependencies live in **Γ\_ctx** and method graphs (A.15/B.1.5). **PortionOf** is orthogonal (quantities inside steps/runs). | Ensures chronological consistency without turning every temporal restriction into one partition. |
 | **Γ\_method (B.1.5)** | Γ\_method composes Methods rather than A.14 structural parts. A recipe-labelled claim-bearing episteme is a **MethodDescription** only when its `EntityOfConcern` is one admitted `U.Method` and it makes at least one substantive claim about that Method as a way of doing under A.3.2. A graph may represent those claims; use C.29 when a separate mathematical-representation choice, transfer, or reliance question remains. A recipe can specify a quantity without identifying any actual resource portion. Apply §5.1 to a claimed portion. | Separates recipe composition from structure. |
 | **Γ\_work (B.1.6)** | For a Work consumption claim such as “consumed 5 kg from Tank A”, test `PortionOf` while the fuel is still part of the stock. Establish both holons, parthood, mass measure and boundary. The quantity consumed alone does not identify the portion. | Connects the portion identity to the consumption delta; B.1.6 supplies the resource-balance account. |
@@ -308,9 +308,9 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 **Practitioner checklist**
 
-1. What subject and relation does the sentence claim?
+1. What is the sentence about? What could a reader infer from it? Follow any step that uses it. To check a parts list, compare the rule for listing an item with what connects it to the assembly (§4). Which relation does the sentence claim?
 2. Does every PortionOf have a declared extensive measure, unit, boundary, and additivity condition?
-3. Does every AspectOf name the aspect, bearer, facet rule, occurrence, and identity rule—and avoid replacing a Characteristic, view, projection, partition, or time window?
+3. For AspectOf, identify the bearer and the part that depends on it. Which changes would preserve that part, and which would end it (§5.3)? State the facet rule, occurrence and identity rule. A Characteristic, view, projection, partition or time window alone identifies no such part.
 4. Is every PhaseOf a proper interval of one continuing holon rather than another episteme or Work occurrence?
 5. Does every collection claim use its own belongs-to rule without inferring or prohibiting a separate part relation?
 6. Which entity and part relation does this tree represent? For a vehicle component, identify its physical assembly. For a submethod or a part of performed Work, establish its contribution under the appropriate Method- or Work-composition rule. For a role, assignment, view or trace, establish any claimed parthood independently.
@@ -328,7 +328,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 - **More distinctions.** Authors must name a measure for PortionOf, a facet and identity rule for AspectOf, or a proper interval and holon identity for PhaseOf. The decision table and practitioner checklist organize that first relation choice.
 - **Aspect judgement.** Distinguishing a structural aspect from a Characteristic, view, projection, or temporal claim requires judgement; neighboring patterns provide the stop and route.
-- **Optional assurance effort.** `sum`, `slice`, and `set` traces are added only when B.3.5 or another named current requirement elects them.
+- **Optional assurance effort.** Add a `sum`, `slice` or `set` trace where the selected B.3.5 branch, an applicable rule or an agreement calls for it. Elsewhere an author may still use a trace to explain the construction (C.13 §1).
 - **Escalation discipline.** When the holon's identity rule fails, use the direct reidentification pattern rather than preserving an AspectOf or PhaseOf occurrence by label.
 
 ### A.14:13 - Rationale

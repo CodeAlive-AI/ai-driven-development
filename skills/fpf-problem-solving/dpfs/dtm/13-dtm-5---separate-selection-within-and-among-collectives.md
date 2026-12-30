@@ -42,7 +42,7 @@ C.36 supplies the cultural relations; DTM.1 identifies the variant and affected 
 
 #### DTM.5:4.2 - Recover contribution weights and within-group change
 
-Establish the source relation at the detail the question requires. For a particular procedure, trace which groups supplied its content. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Equal membership gives no grounds on its own for equal contribution.
+Establish the source relation at the detail the question requires. For a particular procedure, follow a step back through the versions its authors used. Look for the proposed source in drafts and in the exchanges that preceded the change. A match alone leaves independent invention possible. For a change in a population mean, supported group counts and means, or bounds on them, can suffice even when individual continuations cannot be identified. Equal membership gives no grounds on its own for equal contribution.
 
 **How many sources and how many results?** Identify the sources of each distinct receiving unit. For a question about participation, count that unit once for every source that helped produce it. For the number of results, take the union. If only the separate counts survive, check which results might be shared. With free overlap among sets of distinct results, [count each result once](../../sections/09-part-c---kernel-extension-specifications/149-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement). The total ranges from the largest individual count to the sum, capped by the size of the population if known. For [two contributions in a known population](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---intervention-card), what else can the totals tell you? Knowing who contributed can settle one question and leave the division of credit open (§5.5).
 
@@ -52,7 +52,7 @@ Locate the first difference between what reached the recipient and what they rec
 
 #### DTM.5:4.3 - Decompose the aggregate change
 
-For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
+For a property with meaningful differences and weighted means, let π_g be the source population's weight in group g, z_g its initial mean, w_g its contribution per source unit to the covered part of the receiving population, and Δz_g the change in the corresponding transmitted mean. For example, if source units are people and the credits count procedures, divide each group’s credited procedures by its original head count to get w_g. Use groups with positive source weight. The weights π_g sum to one. For this calculation the mean contribution w̄ must be positive. The source-attributed contributions must cover that part without omission or double counting.
 
 For a group assigned zero continuation weight in this decomposition, the weighted transmitted mean and `Δz_g` for that group are undefined. Keep its initial weight and mean in `z_old` and the covariance, with `w_g = 0`. Sum transmitted means and changes only over groups with positive contribution. A known source may receive zero weight under an accounting convention. If the weight denotes an observed count, a missing record warrants zero only when the evidence establishes absence.
 
@@ -121,7 +121,7 @@ If the two groups instead supply equal counts at the same transmitted shares, th
 
 #### DTM.5:5.2 - A copied method can change without being selected
 
-Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Did the learner ever see the choice between the two procedures (§4.2)?
+Give each teaching group equal weight. Count one reconstruction of its procedure with that same weight. Suppose the timing convention changes during reconstruction. With no change in weights, any change in the mean belongs to the within-contribution term. The notation could let a reader omit a check that the teacher always performs. Check the version and demonstration available before the learner’s attempt. If neither showed the check, look for another way the learner could have known about it before attributing the omission to a choice (§4.2).
 
 The next action is to study reconstruction with DTM.2 and the relevant learning or notation method. Calling the change selection would direct attention away from how the recipient obtained the new variant.
 
@@ -167,7 +167,7 @@ The phrase “higher-level success” also invites a value judgement. Name what 
 
 **A profitable team has higher reproductive success.** Establish the continuation unit and contribution relation; profit may explain one, but does not define it.
 
-**A covariance proves group selection.** Investigate the mechanism and a consequential competing explanation.
+**A covariance proves group selection.** For a causal claim, ask how group properties affect contributions. Test a rival explanation. Could unequal access alone produce the association (§4.4)? Stop at the decomposition if it answers the question.
 
 **Every inherited change is selection.** Keep reconstruction and transformation distinct from differential continuation.
 

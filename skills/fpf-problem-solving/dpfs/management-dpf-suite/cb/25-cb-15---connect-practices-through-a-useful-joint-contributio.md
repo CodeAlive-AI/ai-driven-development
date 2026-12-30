@@ -78,7 +78,7 @@ Keep the commitment and authority bounded. Participants may offer their own time
 
 #### CB.15:4.4 - Clarify meanings through the shared work
 
-Establish what each side means by the action or result on which the other will rely. Where their terms leave a consequential difference open, examine a case that distinguishes the possible uses. Ask what starts it, what material it needs, what decision is made, what result leaves and who uses that result. Where the accounts conflict, locate the difference before proposing a shared term.
+Establish what each side means by the action or result on which the other will rely. Follow the same case on both sides from what starts the work and the material available, through any decisions, to what the next person receives and does. Find when each side first uses the term and what warrants it then. If the accounts allow different readings, try to find a case that meets one condition but not the other. Check actual usage against the local instructions and examples. Where the accounts conflict, locate the difference before proposing a shared term.
 
 Compare consequential expressions in use. If one group calls a request “ready” when all fields are filled and another means a qualified practitioner has accepted it, preserve both meanings and say which condition the joint work needs. A short explanation or distinct wording may suffice.
 
@@ -96,7 +96,7 @@ Give each side a chance to correct the other's account. A participant may have u
 
 When someone wants to carry a method home, ask what they intend to establish there. Identify the part of the host's work that answered that question and what supplies it in the visitor's practice. An existing register, agreement or observation can already settle a condition. If it leaves two materially different answers open, seek evidence that distinguishes them. A useful result obtained by another route can finish the local task. To recommend the host's route, establish its own conditions. A.3.1.FT develops method fit and transfer.
 
-Check what the recipient can do with the result. Can the recipient act on the referral? Did the consultation answer the question? Can the visitor explain the observed practice and identify what their own situation lacks? If uncertainty matters to the intended use, ask what would resolve it.
+Compare the result with the agreed task (§4.2). Trace the recipient’s next step from the referral or check the reply against the original question. For a visit, let visitors explain the observed work and compare the inputs it required with what they have at home. For any consequential doubt, compare the answers still possible and seek a record or observation that would distinguish them.
 
 Do not turn one observation into an unearned competence or effectiveness conclusion. A visitor may understand a practice without being able to perform it. HCD can supply preparation when a person needs to learn the practice, while A.3.1.FT can qualify a method's fit or transfer. Keep that further result separate from the successful visit.
 

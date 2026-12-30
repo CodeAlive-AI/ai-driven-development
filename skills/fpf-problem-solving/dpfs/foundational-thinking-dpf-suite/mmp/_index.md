@@ -81,6 +81,16 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 | 1 | [MMP.21 - Compare Interacting Operations through Mathematical Models](27-mmp-21---compare-interacting-operations-through-mathematical.md) | Stable | order; interaction; shared capacity; retained observation; composition; schedule; counterexample. Which arrangement preserves the receiving result, and what do its joint constraints permit? | MMP.10 for formulation; MMP.18 for exchanges; MATH.17 and MATH.18 for operations and preservation; C.32.MWA.PP for the practical comparison. |
 | 2 | [MMP.22 - Construct a Way of Working through Mathematical Transformation](28-mmp-22---construct-a-way-of-working-through-mathematical-tra.md) | Stable | mathematical redesign; factorization; reordering; shared preparation; dependence; reusable rule. Could we do without an expensive step? How can we realise the gain from a mathematical transformation in this work? | MATH.17 and MATH.18 for transformation; MMP.21 for comparison; C.39.RQ and C.32.MWA.PP for criteria and practical arrangements; A.3.1.MV for a Method variant. |
 
+## Links from earlier editions
+
+### “MMP.10:4.3 - Derive structural conditions and translate requirements”
+
+In this edition, [derive the rules for assignments and express the constraints on the objects](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md#mmp1043---derive-the-rules-for-assignments-and-express-the-constraints-on-the-objects).
+
+### “MMP.10:4.5 - Revise the formulation from the changed requirement”
+
+In this edition, [revisit the formulation when the work or the question changes](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md#mmp1045---revise-the-formulation-when-the-work-or-the-question-changes).
+
 # Mathematical Modeling - Readme
 
 ## Practical entries
@@ -158,7 +168,7 @@ The same joins support other observing procedures. Their general contribution is
 
 **3. Derive an answer shared by those alternatives.** Put x(0)=a and y(0)=1-a, with 0≤a≤1. The equations give `z(t)=a*exp(-t)+(1-a)*exp(-2t)`. MATH.20 uses this convex combination to derive exp(-2t)≤z(t)≤exp(-t) for t≥0. At time 3, exp(-3)<0.05<0.1. The upper bound settles the question for every initial split. No estimate of a is needed for this answer.
 
-**4. Return the consequence to the work.** C.29 asks what the populations, rates, total and threshold represent and which assumptions permit the interpretation. Under the supplied account, the condition is satisfied at time 3. To use the bound for a population, establish that the stated laws, time unit and initial total apply to it.
+**4. Return the consequence to the work.** C.29 asks what the populations, rates, total and threshold represent and which assumptions permit the interpretation. Under the supplied account, the condition is satisfied at time 3. For an actual population, establish which groups the initial total covers, at what time and on what scale. If it comes from a sample, check which members could have been included and how the estimate was obtained. Check what enters and leaves each group, including transfers. Establish that the decay laws and time unit fit. If the initial one means the entire starting population, compare the bound with a threshold on that same fraction.
 
 **5. Reopen what changes the answer.** Suppose the next question is whether z(1)<0.2. The bounds straddle 0.2. The same formula reduces the decision to a<(0.2-exp(-2))/(exp(-1)-exp(-2)), approximately 0.278. An available bound on a may settle this. Obtaining more about a is useful when it can change the decision enough to justify its cost; C.11.DUA helps make that choice. Changed evolution laws instead return to step 2, since the old enclosure may fail.
 
@@ -195,7 +205,7 @@ The next action can be another query rather than the final subject action. Use t
 
 Recover what is observable before asking. In a pool, the unlabeled cases are already available; in a stream, rejecting a case may lose the opportunity to label it. A synthesized input may be uninterpretable or impossible to label with the available source. Specify the available answer, its reliability and delay, and the full cost of requesting it, including preparation and waiting. If asking changes the object, include that transition as in the diagnostic connection above.
 
-[CMP.7](../cmp/15-cmp-7---construct-a-learner-from-examples-and-feedback.md) supplies an effective procedure for obtaining and updating the rule from examples. MMP.16 then compares requests through what that procedure and the receiving use would obtain. Establish which labels will be learned from ordinary use before the next decision. For each affordable candidate query, enumerate or otherwise model its possible answers, update the rule under each answer, and calculate the resulting loss on the receiving cases. Average over the answers that have not yet been observed; do not use the future true label as if it were available when selecting the query. Include the query's cost in the same comparison as acting now.
+[CMP.7](../cmp/15-cmp-7---construct-a-learner-from-examples-and-feedback.md) supplies an effective procedure for obtaining and updating the rule from examples. MMP.16 then compares requests through what that procedure and the receiving use would obtain. Establish which labels will be learned from ordinary use before the next decision. For each affordable query, model its possible answers and update the rule under each answer. For expected loss, use the resulting conditional probabilities of labels on the receiving cases to weight the cost of each possible mistake. Keep the estimate conditional on that model. Average over the answers that have not yet been observed; do not use the future true label as if it were available when selecting the query. Include the query's cost in the same comparison as acting now.
 
 Choose the organization that is feasible:
 
@@ -234,7 +244,7 @@ Thus requesting X first costs `2 + 0.9 × 2.5 = 4.25` expected minutes in total.
 
 This choice is not obtainable by treating every first request as the last. Y alone leaves 9.5 expected minutes of correction, so its total of 12.5 is worse than the original 11.75. A one-step comparison chooses X instead. A fixed batch of X and Y costs 5 and settles both labels, but purchases X even when Y=0 already identifies h1. The conditional policy saves that unnecessary request. These numbers compare the stated acquisition and correction costs; if constructing the policy adds material work, add that burden before adopting it over the simpler choice.
 
-**Use the actual answer.** If the specialist returns Y=1, retain the updated probabilities 9/11 and 2/11, ask X, and apply the corresponding rule. If Y=0, apply h1 without another query. Record the answer received before taking the corresponding branch. If the answer arrives too late for another query, the conditional policy is unavailable. With only one request allowed and the other premises unchanged, choose X, whose total remains 4.25. A feasible alternative that returns both batch answers in time can still be compared at its full cost.
+**Use the actual answer.** On receiving the answer, record it and take its branch. With timely answers under the stated assumptions, Y=1 leaves h2 and h3 with probabilities 9/11 and 2/11. In that case ask for X and apply the corresponding rule. If Y=0, apply h1 without another query. If Y arrives too late for a second query, the Y=1 branch cannot be completed as planned. Use only what is known when classification is due, including anything the delay reveals. With an uninformative delay, predict X=0 if Y=1 is known but X is still unknown, since h2 outweighs h3. If neither answer is known and no other evidence has arrived, use the initial predictions X=0 and Y=1. Before asking anything, if only one request will be possible and the other premises are unchanged, choose X, whose total remains 4.25. A feasible alternative that returns both batch answers in time can still be compared at its full cost.
 
 **Recalculate what changed.** Suppose the full price of Y rises from 3 to 3.2 minutes. The response probabilities do not change. The Y-first policy now costs `3.2 + 0.55 × 2 = 4.30`, while X-first still costs 4.25, so choose X first. Y remains the more uncertain answer, but that fact no longer selects the better policy. After X=0, stop with Y unresolved: its remaining expected correction time is 2.5, less than the cost of settling it. This is a sufficient economic choice for this use, not knowledge of every label.
 

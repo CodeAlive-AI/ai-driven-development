@@ -1,7 +1,7 @@
 ## ECO.11 - Set Contributions When Participants Can Leave Together
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 
 ### ECO.11:1 - Problem frame
 
@@ -43,7 +43,7 @@ Compare what the group would **avoid paying** by leaving with what it would **ha
 
 Take a finite set of participants and possible groups with known outside costs. The amount to recover is fixed. Each member pays a nonnegative, divisible share that they could avoid in full by leaving. Start with the free sharing of savings in §4.2. Keep the outside costs and opportunities fixed while varying the shares.
 
-Give each member **one** unknown share. Require the shares to add up to the bill. For each group, require the sum of its members’ shares to be at most its outside cost. Include any further limits on the shares. [Use the same shares throughout](../foundational-thinking-dpf-suite/mmp/12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md#mmp1043---derive-structural-conditions-and-translate-requirements). The groups can overlap even if only one will leave. A division satisfying all these conditions works by §4.2. Any division meeting the requirement has to satisfy every one.
+Give each member **one** unknown share. Require the shares to add up to the bill. For each group, require the sum of its members’ shares to be at most its outside cost. Include any further limits on the shares. [Use the same shares throughout](../foundational-thinking-dpf-suite/mmp/12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md#mmp1043---derive-the-rules-for-assignments-and-express-the-constraints-on-the-objects). The groups can overlap even if only one will leave. A division satisfying all these conditions works by §4.2. Any division meeting the requirement has to satisfy every one.
 
 **Try the limits together.** Multiply group limits by nonnegative weights and add. If each member is counted at least once, nonnegative shares imply that the weighted sum of the outside costs must cover the bill. More generally, sum the weights of the groups containing each member. If the least such sum is positive, the weighted costs must cover the bill times that least sum. Any shortfall rules out a division (§5).
 
@@ -82,7 +82,7 @@ If a refund depends on who leaves together, calculate the amount the group escap
 
 #### ECO.11:4.5 - Revise the proposal
 
-If a particular division fails, which members could bear more without making another exit cheaper? Try a new division under all the limits. If the bill itself cannot be recovered, use the conflicting limits to locate what needs to change. Could sharing reduce the work further? Who else benefits enough to contribute? What rights and capabilities must participants keep even if that makes departure easier? Recalculate what the parties could do under the revised terms.
+If a particular division fails, which members could bear more without making another exit cheaper? Try a new division under all the limits. If the bill itself cannot be recovered, use the conflicting limits to locate what needs to change. Trace the bill to the preparation or service it pays for. Where several members need the same work, check whether doing it once for them would reduce the bill. Follow the use of the service beyond the group to find others who might benefit enough to contribute. Check what they could offer and on what terms. What rights and capabilities must participants keep even if that makes departure easier? Recalculate what the parties could do under the revised terms.
 
 Return the proposal, the reason no permitted division works or the unresolved alternative that could change the answer. Establish separately who accepts, who can pay and what makes the terms effective. If some could leave, can those remaining still meet their commitments?
 

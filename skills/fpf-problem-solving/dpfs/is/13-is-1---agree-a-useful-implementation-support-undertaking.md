@@ -36,13 +36,13 @@ The practical problem is to secure useful help on workable terms and identify a 
 
 ### IS.1:4 - Solution
 
-Start with the receiving result. Identify the help, contributions and decisions on which it depends. Use an adequate existing undertaking or agree one that can supply the required work. State the condition that could change its promise.
+Start with the receiving result. Identify the help, contributions and decisions on which it depends. Use an adequate existing undertaking or agree one that can supply the required work. Trace what the parties rely on to provide and use the help. Identify changes that would put delivery in doubt and check how the parties could revise the undertaking.
 
 #### IS.1:4.1 - Recover the request through the receiving work
 
 Read the request with the work to which its terms apply. Recover the result and the choices left open for each party. A recent case can establish what one person lacked, a service agreement can establish what every shift is owed, and the work schedule can show which demands compete. Use the source or combination that bears on the actual question. Ask the requester to show or describe a case when that can settle a missing premise. For example, a reviewer may need to find which source edition supports a claim before recommending release.
 
-Establish what the performer currently does, where the proposed contribution would enter and what makes its result usable by the receiver. Use the available work and accounts. When the performer or receiver holds missing information, obtain it from them where possible. A single practitioner may both perform the work and use its result.
+Follow the performer’s present work to where the help would enter. For a first assignment, take a job the recipient expects and try planning how it would reach them with the contributions already available. Locate the step that still needs help and check what would make its result usable. Use the available work and accounts. When the performer or receiver holds missing information, obtain it from them where possible. A single practitioner may both perform the work and use its result.
 
 Compare the request with the evidence. Keep the proposed training when the recipient needs to learn the operation and the training can support that learning. If a capable performer lacks access to the source, repairing access can meet the immediate need. If the benefit is disputed, use an applicable target decision, seek a new decision from its holder if needed, or use IS.2 to investigate the disputed claim.
 
@@ -86,7 +86,7 @@ Establish which inputs and contributions a feasible undertaking needs. Look for 
 
 **Try the agreement with the helper doing the job perfectly.** What would the recipient still have to do, and what would they still have a chance to do? Reconsider the allocation if the helper would remove the very opportunity someone undertook to provide. When delivery and an attempt are both promised, find out how long the recipient can try while a qualified person can still finish in time. OCE.18:4.2 shows how to work out the timing. Obtain agreement to any change in who may act, the time reserved or the result promised. A feasible arrangement becomes an undertaking through the parties’ actual terms or decisions.
 
-Agree the reach of the undertaking. When a first attempt is useful, agree what it can settle and what commitments extend beyond it. A short engagement can end with a repaired condition. An inquiry can return a qualified question or an established finding, with a decision available when needed. A larger implementation promise needs a workable support strategy and provision. Use IS.3 where either remains open.
+Agree the reach of the undertaking. When a first attempt is useful, agree what it can settle and what commitments extend beyond it. If the undertaking concerns just one obstacle, it can end when that obstacle has been removed as agreed. An inquiry can return a qualified question or an established finding, with a decision available when needed. A larger implementation promise needs a workable support strategy and provision. Use IS.3 where either remains open.
 
 Put the agreement where the parties can use it, such as their ordinary work note or service request. Identify the receiving result, the provider’s contribution, any contribution required of the recipient, applicable decisions and protections, and the conditions for revising the promise.
 
@@ -112,7 +112,7 @@ If the attempt identifies a missing recognition or comparison operation that the
 
 The manager also asks for individual rankings from these observations. The helper explains what the two-package attempt can establish about support conditions. Comparing analysts would require a suitable assessment and legitimate use of the information. The manager can obtain those or retain the original purpose.
 
-Suppose the manager now wants to assign one analyst to find outdated sources without the lead pointing them out. The two new packages both cite current editions. Who discovered a problem and when? If the lead supplied both replacements before the analysts saw the packages, the final citations tell us little about who would have noticed an outdated source. An analyst who checked whether the replacements support the claims may have made a different, valuable judgement. Look for evidence that the analyst spotted the problem before anyone singled out the reference. If necessary, use a fresh package with an outdated source and the usual means of checking it. Let the analyst decide which references to question. Establish who may use the observations and who may assign the work. A finding that access was restored can stand even when independent recognition is still in doubt.
+Suppose the manager now wants to assign one analyst to find outdated sources without the lead pointing them out. The two new packages both cite current editions. Who discovered a problem and when? If the lead supplied both replacements before the analysts saw the packages, the final citations tell us little about who would have noticed an outdated source. An analyst who checked whether the replacements support the claims may have made a different, valuable judgement. Look for evidence that the analyst spotted the problem before anyone singled out the reference. If necessary, use a fresh package with an outdated source and the usual means of checking it. To test recognition, leave open whether anything is wrong. Include work where the references hold up and let the analyst decide which, if any, to question. Establish who may use the observations and who may assign the work. A finding that access was restored can stand even when independent recognition is still in doubt.
 
 #### IS.1:5.2 - Make a review practice workable without acquiring the specialty
 
@@ -130,7 +130,7 @@ The assistant can prepare the request or identify an available alternative. The 
 
 ### IS.1:6 - Bias-Annotation
 
-A provider can interpret every request as demand for its standard service. A sponsor can speak as though their own benefit represents every participant's interest. Compare the proposed help with the requirements and evidence from the receiving work. Obtain the accounts of performers or recipients where the judgement depends on their knowledge or experience.
+A provider can interpret every request as demand for its standard service. A sponsor can speak as though their own benefit represents every participant's interest. Follow a recipient’s task with the proposed help in place. Compare what it would let them do with what they can already do, using evidence from that work. Obtain the accounts of performers or recipients where the judgement depends on their knowledge or experience.
 
 The examples emphasize professional services. In a personal use, the same questions can be settled by one person.
 

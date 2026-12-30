@@ -37,7 +37,7 @@ For each necessary contribution, identify its performer, result, receiver and us
 
 Keep the different operations visible. Preparing a proposal, challenging its assumptions, making a decision, carrying out that decision and assessing what happened need not belong to the same participant. They are related through their results; writing them in one column headed “responsibility” can hide the required exchange.
 
-Design enough access for the recipient to do the work. If the board must examine a technical assumption, who can explain it and answer a challenge? If a director discovers a material exception, who can act on it before the next scheduled meeting? Use existing information and specialist contributions where they suffice.
+Design enough access for the recipient to do the work. If participants must examine a technical assumption, trace it back to the work that supplied it and arrange for someone able to explain and defend or correct it to hear the challenge in time. For an exception that cannot wait for the next meeting, check the delegations (CGOV.3) and how soon a person with the necessary power can act. Use existing information and specialist contributions where they suffice.
 
 #### CGOV.4:4.3 - Compare feasible arrangements
 
@@ -51,7 +51,7 @@ Show how the participants will obtain the necessary contributions by the time th
 
 Return the selected allocation with its reasons, unresolved conditions and required corporate acts. An existing arrangement may be retained with one repaired information path. A changed power may require an amendment or delegation by the authorized organ.
 
-Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure reveals an uncovered requirement. One failure under conditions promising success on every occasion defeats that guarantee.
+Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure shows that a participant lacked a contribution they needed or that the arrangement left a duty unfulfilled. If the arrangement is supposed to work on every occasion in a stated class, one failure on such an occasion refutes that claim.
 
 ### CGOV.4:5 - Archetypal Grounding
 

@@ -38,7 +38,7 @@ Enter with the result that changed the inquiry. Reuse a known formulation or der
 
 #### B.5.QD:4.1 - Recover the contribution of the earlier work
 
-State the earlier question and what the work obtained. Identify the part that matters: a counterexample, an unresolved inference, a constructed object, a computational operation or a distinction the earlier description omitted.
+State what the work obtained and recover the earlier question where you can. If the result came without one, inspect what it lets you distinguish or do (§4.2.2). Keep your proposed use separate from any claim about the original purpose. Identify the part that matters: a counterexample, an unresolved inference, a constructed object, a computational operation or a distinction the earlier description omitted.
 
 **On failure**, locate its scope. A counterexample to a lemma can leave the conjecture open. A case meeting the conjecture’s premises but violating its conclusion refutes the conjecture itself. A program can fail even with a sound algorithm. If the scope is unclear, recover the argument (B.5.RA) or trace a changed premise (B.5.RR).
 
@@ -55,7 +55,7 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 **What choice could have escaped every check?** Compare what practitioners can vary in their work with what the method lets them vary. Start where one practice can change a contribution the other takes as given. Who decided to hold it fixed?
 
 * **Looking for another explanation?** Change that contribution. Which finding would change? Try to restore it by changing another contribution. Follow the effects through the other findings, including those you just restored. If all the findings stand, what would the two accounts explain or predict differently? Would that affect an answer or action? Can you still observe the difference?
-* **Looking for another way to build something?** What does every available alteration preserve? Try changing that feature directly under the actual requirements. If you succeed, find the operation that imposed the restriction. Could you replace it? A feature shared by the examples might vary in the very next proposal. Check the generating rules.
+* **Looking for another way to build something?** Find a feature the proposals so far have in common. Trace how each available operation affects it. Is it fixed by the way you generate proposals? Try changing the feature directly while keeping the outcome the recipient needs and respecting any rules that apply. If that works, look for the choice or combination of steps that kept the feature fixed and try replacing it. A new proposal may already vary a feature shared by your examples.
 
 **Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
 
@@ -65,7 +65,7 @@ Use variations that have a reason in the work. The following are common ways to 
 
 | What the work reveals | How to form the next question |
 |---|---|
-| A counterexample identifies a failed condition. | Ask which condition would support the needed conclusion, or which construction identifies the cases where it fails. |
+| A counterexample refutes the claim or a step in the argument. | Keep the premises the example satisfies. Follow the proposed inference to the first step it defeats. Ask what additional premise would justify that step, whether the job supplies it, or how to find the other cases where the step fails. |
 | A successful construction produces more information than the first answer used. | Ask what further result can be obtained from that information and by which operation. |
 | Different cases collapse to one description. | Ask what additional distinction determines the answer, or what bound remains possible without it. |
 | An argument needs an unavailable intermediate result. | Ask for a lemma, witness or construction that supplies that step; state how it would be used. |
@@ -75,7 +75,7 @@ What does the variation preserve? A counterexample on a tree can refute a claim 
 
 Combine or repeat variations that expose a useful answer.
 
-When requirements seem incompatible, use B.5.QD.CF to recover the conflicting premises. Could you change a means or representation and meet the same need? If the premises must stand, a proof of impossibility may suffice.
+When the intended results and limits seem incompatible, even if every pair fits, use B.5.QD.CF to recover the conflicting premises. Could you change a means or representation and meet the same need? If the premises must stand, a proof of impossibility may suffice.
 
 **What did I decide by asking the question this way?** Recover the rule that would make a method eligible. Derive a question on which two plausible rules require opposite answers. For substitutions, keep the tasks, means, deadlines and permitted adaptations fixed.
 
@@ -125,15 +125,15 @@ To see what two tests together could establish, allow time to check both P and Q
 
 ##### B.5.QD:4.2.2 - What can I ask when everything works?
 
-**Turn an operation into a way of asking.** Take a question you can settle. Choose something you can do to the subject. Ask *before* acting, “What would the answer be *after* that?” Now you have both a question and a way to investigate it.
+**Turn an operation into a way of asking.** Start with a question you can settle. If you have only a new operation, follow one permitted input through it. Find something its result lets you establish and make that your question. Look for a change you could make to the subject before using the operation again. Ask *before* acting, “What would the answer be *after* that?” Now you have both a question and a way to investigate it.
 
 *What do I treat alike? → What can I do to both? → What could I tell afterwards? → What would I need to know now to predict that? → What else could I do with that knowledge?*
 
-**Find the distinction without guessing its name.** Where do you drop information? Recover two ways of reaching the same outcome. Choose an operation that uses something you left out. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
+**Find the distinction without guessing its name.** Where do you drop information? Try changing an input the answer omits. If the answer changes, trace which other contribution might offset that change (§4.2). With two ways to reach the same outcome, look for an available operation whose inputs differ between them. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
 
-**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Use up all the units that can serve one job. What can still be done alongside it? [Which two jobs should I try first](../09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c2914413---what-can-a-selection-rule-tell-me-about-a-collection) if all I know are the counts?
+**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Try a permitted assignment to the first job on paper. Cross off the units it takes from the other jobs’ lists. Check whether the rest can still be assigned together. Compare reserving every eligible unit for the first job with reserving just what it needs, where both are allowed. If a needed unit has gone to the first job, try assigning that job a different unit. To rule out a joint assignment, show why every permitted selection for the first job leaves the rest unable to finish together. [Which two jobs should I try first](../09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c2914413---what-can-a-selection-rule-tell-me-about-a-collection) if all I know are the counts?
 
-If the answers must differ, the old account cannot predict both. If they can vary, compare the chance of the same answer after the same action. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
+If the answers must differ, the old account cannot predict both. If several responses are possible, first compare which responses each start allows under the same action. With probability models, choose an observable event, such as a reading above a threshold, and compare its probabilities. Try a limit used in the work, or vary the threshold and compare the probabilities of exceeding it. If the order of several responses matters, compare the chances of those sequences too. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
 
 **Will asking spoil my next question?** A test can work before you know why. To infer the earlier condition, justify how the response depends on it. To compare two interventions, [recover what the second needs](../09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394343---how-can-i-try-a-change-and-still-try-another). Otherwise you may learn only how the second works *after the first*. That can itself be worth asking.
 
@@ -219,7 +219,7 @@ Add 1 to the first entry. To preserve the first sum, subtract 1 from the next en
 
 **How can we find the hidden choice in a long list?** The common argument in §4.2 applies to arbitrary groups. Consecutive intervals also give a way to construct either the operation or the obstruction. Link the boundaries of each listed interval, separately for measurements and edits.
 
-* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes.
+* **Path from l to r.** Each step contributes the prefix at arrival minus the prefix at departure. Intermediate prefixes cancel. Add intervals traversed to the right and subtract those traversed to the left. On measurement links combine the sums. On edit links apply the signed changes. To see their combined effect at one entry, give each boundary a mark of 1 if it lies to the right of that entry and 0 otherwise. Each step adds the arrival mark minus the departure mark to the entry. The net change is 1 inside `[l,r)` and 0 outside.
 * **No path.** Mark r and every boundary reachable from r with ones and all others with zeros. At each entry take the right mark minus the left. The differences sum to zero over every listed interval and to 1 from l to r. They give the hidden changes or the weights of §4.2.
 
 Thus for unrestricted integers and these operations alone, a path is necessary and sufficient. Here odd and even boundaries are separate. Reading `[0,1)` distinguishes the arrays. Allowing that edit enables every interval edit. For instance, lower the first entry and raise both to raise just the second.
@@ -252,7 +252,7 @@ Mathematical search often favors statements that can be proved. Question develop
 
 | Failure | Repair |
 |---|---|
-| Appending exceptions until a refuted claim survives, while losing the original use. | Follow the counterexample's failed relation; formulate the condition or obstruction that helps answer the question. |
+| Appending exceptions until a refuted claim survives, while losing the original use. | Locate the step the counterexample defeats. Try the original use on a case the extra premise would exclude. If the case still matters, find another argument or state what prevents the result there. |
 | Treating a failed lemma as a refutation of the main conjecture. | Recover which argument used the lemma and what remains undecided; investigate an alternative step where useful. |
 | Generating many syntactic variants and counting them as progress. | Work a variation that changes an available construction, an answer or a useful distinction. |
 | Asking for a unique prediction from information shared by physically different continuations. | Exhibit the differing cases; obtain sufficient state information or return a useful bound. |

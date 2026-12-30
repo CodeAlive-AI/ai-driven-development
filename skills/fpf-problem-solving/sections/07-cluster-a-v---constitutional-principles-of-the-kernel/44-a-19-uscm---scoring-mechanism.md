@@ -4,7 +4,7 @@
 > **Status:** Stable
 > **Normativity:** Normative (unless marked informative)
 
-**Use this when** admitted values need a declared valuation for comparison or selection. Select the scoring rule and recover its input basis, output meanings and permitted use before calculating. If the receiving comparison can use the admitted values directly, scoring is unnecessary.
+**Use this when** admitted values need a declared valuation for comparison or selection. Select the scoring rule and recover its input basis, output meanings and permitted use before calculating. If the receiving comparison can use the admitted values directly, it needs no scoring. For separately required scoring, even an identity step, check eligibility first (§4.1). Perform the admitted calculation or report why you must abstain.
 
 ### A.19.USCM:0 - At a glance — didactic, informative
 
@@ -50,7 +50,7 @@ Engineering teams often need to convert an admitted (indicator or NCV) profile i
 
 For the evaluated bearer and intended comparison, recover the input profile, criteria, evidence and applicable editions (§4.1, Audit). Check `ScoreEligibility` against `CG-Spec.SCP`, CSLC and the effective evidence policy. Apply the declared `Score` rule on the admitted branch. Keep normalization explicit. Gate decisions, publication and telemetry remain separate.
 
-Scoring-method semantics remain outside the suite core. The selected `ScoringMethodDescription` supplies them; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
+Scoring-method semantics remain outside the suite core. To propose a rule, compare outcomes the recipient could get under the stated conditions. Apply any agreed rules for judging them. Where those rules leave the order open, trace what each outcome would enable or cost. If the use needs a trade-off, find whose preferences govern it. Show them the consequences and ask which they prefer and why if their priorities are unclear. Where no trade-off is justified, retain the separate dimensions. For a target on a scale with meaningful differences, try equal misses on opposite sides. If equal misses always cause the same loss and loss increases strictly with the size of the miss, try the absolute deviation from target, preferring smaller values. This represents the order of losses. To estimate their amounts or allow for different costs in the two directions, find the loss rule or leave those costs open and keep the direction explicit. Test the order even on changes that must occur together (A.17, A17-R7). The selected `ScoringMethodDescription` supplies the rule; `G.2` packs can provide method choices, while wiring-only `GPatternExtension` modules cite the corresponding governing content and required pins.
 
 #### A.19.USCM:4.1 - Operation declaration
 
@@ -152,7 +152,7 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 #### A.19.USCM:4.2 - Interpretation notes — informative
 
-* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing a score, ask which differences the new judgement needs. [Find where those differences were lost](40-a-19-cn---cn-frame-specify-and-maintain-comparability-and-no.md#a19cn41---the-cnspec-comparability-and-normalization-specification) if equal old scores can now lead to different choices. For CS7 in A.19.UINDM §5.4, the Celsius policy selects i1 and the declared Celsius scoring rule reads 20, giving 0.5. It cannot read the kelvin position's 293.15 under that rule. After a basis change, resolve the selected positions and the scoring method's input requirements again; keep any projection in the original basis order.
+* **Selected-input basis.** Consume the UINDM S and space declaration when an indicator profile is used. Before reusing scores, identify the comparison or choice now required and the evidence it calls for. Hold the scores fixed. Work back through the scoring rule and any earlier selection or conversion. Which sets of original observations could have produced those scores? If none fit, recheck the inputs and rules. For a choice, first check which options would work in each case. A possible case with no feasible option defeats a guarantee over that range. Check whether the case can arise here. If it occurs, the available options cannot meet the task. If one workable option now suffices, look for one that works in every case the chooser still cannot distinguish. If the recipient needs all eligible options, compare the full sets instead (A.19.SelectorMechanism §5.3). If the required comparison or set can differ, or each case permits a choice but none works in all cases, [look for the missing distinction](40-a-19-cn---cn-frame-specify-and-maintain-comparability-and-no.md#a19cn41---the-cnspec-comparability-and-normalization-specification). Obtain any missing evidence the use requires even when the result is unchanged. For CS7 in A.19.UINDM §5.4, the Celsius policy selects i1 and the declared Celsius scoring rule reads 20, giving 0.5. It cannot read the kelvin position's 293.15 under that rule. After a basis change, resolve the selected positions and find out again which inputs the scoring method uses. Keep any projection in the original basis order.
 
 * **A score profile retains its component meanings.** `ScoreProfileSlot` is a declared profile of `ReadingContent` components, with each component's score Characteristic and Scale recoverable. An ordered vector rendering retains the correspondence between positions and those components. Several score dimensions are different from uncertainty expressed by an interval or set for one component. A scalar score, or an interval-valued result, requires its own declared meaning and admissible operations.
 
@@ -165,7 +165,7 @@ For the Celsius example in §4.2, two separate calculations of (20−0)/(40−0)
 
 #### A.19.USCM:5.1 - From admitted measurements to scores
 
-What did the method assign to these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in §4.2, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
+What scores follow from these measures? Recover the admitted profile with its conditions (§4.1). Calculate the declared scores. For a claim about a past calculation, check what it took in and returned (§4.1, Audit). To see whether a later comparison can use those scores alone, hold them fixed and vary the inputs (A.19.CHR:4.5.1). For the exact Celsius score in §4.2, multiplying by 40 recovers the reading. A capped score can lose the difference you need.
 
 #### A.19.USCM:5.2 - Evaluating plans for a product rollout
 

@@ -66,7 +66,7 @@ Start with a word that caught your attention or a connection the passage leaves 
 | Succession (*then*, *after*) | Does the source establish this sequence, or is this only the chosen presentation order? | State the supported sequence or explain the ordering choice. |
 | Explanation (*because*) | Does it introduce a cause, a reason, a proof dependency or a fictional motive? | Supply or qualify that relation. Use `C.28` only when its causal-use question is at issue. |
 | Inference (*therefore*) | Which premises and inference make the conclusion follow? | Restore the missing premise or step, or state the remaining uncertainty. |
-| Necessity (*had to*) | Which condition makes the action necessary, and under which alternatives? | Name that condition or replace necessity with the supported choice. |
+| Necessity (*had to*) | Did a rule oblige the participant to act? Was that the only way to achieve the result? | Cite the applicable rule or show why the available alternatives would fail. If the sources establish only a choice, report that choice. |
 | Intention or choice (*wanted*, *decided*) | Whose motive or decision is asserted, and is it factual, fictional or interpretive? | Clarify the participant and grounds. Use `NSTD.4` when viewpoint or attribution causes the ambiguity. |
 | Evidential support (*shows that*) | Which observation, premise, argument or counterexample warrants the claim? Which step does the illustration clarify? | Match the conclusion to its grounds. Use `A.10` when the connection to the evidence needs recovery or must be reproducible. |
 
@@ -81,7 +81,7 @@ Ask readers to do the work their task leaves open. If the task names a dependenc
 
 If the required reconstruction cannot yet be stated, clarify what the reader needs to do with the passage. Entertainment or initial orientation can be sufficient aims. A use that depends on a mechanism or inference needs a recoverable account of that relation.
 
-**Which parts of an explanation need to work together?** Before dividing the account into topics, try answering the reader’s question from the sources. What would favour one answer? Which facts go together? What connects them and what follows? From each use of that conclusion, work back through the reasons the reader needs to what this audience knows or can obtain directly.
+**Which parts of an explanation need to work together?** Before dividing the account into topics, try answering the reader’s question from the sources. Take a conclusion the reader might draw. Try to justify it with one passage at a time. Where a step needs another fact, look for it in the other passages. Check that it concerns the right participant, occasion or part. If the passages together still leave a choice, work out what follows on each reading. From each use of that conclusion, work back through the reasons the reader needs to what this audience knows or can obtain directly.
 
 **Choose where to divide the account.** Keep evidence together for a direct comparison. If each finding needs its own explanation, bring the results together at the comparison. From each use, can the reader find the grounds and tell whether they still apply?
 
@@ -93,7 +93,7 @@ Keep the fact and what it contributes to the earlier question. Try omitting just
 
 When the reader needs the turn here, make the reason clear. Naming the next operation can still leave its purpose obscure. If it matters later, try moving it there, keeping any earlier preparation the reader needs. Drop an idle turn, keeping the fact. If two passages do the same job, try the next cut on the revised text. When the opening question or thesis changes, follow even unchanged words through to their uses again.
 
-**Try two conflicting answers.** Could readers accept each passage and still give incompatible answers to the question the account promises to settle? Find what would decide between them. If the source supplies it, make it available by the first use. If the subject still needs investigation, identify the open question. Where the work invites several readings, show what sustains each and where they diverge. A collection of independent pieces can serve several purposes without a common conclusion.
+**Try two conflicting answers.** Could readers accept each passage and still give incompatible answers to the question the account promises to settle? Keep the statements and try changing which event, object or time one description refers to. Follow each reading to the answer. Look back to where the reference was made for a name, date or other clue that rules one out. If the readings agree on the facts, compare the rules they use. If the source establishes which fact or rule settles the difference, give the reader those grounds by the first use. If the subject still needs investigation, identify the open question. Where the work invites several readings, show what sustains each and where they diverge. A collection of independent pieces can serve several purposes without a common conclusion.
 
 **What if the answers agree?** When the account teaches a way to reason, start before the answer is given. Who faces the first unsettled choice? Which earlier passages let the reader see what that person could know then? Try reaching the same conclusion by using a fact disclosed later or following another dependency. If the reader is to make the choice at that point in the story, make its grounds available there. If you want the reader to reconstruct the choice only after a later revelation, mark the return to that earlier moment. Which facts did the participant already have, and what has only the reader just learned? To preserve a particular way of reasoning across the account, use [A.6.3.RT.OE:4.3.1](../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/20-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe431---express-and-reconstruct-a-line-of-reasoning). For a change in what the reader should follow, [choose when to make it apparent](../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/22-a-6-3-nar---structure-to-narrative-rendering.md#a63nar431---show-where-the-reader-needs-to-change-what-they-follow).
 
@@ -118,7 +118,7 @@ Now read forward. Which answer arrives too early? Which step requires an untaugh
 #### NSTD.3:5.1 - Worked example: event support
 
 
-A science narrative says that a failed experiment forced a theory to change. First find out what failed. Did the instrument give an unusable reading, or did a qualified measurement disagree with a prediction? In the second case, determine which assumptions the discrepancy puts in question and whether the evidence distinguishes any replacements.
+A science narrative says that a failed experiment forced a theory to change. First find out what failed. Did the instrument give an unusable reading, or did a qualified measurement disagree with a prediction? Check the instrument record and conditions against what the measurement procedure requires. For a qualified disagreement, retrace the prediction and measurement. Try relaxing each assumption, or linked assumptions together, and see which accounts can now fit the evidence.
 
 ```text
 NarrativeEventSupportRecord@ExperimentTension:
@@ -139,7 +139,7 @@ After:
 
 > The measured value lay outside the predicted range under the stated assumptions. The discrepancy bears on the mechanism model and the assumptions used in measurement. The observed difference alone leaves the proposed replacements unresolved.
 
-The passage makes the discrepancy and unresolved alternatives available to the reader. To distinguish the explanations, look for an existing result that would differ under them. A further experiment is one option when it could obtain such a result and the question warrants it.
+The passage states the discrepancy and leaves its explanation open. If readers need the alternatives, show which change to the mechanism or measurement assumptions could account for it. To distinguish the explanations, look for an existing result that would differ under them. A further experiment is one option when it could obtain such a result and the question warrants it.
 
 **Time or cause (§4)?** A report establishes that an operator rolled back a setting. A log shows service returning a minute later. Establish whether the records concern the same incident. Even if they do, an independent restart might have restored service. “Service returned after the rollback” preserves the timing. To credit the operator with the recovery, establish the effect of the rollback. To answer whether service was available a minute later, a reliable observation at that time can suffice.
 
@@ -170,7 +170,7 @@ If the story needs an intelligible motive, supply the pressure, choice or event 
 | Observation | Next useful move |
 | --- | --- |
 | Events are easy to retell but the needed relation is supplied only by a suggestive connector. | Find and express the missing basis or change the claim. |
-| The relation is named but its conditions remain unclear. | State the condition that changes the reader's inference. |
+| The relation is named but its conditions remain unclear. | Could the stated premises hold while the inference fails? Check what the source says about that possibility. Give the grounds the reader needs or show what remains open (§4). |
 | The reader reconstructs the relation and its relevant limits. | Use that finding for the observed conditions. Pursue a further uncertainty if the question requires it. |
 | A change of viewpoint or order may conceal the relation. | Compare the passages and report any loss that matters to the intended reading. If a revision is requested, restore the connection or use a version that preserves it. |
 
@@ -221,9 +221,9 @@ NarrativeEventMechanismSupport@ArchitectureTradeoff:
 
 ```text
 NarrativeEventMechanismSupport@HomotopyAnalogy:
-  sourceStructureKind: proof-like and definition-like dependency
+  sourceStructureKind: a deformation of loops in the punctured plane must stay in that plane at every stage
   requiredReaderReconstruction: distinguish intuitive deformation image from formal equivalence relation
-  eventOrMechanismModel: path deformation story used as analogy for invariant tracking
+  eventOrMechanismModel: follow the proposed motion of the loop. If it crosses the missing point, reject that motion. Ruling out every motion requires a further argument
   dependencyOrConstraintRefs: formal definitions; examples; counterexamples; theorem prerequisites
   basisForLearningEffect: a claim that the analogy helped learners would need evidence that distinguishes its contribution
   uncertaintyOrUnknownRefs: analogy may fail outside named examples
@@ -264,7 +264,7 @@ If the reader is to decide what evidence to seek, try stopping earlier. “The t
 
 The guide might ask the reader to use “then” to establish order and “copied” to establish dependence. Change the second clause to “then transcribed the body”. The order alone leaves the source of the second entry open. This is the separate test of each relation in §4.
 
-**Count the right occurrences (§4).** A report may document several trials. If a later passage says “count the reports to find how many trials ran”, try two trials in one report. Could two reports describe one trial? Could a report record a cancellation? Establish which trials ran, check coverage and count each trial once. If the reports alone leave the count open, say what else would settle it. The same caution applies here. Two matching entries can trace back to one direct reading.
+**Count the right occurrences (§4).** A report may document several trials. If a later passage says “count the reports to find how many trials ran”, try two trials in one report. Could two reports describe one trial? Could a report record a cancellation? Trace each report to any trials that ran, using identifiers, execution records or other evidence distinguishing the occasions. Check back from known trials to the reports. Check whether a trial could have gone unrecorded. Count each established run once. Even if some matches remain uncertain, the count may be the same for every possible matching. If the count still varies, give the bounds the evidence warrants and say what else would settle it. The same caution applies here. Two matching entries can trace back to one direct reading.
 
 ### NSTD.3:6 - Bias-Annotation
 

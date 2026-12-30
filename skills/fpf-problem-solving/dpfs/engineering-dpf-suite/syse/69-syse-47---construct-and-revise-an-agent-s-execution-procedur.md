@@ -23,7 +23,7 @@ Explicit control makes consequential conditions observable but adds complexity. 
 
 #### SYSE.47:4.1 - Recover the task and the permitted construction
 
-Recover who needs the result, what they will do with it and how to tell when the work is complete. Identify the available operations, the terms of use and the limits on who may act. For a repair, follow an attempt from what was needed to what arrived, how the performer used it and where progress stopped. Distinguish a missing or incorrect result from a failure to use a good one.
+Locate the step where the recipient needs an answer, evidence or an effect. Compare what would let them proceed with any request or standing instruction. Try supplying the missing contribution, using the exact result specified where one is due. Compare what that would settle with what would still be due, including any specified performance. Use the difference to decide what would count as completion. Identify the available operations, the terms of use and the limits on who may act. For a repair, follow an attempt from what was needed to what arrived, how the performer used it and where progress stopped. Distinguish a missing or incorrect result from a failure to use a good one.
 
 Choose the actual performer and implementation: written instructions with usable observations, a supervised sequence, or executable transitions. Establish who can inspect each condition and perform each operation. The procedure connects supplied operations; it cannot create missing arithmetic, domain judgement or bodily ability by naming another step. SYSE.52 constructs the actual next input and tool view; consume its selected evidence, provenance and reconstruction triggers rather than treating context assembly as an unexplained transition. Persisted memory construction belongs to SYSE.43; model parameter or adapter training to SYSE.45; a reusable operator to SYSE.48. Use those contributions if the proposed procedure depends on them.
 
@@ -35,7 +35,7 @@ Work back from what the recipient will use. Which operation could deliver it? Wh
 
 Now work forward. Put a producer before the operation that uses its result. Check whether either action can invalidate an input the other needs. Some operations can proceed independently. Preserve that freedom where the result permits it. Where order matters, identify what has to be ready before proceeding and what to do if it changes.
 
-At each choice, distinguish what the procedure settles from what the performer will decide. For a choice left to the performer, supply the grounds for choosing and a way to obtain the information that could change the choice. For a choice made by the controller, identify the observation it uses. If the controller cannot tell the situations apart, first look for an action that works in every situation still possible on that observation. Where different responses are necessary, obtain a distinguishing observation, refer the choice to someone who can resolve it or hold the dependent action.
+At each choice, distinguish what the procedure settles from what the performer will decide. For a choice left to the performer, supply the grounds for choosing and a way to obtain the information that could change the choice. For a choice made by the controller, identify the observation it uses. When a performer or controller cannot tell situations apart, try one first step for them all. Follow each possible outcome. At the next choice regroup by what the participant making it can tell then. Check that a permitted continuation still fits the task and its deadline (C.43 §4.2). Where different responses are necessary, obtain a distinguishing observation, refer the choice to someone who can resolve it or hold the dependent action.
 
 Specify what the performer may do and which result the next operation uses. Apply an available operation directly when it suffices. When a step calls a model, give it the task, relevant evidence and a view of the available tools that explains their arguments and effects.
 
@@ -54,7 +54,7 @@ Use the applicable rows together. Keep each unresolved effect identifiable even 
 | Observed condition | Continuation to implement |
 | --- | --- |
 | A qualified contribution supplies the needed premise | Record it as supplied and pass its usable result to the dependent action. |
-| A fact is missing, contradicted or no longer applies | Identify what would resolve the question. Carry out required checks within your authority or report what prevents them. Choose further inquiry where its value warrants the effort. Keep the reason for checking again. |
+| A fact is missing, contradicted or no longer applies | Trace the disputed premise to the action, source or calculation it describes. Compare what would be observable under the competing accounts and seek a difference that would settle the needed answer. Carry out required checks within your authority or report what prevents them. Choose further inquiry where its value warrants the effort. Keep the reason for checking again. |
 | Repeating the inquiry would leave the evidence and the decision unchanged. No further check is due. | Use another supported way to proceed or report what remains open. |
 | A proposal has malformed or unsupported arguments | Return the binding defect through SYSE.42 before execution. |
 | An invocation may have effects but its response is missing | Preserve the identity needed by the contract. Recover an available outcome through SYSE.26 and SYSE.42, or use a permitted repeat qualified for all remaining states. Hold a repeat whose safety depends on an unresolved effect. |
@@ -81,7 +81,7 @@ Try a change of circumstances that should change the next action. Can the perfor
 
 Inspect receiving-result correctness, needed access/use, restraint, unresolved effects and total effort. When the conclusion must extend beyond cases used to tune the procedure, use final comparison cases from outside that tuning. Compare delayed use when persistence is claimed and changed-condition use when transfer is claimed, retaining configuration and support identity.
 
-Retain a procedure that meets the required result at a justified total burden. Return a false sufficiency test to its predicate owner, failed execution to SYSE.42, and misleading feedback to SYSE.49. If both procedures serve the same purpose equally well and cost decides the choice, prefer the one with lower total cost. Stop at the bounded executable result or its unresolved construction condition.
+Retain a procedure that meets the required result at a justified total burden. When a completion test admits unfinished work or rejects a sufficient result, show the case to whoever sets the acceptance condition. Return failed execution to SYSE.42, and misleading feedback to SYSE.49. If both procedures serve the same purpose equally well and cost decides the choice, prefer the one with lower total cost. Stop with a procedure the performer can use for the stated task or identify the first operation they cannot yet perform or judge and what is missing there.
 
 ### SYSE.47:5 - Archetypal Grounding
 
@@ -91,7 +91,7 @@ Retain a procedure that meets the required result at a justified total burden. R
 
 This example shows how a later operation determines what to keep at an interruption. A person repeatedly loses carries when resuming short multiplications for a stock report. The reporting agreement calls for the exact product. The next person on shift also needs to resume from completed columns, so the supervisor asks for a recoverable intermediate record. The clerk can already multiply and has a suitable worksheet. The two shifts need a way to tell how far the calculation got. Ordinary uninterrupted mental work remains the simpler way when those conditions do not call for the new procedure.
 
-Each higher column consumes the carry from the column to its right. If work stops before a carry is written, that column may have to be done again. Write the stock expression in the worksheet. Record each result digit and its carry in their next-use positions before marking the column complete. On resuming, find the last column marked complete and use its carry in the next column. Start over at the units if none is complete. Replace any partial working in the unfinished column. Once all columns are complete, check and report the product. For 347 × 6, the person writes units 2 and carry 4 after 7 × 6 = 42, then tens 8 and carry 2 after 4 × 6 + 4 = 28, and obtains 20 from 3 × 6 + 2. The record and report give 2082.
+Each higher column consumes the carry from the column to its right. If work stops before a carry is written, that column may have to be done again. Write the stock expression in the worksheet. Record each result digit and its carry in their next-use positions before marking the column complete. On resuming, find the last column marked complete and use its carry in the next column. Start over at the units if none is complete. Clear only the unfinished working, keeping the incoming carry recorded by the last completed column. If its position is doubtful, recover it as below. Once all columns are complete, check and report the product. For 347 × 6, the person writes units 2 and carry 4 after 7 × 6 = 42, then tens 8 and carry 2 after 4 × 6 + 4 = 28, and obtains 20 from 3 × 6 + 2. The record and report give 2082.
 
 If a carry's position is lost, retrieve the intact record under SYSE.43 or redo the affected operations. For example, if the carry out of the tens column is missing, recompute 4 × 6 + 4 using the recorded carry from the units. This restores the value for continuing. For an account of the earlier entry, recover the original evidence or identify the gap. SYSE.52 prepares a readable layout and writing means. With a calculator, use SYSE.42 to inspect the expression, correct a mistyped 374 × 6 and use the display. Finish when the record and reported product serve the agreed purpose.
 
@@ -123,11 +123,11 @@ A controller designer can mistake the successful trace's incidental order for th
 - Missing evidence, malformed proposals, uncertain effects and completion lead to appropriate continuations.
 - Consequential limits and observations are implemented by the actual executor or practicable human control; their performance is tested.
 - The performer can execute the selected procedure under the stated conditions. When choosing between arrangements, a comparison on the required result supports the choice.
-- Failed conditions return to their suppliers without concealing useful partial results.
+- For a blocked step, keep the useful partial results and identify the missing operation, permission or evidence. If someone can supply it, tell them which step depends on it.
 
 ### SYSE.47:8 - Common Anti-Patterns and How to Avoid Them
 
-**Add “think again” after every failure.** Recover the missing contribution or transition and implement a continuation that can change it.
+**Add “think again” after every failure.** Work back from the required result. At each step, compare the input the performer needed with what arrived. How did the performer use it (§4.1)? Give the performer a way to obtain and recognise a usable input, change how the work proceeds from it or state what still blocks progress (§§4.2–4.3).
 
 **Treat every tool return as progress.** Test whether it supplies the premise the next action actually needs.
 

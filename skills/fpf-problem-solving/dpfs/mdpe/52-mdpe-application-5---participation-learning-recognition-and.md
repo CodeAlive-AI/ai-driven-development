@@ -35,7 +35,7 @@ Clarify a term when the distinction changes the claim or the work. Extra explana
 
 #### MDPE.Application:5.2.3 - Solution
 
-Read the whole claim and establish what its recipient wants to understand or do. Identify the subject, the action or relation and a feature of the use, example or source that distinguishes the intended sense.
+Read the whole claim and establish what its recipient wants to understand or do. Take the action or count in the source. Try replacing a label by what someone could perform, teach, book or count. Look for a case the readings treat differently. If a teacher changes the music but keeps the partnering instructions, would the source count that as teaching another dance (C.36.P §4)? Check the examples or ask the speaker.
 
 Use the existing domain account if it gives the intended meaning. When a material ambiguity remains, consult the source or compare the competing uses against evidence from the practice. If that evidence leaves more than one reading open, state which readings it supports and the limit on choosing among them. That can complete a historical inquiry. For a decision that turns on the difference, identify the needed evidence or the convention an authorized party would have to choose.
 
@@ -64,11 +64,11 @@ A teacher proposes comparing two specified partnering methods taught locally as 
 | Specified tango partnering method | First use to assess | Keep the method and use the waltz recording. Identify any phrasing adaptation needed. |
 | Specified tango-vals partnering method | Keep the tango recording and assess the changed method and any phrasing adaptation. | Fourth proposed use, with tango-vals instructions and the waltz recording. |
 
-Each cell identifies a proposed pairing. To judge compatibility, use the instructions, recording and evidence for that pairing. A result for one cell applies to other methods or tracks only as far as its basis warrants.
+Each cell identifies a proposed pairing. To judge compatibility, locate the places where the instructions call for a cue, transfer or pause. Set those against the phrasing of the chosen recording. Check which adjustments the instructions allow, then whether the pair could still respond and continue (§5.4). Use evidence for that pairing. A result for one cell applies to other methods or tracks only as far as its basis warrants.
 
 Across a row the recording changes while the specified partnering method is held fixed where applicable. Down a column the partnering method changes with that recording held fixed. A diagonal changes both, so that difference alone cannot identify either contribution. If adapting to the recording changes a defining condition of the method, name the adaptation and revise the comparison.
 
-When someone proposes switching from tango to tango vals, specify which instructions or recording would change and which result is wanted. Someone booking the room for a milonga can use the event’s requirements directly.
+When someone proposes switching from tango to tango vals, specify which instructions or recording would change and which result is wanted. To choose a room for the milonga, check what the event will need from the venue. If the expected attendance, floor use and timing settle which room will serve, the organiser need not resolve the phrasing to make that choice.
 
 #### MDPE.Application:5.2.5 - Worked repair
 
@@ -79,7 +79,7 @@ The statement leaves open for whom the task is easy, what a harder task would re
 
 “Newcomers can attempt this event's entry partnering task after the short clinic. The school proposes an optional advanced class to retain participants seeking more demanding work. Check whether the class supplies that challenge and whether its schedule leaves the promised social floor and affordable entry available.”
 
-This version proposes a more demanding class and makes affordable social dancing a condition. Use that interpretation only where the sources support it. A claim that the new class retained participants would need evidence of who continued and why. If the clinic or its entry task is still a proposal, describe what newcomers are expected to be able to attempt and identify the needed evidence.
+The school hopes to retain those seeking more demanding work by offering them the optional class. Check that the promised floor space and time for social dancing remain available and that the people the event is meant to serve can still afford to join. Use that interpretation only where the sources support it. A claim that the new class retained participants would need evidence of who continued and why. If the clinic or its entry task is still a proposal, describe what newcomers are expected to be able to attempt and identify the needed evidence.
 
 R9.3:1 asks readers to determine whether “dance” refers to one performance, a style or repeatable pattern, or a broader activity. Use the sense relevant to the decision here. A method needs its action, conditions and result specified, while an event programme may legitimately use a cultural label.
 
@@ -107,7 +107,7 @@ A recording may show features by which a style can be recognized while hiding th
 
 #### MDPE.Application:5.3.2 - Compare a style through declared changes and distinctions
 
-Identify the material, intended use and stylistic distinctions that matter. Specify the changes under which each distinction should remain. Use a suitable existing comparison when it answers the question. For a claim covering a range, establish what preserves the distinction through the allowed changes. A property of the organization of a phrase may supply those grounds throughout the range. Examine a variation where plausible accounts give different answers. One admissible failure can rule out a claim that the distinction always survives.
+If only a style name and an example are given, ask a practitioner to show a passage they would recognise and a near miss, or try changing a feature of the example. Keep the audience, partner or task in view. Check the proposed difference against their judgements or the convention the project uses. Identify the material, intended use and stylistic distinctions that matter. Specify the changes under which each distinction should remain. Use a suitable existing comparison when it answers the question. For a claim covering a range, establish what preserves the distinction through the allowed changes. A property of the organization of a phrase may supply those grounds throughout the range. Examine a variation where plausible accounts give different answers. One admissible failure can rule out a claim that the distinction always survives.
 
 A different camera position may hide a cue while the performed movement stays the same. Another partner may make the same method harder to apply. Slower music may make a cue available for longer and change the expressive result. Mirroring can change the partnering convention. Choose which variation to examine, and distinguish its effect when a claim depends on it.
 
@@ -123,7 +123,7 @@ When the question concerns a reusable way of performing, establish what the perf
 
 One method can permit several stylistic results. Different methods can produce performances that look alike under a coarse comparison. A style may also be a convention for recognizing and selecting performances. Use the identity conditions in A.3.1 to decide whether a change preserves the method, refines it for a narrower use or requires another method.
 
-To reconstruct a method, trace the required result back to its conditions, choices and actions. Complete instructions can establish what the method prescribes. Follow them through an actual performance if the question is how the performers used them. A trial can resolve a remaining question about feasibility under its conditions. If a past choice matters and the record leaves it open, seek another source for that occasion. A new attempt can reveal a choice made now. Where neither is available, give the reconstruction within its limits. State which relations the record shows, which are inferred and which came from a further source.
+To reconstruct a method, start with the result you can observe or the one the instructions specify. Trace it back to actions, conditions and choices that could produce it. Try another route to the same result. The pause above might also come on a fixed count. Imagine a later cue with the beat unchanged. If one rule delays the pause and the other keeps it in place, look for such an occasion in the record or ask a participant what guided the pause. Complete instructions can establish what the method prescribes. Follow them through an actual performance if the question is how the performers used them. A trial can resolve a remaining question about feasibility under its conditions. If a past choice matters and the record leaves it open, seek another source for that occasion. A new attempt can reveal a choice made now. Where neither is available, give the reconstruction within its limits. State which relations the record shows, which are inferred and which came from a further source.
 
 #### MDPE.Application:5.3.4 - Make granularity a declared comparison choice
 
@@ -133,7 +133,7 @@ Give a musician a fresh brief before supplying a score or timing diagram. For ex
 
 A sufficient solution for tonight can finish a commission confined to tonight’s arrangement. When independent adaptation is also required, change a condition that could matter to the next performance, such as what the players can see from their positions. Let the musician establish which relationships still hold and retain or revise the arrangement on those grounds.
 
-Suppose one player must turn away from the dancers. Can that player still hear a partner’s preparation? Work back from the joint entry. If a breath comes too late for that player to prepare, the group could keep a shared preparation going through the pause or have someone signal earlier. Can they sustain the preparation that long? Check who can tell when to return, when each player can act on that information and whether the dancers still have the freedom to extend the pause. If the teacher suggests the breath first, the solution can serve the performance while leaving the musician’s ability to find it independently open.
+Suppose one player must turn away from the dancers. Can that player still hear a partner’s preparation? Work back from the joint entry. If a breath comes too late for that player to prepare, the group could keep a shared preparation going through the pause or have someone signal earlier. Can they sustain the preparation that long? After the musician’s attempt, if needed, show how to work back from each possible return by the preparation time each player still needs (MDPE.3 §2.6). Compare each deadline with when that player can recognise the next action they must take, whether from the dancers or through another player. If the return can still move, check what they can keep ready without fixing its time. Let the musician find a signal or a common preparation for another arrangement, keeping the dancers free to extend the pause. If the teacher suggests the breath first, the solution can serve the performance while leaving the musician’s ability to find it independently open.
 
 In a constructed case, two performances have response delays of 0.25 and 0.75 beats after a partner’s cue. Both satisfy “within one beat”. If the task requires a response within 0.5 beats, the first meets the requirement and the second misses it. The threshold belongs to this task.
 
@@ -143,7 +143,7 @@ State which differences the comparison preserves. Coarse classification can grou
 
 #### MDPE.Application:5.3.5 - Separate recoverable structure from acquired capability
 
-C.2.8 characterizes selected relations a particular observer can correctly recover from an episteme through a particular expression under stated conditions. For a MethodDescription, identify the relevant branches, dependencies or reasons and what the reader could recover with the specified preparation, accessible help and budget. Use the reader’s response for a claim about what they actually recovered.
+C.2.8 characterizes selected relations a particular observer can correctly recover from an episteme through a particular expression under stated conditions. For a MethodDescription, identify the relevant branches, dependencies or reasons and what the reader could recover with the specified preparation, accessible help and budget. If you need to know what the explanation contributed, try recovering the choice without the illustration (C.2.8 §4.3). Locate the first step supplied only by the example, the reader’s experience or extra help. To judge actual recovery, use the reader’s response and the help they had.
 
 A reader may understand the response-timing rule and still need practice to coordinate the movement. An experienced performer may already use that timing without being able to explain the supplied score. An expert can also supply an operation the recipient cannot yet perform personally. Establish which contribution the work needs and which the available evidence supports.
 
@@ -176,7 +176,7 @@ Use [MDPE.30](25-mdpe-30---construct-a-rhythmic-part-from-a-seed-phase-and-ac.md
 
 #### MDPE.Application:5.3.7 - Use assisted reach as a question, not a permanent rank
 
-For a particular task, distinguish what the learner demonstrated without help, what they demonstrated with specified help and what they tried without success in the observed arrangement. Available time, preparation and support affect each result. An untried condition remains open.
+For a particular task, distinguish what the learner demonstrated without help, what they demonstrated with specified help and what they tried without success in the observed arrangement. Available time, preparation and support affect each result. For a setting never tried, distinguish what the available evidence already implies about feasibility from what only a performance there could show.
 
 Establish what the assistance supplied. It may make a distinction visible, perform a difficult operation, or leave that operation to the learner with an opportunity to practise it. Collaboration can help people discover a method or acquire an ability. It can also be the intended long-term way to do the work. Adjust assistance when the target requires a different personal contribution, or vary it in a comparison that needs to distinguish its role.
 
@@ -184,7 +184,7 @@ The zone of proximal development raises the question of what a learner can do wi
 
 #### MDPE.Application:5.3.8 - Where an epiplexity analogy is useful
 
-In C.2.8, computational epiplexity uses a bounded model class and a two-part coding criterion to distinguish model structure from residual unpredictability. To apply the mathematics here, specify what represents the account, the observer, prior knowledge and the extraction operation.
+In C.2.8, computational epiplexity uses a bounded model class and a two-part coding criterion to distinguish model structure from residual unpredictability. To try that calculation, say what data encode the account, which programs fit the observer’s budget and which prior knowledge they have. Use C.2.8 §4.6 for the coding comparison. Check which choices or dependencies in the lesson the selected program describes. A familiar cue can cost little to encode even when it lets the player recover a whole entrance.
 
 For acquisition, a related research question is which reusable actions and relations a particular learner can acquire from specified material and assistance within a budget, and how the change affects later performance. A researcher can investigate this question in a particular setting. A general numerical measure would require a definition and evidence over its claimed scope.
 

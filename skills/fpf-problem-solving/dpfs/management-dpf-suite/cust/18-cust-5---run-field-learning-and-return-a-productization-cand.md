@@ -31,7 +31,7 @@ Local delivery produces rich experience but often returns only requests, anecdot
 
 Establish what each receiver is asking. Their questions can coincide, or each may need a different answer. Which particular performance or proposal is at issue? What, if anything, must the finding establish about the conditions for repeating it?
 
-For a choice, identify the unresolved condition that could change the choice or its grounds. For an explanation, identify what would distinguish the possible causes of the observed result.
+For a choice, follow each option through the work it depends on. Vary an uncertain part of that account, such as the help available, within the possibilities the evidence allows. Check whether the choice or its grounds change. For an explanation, follow the work from the inputs to the observation, including how it was made. At each handover try accounting for the observation by what was supplied, what the recipient did or what was recorded. Compare the accounts with evidence from the delivery (§4.2).
 
 When different courses of work could produce the same result, find where they would first leave distinguishable evidence. For an explanation of a past delivery, look for evidence from that delivery before testing a new one. Carry a later finding back only if the relevant conditions and the connection to that earlier work warrant it ([§5](18-cust-5---run-field-learning-and-return-a-productization-cand.md#cust55---archetypal-grounding)). The two recipients can need this explanation even when neither has an immediate choice to make.
 

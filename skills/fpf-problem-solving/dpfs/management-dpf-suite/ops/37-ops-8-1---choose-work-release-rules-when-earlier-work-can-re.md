@@ -46,7 +46,7 @@ Ask what obligation or operating work survives the signal. Trace it to the resou
 
 For each resource on which the release decision depends, establish the unfinished operations already assigned to it, their remaining occupancy, calendars and required times. Include known later visits by the same job. Count the resource use of each visit, while retaining one customer's result and waiting history.
 
-For work that may return, identify the event that reveals the need, when the resource could be needed and the possible amount and kind of work. A supported bound, a small set of scenarios or a joint probability model can be enough, depending on the receiving question. Preserve shared causes: the same defect may return several jobs together.
+Trace earlier results through their next uses, any checks and any remaining service or warranty obligations. Consider what could send work back, including a change the recipient may request. Use the applicable rules and evidence from comparable work where available to establish what would reveal the need, when it could reach the resource and how much work of each kind it could require. A supported bound, a small set of scenarios or a joint probability model can be enough, depending on the receiving question. Preserve shared causes: the same defect may return several jobs together.
 
 Count known remaining work once. When several returns share an allowance, update which combinations remain possible after feedback. Recalculate the remaining need before releasing capacity. Ruling out one of two equally demanding alternatives can leave the entire allowance necessary. Acceptance may still leave warranty work due.
 
@@ -89,7 +89,7 @@ When the need for a return becomes known, update the allowance for all remaining
 
 When a suitable event rules out the return, remove only the allowance that the event actually resolves, then reconsider held work. At late or ambiguous feedback, update the possible demand and the time left; absence of a message alone does not establish acceptance.
 
-Observe whether the rule changes completion, total waiting, resource starvation, actual correction burden and displaced work. Reopen it when the return route, feedback time, service duration, resource access, product mix or receiving requirement changes. Stop redesigning once the existing inputs support a usable rule or a specific choice requiring changed conditions.
+Observe whether the rule changes completion, total waiting, resource starvation, actual correction burden and displaced work. Reconsider the rule when the return route, feedback time, service duration or resource access changes. Also check whether the product mix, what recipients can use or what the service owes has changed. Stop redesigning once the existing inputs support a usable rule or a specific choice requiring changed conditions.
 
 ### OPS.8.1:5 - Archetypal Grounding
 
@@ -168,7 +168,7 @@ Protecting an earlier correction can delay new work, and waiting for information
 
 A release rule can permit new work at local completion while the customer's result still requires another resource or a later visit. The method therefore couples that event with the work still needed and with the consequence of the next start.
 
-The comparison works in both directions. Requirements of the receiving result constrain local starts; actual readiness and resource windows constrain the delivery that can be supported. A specialist's service, a loop's population and the customer's result can retain different boundaries without becoming inconsistent.
+The comparison works in both directions. What the recipient can use and what the service has undertaken to deliver constrain local starts. Actual readiness and resource windows constrain the delivery that can be supported. A specialist's service, a loop's population and the customer's result can retain different boundaries without becoming inconsistent.
 
 Use the service question and its horizon to identify which returns matter. Distinguishing a known visit, a contingent allowance and new work makes updates local and keeps counts from replacing the work they are intended to regulate.
 
@@ -184,7 +184,7 @@ Steve Tendon, *The Book of TameFlow* (2022), printed pp. 117 and 138, supplies a
 
 [Prabhu and colleagues (2024)](https://doi.org/10.2478/mspe-2024-0014), the REM subsection on printed p. 149 and comparison on pp. 152–153, combine regular and re-entrant workload in a release rule. Adapt that combined-load comparison in 4.2–4.3: possible corrections still awaiting discovery need an allowance or scenario in addition to known visits, and resource-specific time limits remain. The study's rankings differ for flow time, throughput and modeled profit, supporting the receiving-question comparison in 4.4. Those rankings concern the simulated rotor-blade operation and the selected performance measure. The occupied-hours screen here is an accounting bound followed by placement, rather than a protection claim inferred from an average population-time relation.
 
-Reopen the selection when another signal or accounting method supports the same receiving result with less delay, information or coordination, or when returns, resource sharing, interruption, feedback timing or service requirements change. Compare outcomes at the original customer boundary; changing that boundary is not evidence that the rule improved service.
+Reopen the selection when another signal or accounting method supports the same receiving result with less delay, information or coordination, or when returns, resource sharing, interruption, feedback timing, the use of the result or the terms of service change. Compare outcomes at the original customer boundary; changing that boundary is not evidence that the rule improved service.
 
 ### OPS.8.1:12 - Relations
 

@@ -17,7 +17,7 @@ Typical moments:
 - "the system verifies that its own change succeeded";
 - "the lathe makes the workpiece, therefore the workpiece is part of the lathe during manufacturing".
 
-**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. If someone attributes the change to a participant, identify the proposed actor and the relation that would support the attribution. In the robot case below that question leads from the sensor suite to the calibration controller. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
+**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. For an attribution, work back from the affected subject. What could have reached it and produced that response? If an actor is proposed, trace the contribution from that end too. Check which actions took place and what connects them to the response (§§4.1–4.2). In the robot case below that question leads from the sensor suite to the calibration controller. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
 
 **What goes wrong if missed.** A controller and controlled part can collapse into one object, an automated publication update can hide its performer, and the performer’s output can be mistaken for sufficient evidence of success. Changing another holon can also be mistaken for containing it.
 
@@ -116,7 +116,7 @@ A physical account may need the interacting participants, an applicable response
 
 #### A.12:4.2 - Reflexive Split
 
-**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Locate a change that could have produced the effect and establish which change occurred. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
+**Which parts would explain the change?** Start at the scale where the effect matters. What property of the whole changed? Trace how its value depends on the states and interactions of the parts. Use that dependence to work out which changes, alone or together, could have produced the effect. Look for a difference you could check at the parts. Use evidence from that occasion to establish which changes actually occurred, as far as it allows. For instance, the same corrected reading can result from a new sensor setting or a correction applied to the data later. Compare the sensor setting and the values before and after processing for the occasion in question. From the other end, trace the instruction or initiative to the system that acted, if any. Where did it act, when and under what conditions? Connect the action to the change through the response of the affected subject (§4.1). A command can reach the intended performer without the action reaching its target. If several internal accounts still fit, retain what can be said about the whole.
 
 Use Reflexive Split when the acting and changed participants are two distinct entity parts or subsystems of one containing holon, with an independently obtaining part relation for each. Establish those premises before using this frame; the word "self-" alone does not establish them. If the source supports another reading, keep that acting-side or relation account and leave any unsupported internal-parts claim open.
 
@@ -180,7 +180,7 @@ Use B.3 when a separate assurance conclusion is requested. Introduce an observer
 
 Source wording: "the robot calibrates itself."
 
-At the scale of the machine, “itself” can be an adequate answer. To explain how the adjustment happened inside it, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
+At the scale of the machine, “itself” can be an adequate answer. Check what the speaker means by calibration. Suppose the robot compares sensor indications with a standard, allows for the uncertainty on both sides and establishes how to obtain measurement results from the indications. Suppose it also adjusts a sensor setting. Calibration can supply that relation without changing the setting (A.6.6 §11). To explain how the adjustment happened inside the robot, ask which state changed and what performed the adjustment. Follow the change to the affected part and the executed command to its performer. In this example CalibrationController-R17 acts on SensorSuite-R17; both are parts of Robot-R17. The precise account below takes their A.1 recognition and two independently obtaining A.14 `ComponentOf` relations as premises, then distinguishes performer admission, Work, attribution and change:
 
 ```text
 ReflexiveSplit@RobotInternals:
@@ -195,7 +195,7 @@ ActingSideExternalization@RobotCalibration:
   actingSystemRef: CalibrationController-R17, the same entity after it satisfies the complete A.1 U.System criterion
   actingSystemA13CoreRef: A.13 core for CalibrationController-R17 as precise performer in this action, including CalibrationAssignment-R17 as the same obtaining assignment
   actingSystemRoleAssignmentRef: CalibrationAssignment-R17, one obtaining work-facing U.SystemRoleAssignment held by CalibrationController-R17
-  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as a bounded change of SensorSuite-R17
+  transformationRef: SensorCalibrationTransformation-R17, independently admitted under A.3.4 as the bounded change in the setting of SensorSuite-R17
   workOccurrenceRef: CalibrationWork-R17, independently admitted under A.15.1 from its performance history, enacted Method, temporal extent, and containing-System relation; the scheduled sensor-calibration command was issued under CalibrationAssignment-R17 and its execution identifies CalibrationWork-R17, supporting the F.6 attribution
 ```
 

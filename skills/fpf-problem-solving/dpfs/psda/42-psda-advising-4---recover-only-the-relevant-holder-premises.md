@@ -1,6 +1,6 @@
 ## PSDA.Advising:4 - Recover only the relevant holder premises
 
-Identify which facts about the developing subject and configuration affect a direction, protected condition, comparison or return. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Obtain what the engagement requires. For further evidence weigh its expected value against the burden.
+Take the work the person, organization or system would have to do. Start with a step on which the intended result depends. If a change is proposed, check whether it alters the work at that step, the means available or who performs it. Try changes in the help available or the work expected. Trace the consequences for what you would recommend, what you must protect, how you compare alternatives or when you would revisit the advice. Use established facts and label assumptions. If a needed fact remains unknown, identify the conclusion it limits. Obtain what the engagement requires. For further evidence weigh its expected value against the burden.
 
 | Developing holder | Premises that can matter | What cannot substitute |
 | --- | --- | --- |

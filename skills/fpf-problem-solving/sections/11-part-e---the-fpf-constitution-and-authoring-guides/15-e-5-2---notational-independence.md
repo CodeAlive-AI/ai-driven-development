@@ -26,7 +26,7 @@ A definition can depend on unstated conventions of one glyph set or diagram gram
 ### E.5.2:4 - Solution - Keep meaning portable while choosing a useful expression
 
 1. **Explain the meaning and operative use.**
-   Normative content **SHALL** state the concepts, claims and conditions needed for its use, using prose and mathematics as appropriate. Explain the interpretation of meaning-bearing signs and relations.
+   Normative content **SHALL** state the concepts, claims and conditions needed for its use, using prose and mathematics as appropriate. Explain how to read the signs and relations. For a claim about the work, trace the expression to what was observed, calculated or stipulated. Show how to compare that reading with the equipment, procedure or agreement the claim concerns.
 
    A diagram, calculus or learned vocal-gestural expression may carry a reasoning or construction step. When it does, explain the operation and its prerequisites locally or cite the guidance for that subject. The pattern about that subject or the applicable Method governs the reasoning or construction. The reader obtains the subject result by applying that Method.
 
@@ -35,11 +35,11 @@ A definition can depend on unstated conventions of one glyph set or diagram gram
 2. **State the semantic mapping.**
    When expressions are compared or one is translated, substituted or relied on as carrying the other's content, their semantic mapping **SHALL** be stated.
 
-   Name the source expression and the expression being compared with it. Name their representation languages when the rules matter to interpretation. State the correspondences for the claims and conditions needed by the intended use. If a relevant distinction is lost, state the loss and limit the equivalence claim accordingly.
+   Name the source expression and the expression being compared with it. Name their representation languages when the rules matter to interpretation. State the correspondences for the claims and conditions needed by the intended use. Under each reading, what can happen and what may the practitioner do? Try a possibility admitted by the source but excluded by the replacement, then reverse the comparison (§5). Check each direction the intended claim needs. If a relevant distinction is lost, state the loss and limit the equivalence claim accordingly.
 
    First check that the display, its conventions and the other information available to the recipient fit at least one possible situation. If they conflict, resolve the conflict before relying on the display. For a value or a yes-or-no decision, start with the answer the recipient needs. Could two situations consistent with everything the recipient gets yield the same display and different answers to that question? If so, locate the missing information or limit the use. A display can determine whether a limit was exceeded even when it gives only a range for the value. To rely on it, show that every value still possible gives the same decision. Count any independent information used in that argument among the prerequisites.
 
-   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. If every situation has a solution but they share none, can the recipient obtain information in time to find a common choice for each group of situations still indistinguishable?
+   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. To guarantee the result on this information, cross out any choice that fails in a situation the recipient cannot rule out. For a choice with later steps, try continuing after every permitted outcome, using only what the next person could tell then. While the outcomes still look alike, keep looking for a step that works for all of them. If there is no common choice, look for an observation the recipient could obtain in time. Group cases by what they could then tell, including a late or missing reply where possible. Try one choice per group and repeat from the next person’s position.
 
    Show how the intended reader obtains the determined answer or makes the supported choice with the preparation and resources available. Use A.6.3.RT.OE when the expression needs to support a calculation, comparison or edit. Use B.5.MR to compare models when the substitution also changes what they say is possible about the same subject.
 
@@ -64,7 +64,7 @@ A pattern describes a pump boundary by specifying which components belong to the
 
 The table's reading convention assigns membership through a field value. The diagram's convention assigns it through enclosure. The table and diagram are the two expressions being compared. Their semantic mapping relates entries to labelled components and membership values to placement relative to the line. Both expressions preserve the membership claims.
 
-The diagram can help the user examine connections across the boundary. That operation depends on the represented connections and their interpretation. The boundary's meaning remains available if the table, or another notation that preserves the membership claims, replaces the diagram.
+The diagram can help the user examine connections across the boundary. That operation depends on the represented connections and their interpretation. A table of membership can replace the diagram for locating parts inside or outside that boundary. To trace a pipe across it, we still need to know which parts the pipe connects. For an installed pump, check those connections on the equipment or in a record that covers the installation as it stands.
 
 In the episteme case, F-G-R assurance components can be described in prose and represented in a diagram. Explain which elements denote the assurance components and which relations denote their connections. A triple-store serialization stores this content using tooling conventions. Its storage names do not define the components.
 
@@ -114,7 +114,7 @@ Dutilh Novaes's *Formal Languages in Logic* (2012, §§3.2, 5.2 and 6.1) supplie
 
 These are conceptual grounds for the selected line and its reader-dependent limits. They provide neither a universal notation-design procedure nor a comparative estimate of learning or performance across all readers and notations.
 
-**Reopen the choice** if interpretation and mapping satisfy this rule yet a needed claim or operation remains unrecoverable, or if a canonical-notation alternative supports the same work for the intended readers with less total preparation and explanation. Reconsider the affected requirement. An incorrectly prepared expression instead calls for the local repair or source return in §4.
+**Reopen the choice** if interpretation and mapping satisfy this rule yet a needed claim or operation remains unrecoverable, or if a canonical-notation alternative supports the same work for the intended readers with less total preparation and explanation. Trace the missing operation or extra work back to the guidance for reading one expression or the rule for carrying the content from one expression to another. Reconsider that part of §4, items 1–2. An incorrectly prepared expression instead calls for the local repair or source return in §4.
 
 ### E.5.2:9 - Relations
 * **Parent umbrella:** `pat:constitution/guard‑rails` (E.5)

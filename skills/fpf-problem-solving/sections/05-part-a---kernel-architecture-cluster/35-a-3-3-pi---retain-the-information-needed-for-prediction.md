@@ -49,9 +49,9 @@ State what the proposed description retains: present readings, model coordinates
 
 #### A.3.3.PI:4.2 - Compare situations merged by the description
 
-When investigating a possible loss, look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. Different answers defeat exact recovery. With absolute error at most ε, intersect the intervals from each possible answer minus ε to that answer plus ε. Any admissible estimate in the intersection works throughout. For a real quantity take the supremum of the lower endpoints and the infimum of the upper ones, or use bounds that settle the choice.
+If you have yet to choose a summary, try retaining just the quantities or readings the immediate question names. Trace how those values are obtained, timed and combined in this or any proposed summary. Try changing something the summary leaves out, such as where the parcels announced early arrived (§5.4), while keeping the summary and all known conditions fixed. Look for two admitted states or histories with the same retained description. Keep the rule, input conditions and future question fixed. Derive their relevant continuations. Different answers defeat exact recovery. With absolute error at most ε, intersect the intervals from each possible answer minus ε to that answer plus ε. Any admissible estimate in the intersection works throughout. For a real quantity take the supremum of the lower endpoints and the infimum of the upper ones, or use bounds that settle the choice.
 
-For a deterministic discrete model, let x be its state, u its input, F(x,u) the next state and z = r(x) the retained description. An update z' = G(z,u) is well-defined when r(F(x,u)) has the same value for every admitted x having the same z, for each input covered by the claim. To compute G, recover any compatible x, apply F and retain r of the result, or derive the update directly in z and u. Check whether the available inputs and resources permit that calculation. C.29.1 supplies the general comparison of operations under a representation change.
+For a deterministic discrete model, let x be its state, u its input, F(x,u) the next state and z = r(x) the retained description. For a given z and u, take the admitted states x with r(x) = z that allow u. With none, the model has no such transition. Otherwise the update z' = G(z,u) is well-defined if r(F(x,u)) has the same value for every state in that group. Before choosing that input from z alone, check that it is available in every case still possible. To compute G, recover any compatible x that admits u, apply F and retain r of the result, or derive the update directly in z and u. Check whether the available inputs and resources permit that calculation. C.29.1 supplies the general comparison of operations under a representation change.
 
 A prediction of one selected output at a fixed horizon may need less information than an update of the entire retained state. Compare the output that the question asks for. If the result will be used repeatedly, also determine how to update the information from which the next prediction is made.
 
@@ -157,7 +157,7 @@ With only y_0, nonnegativity yields the bound
 
     y_0/4^n <= y_n <= y_0/2^n, for integer n >= 0.
 
-For y_0 = 1 kg, the next total is at most 0.5 kg. This settles a requirement at most 0.6 kg without learning the composition. A limit of 0.4 kg remains unresolved by that bound.
+For y_0 = 1 kg, the next total is at most 0.5 kg. This settles compliance with a limit of 0.6 kg even if we do not know the composition. A limit of 0.4 kg remains unresolved by that bound.
 
 Now suppose the two readings each have absolute error at most epsilon kilograms while the retention law is fixed. The reconstructed a_0 can err by at most 5\*epsilon, and b_0 by at most 6\*epsilon. The formula for y_2 has error at most (7/8)\*epsilon from those two reading errors: add the absolute contributions (3/4)\*epsilon and (1/8)\*epsilon. At epsilon = 0.01 kg this gives 0.00875 kg. A marginal threshold decision must account for that interval; a recovered negative mass calls for checking the measurement uncertainty and the model assumptions.
 
@@ -173,7 +173,7 @@ A modeled device has hidden states A, B and C, with fixed transition probabiliti
 | B | 0.1 | 0.2 | 0.7 |
 | C | 0.2 | 0.3 | 0.5 |
 
-The readout is 0 in A or B and 1 in C. A current 0 leaves next-1 probabilities from 0.1 to 0.7, depending on the hidden state. A single value such as their unweighted mean would add an unsupported assumption about which state is present.
+The readout is 0 in A or B and 1 in C. Given a current 0, state A predicts 0.1 for the next 1 and state B predicts 0.7. A weighted mixture can give any value in between if the corresponding weights are possible. A single value such as their unweighted mean would add an unsupported assumption about which state is present.
 
 For this calculation, take the initial distribution to be the stationary distribution (19/54,13/54,22/54). After observing 1, the current state is C. Its next-state weights are (0.2,0.3,0.5). Observing 0 next removes C and gives current A/B weights (2/5,3/5). The probability of the following 1 is
 
@@ -243,7 +243,7 @@ Observability and useful predictability can also diverge. Identifying every hidd
 | Turn a recovered value into a measurement without carrying its assumptions | Algebraic reconstruction can amplify errors and depends on the supplied law. | Propagate the reading uncertainty and inspect the admitted domain. |
 | Repeat a one-step predictor beyond its supported use | Prediction error can accumulate, or the retained output may lack its own update. | Construct an adequate state update or a predictor for the required horizon. |
 | Keep a longer history without the intervening inputs | Similar observations can follow different actions and call for different forecasts. | Retain the actions that enter the transition account. |
-| Seek a full state estimate when a bound settles the choice | Extra work now may have no further use. | Use the bound. Before discarding state evidence check whether later predictions will need it and whether it can be recovered then. |
+| Seek a full state estimate when a bound settles the choice | Extra work now may have no further use. | Use the bound for that choice. Honour a separate request for the state itself. Before discarding the evidence check whether later predictions or explanations will need it and whether it can be recovered then. |
 
 ### A.3.3.PI:9 - Consequences
 

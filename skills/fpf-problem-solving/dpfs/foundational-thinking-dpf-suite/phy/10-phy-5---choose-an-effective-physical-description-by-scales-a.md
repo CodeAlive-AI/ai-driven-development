@@ -54,7 +54,7 @@ Follow the influence from preparation or input to the consequence. Identify what
 
 Obtain the governing physical relations at the detail needed for this comparison. A studied theory, measured response or working hypothesis can supply them; retain which of these is being used. PHY.4 helps constrain an unresolved law. MMP.11 constructs its remaining mathematical family.
 
-Derive characteristic sizes or rates from these relations and the proposed regime. Compare contributions to the same physical change. For time scales, compare relaxation with the fastest relevant forcing and with the interval of use. For spatial scales, compare a variation length with the scale of material structure or transport. An energy comparison may determine which states can be appreciably excited.
+For a balance, estimate how much the stored quantity must change and the rate an exchange could supply. Dividing the change by a nonzero rate gives a time scale to investigate. Use ranges or integrate the rate if it varies materially. Derive the other characteristic sizes or rates from the physical relations and regime. Compare contributions to the same physical change. For time scales, compare relaxation with the fastest relevant forcing and with the interval of use. For spatial scales, compare a variation length with the scale of material structure or transport. An energy comparison may determine which states can be appreciably excited.
 
 Inspect the coupled arrangement. A coupling can change a relaxation rate or create a collective mode. For a proposed rapidly adjusting state, ask whether small departures from its proposed response decay while the retained variables change. A response near loss of stability can become slow even though one component, considered alone, relaxes rapidly.
 
@@ -64,7 +64,7 @@ Scaling the equations as in PHY.1 can put these scales on a common basis. A narr
 
 Select the variables and interactions needed by the consequence. They may describe individual participants or collective quantities such as a displacement field, concentration or slowly changing amplitude.
 
-For a part that adjusts rapidly, first determine what it adjusts *to*. Substitute that response into its coupling with the retained part. The resulting force, constraint or transport remains in the effective account. In the motor example, eliminating rapidly changing current retains its effect on torque and damping.
+For a rapidly adjusting part, first determine what it adjusts to. To try a steady response, hold the slower inputs fixed and solve for a response with no further change in the fast variable. Perturb that response in the fast equation and check whether the departure decays. Then check how closely it can be followed as the slower inputs vary (§4.4). Substitute that response into its coupling with the retained part. The resulting force, constraint or transport remains in the effective account. In the motor example, eliminating rapidly changing current retains its effect on torque and damping.
 
 For a collection of unresolved processes, determine which of their effects remain:
 
@@ -149,7 +149,7 @@ For the stated values, this speed-departure bound at 0.05 s is about 0.026064 ra
 
 #### PHY.5:5.2 - Decide when a chain can be treated as a continuous medium
 
-A physicist deciding how much spatial detail a model must keep starts from the observable. Which wave patterns will the apparatus excite, and how accurately must the model predict the motion of a crest or the travel of a narrow wave packet whose distortion still permits tracking its envelope at the group speed? Compare the predictions of the discrete and continuous models across the relevant wavelengths. Use the reference speed specified for the error allowance. The following chain gives different corrections for crest and packet speeds even though the continuous model gives them the same value.
+A physicist deciding how much spatial detail a model must keep starts from the observable. Use the drive and preparation, or a measured displacement profile, to estimate the wavelengths present. Trace what the detector follows. A crest calls for phase speed. Tracking the envelope of a narrow packet with sufficiently little distortion calls for group speed. Use the accuracy needed for that observation. Compare the predictions of the discrete and continuous models across the relevant wavelengths. Use the reference speed specified for the error allowance. The following chain gives different corrections for crest and packet speeds even though the continuous model gives them the same value.
 
 Consider an infinite ideal one-dimensional chain with identical masses m, spacing a and linear springs of stiffness kappa. Each mass moves a small distance u_j from its reference position. The balance is
 
@@ -229,7 +229,7 @@ MMP.9 supplies the method for mathematical elimination; PHY.1 uses an effective 
 
 [Celani, Bo, Eichhorn and Aurell](https://arxiv.org/abs/1206.1742) (2012) provide the observable-specific counterexample used in :5.3. Adopt the comparison of the physical result before and after the limit. Their thermal-gradient result qualifies an otherwise successful position reduction; it does not rule out overdamped modeling for the position questions it answers.
 
-The synthesis combines controlled omission, retained coupling and use-specific comparison. It favors the least costly description that supplies the needed consequence under the established physical conditions. Memory kernels, white-noise diffusion and a fully resolved model are alternative constructions with different requirements, selected by the question.
+The synthesis combines controlled omission, retained coupling and use-specific comparison. It favors the least costly description that supplies the needed consequence under the established physical conditions. To compare a memory kernel, a white-noise diffusion and a fully resolved model, trace how earlier motion and unresolved fluctuations affect the quantity sought over the observation interval. Check which descriptions retain those effects accurately enough with the available data.
 
 ### PHY.5:12 - Relations
 

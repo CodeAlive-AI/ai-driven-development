@@ -79,7 +79,7 @@ The initial finish represents the server's remaining occupied time; it is zero f
 
 When a job needs an uninterrupted usable interval, replace the proposed start by the first interval that fits its duration and required resources. If work can pause, account for the work completed before each interruption and the permitted restart, including lost setup or recovery. Construct precedence and resource choices explicitly when several activities interact. OPS.10.2 develops this finite schedule, including calendar windows and conditional time reserve. A feasible placement shows that the schedule fits the modeled conditions. Distinguish a search that finds no schedule from a complete valid exclusion of every permitted placement.
 
-For a changing regime, begin with the actual initial state and advance arrivals, completions, failures, returns and control actions using their event rules. A model of continuous aggregate quantities can use fewer variables when amounts and rates are the required outputs: write its accumulation balance and the rule that determines outflow. Retain any capacity, nonnegativity and delay constraints of that rule. Section 5.3 shows why a proportional outflow and a constant service rate give different completion accounts.
+For a changing regime, begin with the actual initial state and advance arrivals, completions, failures, returns and control actions using their event rules. A model of continuous aggregate quantities can use fewer variables when amounts and rates are the required outputs: start with the amount left, add what comes in and subtract what goes out over the same interval. Establish how the output rate depends on the work remaining and on available service. Retain any capacity, nonnegativity and delay constraints of that rule. Section 5.3 shows why a proportional outflow and a constant service rate give different completion accounts.
 
 A feedback policy can be part of either an event or continuous model. Its requested capacity change must correspond to an obtainable operating change, such as an available shift, machine setting or additional resource.
 
@@ -108,13 +108,13 @@ For a finite probability question, specify the joint uncertain inputs, initial s
 
 Preserve dependence between arrivals, service durations, outages and returns. Equal marginal means or distributions do not make different joint models equivalent. Section 5.2 changes only service dependence and changes the probability while preserving the mean completion time.
 
-A scenario without probabilities supports a conditional consequence. A family of bounded disturbances can support a protective bound if the response is shown to work for every disturbance in that family. One successful replay supplies only its case. In general a mean alone leaves the exact shortage probability open. For nonnegative demand $D$ during replenishment and positive reserve $r$, demand alone exhausts the reserve at $D\ge r$ and exceeds it at $D>r$. Thus $E[D]\ge r\Pr(D\ge r)$, giving an upper bound without a full distribution.
+A scenario without probabilities supports a conditional consequence. A family of bounded disturbances can support a protective bound if the response is shown to work for every disturbance in that family. One successful replay supplies only its case. In general a mean alone leaves the exact shortage probability open. For nonnegative demand $D$ during replenishment and positive reserve $r$, demand alone exhausts the reserve at $D\ge r$ and exceeds it at $D>r$. Where demand reaches the reserve it contributes at least $r$ to the amount needed. Elsewhere it contributes at least zero. Thus $E[D]\ge r\Pr(D\ge r)$. Divide the mean by $r$ for an upper bound on the chance of using up the reserve. Only a quotient below one improves on the upper bound of one.
 
 Include the starting backlog and horizon for a transient service question. Use a continuing-regime mean only for the mean question it answers. For an empirical claim, interpret source coverage and input/model uncertainty as well as calculation or sampling error. Obtain another observation when it could improve the required service estimate or the decision enough to justify its cost.
 
 #### OPS.10.1:4.6 - Compare operating changes and return their consequences
 
-Change the modeled mechanism of each alternative: service requirement, resource access, setup, interruption, release, route or policy. Recalculate the affected consequence while preserving unaffected inputs and the common service question.
+For each alternative, change how the model represents the work each job takes, resource access, setup, interruption, release, route or policy. If you propose to change what the customer gets, show the effect against the original promise and establish who could agree to the change. Recalculate the affected consequence while preserving unaffected inputs and the common service question.
 
 Compare the relevant results separately: completion, waiting, resource demand, cost, burden and recovery. Use the existing finite-comparison or portfolio methods when these consequences compete. A faster nominal operation can lose to a more predictable one on mean residence, yet remain preferable at another arrival rate or cost.
 
@@ -168,7 +168,7 @@ A different operating account says one indivisible job takes exactly one uninter
 
 Even the exponential curve permits another interpretation under different premises. For one exponentially distributed service duration with mean one hour, it is the expected number of unfinished jobs; completion by one hour then has probability about 0.632. It is not a deterministic promise.
 
-The practitioner chooses the account by the receiving question and the operating service law. For the fixed one-hour deadline, use the completion event. For aggregate feedback, establish the outflow relation and how a commanded rate change can be realized. A new capacity setting without a corresponding operating mechanism leaves the proposed intervention unsupported.
+To interpret a curve, trace how its values were obtained. A fraction of the initial load left on one run and the fraction of comparable runs in which a job is unfinished can give the same plotted value. Check what the service actually measures or the model assumes and which event releases the result to the customer. For the fixed one-hour deadline, use the completion event. For aggregate feedback, establish the outflow relation and how a commanded rate change can be realized. A new capacity setting without a corresponding operating mechanism leaves the proposed intervention unsupported.
 
 #### OPS.10.1:5.4 - The next installation fits. Can the service still change?
 
@@ -199,7 +199,7 @@ A familiar formula can survive after its regime disappears. Reconstruct the chan
 | Tempting move | Consequence | Repair |
 | --- | --- | --- |
 | Replace the utilization factor by the busy fraction alone. | The rise in waiting near saturation disappears from the mean calculation. | Retain `rho/(1-rho)` with the selected model's premises. |
-| Put mean durations into one schedule and report its deadline as assured. | Different uncertain paths collapse into an unrepresentative outcome. | Calculate the required predicate over the joint paths or derive an applicable bound. |
+| Put mean durations into one schedule and report its deadline as assured. | Different uncertain paths collapse into an unrepresentative outcome. | Apply the operating rule to the joint possibilities, using only information available at each choice. Check the event in question, such as delivery of all the orders by the deadline. Use the joint probabilities for a probability claim or a sufficient bound when it settles the question (§§4.5, 5.2). |
 | Deduct interruption time after already including it in effective service. | The same capacity loss is counted twice. | Choose a consistent service/availability representation. |
 | Apply the old one-server model after pooling resources or changing service dependence. | The mathematical account no longer describes the proposal. | Reconstruct the affected service mechanism before comparing its result. |
 

@@ -24,7 +24,7 @@ Typical working moments include these:
 - a surgical procedure needs surgeon, anesthetist, and scrub-practitioner assignments together, with three distinct holders;
 - `RoboticsEngineerSystemRole` may be a subkind of `EngineerSystemRole`, but neither a nested label nor one assignment can establish that order.
 
-**First useful result.** Identify the participant kinds, recover the predicate and establish whether the relation holds. State the supported conclusion in readable form. Add occurrence identity or a structure only for a use that needs it.
+**First useful result.** Find the clause that lets someone in, keeps two duties apart, requires a team or defines a qualification (§4.8). Identify the kinds involved and when the clause applies. Check whether the relation it describes holds for those kinds (§§4.1–4.7). For a claim that one kind includes another, compare their membership criteria (§4.4). If your starting point is a chart, use §4.9. State the supported conclusion in readable form. Add occurrence identity or a structure only for a use that needs it.
 
 **Primary EntityOfConcern.** For a direct question, first identify the relation kind or `C.3.1 U.SubkindOf`, the participant kinds and its predicate. An assertion about a recovered obtaining occurrence uses that occurrence as its EntityOfConcern; claims without such an occurrence follow §4.7. When several such occurrences must be selected together, it is one `SystemRoleKindRelationStructure`: a dependent `U.Structure` selected from local system-role-kind constituents and obtaining relations under the applied constraints and one named selection-use frame.
 
@@ -275,7 +275,7 @@ This recovery introduces no system-role mereology. Recover kinds, relations, ass
 
 #### A.2.7:4.9 - Representation, Model-Use, and Cross-Scheme Boundaries
 
-A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. State what organization the representation preserves and loses before relying on it.
+A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. For a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open, including whether one holder may cover both jobs (§4.5).
 
 Reference an independently selected `BoundedModelUseStructure` only when interpretation depends on that model-use organization. Keep it with the receiving assertion or use unless one direct relation predicate depends on its edition; only then does that edition enter the predicate's semantic basis.
 
@@ -446,7 +446,7 @@ Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `Music
 | `CC-A2.7-13` | When an edition changes, is a claim of predicate or occurrence continuity supported by the comparison in §4.6, with an unresolved comparison left unresolved? |
 | `CC-A2.7-14` | Are current assignments and A.2.5 state occurrences inputs to the receiving check rather than relation participants? |
 | `CC-A2.7-15` | When the account asserts a dated checking Work, are its performer, independently admitted Work, selected Method and outcome recoverable under A.13 and A.15.1, with F.6 only for precise assignment attribution? |
-| `CC-A2.7-16` | Are graphs, tables, matrices, algebras, policies, taxonomies, and publications kept as descriptions, lenses, or epistemes? |
+| `CC-A2.7-16` | For a graph, table, matrix, algebra, policy, taxonomy or publication, which rule about the roles does it describe? What could change in admission or allocation without changing that description (§4.9)? |
 | `CC-A2.7-17` | Does a negative, candidate, counterfactual, or unsupported claim avoid fabricating a positive occurrence reference or actual extent? |
 | `CC-A2.7-18` | Does cross-scheme use keep the Bridge, bounded-use assertion, reliance, local relation, assignment, authorization, and Work distinct? |
 
@@ -462,7 +462,7 @@ Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `Music
 | Taxonomy or scheme made a permanent participant | Interpretation support is turned into world-side relation identity even when meaning does not change. | Keep only kind participants and predicate; include an edition in semantic basis only when the rule depends on it. |
 | Positive assertion reference used to create an occurrence | A reference and interval appear before predicate truth and individuation. | Establish truth, apply the identity rule when needed, then designate the occurrence. |
 | Structure produces a decision | A non-agentive organization is made to act. | Name the system that uses the structure and the applicable decision rule. If a dated checking Work is asserted, follow the performer-and-Work route in §1. |
-| Graph treated as the relation structure | Representation identity replaces selected relation identity. | Recover the kind constituents, selected obtaining occurrences, applied constraints, and named selection-use frame; use C.29 for the graph and its preserved and lost structure. |
+| Graph treated as the relation structure | Representation identity replaces selected relation identity. | Recover the kind constituents, selected obtaining occurrences, applied constraints, and named selection-use frame; check what each relevant edge represents and which substitutions, exclusions, joint assignments or relations of inclusion you can establish from it (§4.9, C.29). |
 | Bridge used as substitution licence | Correspondence is overread as suitability, assignment, authorization, or outcome. | Keep Bridge, bounded use, reliance, local relation, and receiving Work separate. |
 | Evaluation window declared as a participant | The receiver's target interval is confused with the world-side relation's derived extent. | Remove the temporal SlotSpec; keep `systemRoleKindRelationExtent` in an affirmative assertion or occurrence description and the target window in the receiving assertion or check. |
 
@@ -512,7 +512,7 @@ The software sources are stress cases, not the universal subject. Their transfer
 | `A.22` | Use to recover `SystemRoleKindRelationStructure` as a dependent non-agentive `U.Structure` over kinds and relations. |
 | `A.6.9`, `F.9`, `C.2.1`, `A.10`, and `B.3` | Use for cross-scheme Bridges, bounded-use assertions, evidence reliance, and assurance without preserving local relation identity by form. |
 | `A.2.4`, `C.27.TA`, `C.27`, and `G.11` | Use for evidence-use relations, currentness, and support for assertions consumed by a receiving check. |
-| `C.29` | Use for graph, table, matrix, algebra, and embedding representations and their preserved or lost structure. |
+| `C.29` | Use to check which rules about roles you can recover from a graph, table, matrix, algebra or embedding (§4.9). |
 | `E.24.UK` | Use to avoid admitting a selected structure, local relation slot, or convenient bundle name as a root U-kind by punctuation. |
 | `E.10.ROLE`, `F.5`, and `F.18` | Use for recovery of ambiguous source wording and durable naming after the object is known. |
 

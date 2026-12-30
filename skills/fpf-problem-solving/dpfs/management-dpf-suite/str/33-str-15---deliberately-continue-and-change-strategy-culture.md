@@ -50,7 +50,7 @@ A short account might say, “In this team, experienced analysts teach the alter
 
 #### STR.15:4.2 - Separate the relations that can change the answer
 
-Use the questions that help establish the answer or its limits.
+Start with a contribution or distinction that matters to the question. Trace it through the stages relevant to the question, such as a proposal, discussion and later choice. For past work, use permitted records, observations or participant accounts to compare what was available with what participants said, changed or relied on. For a proposal, check how the next participant could obtain and use it. The questions below help locate a gap.
 
 | Cultural relation | Practical question |
 | --- | --- |
@@ -124,9 +124,9 @@ Before the change is used, establish the time, participation and permitted handl
 
 At this point the evidence supports a scoped account and the board’s authorization for two discussions. Later observations could establish that the arrangement was used, that use persisted, or that it improved a decision. Each claim needs the corresponding evidence. The archive can continue to serve its earlier use.
 
-Consider a separate constructed continuation after those two meetings. The supplied observations show the chair requesting qualified premises and the analysts stating the unresolved incident-cost question in both discussions. Each meeting preserves the cost objection with its receiving decision, and the chair explicitly recognizes the analysts' correction. In the subsequent commitment discussion, however, that premise is neither brought forward nor answered. The arrangement was used, but the expected carry-through to commitment failed in this case.
+Consider a separate constructed continuation after those two meetings. The supplied observations show the chair requesting qualified premises and the analysts stating the unresolved incident-cost question in both discussions. Each meeting preserves the cost objection with its receiving decision, and the chair explicitly recognizes the analysts' correction. In the subsequent commitment discussion, however, that premise is neither brought forward nor answered. The arrangement was used. The objection did not reach this discussion as intended. To establish whether anyone addressed it in preparing or making the commitment, check the working estimates and the decision makers’ grounds (§4.2).
 
-The board stops extending the intervention in its present form. It asks for a way to carry the objection from discussion into commitment preparation. The archive preserved the reason, and both meetings used the new arrangement. The later loss concerns this commitment. The board retains authority for the commitment decision, and the example supplies no causal finding about commercial performance.
+The board stops extending the intervention in its present form. It asks for a way to carry the objection from discussion into commitment preparation. The archive preserved the reason, and both meetings used the new arrangement. The objection was missing from the later discussion. Whether it affected the commitment remains open. The board retains authority for the commitment decision, and the example supplies no causal finding about commercial performance.
 
 #### STR.15:5.2 - Continuation is enough
 

@@ -35,7 +35,7 @@ requires. A less costly arrangement may be preferable if it preserves that use a
 **Observation, representation and recognition.** [Comparative musicology](https://doi.org/10.1093/9780191872303.003.0002),
 the [Global Jukebox](https://doi.org/10.1371/journal.pone.0275469) and a 2026
 [rhythm-aware melodic-alignment study](https://arxiv.org/abs/2607.12673) offer different comparisons
-of musical material. The alignment preprint examines variants. Use a representation that preserves
+of musical material. The alignment preprint examines variants. Try altering what a performer does while keeping the recorded entries fixed. If, for instance, durations can change, those entries alone cannot show how long the notes lasted (MDPE.12 §4.3). Use a representation that preserves
 the distinctions in the question, and evidence from listeners or event decisions when those
 are the subjects. Whitehead and colleagues’ [spontaneous-interactivity study](https://doi.org/10.3389/fpsyg.2024.1465595)
 combines kinematic analysis, coding and interpretations by experienced participants.
@@ -50,7 +50,7 @@ this distinction when selecting a cue or transfer probe. A return to a previousl
 distinguish difficulty retrieving a response from lack of capability. Judge its applicability to a musical,
 dance, broader memory or non-human case from the relevant evidence. The
 [Music focus-of-attention review](https://doi.org/10.3389/fpsyg.2024.1290596) informs the choice of attentional cues for the performer and task. When
-the cause remains open, ask which observations could distinguish the plausible explanations for the particular performer.
+the cause remains open, ask what each explanation predicts for the performer if you vary a relevant condition, such as access to a familiar cue (MDPE.23 §2.5). Look for observations that could distinguish the predictions.
 
 **Human, machine and combined contributions.** The [Shimon project](https://gtcmt.gatech.edu/shimon),
 its [robotic-gesture study](https://doi.org/10.3389/frobt.2024.1461615), the

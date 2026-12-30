@@ -9,13 +9,13 @@ Use this pattern when a known offer or form of help must be matched to a particu
 
 The result is a proposal the customer can use, a comparison or the range they can choose from. Give the grounds, supply conditions and a possible next action. If a required contribution is missing, identify what to construct. Personalization changes the proposal or help in response to relevant differences. Addressing a person by name does not tailor the proposal to a consequential difference.
 
-The intended reader understands the service or can obtain a competent account of it and its availability. A direct request for a known suitable variant can be fulfilled without constructing a detailed customer profile. Collect further information or develop a new variant only when the customer’s use calls for it.
+The intended reader understands the service or can obtain a competent account of it and its availability. A direct request for a known suitable variant can be fulfilled without constructing a detailed customer profile. Carry out any checks the assignment or applicable rules require. Seek additional information only when it could change the proposal, the comparison or their grounds (§4.2). Develop a new variant only when the customer’s use calls for it.
 
 ### MKT.9:2 - Problem
 
 A team can personalize the expression while leaving the offered service unsuitable. It can also select a plausible option from stale or irrelevant data, or promise a combination whose required work conflicts. Automated ranking makes a selection repeatable but can repeat the same unsupported assumption at greater scale.
 
-Connect a particular customer's useful result and consequential conditions to actual variants and their supply. Gather only the information that can alter that comparison. Preserve a way to correct the grounds, decline the proposal or return an absent contribution to its proper constructor.
+Connect a particular customer's useful result and consequential conditions to actual variants and their supply. Carry out required checks. Seek further information only where it could change the comparison or the grounds the customer needs (§§4.1–4.2). Preserve a way to correct the grounds, decline the proposal or return an absent contribution to its proper constructor.
 
 ### MKT.9:3 - Forces
 
@@ -53,7 +53,7 @@ Exclude variants that fail a necessary condition. Extra guidance can be optional
 
 **Which would suit this customer better?** Start with the customer’s own comparison, including what they could keep doing without buying. When a feature is hard to judge, ask about its use. Which job would change, who would do it, and what would it cost them? A condition for qualifying can also distinguish two offers that meet it ([MKT.2 §4.2](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt242---select-a-truthful-context-for-comparison)).
 
-What might change your recommendation? Look for an alternative that improves on your candidate in a way the customer has had little chance to consider. What changes in their work under each proposal? Show the gain and what they would have to give up. Ask when that would matter and which terms they would accept ([MKT.4 §4.3.1](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md#mkt4431---choose-how-to-work-on-the-criteria)). They may reject both or revise the requirement. Reconsider excluded options if the requirement changes. An answer after seeing the difference can guide this choice. To learn what the customer had in mind beforehand, [ask before showing it](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt245---test-the-uncertain-connection).
+What might change your recommendation? Look for an alternative that improves on your candidate in a way the customer has had little chance to consider. What changes in their work under each proposal? Show the gain and what they would have to give up. Ask when that would matter and which terms they would accept ([MKT.4 §4.3.1](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md#mkt4431---choose-how-to-work-on-the-criteria)). They may reject both or reconsider what would suit them. Revisit exclusions that rested on their earlier judgement. Keep agreed terms until those entitled to change them do so. An answer after seeing the difference can guide this choice. To learn what the customer had in mind beforehand, [ask before showing it](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt245---test-the-uncertain-connection).
 
 If a priority is uncertain, compare the options under each plausible priority. Would you still recommend the same option for the same reason? If so, explain why and spare the customer an unnecessary question. Otherwise explain which option you would recommend and why under each condition. Ask for a decision on the trade-off only if it matters now. Retain ties.
 
@@ -74,7 +74,7 @@ To develop an offering with [SYSE.8](../../engineering-dpf-suite/syse/29-syse-8-
 For a reusable service, work out how its provider will deliver it. Use what is already available and establish what still has to be arranged.
 
 1. Identify contributions that can be reused by their supplied results, required inputs and conditions. Do not divide the service solely by existing department names.
-2. Construct a combination that can give the receiving result. Compare alternatives where the selection depends on their differences. Keep an adequate existing arrangement in view. Explain the order, connections between outputs, shared resources and recovery that make the combination work.
+2. Work back from the customer’s first use and any later use or support the offer covers. Where could the work stop, run late or give an unusable result? Trace what that step uses. Try supplying the missing or corrected inputs together. If that would let the work proceed, look for services that could supply them in time. Trace what each provider would in turn have to obtain, and by when. Follow each dependency to an available source or identify what remains to be arranged. Check the combination forward through use. Compare alternatives where the selection depends on their differences. Keep an adequate existing arrangement in view. Explain the order, connections between outputs, shared resources and recovery that make the combination work.
 3. Obtain the needed subject methods, capable performers, assignments, access and support. Distinguish work that can be scheduled in advance from new requests, and work that can be interrupted from work that must finish before another action starts.
 4. Return the supported options the customer needs, their conditions of use or the contribution still missing. Establish compatibility through the applicable interface rules, provision commitments or a trial that resolves a remaining uncertainty.
 
@@ -82,7 +82,7 @@ For recurring service construction, retain useful alternatives with the conditio
 
 A service-module description states a reusable contribution's supplied result, required work and conditions. Developing that contribution may involve systems, people and several methods; calling it a module does not settle their composition. A list of options becomes usable only when the needed contributions and combinations can be supplied.
 
-Marketing establishes the customer’s question and selects proposals to put to them. The customer decides what to accept or delegates that choice on stated terms. Engineering develops the arrangement. If someone needs to learn part of the work, HCD guides that development. The responsible organization establishes any missing assignments and conditions, and the operating provider performs the service. MKT.11 aligns their promises and returns any limit that changes the offer. Writing a personalized explanation can express the resulting service but cannot create it.
+Marketing establishes the customer’s question and selects proposals to put to them. The customer decides what to accept or delegates that choice on stated terms. Engineering develops the arrangement. If someone needs to learn part of the work, HCD guides that development. The organisations involved arrange assignments and access within their authority and check that the people doing the work have the skills, time and resources it takes. The operating provider performs the service. MKT.11 aligns their promises and returns any limit that changes the offer. Writing a personalized explanation can express the resulting service but cannot create it.
 
 #### MKT.9:4.5 - Present a usable choice and arrange the selected help
 
@@ -92,7 +92,7 @@ Make the next action feasible through [MKT.4](19-mkt-4---make-choice-and-acquisi
 
 If software supports the selection, specify the operation it is meant to perform and the same result conditions. Decide when to withhold an unsupported offer. Try ordinary requests and requests with consequential errors, omissions or incompatible combinations. For coverage, group requests by the conditions that affect eligibility, preference, supply and the authority to act. Follow the selection rule through each group. Could a request with the same inputs call for a different response? Where no one response works throughout, obtain the distinguishing information or withhold the dependent action. Check that the software gives the required response across the group.
 
-A system can be asked to rank suitable variants, explain them or execute an authorized action. Check each assigned function. A sound recommendation can still lead to an unauthorized purchase. A generated description should refer only to supported contributions. Obtain a competent decision when the system cannot resolve a necessary condition within its assigned authority.
+A system can be asked to rank suitable variants, explain them or execute an authorized action. Check each assigned function. A sound recommendation can still lead to an unauthorized purchase. A generated description should refer only to supported contributions. When the system lacks authority or cannot make a judgement that is due, refer that decision to someone qualified and authorised to make it. Where a necessary fact is unknown, obtain evidence or limit the action to what the available evidence supports (§4.2).
 
 #### MKT.9:4.6 - Learn whether the match worked and revise the affected part
 
@@ -150,7 +150,7 @@ Visible attributes are easy to collect and can be mistaken for useful selection 
 | Misuse | Repair |
 | --- | --- |
 | Change the greeting while keeping an unsuitable service. | Match the actual contribution and its conditions to the receiving result. |
-| Infer ability or permission from a click. | Obtain the particular condition needed for the selected action. |
+| Infer ability or permission from a click. | Check evidence that the person can do the work with the available help. For permission, establish who may act under the applicable rule or decision. |
 | Offer every listed service at the same time. | Compare combined work and shared resources before making the promise. |
 | Treat a generated option as an available service. | Obtain the contributions it needs from its providers or state the missing construction. |
 | Collect an exhaustive profile for a settled ordinary request. | Use the sufficient existing conditions and proceed. |

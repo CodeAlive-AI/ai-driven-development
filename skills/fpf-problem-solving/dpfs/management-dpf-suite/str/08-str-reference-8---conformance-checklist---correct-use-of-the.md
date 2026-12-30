@@ -2,7 +2,7 @@
 
 
 - The strategic subject, recipient, question and horizon are clear. Where a choice is due, the account identifies who may make it and which decisions or grounds the commissioned participant must develop.
-- An unsettled problem, a direction, an explained obtaining way and an examined exploratory intermediate remain different results; a sufficient result permits direct entry.
+- Distinguish the problem still being framed, a proposed direction, an explanation of how to achieve it and material tried out while exploring what to do with it; a sufficient result permits direct entry.
 - A comparison includes the serious feasible alternatives, including continuation or stopping where applicable.
 - Evidence and comparisons concern the same options, configuration and conditions.
 - Further inquiry has an attainable contribution to the requested result or its grounds worth its full burden.

@@ -37,7 +37,7 @@ The designer must construct both directions of use: how original candidates are 
 
 #### CMP.5:4.1 - State what the original candidate must satisfy
 
-Name the original feasible set `F`, objective `f`, and whether it is minimized or maximized. Include the conditions that make a candidate usable in the receiving activity. An abstract numerical optimum can leave implementation, uncertainty or other subject conditions outside this particular problem; keep that boundary visible through C.29 and MMP.10.
+Name the original feasible set `F`, objective `f`, and whether it is minimized or maximized. For a choice to be implemented, trace how a candidate would be used. If no plan is available yet, work back from what must be delivered to the operations and resources it would take (MMP.10 §4.1). Vary the load or available resources to find what limits those operations. Represent the limits that matter for this use in `F` and include any restrictions imposed by the applicable rules. An abstract numerical optimum can leave implementation, uncertainty or other subject conditions outside this particular problem; keep that boundary visible through C.29 and MMP.10.
 
 What must you establish about the original problem? You may need a better candidate, a proof of infeasibility, a bound on possible improvement or an answer within a given tolerance. That requirement guides how much work to spend on the relaxation and recovery.
 
@@ -73,7 +73,7 @@ Check the computational bound direction when rounding, stopping tolerances or in
 
 Give an effective recovery operation when a candidate is needed. Rounding, selecting a subset, scheduling fractional allocations, repairing violated conditions or searching near the relaxed answer can serve this role. Test the original conditions after recovery and explain why the operation preserves or restores them.
 
-Rounding upward can violate a capacity limit, while rounding downward can leave coverage incomplete. Derive the direction and any subsequent repair from the constraints.
+Rounding upward can violate a capacity limit, while rounding downward can leave coverage incomplete. For a fractional choice, try its neighbouring allowed values. Recalculate the margins in the affected constraints. Where a constraint fails, substitute the trial value and see which changes in the other variables could cover the shortfall or relieve the excess. Test the changes together against all the original constraints. Failure of these repairs leaves other candidates open.
 
 For a covering problem, suppose each requirement lists at most `k` eligible items and requires at least one. In the relaxation the fractions on that list sum to at least one. Select each item with fraction at least `1/k`. Every list contains such an item, since otherwise the sum would be below one. For nonnegative additive costs, each selected item costs at most `k` times its fractional cost. Summing once per item gives the same factor for the total. This secures coverage. Check any further restrictions on the joint selection separately.
 
@@ -111,7 +111,7 @@ Ignore blocked cells in the relaxed problem. The distance is `abs(dx)+abs(dy)`, 
 
 CMP.4 can use the relaxed remaining distance at each partial route, together with the distance already traveled. Alternatively, the blocked direct row implies that a valid route must include an upward and a downward move in addition to two horizontal moves, proving a lower bound of 4. That stronger argument closes this small case. The admissible detour supplies a route. The relaxed distance supplies a bound.
 
-**Changed operations:** allow diagonal moves at unit cost. The earlier Manhattan distance can overestimate: reaching `(1,1)` from `(0,0)` can cost 1 rather than 2. Relax the new movement problem instead. With unrestricted unit-cost horizontal, vertical and diagonal moves, `max(abs(dx),abs(dy))` is the distance and supplies the corresponding lower bound. Rebuild the bound using the allowed moves.
+**Changed operations:** allow diagonal moves at unit cost. The earlier Manhattan distance can overestimate: reaching `(1,1)` from `(0,0)` can cost 1 rather than 2. Relax the new movement problem instead. Each step now changes either coordinate by at most one. With both diagonal and axial moves available on the unobstructed grid, advance along both axes together until one coordinate is right, then finish on the other. Thus `max(abs(dx),abs(dy))` is the relaxed distance and a lower bound for the original route.
 
 ### CMP.5:6 - Bias-Annotation
 
@@ -135,7 +135,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 | --- | --- |
 | Use a feasible relaxed objective as a minimizing lower bound | It can exceed the original optimum. Obtain an optimum, a dual lower bound or another justified bound. |
 | Return the relaxed point as the original answer | Fractions or forbidden transitions can make it unusable. Construct and check recovery under the original conditions. |
-| Round without examining the constraint | Coverage or capacity can fail. Derive the rounding direction and repair from the constraint. |
+| Round without examining the constraint | Coverage or capacity can fail. Try each rounding direction. Where would it leave a shortfall or exceed a limit? Look for a compensating change and check the combination (§4.4). |
 | Reuse the old relaxation after adding allowed operations | A former lower bound can become an overestimate, as with diagonal moves. Rebuild the problem comparison. |
 | Tighten a bound after it has answered the only question at issue | What would further work establish for the required finding, its justification or a decision? Complete any required checks. Refine further only if the gain warrants the cost. |
 

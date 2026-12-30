@@ -8,4 +8,4 @@ A *pattern* describes a recurring difficulty and a useful way to respond. A *Met
 
 In a contested inquiry, people can disagree about what is wrong, who bears a consequence, what counts as useful service or which evidence matters. Preserve differences that affect the answer, its grounds or a resulting action. Attribute positions and assess their evidence. If claiming agreement, use evidence of how the participants responded. Retain material dissent or an unconfirmed position.
 
-For an already formed question, begin with the missing alternative, specialist premise, comparison or recommendation. An independent opportunity inquiry can finish when it has established the opportunity or its limits.
+For an already formed question, try answering it from what you have. Where would you still have to supply a specialist premise, devise a way, compare alternatives or give advice? Start there (§2). An independent opportunity inquiry can finish when it has established the opportunity or its limits.

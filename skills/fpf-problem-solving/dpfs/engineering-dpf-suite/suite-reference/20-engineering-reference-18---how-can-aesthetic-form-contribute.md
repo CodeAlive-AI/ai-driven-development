@@ -16,7 +16,7 @@ A direct correction can settle a design problem. A familiar illustration may cla
 
 Suppose several handles look like members of one product family, yet their catalogue description says only “restrained and modern.” Start with the decision the distinction must support. Recognizing a resemblance, designing another member, recovering how the family was produced and establishing historical authorship require different grounds. A visual similarity can help the first two without establishing the last two.
 
-Obtain positive examples and close counterexamples. Look for competing relations that could explain the judgement. The family may share a dark finish; it may instead share a broad arch that narrows smoothly into its attachments. The descriptions become useful hypotheses when they suggest different constructions: keep the finish and change the junction; keep the junction and change the finish. A comparison of unrelated products would change too much to expose that difference.
+Which works do the intended viewers group together? Use their judgements or ask them. Look for a work with a similar use or construction that they leave out, and for one they include despite a visible difference. Compare corresponding parts and how they meet. What recurs despite the variation, and what else changes where recognition changes? Treat each proposed relation as a hypothesis. If the examples are scarce, try altering one feature of an available work and ask for a fresh judgement. The family may share a dark finish; it may instead share a broad arch that narrows smoothly into its attachments. The descriptions become useful hypotheses when they suggest different constructions: keep the finish and change the junction; keep the junction and change the finish. A comparison of unrelated products would change too much to expose that difference.
 
 Construct the contrast where possible. Identify the part, relation or event order to change and the properties that must remain available. Transplanting a junction into another outline may be possible in a drawing but impossible in the intended manufacturing process. The drawing can still examine a visual relation; it cannot establish availability of the manufactured handle.
 
@@ -33,7 +33,7 @@ When the question is how much change is permissible, vary one declared coordinat
 
 ### Engineering.Reference:18.2 - Construct an expressive variant for the intended use
 
-Start with the contribution the form should make. A handle may need a calm character during daily use; a narrative may need a moment of unresolved expectation before a clear explanation; an artwork may explore an impression without resolving it. Translate the purpose into a construction hypothesis. A continuous contour and fewer accents might contribute to calmness. A delayed disclosure might contribute to suspense. Neither relation is established merely by naming it.
+Start with the contribution the form should make. A handle may need a calm character during daily use; a narrative may need a moment of unresolved expectation before a clear explanation; an artwork may explore an impression without resolving it. To propose a form, locate the moment in use when someone should notice, anticipate or feel something. What would they encounter by then? Try changing what stands out, what continues or when something appears. Predict what the change might contribute and compare the variants on that question. For personal exploration, start with your own response. A continuous contour and fewer accents might contribute to calmness. A delayed disclosure might contribute to suspense. Neither relation is established merely by naming it.
 
 Make alternatives that implement the proposed relation while preserving required function, subject grounds and obtainable construction conditions. Where the constraints interact, work on them together. The same curve can affect appearance, clearance, loading and production. Completing engineering first and applying an attractive surface afterwards would miss that relation.
 
@@ -63,7 +63,7 @@ A toolbox project supplies a fixed attachment arrangement, an outer envelope and
 
 The available family examples share a matte dark finish, an arch and smoothly tapered junctions. Two hypotheses remain live: the finish carries the resemblance, or the arch-to-junction relation does. The designer creates a dark variant with abrupt square junctions and a light variant retaining the broad arch and taper. A recognition comparison is to use equally visible contours without logos. If participants accept the second and reject the first, that return would support developing the geometric relation; if both fail, examine a contribution from finish or presentation before keeping that rule.
 
-Assume for the design continuation that the geometric relation has received enough support for a bounded prototype choice. Parameterize the arch, opening and junction so that changing one exposes the effect on the others. The designer can now construct three alternatives and inspect their clearance:
+Assume for the design continuation that the geometric relation has received enough support for a bounded prototype choice. On a section through the grip, mark the fixed attachments, outer envelope and required clear space. Vary the height of the arch and the distance over which the junction tapers. Measure the narrowest remaining opening over the region the hand must occupy. The designer can now construct three alternatives and inspect their clearance:
 
 | Constructed alternative | Geometry and character | Assumed response in a twelve-person comparison |
 | --- | --- | --- |
@@ -94,7 +94,7 @@ A writer constructs:
 
 The proposed stylistic relation is terse external observation, a disrupted expectation, a second intervention and resolution. Its arrangement is inspectable. Its effect on interest or understanding needs a reader's response.
 
-Transfer the relation to different content:
+To try that style on different material, choose an observable change someone would expect after an action. Look in the new account for a reason the expected change might fail to occur and an intervention that would then bring it about. To reuse the two branches as well, trace what sustains the effect. If one source stopped, could another sustain it alone? Would removing both end it? Check what someone could observe after each intervention against the facts. Give a brief account of what could be observed, withholding the explanation at the first intervention.
 
 > Sergei wiped the writing from the board. The letters remained. He switched off the projector. The board was blank.
 
@@ -110,7 +110,7 @@ Specify what “same content, different form” must preserve. Both scenes can u
 
 There is a separate source constraint. Adding “Nina angrily closed valve A” attributes an inner state absent from the stipulated facts. [NSTD.4](../../nstd/19-nstd-4---choose-narrative-voice-and-focalization-while-keepi.md) returns that choice to the grounds for voice, focalization and agency. The independently published Narrativization DPF supplies that narrative method; it is not a member of the Engineering Suite.
 
-Draw the branches and mark the maintained pressure difference. To find out whether the learner can use the relation, put a valve C in the only feed to both. Ask which single valve could stop the flow and why. Explaining how C cuts both paths takes more than repeating “always close the second valve.”
+Draw the branches and mark the maintained pressure difference. To find out whether the learner can use the relation, put a valve C in the only feed to both. Ask which single valve could stop the flow and why. If the learner must also discover that one valve could suffice, ask them first to stop the flow with as few closures as possible and explain their choice. Explaining how C cuts both paths takes more than repeating “always close the second valve.”
 
 An interested reader may still be unable to explain the flow. Use [EXD.6](../../exd/14-exd-6---compare-explanations-for-the-recipient-s-use-and-dec.md) to identify what needs attention. If the explanation omits why either open path sustains flow, supply that relation from the subject account. If the relation is present, check whether the reader can access and interpret its expression, including the diagram labels. Use [NSTD.5](../../nstd/20-nstd-5---choose-narrative-engagement-devices-for-the-intende.md) when changing the narrative entry, pace or expressive device would address the difficulty. A recorded response can establish what this reader explained with the help given. For a claim about independent performance, use evidence from the corresponding conditions and the [capability-development methods](03-engineering-reference-1---find-a-starting-pattern.md#engineeringreference112---develop-a-practice-or-a-persons-capability).
 
@@ -119,11 +119,11 @@ The result is a narrative construction joined to an explanation and a task that 
 
 ### Engineering.Reference:18.5 - Expressive material as a discriminating research presentation
 
-Research can contribute material to aesthetic work. A researcher can also notice a candidate grouping in a perceptible arrangement. The sequences 1,1,4,1,1,4 and 1,4,1,4,1,1 contain the same numbers with the same frequencies. Only the first consists of two copies of the same three terms. Direct comparison establishes this. The appeal of that arrangement can prompt a question about what repeats in the subject and why. A physical cause needs its own evidence.
+Research can contribute material to aesthetic work. A researcher can also notice a candidate grouping in a perceptible arrangement. The sequences 1,1,4,1,1,4 and 1,4,1,4,1,1 contain the same numbers with the same frequencies. Only the first consists of two copies of the same three terms. Direct comparison establishes this. The appeal of that arrangement can prompt a question about what repeats in the subject and why. Before inferring repetition in the work, recover how the values were selected and ordered. Compare the grouping with the sequence of operations. A repeated export of three readings would create the same display as two identical cycles. A physical cause needs its own evidence.
 
-The other direction begins with a made image, phrase or movement and uses the response to it as research material. The task is to construct presentations on which consequential explanations disagree. A presentation can serve that purpose without maximizing surprise or pleasure. An expressive work can supply a stimulus, but becoming research material requires a question, an obtainable presentation and an observation that bears on it.
+The other direction begins with a made image, phrase or movement and uses the response to it as research material. The task is to construct presentations on which consequential explanations disagree. What could the participant or agent detect in the material? Compare what each account predicts for that presentation. If the predictions agree, try changing a feature one account relies on while keeping another account’s cue available. Work out the predictions again and check that the intended difference can actually be shown. A presentation can serve that purpose without maximizing surprise or pleasure. An expressive work can supply a stimulus, but becoming research material requires a question, an obtainable presentation and an observation that bears on it.
 
-Consider a constructed graphic for an artificial agent. It contains one triangle and one circle in two positions, with red and blue assigned to the shapes. The agent returns either 1 or 0. A proposed return of 1 on the first graphic would be compatible with two rules:
+Consider a constructed graphic for an artificial agent. It contains one triangle and one circle in two positions, with red and blue assigned to the shapes. The agent returns either 1 or 0. To propose rules, pick a feature of the first graphic that the agent could read. Let the response follow that feature even if another one changes. Two such rules fit a proposed return of 1 on this graphic.
 
 - **Color account:** return 1 when the shape in the left position is red.
 - **Order account:** return 1 when the triangle is left of the circle.
@@ -178,7 +178,7 @@ For continuing use by others, [FPF C.36.RP](../../../sections/09-part-c---kernel
 | --- | --- |
 | A physical dimension, ratio, time offset or transformation magnitude | The coordinate and units; which settings were examined |
 | A cue in an image, sound or display | The object property separately from its representation and perceptual availability |
-| A local relation, phrase, scene or complete work | The organization whose preservation or change matters |
+| A local relation, phrase, scene or complete work | How the parts work together, for instance whether a reader sees the unexpected result before learning its cause |
 | One work, a means of producing variants or a shared repertoire | Which result remains obtainable, by whom and with what support |
 | A constituent operation and its encompassing activity | The intermediate result, joint conditions and decision that uses it |
 
@@ -188,4 +188,4 @@ Retain differences among maker, recipient, critic and recommender. A personal ex
 
 The transformation approach is a way to obtain and test distinctions, not a universal definition of style. In [GANs N' Roses](https://arxiv.org/abs/2106.06561), the learned style/content separation depends on chosen augmentations. [Xiang and Li's image-translation work](https://arxiv.org/abs/1905.10742) likewise makes the intended separation application-specific, including substantial shape as style. Those constructions do not establish an observer-independent order in which distortion destroys composition, content and style. The human-use comparisons here are applications to be examined under their own conditions.
 
-A constructed variant and a logically discriminating comparison establish that those constructions are available on the stated assumptions. A reader's successful attempt would establish a different result; an empirical claim about preference, learning, capability or lasting use needs the corresponding observations. Finish with the result obtained, the receiving decision it changes and the condition that would warrant reconsidering it.
+A constructed variant and a logically discriminating comparison establish that those constructions are available on the stated assumptions. A reader's successful attempt would establish a different result; an empirical claim about preference, learning, capability or lasting use needs the corresponding observations. State what you found or constructed, how it bears on any choice at hand and what would warrant reconsidering it.

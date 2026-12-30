@@ -6,7 +6,7 @@
 
 ### ADM.6:0 - Use this when
 
-Use this pattern when a real obstacle prevents the applicable administrative instruction from producing its ordinary result: a needed fact is disputed, the rule does not cover the case, requirements conflict, authority is unresolved or provision has failed in a way the ordinary recovery cannot resolve.
+Use this pattern when a real obstacle prevents the applicable administrative instruction from producing its ordinary result: a needed fact is disputed, the rule does not cover the case, applicable rules or decisions conflict, authority is unresolved or provision has failed in a way the ordinary recovery cannot resolve.
 
 The first useful move is to state the condition preventing the next action and identify its competent source or decision holder, or which responsibility is still missing. The result is a resolved condition and usable continuation, or a reasoned disposition with the applicable correction or challenge route. A request for resolution is an intermediate result when the answer is still unavailable.
 
@@ -40,7 +40,7 @@ At the other extreme, every negative answer is sent to a discretionary decision 
 
 #### ADM.6:4.1 - Recover the blocked action and the actual obstacle
 
-State the intended action, its participant, applicable time and the unmet or unresolved condition. Use the existing case facts; reopen ADM.1–ADM.3 only when the requested result, relevant relation or effective time is itself unclear.
+State who needed to do what and when. If all you have is a refusal or failed attempt, match the handling steps and their prerequisites to the evidence for this request. Locate the step you cannot yet justify or complete and name the unmet or unresolved condition. Use the existing case facts; reopen ADM.1–ADM.3 only when the requested result, relevant relation or effective time is itself unclear.
 
 Separate what is known from what is missing. “No appointment is effective on this date under the supplied decision” is an established result. “An earlier appointment is claimed but its decision cannot be recovered” is a separate unresolved basis. A provider's failure message may establish that a login attempt failed while leaving institutional permission intact.
 
@@ -54,7 +54,7 @@ Locate the missing contribution before choosing a recipient.
 | --- | --- |
 | A material claim is unsupported or disputed | Evidence or a competent check of that exact claim; ADM.7 helps specify it. |
 | The rule's application or scope is unresolved | Interpretation from the source or authority competent to settle that question. |
-| Requirements yield incompatible conclusions | A matching precedence rule or adequate resolving decision; ADM.8 keeps the permission question bounded. |
+| Rules, grants or decisions conflict for the same action, scope and time | A matching precedence rule or adequate resolving decision; ADM.8 keeps the permission question bounded. |
 | A required authority is absent or unclear | A decision or assignment by the holder permitted to provide it, if the governing arrangement allows one. |
 | Authorized provision failed or its effect is unknown | Investigation and recovery by the provider able to establish or change that effect; ADM.9 applies. |
 
@@ -72,7 +72,7 @@ An authorized exception can permit a bounded action under its actual conditions.
 
 Give the resolver the question, relevant facts, actual conflict or gap, intended use of the answer, and any time condition that changes its usefulness. Use existing evidence references and protect information according to the applicable rules. Avoid forwarding an entire personal file when a narrower account suffices.
 
-State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel. Where delay matters, work back from delivery and arrange what to do if the answer is late. Sending alone establishes no commitment.
+State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel. Where delay matters, work back along each route from the result due. Allow time for each successive action and handover. For a reply needed on several routes, find when the reply can still serve them all. Where each route sets a deadline, respect the earliest, checking whether arrival at the limit counts. Check that the people and resources can cover the work together. Check when the reply has to reach the participant, when a permitted fallback would have to start and what to reserve before either choice is due. Agree who will do what if the reply is late or never comes. Check what they will know in time to act. Secure the necessary reservations in time through those who can make them, or report which continuation remains uncertain. Sending alone establishes no commitment.
 
 Independent work can continue when its own permissions and prerequisites hold. A spending-approval question can block booking while a permitted price inquiry proceeds. An unresolved earlier payment effect blocks a potentially duplicate payment, but may leave an evidence inquiry fully permitted.
 

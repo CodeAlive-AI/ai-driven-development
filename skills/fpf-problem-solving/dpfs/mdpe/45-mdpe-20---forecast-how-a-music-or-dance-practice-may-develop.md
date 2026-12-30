@@ -119,19 +119,19 @@ When direct evidence is absent or too costly to obtain, a qualified estimate can
 
 Identify the practice being represented. A rhythmic question may concern musical material, ongoing movement, discrete events, positions or timing relations. A movement question may turn on partners, contact, phrases or specific performances. For a scene, identify its participants, events, schools, media, variants and the evidence of reproduction, change or loss that the forecast uses.
 
-For the comparison, identify
+Work back from the change you want to predict. To tell whether a step might spread by teaching, for instance, trace who saw whose performance before their own attempt. For a diagram of past exchanges, check what its links mean against the available evidence. For a proposed arrangement, use the specified links and identify which contacts you are assuming. A line might mean a shared class, a demonstration or an observed attempt to copy. Try changing who saw whom without changing the class counts. If that alters the forecast, retain the relevant links or compare the possibilities. Identify
 
-- the selected structure and characteristics;
+- how the relevant parts of the practice fit together and what you need to compare;
 - the representation—such as notation, timing trace, video annotation, geometric rhythm space, movement features, repertoire relation, interaction graph, distribution, or historical tree;
 - the operations it supports;
-- the distinctions preserved and lost; and
+- which differences in the practice you could still detect from that record and which would disappear; and
 - the population and observations to which it is tied.
 
 Representations make different relations visible. In a geometric display, centrality, symmetry, distance and a local optimum concern the represented structure. A claim about a basin of attraction also needs a state space and dynamics. Identify those assumptions even when the same picture illustrates both.
 
 #### MDPE.20:3.4 - Develop trajectories from plausible mechanisms
 
-Follow what participants encounter, choose, change in performance and make available at the next occasion for transmission. At equal exposure, would a variant gain at the choice or only in reproduction? Carry that difference into the next round while its conditions hold. Different mechanisms can predict the same outcome. For example,
+Follow what participants encounter, choose, change in performance and make available at the next occasion for transmission. When dancers see the same examples, compare what they choose with what they then perform. Suppose six of ten perform A. Perhaps six chose A and everyone copied faithfully. Or five chose A, one who chose B changed it to A and the rest copied faithfully. Suppose next time all ten are assigned B. Faithful copying predicts no A. If each dancer asked to copy B has a one-in-five chance of turning it into A, expect two. This assumed rate fits the example. Those five choices alone would not establish it. Check whether the assignment itself changes how people copy. Carry the resulting performances into the next round according to who can encounter them, while the assumptions hold. Different mechanisms can predict the same outcome. For example,
 
 - **perceptual or reconstructive:** listeners, dancers, teachers, or imitators systematically transform material toward familiar or easier structures;
 - **motor, bodily, instrumental, or robotic:** coordination, effort, morphology, control, latency, or instrument constraints make some variants easier to perform and reproduce;
@@ -150,7 +150,7 @@ For a forecast, give each serious trajectory’s mechanism, conditions, expected
 
 #### MDPE.20:3.5 - Derive observations that distinguish the trajectories
 
-What observation would count differently under these explanations? Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Identify any observation due and check feasibility before proposing more work.
+Follow each explanation from the same starting conditions. Find the first point at which they predict different actions or frequencies. In §3.4, records of choices before performance can separate the two proposed histories even with the same six performances of A. If that step was hidden, compare what the accounts imply for later work under a change in what is taught or offered. Relevant cases include changes across imitation chains, return after a cue or partner changes, differences in recognition or performance across tempi and venues, continued enactment at later events, and the fate of variants after a teaching, access or selection rule is withdrawn. Identify an observable implication at the scale and under the conditions the claim requires. Identify any observation due and check feasibility before proposing more work.
 
 First use any adequate observation already available. For an optional observation, ask whether the expected result justifies design, acquisition, participant effort and delay. For any observation, check capability, consent, access, resources and timing. For a selected observation, specify
 
@@ -173,7 +173,7 @@ For a proposed intervention, identify the subject, purpose, who may authorize th
 
 #### MDPE.20:3.7 - Include the forecast's possible influence
 
-Publication, teaching, funding, distribution or endorsement of a forecast can change attention, recognition, imitation, selection or measurement. Include that possibility when it could affect the forecast, its interpretation or a decision.
+Publication, teaching, funding, distribution or endorsement of a forecast can change attention, recognition, imitation, selection or measurement. Where that could matter, trace who might learn the forecast in time to alter a booking, lesson or count. Work out the next round with and without that response, including changes to what would be recorded.
 
 Identify what the forecast said, how it was published or taught, who could access it, who encountered it and what subsequently changed, to the extent relevant to the claim. An effect attributed to publication needs evidence connecting that exposure to the change.
 
@@ -302,7 +302,7 @@ Check the distinctions that matter to the claim.
 
 | Failure | Repair |
 | --- | --- |
-| “This rhythm is central, so it is the attractor.” | Identify the representation and meaning of centrality. A dynamical attractor needs appropriate transition and stability grounds. Consider reconstruction, performance, selection, branching or drift where plausible. |
+| “This rhythm is central, so it is the attractor.” | Identify how the display places a rhythm near the centre. Then follow variants starting nearby through the proposed rule of change. They may stay apart or move away. For a claim that the rhythm attracts nearby variants, specify how you measure distance and show why it tends to zero from the starting states you claim. For stability, check whether for every positive tolerance there is a positive distance such that every trajectory starting closer stays within that tolerance thereafter (A.3.3). Consider reconstruction, performance, selection, branching or drift where plausible. |
 | “The style is popular, so it will persist.” | Name population, sampling basis, reproduction relations, horizon, and evidence of continued reproduction. If changing a pressure would distinguish the forecasts, identify what could be observed and use suitable earlier observations where available. |
 | “The creator caused the culture.” | Identify evidence of creation, publication, recognition, copying, transformation, selection or retention. Attribute a contribution at the scope the causal evidence supports. |
 | “COIN explains style evolution.” | Keep COIN as one bounded sensorimotor-context hypothesis and preserve relevant capability, interference, partner, teaching, selection and population rivals. Choose additional tests by their actual contribution and whole cost. |

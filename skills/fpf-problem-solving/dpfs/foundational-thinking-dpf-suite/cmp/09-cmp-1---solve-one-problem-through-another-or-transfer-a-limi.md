@@ -8,7 +8,7 @@
 
 Use this pattern when an unfamiliar computational problem might be solved through another problem, or when you need to determine what an assumed solver would make possible. The useful connection must turn admitted inputs into usable queries and recover the answer required by the original question.
 
-Start by naming the problem to be answered and the problem whose solver will be used. Construct a conversion on one revealing input and say how each possible solver answer returns to the first problem. A working conversion, a failed return condition or a correctly directed impossibility consequence is a useful first result.
+To solve problem A, start with how you would recognise a correct answer. Look for a problem B whose solver supplies something you could use to construct that answer (§4.2). To test a proposed solver for B, look for a problem A whose known limit such a solver might overcome (§4.4). In either case, start with one revealing A-input. Construct the query for B and show how to use each possible reply to answer A. Even one permitted reply that breaks the proposed conversion can tell you what to repair. To use the reduction or transfer an impossibility result, establish the conversion across the stated range.
 
 A **computational reduction from A to B** is an effective way to solve A using a solver for B. The single-query reduction below constructs a query and an answer-recovery procedure; an adaptive reduction can choose its next query from an earlier answer. The reader needs elementary algorithms, finite representations, function composition and arguments about termination. The graph example explains its representation and assumes a suitable shortest-path solver. The undecidability example uses the stated halting result as a mathematical premise.
 
@@ -49,7 +49,7 @@ Name the intended use of the reduction: build an algorithm from an available sol
 
 Build a terminating procedure f that maps each admitted A-input x to an admitted B-input `f(x)`. Work from the information present in x and the operations available to the conversion.
 
-A useful way to begin is to identify what a B-instance must represent about x. Construct its components and relations, then retain any additional information needed for answer recovery. When the input contains a program, a conversion can assemble a new program description with that program embedded in it. Constructing the description and executing the embedded program are different operations.
+Write one condition the B-solver guarantees about its output. Match it to a condition required of the A-answer. Use the matching terms to propose what each part of the query should represent. Carry repeated terms through the other conditions and check for conflicting uses. Keep any information needed for answer recovery. When the input contains a program, a conversion can assemble a new program description with that program embedded in it. Constructing the description and executing the embedded program are different operations.
 
 Check the solver's input conditions. A graph procedure accepting only nonnegative edge weights cannot be used unchanged when the conversion creates negative edges. A procedure specified for finite explicit inputs needs a suitable finite representation.
 
@@ -132,7 +132,7 @@ For example, take `x_b<=x_a+3`, `x_c<=x_b-2` and `x_a<=x_c+1`. Distances `(d(a),
 
 For n variables and m inequalities, construction adds n+1 vertices and m+n edges. Reading or assembling those lists and copying back an assignment takes O(n+m) operations under the explicit-graph model. Add the selected solver's cost on that graph and the rational-arithmetic costs appropriate to the representation.
 
-The graph is a computational construction for the given inequalities. If those inequalities describe schedules, flows or another subject, their physical or organizational adequacy is a further modeling question. The reduction has established the answer for the supplied mathematical constraints.
+The graph is a computational construction for the given inequalities. For a schedule, a wait of at least t from u to v gives `x_u <= x_v - t`. Check that each vertex denotes the right event, that the clock origin can be chosen freely or is fixed appropriately, and that other limits such as a shared operator are covered separately if needed. Flows and other uses need their own interpretation. The reduction has established the answer for the supplied mathematical constraints.
 
 #### CMP.1:5.2 - An event decider would decide halting
 

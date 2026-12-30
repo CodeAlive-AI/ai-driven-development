@@ -20,9 +20,9 @@
 - [A.6.3 - Episteme viewing - EntityOfConcern-preserving episteme construction](16-a-6-3---episteme-viewing---entityofconcern-preserving-episte.md) (262 lines) — Use this when. You need to derive a smaller, reorganized, or differently expressed body of claims from existing claims while keeping the same thing under discussion. In FPF terms, the source and...
 - [A.6.3.CSC - Controlled Semantic Coarsening: Shorten an Account for a Bounded Use](17-a-6-3-csc---controlled-semantic-coarsening-shorten-an-accoun.md) (372 lines) — Type: Architectural (A)
 - [A.6.3.CR - ConservativeRetextualization: EntityOfConcern-Preserving Textual Re-Expression](18-a-6-3-cr---conservativeretextualization-entityofconcern-pres.md) (377 lines) — Type: Specialization pattern
-- [A.6.3.RT - Representation Transition: Change Representation of the Same EntityOfConcern](19-a-6-3-rt---representation-transition-change-representation-o.md) (526 lines) — Type: Specialization pattern
+- [A.6.3.RT - Representation Transition: Change Representation of the Same EntityOfConcern](19-a-6-3-rt---representation-transition-change-representation-o.md) (528 lines) — Type: Specialization pattern
 - [A.6.3.RT.OE - Construct an Operative Expression](20-a-6-3-rt-oe---construct-an-operative-expression.md) (510 lines) — Normativity: Normative
-- [A.6.3.RT.OE.LR - Express and Reconstruct a Line of Reasoning](21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md) (154 lines) — Normativity: Guidance within the stated applicability
+- [A.6.3.RT.OE.LR - Express and Reconstruct a Line of Reasoning](21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md) (235 lines) — Normativity: Guidance within the stated applicability
 - [A.6.3.NAR - Structure-to-Narrative Rendering](22-a-6-3-nar---structure-to-narrative-rendering.md) (476 lines) — Type: Specialization pattern
 - [A.6.4 - EntityOfConcern Retargeting: Judge a Bounded Use Across Different Entities](23-a-6-4---entityofconcern-retargeting-judge-a-bounded-use-acro.md) (275 lines) — Type: Definitional pattern
 - [A.6.P - Relational Precision Restoration - Recovering Direct Relations from Under-Specified Claims](24-a-6-p---relational-precision-restoration---recovering-direct.md) (562 lines) — Type: Architectural (A)
@@ -31,7 +31,7 @@
 - [A.6.RCD - Relation Claim Derivation and Relation-Kind Admission](27-a-6-rcd---relation-claim-derivation-and-relation-kind-admiss.md) (424 lines) — Type: Kernel relation-foundation pattern
 - [A.6.RSIR - Relation, Signature, Interface, Role, and Slot Precision Restoration](28-a-6-rsir---relation-signature-interface-role-and-slot-precis.md) (251 lines) — Type: FPF precision-restoration pattern
 - [A.6.A - Affordance and Action-Invitation Precision Restoration (ACT-INV)](29-a-6-a---affordance-and-action-invitation-precision-restorati.md) (621 lines) — Type: Architectural (A)
-- [A.6.F - Function and Functional Precision Restoration (RPR-FUNCTION)](30-a-6-f---function-and-functional-precision-restoration.md) (419 lines) — Type: Architectural pattern
+- [A.6.F - Function and Functional Precision Restoration (RPR-FUNCTION)](30-a-6-f---function-and-functional-precision-restoration.md) (421 lines) — Type: Architectural pattern
 - [A.6.M - Module and Interface Claim Repair](31-a-6-m---module-and-interface-claim-repair.md) (415 lines) — Type: Architectural pattern
 - [A.6.5 - Relation-Declaration Slot Discipline - SlotKind, ValueKind, RefKind, and participant-designation discipline](32-a-6-5---relation-declaration-slot-discipline---slotkind-valu.md) (361 lines) — Type: Architectural (A)
 - [A.6.6 - Base Declaration Discipline: Say What Something Depends On](33-a-6-6---base-declaration-discipline-say-what-something-depen.md) (441 lines) — Type: Definitional relation-discipline pattern

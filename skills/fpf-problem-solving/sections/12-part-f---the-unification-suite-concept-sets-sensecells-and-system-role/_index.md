@@ -25,4 +25,4 @@
 - [F.16 - Worked-Example Template (Cross-Domain)](21-f-16---worked-example-template.md) (308 lines) — “What should the reader learn to work out? Show how the question directs the search, how the practitioner recognizes the relevant objects and what warrants the answer.”
 - [F.17 - Make a Settled Naming Decision Recoverable for Reuse (Unified Term Sheet)](22-f-17---make-a-settled-naming-decision-recoverable-for-reuse.md) (1180 lines) — Type: Lexical row pattern (F)
 - [F.18 - Local-First Unification Naming Protocol](23-f-18---local-first-unification-naming-protocol.md) (1028 lines) — For practitioners who need a durable reusable name for an already governed value.
-- [F.19 - Ontology-First Plain Technical Rewriting](24-f-19---ontology-first-plain-technical-rewriting.md) (588 lines) — Type: Plain-technical precision-restoration pattern
+- [F.19 - Rewrite Technical Prose So Readers Can Use It](24-f-19---rewrite-technical-prose-so-readers-can-use-it.md) (631 lines) — Type: Plain-technical precision-restoration pattern

@@ -45,7 +45,7 @@ Use CGOV.8 when missing information prevents an informed choice. Provide what th
 
 #### CGOV.12:4.3 - Compare the available protection, contest and exit routes
 
-When asked to identify alternatives or recommend a route, identify the available routes and who can take each action: correct the process, obtain a required consent, exercise a purchase or participation right, negotiate a permitted resolution, use a dispute procedure, or exercise a sale or exit right.
+To identify available routes, start from the rights found in §§4.1–4.2, their effects and deadlines. For a comparison or recommendation, match them to what the holder still wants to obtain or prevent. Trace each possible route to someone entitled and able to act in time. The possibilities may include steps to correct the process, obtain a required consent, exercise a purchase or participation right, negotiate a permitted resolution, use a dispute procedure, or exercise a sale or exit right.
 
 Where the holder asks to exercise a selected right, establish the act its terms require and whether it can be performed in time. For a comparison of routes, judge them by the holder's purpose, attainability, time, total burden and consequences for the company and affected parties. Include preserving the current holding or accepting a legitimate outcome when those are live choices. Distinguish a substantive rights defect, uncertainty about its legal treatment and disagreement about commercial merits.
 

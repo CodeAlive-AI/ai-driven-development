@@ -67,7 +67,7 @@ NarrativePurposeIntake@Context:
   refreshCondition?:
 ```
 
-Use `unfoldingStructureRefs?` when `A.22.CGUS`, `E.18.3` or a local FPF block defines a constraint-governed structure selected for this account. Use `demonstrativeSliceRefs?` for the particular path the narrative presents. The wider structure can also contain alternatives, returns and stops.
+Use `unfoldingStructureRefs?` when `A.22.CGUS`, `E.18.3` or a local FPF block defines a constraint-governed structure selected for this account. Use `demonstrativeSliceRefs?` for the particular path the narrative presents. For `selectedSourceStructureRefs`, point to the condition an event depended on or the connection a reader must use and where the source gives it. For a route, check at each turn what else the rule permitted, when someone could go back and what could stop the work.
 
 Use the following prompts where a choice remains open.
 
@@ -101,7 +101,7 @@ Use these contrasts when the purpose remains unclear:
 
 For fiction or a proposed real scenario, select the relevant canon, premises, design constraints or hypotheses. The narrative can develop events under those conditions. If a proposed event conflicts with a fixed condition, change the event. Change an author-controlled premise explicitly if the task permits. For a real scenario, establish the grounds for any claim that the proposed events could occur. A maintained source collection can help compare alternatives or preserve canon.
 
-When the narrative follows one path through a constraint-governed unfolding structure, identify the wider structure and the path shown. Possible sources include `A.22.CGUS`, an `E.18.3` transformation flow, a P2S or improvement-loop block, and an ordering block under `A.6.3.NAR`. A writer can select one `DemonstrativeUnfoldingSlice@Context` of a `ConstraintGovernedUnfoldingStructure@Context`. Show omitted branches, returns, constraints or exits when the reader needs them to interpret this path or act. Identify whether the path shows an actual occurrence, an admissible possibility or a prescribed way to proceed.
+When the narrative follows one path through a constraint-governed unfolding structure, identify the wider structure and the path shown. Possible sources include `A.22.CGUS`, an `E.18.3` transformation flow, a P2S or improvement-loop block, and an ordering block under `A.6.3.NAR`. A writer can select one `DemonstrativeUnfoldingSlice@Context` of a `ConstraintGovernedUnfoldingStructure@Context`. Starting with just the path, recover the instructions and the circumstances at each choice. Try another permitted move and follow what it would require next. Show omitted branches, returns, constraints or exits when the reader needs them to interpret this path or act. Leave their availability open if only the move taken is known. Identify whether the path shows an actual occurrence, an admissible possibility or a prescribed way to proceed.
 
 These questions address common difficulties in selecting sources.
 
@@ -121,7 +121,7 @@ Examples of the optional intake for different uses:
 ```text
 NarrativePurposeIntake@FPFLearningRoute:
   sourceBasisRefs: selected FPF pattern bodies and relation records
-  selectedSourceStructureRefs: EntityOfConcern discipline; problem frame; forces; solution; neighboring exits; quality and improvement loop
+  selectedSourceStructureRefs: how the object and difficulty point to a pattern, which pressures shape the choice, how to use its solution and when its result calls for another pattern or a change
   unfoldingStructureRefs: A.22.CGUS only when the lesson explicitly teaches source-to-next-use unfolding
   demonstrativeSliceRefs: first seminar route through selected pattern-use positions
   sourceStructureSelectionRationale: learners must reconstruct how a practitioner chooses and uses a pattern
@@ -139,7 +139,7 @@ NarrativePurposeIntake@FPFLearningRoute:
 ```text
 NarrativePurposeIntake@HomotopyExplanation:
   sourceBasisRefs: formal definitions, examples, diagrams, proof-status notes, and selected textbook or lecture source basis
-  selectedSourceStructureRefs: definition dependency; example and counterexample relation; theorem prerequisite; formal-source return
+  selectedSourceStructureRefs: how matching points gives the intermediate paths, which continuity, endpoint and region conditions apply, where an example fails and what proof each claim requires (§7.3 of the Reference)
   sourceStructureSelectionRationale: learner needs an intuitive route that preserves formal boundaries
   sourceTemporalPosture: retrospective or atemporal explanation over existing mathematical material
   renderingMediationMode: direct-source-structure unless a teaching architecture is explicitly used
@@ -172,7 +172,7 @@ NarrativePurposeIntake@LiveCommentary:
 ```text
 NarrativePurposeIntake@FictionalContinuationProbe:
   sourceBasisRefs: selected canon or local source pack for private storycraft test
-  selectedSourceStructureRefs: canon constraints; continuity; premise and theme; character agency; causal plot support
+  selectedSourceStructureRefs: what the canon lets the character know and do, how earlier events enable or block the proposed action and why it fits the character’s aims and the theme
   sourceStructureSelectionRationale: the chosen action must remain intelligible under the characters' established commitments and the consequences of earlier events
   sourceTemporalPosture: prospective fictional source structure
   renderingMediationMode: direct-source-structure unless fictional organization or technology architecture is live
@@ -190,7 +190,7 @@ NarrativePurposeIntake@FictionalContinuationProbe:
 #### NSTD.1:4.1 - When claim identity matters
 
 
-Use `A.6.3.NAR:4.0.1` when citation, dispute or another consequential use needs identifiable source and narrative claims. Identify source episteme X, narrative episteme Y and the construction that relates them. Preserve their common EntityOfConcern and check the correspondence on which the claimed use depends. When the two expressions use different representation languages, show how each is read and which source claims the narrative preserves under those readings. Establish publication permission, evidence or assurance when the intended claim or action requires it.
+Use `A.6.3.NAR:4.0.1` when citation, dispute or another consequential use needs identifiable source and narrative claims. Identify source episteme X, narrative episteme Y and the construction that relates them. Preserve their common EntityOfConcern and check the correspondence on which the claimed use depends. When the two expressions use different representation languages, take an assertion the reader will use. Follow its participants and conditions through the conventions of both languages. Try making the narrative true while the source assertion fails, and conversely. Report any loss or added claim. If the correspondence is uncertain, check how the source marks were assigned before choosing a reading. Establish publication permission, evidence or assurance when the intended claim or action requires it.
 
 When the narrative concerns the same incident as its source, identify which source supports each factual connection. A report of one team can also appear in a narrative about an entire service. To attribute an outcome to the service, establish which contributions actually came together in that delivery, or use a sufficient record of the service outcome. When the conclusion concerns another service, use A.6.4 to identify the change of EntityOfConcern and establish the correspondence and evidence that support the new claim. A change in the language used to tell the same incident can preserve its EntityOfConcern. A faithful rendering can finish the assignment to tell what happened to the first team.
 
@@ -246,7 +246,7 @@ The same participant may operate the tool, choose the voice and be authorized to
 #### NSTD.1:5.2 - Worked slice: architecture-mediated narrative
 
 
-An architect wants to explain a selected system structure to the team that will implement it. The architecture description and decision supply the structure, alternatives and trade-offs; the account must make the implementation-relevant choices recoverable. This is an architecture-mediated narrative.
+An architect wants to explain a selected system structure to the team that will implement it. The architecture description and decision supply the structure, alternatives and trade-offs; the account must make the implementation-relevant choices recoverable. Suppose the decision requires two jobs never to write the same record at once. The drawing shows one queue. Check the decision for what it commits the team to. With two workers, one queue alone may let the writes overlap.
 
 ```text
 NarrativePurposeIntake@ArchitectureDecisionStory:
@@ -254,7 +254,7 @@ NarrativePurposeIntake@ArchitectureDecisionStory:
   selectedSourceStructureRefs:
     - problem situation and forces
     - candidate structures considered
-    - selected structure and rejected alternatives
+    - selected structure and rejected alternatives, including what, if anything, prevents simultaneous writes to the same record under the selected design
     - expected architecture characteristics
     - residual exceptions and developer continuation boundary
     - telemetry or later actual-structure feedback condition
@@ -262,13 +262,13 @@ NarrativePurposeIntake@ArchitectureDecisionStory:
   renderingMediationMode: architecture-mediated
   architectureMediationRef: architecture description and candidate synthesis records
   intendedReaderOrListener: developer team; product steward; later evaluator
-  intendedReaderOrListenerUse: understand what structure to preserve while implementing and what may be locally detailed
+  intendedReaderOrListenerUse: find out whether the queue itself is required or the team may choose another way to keep writes apart
   narrativePurpose: carry structural intent and trade-off rationale into development work
   sourceReturn: architecture description, architecture decision record, and future telemetry route
   refreshCondition: candidate set, selected architecture, decision, or actual-structure feedback changes
 ```
 
-The account is intended to let the implementers recover the selected structure and reasons for preserving or varying its parts. For an unresolved design choice, use the available architecture result or obtain the missing decision from the responsible work. Use `NSTD.6` with `C.2.8` to assess what the team could recover, or examine an observed reading for what it did recover. Use `C.33` for architecture-description adequacy, `C.34` for correspondence with the realized structure and `E.17` if the account is to be published.
+Try assigning two jobs that could write the same record. If both must use a single worker who finishes each write before taking another job, the writes cannot overlap. With several workers, check what prevents overlapping writes to that record across the assignments the design allows. Routing all its writes to one worker who finishes each write before starting another could suffice. If the design allows an overlap, show how. If the description leaves the issue open, identify the missing provision or evidence. A successful run alone cannot establish the guarantee. For an unresolved design choice, use the available architecture result or obtain the missing decision from the responsible work. Use `NSTD.6` with `C.2.8` to assess what the team could recover, or examine an observed reading for what it did recover. Use `C.33` for architecture-description adequacy, `C.34` for correspondence with the realized structure and `E.17` if the account is to be published.
 
 
 

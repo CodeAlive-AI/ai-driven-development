@@ -42,7 +42,7 @@ Represent an uncertain location as an interval or a spread of responses when app
 
 #### RHY.4:4.3 - Compare positions under compatible observations
 
-To combine instrumented positions, put them on a usable common time reference. Account for material recording or delivery delays. If a consequential delay is unknown, use a comparison that cancels it or identify which physical relation remains unresolved. To judge placement within a beat, [which timing errors cancel and how much can the others matter](27-rhy-14---observe-and-compare-rhythmic-performance-and-respon.md#rhy1442---match-events-without-concealing-omissions-or-additions)?
+To compare positions measured on different clocks, find a common timing reference independent of the difference you want to measure. For two recordings you can align the clocks at the same identifiable event on both, allowing for the time it took to reach each channel. Check the alignment again later if the clocks can drift. Alternatively use an established timing calibration. Account for material recording or delivery delays. If a consequential delay is unknown, use a comparison that cancels it or identify which physical relation remains unresolved. To judge placement within a beat, [which timing errors cancel and how much can the others matter](27-rhy-14---observe-and-compare-rhythmic-performance-and-respon.md#rhy1442---match-events-without-concealing-omissions-or-additions)?
 
 A listener can adjust a reference click to match a repeated sound. In a synchronization task the listener taps with it, so the result includes the performed response. Preserve the observing task. Use its result to estimate the sound’s perceived location only to the extent the procedure supports that inference.
 
@@ -52,7 +52,7 @@ Begin with the observations already available. If the receiving participant can 
 
 #### RHY.4:4.4 - Change the contribution that can improve the relation
 
-If correction is called for, choose a contribution you can change. Work back from the target by the time needed to respond. When can the player first know what to do? Options include starting preparation or triggering the action at a different time, changing sound or pressure shape, using another cue or reallocating coordination work.
+If correction is called for, choose a contribution you can change. Work back from the target by the time needed to respond. Compare preparations for the possible entries. At the first move that must differ, check whether the player can already tell which entry to prepare (RHY.9 §4.3). Options include starting preparation or triggering the action at a different time, changing sound or pressure shape, using another cue or reallocating coordination work.
 
 In a trial, keep other consequential conditions stable enough to interpret the result. A repeatable offset with the same cue can justify trying a fixed shift. When shape, tempo, receiver or context changes, establish whether the old offset still applies using existing evidence or a new comparison if needed.
 

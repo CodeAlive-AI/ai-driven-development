@@ -69,7 +69,7 @@ A useful cue can take this form:
 
 Use the language of the work. Which choice would following the cue help the performer make (§5.1)? Naming a pattern can provide access after this relation has become clear.
 
-A shared word can bring a method to mind. What made the operation work in the familiar setting? Which parts of the present task play those roles? Trace a condition the operation needs back to a feature the performer could already encounter. Could the condition also hold under another name?
+A shared word can bring a method to mind. Trace the familiar result back through the operation to the inputs and conditions it relied on. In the new setting, start with what must be supplied and look for what could play each part. Work through the operation on the available material. Distinguish what must hold before a trial from what the trial could establish. Where a trial is needed, check its prerequisites and identify what would support or defeat the proposed use. Which parts of the original argument still hold? Establish why the result would serve the new use. Trace a condition the operation needs back to a feature the performer could already encounter. Could the condition also hold under another name?
 
 **When would the cue mislead?** Keep the feature in view and change a condition the method needs. Could the same sign occur when the method would fail or a different choice is due? Check a plausible case that would change your advice. An existing observation may suffice. If the cue would still recommend the method, what could the performer check in time to tell the cases apart? Refine the cue or offer the method as a possibility.
 
@@ -89,7 +89,7 @@ Suppose the performer knows the fixed rule for issuing cues. The sources togethe
 
 **Design the signal.** Suppose only two possibilities remain before the signal, with different answers. Link them. The signal has to be the same in both. When only one possibility gives “no” and all the rest give “yes”, link each “yes” to that “no”. Any other signal would reveal “yes”. Reverse the answers as needed. For a single common signal, also link situations the issuer cannot distinguish in time. Follow the links through overlaps. A prompt required anywhere along a chain must reach the whole chain. If it is forbidden elsewhere on that chain, change the occasion or the help.
 
-More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Test the message as a whole against all those requirements.
+More generally, for each source to be kept necessary, link each case to **one** case with the same prior knowledge and other readings but a different answer. For finite lists try the choices of partners together with the issuer’s links. Can you choose a signal allowed throughout each connected group? If so, every case keeps a different answer possible without that source. If no choice works, no such rule exists. Any working rule would supply the partners within each signal group. This assumes you can choose signals for separate groups independently. If people see different parts of a message, only the part seen by the performer making the check must match across that pair. Choose one permitted message for each situation the issuer can distinguish. Check all the pairs together, comparing just the parts each performer would see.
 
 An open answer can still become much more likely. The cue can even supply the idea of making the comparison. Would the performer still have to invent what to vary or how to observe the difference (§5.2)? If needed, [check independence separately](../09-part-c---kernel-extension-specifications/120-c-39-rq---derive-criteria-for-a-method-in-use.md#c39rq411---what-do-the-tests-specify). For several suitable actions see [C.44:4.6](../09-part-c---kernel-extension-specifications/149-c-44---engineer-attention-control-for-work-with-multiple-dem.md#c4446---build-try-and-maintain-the-arrangement).
 
@@ -97,7 +97,7 @@ An open answer can still become much more likely. The cue can even supply the id
 
 #### A.15.11:4.4 - Make the next operation attainable
 
-What will let the recipient start? A colleague’s answer, a pattern name or a contrast showing why the method fits may suffice.
+Try the first instruction with what the recipient has when the cue appears. If it asks a question, locate what they could inspect or do to answer it. If teaching a comparison would help, show how to make one on other material. If devising it is part of the task, first let the recipient try without that hint or reserve a fresh task that leaves the choice open. A colleague’s answer, a pattern name or a contrast showing why the method fits may suffice.
 
 For independent recognition, check what is visible with the aids allowed. Give access to a missing fact. Teach a distinction if needed. With a deployed agent, can the running system use the difference that reaches it? Check performance on the intended work before crediting instructions or routing with a capability gain.
 
@@ -111,7 +111,7 @@ Include a condition that defeats the proposed match when a plausible false recom
 
 Retain intended aids. Describe any extra coaching or added context for an AI assistant among the conditions of success. To claim performance without them, examine that arrangement on work where it is safe and permitted. Give any help already due.
 
-**Who devised the cue?** A service may display a question its recipient invented. Return to the work before that choice. What did the performer notice? Which questions did they consider? Who selected the question? Who chose when to show it? An independent choice then can support an assisted response now. To assess invention, start before the choice of what to preserve. To assess use, start with the aid available.
+**Who devised the cue?** A service may display a question its recipient invented. Return to the work before that choice. Compare the initial instruction and material with the performer’s earliest attempt. Look for what they noticed and which questions they considered. Trace who proposed each question, who selected one for use and who decided when it would appear. A user may have chosen the question while the service chose the occasion. An independent choice then can support an assisted response now. To assess invention, start before the choice of what to preserve. To assess use, start with the aid available.
 
 A local fix may suffice. Locate any failure. Did the performer miss the cue, miss the connection, lack instructions or ability, face an unsuitable method or find it too costly? Use E.23.CAE when distinguishing recognition, access, adaptation and capability change would affect the repair.
 
@@ -157,7 +157,7 @@ At the existing model-review step, the organization makes a question available: 
 
 The assistant obtains the relevant modeling instruction. For that record, it evaluates the proposed model's probability of a value below 5 instead of treating 5 as an observed value.
 
-If the documentation instead says that values below 5 are absent from the dataset, the receiving calculation changes. The cue has exposed a condition to investigate; the modeling method determines the calculation. If documentation is unavailable, the result is a missing fact, not a guessed observation procedure.
+If the documentation instead says that values below 5 are absent from the dataset, there is no “below 5” row to count. Suppose every value at least 5 is retained and nothing else affects selection. For a probability among retained values, keep only the part of the requested range at or above 5. Divide its model probability by the model probability of a value at least 5, provided that denominator is positive. If the number omitted is also known, it supplies further information about the original population. The cue has exposed a condition to investigate; the modeling method determines the calculation. If documentation is unavailable, the result is a missing fact, not a guessed observation procedure.
 
 The assistant's access to this question is part of the configured work. This case establishes neither parameter learning nor recognition without the provided question.
 

@@ -40,7 +40,7 @@ For a question about a current mandate, apply its governing basis to the subject
 
 #### CB.13:4.1 - Separate the shared questions and affected parties
 
-Name the intended common result and decisions needed to obtain it. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
+Start with the intended common result. Follow the work each group plans to do. Look for a choice that commits another group, uses something both need or speaks for both. Try separate choices to see where they could defeat the joint work. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
 
 Identify whose work, resources, access or accepted commitments each decision would change. Include the parties that supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
 
@@ -89,7 +89,7 @@ For local autonomy, state the decisions retained by each group and the specific 
 
 #### CB.13:4.5 - Define a decision and challenge method people can perform
 
-For the named class of decisions, make the following working questions answerable:
+For each kind of decision, take the rights and limits from §4.2 and the proposed division of work from §§4.3–4.4. Walk through an ordinary proposal and a challenge to the person deciding it. Where a step has no one to perform it, seek a willing participant with the time, access and authority it takes, or revise the proposal. Use these questions to check the result:
 
 - Who can propose a matter and receive the relevant information?
 - Who must have a chance to contribute before the choice, and through what accessible route?

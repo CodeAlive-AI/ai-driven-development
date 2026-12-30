@@ -52,7 +52,7 @@ If a suspected conflict concerns a different subject or use, establish that boun
 
 #### PSDA.17:4.2 - Separate the structures that matter
 
-Begin with the action whose contribution is unclear. Trace the dependencies through one action at which the different contributions must meet (§5.1). Use `B.1.5.EW` to explain what encompassing inquiry is being performed through the action in the episode, which constituent operations make it possible, and which conditions of the whole affect its performance. Follow each connection only as far as it changes this engagement. A missing skill, an unavailable contribution or a misunderstood operation may need a local correction without changing the whole engagement.
+Begin with the action whose contribution is unclear. Trace what its result will be used for until you reach a step that also needs another contribution. Check what that step requires from each and when. Two otherwise separate jobs can also compete for the same person or access (§5.1). Use `B.1.5.EW` to explain what encompassing inquiry is being performed through the action in the episode, which constituent operations make it possible, and which conditions of the whole affect its performance. Follow each connection only as far as it changes this engagement. A missing skill, an unavailable contribution or a misunderstood operation may need a local correction without changing the whole engagement.
 
 When several structures matter to the assessment or choice, use `C.32.MWA` to relate their accounts. Start with the accounts that could lead to different decisions.
 
@@ -65,7 +65,7 @@ When several structures matter to the assessment or choice, use `C.32.MWA` to re
 | Descriptions and models | What question does each representation answer, and for whom? | Document sections and model nodes are not world-side parts, actors or authorizations. |
 | Professional-cultural continuation | Who can later recognize, use or change this way of working? | A local choice or visible workshop does not establish transmission, uptake or effectiveness. |
 
-State the correspondence the conclusion relies on. Establish which participants can correct an assumption, which evidence qualifies a comparison, or who can change the receiving question. Identify any missing timing or attribution detail that limits the account.
+Take a link in the diagram or plan. Trace it to what someone can actually send, receive, correct or decide. For a claim about what happened, check the exchange and the version used. State the correspondence the conclusion relies on. Establish which participants can correct an assumption, which evidence qualifies a comparison, or who can change the receiving question. Identify any missing timing or attribution detail that limits the account.
 
 Where the interaction is unclear, examine how the conditions of the whole affect the selected action and how the action contributes to the inquiry. Use available evidence of the operation. If a contribution is missing, consider obtaining it or rehearsing the combination under the time, access and cost conditions in §4.3. Stop when the supported finding and its limits answer the question.
 
@@ -97,11 +97,11 @@ Test whether the proposed change stays within the selected Method's permissible 
 
 #### PSDA.17:4.5 - Return the finding and make any authorized choice
 
-Assess each relevant arrangement against the question it must answer. Check material conditions for participation, interpretation, model and evidence use, support, timing and authority. Treat a protected condition as a requirement unless an applicable rule authorizes a trade-off. More output or a shorter meeting cannot supply missing representation or evidence.
+Assess each relevant arrangement against the question it must answer. Check material conditions for participation, interpretation, model and evidence use, support, timing and authority. Establish whose interests are at stake and what protection the task, a rule or an agreement specifies for this use (PSDA.6 §4.4). Allow a trade-off involving that protection only when the governing terms permit it. If their application is in doubt, keep the issue open. More output or a shorter meeting cannot supply missing representation or evidence.
 
 Return a finding or proposal when that meets the assignment. When a choice is needed, apply an existing rule or decide within your remit. For a new commitment of another party’s resources, a changed participation duty or a change to the receiving decision, establish applicable authority and obtain any required decision from its holder. Distinguish a proposal, its authorization and its implementation. The `C.32.MWA` synthesis can inform that choice.
 
-State the result and its grounds. For a selection, explain what the chosen or retained arrangement preserves, what a material alternative would change and what still limits the return. If no arrangement meets the requirements, identify the remaining gap and any independent part that still serves.
+State the result and its grounds. For a selection, explain what the chosen or retained arrangement preserves, what a material alternative would change and what still limits the return. If none of the arrangements examined can supply the intended result while respecting the applicable protections, identify the missing contribution or conflict and any independent part that still serves.
 
 Identify who has authority to decide how the inquiry is conducted and the basis for that authority. Trace separately who may choose the intervention or alter its conditions (§5.1). To report agreement with advice, use evidence of the relevant party’s response.
 
@@ -185,7 +185,7 @@ Architectural tidiness can hide moved burden. Inspect the participant, specialis
 | --- | --- |
 | Interaction | The relevant result and conditions are identified. A claimed conflict has a basis. Evidence may also establish independent work or leave the interaction uncertain. |
 | Evidence | Evidence of performed work is distinguished from a suspected mechanism. A proposed arrangement identifies its conditions for use and the evidence needed for any untested claim. |
-| Non-isomorphic structures | Only relevant Method, work, subject, participation/authority, model/description or cultural accounts are used; their important relations and losses remain explicit. |
+| Which operations, participants and records matter together | Only relevant Method, work, subject, participation/authority, model/description or cultural accounts are used; their important relations and losses remain explicit. |
 | Alternatives | If a comparison or remedy is needed, assess feasible arrangements for the same use, including support, effort and burden moved elsewhere. A factual account of the interaction can stand on its own. |
 | Finding or decision | The conclusion states what the evidence supports. Any selection is made under its applicable authority. A proposed change, missing authorization or evidence limit is identified where relevant. |
 | Intact Method and source use | Changes outside a Method's permitted variation return to Method selection; a new configuration does not inherit an old premise without qualification. |
@@ -196,7 +196,7 @@ Architectural tidiness can hide moved burden. Inspect the participant, specialis
 
 | Anti-pattern | Why it fails | Better move |
 | --- | --- | --- |
-| Turn the agenda into the architecture. | A sequence hides actual overlap, shared attention and authority conditions. | Recover the relations that change the current result. |
+| Turn the agenda into the architecture. | A sequence hides actual overlap, shared attention and authority conditions. | Trace the result back to the action where the contributions must meet. Could one activity change the information or occupy a resource the other needs at that point? Check what actually happened (§§4.2–4.3). |
 | Solve the model and declare the engagement complete. | Technical closure can exclude an unanswered interpretation or participation condition. | Qualify the technical return and preserve the missing contribution. |
 | Separate everything to remove friction. | Extra handoffs can increase delay, exclusion and inconsistent assumptions. | Compare the moved burden with the interference the separation would avoid, or the interference it did remove. |
 | Add a challenger and claim absent people were represented. | A prepared perspective does not establish their participation or consent. | Keep the source and representation limit; use a qualified existing contribution, obtain a needed one where feasible, or state the representation gap. |

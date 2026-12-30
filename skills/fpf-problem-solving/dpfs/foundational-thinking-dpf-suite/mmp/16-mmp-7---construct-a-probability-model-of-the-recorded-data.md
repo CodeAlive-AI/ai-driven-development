@@ -42,7 +42,7 @@ State what the answer concerns: a rate in a population, a property before measur
 
 Describe one complete outcome of the observing procedure. It may contain a value and an inclusion flag, a duration and a timeout flag, or several related readings. The mathematical outcome space must distinguish every report the procedure can produce that affects the inference.
 
-State what the observation plan fixes. Following a known cohort produces information about excluded cases that a sample drawn only from submitted reports may lack. Stopping after a specified time, after a specified number of records, or after an event can produce different data laws. Recover the plan that produced the records before treating any count as fixed.
+State what the observation plan fixes. Following a known cohort produces information about excluded cases that a sample drawn only from submitted reports may lack. Stopping after a specified time, after a specified number of records, or after an event can produce different data laws. Trace a candidate case from eligibility through selection to what would be recorded. For a proposed plan, try histories on which different stopping rules would stop at different points. For an existing file, check the stopping instruction against the run history or other evidence of how the run ended. If several plans fit, carry their differences into the calculation before treating any count as fixed.
 
 #### MMP.7:4.2 - Construct the joint law from the modeled dependencies
 
@@ -50,7 +50,7 @@ Introduce variables for the quantities used by that procedure. Explain their dom
 
 `p_theta(z,o) = p_theta(z) k_theta(o given z).`
 
-Each factor needs an interpretation. The first describes variation in the subject under the stated conditions; the second describes how the procedure records it. A deterministic recorder assigns probability one to its specified output and zero to the other outputs. This accommodates rounding and threshold reports as well as random response or selection.
+Each factor needs an interpretation. The first describes variation in the subject under the stated conditions; the second describes how the procedure records it. For a deterministic recorder, fix all its inputs. It then assigns probability one to its specified output and zero to the others. If z leaves an input open, average over that input given z when its law is available (§4.3), or keep it explicit. This accommodates rounding and threshold reports as well as random response or selection.
 
 Use a sequence of conditional laws when more stages matter. Multiplication follows the chain rule. If you use **the same law** after dropping a conditioning variable, show why it is unchanged across the values of that variable still possible. Otherwise derive the new law by averaging over those values given the information retained (§4.3). Separate rows in a file give no grounds for independence.
 
@@ -142,7 +142,7 @@ Now a register names a fixed cohort of N independent attempts, each with the sam
 
 With the original failure-reporting probability 1/4, the likelihood for p is proportional to `p^k (1-p)^(N-k)`. Its maximum is at k/N for `0 ≤ p ≤ 1`. If failures are logged independently with probability r(p) depending on p, include `r(p)^j (1-r(p))^(N-k-j)` for j logged failures. This can move the maximum while leaving the cohort fraction unchanged. Analyzing just the submitted entries loses the information in the register.
 
-This is a change in the team's observing method. Use A.3.2.DE to describe the proposed rule for the people who must decide whether to introduce it. Show how they could verify the link to each attempt and the coverage of successes. Use C.32.MWA.PP to compare who can carry out and support the two recording procedures. To decide whether to introduce the register, consider what knowing the cohort fraction and any gain in estimating p would change in the team's work.
+This is a change in the team's observing method. Use A.3.2.DE to describe the proposed rule for the people who must decide whether to introduce it. Show how to match each report to a single attempt in the register and count each success once. Could an attempt succeed without leaving a matching report? Check how the procedure ensures coverage or compare the log with an independent account of outcomes for the cohort. Where coverage is uncertain, qualify the inference from missing reports. Use C.32.MWA.PP to compare who can carry out and support the two recording procedures. To decide whether to introduce the register, consider what knowing the cohort fraction and any gain in estimating p would change in the team's work.
 
 #### MMP.7:5.2 - Preserve a common influence across readings
 

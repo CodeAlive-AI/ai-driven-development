@@ -1,7 +1,7 @@
 ## CONF.1 - Arrange the Work Without Giving Away the Protected Fact
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### CONF.1:1 - Problem frame
 
@@ -25,7 +25,7 @@ Establish the actual terms. A ban on giving out a document, a restriction on usi
 
 #### CONF.1:4.2 - Design from the decisions, not from the files
 
-For each participant ask what they must be able to decide, do, verify or contest. Compare situations in which they would have to act differently. Which differences do they need to know themselves? Could a participant already entitled to see the facts perform that part and send a narrower finding? What grounds for checking, contesting or complying must accompany it? Preserve freedom to choose where it was promised.
+For each participant ask what they must be able to decide, do, verify or contest. Try that part of the work with what the participant already knows. Where a response could fail, compare what it would achieve with what the participant needs to do or establish under the actual terms. Trace the shortfall to the step where a fact about the case matters. Vary that fact within the permitted cases and try the same response again. Which differences do they need to know themselves? Could a participant already entitled to see the facts perform that part and send a narrower finding? What grounds for checking, contesting or complying must accompany it? Preserve freedom to choose where it was promised.
 
 Try doing the work with a single response across several situations. Find the actions that meet all obligations and are actually available in each. Keep a common action only if it lies in all the sets. If none does, find out whether an earlier choice created the conflict. Vary the preparation, move the decision or provide an alternative means. If the very result owed to a participant necessarily tells that participant the protected fact, no packaging of that same result can meet both terms. Seek a competent change or decline the incompatible undertaking.
 
@@ -41,7 +41,7 @@ For each reachable account at each protected time, inspect the protected answers
 
 Try withholding a distinction, grouping outputs, changing the visible preparation, moving an operation inside an authorised setting or separating tasks where separation can be maintained. Retest the work including evidence and challenge. Rerun the inference from the start under the new rules: a newly predictable action can reveal the very distinction removed from the message.
 
-Several possible answers can have very unequal likelihoods. For a requirement about probability or statistical release, obtain a justified model of what observations reveal, including repeated use, prior information and the specified measure of protection. Logical alternatives alone do not establish it. If a required test cannot be made, limit the release or obtain specialist review. Keep independent duties concerning access, purpose and retention even if no inference is possible.
+Several possible answers can have very unequal likelihoods. If the protection sought limits what an observer may learn in probabilistic terms, including from published statistics, obtain a justified model of what observations reveal, including repeated use, prior information and the specified measure of protection. Logical alternatives alone do not establish it. If a required test cannot be made, limit the release or obtain specialist review. Keep independent duties concerning access, purpose and retention even if no inference is possible.
 
 ### CONF.1:5 - Archetypal Grounding
 

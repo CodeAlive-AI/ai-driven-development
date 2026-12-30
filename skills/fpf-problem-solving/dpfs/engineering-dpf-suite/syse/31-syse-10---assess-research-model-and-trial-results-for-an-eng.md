@@ -9,7 +9,7 @@ heuristic, model, simulation result, benchmark result, experiment, prototype tri
 observation, or research paper, but the project has not said what engineering claim the input supports, where
 that support stops, or what the input means for the decision.
 
-What would the project do differently depending on the answer? State the claim it needs about the System, configuration, use and interval. Compare it with what the source established. Which part of the claim does the result support, contradict or leave open? The first useful result is a **bounded engineering claim assessment**. It tells the decision maker how far the project can rely on the result and where a different finding could still affect the choice.
+Trace a proposed action to the conditions it needs. Try allowing one to fail. If that would change what the team could do or justify, state the claim to check about the System, configuration, use and interval. Compare it with what the source established. Which part of the claim does the result support, contradict or leave open? The first useful result is a **bounded engineering claim assessment**. It tells the decision maker how far the project can rely on the result and where a different finding could still affect the choice.
 
 A small reversible choice may need only a sentence linking a claim to its source. A fuller assessment is useful, for example,
 when several evidence bases disagree, the result must survive handoff or delay, automation obscures provenance,
@@ -35,7 +35,7 @@ relation needed by the engineering claim:
 | --- | --- |
 | research result | An episteme produced or revised by inquiry Work. A paper or another publication carries claims; identify the Agent and inquiry Work separately when their performance matters. |
 | theory, hypothesis, or heuristic | A theory or hypothesis is a claim-bearing episteme proposed for explanation, prediction, or criticism. A heuristic may supply a context-dependent Method or a claim about such a Method for search, diagnosis, or choice. Use either as evidence only through a bounded evidence relation. |
-| model or mathematical lens | A model is a description used for a stated subject, purpose, assumptions, omissions, and validity boundary. A mathematical lens additionally states its correspondence, preserved and lost structure, practical gain, and unsupported inference under `C.29`. The represented subject remains separately identified. |
+| model or mathematical lens | A model is a description used for a stated subject, purpose, assumptions, omissions, and validity boundary. For a mathematical lens (`C.29`), show how a relation in the work is represented and what this lets you derive. Translate the result back to the system. Identify what could differ there without changing the calculation and which inference that leaves open. |
 | simulation | Plain wording that may denote a simulation Method, one dated simulation Work occurrence, or its result. For a relied-on result, identify the Agent, Method, model, Work, inputs, and produced result separately. A simulation result concerns model behavior unless a separate evidence relation supports a physical claim. |
 | experiment, trial, or test | Plain words that may denote reusable Methods or dated evidence-producing Work. An experiment varies selected conditions to distinguish claims; a trial exposes an actual configuration to selected conditions; a test applies a Method and criterion to a named claim. State the Method, Work, and result separately. |
 | verification, validation, or calibration | Plain words that may name a Method, dated Work, comparison, or result claim about a named subject. State that subject, the applied criterion or comparison, and the result. Calibration can improve fit while transfer and future adequacy remain separate questions. |
@@ -62,7 +62,7 @@ current basis, state the material limits on reliance, and show what changes in t
 
 ### SYSE.10:2 - Problem
 
-Use these seven questions to establish what the receiving decision needs from the assessment:
+Follow one claim back to the work that produced its evidence (§4.1). Then trace what that evidence would let the team conclude (§4.1.1). Use these questions to check what the receiving decision still needs.
 
 1. Which decision and alternatives does the assessment inform, and what could its result change or confirm?
 2. What claim about which subject, configuration, environment, use, interval, scale, and criterion is at issue?
@@ -158,7 +158,7 @@ do not require the other assurance activities when no assurance claim is being m
 
 **Work backward from the needed claim.** Which conclusion about use does the decision depend on? When a measurement of one part stands for the performance of the whole, ask what could still go wrong for the recipient even if the measured value were ideal. Trace how that property of the part contributes to the result in use. Look for an interaction or operating circumstance that could break it. When an agreement uses the measurement itself for acceptance, apply the agreed rule. A claim about the wider benefit still needs the connection.
 
-Which premises must hold together? Which arguments would each suffice on their own? A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
+Set one source aside. Try to reach the needed claim from what remains. Repeat for each proposed argument, tracing its premises back to any shared observations (§4.6 of SYSE.4). A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
 
 **Follow each contribution forward.** State what its Method and performed Work directly establish under their
 own conditions. Then explain the consequential step to the receiving claim. For a qualified measurement of the
@@ -334,7 +334,7 @@ the observations that would reopen it.
 | Failure | Repair |
 | --- | --- |
 | “Research proves the architecture” | Connect the source claim to the project claim, transfer limits, evidence use, and decision effect; keep the architecture decision separate. |
-| “The model is validated” | State the modeled subject, purpose, configuration, comparison basis, result, uncertainty, unsupported use, and currentness. |
+| “The model is validated” | Compare the intended use and configuration with those checked against observations (§4.1.1). Trace a difference to the quantity the decision needs. Include uncertainty and any change since the check, and state what use remains unsupported. |
 | Treat simulation as physical evidence | Keep model behavior separate from observations of the actual configuration; seek physical evidence only for claims that need it. |
 | Treat test pass as acceptance or release | Separate test Work, criterion result, evidence use, acceptance rule, assurance, permission, and release decision. |
 | Count reports or climb one universal test ladder | Distinguish complementary premises from alternative arguments and copied sources. Explain the joint conditions and domain combination rule; use `C.11` or specialist experimental design only for selected further Work. |
@@ -376,7 +376,7 @@ project, without imposing a temporal sequence.
 A specialist assessment may already cover every criterion in the proposed use, including their joint conditions. Use it directly. Otherwise establish which further results the prediction depends on and which claims have independent grounds. A change can invalidate the application of one prediction while leaving the other claim settled (§§5.2–3). This can avoid rebuilding an entire model, but still requires qualified results and a justified way of combining them.
 
 When direct comparative evidence is unavailable and obtaining it would cost more than its value to the decision,
-use qualified expert judgement within the receiving rule. Give its assumptions, status and limits. Retain any unmet evidence requirement.
+use qualified expert judgement within the receiving rule. Give its assumptions, status and limits. Name any claim that still lacks support and limit reliance accordingly. Check the applicable rule or agreement separately for evidence or work still due, even if the judgement settles the choice.
 
 Include the costs of obtaining and maintaining the specialist results and of checking the connections. Section 5 assumes qualified prediction, timing and limiter results. It demonstrates the inference, not their qualification or a measured saving in project effort.
 

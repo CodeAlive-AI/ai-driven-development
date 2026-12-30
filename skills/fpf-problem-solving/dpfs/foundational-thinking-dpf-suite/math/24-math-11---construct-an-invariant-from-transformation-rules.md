@@ -47,7 +47,7 @@ For an invariant I, the required preservation statement is:
 
 `x → y implies I(y)=I(x).`
 
-It concerns each allowed step. When several rules or branches are available, each needs that equality. If X describes an external process, establish the correspondence between the mathematical steps and that process through C.29.
+It concerns each allowed step. When several rules or branches are available, each needs that equality. If X describes an external process, use C.29. To rule out an outcome, check that the model covers every relevant way the process can change, including outside additions and losses. To realise a proposed sequence, check instead that each step can be made under the conditions left by its predecessors.
 
 #### MATH.11:4.2 - Choose a small expression family
 
@@ -61,7 +61,7 @@ If the update combines variables or changes an accumulated sum, try a few expres
 
 A known invariant, a calculated short sequence or an equation needed at the target can suggest these expressions. Choose only as large a family as the next question warrants. A larger polynomial degree adds unknowns and substitution work.
 
-Choose the value arithmetic too. If the question concerns a remainder, calculate the proposed invariant modulo the relevant integer. That can preserve a distinction which an ordinary rational-valued linear expression misses.
+Choose the value arithmetic too. If the question concerns a remainder, calculate modulo the relevant integer. For a reachability question about integer counts, look for an integer greater than one that divides every permitted integer increment. Check whether it also divides the difference from the start to the target. If it does not, remainders modulo that divisor separate them. That can preserve a distinction which an ordinary rational-valued linear expression misses.
 
 #### MATH.11:4.3 - Derive and solve the preservation equations
 
@@ -130,7 +130,7 @@ The same invariant helps formulate a useful alternative: six C units have value 
 
 Now start at (0,3,0) and ask for (2,0,0). Both values are 6, but the first rule cannot create A and the second only consumes B to create C. Thus the requested target is unreachable. Adding the reverse exchange `(a,b,c) → (a+2,b-3,c)` when b≥3 makes that target reachable in one step. Its invariant change is `2*3-3*2=0`, so the old invariant survives while the reachability answer changes.
 
-For a material or operational application, interpret the counted kinds and allowed exchanges before using this mathematical result. The calculated weights express preservation by these rules; identifying them with physical mass or monetary value requires the corresponding subject account.
+For a material or operational application, interpret the counted kinds and allowed exchanges before using this mathematical result. These weights give a constant weighted count under the two rules. To read it as mass, check the mass per unit of each kind against the ratio 3:2:2 and supply the scale. To read it as monetary value, check the corresponding valuation and when it applies.
 
 #### MATH.11:5.2 - Derive an accumulated sum from an update
 

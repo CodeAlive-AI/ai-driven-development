@@ -34,7 +34,7 @@ Three values determine its C.2.1 identity:
 - its `ClaimGraph` states the selected stance, the ordinary-language reading that stance abbreviates, and any grounded overread it needs to reject;
 - its effective `ReferenceScheme` supplies the local meanings of the stance wording.
 
-Changing the bounded-use claim, stance, material reading boundary, or effective scheme identifies another stance episteme. Rewording that preserves those values may be a new edition of the same claim-bearing account under the applicable C.2.1 edition rule. Changing how the note is published or found—for example, its Card, registry entry, file, or visual placement—does not reidentify it.
+Changing the bounded-use claim, stance, material reading boundary, or effective scheme identifies another stance episteme. Rewording that preserves all three values gives another expression of the same episteme. To establish a later episteme edition, identify the change to one of these values and check continuity under C.2.1 §4.5. Changing how the note is published or found—for example, its Card, registry entry, file, or visual placement—does not reidentify it.
 
 The underlying bounded-use claim remains primary. It names the obtaining Bridge, proposed use, direction, correspondence rule, tolerated loss, and polarity. The stance note describes how to read that claim; it supplies none of those values and cannot change them.
 
@@ -51,7 +51,7 @@ The underlying bounded-use claim remains primary. It names the obtaining Bridge,
 
 #### F.9.1:4.1 - Recover the claim before writing the gloss
 
-Start with the reader’s difficulty. What could they infer from the wording that would change their use of the claim? If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
+Start with the reader’s difficulty. Read the phrase where the reader would use it, for instance in an explanation or instruction. Try a reading suggested by the wording, the reader’s question or their practice. Compare the resulting action or inference with what the bounded claim warrants. If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
 
 1. the two exact F.17 local senses are known;
 2. an F.9 Bridge between them obtains;
@@ -122,7 +122,7 @@ A trainer who has seen learners treat every alarm as a command could add, “The
 
 #### F.9.1:5.3 - Projection into a report
 
-The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. A `projection` stance note may foreground that the report keeps only queue age and drops causal and capacity distinctions.
+The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. Trace the reported age back to the event that starts the clock. A single stalled request and a surge of new requests could leave the oldest request waiting equally long. If that is the only figure carried over, a `projection` note can tell readers that the report gives the age of the oldest request while the cause and available capacity remain open.
 
 If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: identify what should prompt a return, where to recover the missing distinctions in time and which uses must wait. The report may still tell readers when to look. The stance note alone cannot set that boundary.
 
@@ -136,7 +136,7 @@ An affirmative bounded-use claim says that the Bridge is suitable for placing tw
 
 #### F.9.1:5.6 - Anti-case: the gloss comes first
 
-“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value preserves from a source account, establish the correspondence and what it permits the reader to infer. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
+“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value tells you about the operation, follow the calculation back to its inputs and their meanings. For a report of events, check how the records relate to what happened (§5.3). Establish the correspondence needed to interpret the display. Compare what the reader can infer from it with what the source account supports. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
 
 ### F.9.1:6 - Conformance checklist
 

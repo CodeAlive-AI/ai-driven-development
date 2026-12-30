@@ -43,7 +43,7 @@ Use the applicable rule to identify the relevant act or event and its conditions
 
 Recover the actual case facts needed by that rule. An appointment document may be adequate evidence of its stated decision and effective date. A future plan supplies an intended change, not a completed change. An unconfirmed event remains unresolved for any conclusion that depends on it.
 
-A.6.REL supplies the distinction between relation change and assertion or description change. Apply the direct relation's obtaining and continuity conditions; the record's location or revision date does not replace them.
+A.6.REL supplies the distinction between relation change and assertion or description change. Identify the event that puts the appointment or other condition into effect and check what can suspend, end or renew it. To claim continuous coverage, account for the intervals between events as well as the two ends of the period. The record’s location or revision date cannot settle this on its own.
 
 #### ADM.3:4.3 - Separate the relevant times
 
@@ -56,7 +56,7 @@ Distinguish these times when their difference matters to the conclusion or the n
 | When was the event observed or learned about? | The evidence or participant knowledge available at that moment. |
 | When was the record created or corrected? | The history of the assertion or description used to represent the condition. |
 
-Use the same fact for several questions when it answers them for the required use. Where a deadline crosses time zones or a suspension begins within a day, recover the rule's actual time basis before judging the boundary.
+Use the same fact for several questions when it answers them for the required use. To judge an earlier response, trace the notice to the handler’s means of receiving it. Check when the information first became available and, if it matters, when the handler actually learned of it. Where a deadline crosses time zones or a suspension begins within a day, recover the rule's actual time basis before judging the boundary.
 
 #### ADM.3:4.4 - Determine whether the condition holds at the requested time
 

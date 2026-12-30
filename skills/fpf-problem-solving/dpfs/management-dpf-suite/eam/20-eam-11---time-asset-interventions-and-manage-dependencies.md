@@ -23,7 +23,7 @@ Recover the selected or proposed interventions, the required service and the act
 
 Separate preparation possible during operation from work requiring the outage. Include supported shutdown, protected access, intervention, testing and return. Establish whether estimates already include allowance before adding contingency. Distinguish person-hours, exclusive-team occupancy and elapsed service-loss time.
 
-Represent the dependencies that determine timing. Some activities must precede others; some can overlap only with independent providers and compatible service conditions. A shared standby unit, isolation or recovery resource can prevent overlap even when labor is available.
+For each step work back from what must be ready before it can start. Link it to the step that makes that available and find when each shared resource and standby unit is free again. Some activities must precede others; some can overlap only with independent providers and compatible service conditions. A shared standby unit, isolation or recovery resource can prevent overlap even when labor is available.
 
 For a small set, try the permitted orders. Place each job after its prerequisites in an available window. Meet the service conditions throughout. Reserve each crew and item of equipment for the periods it is needed, including recovery. If a later job cannot fit, reconsider earlier placements as well as the order. For an exclusive resource, even the least unavoidable demand may exceed the time available. This rules out every schedule that needs that much. A plan within that total can still fail when two resources must be available together.
 

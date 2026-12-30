@@ -9,7 +9,7 @@ Use this pattern when you must decide which eligible demand to admit now under t
 
 The first useful result is one bounded admission account:
 
-> For eligible demand `D` serving operating result or commitment `R`, under criteria and non-negotiable conditions `K`, explicit-start limit `L`, deciding authority `A`, configuration and horizon `H`, each considered item is `admitted`, `deferred`, `rejected`, or `returned`; an admitted item has effective start conditions and an authorized starter where one exists; identify any residual demand and the next review or return that is needed.
+> For each item we may consider, identify the response at issue, even when no one requested it. Check what we owe, who may admit the work, which limits bind us and what we can weigh when choosing. Check the proposed starts against the limit for this setup and period, counting ongoing work as the rule requires (§4.3). Report which items you admitted, deferred, rejected or returned for a missing decision or fact. For those admitted, state what must be ready before the start and who may start, identifying any points still open. Show which items remain and when or to whom to bring them back.
 
 Recognition asks whether this demand may enter now. Assurance establishes its admission criteria, start permission and effective bound; any later performance or fulfilment claim needs its own evidence.
 
@@ -19,7 +19,7 @@ Do not use OPS.5 to design a queue or buffer policy, identify or exploit the cur
 
 | Name used here | Meaning |
 | --- | --- |
-| eligible demand | An identified demand item, such as a request, need, condition, case, or candidate Work item, that may be considered for current admission. Identify the demand claim and the subject it concerns separately. Eligibility makes it a candidate for this decision, not a permitted start. |
+| eligible demand | An identified call for service or other contribution that may be considered for current admission. For an incident or continuing situation, identify the response or readiness at issue (OPS.1 §4.1). Identify the demand claim and the subject it concerns separately. Eligibility makes it a candidate for this decision, not a permitted start. |
 | option or request | A possible demand item presented for consideration. Its presence in a list or account creates no right to admission. |
 | admission decision | A bounded decision about whether an identified demand item may enter the selected current coordination account under stated criteria, limits, horizon, and authority. |
 | admitted item | Eligible demand whose admission conditions obtain for the stated configuration and horizon. Admission permits a further start decision under its conditions; it does not establish start or result. |
@@ -74,11 +74,11 @@ Record the conditions on which admission depends. Identify the item and what the
 
 Judge readiness for the proposed consuming operation, not for every eventual use. `OPS.8:4.2` supplies receiver-ready work; `OPS.13:4.2` connects preparation to a promised result. Recover the applicable prerequisites and the evidence or authorized source that can confirm them. Name the start bound's unit, interval and counting rule, including how safe stops and suspended work count. A supplied justified bound can be applied here; deriving its value is a capacity or policy question.
 
-Some conditions are mandatory, some admit qualified comparison, and some require a return to another owner.
+Use the applicable rules and commitments to identify what you cannot trade away. Compare the remaining options on the criteria relevant to the work. Where you lack a necessary finding or authority, identify who can supply it.
 
 #### OPS.5:4.4 - Choose only where a real choice exists
 
-When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If the options or comparison facts are insufficient, choose a bounded inquiry when its attainable result could improve the decision or the grounds for relying on it enough to warrant the work. Otherwise state the missing condition and its consequence.
+When a direct domain rule, mandatory condition, or recognition branch gives the answer, apply it and record the basis. When several live admissible alternatives genuinely require comparison, form a stable current OptionSet and comparison basis and use `C.11`. If no option works, which condition of admission or start fails (§4.3)? If the comparison is still open, try each start against the work already promised. Which result or deadline could it put at risk? What would settle that doubt? Find who can meet the condition or establish the fact. Can the answer reach the decision maker while the start is still possible? Compare what they could do or justify now and after each possible reply, including no reply. Make or request any required check. Pursue an optional inquiry only if its likely contribution warrants the effort, delay and displaced work (`C.11.DUA` §4.2). State what remains missing and which work it limits.
 
 #### OPS.5:4.5 - Give every item a usable disposition
 

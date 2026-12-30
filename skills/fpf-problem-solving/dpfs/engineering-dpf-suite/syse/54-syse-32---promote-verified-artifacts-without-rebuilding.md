@@ -31,7 +31,7 @@ Authenticity is a separate question. A signature can be valid while the signer, 
 
 #### SYSE.32:4.1 - Recover the artifact and the claim being carried
 
-Identify the exact package, image or other deliverable that the prior activity produced and exercised. Use an identity appropriate to its form, such as a digest of the specified bytes, together with a retrievable immutable object where available. State which bytes the identity covers; a directory name or a mutable image tag is not that definition.
+Trace the earlier result to the job that exercised the package, image or other deliverable. Follow what that job actually obtained back to the producing job, including any selection from a bundle. If the records leave several candidates, keep that uncertainty (§4.6). Use an identity appropriate to its form, such as a digest of the specified bytes, together with a retrievable immutable object where available. State which bytes the identity covers; a directory name or a mutable image tag is not that definition.
 
 Start with the consumer’s decision. What might make one package suitable and another unsuitable? For each reason, identify what was checked and what would change the answer. A behavior test might concern the executable with a particular configuration. A vulnerability report might identify a library version present in several packages. Check which packages contain it and where the affected operation is available. A rule about the producing job concerns the build that supplied this copy. Recover the relevant test, dependency check, build record, policy decision or evidence of origin. A source test can leave the behavior of the packaged binary open.
 
@@ -49,7 +49,7 @@ Preserve access to the selected artifact for the intended interval. A digest wit
 
 Determine where substitution can occur between the earlier check and the next use. Check the actual artifact delivered at the boundary where reliance is made, or establish a controlled chain that preserves both identity and the applicability of the earlier result. SYSE.28 helps place that control.
 
-A failed transfer, incomplete download or digest mismatch prevents reliance on the earlier artifact evidence. Preserve the expected identity and inspect the actual result; do not repair the mismatch by silently changing the expectation to match the received package.
+A failed transfer, incomplete download or digest mismatch leaves this attempt without the required match to the earlier artifact. Check any previously delivered copy separately before relying on it. Preserve the expected identity and inspect the actual result; do not repair the mismatch by silently changing the expectation to match the received package.
 
 A matching digest establishes identity relative to the expected digest and its trust basis. It does not establish that the original artifact was correct, non-malicious or fit for this target.
 
@@ -111,7 +111,7 @@ For each result, establish what stayed the same through delivery. For each condi
 
 ### SYSE.32:6 - Bias-Annotation
 
-Teams can mistake familiar version names, a green pipeline or a prestigious builder label for evidence. Consumer trust expectations can also be so broad that verification accepts nearly anything the supplier signs. Inspect the consequential mismatch cases and the origin of the expectation, not only the success path.
+Teams can mistake familiar version names, a green pipeline or a prestigious builder label for evidence. Consumer trust expectations can also be so broad that verification accepts nearly anything the supplier signs. Identify what the authority trusted by the consumer requires (§4.4). Could a different item, source or build configuration pass the same check yet fail those requirements? Compare the selected item and its intended use with what the evidence covers (§4.6).
 
 ### SYSE.32:7 - Conformance Checklist
 

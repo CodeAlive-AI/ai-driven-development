@@ -5,7 +5,7 @@
 
 ### EAM.2:1 - Problem frame
 
-Use this pattern when a desired outcome has been translated directly into an asset purchase or renewal, or when an existing asset's continuing contribution is unclear. A requirement for reliable water delivery has become “buy another pump,” but the practitioner needs to establish which capability is missing.
+Use this pattern when a desired outcome has been translated directly into an asset purchase or renewal, or when an existing asset's continuing contribution is unclear. A concern about reliable water delivery has become “buy another pump,” but the practitioner still needs to check whether the present arrangement falls short and what, if anything, would close the gap.
 
 Begin with the receiving service and show how the asset could contribute to it. Return the supported outcome–service–capability relationship and any gap that changes the option choice. A supplied local service mandate can be enough.
 
@@ -19,7 +19,7 @@ Long-term outcomes guide investment while immediate commitments constrain what c
 
 ### EAM.2:4 - Solution
 
-State the desired outcome and its recipient. Distinguish an aspiration from an adopted objective or service obligation. Identify the required service, population, location, conditions and horizon at the grain that changes the asset decision.
+State the desired outcome and its recipient. Distinguish an aspiration from an adopted objective or service obligation. Follow the recipient’s work to the point where it needs the service. If a commitment applies, recover its terms. To propose a level of service, start with what reaches the recipient or what a comparable operation uses. Vary the quantity, quality, timing or continuity of supply where they affect the outcome. Compare what the recipient could achieve under each combination. If work stalls, try supplying what that step lacks in time to use it. If the supply suffices, where would a reduction or delay defeat the purpose? Propose a level that could serve that purpose and test it under the conditions the recipient faces. Take a proposed undertaking or change to those authorised to agree it. Specify who needs service, where, under what conditions and for how long, in enough detail to compare the options.
 
 Describe the contribution needed to supply that service. Use quantities and conditions where they matter: flow at the delivery point, usable storage, response time or an available operating interval. A count of installed assets is not itself that contribution.
 
@@ -45,7 +45,7 @@ Internal objectives can omit losses experienced by customers or another service 
 
 ### EAM.2:7 - Conformance Checklist
 
-Is the service requirement recoverable from its source? What establishes the promised service, including the contributions required together? Identify individual contributions where the decision depends on them. A verified joint service test can suffice for an order about the service as a whole. Can the reader distinguish a demonstrated gap, a forecast and a proposed change?
+Check the proposed level of service in the recipient’s work. Identify what each party has promised. Check whether the arrangement can supply the service, including contributions needed together. Identify individual contributions where the decision depends on them. A verified joint service test can suffice for an order about the service as a whole. Can the reader distinguish a demonstrated gap, a forecast and a proposed change?
 
 ### EAM.2:8 - Common Anti-Patterns and How to Avoid Them
 

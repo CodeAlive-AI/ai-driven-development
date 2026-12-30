@@ -8,7 +8,7 @@
 
 Use this pattern when you need to assess or decide whether to retain or change an administrative arrangement, or carry out an authorized change, and existing cases, grants, obligations or records could be affected. A new allowance policy, provider or portal can leave earlier requests governed by different conditions.
 
-Start with the change under consideration and any case whose treatment it could affect. An assessment can finish with the treatment an open case would require, the time a change would take or a consequential uncertainty. If a choice is requested, give the supported retention decision, proposed change or authorized transition and its conditions. For implementation, distinguish what has been carried out from what remains.
+Start with the change under consideration and any case whose treatment it could affect. If you have only a reason to reconsider the service, follow the case that raised it or trace a use that could be affected. A duty still owed or a right someone could exercise can show where to start even when no request has arrived (§§4.1–4.2). An assessment can finish with the treatment an open case would require, the time a change would take or a consequential uncertainty. If a choice is requested, give the supported retention decision, proposed change or authorized transition. State when it applies, what it depends on and who may carry it out. For implementation, distinguish what has been carried out from what remains.
 
 Use the current arrangement directly when adequate evidence supports continuation under its applicable authority. For an ordinary request under settled terms, apply the existing handling instruction.
 
@@ -42,15 +42,15 @@ Staff may have received the new instruction even though later handling does not 
 
 Recover the current arrangement, observed consequences, relevant commitments and protected conditions. Use ADM.14–ADM.15 results when they answer the live control or consequence question.
 
-Compare retention with the changes worth considering. Identify any missing condition that prevents a proposed change from being carried out. If the current arrangement already meets the relevant conditions and the proposed gain does not warrant its burden, the authorized decision maker can retain it on adequate existing evidence. Do not commission a new trial merely to justify continuing what is already supported.
+If no change has been proposed, follow an affected case under the current arrangement. Compare what each participant receives and does with what they need or would like to achieve. To explore a difference, trace it back to the rule, handoff or means that could change it and try that change on the case (ADM.11 and ADM.14). Compare retention with the changes worth considering. Trace what could prevent the change to a missing input, permission, action or means of providing the service. If the current arrangement already serves the intended use and meets the applicable rules and commitments and the proposed gain does not warrant its burden, the authorized decision maker can retain it on adequate existing evidence. Do not commission a new trial merely to justify continuing what is already supported.
 
 For a change proposal, identify the object and intended difference: rule, control, provider, instruction, record or software. Use [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/28-a-3-1-mv---construct-and-maintain-a-method-variant.md) only when maintaining an actual method variant or repertoire is the question. Changed wording, technical support or institutional authority does not by itself establish a new method.
 
 #### ADM.16:4.2 - Recover affected uses and institutional conditions
 
-Identify the materially different open and foreseeable case groups, active grants, obligations, unresolved effects, disputes and required historical uses. Use evidence about dependencies as well as current traffic. For example, a quiet week may precede an outstanding annual payment.
+Identify the materially different open and foreseeable case groups, active grants, obligations, unresolved effects, disputes and required historical uses. Try withdrawing the old service. Trace each remaining commitment and review right through to the last occasion when someone might exercise it. Look for uses that would then lack a provider, decision or record, including cases outside the active queue. For example, a quiet week may precede an outstanding annual payment.
 
-For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. Before paying, check what the payment would settle, including any election still open. If at least one classification is possible and all justify the same present action, that action can be taken on the common grounds. Retain any separately required classification or record.
+For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. Before paying, check what the payment would settle, including any election still open. If at least one classification is possible and all justify the same present action, check that it preserves the participant’s remaining choices and that the required checks are complete. It can then proceed on the common grounds. Retain any separately required classification or record.
 
 Use ADM.2–ADM.3 to establish the relation or its effective conditions when needed and ADM.13 for required record use. An inventory label is not evidence that a grant expired, an obligation ended or a disputed claim was resolved.
 
@@ -64,7 +64,7 @@ Keep a proposal, authorized decision and implementation distinct. Until a valid 
 
 #### ADM.16:4.4 - Make one authorized next increment executable
 
-The service owner arranges the providers, supported instructions and records needed for the selected transition. Name the source and receiving conditions, affected participants, action, required permission, completion evidence and recovery boundary.
+The service owner arranges the providers, supported instructions and records needed for the selected transition. Identify what each provider will hand over, what the next provider or participant needs to continue and which terms apply to that case. Name the affected participants, action, required permission, completion evidence and recovery boundary.
 
 Use [SYSE.29][SYSE] when technical provision changes or is retired. Retaining an old path, restoring an executable, restoring data and repairing forward have different conditions. A rollback option is usable only if it preserves the relevant state and obligations.
 
@@ -121,7 +121,7 @@ A receiving-use trial exercises one old-regime claim, one new-regime claim and t
 
 Suppose adequate current observations show that two handlers apply the adopted authorization-date rule, recognize its permitted election and return an unknown decision to the issuing office without the instruction's author choosing the answer. For continuation with those handlers under the same conditions, the responsible owner can use that evidence and retain the arrangement.
 
-Now a different receiving use requires a new relief handler to work independently. Existing attendance at a presentation does not answer that question. A bounded practice exercise is feasible before the assignment, and its result can change the supported work the handler receives. The maintainer selects an equivalent case that preserves the old/new-regime distinction and the applicable return, and observes the handler's unaided disposition.
+Now a different receiving use requires a new relief handler to work independently. Existing attendance at a presentation does not answer that question. A bounded practice exercise is feasible before the assignment, and its result can change the supported work the handler receives. The maintainer chooses a case where authorization and submission fall on opposite sides of the change date, with the evidence needed to apply the terms or identify the missing decision. Let the handler decide and explain the result with the ordinary instruction before offering any hint.
 
 A correct result supports that observed application with the available instruction and prior preparation. It does not isolate the cause of success or establish long-term retention. Correct the decision if the handler used the submission date in error. Before changing the instruction, support or training, establish which contribution failed. A one-off error can occur even with an adequate rule and a capable handler. A legitimate election under the transition rule must remain distinguishable from that error.
 

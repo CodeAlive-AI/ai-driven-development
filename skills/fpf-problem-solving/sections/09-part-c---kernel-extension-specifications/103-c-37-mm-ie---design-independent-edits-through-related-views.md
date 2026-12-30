@@ -1,14 +1,14 @@
 ## C.37.MM.IE - Design Independent Edits through Related Views
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 
 ### C.37.MM.IE:1 - Problem frame
 
 **If I undo my changes through different views, what will I get back?** I may recover the settings and still lose a detail needed for the next edit. The question arises even when I am the only one editing the model and every view agrees.
 
-To design or check an editor, decide what must be the same whenever you arrive at the same settings from one start. Find a rule for choosing the revised source model on every request, determine how much the editor must remember or show which change prevents the promised return.
+To design or check an editor, start with work someone will want to do after trying a change and undoing it. Compare paths from the same start to any one set of settings, including a return to the old ones. Could the paths leave different work possible? Determine when they need the identical source and when they need the same opportunities for work (§4.1). Find a rule for choosing the revised source model on every request, determine how much the editor must remember or show which change prevents the promised return.
 
 For [one correction](102-c-37-mm---coordinate-related-models-for-use-and-handover.md#c37mm44---reopen-only-the-dependent-conclusions), trace what it changes and find a source that meets the commitments. For [a sequence of replacements](77-c-31-ia---group-changes-for-independent-adoption.md#c31ia42---who-can-choose-the-order), establish who may choose the order and which intermediate arrangements have to work. Come here when the next request can reopen a choice indefinitely, even if all combinations already work.
 
@@ -26,14 +26,14 @@ People want the freedom to try a setting without committing to it. They may also
 
 #### C.37.MM.IE:4.1 - What must come back?
 
-Which values in the views do you want to set independently? Keep those choices apart from values calculated from them and details left open by the edit. A **setting** is the value selected for one such choice. Read the choices in a fixed order from each source model. Call the list its **settings**. A request selects a value for one choice. The editor must return a definite source model. Read it back. The requested value must appear and every other independent choice must keep its value. Recalculate dependent fields.
+Start with one request. Trace each displayed value it could affect back to the decision, calculation or observation that supplied it. Try asking for one value to change while another stays put. Check who is entitled to choose each and which combinations the work requires. Separate independent choices from the values calculated from them and details left open by the edit. A **setting** is the value selected for one such choice. Read the choices in a fixed order from each source model. Call the list its **settings**. A request selects a value for one choice. The editor must return a definite source model. Read it back. The requested value must appear and every other independent choice must keep its value. Recalculate dependent fields.
 
 Establish which source changes are permitted for each request, including a request for the current value. If reselection must leave the source unchanged, allow only that result. Respect prescribed edits. Retain the information, authority and means needed to do the work. Check that changing the source model is within the editor’s power. Acting on what the model describes is a separate undertaking.
 
 Compare any two finite sequences from the **same start** that end at the same settings. Include doing nothing. Ask what ought to agree:
 
 * **The source itself**, including what no view displays. With just the current source and the request, use §4.2. If a separate record can guide the edits, use §§4.3–4.4 with the identity of the source itself as the required entry at every destination.
-* **Exactly the same opportunities for work** at those settings. Establish whose work and what counts as the same opportunity. Include the ability to [revise a parent](122-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another), challenge a translation or reopen a decision when required. If the work calls for the original evidence, can you still produce it? Preserving [all guaranteed answers](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c39435---tracking-structural-coordinates-in-reasoning) can still cost someone a choice. Use §§4.3–4.4.
+* **Exactly the same opportunities for work** at those settings. Identify who or what will need the result and what counts as the same opportunity for each. Compare the two destinations at the same settings. Take an action available at the first and try to complete it with the material, permissions and time available at the second. For a return to the starting settings include the unchanged source in this comparison. Repeat in the other direction to find any new choices. Check each opportunity the agreement covers, including any the user has yet to exercise. Include the ability to [revise a parent](122-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another), challenge a translation or reopen a decision when required. If the work calls for the original evidence, can you still produce it? Preserving [all guaranteed answers](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c39435---tracking-structural-coordinates-in-reasoning) can still cost someone a choice. Use §§4.3–4.4.
 
 Use a finite number of choices. Any admitted model can be the start. There is at least one such model. At each turn the users can select any value for any one choice. The editor knows the current model and request. The same rules apply throughout. Nothing else changes between turns. Keep a [history of trials](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394343---how-can-i-try-a-change-and-still-try-another) outside the source if it need not be restored.
 
@@ -49,7 +49,7 @@ Can the settings [combine freely](75-c-31---modularity-and-reusable-structure-ch
 
 The promise requires these comparisons because the final settings agree. Conversely, exchange adjacent requests on different choices until each choice has its own run. Keep only its last request. Insert selections of the initial values for untouched choices. Every sequence is now equivalent to setting all choices once in a fixed order. Only the start and final settings matter.
 
-**To construct an editor**, choose one complete list of settings as a reference. Imagine switching a model to that list. Call the result its partner. Switching back must restore the model, by comparison with doing nothing. Starting at the reference and switching out and back proves the converse. Thus at every list the models must pair one to one with the reference models. Each edit must preserve the partner: taking the edit first and then switching to the reference must give the same result as going straight there.
+**To construct an editor**, choose one complete list of settings as a reference. Imagine switching a model to that list. Call the result its partner. Switching back must restore the model, by comparison with doing nothing. Starting at the reference and switching out and back proves the converse. Thus at every list the models must pair one to one with the reference models. Each edit must leave the partner unchanged. Switching to the reference after the edit must give the same source model as switching there directly. This follows by comparing the two paths from the same start.
 
 For finite sets, start a group at each reference model. Give it one member at every other list, using every model exactly once. With unrestricted edits, equal counts at every list suffice: match by position in any fixed ordering at each list. With restrictions, try the following.
 
@@ -71,7 +71,7 @@ A successful editor determines such a table at the start. Request all the settin
 
 **Would keeping a record help?** For each candidate table list all models that agree with the entry for their own settings. Remove any model from which some request has no permitted result at the required settings still on the list. Repeat until no further removal is possible.
 
-* If some start has no surviving table that covers it, even keeping the full history cannot help. From any start, all models a successful editor could reach fit the start’s table. Each request at any such model has a reply within that reach. There could be no first removal of one of those models.
+* For each starting model, check whether it remains on the list of at least one table admissible for that start. If any starting model fails this test, even keeping the full history cannot help. From any start, all models a successful editor could reach fit the start’s table. Each request at any such model has a reply within that reach. There could be no first removal of one of those models.
 * Otherwise, for each start choose an admissible table whose surviving list still contains the starting model. Keep its identity and always choose an allowed reply on its list. This gives a working editor. Before storing the whole table identity, ask how much the current model already tells you (§4.4).
 
 See [§5.2](103-c-37-mm-ie---design-independent-edits-through-related-views.md#c37mmie52---what-must-survive-a-switch-to-a-summary) for the difference between a lost source and a lost choice of work.
@@ -132,7 +132,7 @@ With two mark values, remember the check. Choose either at a fresh start in summ
 
 ### C.37.MM.IE:6 - Bias-Annotation
 
-People inspecting a view often notice a changed value sooner than a lost option. Ask the next user which work they could still choose before the revision and what enabled it. A hidden difference matters only under the promise being made.
+A changed value can be easy to see in a view that says nothing about a lost option. Find out from the next user or their instructions what they could choose and what enabled it. Check those choices again after different routes to the same settings (§4.1). A hidden difference matters only under the promise being made.
 
 ### C.37.MM.IE:7 - Conformance Checklist
 
@@ -157,7 +157,7 @@ A view specifies what someone can read or change. The source can carry distincti
 
 ### C.37.MM.IE:11 - SoTA-Echoing
 
-The [constant complement account of lenses](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8) explains why an editor that forgets overwritten settings can retain a stable partner. [Foster, Pardillo-Laursen and Zeyda, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) give the independence laws for separate views. For exact restoration by an editor using just the current source and request, check them together with readback, reselection and overwriting for each choice (§4.2). When the permitted changes are given instead, §4.2 works back to compatible groups. Checking each view alone costs less but misses a conflict forced by the other edits.
+Here a *lens* in bidirectional programming pairs an operation for reading a view from a source with an operation for updating the source given a requested view. C.29 uses *mathematical lens* more broadly. A calculation on a representation can answer a question without giving anyone a way to edit the source through it. The [constant complement account of lenses](https://www.cs.ox.ac.uk/people/jeremy.gibbons/publications/ssbx-intro.pdf#page=8) explains why an editor that forgets overwritten settings can retain a stable partner. [Foster, Pardillo-Laursen and Zeyda, §3.9](https://isa-afp.org/browser_info/current/AFP/Optics/document.pdf#page=12) give the independence laws for separate views. For exact restoration by an editor using just the current source and request, check them together with readback, reselection and overwriting for each choice (§4.2). When the permitted changes are given instead, §4.2 works back to compatible groups. Checking each view alone costs less but misses a conflict forced by the other edits.
 
 [Matsuda, Nguyen and Wang](https://mengwangoxf.github.io/Papers/ESOP26.pdf#page=2) allow partly specified updates to express what the user cares to change. Establish what is left open before requiring any value to stay fixed. Even a fully specified choice can leave several sources. When exact restoration would impose unnecessary restrictions, §§4.3–4.4 derive what to retain from the promised work. They require an account of opportunities and legal replies that a comparison of displayed values alone cannot supply.
 
@@ -165,6 +165,6 @@ When only the work matters, matching the sources themselves can rule out a desig
 
 ### C.37.MM.IE:12 - Relations
 
-[C.37.MM §4.4](102-c-37-mm---coordinate-related-models-for-use-and-handover.md#c37mm44---reopen-only-the-dependent-conclusions) traces the effects of a correction and identifies what else has to stay true. [B.5.MR §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr42---test-preservation-and-strictness) compares the commitments of models. [C.36.RP §4.6](154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available) also eliminates possibilities that cannot continue. [C.39 §4.3.4.17](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3943417---what-will-i-still-be-free-to-invent) considers what to remember when handing on a choice under incomplete observation.
+[C.37.MM §4.4](102-c-37-mm---coordinate-related-models-for-use-and-handover.md#c37mm44---reopen-only-the-dependent-conclusions) traces a correction to the decisions that still bind, values that need recalculation and choices the editor still has. [B.5.MR §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr42---test-preservation-and-strictness) compares the commitments of models. [C.36.RP §4.6](154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available) also eliminates possibilities that cannot continue. [C.39 §4.3.4.17](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c3943417---what-will-i-still-be-free-to-invent) considers what to remember when handing on a choice under incomplete observation.
 
 ### C.37.MM.IE:End

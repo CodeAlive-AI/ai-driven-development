@@ -48,7 +48,7 @@ If the conditions differ, use the physical account to express both results under
 
 If the question changed, distinguish the new givens from the quantities to determine. [Solve the interpreted relation for the new unknowns](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc43---construct-an-interpretable-mathematical-question-and-expression). Can the apparatus realise any of the solutions? Section 5.1 changes the unknown and then checks the interval of operation.
 
-For a claim about performance, recover the observation and its measurement relation. Which event does the observation establish? If that event can occur without the required effect, seek evidence of the effect itself or establish what connects the events. Use the [two models](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc42---propose-the-physical-account-and-the-observations-it-needs) to decide whether you have established a discrepancy. If so, [separate the possible failures](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc46---keep-joint-requirements-and-alternative-routes-distinguishable) of each model and each apparatus (§5.3).
+For a claim about performance, recover the observation and its measurement relation. Which event does the observation establish? If that event can occur without the required effect, seek evidence of the effect itself or establish what connects the events. Use the [two models](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc42---propose-the-physical-account-and-the-observations-it-needs) to decide whether you have established a discrepancy. If so, [separate the possible failures](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc46---which-contributions-do-we-need-together-and-which-can-replace-one-another) of each model and each apparatus (§5.3).
 
 #### B.5.MPC.R:4.2 - Recover what each contribution supplies to the next
 
@@ -60,7 +60,7 @@ The following questions distinguish common repair locations. Use the ones that c
 | --- | --- |
 | Physical account to mathematical formulation | Which interaction, boundary or operating assumption licenses this equation or constraint? |
 | Mathematical formulation to computation | Does the procedure obtain the quantity or property requested, with the required constraints and approximation? |
-| Representation to another representation | Which distinction or operation must survive, and does the correspondence preserve it? |
+| Representation to another representation | Trace the quantity or operation the user needs through the conversion. Check what can still be distinguished and done. For apparent movement, put the readings on a common reference or carry the possible change of origin into the displacement (§5.4). |
 | Computation to executing arrangement | Can the arrangement prepare the input, perform the operation and finish with the state or result being used? |
 | Observation to physical inference | Which physical possibilities can produce this indication under this measurement procedure? |
 
@@ -86,7 +86,7 @@ For a further observation, work out what could still differ at the next opportun
 
 #### B.5.MPC.R:4.4 - Construct the repair that the receiving use needs
 
-To explain a past failure, recover what distinguishes its possible causes on that occasion. To restore a required behaviour, derive which changes would work for each remaining cause and look for one available under all of them. One change that works throughout can restore behaviour while the cause remains open. Check whether an explanation is also due. For future operations derive the required range from the permitted inputs, timings and uses. Establish the conditions the repair restores throughout that range and why they suffice (§4.5).
+To explain a past failure, recover what distinguishes its possible causes on that occasion. To restore a required behaviour, take each remaining explanation in turn. Follow the proposed operation to the first point where it could fall short of the need. What would still have to reach its recipient? Try changing how that contribution is obtained, or supplying it by another means that can work despite the suspected failure ([B.5.MPC §4.4](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md#b5mpc44---obtain-a-sufficient-consequence-or-construct-its-computation)). Derive which changes would work for each remaining cause and look for one you can carry out in time that works under all of them. One change that works throughout can restore behaviour while the cause remains open. Check whether an explanation is also due. For future operations derive the required range from the permitted inputs, timings and uses. Establish the conditions the repair restores throughout that range and why they suffice (§4.5).
 
 - If the requested unknown changed, retain the interpreted relations, release the former fixed value where appropriate and derive the new computational direction.
 - If a representation merged cases that the question must distinguish, retain the missing information, obtain a different observation or use a result that the merged representation supports.
@@ -96,7 +96,7 @@ To explain a past failure, recover what distinguishes its possible causes on tha
 
 An expression of an equation states a relation; an assignment or solver performs a chosen operation. Keep the equation's meanings when generating or editing that operation. Take the simultaneous relations before choosing a direction of computation. Recover the domain and any initial conditions. Where a transformation drops a branch, what excludes it physically? If it adds solutions, test them against the original relations. To choose between remaining solutions we may need further observations or an explicit choice. Apply the same checks to a procedure generated by a modelling environment (§5.1).
 
-Compare the repair with other ways to meet the same requirement. What can we achieve without changing the equipment? Which observation could change our choice? If only a change to the requirement would make a proposed repair sufficient, return that choice to whoever can revise it.
+Compare the repair with other ways to deliver the same effect on the same terms. What can we achieve without changing the equipment? Which observation could change our choice? If a proposed repair works only after revising the target or terms of delivery, take that choice to whoever can authorise the change.
 
 #### B.5.MPC.R:4.5 - Carry the repair through its dependents
 
@@ -124,7 +124,7 @@ These are constructed cases under stated models. They demonstrate different repa
 
 Suppose the requester chooses 8 s. The controller applies `u = 0.625`, giving 0.125 m/s, counts eight seconds of active program execution and issues stop. During diagnosis a debugger freezes the program and its timer for three seconds. The output stays active. Motion lasts eleven seconds and covers `0.125 × 11 = 1.375` m.
 
-Write the stopping rule as “while running, issue stop when `elapsed()` reaches eight seconds”. Which clock supplies `elapsed()`? Even with a clock that keeps time, can the frozen program issue stop? The calculation predicted travel during eight seconds of motion. The measurement covers eleven. Comparing them as if the intervals agreed would send us back to the wrong calculation. If pauses can occur in service, what can still stop the motor? For example, start an independent timer with the command. If it keeps running through the pause and cuts off the command after eight seconds of physical time, the robot travels `0.125 × 8 = 1` m even with that pause. Without such a means, obtain a different control arrangement or revisit the requirement.
+Write the stopping rule as “while running, issue stop when `elapsed()` reaches eight seconds”. Which clock supplies `elapsed()`? Even with a clock that keeps time, can the frozen program issue stop? The calculation predicted travel during eight seconds of motion. The measurement covers eleven. Comparing them as if the intervals agreed would send us back to the wrong calculation. If pauses can occur in service, what can still stop the motor? For example, start an independent timer with the command. If it keeps running through the pause and cuts off the command after eight seconds of physical time, the robot travels `0.125 × 8 = 1` m even with that pause. If control can fail during a pause, try another way to stop the drive in time. If the trip would have to change, find out from the requester what depends on the distance and arrival time and who can agree to a revision.
 
 For actual operation check the applicable timing and displacement, including uninterrupted operation when claimed. A stopping delay or speed transient would change the prediction. Acknowledging stop does not measure displacement. Reconsider the relation in §4.1 if the time in motion differs from the time commanded.
 
@@ -153,7 +153,7 @@ V_mid=10\*0.5/(1+0.5)=10/3 V.
 
 The indicated value can agree with the connected-circuit model. Comparing it directly with the unloaded prediction had omitted the meter's interaction. Here the instrument obeys its own model. It is the assumed circuit during observation that must change (§4.1).
 
-One repair is inferential: with these resistor, source and meter models, recover the unloaded value from the model, keeping its conditional status. Another is experimental: choose a measurement arrangement whose loading is small enough for the wanted use and account for its remaining effect. Repeating the same connection alone preserves the load.
+One repair is inferential: with these resistor, source and meter models, recover the unloaded value from the model, keeping its conditional status. Another is experimental: try increasing the meter’s input resistance. For a meter whose input resistance in MΩ is the number `R`, the lower branch now has resistance `R/(1 + R)` in MΩ. Substituting it in the divider gives `10R/(1 + 2R)` volts. The shortfall from 5 V is `5/(1 + 2R)` volts. Compare the predicted departure from 5 V with the error the use permits, allowing for the meter’s own uncertainty. For instance, if loading alone may cost at most 0.1 V, solve `5/(1 + 2R) ≤ 0.1`. This requires `R ≥ 24.5`, so the meter must present at least 24.5 MΩ. Merely repeating the reading leaves the same load connected.
 
 The result tells the practitioner which voltage was observed and how the wanted voltage can be obtained. A different observed value may require revisiting the assumed source, resistor or instrument behavior through their subject methods. Use §4.3 to separate the earlier state from the one that produced the reading.
 
@@ -205,7 +205,7 @@ A visible software failure can attract attention even when the computation is co
 | Refine the computation of ambiguous data | The physical alternatives remain indistinguishable. | Change acquisition or return the supported ambiguity. |
 | Treat debugger time as physical time | A retained actuator command can continue to act during the pause. | Recover the timer and actuator behavior. |
 | Treat a probe as passive despite its coupling | The observed system differs from the modelled unobserved arrangement. | Include the probe interaction or change the measurement. |
-| Switch algorithms while retaining the disputed physical premise | The alternative preserves the same failure. | Compare its complete application conditions. |
+| Switch algorithms while retaining the disputed physical premise | The alternative preserves the same failure. | Trace the disputed premise through the new calculation. Establish it for the apparatus or use a method whose conclusion holds without it. |
 
 ### B.5.MPC.R:9 - Consequences
 

@@ -6,7 +6,7 @@ DTM.1 starts with the work and recipients. Suppose the benefit to a switching te
 
 DTM.2 separates hearing about the method from being capable and authorized to use it. If no eligible team encounters it, an attractive gain does not produce adoption. If teams cannot execute the method, a better announcement does not supply that capability.
 
-DTM.3/.6 connect partner composition to the gain from switching. With f the share of relevant partners already using it, the gain is 2−0.5−3(1−f). It is −0.9 at f=0.2 and 0.9 at f=0.8. The relation is compatibility-mediated facilitation, not proof that participants irrationally reject novelty. DTM.4 identifies the positive-gain threshold f>0.5, while keeping that comparison separate from a dynamic law of adoption.
+DTM.3/.6 connect partner composition to the gain from switching. With f the share of relevant partners already using it, the gain is 2−0.5−3(1−f). It is −0.9 at f=0.2 and 0.9 at f=0.8. Before using f for your team, check what you pay to convert (DTM.3 §4.4). One partner might send most of the files. The relation is compatibility-mediated facilitation, not proof that participants irrationally reject novelty. DTM.4 identifies the positive-gain threshold f>0.5, while keeping that comparison separate from a dynamic law of adoption.
 
 An available adapter costing 0.4 and reducing the conversion coefficient to 0.2 gives gain 0.94 at f=0.2. Its engineering method must establish the promised exchange and cost. A change in who bears conversion cost requires recomputing the consequences for both sides.
 

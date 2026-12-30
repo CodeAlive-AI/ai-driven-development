@@ -45,7 +45,7 @@ Recognition needs only a consequential unanswered question. Assurance depends on
 
 #### OCE.13:4.1 - Start with the receiving question
 
-Identify the arrangement or change, the organization it concerns, the contribution, current commitments and protected conditions. Establish the recipient’s question and required period from the request or clarify what remains uncertain. For a decision, establish which findings could justify retention, repair, stopping or further inquiry and when that choice is still possible.
+Identify the arrangement or change, the organization it concerns, the contribution, current commitments and protected conditions. Use any request to establish the question and period to cover. A participant’s account can also reveal a consequence worth examining. Trace when the change could first affect that work and how long the effect might take to appear. Clarify any remaining uncertainty about the comparison with its intended user. For a decision, establish which findings could justify retention, repair, stopping or further inquiry and when that choice is still possible.
 
 For a historical comparison, establish what the observations support in the period concerned. For a decision to continue, identify what would have to remain true now. Which commitments could draw on the same people or means at the same time? Check their current allocation when the answer could change that decision (§5.1).
 
@@ -76,7 +76,7 @@ Apply one rule to both sets of observations, including the treatment of unfinish
 
 For the same eligible occasions, would every case counted under the old rule also count under the new one? If so, the old count is a lower bound on the revised count. Reverse the implication for an upper bound. To compare proportions, establish the eligible total in each period and divide the bounds by the corresponding positive total. If eligibility itself changes, recover the possible counts and totals together.
 
-To recover these possibilities, start with the work that could qualify in either account. For each episode ask whether it belongs in the comparison and, if it does, which outcomes fit the evidence. What evidence covers cases absent from the records? Check the work due against a source that can reveal them. Without evidence of complete coverage, what limits the number missing? Use the same uncertain fact consistently wherever it matters, including across periods. For each possible account tally eligible episodes and outcomes together. A zero eligible count leaves the proportion undefined. If even the size of the population is unbounded by the evidence, say which narrower population or one-sided conclusion the records support.
+To recover these possibilities, start with the work that could qualify in either account. For each episode ask whether it belongs in the comparison and, if it does, which outcomes fit the evidence. Look for traces left before selection or elsewhere, such as requests sent by customers. Match them to the recorded work and check what each source covers. If some cases can escape both, use any known limit on how many could have arisen. Use the same uncertain fact consistently wherever it matters, including across periods. For each possible account tally eligible episodes and outcomes together. A zero eligible count leaves the proportion undefined. If even the size of the population is unbounded by the evidence, say which narrower population or one-sided conclusion the records support.
 
 First check that the evidence admits at least one consistent account and the measure is defined in every account in scope. Otherwise report the conflict or limit the comparison to the conditions under which it is defined. On the common basis, an increase follows if the later lower bound exceeds the earlier upper bound. Equality of these two bounds rules out a decrease. Reverse the comparison for a decrease. If the bounds leave the answer open, which pairs of values can actually occur together? For a finite set of possibilities, keep the pairs consistent with all the observations and constraints. A direction is established exactly when at least one pair remains and every remaining pair gives that direction. If no pair fits, check the conflicting grounds. If two pairs give different answers, look for evidence that could exclude one.
 
@@ -92,9 +92,9 @@ Where permitted and within competence, collect ordinary work observations throug
 
 Use an applicable professional result where one is available. For a material gap requiring outside competence, request the specific missing contribution. It may be a valid denominator, a clinical interpretation, a customer observation, a worker-protection constraint, an estimate under a tested measurement model or causal support. Name the receiving question and the required scope; a request for “more evidence” alone gives the provider little to act on.
 
-Triangulate a consequential self-report with appropriate other evidence when this can distinguish live explanations. Two sources can share the same omission or incentive. Establish the independence of the sources where the conclusion depends on independent corroboration.
+Triangulate a consequential self-report with appropriate other evidence when this can distinguish live explanations. Two sources can share the same omission or incentive. For independent corroboration, trace how each source obtained its information and chose the cases. A second report copied from the first cannot detect the first reporter’s error. Look for an observation that could reveal that error and check for common sources of error in both accounts.
 
-Keep observation, report and interpretation separate. What did the observer establish? Whose experience does the report describe? What further assumptions would connect the two or explain either? Identify the particular conclusion for which the missing or conflicting evidence matters. Retain the other findings (§5.1).
+Keep observation, report and interpretation separate. Follow a report back to the person or instrument that supplied it and the event that could produce the entry. If the deadline concerns receipt, a dispatch time alone can leave a delay in transit invisible. Look on the receiving side for evidence of arrival. Identify whose experience the report covers and what assumptions the explanation still needs. Identify the particular conclusion for which the missing or conflicting evidence matters. Retain the other findings (§5.1).
 
 #### OCE.13:4.4 - Compare consequences under their supported basis
 
@@ -193,7 +193,7 @@ Participant evidence can expose what records omit, but contributors may face une
 - [ ] Reports, observations, interpretations, uncertainty and missing evidence retain their different meanings.
 - [ ] Relevant gains, losses, transferred burdens and subgroup differences remain visible.
 - [ ] Live rival explanations are addressed to the degree needed by the receiving use; causal claims have separately qualified support.
-- [ ] Professional, privacy and protection conditions remain with their actual owners.
+- [ ] The account identifies the professional judgements used, the rules governing use of the observations and protection of participants, and who can make any further decisions needed.
 - [ ] The return supplies a usable comparison or a clearly identified plan/gap, its limits and any further decision or observation question required by the receiving work.
 
 ### OCE.13:8 - Common Anti-Patterns and How to Avoid Them

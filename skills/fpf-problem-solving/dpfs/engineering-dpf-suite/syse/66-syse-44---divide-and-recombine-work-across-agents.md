@@ -5,7 +5,7 @@
 
 ### SYSE.44:1 - Problem frame
 
-**Use this when** a result could be produced by dividing the work among contributors, and preparation, dependencies or recombination could affect its quality or cost. Start from the result the recipient needs. Identify who can supply each required part under the applicable authority. If one performer can deliver the whole, compare keeping the work together with dividing it.
+**Use this when** a result could be produced by dividing the work among contributors, and preparation, dependencies or recombination could affect its quality or cost. Start from the result the recipient needs. Try the work with the material at hand. Where progress depends on a missing result, trace how you would use it. Identify who can supply it under the applicable authority (§4.1). If one performer can deliver the whole, compare keeping the work together with dividing it.
 
 Before dividing the work, try to use the answers you expect. What could you conclude from them together? What might still be undecided? Check who can supply each contribution and who can decide on the whole.
 
@@ -23,7 +23,7 @@ Separate contexts can protect attention and allow parallel inquiry, but every bo
 
 #### SYSE.44:4.1 - Select contributions and the receiving result
 
-Start from the result the recipient needs. How could you obtain it from the proposed contributions together? Could each contributor answer correctly and still leave you with opposing answers to the original question? Locate what would decide between them. Give someone the means to establish it or keep that work with the person combining the results.
+Start from the result the recipient needs. Try to obtain it from what you already have. For an unsupported step, state what another participant would need to establish or produce and try using the proposed contributions together. Could each contributor answer correctly and still leave you with opposing answers to the original question? Locate what would decide between them. Give someone the means to establish it or keep that work with the person combining the results.
 
 To choose a common design, ask which options each party can use. Separate assurances that a suitable design exists may concern different designs. Find one acceptable to all and check that they can use it together. To preserve freedom to choose any permitted design, establish the range and ask for grounds covering it. A bound can cover many options. One uncovered option leaves the guarantee open. One counterexample defeats it.
 
@@ -49,9 +49,9 @@ For actions on shared executable state, establish who can write what and how inc
 
 Use each contribution with its premises, applicable source and configuration, and material limits. Use its accompanying evidence, including an accessible original record. Ask its supplier for clarification if a consequential premise or restriction is still unclear. Check that it answers the requested contribution for the same receiving use. A confident response to a nearby question is a missing contribution.
 
-Reconcile disagreements by identifying the claim and its source or assumption. Compare original evidence, run a discriminating calculation or obtain a qualified specialist result when needed. Do not resolve common-source error by majority vote. Independence requires the evidence and checking relation that the claim needs; a second persona or fresh context alone does not supply it.
+Even when the answers agree, trace each material premise to its source. If a shared premise is in doubt and one error there could account for the agreement, look for evidence obtained independently of that source or keep the conclusion conditional. For a disagreement, trace the differing claims back to the first difference in use, observation or assumption. Compare original evidence, run a discriminating calculation or obtain a qualified specialist result when needed. Do not resolve common-source error by majority vote. Independence requires the evidence and checking relation that the claim needs; a second persona or fresh context alone does not supply it.
 
-Use the results together to make the inference you planned. For simultaneous use, check the shared time and capacity and the authority for the combination. For a handover, match the result supplied to the input needed. Compare alternatives on a common basis. For an argument by cases, check which cases the contributors actually covered. Where the task was to find one usable choice, name it and show how it meets the joint conditions. Where a choice belongs to the recipient, return the feasible options and the grounds for choosing among them.
+Use the results together to make the inference you planned. For simultaneous use, check the shared time and capacity and the authority for the combination. For a handover, match the result supplied to the input needed. Compare alternatives on a common basis. For an argument by cases, derive the possibilities from the original terms and the work. Try a permitted case outside the contributors’ combined coverage. Account for it or show why none is possible before claiming the whole range. Where the task was to find one usable choice, name it and show how it meets the joint conditions. Where a choice belongs to the recipient, return the feasible options and the grounds for choosing among them.
 
 A conflict can settle a feasibility question when it rules out every available arrangement. If a particular report was also promised, identify who undertook to supply it and account for that work separately.
 
@@ -59,7 +59,7 @@ A conflict can settle a feasibility question when it rules out every available a
 
 When an input changes or new evidence challenges a premise, identify the contributions that relied on it and reconsider the conclusions or conditions whose grounds may have changed. Keep results whose grounds still apply. Cancel or redirect obsolete work when doing so is permitted and useful; do not let its later arrival replace a result based on the new premise.
 
-Deliver the integrated result under the agreed completion condition. For a recommendation, give the recipient the grounds needed for their decision. Where the commission includes use or observation of its effects, establish what the recipient actually did and what followed. A handover delivered on time can still fail in use. If the handover omitted needed context, repair it and supply the missing material to the affected participant. Ask the supplier to address a defective component. Revise a faulty join in the integration step, and take an unsupported condition of the whole result to the governing domain decision.
+Deliver the integrated result the recipient can use and meet any separate terms of completion. For a recommendation, give the recipient the grounds needed for their decision. Where the commission includes use or observation of its effects, establish what the recipient actually did and what followed. A handover delivered on time can still fail in use. If the handover omitted needed context, repair it and supply the missing material to the affected participant. Ask the supplier to address a defective component. Revise a faulty join in the integration step. If the combined results still leave an essential claim open, identify which use depends on it and establish what evidence would settle it. Obtain any needed specialist judgement or report that limit to those deciding whether to rely on the result.
 
 Stop when the commissioned result is complete. If no worthwhile permitted continuation remains, report what is still missing and take any unresolved obligation to those responsible. If a contributor times out, establish which results are actually available. A missing contribution gives no support to another contributor’s favored answer.
 
@@ -108,9 +108,9 @@ Benchmarks with easily separable questions can exaggerate the benefit of paralle
 
 ### SYSE.44:8 - Common Anti-Patterns and How to Avoid Them
 
-**Invent roles before finding contributions.** Identify a missing result and its integration condition first.
+**Invent roles before finding contributions.** Try answering the original question with what you have and any contributions already expected (§4.1). Where would you get stuck, and how would you use the missing result? Settle that before assigning the work.
 
-**Give every agent the entire history.** Select the needed context and source return; duplicated overload can defeat the proposed division.
+**Give every agent the entire history.** Try each participant’s task with the brief and sources they could use in time (§4.2). Would the same information fit cases requiring different contributions? Restore the missing premises or access to their sources. Leave the assigned choices to that participant. Irrelevant repetition can defeat the division of work.
 
 **The integrator smooths over disagreement.** Preserve the incompatible claims and their grounds until the disagreement is resolved.
 

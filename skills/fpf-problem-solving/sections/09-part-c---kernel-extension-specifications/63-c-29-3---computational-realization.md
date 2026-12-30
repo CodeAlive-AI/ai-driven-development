@@ -55,11 +55,11 @@ Enter at an available contribution. A known device behavior can guide a revised 
 
 #### C.29.3:4.1 - Determine what the receiving work needs
 
-Which inputs are admitted? What must the receiver obtain from them?
+Start from the work to be done with the result. Trace which inputs can arise in that work. Check the operating limits and any agreed scope, including cases specified separately for investigation. A device may accept other inputs as well, or reject one you need.
 
-* Does the receiver need an exact result, a guaranteed interval or a decision that holds throughout the interval? If a computed result guides a physical action, which relation connects that result to the effect (§5.1)?
-* For continued interaction, which property must hold across histories? Check whether the requirement applies at completion or at every intermediate state (§5.3).
-* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. In learning or control, what accuracy does the next decision need?
+* If someone uses a value to decide, try the same decision throughout the proposed error interval. An interval can suffice even when recovering an exact value would be expensive. For a physical action, trace the command to its effect, as with the travel per wheel revolution (§5.1). If the value itself is also needed or due, obtain it to the precision called for or identify what remains unknown even when a bound settles the decision.
+* For continued interaction, locate when someone could act on the result or be affected by it. If a restriction applies throughout, include every intervening state, even one the next report will miss (§5.3). A requirement confined to completion allows a different test.
+* For sampling, determine how much discrepancy the receiving work tolerates in the distribution or statistic. Two adequate samplers can give different draws. For a decision in learning or control, vary the estimate within its error limits and check which actions the resulting choices would permit.
 
 Assumptions can justify a conditional design. To report an execution, establish its actual conditions and observations. Carry out any required checks. For an optional test, compare what it could add to the finding, its grounds or the decision with its cost and delay (C.11.DUA §4.2).
 
@@ -67,18 +67,18 @@ Assumptions can justify a conditional design. To report an execution, establish 
 
 For each input, derive the system states you can prepare from the controls and starting conditions. Include finite range, reference point, units and uncertainty. Can two required inputs leave the executor in the same state with the same remaining information? To guarantee the result, an action based on that information must serve both. Apply [C.29 §4.1.2](60-c-29---mathematical-lens-use.md#c29412---construct-a-computation-for-the-question) to the whole group. Which distinction must reach the executor, and by when?
 
-If the input cannot be set, change the encoding, apparatus, admitted inputs or computation. Splitting a large integer works only if execution preserves the composition. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
+If the input cannot be set, try another encoding, apparatus or computation. A narrower range can suffice if it still covers the work and any agreed cases (§4.1). Otherwise give the restricted result with its limits. Treat a proposed change of scope as agreed only once those entitled to decide have accepted it. For a split command, compute the effect of the first part and apply the second to that state. Two relative moves can add. Two absolute commands may just set the last target. Express rounding and other losses in the quantity at issue. Stop at a sufficient bound. Identify the lost distinction before buying precision.
 
 #### C.29.3:4.3 - Construct the actions that execute the operations
 
-Which circuit, interaction or procedure leaves the state needed next (A.3.3, A.6.1 §4.6)?
+Start with one available action. From the states the preparation can produce, derive which states the action can leave. Compare each with what the next step needs. If something is missing, trace it back to an earlier control or try another sequence (A.3.3, A.6.1 §4.6).
 
 * **Several actions.** Mark the last state before commitment and the first one with the intended effect. Between them, what else can happen? Include intermediate states whenever another action can use, interrupt or depend on them.
 * **Shared state.** To enforce a fixed capacity, issue at most one exclusive claim per unit. Require a distinct claim for each unit in use and release it only after use ends or the reservation is cancelled before use. Issue claims one at a time from a common stock or allocate disjoint stocks. At any instant, units in use are bounded by claims outstanding, including those reserved or awaiting release. To establish service as well as this bound, show how the next user can obtain a claim in time.
 * **Repetition.** Compose the actual state changes in order. For an additive effect the completed increments sum. An operation that sets a target can leave it unchanged on repetition. Check interruption, completion and reset before substituting a sequence for one operation.
 * **Physical evolution.** Choose preparation, controls, interval, readout and, where needed, a temporal model. A sampler may need stationarity, an estimator a transient.
 
-**Can we start before we know the whole input?** [Bring the requirement back](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent) through the actual device. For a guarantee, work back from completion. Where the performer cannot yet distinguish histories, seek one command covering them. After it, can the performer still finish within the limits, whatever happens? At each choice group all histories still possible by what the performer can then tell, including earlier information still accessible (C.43 §4.3). If histories merge, reconcile earlier plans. Can one executable rule still secure completion? A command can leave several possible states. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
+**Can we start before we know the whole input?** [Work back from the possible ways to finish](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent). For a guarantee, work back from the acceptable results to the states and commands of the device that would secure one of them. Include the different ways of finishing when they could change which earlier commands will work. At each choice group the histories the performer cannot yet tell apart. Include what the performer still knows from earlier steps (C.43 §4.3). Try a single available command for each group. Drop a proposal if any possible outcome prevents timely completion. If earlier plans call for different commands on the same information, try another way of finishing, or arrange to supply the missing information before that choice. Check that a single executable rule works for the whole task. Separate successes may rely on unavailable information. For a statistical target derive the distribution or statistic the rule produces (§§4.4–4.5).
 
 ##### C.29.3:4.3.1 - Which command can I issue before I know the target?
 
@@ -100,7 +100,7 @@ If several outcomes still look alike, keep what follows across them all. Suppose
 
 #### C.29.3:4.5 - Compare the routes over the claimed scope
 
-Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For an invariant check the initial state and preservation at every step. Propagate approximation errors into the receiving quantity.
+Follow admitted inputs through preparation, execution and readout. Use operating rules, evidence or both. For an actual execution recover its observations and conditions. A finite domain may allow complete analysis. For a property that must hold throughout, establish it at the start. For each permitted action show why it still holds afterwards. Where the claim includes the intervening states, cover the whole action too. Include any other changes the system allows. Propagate approximation errors into the receiving quantity.
 
 For a probability requirement, identify the event in the interpreted output and derive which execution histories produce it. Sum their probabilities for a finite set of histories. Compare that probability or a bound with the target and tolerance. Estimating it from observations requires sampling assumptions and an uncertainty calculation.
 
@@ -118,7 +118,7 @@ Separate three possible outcomes:
 
 Repair preparation for an unrepresentable input, execution for a violated operation or interpretation for a misread output. If the state omits a relevant distinction, revise the model.
 
-Compare repairs including preparation, conversion, repeated operation and readout. Restricting the range may suffice. Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
+Compare repairs including preparation, conversion, repeated operation and readout. A restriction may suffice if the remaining range covers the task (§4.2). Splitting commands can extend it at a cost in time. If a bound settles the action, the existing sensor may suffice.
 
 Recheck dependent uses of the changed quantity, meaning or condition. Retain results whose premises hold. When changing both model and apparatus, ask which computation the available operations support (C.29.2) and which physical change would ease execution or improve reliability (B.5.MPC). Identify any further model or notation design needed.
 
@@ -126,7 +126,7 @@ Recheck dependent uses of the changed quantity, meaning or condition. Retain res
 
 Give the usable realization and the conditions that make its result interpretable. For an execution order, prepare the specified input, perform the operations and return the interpreted result. When designing continuing service, establish how preparation, operation and readout remain available across the admitted histories and how service can resume within the promised time. When entrusted with operating it, use the available observations to act or secure the required response from its responsible operator in time. Establish whether the promised behavior continued or was restored. A claim about service already provided needs evidence from the period concerned. A question confined to the design can be settled from its operating conditions.
 
-When it matters who made a choice, trace it back through the calculation (A.15 §4). Who supplied the physical relation? Who chose the computation, who ran it, and how did the result enter the command that was issued? If a performer could have got the same result another way, what evidence would tell you which route they used (§5.1)?
+When it matters who made a choice, trace the result in use or the last step you can establish (A.15 §4). Distinguish who supplied the physical relation, who selected the computation, who ran it and who used the result. For a command, trace which value the controller actually used. A stored value could have produced the same command. Look for a reading or access record that distinguishes the sources (§5.1). Give only the attribution the evidence supports.
 
 A conditional design can finish before a device is built. An observed execution can establish a result under its conditions. An identified incompatibility can stop an unsuitable implementation and open another. Further information or assurance is obtained when the receiving use requires its contribution.
 
@@ -203,24 +203,24 @@ decoded result = 20 × [Vout expressed in volts]
 
 For x = 8 and y = 6, preparation gives 0.8 V and 0.6 V. The node gives 0.7 V. Decoding returns 14. Reusing the input scale, ten units per volt, would return 7.
 
-The abstract and physical routes now agree. Input preparation and output interpretation use different factors because the intervening operation halves the voltage sum.
+The calculated sum now agrees with the decoded voltage in the stipulated circuit model. To use a reading from an actual channel, establish that the wiring, loading and time allowed for settling justify the model. Input preparation and output interpretation use different factors because the intervening operation halves the voltage sum.
 
-Now allow each prepared input voltage an error of at most 0.001 V. Suppose the readout indication has an additional error of at most 0.002 V under the same circuit model. The worst-case error in the indicated output is:
+Now allow each prepared input voltage an error of at most 0.001 V. Suppose the readout indication has an additional error of at most 0.002 V under the same circuit model. Adding the separate bounds gives an upper bound for the error in the indication. The errors need not reach their limits together.
 
 ~~~text
-0.5 × 0.001 V + 0.5 × 0.001 V + 0.002 V = 0.003 V
+absolute error in the indication ≤ 0.5 × 0.001 V + 0.5 × 0.001 V + 0.002 V = 0.003 V
 decoded-result error ≤ 20 × 0.003 = 0.06
 ~~~
 
-An absolute tolerance of 0.1 is therefore met under these bounds. A tolerance of 0.01 is not established by them. Better input setting or readout, a different realization, or a weaker receiving requirement would need comparison. The bound is deterministic; no cancellation or probability distribution has been assumed.
+An absolute tolerance of 0.1 is therefore met under these bounds. A tolerance of 0.01 is not established by them. Compare better input setting or readout with a different realization. Consider relaxing the tolerance only if the receiving work permits it and any change to an agreed limit is authorized. The bound is deterministic. It assumes neither cancellation nor a probability distribution.
 
 If the instrument loads the node or the resistor values differ, the stated averaging relation needs revision. Those changes belong in the circuit and measurement account, through C.16 where appropriate. The common realization method supplies the preparation/execution/readout comparison and the receiving error calculation. Electrical design supplies the physical law and component behavior.
 
-#### C.29.3:5.3 - Preserve a bound during material admission operations
+#### C.29.3:5.3 - Limit admissions and estimate how many visitors are inside
 
 A demonstration room has a capacity of three visitors. It starts empty with three distinct cards in a free stock. One card is issued to a visitor before entry; the visitor retains it inside and returns it after exit. Every entry follows this rule, each visitor inside holds one card, each card is exclusively assigned, and cards are not lost or duplicated.
 
-The computation is the continuing admission decision and preservation of the capacity bound. People and material transfers execute its finite-state procedure.
+At each arrival the attendant has to decide whether to admit the visitor. The rule must keep the number inside at or below three, including while other people enter and leave. The attendants can carry out this computation with the cards themselves.
 
 A card can be Free, Reserved outside, Inside with its visitor, or Awaiting return after exit. Let F, R, I and E count those states. The fixed stock gives:
 
@@ -242,7 +242,7 @@ A second entrance can share the same stock or receive a partition of it, such as
 
 Partitioning can cause waiting at one entrance while a card is free at the other. Moving an existing free card preserves the total; creating another accepted card changes it. This separates the capacity property from the additional question of useful service across entrances.
 
-The result is a conditional admission arrangement, its preserved bound and an occupancy bound derived from the free stock. The administrative method supplies controlled entry, exclusive possession and return. The mathematical construction makes explicit which physical and procedural properties the computation consumes.
+Under these rules at most three visitors can be inside. Subtract the number of free cards from three. This gives an upper bound on how many visitors are inside now. Some issued cards may still be outside. The administrative method supplies controlled entry, exclusive possession and return. The count works because each visitor inside has a different card from that stock and none of those cards is free.
 
 #### C.29.3:5.4 - What the separate results leave open
 
@@ -278,7 +278,7 @@ Apply the checks to the realization and use. Their answers can remain in the wor
 
 | Misuse | Why it fails here | Repair |
 | --- | --- | --- |
-| Send an unrepresentable answer | A signed field wraps or rejects a value that is valid in the calculation. | Change the encoding or realization, or restrict the admitted input. |
+| Send an unrepresentable answer | A signed field wraps or rejects a value that is valid in the calculation. | Change the encoding or realization, or check whether a narrower input range would still cover the task (§4.2). |
 | Split a command without recovering composition | Two absolute targets do not add like relative increments. | Explain the state and rule connecting the completed commands. |
 | Read the carrier by its familiar scale | The circuit's physical average uses a different decoding from its inputs. | Derive and use the receiving scale. |
 | Infer exact occupancy from unavailable cards | Some assigned cards are outside during reservation or return. | Use the four-state account or retain the upper bound. |
@@ -337,7 +337,7 @@ The selected answer combines a physical-realization comparison with scope-sensit
 | How does computation participate in physical control? | **Adapt** the compute-cycle/control-cycle distinction from Horsman et al. (2026) in :4.1 and :4.3. | The preprint sharpens the timing and output question. Its broader claim about all control systems is not needed to establish these worked cases. |
 | Should the device or the computational model change? | **Adapt** Stepney's 2019 co-design proposal and Kalita et al.'s 2026 substrate-to-model construction as the two-way return in :4.6. | A fixed-model implementation remains preferable when it meets the use at lower cost. The bosonic example demonstrates a methodology; it establishes no general performance advantage for every substrate. |
 | How is a stochastic program realized? | **Adapt** the distinction between a target stochastic program, its compiled kernels and its interpreted readout from [Amico et al. (2026), III and V](https://arxiv.org/html/2608.01615v1), in :4.1 and :4.5. | Comparing local operations, composed output laws and receiving-task results can reveal different failures. The preprint's compilation demonstrations do not establish a general hardware energy advantage. |
-| Must physical evolution reach equilibrium? | **Adapt** the finite-time approximation choice from [Thermodynamic natural gradient descent (2026), Results](https://www.nature.com/articles/s44335-025-00049-x), in :4.3. | A useful inner estimate can support the learning update before equilibrium. The reported thermodynamic timing is estimated; select the interval by the receiving computation's requirements. |
+| Must physical evolution reach equilibrium? | **Adapt** the finite-time approximation choice from [Thermodynamic natural gradient descent (2026), Results](https://www.nature.com/articles/s44335-025-00049-x), in :4.3. | A useful inner estimate can support the learning update before equilibrium. The reported thermodynamic timing is estimated. Choose the interval by checking when the estimate is accurate enough for the next update and when that update can still use it. |
 | What must be fixed before a report? | **Adapt** the distinction between early and adjustable choices in [Ben-Tal et al. (2004), §1](https://www2.isye.gatech.edu/~nemirovs/MP_Elana_2004.pdf). | §4.3.1 derives the common first command for additive contributions. Separate solutions for known targets can require incompatible first commands. |
 | How much additional checking is useful? | **Use** C.11.DUA to compare what a further observation, proof or trial could change. | A conditional design can be sufficient. An actual-performance or wider-range claim needs the grounds that its receiving use consumes. |
 

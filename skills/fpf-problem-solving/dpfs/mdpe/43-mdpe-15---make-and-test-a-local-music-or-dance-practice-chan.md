@@ -94,7 +94,7 @@ To make a selected change, the performer uses the appropriate music, dance, teac
 
 For implementation, confirm that the choice covers this subject and the necessary authority, permission, capability, resources and safety conditions hold at the time. For a historical question, establish the conditions relevant to that occurrence. To establish a change or its extent, compare the subject’s starting and later states. A record may establish that an attempt stopped even when its effect on the subject remains unknown. One performance can both change a cue and test it. A trial may also form part of a larger attempt, overlap it or follow it. To attribute an effect, establish the relevant causal relation. Use evidence at the scale of any later cultural claim.
 
-Describe the alternatives that matter and what would make each feasible. Use `A.22.CGUS` when their branching, joining or order needs explanation. A `C.29` causal graph expresses hypotheses or claims whose evidence is assessed under `C.28`. An acausal constraint model can express dependencies without choosing a direction of calculation or action.
+Describe the alternatives that matter and what would make each feasible. Use `A.22.CGUS` when their branching, joining or order needs explanation. A `C.29` causal graph expresses hypotheses or claims whose evidence is assessed under `C.28`. A constraint can rule out combinations without telling you which quantity to calculate or which part of the arrangement to change. Start with what is fixed for this use and work out what that leaves open. For example, a timing constraint can relate two events without identifying the cause of either. Suppose the player needs a fixed time after recognising a cue to prepare the response. Subtract it from a fixed response time to bound how late recognition may come, or add it to the recognition time to bound how early the response can come. That same constraint leaves open how the players chose the times.
 
 #### MDPE.15:4.1 - Establish which change was selected
 
@@ -150,7 +150,7 @@ If work stopped or only partly succeeded, identify what the evidence establishes
 
 #### MDPE.15:4.5 - Reidentify the subject after Work
 
-Compare the subject before and after the work, using `A.3.4` or the applicable domain criteria for change. Ask the questions that matter.
+Compare the subject before and after the work, using `A.3.4` or the applicable domain criteria for change. Trace the revision to the first place someone could use it. Compare what the two versions require or allow for the same passage. A new mark might only clarify a choice the performer already had. To establish a change in performance, compare what the performer actually did. Ask the questions that matter.
 
 1. Did the intended subject actually change?
 2. Does its identity continue, or did Work produce a new variant or artifact?
@@ -186,7 +186,7 @@ Use the performed work to determine which account fits. `A.15.1` and `B.1.5.EW` 
 
 If changing the cue also gives a chance to observe the response, measure the elapsed time once. For total effort, add the time each person spends, including preparation and follow-up. The same passage can give a new cue and evidence of how a partner responded (§5.7).
 
-Allow for observation error when deciding whether the response could have stayed the same. If the partner did vary the timing, which of the possible signals can you rule out?
+For each reading allow for timing error. Try fitting one response time to all the readings with errors that could occur together (§5.7). A common clock offset moves both readings equally. Check that some timings fit at all. If variation is established, try explaining each response from the proposed signal, allowing time to notice and act. One response too early for that signal can rule it out as the sole guide throughout.
 
 Identify a constituent or separate occurrence when its extent, performer, result, resource use or correction matters. Determine which actions overlapped or followed others and which were parts of a larger performance. Two simultaneous actions can be independent.
 

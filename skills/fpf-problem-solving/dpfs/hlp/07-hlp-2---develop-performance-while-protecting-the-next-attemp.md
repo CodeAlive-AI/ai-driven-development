@@ -1,7 +1,7 @@
 ## HLP.2 - Develop Performance While Protecting the Next Attempt
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.2:1 - Problem frame
 
@@ -19,7 +19,7 @@ The best attempt may be exceptional. Keeping a place may depend on concealing a 
 
 #### HLP.2:4.1 - Find the adaptation the next occasion requires
 
-Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. Compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
+Describe the performance the person wants to acquire, the conditions that make it difficult, how soon they want to repeat it and what they want to do in between. If the activity is new, trace the proposed sequence with the person before any attempt. Use what is known about the familiar parts and mark what their combination still leaves open. Where records or accounts are available, compare occasions of similar demand and different technique, preparation or recovery. Which part remains difficult even when the person knows what to do? What can they sustain with a cue but cannot yet initiate, pace or stop for themselves? What is possible once but not again when needed?
 
 Use those differences to choose what to develop. A change of technique can reduce the demand. Practice can make a choice available under pressure. Physical adaptation may alter the response to the same demand. They can occur together. A professional may need to assess an unexpected response before any further attempt. The wish to perform sets neither safe exposure nor readiness.
 

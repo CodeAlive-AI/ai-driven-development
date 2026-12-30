@@ -8,7 +8,7 @@
 
 Use this pattern when you need a reusable account of how a subject's state can change: which differences the state must retain, the law relating earlier and later state, and the conditions in which that law applies.
 
-**First useful move.** Name the changing subject and what you want to find about its change. If the state and law are already available, state their meanings in one ordinary sentence; otherwise construct them through :4.4.1. For example: “In this two-substance mixture, the remaining masses in kilograms change from (a,b) to (a/2,b/4) after each treatment cycle; the instrument reports a+b.” The first question is whether the observed total contains enough information to predict the next total. Section 5.6 works out the answer.
+**First useful move.** Name the changing subject and the question. From a graph or equation, trace one value to what it represents, how it was specified or how you could infer it (§4.4). Work through one possible change. If the question concerns observations, what could one observe, on which subject and when (§4.7)? If the state and law are already available, state their meanings in one ordinary sentence; otherwise construct them through :4.4.1. For example: “In this two-substance mixture, the remaining masses in kilograms change from (a,b) to (a/2,b/4) after each treatment cycle; the instrument reports a+b.” The first question is whether the observed total contains enough information to predict the next total. Section 5.6 works out the answer.
 
 If the ordinary statement is sufficient for the current comparison, stop. Add the observation, calibration or assurance account when the receiving use needs it. Before making a prediction, conformance or gate-use claim, name the applicability window and any observation relation that use requires; stop that use if a required condition is unavailable.
 
@@ -127,7 +127,7 @@ Topology, geometry, aggregation or coordinate transformations are supplied over 
 
 `transitionLaw`, `observationRelation`, `constraintsOrInvariants`, and `calibrationOrParameterSourceIfReliedOn` are ClaimGraph content or exact references inside the `U.Dynamics` episteme unless another governing pattern independently identifies one as an episteme, source, relation, or structure.
 
-`observationRelation` specifies how the model connects its state to the observed quantity. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
+`observationRelation` specifies how the model connects its state to the observed quantity. Start at the instrument or record. Locate what it samples, when it samples and how the reading is formed. Trace each input needed to form the reading at that time to what the model state retains. Check whether the same model state permits different readings, for instance after different histories. For a moving average, identify the samples still in the window. Can you recover their mean from the state? To update an equally weighted mean over a fixed number of samples, you may also need the value about to drop out. If the reading can vary at the same state, allow for that uncertainty or supply the missing information. For a deterministic observation, give the map `y = h(x)`, where `x` is the model state and `y` the observed quantity. Identity observation (`h(x) = x`) is allowed only when the claim says the state coordinate is directly observed.
 
 When proposing an exact deterministic one-step law on measured or aggregated coordinates, check whether two admitted states with the same current values of those coordinates, time and inputs can give different next coordinate values. Such a pair disproves that proposed law. Section 5.6 shows how to recover the missing predictive information or give a bounded answer.
 
@@ -172,7 +172,7 @@ A fresh observation may replace or check the prediction when the policy calls fo
 
 Stay in A.3.3 when the transition law or observation relation uses accepted local dynamics under one explicit semantic basis and applicability boundary.
 
-Use C.29 when the law's use depends on a contested transfer, cross-domain analogy, learned or speculative mathematical lens, scale change, abstraction, quotienting or reusable explanation across contexts. Establish the preserved and lost structure, operating region or scale window, applicable rival, lens-use boundary and stop condition. Then state the resulting dynamics law and its observation, constraint and calibration conditions here. The direct prediction consumer determines reliance under :4.6.
+Use C.29 when the law's use depends on a contested transfer, cross-domain analogy, learned or speculative mathematical lens, scale change, abstraction, quotienting or reusable explanation across contexts. Follow one term through a predicted change. Trace it to the interaction, action or observation that supplied it. In the new setting locate a possible counterpart and check what the arrangement lets it do. If the model merges states, test whether their predictions agree for this use (§4.4). Where a rival model matters, vary an input or condition it treats differently. Compare the predictions on the same question and, for an empirical test, with observations. State what the transfer preserves or loses, at which scales and operating conditions, which uses that supports and when to stop. Then state the resulting dynamics law and its observation, constraint and calibration conditions here. The direct prediction consumer determines reliance under :4.6.
 
 #### A.3.3:4.8 - Recover an ambiguous source claim
 
@@ -184,7 +184,7 @@ When a source label such as “process” or “model” leaves the asserted rel
 
 Which future change must the model predict? Start with the quantity the decision concerns, then ask what other conditions can change its trajectory even at the same current reading. For example, a reactor team models temperature and concentration with a nonlinear ODE and disturbances. Identify the reactor as the changing subject, specify the two state coordinates, and declare the ODE, disturbances and applicable operating region. The resulting episteme meets :4.1 when those state-space and law claims are present under its reference scheme.
 
-For a thermocouple comparison, the observation relation selects temperature from the modeled state. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
+For a thermocouple comparison, the observation relation can simply select temperature if the thermocouple tracks that temperature closely enough there and then. Check its location, calibration and response time. If the lag matters, account for it before attributing a discrepancy to the reactor model. Align the observed and predicted temperatures over the comparison window, then use the tolerance and validation conditions required by :4.6.
 
 Suppose the controller can use a temperature forecast to set the next input. Under one rule the controller calculates the setting from the forecast. Under another it holds the previous setting. Both rules can produce the same commands throughout a run, even when the controller uses the forecast on every cycle. To tell the rules apart, find an operating condition where the first rule would call for a different setting. Calculate the response under each rule, taking account of when the controller would receive the forecast. Include the response to a late reading if that delay is possible.
 
@@ -242,11 +242,11 @@ Consider a three-state Markov model with this transition matrix. A readout repor
 
 A present readout of 0 merges states with next-1 probabilities 0.1 and 0.7. The readout alone therefore leaves predictive information unresolved. The stationary distribution is `(19/54,13/54,22/54)`.
 
-At stationarity, after readouts `1,0`, the current A/B weights are `2/5,3/5`, so the next-1 probability is `23/50`. After `0,0`, those weights are `73/105,32/105`, giving `99/350`.
+Start from the stationary distribution. For these deterministic readouts, update the weights after each observation. Keep the states that could give that readout and divide their weights by their sum. A zero sum would call the model or observation into question. Use the matrix to predict the next weights before taking in the next observation (A.3.3.PI §5.2). A 1 identifies C. The C row gives weights 0.2 and 0.3 for A and B. After a 0, divide both by their sum, 0.5. The history `1,0` therefore gives current A/B weights `2/5,3/5`. Weight the chances of going to C by these to get `(2/5) × 0.1 + (3/5) × 0.7 = 23/50`. After `0,0`, those weights are `73/105,32/105`, giving `99/350`.
 
 A decision that changes above probability 0.4 takes different actions after these histories. Keeping only the present 0 and the stationary A/B mixture gives `11/32` and loses that difference.
 
-Condition on the available history or retain the resulting predictive distribution. With no information beyond the current 0, the range `[0.1,0.7]` may already answer a weaker question.
+Condition on the available history or retain the resulting predictive distribution. If all you know of the state is the current 0 and you have no grounds for the stationary mixture or narrower weights, the range `[0.1,0.7]` may already answer a weaker question.
 
 The full finite chain is irreducible and aperiodic, and its long-run proportion of readout 1 converges to `22/54`. That long-run result leaves the history-dependent prediction above intact. The finite-chain results are given in [Cambridge's Markov Chains notes, §§9-10](https://www.statslab.cam.ac.uk/~rrw1/markov/M.pdf); the matrix and conditional calculations here are an authored example.
 

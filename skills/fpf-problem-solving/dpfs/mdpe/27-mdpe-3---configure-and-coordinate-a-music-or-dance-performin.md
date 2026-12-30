@@ -89,7 +89,7 @@ Use the general holon and Systems Engineering criteria when determining whether 
 
 #### MDPE.3:2.3 - Choose views for the performance question
 
-Choose the views that reveal a relation needed to describe, design or assess the configuration.
+Take an action the arrangement needs to support, such as a joint entry. For a new arrangement, start with what the participants need to do together. Where a plan or evidence of a performance exists, trace the action to what it depends on. A cue sheet can say who should look up and when. If a screen could hide the gesture, add positions and sightlines. Choose views that let you settle the missing relation for the action in question.
 
 | Concern | What to make visible |
 | --- | --- |
@@ -101,7 +101,7 @@ Choose the views that reveal a relation needed to describe, design or assess the
 | Participation and decision rights | Who performs, leads, follows, conducts, controls, authorizes, refuses, interrupts, or changes the Method. |
 | Material and description use | How scores, choreography, recordings, prompts, generated material, rule cards, and cue sheets enter Work without becoming performers. |
 
-Where several views concern the same performing arrangement, identify the corresponding participants and relations needed for the question. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
+Where several views concern the same performing arrangement, follow the participants and connections that matter to the question across those views. For an entrance, match the cue and stage positions to the performers’ assignments for the same version and occasion. A substitute may have kept the part and changed seats. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
 
 #### MDPE.3:2.4 - Name load-bearing relations and interfaces
 
@@ -110,7 +110,7 @@ and consequence. Examples include partner contact and weight exchange, a cue bet
 signal, a control display, an actuator command, a sensing relation, audibility at a particular position
 or access to an emergency stop. Use the observation or design constraint that bears on the actual claim.
 
-When “interface” leaves the needed relation unclear, identify the connector or boundary,
+For a line between components, check the drawing key and trace its ends to the performers, body parts or equipment involved in that action. If “interface” still leaves the relation unclear, identify the connector or boundary,
 functional port, protocol or API description, signal or interaction that is meant. Common
 use of the word does not establish that a diagrammed connection already carries a signal.
 
@@ -128,7 +128,7 @@ change or weight arrival can articulate it. Foot contact, acoustic onset, intend
 and the event a partner can use may occur at different times. In music, a physical attack,
 sound onset, perceived beat centre, gesture and software timestamp may likewise differ.
 
-Select the observation for the timing relation at issue. A waveform with a known time reference can locate an acoustic onset at the recorded point. To establish when a partner could use a weight cue, look for evidence of that cue under the conditions of the interaction.
+Select the observation for the timing relation at issue. A waveform with a known time reference can locate an acoustic onset at the recorded point. To establish when a partner could use a weight cue, check when the change was perceptible to them and how much time they needed to respond (MDPE.10 §4.1). If the sound of a step could also explain their response, compare attempts in which the sound and transfer come apart.
 
 #### MDPE.3:2.6 - Establish coordination and examine an unresolved relation
 

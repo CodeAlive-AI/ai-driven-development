@@ -19,7 +19,7 @@ The intended user organises the activity and can obtain decisions from resource 
 
 Community work consumes resources even when participants do not pay. Invitation, preparation, moderation, responding to difficult cases, maintaining material and handing over to a successor can remain hidden behind a successful meeting. Organisers may conceal that deficit by donating more time until an absence exposes it.
 
-Support also has conditions. A sponsor may expect recruitment while participants expect confidential help. A platform provider can control access to material that the group depends on. Several beneficiaries can each assume another party is paying. Increasing income alone leaves these conflicting promises unresolved.
+Support also has conditions. A sponsor may expect recruitment while participants expect confidential help. A platform provider can control access to material that the group depends on. Several beneficiaries can each assume another party is paying. Increasing income alone leaves open what each party expects, what anyone has promised and whether those promises can be kept together.
 
 How can the organiser provide the useful work, agree who bears its burdens and benefits, and revise the promise before a shortfall becomes an involuntary obligation?
 
@@ -36,7 +36,7 @@ How can the organiser provide the useful work, agree who bears its burdens and b
 
 ### CB.9:4 - Solution
 
-Build the arrangement from what each receiver is entitled to obtain and what the participants have to do together to supply it. Compare support and terms with those affected. For a proposed promise, establish whether the allocations and decision rights suffice for the agreed range of use. For a report on delivery, trace what happened in the work. A trial can show what happened in that trial and inform a later promise.
+Find out what each recipient hopes to obtain and what they can already claim. Work out what participants would have to do together to supply each proposed or promised contribution. Compare support and terms with those affected. For a proposed promise, establish whether the allocations and decision rights suffice for the agreed range of use. For a report on delivery, trace what happened in the work. A trial can show what happened in that trial and inform a later promise.
 
 
 
@@ -46,7 +46,7 @@ State the receiving result and period. “Keep the community active” is too br
 
 Recover each material expectation with the party that holds it. Participants may need dependable access; an employer may permit staff time to develop practice; a sponsor may want evidence of useful reach. Ask what each party offers, needs and has authority to decide. A staff member's enthusiasm does not allocate their employer's time.
 
-Resolve incompatible promises before costing them as one programme. A confidential peer conversation and an identifiable sales-lead report require different permissions and participant expectations. Change the proposed terms, separate the activities or decline one promise when the conflict remains. CB.1 helps reconsider the contribution; CB.13 supplies a missing collective decision mandate.
+Resolve incompatible promises before costing them as one programme. A confidential peer conversation and an identifiable sales-lead report require different permissions and participant expectations. For a new offer, change the proposed terms, separate the activities or decline to make a conflicting promise. For commitments already in force, establish what is still due and who may agree to a change (§4.6). CB.1 helps reconsider the contribution; CB.13 supplies a missing collective decision mandate.
 
 For a group with several supporters, identify who can reconcile the demands on the same organiser. Retain the distinct results and receiving parties. Adding every possible sponsor benefit to one activity can multiply preparation, data collection and reporting beyond the activity's useful work.
 
@@ -90,7 +90,7 @@ Make sponsor influence legible. Agree who selects activities, who controls contr
 
 Obtain the allocations, access and practical support needed for the next activity. OCE.6 helps establish assignments and enabling relations; use a resource already allocated when the activity falls within the applicable terms and the resource is actually available. For a further commitment, obtain the decision that binds the provider. Check that the contributors can deliver together when the activity needs them.
 
-For a question about actual delivery, follow the relevant occurrence from preparation through the result the user receives. For a prospective service, trace who can claim each contribution, what can coincide or consume the same resources over time, and who can adjust the work. Establish that the allocation works with the information its decision-makers will have. Inspect an ordinary delivery when its performance can resolve an uncertainty.
+For a question about actual delivery, follow the relevant occurrence from preparation through the result the user receives. For a prospective service, trace who can claim each contribution, what can coincide or consume the same resources over time, and who can adjust the work. For each allocation, use only what the person making it can learn by then. To test a guarantee, consider each booking from their position. Until they can tell which demands or absences to expect, the same booking must let them meet the terms in each case. Repeat for later assignments as news arrives or fails to arrive. Inspect an ordinary delivery when its performance can resolve an uncertainty.
 
 For a risk decision, examine the likelihood and consequences of shortfalls, including rare decisive losses. For a guarantee, include permitted combinations of demand and loss of provision that could defeat the agreed response. Typical changes include a key person's absence, a delayed payment, a loss of access or demand above the agreed limit. Establish what participants can still claim after a shortfall. Identify any decision the agreement leaves open, who can make it and what notice is due. A simple backup may be enough. If no backup is feasible, make the limit part of the offer.
 

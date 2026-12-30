@@ -42,7 +42,7 @@ A blind retry can make matters worse. An unobserved payment may already have occ
 
 #### ADM.9:4.1 - Recover the promised usable condition
 
-Name the recipient, condition, relevant time and intended use. Use existing evidence of the applicable authorization and provider assignment. Identify anything still missing for the promised work. Use ADM.1 or ADM.8 only for an actual unresolved framing or permission question.
+Name the recipient, condition, relevant time and intended use. From the service terms, authorizations and assignments, establish what each provider is allowed to do and what they have undertaken or are bound to supply. Identify anything still missing. If the intended use exceeds that provision, report the gap and seek any further arrangement needed (§4.2). Use ADM.1 or ADM.8 only for an actual unresolved framing or permission question.
 
 What would the recipient be able to do once the provider had kept the promise? Work back to the condition that makes that possible. The promise may end with a right the recipient can exercise later. Establish when and how they can exercise it. Where the provider owes the use itself, follow the work through to that use (§5.1).
 
@@ -60,9 +60,9 @@ Find who can establish or repair the effect. A support link is useful here when 
 
 If provision remains due, the provider performs it under the applicable authorization. To establish the promised effect, the handler uses evidence such as a recipient's successful use, a qualified provider confirmation or another observation accepted by the applicable arrangement.
 
-If provision went to the wrong destination, recover the intended recipient, subject and authority independently of the disputed address. Confirm the corrected effect for that recipient. Separately, what did the other recipient obtain or become able to do? Route any remaining consequence to the party able to contain or reverse it. Correcting the address can leave the earlier effect in force.
+If provision went to the wrong destination, recover the intended recipient, subject and authority independently of the disputed address. Confirm the corrected effect for that recipient. Separately, trace the original delivery or assignment to the other destination. Check what became available there, for how long and, when relevant, whether there is evidence of actual use. Route any remaining consequence to the party able to contain or reverse it. Correcting the address can leave the earlier effect in force.
 
-Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Vary the relevant condition or obtain evidence that the difference cannot affect use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
+Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Trace what the recipient would still have to do after the observed step. Check where that could fail for this recipient. Vary the relevant circumstance in a permitted check or use evidence that rules out a difference for the promised use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
 
 Keep the result proportionate. An ordinary confirmed delivery need not provoke a new independent test unless the promise or actual uncertainty requires it. An “instruction accepted” response cannot establish a downstream effect that the provider has not yet observed.
 
@@ -78,7 +78,7 @@ Locate what actually happened before choosing recovery.
 | The effect may have occurred or still occur but cannot yet be established | How can the provider recover the earlier attempt's actual state before a potentially duplicate action? |
 | The promised condition is usable | Does the available evidence support the requested completion statement within its scope? |
 
-A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule. If the earlier effect is uncertain, ask what remains due under every possibility and what can be supplied without interfering with any of them (§5.2).
+A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule. Compare what the first attempt could have supplied or could still supply with what was promised. For each proposed follow-up, check the combined effect under every remaining possibility. Keep only steps that respect the terms throughout, or report what prevents completion (§5.2).
 
 For a payment, ADM.10 connects the recovered effect to the obligation and records. If data or software must be restored, use the appropriate engineering recovery procedure.
 

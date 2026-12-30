@@ -1,6 +1,6 @@
 ## SIE.Reference:17 - Representative case coverage
 
-The five constructed cases demonstrate the methods. Claims about deployment, analytic validity, provider performance or practical effects need evidence for that claim in its setting. To establish a release, recall or other domain decision, identify the decision made by the responsible authority.
+The five constructed cases demonstrate the methods. Claims about deployment, analytic validity, provider performance or practical effects need evidence for that claim in its setting. To establish whether a release, recall or other domain decision was made, check who held that authority at the time. Look in the records of that work for what they decided about the items and versions in question, or obtain their account. Where the applicable rule requires a particular act or several parties to decide together, check what establishes that they did so. Keep an unconfirmed decision open.
 
 | Case | What it tests | Boundary for reuse |
 | --- | --- | --- |

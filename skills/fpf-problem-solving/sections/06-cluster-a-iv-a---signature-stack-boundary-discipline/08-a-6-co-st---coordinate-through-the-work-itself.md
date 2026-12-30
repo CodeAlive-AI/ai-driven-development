@@ -1,7 +1,7 @@
 ## A.6.CO.ST - Coordinate Through the Work Itself
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### A.6.CO.ST:1 - Problem frame
 
@@ -17,7 +17,7 @@ A conspicuous change can attract more responses than the work can absorb. A chan
 
 ### A.6.CO.ST:4 - Solution
 
-Start with a contribution you want someone else to be able to make. Work back to what must be left **possible** and what must be left **recognisable**. Then follow the responses forward, including those already on their way when the work changes again.
+If you have only the unfinished work, find what the order calls for or [look for a possible use](05-a-6-co---design-cooperation-between-autonomous-agents.md#a6co41---find-a-contribution-worth-offering). Try that use on the work as it stands, on paper if necessary. At a gap, trace the missing input to an operation another contributor could perform. Start with that possibility or a contribution you already want someone else to be able to make. Work back to what must be left **possible** and what must be left **recognisable**. Then follow the responses forward, including those already on their way when the work changes again.
 
 #### A.6.CO.ST:4.1 - Leave a way to finish
 
@@ -25,7 +25,7 @@ From each acceptable completion work back one operation. What would the contribu
 
 Try each proposed change to the unfinished work. Which later operations does it enable? Which does it foreclose? For every result the change can have, find a continuation to an acceptable completion. If someone retains a choice, keep a way to honour **each option** they may still select. Can the earlier work proceed without knowing that choice? If an operation would destroy the last means of finishing another, do the dependent work first, leave access, or make completion possible from the other side. Check the new order for the same loss.
 
-For a finite job built by adding one required contribution at a time, start with the acceptable finished states. Include in the state which choices are still open and which have been made. At the point of a reserved choice require a continuation for every option; before it, keep only preparations that preserve this whole choice. At each lower count, retain a state if some permitted addition has **all** its possible results among the retained states one count higher. Keep the additions that pass. If the next contributor remains free to choose among several additions, every choice left open must pass. This gives a way through when the state is known and those moves can be made. Rejection means there is no sure way to finish under those conditions even with full knowledge.
+For a finite job built by adding one required contribution at a time, start with the acceptable finished states. What could change the next permitted addition, its effects or the test of completion? Keep those differences in the state, including which choices are still open and which have been made. Try two histories that reach the same proposed state. If any of those answers can differ, separate the histories. A single way to finish that works for all the histories grouped together can establish feasibility. Failure to find one can leave separate ways open. At the point of a reserved choice require a continuation for every option; before it, keep only preparations that preserve this whole choice. At each lower count, retain a state if some permitted addition has **all** its possible results among the retained states one count higher. Keep the additions that pass. If the next contributor remains free to choose among several additions, every choice left open must pass. This gives a way through when the state is known and those moves can be made. Only if the states and choices cover all permitted ways of doing the work, with every difference that affects the test, can rejection rule out a sure way to finish even with full knowledge.
 
 #### A.6.CO.ST:4.2 - Let the work tell the next contributor enough
 

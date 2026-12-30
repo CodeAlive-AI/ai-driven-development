@@ -10,7 +10,7 @@
 
 **What goes wrong if missed.** Calling the second account “another view” can silently carry over claims, evidence, approvals, authority or currency. Conversely, demanding a reversible mapping or semantic Bridge can block a sound one-way use.
 
-**First useful move.** Name the two entities and identify the arrow `r` between the epistemes (§4.1). For a proposed use, state the claim `q`. Could the answer change while everything you kept stayed the same? For a decision now, find the rule or fact that settles it.
+**First useful move.** Name the two entities. Which question about the second could a result about the first help answer? Start from what would count as an answer. Which quantities, actions or relations does that test involve? Find what each account says about them. Match them by their meaning in the work and propose or identify the arrow `r` between the epistemes (§4.1). For a proposed use, state the claim `q`. Could the answer change while everything you kept stayed the same? For a decision now, find the rule or fact that settles it.
 
 **What this buys.** You can retain a sound use, stop an unsupported one and say what would let you reconsider it.
 
@@ -63,7 +63,7 @@ Keep four things distinct:
 3. **Current-case judgement.** Do the current facts support the proposition as stated? Report `satisfies`, `fails` or `cannot decide`. A reference in q can locate the facts. The judgement neither changes q’s polarity nor reidentifies q or r.
 4. **Application.** If a system actually uses a declared operation, identify the A.6.1 application, argument and result bindings, performing system and any Work separately (ER-6). The arrow alone names no occurrence.
 
-**Which decision will the transfer change?** Start with what would make the receiving use go wrong. Work back to the difference you would need to notice.
+**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. For a routing check, for instance, match each input the technician must test to the output it should reach. The two accounts might agree on those pairs yet tell you different things about other inputs. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
 
 | If you propose to… | Try to find… |
 | --- | --- |
@@ -124,7 +124,7 @@ For a current decision, judge q from the case facts. A fact, proof, test or rela
 
 Two retargeting arrows with an exact matching middle episteme compose in the parent Ep category; A.6.2 category closure supplies the composite and requires it to satisfy the parent laws. The composite remains in the A.6.4 retargeting subtype only when its final endpoint EntitiesOfConcern differ and its other subtype laws hold. A round trip whose final endpoints concern the same exact entity is a preserve-mode EFEM arrow in the parent class, not an A.6.4 retargeting arrow.
 
-A claim that an admitted composite is suitable for a final use is another q: it states the final source and receiving entities, preserved invariant, accumulated loss, receiving use, conditions, and polarity. A separate judgement applies that proposition to the final current case.
+A claim that an admitted composite is suitable for a final use is another q: it states the final source and receiving entities, preserved invariant, accumulated loss, receiving use, conditions, and polarity. Work back from the final account. Recover each intermediate reading that could yield it and the original situations behind those readings. Test the final use across the combined possibilities, even if each step served its local purpose. Judge the current case separately.
 
 No universal SquareLaw follows. A consumer that claims two evaluation routes equivalent, or relies on a correspondence between epistemes, identifies the routes or correspondence, comparison rule, tolerated difference, and witness under the direct governor of that claim.
 
@@ -140,7 +140,7 @@ A named mapping or relation without a governing definition supplies no additiona
 
 **ER-6 - Separate application, Work, and resulting episteme.**
 
-For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? Recover the request and inputs available at each choice. Follow the result to its use (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
+For claims about actual work, trace what each participant received and did. Who chose the correspondence, applied it or used the comparison? To explain a choice, check what the participant was trying to do, any request they had received and the inputs they could use by then. For a claim of use, follow the result to the step where someone relied on it (A.15). For an operation actually applied, check its bindings (§4.1). For dated Work, establish the performer under A.13 and the occurrence under A.15.1. Use F.6 for precise assignment-bound attribution and C.2.1 for any resulting episteme.
 
 **Can I rely on a method’s guarantee for this work?** Recover the conditions of the guarantee. What can the performer choose? One sufficient argument goes from the proposed work to the method. Show that every performance in scope corresponds to one the guarantee covers.
 
@@ -160,7 +160,7 @@ Identify both epistemes under C.2.1. For an A.6.2 arrow preserving the EntityOfC
 - **Same entity.** Use A.6.3.CR for faithful restatement, including translation. For a change of representation language or reasoning medium, identify the operation it enables (A.6.3.RT). Use C.29 for mathematical correspondence and bring its limits back to the operation.
 - **Different explanation.** Use E.17.EFP for explanation mode, stance or explanation-facing publication.
 - **Two local senses.** Only a separate claim relating F.17 local senses across semantic contexts calls for F.9. Establish its predicate before citing a Bridge. F.9.1 provides an optional stance note on an existing use claim.
-- **An unspecified mapping.** Before relying on a correspondence or equivalence of routes, establish the rule that would justify it.
+- **An unspecified mapping.** For a proposed correspondence, identify what each side supplies to a required inference. If you are comparing two routes, follow the inference through both. Where did each get its inputs? What would have to agree for the conclusion to carry over? Check that correspondence across the required range (§4.1, ER-3).
 - **A narrower use.** For the same entity with controlled loss, a narrower declared use and a return to source, use A.6.3.CSC.
 - **Place in a transformation flow.** Use E.18, A.20 or A.21 to examine a `StructuralReinterpretation`, `PathSliceId`, `CrossingRef` or `DecisionLogRef` for the graph, path, constraint or gate claim concerned.
 - **Latent representation or decoded output.** Use C.2.6 for source and use claims and C.2.7 for representation factors. Establish the source or model-state relations, decoding or probe relations and evidence of recoverability the use needs. Keep supported claims. Identify where to recover a missing premise before relying on it.
@@ -187,7 +187,7 @@ In a finite table, `TestedRowProjection : X -> Y` matches named inputs and takes
 
 **Does a Fourier transform change the object under discussion?** A time series and its transform can both concern sampled signal `Signal-17` (A.6.3.RT). Parseval’s equality under the applicable normalization supports an energy comparison. Use C.29 if the correspondence or its limits are in doubt.
 
-Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`. How was the distribution obtained? How does r relate claims about `Signal-17` to those about `Spectrum-17`? Which peak comparison would q allow despite lost time localization? Equal total energy leaves peak location open. Two spectra can concentrate it in different bins. Check the bins and their frequency scales before judging q.
+Suppose instead the receiving episteme concerns a distinct spectral distribution `Spectrum-17`, giving only the squared magnitudes of a discrete Fourier transform. Consider a record with a single unit sample and zeros everywhere else. Move the unit to a different position in the record. Each Fourier coefficient still has the same magnitude, since only one term contributes and its phase factor has magnitude one. The full complex transform with its sampling convention would distinguish the records. The squared magnitudes cannot tell us when the pulse occurred. For a frequency peak, check how `r` assigns frequencies to bins. If `q` concerns comparing the strongest bins of two records in general, we need their relative strengths and comparable frequency scales. Equal total energy alone leaves the peak frequency open. Two spectra can concentrate that energy in different bins.
 
 **When can a prediction stand in for an observation?** A technician wants to use fitted model M to report deflection at two calibration loads. The acceptance procedure allows the substitution if the prediction at each load lies within 0.25 mm of a held-out measurement. Dataset D records held-out readings of 4.0 and 8.0 mm at those loads. M predicts 4.1 and 8.2 mm. The two discrepancies, 0.1 and 0.2 mm, satisfy the procedure, so the technician may use M for that report. For a certificate requiring the measured values, read them from D. To extend the substitution to another load, establish its accuracy there.
 
@@ -259,7 +259,7 @@ Use 1–2 to classify the arrow. Add 3–4 for a claimed use and 5 for a judgeme
 
 1. **Does the EntityOfConcern change?** If no, use A.6.3 or another preserving pattern.
 2. **Which arrow, endpoint epistemes and EntitiesOfConcern are involved?** Recover the arrow rule or designator and the equivalence criterion. Check support for all receiving claims, including those outside the proposed use (ER-1, A.6.2 P2).
-3. **Which invariant does q state?** Name its proposition and case assumptions.
+3. **Which invariant does q state?** Trace a required answer or action to a relation the recipient relies on (§4.1). Work out what could go wrong if that relation changed. Specify what must agree between the two accounts, for which use and under which assumptions. Does q affirm or deny that they agree in this respect and that the remaining differences are tolerable?
 4. **What is lost, and which receiving use tolerates that loss?** A broad "same meaning" answer is insufficient.
 5. **What do current facts establish?** Which would defeat q? For `cannot decide`, what fact would reopen the case?
 6. **Is a relation between two local senses also claimed?** Only then test F.9 separately; no Bridge follows merely from retargeting.

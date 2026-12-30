@@ -8,7 +8,7 @@ Before relying on a combination, ask what can change the answer:
 - Can the result be obtained with the available means, or is a bound, reformulated question or different construction sufficient?
 - When a premise changes, which contribution must be revised and which can remain?
 
-These questions can be settled within the ordinary reasoning already needed for the work. Additional calculations, observations or records earn their place through the difference they can make; C.11.DUA helps when that trade-off is unresolved.
+These questions can be settled within the ordinary reasoning already needed for the work. Carry out any required calculations, observations or recording. For additional work, compare what it could contribute to the answer, its grounds or its use with its cost and delay (C.11.DUA).
 
 The [Suite introduction](../_index.md) explains the composite discipline, its constituent DPFs and the available publications. Reconsider an entry when its supplying edition changes the relevant method, its source becomes unavailable, a use fails at a named connection, or a new contribution changes the useful choice. Historical publication versions remain accessible through the repository.
 

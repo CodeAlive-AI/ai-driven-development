@@ -41,7 +41,7 @@ Retain the conditions that govern the exposure, including which transactions are
 
 #### CGOV.9:4.2 - Choose a useful control and response
 
-For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. For each permitted course, find when the responder could detect the problem, obtain authority and act. A permitted course in which no effective response could arrive in time defeats the guarantee. Where several courses remain indistinguishable, find a response that still works for all of them, or arrange earlier warning. If no such protection is available, restrict the exposed work where authorized and bring the remaining exposure to whoever can decide (§5.2).
+For each important exposure, identify who could prevent it, detect it or contain its consequences, with what information and response. For guaranteed containment, work back from the last effective intervention. For each permitted course, find when the responder could detect the problem, obtain authority and act. A permitted course in which no effective response could arrive in time defeats the guarantee. At each point when someone must act, compare what they could know by then (§4.4). Try each permitted response across all the cases that still fit, including any case with no warning. Keep a response only if it leaves time and means to finish containment in each case. Repeat at the next choice. If the cases need different responses, trace their differences to a signal someone can obtain and use earlier. If no such protection is available, restrict the exposed work where authorized and bring the remaining exposure to whoever can decide (§5.2).
 
 Compare credible alternatives, including a sufficient existing control and a narrower correction. Consider the likely reduction in exposure alongside staffing, access, delay, false alarms, displaced work and maintenance. Before dropping discretionary controls, check the protection and information left after all proposed removals together.
 
@@ -61,7 +61,7 @@ A design may be the first useful result when implementation has not been assigne
 
 Establish what warrants reliance in the intended circumstances. A walkthrough can reveal a missing step or access conflict. An observed action establishes performance on that occasion. Sustained effectiveness needs grounds covering continued use.
 
-Examine combinations as well as individual steps. Does the first operation give the next one usable information? Could one participant bypass both controls? Does the response arrive within the interval in which it can still help? Does the incentive arrangement encourage participants to hide the exception?
+Examine combinations as well as individual steps. Follow the information from the first check to the person who can still intervene. Compare the time they have left with what they need to act. Trace who can override each check and whether one person can bypass both. Compare what happens to someone who reports an exception with what happens if it goes unreported.
 
 **What could overturn the finding?** State what the recipient intends to rely on. Follow a possible failure forward from where it could first occur. Work back from each check to the events it covers, who selected them, who made or could alter the records and how corrections reached the checker. Compare what the responder would learn in time with and without the failure. A second reviewer can recalculate from the same entries and expose an arithmetic error while accepting the same wrong input. To look for an omitted event, start where it would leave a trace even if it never entered the list being checked.
 
@@ -69,7 +69,7 @@ For each failure the control must detect, show how the check would reveal it to 
 
 To test for missed warnings, select cases independently of the alerts. Look for occasions on which a response was due but none was reported. Follow the evidence through any challenge to the action taken and the resulting exposure. If you can only rehearse a failure, identify which links the exercise actually tested and which you still have to observe.
 
-Reuse adequate observations and current results. Select another test only when it can change the control or the conclusion about it and warrants its burden, or when the governing requirement calls for it. Preserve unresolved exposure instead of treating absent failures as proof that the arrangement is effective.
+Reuse adequate observations and current results. Check whether a rule or an accepted assignment calls for a particular test. Existing observations can support a finding while that test remains due. For an optional test, compare what it could change in the control, the finding or its grounds with the work and delay it would take. Preserve unresolved exposure instead of treating absent failures as proof that the arrangement is effective.
 
 #### CGOV.9:4.5 - Correct and return the governing result
 

@@ -23,7 +23,7 @@ Construct the relation among attacks, actions and receiving music. When one rece
 | Cyclic shape and fixed musical origin | Rotations can preserve spacing while changing entries, collisions and silences against the accompaniment. |
 | Audible attacks and intervening actions | Alternating attacks and alternating motions on every pulse can produce the same onset pattern with different sounds and bodily demands. |
 | Local phrase and continuing performance | Follow the rule across the boundary to establish when the action or audible pattern recurs. |
-| Retained relation and changed span | Stretching, appending rests and splicing can retain different properties. Select the operation by the musical requirement. |
+| Retained relation and changed span | Stretching, appending rests and splicing can retain different properties. Locate the entry, gap or other relation you want to keep. Compare what each operation would do to it (§4.3). |
 
 ### MDPE.30:4 - Solution
 
@@ -31,11 +31,11 @@ Connect the rhythmic material and the receiving music with the actions specified
 
 #### MDPE.30:4.1 - Recover the seed and place it in the receiving music
 
-Represent the cycle by its unit-pulse count and onset positions, including the gap from the last onset to the first onset in the next cycle. Identify the musical purpose, such as preserving a familiar figure, exploring spacing or changing an arrangement. A spacing property can settle a geometric question. Its musical value depends on the receiving use.
+For an existing part, find a returning landmark in the accompaniment. Check the pulse and the proposed return against the score, performers’ counts or several repetitions. If more than one count fits, keep the alternatives that affect placement. Represent the cycle by its unit-pulse count and onset positions, including the gap from the last onset to the first onset in the next cycle. Identify the musical purpose, such as preserving a familiar figure, exploring spacing or changing an arrangement. A spacing property can settle a geometric question. Its musical value depends on the receiving use.
 
 Fix the origin against a feature of the receiving music, such as an accompaniment entry or a shared phrase boundary. Identify the required sounds or silences there and at other relevant landmarks. To shift the part by s pulses in an n-pulse cycle, replace each onset position p with (p + s) modulo n and leave the accompaniment fixed. Comparing the shifted onsets with the fixed landmarks settles where new attacks fall. Renumbering both parts leaves their relation unchanged. For a quiet interval in this part, establish when its earlier sounds die away, including any carried across the cycle boundary. For a cue, ask who needs to hear it, from where, and against which other sounds. Use sound or listening evidence appropriate to those conditions. A partner can hear a cue through a stage monitor while the audience mix masks it.
 
-To put an attack at pulse b, try (b − p) modulo n for each onset p. Without a required attack, compare the n shifts. To find a rest at b, exclude the shifts that place a sound there, allowing for how long it lasts. Keep a placement that also meets the other landmarks. If none does, reconsider the seed, the receiving requirement or the arrangement.
+To put an attack at pulse b, try (b − p) modulo n for each onset p. Without a required attack, compare the n shifts. To find a rest at b, exclude the shifts that place a sound there, allowing for how long it lasts. Keep a placement that also meets the other landmarks. If none does, locate which entries or rests conflict. Try changing the seed or the arrangement. If you propose changing the entry or silence itself, check who can agree to the change and how it would affect the other parts.
 
 #### MDPE.30:4.2 - Construct the action and sound allocation across the boundary
 
@@ -43,7 +43,7 @@ In attack-wise alternation, advance to the other hand on each audible attack and
 
 In pulse-wise alternation, advance to the other hand on every pulse. Sound only the onsets. The other motions still belong to the performance. With an even number of pulses, the hand allocation at the next cycle boundary repeats. With an odd number, the first hand changes. These two rules can place sounds at exactly the same instants while requiring different actions.
 
-Map the actions to the instruments and the required sounds. Check the required landmarks until seed, hand and accompaniment return together, or over the whole phrase if it ends sooner. Consider an easier allocation if it can meet the same musical conditions. If the rule excludes a required hand or sound at an entry, identify which must be preserved. A sound can sometimes be remapped; to require the right hand itself, choose a rule or phase that puts it there, or reconsider the receiving condition. If the rule permits the sound and the performer cannot produce it under the needed conditions, consider practice or another playable allocation.
+Map the actions to the instruments and the required sounds. When recovering an earlier performance, try both rules with each possible starting hand. Where the motions differ, look for the player’s account or a view of the hands, including silent motions. Matching attacks alone can leave both rules open and other methods possible. Check the required landmarks until seed, hand and accompaniment return together, or over the whole phrase if it ends sooner. Consider an easier allocation if it can meet the same musical conditions. If the rule excludes a required hand or sound at an entry, identify which must be preserved. If only the sound matters, try moving it to another hand or instrument. If the right hand itself must play the entry, try a rule or phase that puts it there. Check the other landmarks again. If none works, establish with those responsible for the music which constraint, if any, may change. If the rule permits the sound and the performer cannot produce it under the needed conditions, consider practice or another playable allocation.
 
 #### MDPE.30:4.3 - Change the span by the relation that must survive
 

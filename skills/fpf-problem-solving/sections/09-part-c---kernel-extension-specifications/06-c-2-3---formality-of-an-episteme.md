@@ -6,13 +6,13 @@
 
 **Plain-name.** Formality assessment.
 
-**One-line summary.** Formality concerns how explicitly and precisely an episteme's content is expressed. Select the needed properties of terms, constraints, operations and inferences. A profile preserves their separate meanings.
+**One-line summary.** To assess formality, try interpreting, computing with or checking an expression. Establish which parts of that work its terms and rules specify precisely and which you still have to supply.
 
 ### C.2.3:1 - Problem frame
 
 Use this when a reader, engineer or researcher must decide whether an expression is precise enough to interpret, compute with, combine or check, or what formalization would make that use possible. A research hypothesis, interface specification, controller model, decision policy and formal proof can all need this judgement, but they need different properties of expression.
 
-The first useful move is to name the expression and the operation it must support. A reviewer may need unambiguous acceptance conditions; an interpreter needs an execution rule; a proof checker needs a statement and derivation in its admitted calculus. This assessment identifies the needed repair without requiring a more elaborate formalism for every task. Use an already sufficient expression directly. Readability alone is a different question; truth, empirical support, organizational approval and permission to act retain their own grounds.
+Try taking the next step with what is written. A reviewer may need to decide which deliveries they can accept under an agreement. An interpreter needs rules for executing the instructions. A proof checker needs a statement and a derivation in its calculus. If an expression already suffices, use it. Readability, truth, empirical support, approval and permission to act call for their own judgements.
 
 ### C.2.3:2 - Problem
 
@@ -35,7 +35,9 @@ The practical problem is therefore to establish which expression properties the 
 
 ### C.2.3:4 - Solution - Assess the required properties of expression
 
-Formality is assessed on a named expression of an episteme's content. Establish what its next use requires, recover the relevant interpretation and inferential relations, and inspect the expression against those requirements. Keep independent properties distinct. A shared profile makes their combination visible; a local summary is useful only when its declared criteria preserve the distinctions the receiving use needs.
+**Start with what the recipient must be able to do.** Locate the first point at which you have to supply a convention, choose an interpretation, devise an operation or fill in a step of reasoning. Look for the rule you used in the expression and the conventions its readers can rely on. To tell whether it matters, try another reading or operation that would fit without that rule. Follow both through to what the recipient could conclude, do or justify. If the commission specifies a form of proof or computation, check for that form even when another would give the same answer.
+
+This gives you properties of expression to examine. Check the rest of the work in the same way, including how the parts fit together. A **formality profile** reports the relevant properties separately. Use a shorter assessment where it gives the recipient all they need.
 
 #### C.2.3:4.1 - Subject and representation of the assessment
 
@@ -57,41 +59,55 @@ A named assurance argument may consume F alongside G or R under B.3. The notatio
 
 #### C.2.3:4.3 - Comparison and local ordered summaries
 
-For an ordered comparison declare the domain and rule. Align the assessed properties, meanings and conditions first. **Which requirements does each expression meet?** For that question, order the satisfied sets by inclusion, keeping uncertain readings open (A.19 §§5.1.3, 5.1.8). A specification can give the required invariant but no simulation procedure. A simulator can supply that procedure but omit the invariant. The profiles are incomparable in this order. A particular use may need one property or both. The comparison does not rank the languages.
+**Compare the same work under the same conventions.** Trace each operation to the properties of the expression it relies on (§4). For each property, state how to tell whether the expression supplies it. If either version reveals a further property that matters to the work, check both for it. Identify which properties each supplies. To explain an increase in formality, show what has become more precise or explicit, for instance a rule the reader previously had to supply. If the rule was available all along in an agreed convention, moving it into the text can make it easier to find. If the convention itself changed, account for that change too.
+
+For the selected properties, the second expression is more formal if it has every property the first has and at least one the first lacks. Order the sets of properties by inclusion. This partial order on sets gives a preorder on expressions. Two expressions can have exactly the same selected properties while making different claims. A specification can state the restriction that must hold in every reachable state but provide no way to simulate a run. A simulator can provide that procedure but omit the restriction. On these two properties the profiles are incomparable. An unknown result leaves the comparison open to the extent that it could change the order (A.19 §§5.1.3, 5.1.8).
 
 Can one grade on a totally ordered scale support several checks by “at least” thresholds? Each higher threshold must accept a subset of the expressions accepted at every lower threshold. Two expressions that pass opposite checks and fail each other’s check therefore rule out such a grade. [C.29.PO §4.2.3](65-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po423---can-several-decisions-use-thresholds-on-one-scale) gives the construction for nested checks and shows how to group the others.
 
-A local ordinal summary is possible when its levels have nested criteria. For example, one team's specification-expression scale can require:
+A team can define a local ordinal scale by adding a test at each step and retaining all the earlier tests. For example, check for
 
-- named objects and stable terms;
-- those conditions plus explicit acceptance predicates and their interpretation;
-- those conditions plus expressed derivations for a specified set of obligations.
+- named objects and stable terms,
+- in addition, explicit conditions specifying which results qualify, including what each predicate means,
+- in addition, derivations expressed for the agreed obligations.
 
-The last level includes the earlier criteria by declaration. Its proof-checking evidence is still assessed separately. State the exact scale, mapping from the profile, domain and conditions before using its levels or a threshold. Another team’s levels are comparable only to the extent that their criteria support the same comparison. When the expressions are used as models, B.5.MR asks a different question. For a fixed inquiry and interpretation, which answers does each model admit? Rewriting a ceiling of thirty minutes as an equivalent predicate can make it executable while admitting exactly the same durations. Lowering the ceiling to twenty minutes can exclude a previously admissible duration in the same notation.
+The last level includes the earlier criteria by declaration. Evidence of checking a proof is still assessed separately. State the scale, the rule for obtaining a grade from the profile, the domain and the conditions before using grades or thresholds. Compare teams’ levels only as far as their criteria support the same comparison.
+
+**Distinguish an unsettled reading from a choice left to the practitioner.** Follow the rule into a task. Look for a decision someone might have to make once for the whole job or be free to make on each occasion. Try using a different person, time or input on the second occasion where the other facts and rules allow the change. The action may occur many times even if the rule mentions it only once.
+
+Keep the facts fixed and try the proposed arrangement under each reading. If one reading permits it and another forbids it, look for the source that settles the matter. Where the source itself delegates a choice, find out who may decide and when. A single, fully specified rule may permit several actions. The list of everything allowed under at least one plausible reading can look exactly like that freedom (§16.2).
+
+To see which permissions are in doubt, try exercising each on the different readings. For a choice before clarification, check what is allowed under **every** reading still possible. Establish that at least one reading fits and that the alternatives you considered cover the relevant possibilities. Check the authority to act before clarification separately. Where a new rule is needed, take a choice on which the readings disagree to whoever can settle it.
+
+[Refinement of a model](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr42---test-preservation-and-strictness) asks a different question. Keep the interpretation and inquiry fixed. Compare what each model asserts and which answers it admits. Rewriting a thirty-minute ceiling as a test on whole seconds can permit automatic checking for durations given in whole seconds while admitting exactly the same durations. Lowering the ceiling to twenty minutes can exclude an answer in the same notation. See §16.4 for a change in how the duration is supplied.
 
 Arithmetic, averages and numerical differences are not licensed by an ordinal scale. Where a change is described as an increase in formality, identify the strengthened property or the established order that makes that claim meaningful. A new logic, extra subsystem or larger toolchain is not such a property by itself.
 
-#### C.2.3:4.4 - Requirements for a receiving use
+#### C.2.3:4.4 - What must the expression let the recipient do?
 
-State the receiving condition in terms of what the recipient must do. For example, “The invariant has explicit types and semantics, and every inference needed for this proof is expressed in the selected calculus.” If checked validity is required, specify that evidence separately. A grade may abbreviate the expression condition under §4.3. Permission to act has its own grounds.
+Describe what the recipient must be able to do. To verify that a controller respects a limit, the reviewer may need to recover the quantity, its units, the states concerned and the bound in each. To check a formal derivation, the reviewer also needs the premises and every necessary inference in the selected calculus. State any required evidence of successful checking separately. Under §4.3 a grade can stand for the properties the expression must have for this use. Permission to act has its own grounds.
 
 Make the required expression conditions recoverable in normative content. Ordinary wording can suffice. Give the fuller assessment a comparison, assurance argument or automated use needs. Correcting an assessment can leave the expression intact. Improving the expression can leave the claim intact.
 
 #### C.2.3:4.5 - Assess and improve an expression
 
-1. Identify the exact claim or argument and the next operation: interpretation, execution, combination or checking. Name the required result and any applicable binding requirement.
-2. Recover the terms, domains, variable bindings, constraints, operation meanings and inferential connections needed for that operation. Section 13 supplies common distinctions, not a mandatory assessment form.
+1. Locate the claim or argument and try the next operation, such as interpreting, executing, combining or checking it. Check what the recipient needs to obtain and whether a rule or agreement prescribes how to produce or present it.
+2. Trace the operation back to the meanings of the terms and the rules it uses. For each variable identify what it stands for, what values it may take and where a choice or a binding applies. Do this also where ordinary words carry the rule. Use §13 for distinctions that matter here.
 3. Inspect the expression. State which needed properties it provides and where interpretation, an operation or an inference remains unspecified. Keep a proposed derivation separate from the result of checking it.
-4. Test the receiving condition. A sufficient expression ends this inquiry. Otherwise find two readings the recipient must treat differently, or locate the first operation the recipient cannot carry out. Can we obtain an expression that already serves? If we need to change it, express the distinction or supply the missing operation. Use C.19.2 when a formal apparatus needs choosing or configuring. Where the available operations leave a gap, [work back from the effect required at that step](106-c-39-inv---invent-a-method.md#c39inv41---work-back-to-the-change-you-need).
+4. If the expression suffices, use it. Otherwise locate the first step the recipient cannot take or a choice on which the remaining readings disagree (§4.3). Look for an existing expression that serves. To repair the gap, express the distinction or supply the missing operation. Use C.19.2 to choose or configure a formal apparatus. Where no available operation suffices, [work back from the effect required at that step](106-c-39-inv---invent-a-method.md#c39inv41---work-back-to-the-change-you-need).
 5. After the change, repeat the affected use, including any connecting inference. Preserve unchanged scope and support assessments unless their own grounds changed. If the repaired expression reveals a different claim or assumption, assess that change explicitly rather than calling it a purely notational improvement.
+
+**What can you still work out after putting the formula into words?** Start from the work that led to the formula. If you have only the formula, take the question you now need to answer, or [start with the quantities and their allowed ranges](../08-part-b---trans-disciplinary-reasoning-cluster/34-b-5-tu---construct-a-use-of-an-unfamiliar-theory.md#b5tu41---choose-an-application-worth-constructing). Identify what is given, what ranges over the domain and what you can choose. Read the formula back as a claim about its subject. For an application, trace the inputs to what a practitioner can measure, choose or obtain in time. Follow the calculated result to the quantity or judgement the practitioner needs. If it gives a rule for action, try following it on paper with the means and information available then. For a bound, compare what the words and formula allow at equality and on either side where the domain permits. For a limit on requests (§16.4), recover its scope, who may set it and what the recipient may do from the applicable policy or decision. Compare the recoverable choices and reasons with the source.
+
+**From checking to devising.** Keep the known inputs fixed and work back through the test to what you can still choose. On a short list, cross out a choice if it cannot pass the test. Where choices depend on one another, check complete combinations. A single failed pairing can leave both options usable with other partners. For a finite list of lower and upper limits that apply together to one quantity, take the largest lower bound and the smallest upper bound when both kinds are present. If the lower exceeds the upper, no value will work. If they agree, test that value against every limit, including any strict ones. If they differ and the lower is smaller, their midpoint meets the numerical bounds. For whole units, round the lower limit up. If it is already an integer and equality there is forbidden, add one. Test this first possible integer against the upper limit. With only upper limits, try a value below the smallest limit. With only lower limits, try one above the largest. You can use the limit itself if every bound permits it. For whole units with a single upper bound or several, round the smallest one down and subtract one if it was an integer and equality is forbidden. For lower bounds use the upward rule above. Check the proposed value against the original test and the other restrictions on the job. If a further restriction rules it out, try the other values still allowed by the limits. One rejected candidate may leave the choice open. If you have yet to devise an option, [start from the effect you need](106-c-39-inv---invent-a-method.md#c39inv41---work-back-to-the-change-you-need). [Follow the argument in both directions](../06-cluster-a-iv-a---signature-stack-boundary-discipline/21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md#a63rtoelr441---how-do-i-formalize-an-argument-and-get-a-usable-method-back). A change in how people devise methods can occur even when the model and notation stay the same.
 
 **Can the next developer change the method?** Start with a change the developer may have to make. Which old decision could become wrong? Before showing how to fix it, see what alerts the developer and what they try (FPF.Reference §16.8.4).
 
-* Hold the description fixed. Do two interpretations leave no change that serves both? Find who can settle which applies. Supply the distinguishing condition (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
-* If the rule is clear, derive the changed procedure. What can the recipient calculate from the inputs actually available? If the procedure exists, who can alter it, obtain what it consumes, run it and check the effect (A.3.1.QM §4.1.1)? Where selection changes, try recovering an excluded variant. If it never arose, can the same procedure produce it under other allowed inputs? Change the generator where its own rules exclude the variant. Follow the variant through the revised test (C.40 §4.2).
-* Would another expression let the developer construct the revision with familiar operations? To compare expressions, keep access and permission the same. For handover, see who notices the need and can make a fresh change with the access, permission and help that will remain (E.23.CDI §4.2.2). If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.1). Attribute the revision to whoever made it.
+* Start with the same description for each reading. Trace the changed use or rule to the first step that could now give a wrong answer. Vary the inputs or operation there to propose a repair. Try each proposal under every reading still open. If every proposal fails somewhere, trace each failure to the input or operation that defeats it. Use those differences to devise a common revision and try it under all the readings. If the answer, the grounds needed or the action depends on the reading, check the intended use with the participants or the disputed rule with its author or the authority that can settle it. Supply the distinction if established or say which uses must wait (A.3.2.DE §4.1.1). When translating, try recovering that choice as well as the old answer.
+* If the rule is clear, derive the changed procedure. Work out what the recipient can calculate from the available inputs. Find who could obtain those inputs, alter the procedure, run it and check the effect (A.3.1.QM §4.1.1). Where selection changes, look for a variant the old procedure could have missed that might pass the new test. Try to recover it from earlier work. If it never came up, try to produce it with the same procedure on other allowed inputs. If the generator itself excludes a needed variant, locate the rule that excludes it and check whether you may change it. Where permitted, try revising that rule. Follow the recovered or newly produced variant through the revised test (C.40 §4.2).
+* Express the rule in terms a developer already uses to make changes. Try the revision using that expression. Keep access and permission the same for the comparison. For handover, see who notices the need and can make a fresh change with the access, permission and help that will remain (E.23.CDI §4.2.2). If a new way of reasoning is needed, compare learning it with continued service before access ends (E.23.CDI §4.2.1). Attribute the revision to whoever made it.
 
-**Which distinctions must a supplier preserve for later decisions?** The recipient will decide `x ≤ c` from the report alone, for any limit chosen later from a known set. Two values `x < y` require different reports exactly when some allowed limit lies in `[x, y)`. That limit accepts one and rejects the other. Without such a limit every allowed comparison agrees. For a finite list of limits report the least limit that accepts the value, or that none does. Every limit at least that high accepts it. This gives [one answer for each distinct set of verdicts](61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer).
+**When can the supplier send the same report for two readings?** The recipient will decide `x ≤ c` from the report alone, for any limit chosen later from a known set. Two values `x < y` require different reports exactly when some allowed limit lies in `[x, y)`. That limit accepts one and rejects the other. Without such a limit every allowed comparison agrees. For a finite list of limits report the least limit that accepts the value, or that none does. Every limit at least that high accepts it. This gives [one answer for each distinct set of verdicts](61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer).
 
 In common units, if limits are integers, the supplier can report `ceil(x)` whenever it can establish that integer. It is the least integer at least as large as `x`. Conversely, if the input is an exact integer, the recipient can compare it with `floor(c)`, the greatest integer no larger than `c`. If you round both to the nearest integer, two unequal values within one rounding interval look equal even when the input exceeds the limit. Check what the supplier can actually determine at equality ([C.29.2 §4.5](62-c-29-2---computational-formulation.md#c29245---resolve-accuracy-and-computational-limits-that-affect-the-use), §16.4 below).
 
@@ -99,7 +115,7 @@ In common units, if limits are integers, the supplier can report `ceil(x)` whene
 
 Ask what the expression enables its recipient to interpret or do, and which property enables it.
 
-A controller requirement in controlled language can state a clear bound. Typed invariants make its variables and condition explicit. An executable model enables simulation. A formal derivation can establish an invariant under declared plant assumptions. These contributions can be connected, but execution is not a required intermediate stage for every proof, and a proof does not establish the plant assumptions empirically. For example, a reviewer can read “in mode M the controller commands at most 0.06” as a bound on the command. A derivation for that output variable can settle the command limit in the model. To conclude that the fitted actuator stays within its travel limit, the reviewer also needs the plant response and the applicable initial conditions.
+A specification in controlled language can state a clear bound on a controller’s command. Typed invariants make its variables and condition explicit. An executable model enables simulation. A formal derivation can establish an invariant under declared plant assumptions. These contributions can be connected, but execution is not a required intermediate stage for every proof, and a proof does not establish the plant assumptions empirically. For example, a reviewer can read “in mode M the controller commands at most 0.06” as a bound on the command. A derivation for that output variable can settle the command limit in the model. To conclude that the fitted actuator stays within its travel limit, the reviewer also needs the plant response and the applicable initial conditions.
 
 A research conjecture can gain stable terminology, explicit predicates and an expressed argument. Each change removes a particular obstacle to examination. A mathematical conjecture may remain non-executable and unproved while being fully precise about what is conjectured.
 
@@ -132,7 +148,7 @@ The pattern favors recoverable expression properties over a universal prestige r
 | Status leakage | Approved content is assumed to have a precise interpretation. | Inspect the terms, conditions and inferences needed for the use. |
 | Tool prestige | A prover or fashionable foundation is named in place of a demonstrated property. | Inspect the expression and the relevant checking evidence. |
 | Appendix inflation | A formal annex is used to describe the whole argument as formally derived. | Assess the essential connecting inferences as well as the annex. |
-| One ladder for different capabilities | Execution, hybrid modeling and higher-order proof receive successively higher ranks. | Separate their contributions and test the receiving requirement. |
+| One ladder for different capabilities | Execution, hybrid modeling and higher-order proof receive successively higher ranks. | Try the work with each expression. Identify what the recipient can interpret, compute or check with it. |
 | Profile as one Coordinate | Several characteristics are concealed inside one atomic F slot. | Declare a slot for each Characteristic or use an ordinary structured assessment. |
 | Assessment replaces improvement | A larger scorecard is produced while a necessary predicate remains unstated. | Supply the missing expression and repeat its receiving use. |
 
@@ -155,7 +171,9 @@ A profile preserves these relations without pretending that every pair has one o
 
 | Source and scope | Contribution used here | Limit of the transfer |
 | --- | --- | --- |
-| Kuhn (2014), [A Survey and Classification of Controlled Natural Languages](https://aclanthology.org/J14-1005/), §§3–3.2 and the qualification at the end of §3.4; established classification basis. | Precision, expressiveness, naturalness and simplicity answer different questions. Even the paper's ordered summaries are deliberate simplifications rather than an overall quality ranking. | PENS classifies languages. It does not directly rate an individual episteme, and its classes are not imported as F values. |
+| Kuhn (2014), [A Survey and Classification of Controlled Natural Languages](https://aclanthology.org/J14-1005/), §§3–3.2 and the qualification at the end of §3.4. | Precision, expressiveness, naturalness and simplicity answer different questions. Section 3.1 separates recovering meaning from linguistic form and connecting symbols to the world. | PENS classifies languages. Here we judge a particular expression and recover the connection to the subject for the intended application. |
+| Cengarle, Grönniger and Rumpe (2009), [Variability within Modeling Language Definitions](https://www.se-rwth.de/publications/Variability-within-Modeling-Language-Definitions.pdf#page=3), §§2–3. | One semantic mapping can assign a model a set of systems. Different mappings for the same syntax introduce another kind of variation. | To distinguish freedom to choose from uncertainty about the rule (§4.3), also establish who can make the choice in the work. |
+| Amster et al. (2026), [claimcheck](https://arxiv.org/abs/2610.17358), §§3 and 7, preprint. | Recover what a formal statement guarantees without supplying the intended meaning, then compare the two accounts. | A test of translation can miss a loss that happened before anyone wrote the specification. For that question go back to the original work (§4.5). |
 | ter Beek et al. (2024; volume edition 2025), [Formal Methods in Industry](https://doi.org/10.1145/3689374), §§1–2.2; contemporary account of industrial formal methods. | Formal specification, verification, execution and different verification techniques have distinct roles. Formal reasoning can apply to a non-executable specification; tool choice depends on the question and available support. | The discussion principally concerns computing systems. The profile and transdisciplinary receiving-use rule here are FPF's construction, not a scale claimed by that survey. |
 | [Isabelle overview](https://isabelle.in.tum.de/overview.html), maintained tool documentation, including its HOL and LCF account. | A higher-order environment supplies formal statements and checked reasoning with substantial reusable libraries. | The availability of these capabilities does not establish that a particular submitted expression or proof has passed its required checks. |
 | [The HoTT Book](https://homotopytypetheory.org/book/), authors' description of univalent foundations; foundational source. | Univalence and higher inductive types change what can be expressed and how mathematical reasoning is organized. | A different foundation is not a higher universal formality rank. Its relevance depends on the needed structures and admitted assumptions. |
@@ -192,11 +210,11 @@ Constrained prose can stabilize interpretation and state acceptance or refusal c
 
 #### C.2.3:13.5 - Explicit predicates and constraints
 
-Typed entities, bound variables, units where applicable, domains and an interpretation make a predicate recoverable. The claim's consistency or consequence can then be examined under the declared semantics. A written formula with undefined symbols does not supply this contribution; an explicit predicate need not be executable or proved.
+To express a predicate, give its arguments and their domains, including types and units where they matter. State what has to be true of the participants for the claim about them to hold. To check “one editor is eligible for every chapter”, take a candidate and check that same person against every chapter. A failure eliminates that candidate. To check “each chapter has an eligible editor”, you may name someone anew for each (§16.2). Establish separately whether the appointments can be made together. In a formula show where each variable is bound and how the terms are interpreted. With that meaning you can investigate consistency and consequences. The truth conditions alone may leave you without a procedure to decide the question or a proof of the claim.
 
 #### C.2.3:13.6 - Executable semantics
 
-State how the interpreter proceeds and what its inputs and outputs mean. For a promised result establish that the recipient can supply the inputs, complete the computation and use its output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
+Give the rules by which the interpreter proceeds and say what the inputs and outputs mean. Distinguish these rules from a **denotational semantics**, which assigns mathematical meanings to the expressions and shows how the meanings of the parts determine that of the whole. For a deterministic program the meaning may be a partial function from inputs to outputs, with no value for an input on which it runs forever. Other tasks may require modelling failures, possible traces or several permitted results. For a promised computation, establish that the recipient can supply the inputs, complete the computation and use the output (§16.4). A run alone supplies no general invariant. A proof may need no execution.
 
 #### C.2.3:13.7 - Coupled formalisms
 
@@ -216,7 +234,7 @@ When a question needs relationships among equalities or a particular treatment o
 
 #### C.2.3:13.11 - Keeping the distinctions together
 
-A useful assessment explains which of these contributions cooperate. A controlled requirement can be related to a formal invariant and an executable model, with a derivation connecting the model to the invariant. The links carry claims of their own. Check the required link when its meaning or assumptions change; do not infer the whole connection from the presence of all three documents.
+A useful assessment explains which of these contributions cooperate. A limit stated in controlled language can be related to a formal invariant and an executable model, with a derivation connecting the model to the invariant. The links carry claims of their own. Check the required link when its meaning or assumptions change; do not infer the whole connection from the presence of all three documents.
 
 ### C.2.3:14 - Assessing formality in practice
 
@@ -230,7 +248,7 @@ A useful assessment explains which of these contributions cooperate. A controlle
 
 #### C.2.3:14.2 - Short assessment
 
-A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” Check the retry. If it can violate the postcondition, revise the procedure or reconsider the requirement with its owner before trying to prove preservation.
+A short assessment names the subject, required properties, observed basis and consequential gap. For example: “The interface condition gives typed inputs and outputs and an explicit postcondition. The procedure has executable semantics. The preservation of this postcondition across the retry branch is not expressed.” Check the retry. If a retry can violate the postcondition, try revising the procedure. If the postcondition itself is in doubt, check it against the intended use and any applicable rule. Obtain agreement for changes to promised results. Prove the postcondition only for the procedure and assumptions the argument covers.
 
 For repeated comparisons, use the same property meanings and conditions for every candidate. A compact profile can record them. Add a local rank only when its declared mapping preserves the distinctions used by the comparison.
 
@@ -276,13 +294,23 @@ A short note proposes a scaling law with stable terms and acceptance conditions 
 
 An interface specification declares preconditions, postconditions and invariants with their types and interpretation. It can be used to compare designs before an implementation exists. A faithful executable reference model adds the ability to run scenarios. A running implementation that omits the postcondition does not dominate that specification: the two expressions supply different contributions. To claim conformance, connect the implementation behavior to the required postcondition and supply the needed argument or test.
 
+**From prose through pseudocode to a program and its proof.** “All chapters need a responsible editor.” The publisher has a complete, finite, nonempty list of chapters and a complete list of eligible editors for each. One editor could take several chapters. The publisher wants to know whether it is possible to cover the book. Try a first chapter that only Anne can take and a second that only Ben can take. The answer turns on whether the same person must take both. Locate that choice in the publishing agreement or take this split assignment to whoever can decide. Seeing one editor successfully handle an earlier book would not settle it.
+
+Suppose the rule allows a separate appointment for each chapter and no choice limits another. Try to assign the chapters. An empty list leaves a chapter uncovered. Otherwise take the first person on each list. That works because appointing someone to one chapter leaves all the other lists available. For the narrower question of feasibility, pseudocode can now say “For each chapter, return no if its list is empty. After the loop return yes.” The reader needs to know that returning ends the procedure.
+
+For a tuple `eligible` of ordinary Python tuples, one per chapter, the expression `all(len(editors) > 0 for editors in eligible)` computes the verdict. With the usual built-ins, the length test denotes nonemptiness. The whole expression denotes the conjunction of those tests. Evaluation finishes on the stated finite data with sufficient resources. An assignment supplies a member of each list. Conversely, choosing the first member as above constructs an assignment whenever the expression returns true. This is a proof in words of the equivalence under the stated assumptions. Expressing the proof in a calculus and obtaining a successful check of that expression are further contributions.
+
+On the two lists naming only Anne for one chapter and only Ben for the other, the program returns true. Suppose one editor must take the book and eligibility for each chapter suffices for the whole assignment. Start with the first chapter’s list. For each remaining chapter cross off every editor missing from its list, matching people by identity. Anyone left can take the book on these assumptions. An empty remainder rules out a common editor. When different editors are allowed, a single editor is still allowed if eligible for every chapter. So the plans allowed by this policy are exactly the plans that fit at least one of our two readings. Only the policy settles the publisher’s freedom to use the split assignment. If an editor can take just one chapter, two chapters with only Anne on both lists expose a different missing constraint.
+
+Here the prose supplies a construction the Boolean program omits. The program supplies execution rules the note omits. They can be used together. Check the connection too. Treating a list that has yet to arrive as an empty list can turn a lack of information into a false refusal.
+
 #### C.2.3:16.3 - Safety controller
 
 A controller and plant model express discrete transitions, continuous evolution and the obligations connecting them. A proof of an invariant in higher-order logic can satisfy a requirement for an explicitly derived invariant under those assumptions. A checked dependent-type development can satisfy the same requirement. Choose between adequate options by compatibility, available proofs and application cost through C.19.2; there is no general requirement to replace HOL with a supposedly higher foundation. If the plant-assumption evidence is weak, retain that limitation even when the derivation is fully checked.
 
 #### C.2.3:16.4 - Decision policy
 
-A policy says that a request exceeds budget if its planned duration exceeds thirty minutes and meets this condition otherwise. For plan *p* with nonnegative real duration write `meetsBudget(p) iff plannedMinutes(p) ≤ 30`. This fixes the budget condition. **How can we automate it and later change the ceiling?**
+A request meets the time budget if its planned duration is at most thirty minutes. For plan *p* with nonnegative real duration write `meetsBudget(p) iff plannedMinutes(p) ≤ 30`. To automate that check, start by finding out how the service gets the duration. To change the ceiling later, check which comparisons the service can still make.
 
 For plans specified in whole seconds *s*, compare *s* with 1,800. For a revised limit of *c* rational minutes compare *s* with `floor(60c)` (§4.5), using arithmetic that can hold the operands and result. A failure at 30 minutes settles failure at 29. A pass leaves both 29 and 30 minutes possible. A service retaining *s* and accepting new limits can settle that question.
 
@@ -290,11 +318,11 @@ If instead the service rounds to the nearest second, 1,800 can represent both 1,
 
 What if the supplier guarantees only an interval containing the duration and can give any such interval of the requested positive rational width? Even arbitrarily narrow replies cannot guarantee an exact answer for every real duration (C.29.2 §4.5). Seek a different comparison or agree how to handle undecided cases. Changing what counts as acceptable needs a policy decision.
 
-Return to the plan. Has the input changed from planned to elapsed time? Who can notice and reopen the calculation? The formula's printed shape can survive a change in meaning. A budget verdict supplies only one eligibility condition. Permission to proceed is separate.
+Return to the plan. Trace the input to the estimate on the request or to the start and finish records. Inspect which field the service uses even when the values agree. Try planned and elapsed times on opposite sides of the limit. Identify who can notice the difference and reopen the calculation. The formula can look the same while its meaning changes. Meeting the time budget is only one condition for eligibility. Permission to proceed is separate.
 
 #### C.2.3:16.5 - Proof-bearing algorithm
 
-An algorithm's dependent type states a length-preservation property, and its term expresses a derivation under the chosen type theory. Inspect the property and term, then recover the required checking result. A separate HOL proof of the same stated property may be equally sufficient for the recipient. If a new task instead requires reasoning about higher equalities or a specific univalent construction, it changes the apparatus requirement. That new requirement does not retrospectively make the earlier sufficient derivation less rigorous.
+An algorithm's dependent type states a length-preservation property, and its term expresses a derivation under the chosen type theory. Inspect the property and term, then recover the required checking result. A separate HOL proof of the same stated property may be equally sufficient for the recipient. If a new task instead requires reasoning about higher equalities or a specific univalent construction, check whether the chosen apparatus can express those operations or provide the specified construction. The earlier derivation retains its rigour for the question it settled.
 
 #### C.2.3:16.6 - Executable ML recipe
 
@@ -304,11 +332,11 @@ A training-and-evaluation recipe declares the inputs, parameters, operations and
 
 #### C.2.3:17.1 - For authors
 
-What ambiguity, unspecified operation or missing inference prevents the intended use? Repair that contribution, keeping its link to the question. An early informal expression may already suffice.
+Try to do the reader’s work with the proposed account. At the first point where you have to choose a meaning or supply an operation or inference, show how you obtained it. If another interpretation can lead to a different answer, locate the rule or observation that settles it. Report the alternatives where the choice really is open. An early informal expression may already suffice.
 
 #### C.2.3:17.2 - For reviewers
 
-Inspect the actual argument, its terms, predicates, semantics and connections. Verify claimed checks. Distinguish a missing expression, a missing proof, weak evidence and a reading difficulty. Each calls for a different repair.
+Trace one needed conclusion to its grounds. Read each predicate in the terms of the subject. For a rule about work, say which participants would have to do what and when. Identify where the expression or its stated conventions fix the meaning, conditions and connections needed for the inference. If they do not, try another interpretation that fits. Repeat for the other conclusions in scope. Verify claimed checks. Distinguish a missing expression, a missing proof, weak evidence and a reading difficulty. Each calls for a different repair.
 
 #### C.2.3:17.3 - For integrators and assurance leads
 
@@ -331,7 +359,7 @@ Use an earlier F4 or F8 label to find the assessed expression, criteria and grou
 
 #### C.2.3:19.2 - Reuse a sufficient result
 
-Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. Replace a rank by explicit criteria or a justified threshold only within the authority to change that requirement.
+Recover what the old rank was meant to protect. Reuse an adequate assessment. For any changed basis revisit the affected properties and conclusions. To explain an earlier rank, state the criteria used. Where a rule or agreement prescribes a rank, replace it with explicit criteria or a justified threshold only if authorised to make that change.
 
 #### C.2.3:19.3 - Boundary to language-state facets
 

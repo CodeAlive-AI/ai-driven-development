@@ -49,7 +49,7 @@ If the original request needs a missing domain method, unavailable data or a dec
 
 #### CB.2:4.2 - Find the contributions needed on each side
 
-Start from the result and work backward to the participants, material and conditions that could produce it. For a help request, this normally means a recipient with a question and a contributor with relevant competence, experience or access. For a joint activity, identify the different contributions that make it worthwhile.
+Start from the result and work backward to the participants, material and conditions that could produce it. For a help request, match the question to someone with the relevant competence, experience or access. If the recipient has an account but no question yet, first agree who will frame it. Start with what they wanted to do or understand. Follow their account to a step they could not take or a conclusion they could not justify. What could someone familiar with that step show or clarify? When the recipient is learning to frame the question, let them locate the difficulty and propose what to ask before offering your version. For a joint activity, identify the different contributions that make it worthwhile.
 
 Approach potential participants with a specific reason their contribution could matter. Explain the purpose, requested preparation, likely effort, available support and limits. Ask whether they want to participate under those conditions.
 
@@ -61,7 +61,7 @@ Keep the exchange voluntary in its actual terms. A person may ask without yet be
 
 #### CB.2:4.3 - Prepare the request, material and participation conditions
 
-For a joint activity, agree what participants will do together and what each needs to prepare. When a participant seeks help, help them formulate a request a suitable contributor can act on. For a case discussion, include the situation, what has already been tried, the uncertainty or choice, the permitted material and the requested kind of response. Distinguish an observation from its interpretation. Remove detail that burdens the exchange without changing the question, while preserving conditions that change the answer.
+For a joint activity, agree what participants will do together and what each needs to prepare. When a participant seeks help, help them formulate a request a suitable contributor can act on. For a case discussion, include the situation, any earlier attempts, the uncertainty or choice, the permitted material and the requested kind of response. Distinguish an observation from its interpretation. When you shorten the account, read what remains before sending it. Could it fit cases that need different advice, findings or grounds (§4.4)? Try restoring what you omitted, including details that matter together. Could that change which question the contributor would answer or what they could justify? If you already have advice, test whether the recipient could rely on it in each case. Keep enough permitted detail for the answer and its grounds. If necessary, ask for a conditional answer the recipient can apply privately or limit the request. Omit details the contributor can spare.
 
 Confirm that the contributors have the necessary material and understand the requested result. If they need preparation, include it in their time commitment. Offer a smaller or different contribution when the whole request is too demanding. An explicit refusal or unavailable contribution is useful information about the arrangement.
 
@@ -77,11 +77,11 @@ Agree how people ask for clarification, decline a question, signal uncertainty a
 
 #### CB.2:4.4 - Facilitate the exchange where support is actually needed
 
-At the start, restate the purpose, result and limits. Use the question the recipient already brings. They may ask a colleague to develop a diagnostic question from their account, or they may be learning to frame it themselves. In the latter case give them the opportunity and support to make that choice. For a shared activity, confirm what the participants have come to do and give them the opportunity to do it. Make the relevant material available to everyone whose contribution needs it.
+At the start, restate the purpose, result and limits. Use the recipient’s question if they have one. Otherwise start from their account (§4.2). They may ask a colleague to develop a diagnostic question from their account, or they may be learning to frame it themselves. In the latter case give them the opportunity and support to make that choice. For a shared activity, confirm what the participants have come to do and give them the opportunity to do it. Make the relevant material available to everyone whose contribution needs it.
 
 Use prompting to repair a specific obstacle. Invite a qualified person to address an unanswered question, ask a contributor to explain the observation behind a conclusion, or help the recipient distinguish two incompatible suggestions. Give enough time for a response and make declining permissible. Repeated unsolicited reminders are not a substitute for an agreed contribution.
 
-When accounts differ, first ask whether the difference matters to the requested finding, action or grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If they lead to different choices, identify the condition or evidence that changes the answer. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
+When accounts differ, first ask whether the difference matters to the requested finding, action or grounds. Can the recipient justify the same step under all the explanations still possible? Both advisers might rely on the same mistaken premise. If the difference matters, trace each answer back to the observations and criteria it relies on, using what the advisers can tell you where available. Check the facts against the case and the criteria against the purpose and any rules or agreements that apply. They may be considering different configurations, using different criteria or lacking a decisive observation. Preserve a warranted unresolved result and the next source or observation needed. Do not force agreement to make the session look successful.
 
 Protect the distinction between interaction and professional action. A repairer receiving advice still needs to judge its applicability and satisfy the conditions governing the actual repair. An author owns changes to a draft. A neighbourhood volunteer can propose an action without acquiring authority over other residents.
 
@@ -139,7 +139,7 @@ The proposed live exchange lasts twenty minutes: four minutes to establish the q
 | Contributor B | 10 min | 20 min | 5 min | 35 min |
 | Organiser | 10 min | 20 min | 10 min | 40 min |
 
-The planned activity consumes 145 person-minutes. If a contributor has only twenty minutes including preparation, this arrangement does not fit that person's availability. The organiser can obtain a narrower written contribution, change the window or choose a different capable person.
+The planned activity consumes 145 person-minutes. Find twenty minutes all four can attend and check that each can fit the preparation before that meeting and the return afterwards. If a contributor has only twenty minutes including preparation, this arrangement does not fit that person's availability. The organiser can obtain a narrower written contribution, change the window or choose a different capable person.
 
 During the exchange, the two proposed next steps turn out to assume different equipment configurations. The group identifies the missing configuration fact and an authorised way for the owner to obtain it. The result is a justified information-gathering next step, not a diagnosis reached by consensus.
 

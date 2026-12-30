@@ -68,7 +68,7 @@ Require `cueNucleus` and a recoverable reason to preserve it. Use `preservationR
 
 `cueNucleus` names what is being kept visible. When several sources contribute, state what unifies their traces, tensions or contrasts into this cue; a collection of unrelated fragments supplies no common nucleus. Distinguish supplying the observation, recognizing its significance and passing on the cue. Identify the contributions that the requested attribution depends on. A participant’s own response can establish recognition even when the later intermediary is unknown. To credit independent recognition, use grounds from an occasion when the choice of distinction was left to the participant.
 
-To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? Compare what preceded that intervention with what happened when the work could continue unaided ([B.5.PI §4.1](../08-part-b---trans-disciplinary-reasoning-cluster/44-b-5-pi---initiate-inquiry-from-work.md#b5pi41---give-the-work-an-occasion-to-become-a-question)). Which difference would be worth investigating?
+To find a contrast, group observations of the same subject by a condition that might matter. Where could you find such a condition? Follow a result into its next use. Where did someone have to intervene? If possible, compare what preceded the intervention with what happened when the work could continue unaided. If no such pair is available, compare what the next operation needs with what reached it. With no known use yet, take an event you noticed and look at the same subject just before and after it ([B.5.PI §4.1](../08-part-b---trans-disciplinary-reasoning-cluster/44-b-5-pi---initiate-inquiry-from-work.md#b5pi41---give-the-work-an-occasion-to-become-a-question)). Which difference would be worth investigating?
 
 **Which observations belong together?** If the contrast depends on what happened under which condition, keep the observations and conditions fixed and try another possible pairing. Could the contrast disappear or reverse? If so, preserve enough of the correspondence to rule that out, or keep a way to recover it in time. If every admissible pairing supports the same contrast, the two lists and the constraints on their pairing can suffice for that question. Keep the scope and witnesses needed to see the contrast again, as in [the operator example](31-a-16-1---prearticulationcuepack-preserve-an-early-cue-before.md#a161131---operator-cue-pack). Its cause can remain open.
 
@@ -144,7 +144,7 @@ If an existing incident note carries this content and the source return, use it 
 
 
 #### A.16.1:13.2 - Inquiry cue pack
-For an inquiry, keep what would let another investigator see the contrast again. For the spectra in A.16 §5.2, that includes the speed paired with each spectrum. A bodily observation may need an exemplar and a contrasting observation. Preserve the cue even while the route or the need for precision repair under `A.6.P` remains open.
+For an inquiry, keep what would let another investigator see the contrast again. For the spectra in A.16 §5.2, all the reported peaks are at 50 Hz. Knowing that each recorded speed accompanies one of those spectra suffices to compare the common peak frequency with the different speeds. To recover which spectrum came from the 25 rev/s run, keep that pairing. Where peak frequencies also vary, try exchanging the pairings (§4.1) before deciding what to keep. A bodily observation may need an exemplar and a contrasting observation. Preserve the cue even while the route or the need for precision repair under `A.6.P` remains open.
 
 #### A.16.1:13.3 - Invalid publication to reject
 It is invalid to publish a cue pack and then cite it as if it were already an anomaly statement, a routed cue set, an explanatory bundle, or a control obligation. The cue pack is only the preservation form.
@@ -152,7 +152,7 @@ It is invalid to publish a cue pack and then cite it as if it were already an an
 ### A.16.1:14 - Authoring and Practitioner Checks
 
 #### A.16.1:14.1 - Author prompt
-A cue pack should answer four questions:
+Try to show another person what stood out, using the material they will have. Remove one observation and try again. If the recipient can no longer recover the contrast, its grounds or a distinction that matters to the inquiry, keep the observation or a usable way to recover it. Check proposed omissions together (§19.2). A cue pack should answer four questions:
 
 - what is being preserved?
 - why is it worth preserving now rather than losing it?

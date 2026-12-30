@@ -51,11 +51,11 @@ For a material dependency, identify who needs the contribution, why, and what mu
 
 In [iStar 2.0, §5](https://arxiv.org/html/1605.07767v3), distinguish the recipient’s reason for relying on another actor, the object of that dependence and the means the provider intends to use. Even if all three have the same name they have different roles. The recipient’s reason or the provider’s means can be left out of a view. Find out whether it is known before reasoning from its absence. An intended means alone establishes neither a promise nor performance. See [§5.3.1](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20531---what-must-the-attendant-supply).
 
-Distinguish a desired state, an action, a required entity and a quality. If the commitment specifies only a result and its required qualities, the provider can choose among permitted ways to obtain it. A requirement to perform particular work restricts that choice. Ask which condition the recipient relies on. Two recipients who use the same name for a contribution may still need different things.
+Distinguish a desired state, an action, a required entity and a quality. If the commitment specifies only a result and its required qualities, the provider can choose among permitted ways to obtain it. An applicable rule or undertaking to perform particular work restricts that choice. Trace how the recipient would use the result to see whether they also rely on the way it is produced. Two recipients who use the same name for a contribution may still need different things.
 
 **Would delivery suffice?** From records, observations or an inquiry with the parties, establish what the recipient could do with the proposed result, how the provider would supply it and what other work this would affect. If the arrangement succeeded on the provider’s terms, could the recipient still be unable to proceed? What else would they need? Would anyone lose a contribution? Follow that dependence too. Distinguish a reason the participant gave from one you inferred.
 
-Give each relationship its intended meaning, such as necessity, sufficiency under stated conditions, a favorable or adverse contribution or a quality of a provision. Which contributions are needed together? Which could replace each other, and under what operating conditions?
+Give each relationship its intended meaning, such as necessity, sufficiency under stated conditions, a favorable or adverse contribution or a quality of a provision. Start with one way the recipient could proceed. Remove a contribution and trace what would fail. Try another means there, including the support it needs. Compare the working combinations (§4.5) before calling any one contribution indispensable.
 
 #### PSDA.20:4.3 - Show the part of the model needed for the current question
 
@@ -71,7 +71,7 @@ Before replacing a set of indications by a total, try redistributing that total.
 
 Distinguish an unexamined element, an examined effect for which evidence is insufficient, a negative observation and conflicting grounds. Use the source that can support an unresolved contribution, such as a relevant participant’s stated judgement, an operating record or a specialist assessment.
 
-Return the result in the participant’s terms. What can they count on, and what still depends on someone else’s action?
+Return the result in the participant’s terms. Try the recipient’s next step with just the provision established for that occasion. Name any further action they must rely on and whose it is, or say where the supplier is still unknown.
 
 **What does a participant’s correction change?** Recover what the participant says would happen, who would experience it and why it matters to them ([PSDA.13 §4.3](29-psda-13---facilitate-decision-support-inquiry-and-preserve-m.md#psda1343---elicit-and-test-meaning-before-merging-claims)). Check which grounds support the correction. Test the revised account against each alternative, including continuing as before. More than one of the following can change.
 
@@ -87,7 +87,7 @@ Trace a surprising answer to the relationships, premises and analysis rules that
 
 When the original question omits a necessary contribution, state the required joint result and the conditions that make it possible. Explain how the dependency changes the question for the intended use. A supported account of that dependency can finish an inquiry about the original proposal. For [a different formulation of the problem](18-psda-1---generate-plural-problem-formulations.md#psda142---generate-structural-contrasts), ask what could still go wrong if the proposal succeeded. Even if every proposal succeeds, what does that enable someone to do? If that is what matters, [which other means could provide it](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents)? To [rebuild the set of alternatives](22-psda-5---generate-decision-alternatives.md#psda545---challenge-coverage-and-stop-proportionately), ask what the old formulation kept out of consideration.
 
-If the task needs another arrangement, work backward from the joint requirement. Look for feasible changes to the provider, means, timing or support. Follow [PSDA.8 §4.2.1, step 7](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network). Keep the alternative ways of providing each result. Give a shared assignment one meaning across the chosen ways. A conflict requires changing at least one of the ways that produced it. Retain combinations of changes as well as changes taken singly. Use PSDA.5 when generating alternatives needs further work. A proposed relaxation of the requirement needs the applicable authority and the conditions of the recipient’s use.
+If the task needs another arrangement, start with what the recipient needs to accomplish. Trace back which results would have to be available together. Look for feasible changes to the provider, means, timing or support. Follow [PSDA.8 §4.2.1, step 7](25-psda-8---compare-consequences-of-decision-alternatives.md#psda8421---construct-and-question-a-qualitative-consequence-network). Keep the alternative ways of providing each result. Give a shared assignment one meaning across the chosen ways. If those choices cannot work together, try a different way of providing at least one of the results. Retain combinations of changes as well as changes taken singly. Use PSDA.5 when generating alternatives needs further work. If you propose changing what will be supplied, check what the recipient could still accomplish. Where this would alter a commitment or an acceptance criterion, find out who can authorise the change. Use the existing terms until a change takes effect.
 
 Test each candidate combination under the same conditions, including competing assignments and shared resources. When a premise changes, revise the dependent conclusions and keep those still supported. Return the resulting candidate, supported rejection or open condition with the reason it matters. See [§5.3.4](36-psda-20---explore-a-situation-through-goals-and-dependencies.md#psda20534---can-the-attendant-cover-both-assignments).
 
@@ -99,7 +99,7 @@ Close when the result answers the receiving question at the required strength. R
 
 When a new fact matters, trace it to the affected premise, relationship and dependent conclusions. Keep independent results. For a needed technical result such as an accuracy bound or failure probability, use suitable existing evidence or an appropriate model. If the input or model is unavailable, identify the remaining limit.
 
-If the analysis is difficult to interpret, try a small question whose expected answer can be traced through the relationships. Check for omitted providers or intentions relevant to the claimed coverage. You can also use extreme hypothetical settings and realistic alternatives for examining a model. Their usefulness for diagnosis and their feasibility as actual plans are separate questions. If the chosen language is unfamiliar, seek or provide the preparation the task needs.
+If the analysis is difficult to interpret, try a small question whose expected answer can be traced through the relationships. Check for omitted providers or intentions relevant to the claimed coverage. You can also use extreme hypothetical settings and realistic alternatives for examining a model. Their usefulness for diagnosis and their feasibility as actual plans are separate questions. Starting with an unfamiliar diagram, use its notation guide or ask its author to read one link in each role it connects. Follow the stated provision from the supplier to the point of use. Compare the description with the assignment and, for actual supply, with what arrived. If the symbols admit several readings, keep them open until the source or the work distinguishes them.
 
 ### PSDA.20:5 - Archetypal Grounding
 
@@ -155,7 +155,7 @@ We use the distinctions in prose. A view showing only participants and external 
 
 For this car park, an overview can show “attendant supplies count”. To examine availability during a shift, open the checking task and its staffing conditions. For a whole-cost comparison, use an applicable cost account, calculate it from qualified inputs or state the cost still unknown.
 
-What if the decision is where to direct a driver? A total can settle how many free spaces remain while leaving the driver’s choice of floor open. If the only vacancy moves to another floor, the driver may have to turn the other way. What must the model retain or the driver learn in time to identify one floor with space (§4.3)? Suppose two spaces remain on different floors of a car park with floors 1, 2 and 3. It suffices to know whether floor 1 has a space. Send the driver there if it does and to floor 2 otherwise. To report the count on each floor, you may still need another observation.
+What if the decision is where to direct a driver? A total can settle how many free spaces remain while leaving the choice of floor open. If the only vacancy moves to another floor, the driver may have to turn the other way. What must the model retain or the person choosing the floor learn in time to identify one floor with space (§4.3)? Suppose the driver or the attendant giving directions makes that choice and knows that two spaces remain on different floors of a car park with floors 1, 2 and 3. If floor 1 is full, floors 2 and 3 must then have a space each. Given that information, whoever makes the choice need only learn in time whether floor 1 has a space. Choose floor 1 if it has a space and floor 2 if it is full. To report the count on each floor, you may still need another observation.
 
 ##### PSDA.20:5.3.3 - Which consequences can we compare?
 
@@ -191,7 +191,7 @@ Current guidance requires an adequate count and publication. Desk coverage requi
 
 For a bounded continuation, suppose the manager assigns a competent relief worker for this interval, verifies that no other required assignment overlaps, and provides the permitted access and existing checking procedure. In the stipulated trial the relief worker obtains and publishes a count meeting the agreed freshness and accuracy conditions, while the attendant remains at the desk. Both required contributions are supplied in this interval. This is a third proposal, A with relief. Charge the extra staffing to that proposal. For the service comparison, compare B if installed with this staffed alternative, since A as initially staffed cannot cover both duties. If relief is available only today, retain today's result and reopen the staffing question before promising tomorrow's service; the earlier investment question remains open.
 
-A different candidate might change the update interval or the information promised to drivers. That changes the service requirement, so return to whether the altered guidance remains useful and acceptable. Do not weaken the criterion silently to make the diagram succeed. An incompatible candidate can be rejected without proving that all possible arrangements fail; an unsupported candidate stays conditional. The missing contribution changes the problem (§4.5).
+A different candidate might change the update interval or the information promised to drivers. Check whether drivers could still use the guidance in time and whether the service would still deliver what it promised. A change to the promise needs authorization. Do not weaken the criterion silently to make the diagram succeed. An incompatible candidate can be rejected without proving that all possible arrangements fail; an unsupported candidate stays conditional. The missing contribution changes the problem (§4.5).
 
 In the stipulated interval the original assignments conflicted and the revised allocation supplied both services. The initial conditional comparison leaves the replacement investment open. A repaired rota can settle allocation for the interval. A cost comparison contributes to an investment question, while assignment of a checker needs a separate authorized act. Return the staffing result with its interval and the investment question with the missing evidence (§4.6).
 
@@ -208,7 +208,7 @@ Proposal bias treats the suggested technology as the problem's boundary. Agreeme
 - The selected view preserves the relationships needed for this use. If the model groups cases that need different actions or explanations, recover the distinction or give the limit on the answer.
 - Initial analysis assumptions remain distinguishable from observations, model relationships and unknown or conflicting grounds.
 - The analysis result is interpreted in the original working terms, with its limited use and any newly discovered problem stated.
-- For a candidate derived from a joint requirement, examine the whole combination under those requirements. For each combination at issue, state what the grounds establish about its feasibility or which condition remains unresolved.
+- For a proposed way to supply several contributions together, check whether each recipient could get what they need from that same arrangement when they need it. For each combination at issue, state what the grounds establish about its feasibility or which condition remains unresolved.
 - Changed assumptions or evidence reopen their dependent answers while independent results remain available. A sufficient result permits stopping.
 - When a notation or solver is chosen, its language and analysis rules are compatible and its restrictions are preserved. Actual allocation, performance, permission and empirical effects retain their own grounds.
 
@@ -216,11 +216,11 @@ Proposal bias treats the suggested technology as the problem's boundary. Agreeme
 
 | Misuse | Why it fails and what to do instead |
 | --- | --- |
-| Start by drawing every actor and goal. | A large picture can still miss the consequential question. Begin with the receiving use and add a relationship when it can change the answer. |
+| Start by drawing every actor and goal. | A large picture can still miss the consequential question. From the intended use, trace each needed result back to the work that could supply it. Add a relationship when it matters to the answer or its grounds (§4.1). |
 | Count favorable arrows or satisfied goals. | Counts hide the meaning and strength of the grounds, necessary combinations and protected conditions. Use the qualified consequence analysis and explain the returned profile. |
 | Treat a supplier name as delivered work. | A named provider may lack access, time, competence or an accepted assignment. Use evidence of delivery to claim that work was supplied. To assess a proposal, establish its needed conditions or state the gap. |
 | Interpret an assumption as a result. | “If installed” cannot establish an installation date. Retain the assumption with the conditional answer and return the missing investment or operating premise. |
-| Repair a failed model by weakening the recipient's criterion. | This changes the problem without the required decision. Compare another means or make the proposed requirement change explicit. |
+| Repair a failed model by weakening the recipient's criterion. | This changes the problem without the required decision. Compare another means or say whose criterion you propose to change and how that would affect their work. |
 | Rebuild everything after one change. | Independent results can remain valid. Follow the changed relation and its downstream reliance, reopening the boundary only when the new question requires it. |
 
 ### PSDA.20:9 - Consequences
@@ -233,7 +233,7 @@ The cost is obtaining and interpreting the relevant accounts and relationships. 
 
 Participants' intentions matter here because the same supplied entity can serve different purposes and require different conditions. Connecting provision to reasons on both sides explains why substituting a task, supplier or output can change the inquiry. Include the distinctions that affect the requested conclusion or its grounds.
 
-Forward analysis establishes what follows under stated relationships and premises. Backward inquiry identifies possible means for a joint requirement. Interpret the result in the working situation. For a proposed combination, examine the joint conditions. An unexpected result can reveal an omitted question and change the candidate response.
+Forward analysis establishes what follows under stated relationships and premises. Working back from what recipients need together suggests ways to supply the contributions. Interpret the result in the working situation. For a proposed combination, examine the joint conditions. An unexpected result can reveal an omitted question and change the candidate response.
 
 Use PSDA.3 when several model contributions must be reconciled and PSDA.8 when consequence comparison is needed, including its qualitative branch. Here the model of purposes and dependencies helps interpret the situation and refine the question. Use a sufficient existing model or a settled comparison directly.
 

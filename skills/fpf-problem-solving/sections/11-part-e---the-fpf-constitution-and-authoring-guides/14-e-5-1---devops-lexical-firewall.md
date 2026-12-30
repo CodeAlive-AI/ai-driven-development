@@ -21,7 +21,7 @@ An incidental tool dependency can force a Core concept to be revised when the to
 Apply the **Lexical Firewall** to the subject the text governs:
 
 1. **Keep abstract definitions independent of incidental machinery.**
-   A Core definition **SHALL NOT** make an unrelated tool, file format, command or deployment arrangement necessary to identify or use its conceptual subject. Describe that subject directly. Place the implementation in Tooling.
+   A Core definition **SHALL NOT** make an unrelated tool, file format, command or deployment arrangement necessary to identify or use its conceptual subject. Follow a result back to the inputs and operations the tool uses. Where you can, try the same task with a different tool or by hand. Where you must choose a unit, rounding rule or other setting, check what the tool supplied silently and whether the task requires that choice. Describe the subject and any required conditions directly. Place the implementation in Tooling.
 
 2. **Retain the syntax needed to test conformance of a concrete subject.**
    When a rule governs a publication form, protocol or grammar, it **MAY** state the exact syntax needed to apply that subject's conformance condition. Name the subject and its edition or use boundary. The exception applies only where replacing the syntax with a conceptual alias would remove an operative condition.

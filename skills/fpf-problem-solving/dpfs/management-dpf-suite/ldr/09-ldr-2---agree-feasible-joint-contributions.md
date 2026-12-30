@@ -48,11 +48,11 @@ Which part of a demand could change while the protected result remained attainab
 
 Use the domain method to establish whether a proposed means is necessary. B.5.QD.CF helps reconsider conflicting assumptions where an assumed necessity creates the impasse. D.4 helps when the conflict concerns value premises and acceptable consequences.
 
-What can each party still do without this agreement? Check what is still owed and what could release each party. Could they continue as before, find another provider, narrow the work, delay it or withdraw? Which alternative could you actually secure? Can you improve it? Ask how the others see their best alternatives. A party may have no acceptable fallback. That pressure cannot make an impossible proposal feasible.
+What can each party still do without this agreement? Check what is still owed and what could release each party. Could they continue as before, find another provider, narrow the work, delay it or withdraw? For each alternative, check the means, permissions and time you could secure without the new agreement. Look for a step that would make an alternative possible, such as securing missing help. Check that you could take it without this agreement. Compare the attainable outcomes on your own priorities. Ask how the others see their best alternatives. A party may have no acceptable fallback. That pressure cannot make an impossible proposal feasible.
 
 #### LDR.2:4.3 - Construct whole alternatives before requesting commitment
 
-Agree to explore possibilities without committing. Where do the parties value two issues differently? Try giving each more of what matters most to them in exchange for something they can more readily concede (§5.3). Combine changes in scope, timing, performer, support, sequence, price or burden. Explain how the contributions fit in each complete proposal. Keep materially different feasible options open while comparing them is worth the cost and delay.
+Agree to explore possibilities without committing. Let each party name a change it particularly wants and a term it could more easily vary. Match a gain for one with a change the other could make. Try giving each more of what matters most to them in exchange for something they can more readily concede (§5.3). Combine changes in scope, timing, performer, support, sequence, price or burden. Explain how the contributions fit in each complete proposal. Keep materially different feasible options open while comparing them is worth the cost and delay.
 
 For each proposal, follow the needed result backwards to its inputs and enabling conditions. Then follow each promised contribution forward. Who receives it? What else does it consume? Include any displaced receiver in the comparison and obtain any agreement needed to change what they receive.
 
@@ -98,7 +98,7 @@ Give the receiving practitioners the accepted conditions and unresolved matters.
 
 For an order to reach agreement, return the feasible terms accepted by those whose assent they require, with any condition still to be met. If the order includes an effective start or delivery, obtain the acts that put it into effect and carry the contributions through to their receivers. LDR.4 helps arrange the first handover.
 
-Agree how to check fulfilment, report changes and resolve disputes. Who must tell whom about a loss, and by when could they still act? Who can supply a substitute? Who must reconsider dependent terms? When support disappears, trace what depends on it (§4.6). Check which substitutes, dates or changes of scope the existing agreement already permits. For a change outside those terms, obtain the decision or renewed agreement needed from those entitled to make it.
+Agree how to check fulfilment, report changes and resolve disputes. Work back from the result at risk. Look for a substitute and allow time to secure it or for the affected parties to reconsider terms. Agree who can detect a loss, who must be told and how early the warning must arrive for them to act. When support disappears, trace what depends on it (§4.6). Check which substitutes, dates or changes of scope the existing agreement already permits. For a change outside those terms, obtain the decision or renewed agreement needed from those entitled to make it.
 
 Preserve unaffected results and commitments. Which findings still apply under their original conditions? What would actually release a party from an existing obligation? If no feasible accepted alternative remains, return that impasse to the responsible decision makers before anyone relies on the unsupported work (§5.2).
 
@@ -116,7 +116,7 @@ Compare the new arrangement's setup, integration, computation, exceptions, overs
 
 Suppose a customer asks for a complete interface by day 20. The engineer cannot obtain evidence for automatic control before day 28. After preserving the old service, support has sixteen hours weekly available for change; eight are already allocated to an internal improvement.
 
-The participants recover the actual day-20 need: usable daily data without interrupting production. The customer's authorized representative accepts that automatic control can be considered later. The service owner protects current service, the improvement owner controls any displacement, the engineer supplies technical judgement and the provider commits its own support. Operators contribute the conditions for actual use. If automatic control itself were required by day 20, a read-only interface would fail the test in §4.2.
+The participants trace what the customer will do with the interface on day 20. They establish that the customer needs usable daily data by then without interrupting production. The customer's authorized representative accepts that automatic control can be considered later. The service owner protects current service, the improvement owner controls any displacement, the engineer supplies technical judgement and the provider commits its own support. Operators explain which records they use each day and what must keep running while they obtain them. If automatic control itself were required by day 20, a read-only interface would fail the test in §4.2.
 
 They consider full control on day 20, postponing all value, and a read-only first configuration. The first lacks evidence; the second fails the customer's accepted need. The limited configuration needs a technical answer and a support offer. The authorized parties fund a probe asking whether it returns the required records without sending control commands or interrupting the old service. The permission covers the probe alone.
 
@@ -157,7 +157,7 @@ The method favours mutually workable proposals. That can hide unequal power or t
 A conforming use explains:
 
 - the receiving result, necessary parties and actual representation or authority;
-- the conditions protected by their demands and serious alternatives to agreement;
+- the results the parties seek through their demands, any binding terms and serious alternatives to agreement;
 - whole proposals with material benefits, burdens and dependencies;
 - the domain grounds and joint feasibility of the commitments, including any choices each party retains and the means to honour them;
 - the work and limit of any inquiry used to resolve uncertainty;

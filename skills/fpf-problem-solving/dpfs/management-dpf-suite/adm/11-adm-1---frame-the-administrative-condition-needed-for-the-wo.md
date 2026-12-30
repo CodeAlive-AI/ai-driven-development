@@ -33,7 +33,7 @@ These pressures favour a small explicit question. Expand it only where a missing
 
 #### ADM.1:4.1 - Recover the needed condition from the request
 
-Identify the participant’s intended work and the condition needed for it from the request or existing account. Resolve unclear points from the available evidence or ask the participant when their contribution is needed. Find out who may choose the means. If the researcher needs to read the archive and the terms leave the route open, an authorized reading room can suffice. A grant may require the researcher to use a named account. Establish who must supply it. If the service accepted an order to create it, that provision is due even when the reading room is available.
+Read the request or existing account for the work the participant intends to do. If it names only a means, locate the step that would use it. Try that step without the means or with a permitted substitute to find out which result the participant needs. Check any separate order for the means itself. Resolve unclear points from the available evidence or ask the participant when their contribution is needed. Find out who may choose the means. If the researcher needs to read the archive and the terms leave the route open, an authorized reading room can suffice. A grant may require the researcher to use a named account. Establish who must supply it. If the service accepted an order to create it, that provision is due even when the reading room is available.
 
 Identify what would complete each commissioned contribution. For archive work this may be permitted read access for the named researcher during the necessary interval. For a journey it may be authorized travel with usable transport and accommodation. Include conditions that determine whether or how the recipient can use the service.
 
@@ -41,7 +41,7 @@ Distinguish the condition from its usual evidence. A booking confirmation suppor
 
 #### ADM.1:4.2 - Separate the subjects hidden by the label
 
-For each completion or failure statement, ask what happened to what. “The trip succeeded” could concern the journey, the negotiating work, the administrative case or the records supporting expense settlement. State the relevant subject and its result before combining the statements.
+For each report of completion or failure, trace who did what to which subject and what would count as completion for that work. Try varying one outcome while keeping another fixed. A traveller can complete the journey and still fail to reach a deal. “The trip succeeded” could concern the journey, the negotiating work, the administrative case or the records supporting expense settlement. State the relevant subject and its result before combining the statements.
 
 Use a short comparison when several meanings are active. Different subjects may have an enabling relation, a contribution relation or some other connection. Determine that connection from the actual work. If the statements instead concern one event from different participants' positions, use ADM.4 to preserve their correct correspondence.
 
@@ -49,11 +49,11 @@ When an operations account is genuinely unclear about cases, work, resources or 
 
 #### ADM.1:4.3 - Bound the administrative promise
 
-Name the participant who needs the condition, the provider or providers expected to supply it, the relevant time and the supplied conditions for its use. Recover the applicable authority or eligibility through ADM.2 only when it is unresolved. Use ADM.3 when timing or change affects the answer.
+Name the participant, what they need to do and by when. Identify what would enable that use, which providers could supply it and what, if anything, each already owes under the applicable terms. Recover the applicable authority or eligibility through ADM.2 only when it is unresolved. Use ADM.3 when timing or change affects the answer.
 
 Write a first result in ordinary language, for example:
 
-> The archive service needs to provide Mara with usable, permitted read access to collection R by 25 September so that she can prepare experiment E. The archive owner decides eligibility; the access provider supplies the technical means. The experiment's outcome remains with the research team.
+> To prepare experiment E, Mara needs to be able and permitted to read collection R by 25 September. She has asked the archive service for access. The archive owner decides eligibility. The access provider supplies the technical means. The experiment's outcome remains with the research team.
 
 That statement is sufficient to locate the next service or eligibility question. It need not become a new form. If the provider is unknown, identify the missing responsibility and, when known, the service owner able to establish it.
 
@@ -100,7 +100,7 @@ For the actual enabling question, examine whether:
 1. The participant's intended work, the result due and any separately required action or form are identifiable in ordinary language.
 2. Each completion or failure claim refers to the relevant subject.
 3. The recipient, provider, needed time and conditions on which the requested use depends are supplied or named as unresolved.
-4. Evidence such as an approval or provider message is interpreted against the promised condition.
+4. Evidence such as an approval or provider message is interpreted for what it establishes about the requested use and any promised provision.
 5. An adequate ordinary request can proceed. Any remaining fact can be investigated locally or requested from a competent source. A missing decision goes to its holder, or the result identifies the missing responsibility.
 
 These questions assess the framing. Whether the service was actually supplied requires evidence of that result under its applicable conditions.

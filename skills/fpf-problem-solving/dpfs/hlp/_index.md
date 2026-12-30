@@ -6,7 +6,7 @@ A pattern language for sustaining health while people keep, recover or develop t
 
 - **Version:** 27 December 2026
 - **Edition:** 1
-- **Status:** Draft
+- **Status:** Stable
 - **Publication:** [FPF Library — Health and Life Participation](_index.md)
 
 Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
@@ -17,9 +17,9 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](06-hlp-1---keep-recover-or-develop-an-ability-to-take-part.md) | Draft | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
-| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](07-hlp-2---develop-performance-while-protecting-the-next-attemp.md) | Draft | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
-| 3 | [HLP.3 - Choose Prevention That Preserves Participation](08-hlp-3---choose-prevention-that-preserves-participation.md) | Draft | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
+| 1 | [HLP.1 - Keep, Recover or Develop an Ability to Take Part](06-hlp-1---keep-recover-or-develop-an-ability-to-take-part.md) | Stable | What do I want to keep doing, regain or learn? | The person’s aims, opportunities, health and available support. |
+| 2 | [HLP.2 - Develop Performance While Protecting the Next Attempt](07-hlp-2---develop-performance-while-protecting-the-next-attemp.md) | Stable | Can I meet a new demand and be ready when it recurs? | The activity, its demands and recovery between attempts. See HLP.1 for wider participation. |
+| 3 | [HLP.3 - Choose Prevention That Preserves Participation](08-hlp-3---choose-prevention-that-preserves-participation.md) | Stable | Could prevention itself limit participation? Whose outcomes are still unknown? | The people concerned, what can still change and what can be observed. See C.25 §19.3 for joint outcomes. |
 
 # Health and Life Participation DPF Readme
 

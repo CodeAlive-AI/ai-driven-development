@@ -41,7 +41,7 @@ Choose one action worth repeating. Find out when the opportunity arises, whether
 
 #### CB.12:4.1 - Agree what is worth repeating
 
-Begin with the participant's receiving need and a concrete action. “Visit the community more” gives no reason to prefer one visit to another. “When a peer's answer has been tried, return the result so that the advice can be corrected” names useful work and a relevant occasion.
+Start with what the participant wants to obtain or help someone else do. If the action is still unclear, work back from the occasion when that result would help. Find what the person could request, supply or try then, and what would have to happen earlier (§4.2). “Visit the community more” gives no reason to prefer one visit to another. “When a peer's answer has been tried, return the result so that the advice can be corrected” names useful work and a relevant occasion.
 
 Establish what would make one episode complete. The result may be an applicable answer found, a permitted question sent, a contribution returned to its recipient or a bounded period of valued shared activity. It need not be a public post.
 
@@ -66,7 +66,7 @@ Keep four questions distinct:
 
 Ask for the participant's account rather than inferring a motive from silence. A person who reads an applicable answer without posting may have completed the wanted action. A daily visitor may be unable to obtain help.
 
-If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, look for a change that separates the explanations. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
+If the same support is useful under the remaining explanations, the person can select it now. When the cause matters, trace each explanation to a step where you would expect different observations. If the same aid could affect two successive steps, consider an agreed comparison at the second step. Wait until the first is complete before offering the aid, and compare with otherwise similar occasions without it where that is acceptable. A link at case closure can both remind participants to report and save a search. To examine the search, wait until participants have decided to report before offering a link in one condition. Compare finding the discussion with and without that aid. Keep the other relevant conditions comparable. If nobody can answer, sending more reminders would leave that difficulty intact.
 
 If the expected benefit is unclear, ask what the person hoped the episode would settle and what remained afterwards. Compare plausible results rather than selecting a reward in advance. A maintained explanation may settle one question; another needs a peer to inspect unfamiliar conditions; a desired social encounter can have a different useful result. Agree a small trial of the relevant alternative using the applicable guidance in CB.1 and CB.5, then use the person's account and the receiving result to decide whether the original action is still worth repeating.
 
@@ -76,11 +76,11 @@ HCD.3 supplies a fuller comparison when a possible human capability limitation i
 
 #### CB.12:4.3 - Build an occasion, action and return that fit together
 
-Choose an occasion the participant can recognise in their work. It may be an existing event, a relevant state of the case or a selected point in the day. Explain the action in terms that remain intelligible there. A person finishing a diagnostic comparison needs the route for returning that comparison, not an unrelated invitation to browse.
+Find when the person first has what they need to act and how late they can start and still finish. Look in that interval for something they can recognise in their work. Check for similar occasions when the action would be premature or pointless. It may be an existing event, a relevant state of the case or a selected point in the day. Explain the action in terms that remain intelligible there. A person finishing a diagnostic comparison needs the route for returning that comparison, not an unrelated invitation to browse.
 
 Make the beginning easy without deleting the work needed for a useful result. Put the relevant reference, permitted question route or return location where it is needed. Pre-fill stable information when that is appropriate, while leaving the person to inspect and supply the case-specific content. A one-click response is inadequate if the receiving use needs a distinction it omits.
 
-Prepare completion conditions as well as the starting cue. The person may need a quiet interval, available material, usable access or a respondent within a certain window. Walk through one episode under those conditions. If the expected response cannot be supplied, change the promise or obtain provision before inviting repetition.
+Prepare completion conditions as well as the starting cue. The person may need a quiet interval, available material, usable access or a respondent within a certain window. Walk through one episode under those conditions. If the expected response cannot be supplied, obtain support or adjust the offer before inviting repetition. If a response is already owed, check who may change the promise and what remains due (CB.9 §4.6).
 
 Specify a realistic fallback. When the planned time disappears, use another feasible occasion if that still serves the result. When the case contains protected information, use an authorised route. When the wanted result is no longer relevant, omit the action. A fallback should preserve the purpose rather than preserve a participation count.
 
@@ -104,7 +104,7 @@ An organiser may also recognise a contribution through CB.6. Keep that response 
 
 Choose an observation opportunity from when the relevant occasion arises and the decision being made. A daily task can produce several observations soon. An uncommon fault may take longer. Do not manufacture irrelevant activity to fill an observation calendar.
 
-Within the agreed permissions, retain only what the decision, the inquiry or an existing commitment requires. Ask whether the relevant occasion occurred, whether the person noticed and acted, what support was present, whether the intended result was obtained, and what burden the episode imposed. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
+Within the agreed permissions, retain only what the decision, the inquiry or an existing commitment requires. Find occasions from the work itself (§4.2). To study unaided recognition, let the person respond before asking about the occasion. Compare their account with what they did, the support available and used, the result and the effort involved. Silence can leave recognition undecided. A missed occasion, a justified decision not to act and an unfinished attempt should not become the same failure count.
 
 Compare the episodes with the expected connection. If the person notices the occasion but cannot finish, repair completion conditions. If they complete the action but receive no useful result, repair the contribution or reconsider the action. If they do not notice an otherwise feasible occasion, change the cue or agreed support. If the person no longer wants the result, reconsider the arrangement with them.
 
@@ -122,7 +122,7 @@ After absence or a role change, recover the current need and conditions before r
 
 Where continued professional development is the purpose, HCD.15 supplies the fuller arrangement for later-work triggers, contribution ownership, evidence and reassessment. Its professional criteria govern that result. A repeated community action can support the arrangement without establishing capability by itself.
 
-Stop the support when the person declines it, the result no longer matters, the burden is unacceptable or the necessary contribution cannot be provided. Turn off the agreed reminders, clarify any remaining accepted commitment and preserve access to useful material where its terms allow. If another person has relied on a continuing contribution, arrange a handover or revise that promise through its owner.
+Stop the support when the person declines it, the result no longer matters, the burden is unacceptable or the necessary contribution cannot be provided. Turn off the agreed reminders, clarify any remaining accepted commitment and preserve access to useful material where its terms allow. If another person has relied on a continuing contribution, arrange a handover where permitted. For any change to a promise, follow the agreed terms or obtain the affected parties’ agreement (CB.9 §4.6).
 
 On closing the arrangement, explain what remains available, what has ended and how the person can return if a new need arises.
 

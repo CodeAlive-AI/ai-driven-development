@@ -38,4 +38,4 @@ In the [population and researcher case](54-psda-application-2---app-psd-02-devel
 
 ### PSDA.Application:6.6 - What the contrast preserves
 
-In each branch identify the subject, requested contribution, horizon, protections and source limits. To use a mastery assessment, mandate, benchmark, calibration or research finding in another branch, establish what makes it applicable there. If a premise is missing, return the narrower supported claim, request an attainable missing result if warranted, or explain why the requested advice cannot be given.
+In each branch identify the subject, requested contribution, horizon, protections and source limits. To use a mastery assessment, mandate, benchmark, calibration or research finding in another branch, identify the step or conclusion it supported and check the conditions that made it usable. For instance, match the experiments to the calibration range. A free slot alone tells you nothing about that match. If a premise is missing, return the narrower supported claim, request an attainable missing result if warranted, or explain why the requested advice cannot be given.

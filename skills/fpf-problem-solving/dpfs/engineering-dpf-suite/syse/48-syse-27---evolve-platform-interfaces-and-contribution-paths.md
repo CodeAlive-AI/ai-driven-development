@@ -6,7 +6,7 @@
 
 ### SYSE.27:1 - Problem frame
 
-Use this pattern when independent changes by platform users, contributors or providers can break a supported interaction, or when every useful variation waits for one central team to implement it. Start with one proposed change and the actual consumers whose result it can alter. Recover the interface they use, the behavior they rely on and the contribution they need to make.
+Use this pattern when independent changes by platform users, contributors or providers can break a supported interaction, or when every useful variation waits for one central team to implement it. Start with one proposed change. If there is none yet, take a variation waiting for the central team and trace what the contributor would have to change to make it work. Include the consumers whose results could be affected. Recover the interface they use, the behavior they rely on and the contribution they need to make.
 
 An interface can be an API, configuration format, template, physical connection or agreed exchange between operators. Can users still obtain the result they rely on after the proposed change? If a change is needed, decide which form to support and what to do for affected consumers. When others will contribute, give them a way to test their proposals against those uses.
 
@@ -33,7 +33,7 @@ Start with the decision about the receiving use. A compatibility assessment can 
 
 #### SYSE.27:4.1 - Recover the consumed behavior
 
-Identify the actual users and versions in use, including infrequent consumers and retained templates that may run later. Read the requests and results they rely on: meaning, units, defaults, supported limits, error behavior, configuration and relevant timing conditions. Names and type signatures alone may hide the consequential contract.
+Trace calls and deliveries to actual users and versions. Compare these with commitments, installed copies, recovery plans and retained templates. Some consumers may have made no recent call. Read the requests and results they rely on: meaning, units, defaults, supported limits, error behavior, configuration and relevant timing conditions. Names and type signatures alone may hide the consequential contract.
 
 Start with a choice the consumer can make today. Would the same input still select the intended operation, on the intended subject and within the available time? Can the consumer still distinguish success from a failure that calls for a different response? For each affected use, compare what the consumer can request, observe and do before and after the change. Keep internal choices open where they leave those results intact. If information about some users is missing, say which uses remain in doubt.
 
@@ -53,11 +53,11 @@ Where the agreement leaves room for interpretation, examine how people and autom
 | Explicit versioned break | The new result cannot preserve the old promise. | Name affected consumers, coexistence and the migration/recovery question. |
 | Refusal or outside route | The contribution is not justified or cannot be supported under the current conditions. | Give an actionable reason and a permitted alternative that serves this use or a statement of what remains missing. |
 
-**Can a translation preserve the user’s choices?** Take two requests that the consumer needs the provider to handle differently. Could the proposed interface express both? If the provider receives identical inputs, check whether it has other information that tells them apart. Where a necessary distinction would be lost, preserve it in the interface, obtain it elsewhere or exclude that use from the proposed translation. Check the reverse journey too. Can the consumer tell from the returned result which action to take? Even a lossless translation of the request can leave a change in the physical effect, timing or behaviour on failure. Choose the version label after establishing what the change preserves.
+**Can a translation preserve the user’s choices?** Work back from two different effects the user needs. Vary the input that selects between them. Conversely, try varying a result across a limit that changes what the user should do. Trace each difference through the exchange. For two requests that require different handling, compare what reaches the provider. Could the proposed interface express both? If the provider receives identical inputs, check whether it has other information that tells them apart. Where a necessary distinction would be lost, preserve it in the interface, obtain it elsewhere or exclude that use from the proposed translation. Check the reverse journey too. Can the consumer tell from the returned result which action to take? Even a lossless translation of the request can leave a change in the physical effect, timing or behaviour on failure. Choose the version label after establishing what the change preserves.
 
 **Will the interface work across all the promised uses?** A pair of requests can disprove compatibility. To establish it, consider every request the offer permits. One argument can cover a whole range. Given the request and the other facts available when the provider has to act, which uses are still possible? Find a response the provider can give that serves the whole group (SYSE.26 §4.2). Repeat from the consumer’s side with each possible return and the information the consumer already has. Include silence where a reply can arrive too late. If both participants have to adapt, try writing instructions for each using only what that participant can know. Check them together across the permitted choices ([SYSE.53:4.5](51-syse-53---resolve-a-usable-composition-of-independently-rele.md#syse5345---obtain-a-witness-or-a-justified-search-return)).
 
-To find what contributors may vary independently, hold fixed the results other users rely on. Which parameters or procedures can change while preserving those results? Negotiate any change of meaning with the parties to the agreement.
+To find what contributors may vary independently, trace the requested variation to the parameter or procedure that controls it. Follow its other effects into the uses from §4.1. Try it together with other changes contributors may make independently. Keep a choice open only to the extent that the promised results and the results those users rely on remain available. Negotiate any change of meaning with the parties to the agreement.
 
 Compare the shared core with a maintained adapter, a separate supported profile and a private outside route. Frequent variation with stable common behavior can justify a shared extension; a rare specialist use may cost less to support separately. Include who will understand, test, repair and retire the extension. Reuse of code is not enough if every use still requires a central expert to establish its applicability.
 
@@ -143,7 +143,7 @@ Active consumers and easy demonstrations are easier to see than dormant recovery
 | Misuse | Repair |
 | --- | --- |
 | A matching signature is called compatible. | Compare units, defaults, failure behavior and the user's returned result. |
-| Every variation becomes a central-team ticket. | Select a bounded maintained contribution point where independent contributions justify it. |
+| Every variation becomes a central-team ticket. | Compare a requested variation with the work as it stands. Which parameter or procedure could a contributor change without losing a result other users rely on (§4.2)? Support changes at a defined boundary if the benefit warrants maintaining it (§4.3). |
 | Every variation becomes a plugin. | Compare a small parameter, composition or outside route before adding an open-ended mechanism. |
 | A passing contribution test licenses rollout. | Identify who can accept the technical change and who can authorize rollout, the support conditions, and which configuration will reach the consumer. |
 

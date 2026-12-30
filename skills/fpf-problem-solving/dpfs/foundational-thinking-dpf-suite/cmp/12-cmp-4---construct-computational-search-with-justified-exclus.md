@@ -39,7 +39,7 @@ The exclusion must concern every relevant completion represented by the omitted 
 
 Decide what counts as one complete candidate and how to check admissibility. Do you need a feasible witness, just the optimum value, one optimal witness, every optimum, a count or a counterexample? For optimization, state the criterion and its direction. For enumeration or counting, decide when two constructions represent the same answer.
 
-Choose a representation `s` of partial choices. Explain which complete candidates it represents and what information is still undecided. Include past choices when they change future feasibility or cost. If several histories have the same remaining question, CMP.3 can share that question while preserving the history-dependent contribution.
+Try building a candidate one decision at a time. At a pause, vary the earlier decisions. Keep enough in the representation `s` to reconstruct the required answer and to recognise what can still be added, at what cost. Explain which complete candidates it represents and what information is still undecided. Include past choices when they change future feasibility or cost. If several histories have the same remaining question, CMP.3 can share that question while preserving the history-dependent contribution.
 
 Start with a state covering the full question. Pick an undecided choice and give a child to each remaining possibility. For any required completion, show which child can still produce it. When a partial choice can itself finish the job, consider stopping there **as well as** extending it. An answer available now may leave longer answers to find.
 
@@ -100,7 +100,7 @@ The resulting groups preserve that row's answer and availability after every con
 
 **What survives a change?** With unchanged instructions, try the new goal on the retained columns. Do the recorded states still determine success for every input? Are the distinctions dropped when merging columns still irrelevant? Rebuild any lost alternatives the new goal needs. Even if the old mergers remain valid, a stop at the first success may have left columns unexplored.
 
-**For a revised task**, recover any new fact that can affect the answer before reusing an earlier exclusion. If you grouped programs by tests on a sample, a new input can separate old groups. Retain enough to recover candidates or regenerate them before ruling out a solution on the enlarged domain. Compare the cost of keeping alternatives with the cost and feasibility of rebuilding them ([CMP.10:4.3](18-cmp-10---choose-a-computational-representation-for-its-acces.md#cmp1043---construct-operations-from-the-representations-structure)).
+**For a revised task**, check which premises an earlier exclusion used. Reuse it where those premises still hold. If you grouped programs by tests on a sample, a new input can separate members of an old group. Before ruling out a solution on the enlarged domain, recover or regenerate any candidates whose exclusion you can no longer justify. Compare the cost of keeping alternatives with the cost and feasibility of rebuilding them ([CMP.10:4.3](18-cmp-10---choose-a-computational-representation-for-its-acces.md#cmp1043---construct-operations-from-the-representations-structure)).
 
 #### CMP.4:4.4 - Choose the exploration order for the next useful result
 
@@ -141,7 +141,7 @@ Check the conclusion against the requested output. Changing the request from one
 
 Choose a subset of three items within capacity 5. Their `(weight,value)` pairs are `A=(4,7)`, `B=(3,5)` and `C=(2,3)`. Values and weights are positive integers. A partial state fixes which items are included or excluded; the next undecided item supplies the two covering extensions.
 
-An initial candidate `{A}` is admissible with value 7. To bound the root, allow fractions of items. Filling by value per weight takes A and one third of B, giving `7+5/3=26/3`. To establish that this is an upper bound, let a, b and c be the selected fractions. For `0≤a,b,c≤1` and `4a+3b+2c≤5`,
+An initial candidate `{A}` is admissible with value 7. To bound the root, allow fractions of items. Filling by value per weight takes A and one third of B, giving `7+5/3=26/3`. To derive a bound, price each unit of weight at the last item’s rate, B’s `5/3`. A can contribute more per unit, up to its full allowance. C contributes less. To check the bound, let a, b and c be the selected fractions. For `0≤a,b,c≤1` and `4a+3b+2c≤5`,
 
 `7a+5b+3c=(5/3)*(4a+3b+2c)+a/3-c/3≤25/3+1/3=26/3`.
 

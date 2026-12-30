@@ -54,7 +54,7 @@ Choose the extent of the programme from the results its participants mean to obt
 
 These are alternatives to compare, not mandatory stages. Wider repeatable work may include several groups and individual exceptions; it need not be fully automated. Broad individual work can finish with a small remaining problem that needs only a limited programme. A shared group can dissolve when its common basis no longer holds.
 
-For each proposed group, identify a result of preparation that every member can use under their own conditions. Which differences require local changes, and would any change invalidate the preparation for another member? Check the entire group. Finding something each pair can share does not ensure that the same contribution serves them all. Keep separate arrangements as alternatives (§§4.3–4.5, §5.1).
+Compare what you would prepare separately for each member. Try preparing the repeated part once, keeping customer-specific details separate. Check that every member can use that result on their own terms. Which differences require local changes, and would any change invalidate the preparation for another member? Check the entire group. Finding something each pair can share does not ensure that the same contribution serves them all. Keep separate arrangements as alternatives (§§4.3–4.5, §5.1).
 
 #### MKT.14:4.3 - Construct the reusable contribution and its permitted adaptations
 
@@ -92,7 +92,7 @@ Use existing commitments within their scope and obtain any further resource or c
 
 Keep enough current information to act: the opportunity, supported useful result, present conditions, performed work, response, next action and its recipient. Preserve the reason for a stop or delay. Do not translate silence into refusal or a first purchase into achieved benefit without the relevant observation.
 
-For each participant, ask which decision or explanation the information must support and what could change it or its grounds. Compare the distinguishing facts with what the proposed report and the participant's other information would establish in time. Keep a common report where it serves them all. Supply the missing distinctions to those who need them (§5.2).
+For each participant, ask which decision or explanation the information must support and what could change it or its grounds. Work back from what each possible action or explanation needs. Try varying those facts, including any linked changes, while keeping the report and the other information available in time unchanged. A single signal of interest could describe a request for an explanation or for a booking (§5.2). To rely on a common report, check that each recipient can act or explain as needed in every case the programme covers, using just what they will know at the time. Supply the missing distinctions to those who need them (§5.2).
 
 Compare the observed result and whole burden with the proposed programme. Use [MKT.10](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md) when a decision or a claim about the programme depends on its causal contribution; descriptive progress is sufficient for some operational adjustments. Use [MKT.13](28-mkt-13---test-commercial-model-repeatability-and-deployment.md) before expanding a model whose ordinary repeatability or sustaining conditions remain uncertain.
 
@@ -112,7 +112,7 @@ In this constructed case, a provider considers Sever, Vector and Luch. Inquiry w
 
 The first two opportunities share compatible permitted input formats and a limited batch result. A rejected sample must be replaced before scheduling. Their permissions and commitments remain separate. For the other two, the programme owner must decide how to proceed about integration. Sever needs it within the two weeks. Engineering establishes that no permitted integration can be ready by then, so the owner declines that opportunity for this period. Luch can start later. Its technical owner has qualified an existing connector for the permitted inputs and supplied a feasible date for configuration. The programme owner recommends that route to Luch and states the remaining local authorisation. Both decisions and their reasons reach the respective recipients within the two weeks. Agreement to buy or deployment of the connector would be further work.
 
-The provider can reuse an anonymised demonstration, the explanation of its observation conditions, and preparation of the two customer-facing teams. Each customer retains its own sample, permission, agreed result, price, responsible participants and stopping condition. MKT.9 supplies the supported trial variant; MKT.11 joins it to the receiving analysts and support. Under §§4.2–4.3 check the same demonstration against both trials. A second demonstration that worked only for the other client would change what could be saved.
+Assume the provider has checked that the anonymised demonstration and the account of how the observations were made may be used with both customers (§4.3). The provider can reuse them and share the preparation of the two customer-facing teams. Each customer retains its own sample, permission, agreed result, price, responsible participants and stopping condition. MKT.9 supplies the supported trial variant; MKT.11 joins it to the receiving analysts and support. Under §§4.2–4.3 check the same demonstration against both trials. A second demonstration that worked only for the other client would change what could be saved.
 
 The team compares complete alternatives for the same result. Forty additional person-hours are available over the two-week window after continuing service has been accounted for. The following numbers are illustrative planning inputs, not an empirical claim about account-based marketing.
 
@@ -128,7 +128,7 @@ Sharing saves six hours of preparation while adding two hours of coordination, a
 
 Suppose an additional mandatory exception would require eight hours. The shared alternative now needs 48 hours. The team reduces scope by agreement, reschedules or obtains another qualified contribution before making the affected promise. Automatically generating cheaper emails does not remove the eight hours needed to handle the exception.
 
-Other changes reopen different parts. If Vector still wants the limited trial but requires different customer-local preparation, obtain the feasible preparation conditions and rebuild the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. If Luch later obtains the missing integration contribution, it can return for selection and capacity qualification; availability alone does not put it into the current two trials. If one trial succeeds, the other opportunities retain their own evidence and continuation.
+Other changes reopen different parts. If Vector still wants the limited trial but needs different preparation, trace the affected step with its staff. Establish what they could supply by the trial date and what the provider would have to do separately. Recheck which preparation still serves both customers and rebuild the complete programme comparison. If Vector instead refuses the service method or its required data use, reopen the opportunity and offer before deciding whether a trial remains possible. If Luch later obtains the missing integration contribution, it can return for selection and capacity qualification; availability alone does not put it into the current two trials. If one trial succeeds, the other opportunities retain their own evidence and continuation.
 
 #### MKT.14:5.2 - Repeatable actions with different receiving work
 
@@ -156,7 +156,7 @@ Prestigious names, easy contacts and visible engagement can displace less conspi
 
 | Anti-pattern | Correction |
 | --- | --- |
-| Treating one organisation as one buyer with one state. | Separate opportunities, participants and simultaneous conditions that change action. |
+| Treating one organisation as one buyer with one state. | Which results can people accept separately (§4.1)? Distinguish the opportunities and who participates in each. Keep track of simultaneous demands wherever they affect what you do or must explain (§§4.4, 4.6). |
 | Calling a sector list a justified programme. | Establish the common useful contribution and conditions of use. |
 | Sharing a message while repeating or omitting all preparation. | Construct the reusable work, local adaptations and prepared receiving teams. |
 | Comparing communication costs while omitting service and exceptions. | Compare complete alternatives for the same result and period. |

@@ -37,11 +37,11 @@ How can repeated computations be identified and reorganized without merging case
 
 #### CMP.3:4.1 - State what a subcomputation means
 
-Describe the result of one subcomputation as a function of its inputs and fixed environment. Which data, operations or costs did you hold fixed when you named the question? Include every condition that can change the returned answer or its use (§5.1).
+Describe the result of one subcomputation as a function of its inputs and fixed environment. Which data, operations or costs did you hold fixed when you named the question? Try changing what you held fixed. If a change affects the answer or how the next step can use it, keep that information in the question or restrict reuse to where it stays fixed (§5.1).
 
 For optimization, distinguish the best remaining value from accumulated cost already incurred. If two histories lead to the same remaining problem but have different past costs, share the remaining answer and combine it with each history's cost. Merging the complete histories may lose a better total. When history changes the allowed future choices, retain that history information in the state.
 
-This question is also useful before an implementation exists: identify the small family of questions that many possible constructions would ask. A recursion tree can then be designed around those questions instead of optimized after the fact.
+Even before implementation, trace a proposed calculation back from the answer. Where it branches, look for inputs to one branch that another branch must also obtain. If the split is still open, try the alternatives for the last step and work back to what each would need (CMP.2). Check whether one answer can serve the different calls (§4.2). If the pattern of calls is unclear, try varying the input to see where the question recurs. A recursion tree can then be designed around those questions instead of optimized after the fact.
 
 #### CMP.3:4.2 - Define reuse by the answer the continuation needs
 
@@ -82,7 +82,7 @@ Recomputation must reproduce the needed value from retained inputs and condition
 
 For each return, ask what the recipient must obtain. A dynamic program may return only an optimum value, one attaining sequence of choices, a count, or all attaining sequences. Store a selected predecessor when one witness is required, retain all relevant alternatives when their multiplicity matters, or provide an additional reconstruction procedure.
 
-**How can we recover one optimal path after discarding predecessors?** On a finite acyclic graph with additive costs, find a set of states that every feasible path must visit. At each such state obtain the least cost to reach it and the least cost to finish from it. Keep only states reachable from the start and able to reach the finish. If none remain there is no path. Otherwise minimize the sum, counting each cost once. Every path costs at least that much. Joining minimizing parts attains the bound if the state carries everything needed to make the two parts compatible (§4.1).
+**How can we recover one optimal path after discarding predecessors?** On a finite acyclic graph with additive costs, find a set of states that every feasible path must visit. In a topological order (§4.3), coincident endpoints need only the empty path and a finish before the start is unreachable. Otherwise cut the order between start and finish. Take the heads of all edges crossing the cut. Every path has to cross. Compute the least costs in that order from the start and in reverse order from the finish, taking the cheapest extension at each step. At each such state obtain the least cost to reach it and the least cost to finish from it. Keep only states reachable from the start and able to reach the finish. If none remain there is no path. Otherwise minimize the sum, counting each cost once. Every path costs at least that much. Joining minimizing parts attains the bound if the state carries everything needed to make the two parts compatible (§4.1).
 
 Repeat on the two parts when both parts are smaller. Otherwise solve directly or change the split. Release the stored costs before descending. Count the work of the extra passes and the space for outstanding calls, as well as what the computation must retain for each pass. A tie permits a choice when any optimal path will serve. To reproduce a particular choice, preserve the tie rule across the split (§5.1).
 
@@ -110,7 +110,7 @@ D(i,j) = min(D(i-1,j)+1,
 
 The original characters that survive keep their order. Align them with their final positions. Each changed survivor costs at least one substitution, each lost original a deletion and each new character an insertion. Editing by columns attains that cost. Thus an optimal alignment suffices even when edits occur in any order. Its last column consumes A’s last character, B’s or both. Removing it gives a smaller prefix problem. Appending it to an optimal smaller alignment gives the corresponding candidate. Positions start at 1.
 
-Naively unfolding this recurrence repeatedly requests the same prefix pairs. Within one fixed pair of sequences and one cost rule, use `(i,j)` as the key. Dependencies have smaller `i+j`, so increasing rows and then columns gives a valid order.
+Naively unfolding this recurrence repeatedly requests the same prefix pairs. Within one fixed pair of sequences and one cost rule, use `(i,j)` as the key. Each dependency lies in the previous row or earlier in the current row, so increasing rows and then columns works. The decrease in `i+j` also permits evaluation in increasing order of that sum.
 
 For `A=CAB` and `B=AB`, the complete table is:
 
@@ -129,7 +129,7 @@ The result is 1; deleting the initial C attains it. There are `(m+1)(n+1)` state
 
 Splitting the first string as evenly as possible gives each part at most two thirds of its length for $m\ge 2$. The two widths sum to $n$, so the total area still to process falls by at least a third per level. With constant work per cell, the passes together take $O(mn)$ time for positive lengths. Empty sides need only the edits they emit. Rolling rows take $O(n+1)$ cells and the stack takes $O(1+\log m)$ entries with ranges into the given strings. The allowed edits stay the same.
 
-**Changed reuse scope:** for `A=CB`, `B=AB`, the value at `(2,2)` is 1; for `A=CA`, `B=AB`, it is 2. A global cache keyed only by `(i,j)` would conflate them. Restrict the cache to a fixed input pair or include the input identity and relevant conditions.
+**Changed reuse scope:** for `A=CB`, `B=AB`, the value at `(2,2)` is 1; for `A=CA`, `B=AB`, it is 2. A global cache keyed only by `(i,j)` would conflate them. Restrict the cache to a fixed pair of strings with fixed edits and costs or include the input identity and any differences in permitted edits or costs that affect the answer.
 
 #### CMP.3:5.2 - Share an expression while preserving its interpretation
 

@@ -21,7 +21,7 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [GOALS.12 - Pursue a goal from agreement to revision](09-goals-12---pursue-a-goal-from-agreement-to-revision.md) | Draft | How do we carry an agreed aim through to a result? What must we still be able to change? Is that contribution essential (§4.3)? | GOALS.1–4, GOALS.6–7, GOALS.10; C.43 |
+| 1 | [GOALS.12 - Pursue a goal from agreement to revision](09-goals-12---pursue-a-goal-from-agreement-to-revision.md) | Stable | How do we carry an agreed aim through to a result? What must we still be able to change? Is that contribution essential (§4.3)? | GOALS.1–4, GOALS.6–7, GOALS.10; C.43 |
 | 2 | [GOALS.1 - Choose the goal and the kind of reliance it creates](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md) | Stable | purpose; ambition; forecast; commitment; research; learning; maintenance | C.43; OPS.21; STR.7; HCD |
 | 3 | [GOALS.2 - Construct evidence of achievement and a jointly sufficient KR set](11-goals-2---construct-evidence-of-achievement-and-a-jointly-su.md) | Stable | objective; key result; outcome; proxy; cohort; completion; qualitative evidence | GOALS.1; OPS.15; HCD.11; subject criteria |
 | 4 | [GOALS.3 - Make a goal set feasible across commitments and shared capacity](12-goals-3---make-a-goal-set-feasible-across-commitments-and-sh.md) | Stable | priorities; BAU; shared specialist; alignment; dependencies; resource conflict | GOALS.1; OPS.19; OPS.13; LDR.2 |
@@ -32,7 +32,7 @@ Framework text: Anatoly Levenchuk, with AI assistance. [CC BY 4.0](https://creat
 | 9 | [GOALS.8 - Use goal evidence in conversations, recognition and personnel decisions](17-goals-8---use-goal-evidence-in-conversations-recognition-and.md) | Stable | CFR; feedback; recognition; compensation; promotion; privacy; attribution | LDR.1; HRM.1–3; OPS.22; GOALS.2 |
 | 10 | [GOALS.9 - Acquire, sustain or replace the practice of working with goals](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md) | Stable | adoption; OKR learning; capability; culture; support; practice cost; retirement | HCD; OCE.9–10; GOALS.1–8, GOALS.10; C.11.DUA |
 | 11 | [GOALS.10 - Design how goal measures guide the choice of work](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md) | Stable | incentives; priority; allocation of effort; selection; reward hacking; ties. Can the same priorities govern what we offer and what may replace it (§4.5)? | GOALS.1–3; C.11; ECO.5; MA.9; OPS.22; GOALS.11 |
-| 12 | [GOALS.11 - Build a priority scale for offers and replacements](20-goals-11---build-a-priority-scale-for-offers-and-replacement.md) | Draft | Ranking; ties. Can one scale preserve both the offers and the right to change them? How many ranks (§4.4)? What would we have to tell apart (§4.5)? | GOALS.10; C.40; PSDA.6; CAD.3 |
+| 12 | [GOALS.11 - Build a priority scale for offers and replacements](20-goals-11---build-a-priority-scale-for-offers-and-replacement.md) | Stable | Ranking; ties. Can one scale preserve both the offers and the right to change them? How many ranks (§4.4)? What would we have to tell apart (§4.5)? | GOALS.10; C.40; PSDA.6; CAD.3 |
 
 # Goals and OKR Readme
 
@@ -70,7 +70,7 @@ These entries help you find a useful first operation. If you have been asked to 
 - **Question:** What must the agent obtain, what may it do, and how will completion or an impasse be recognized?
 - **First useful result or blocker:** A usable assignment with available inputs, action limits, completion evidence and a continuation arrangement suited to the actual runtime.
 - **Start with:** GOALS.7.
-- **Stop or return:** Use an ordinary bounded instruction when it suffices. Obtain a missing decision or access condition from its holder before the dependent action.
+- **Stop or return:** Use an ordinary bounded instruction when it suffices. Obtain any missing decision from those authorised to make it. Before relying on access, check both permission and what the configured agent can actually reach. If necessary access is missing, ask whoever can provide it or arrange an authorized alternative before the dependent action.
 
 ### Practical-Use Cards
 

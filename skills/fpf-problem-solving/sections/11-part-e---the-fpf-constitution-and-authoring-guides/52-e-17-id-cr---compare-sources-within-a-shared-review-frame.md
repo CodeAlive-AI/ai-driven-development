@@ -80,9 +80,13 @@ Make one bounded comparison from the claims the reviewed sources support. Start 
 
 ##### E.17.ID.CR:4.1.1 - Obtain the comparison from the available material
 
-**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Read the request, applicable requirement and surrounding review context for the object, situation and consequence that make a difference relevant.
+**Recover the question and its criterion.** Identify what the receiving review needs to distinguish and why: for example, the restoration time a release plan can guarantee, the populations covered by two studies, or the conditions under which two Methods can be used. Trace the comparison to what someone is trying to establish or do and what would change for them. Use the review brief where available. Distinguish the comparisons someone has asked for from those a rule or agreement calls for.
 
-Turn that difference into an answerable question about each source. If the purpose is only to compare the accounts, the criterion can concern their coverage or emphasis; state that subject. If a necessary priority or requirement is missing, look for it in the applicable requirements. If the choice was delegated, select and justify the consequence that matters. If it remains reserved, obtain the priority from whoever can settle it or report the conditional answers. Meanwhile retain any useful source contrast whose basis is already clear.
+Turn the difference into a question you can put to each source. For a comparison of the accounts themselves, you can ask what each covers or emphasises. State what you are comparing. Look for any required conditions or priorities in the request and the rules that apply.
+
+If you are to devise a criterion, follow the work the comparison must help with. What must someone obtain or avoid? Where could that fail? Try a question about that step for each source. Show what a difference in the answers would mean for the task.
+
+If the task also calls for setting priorities and the choice is yours, compare the consequences for that work and justify your choice. If someone else must choose, obtain their priorities or report what follows under each. Keep any useful contrast whose basis is already clear.
 
 **Recover each source's answer.** Locate the passages bearing on that question, including definitions, qualifications and supporting results. For each alternative, recover what is asserted, about what, under which conditions and with what support. Keep the source return beside the extracted claim when it would otherwise be lost. Read enough surrounding argument to distinguish a stated result, an assumption, a proposed result and an unanswered question.
 
@@ -104,7 +108,7 @@ For a claim about the subject, preserve its applicable comparison rule and evide
 
 The resulting note can say: “A states an upper bound of ten minutes at L; B reports six minutes once at 0.2L. Neither statement establishes the required eight-minute production bound. A may have a tighter supported bound; B needs support for a bound at L. These notes do not establish which rollback is faster in production.”
 
-The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Select further testing only if the available support cannot answer the receiving question and that answer is still needed.
+The comparison identifies the next inquiry: inspect A's bound derivation for an applicable tighter result, or obtain B's qualified bound at L from its validation or analysis. Consider optional further testing only for a question still open and worth settling. A separately required trial remains due.
 
 Now suppose B supplies a qualified seven-minute upper bound at L with the same restoration endpoint and applicable conditions. The comparison can establish that B supplies a bound meeting the eight-minute requirement while A's stated bound does not establish that fit. If the brief asks for one plan with an established bound, this result supports putting B forward. Choosing B under a standing rule to use the first plan with a demonstrated bound meeting that requirement needs that rule, which may already be in the brief. Ranking actual execution times would require different evidence.
 
@@ -245,7 +249,7 @@ If the first question is what the review unit is about, what move it carries, an
 
 #### E.17.ID.CR:4.3.c - Fuller Declaration Extension Guidance
 
-A fuller declaration record becomes warranted only when a local condition changes the first action: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
+A fuller declaration record becomes warranted when the receiving use requires it or a local condition changes the comparison, its grounds or how the reader can use it: reader fit changes how the comparison can be used, overread risk is high, a mixed case depends on `A.6.3.*` or `E.17.EFP`, or a bridge-mediated relation is live. Resolve remaining subject or move instability through `E.17.AUD.OOTD` before choosing the declaration weight, as below.
 
 The fuller declaration extension can inherit already-declared case ids, source pins, and provenance references instead of restating them inline. When recorded as a claim-bearing review unit, that extension normally captures the ordinary minimum block plus only the neighboring-pattern fields that govern the mixed case.
 
@@ -279,7 +283,7 @@ The `sameEntityComparisonClass` value is a special case for comparisons where th
 
 A positive proposed use requires affirmative polarity; when A.10 or B.3 is triggered, current reliance must support that use. After a downgrade retain only the use still supported. Negative, abstaining, reopened, evidence-needed, blocked, or mismatched results stop this bridge-mediated use.
 
-The pattern that directly constrains the proposed comparison decides authorization, and evidence of the comparative-review Work says whether it occurred.
+When the comparison requires authorization, check whether a standing rule permits this reviewer to make this comparison for this use. Where a separate grant is required, identify who may give it and check its extent and effect. To establish that the review took place, trace the relevant comparison to the sources examined and what the reviewer did with them (A.15.1).
 
 A `bridgeCardRef` remains optional packaging. A `bridgeStanceRef` is also optional and is admissible only when it resolves a separate F.9.1 episteme whose `EntityOfConcern` is that same bounded-use claim. None of these references can substitute for another.
 Use the main comparison question and the neighboring patterns’ boundaries to select the FPF pattern or project-side FPF kind and reference by value.
@@ -524,7 +528,7 @@ This note helps the reader find the grounds for review. Return to the sources fo
 
 **Source slice.** A functional description of a pumping skid specifies filtered flow to the outlet while either cartridge is being cleaned. The construction description lists two installed filter housings and their isolation valves. It gives no pipe connections.
 
-**Comparative review unit.** Take the cleaning duty from the functional description and the housings and valves from the construction description. Establish which cartridges are installed. For each cartridge find a permitted arrangement that maintains filtered flow to the outlet throughout cleaning. Recover the missing connections and check flow and bypasses under operating conditions.
+**Comparative review unit.** Take the cleaning duty from the functional description and the housings and valves from the construction description. Establish which cartridges are installed. Use the installation drawing or sketch the connections you find on the skid. For each cartridge, follow the connections that can remain in use while it is isolated. Use the functional description to establish when the outlet must receive filtered flow and any minimum it specifies. On the drawing, try a permitted valve sequence, including parallel routes if needed. For the specified operating conditions, trace possible bypasses and check what filtered flow the open paths can deliver over that period, including switches within it. If the connections alone cannot settle this, look for flow calculations or observations covering those settings and loads. If compliance depends on whether a switch falls inside that period or on an unstated minimum, report what that distinction leaves open. If operators must act before they can tell which routes are available, try one early action for all the cases they cannot yet distinguish. Follow each possible outcome through to the end of cleaning. At every later choice, check that the operator can pick a suitable action in time from the indications then available.
 
 Why it stays here:
 - both source publications keep source references and remain inspectable;
@@ -593,7 +597,7 @@ Why it is invalid here:
 - bridge-mediated comparison is being implied without identifying an obtaining Bridge and its bounded-use claim;
 - the invitation to use either wording implies substitution and authority that the comparison does not establish.
 
-**Minimal repair.** `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
+**Minimal repair.** Check where the two sources start and stop the clock. For example, does *first response* mean acknowledging the alarm in both, or beginning the intervention in one? For this example suppose the definitions and records support the same endpoints, and the reviewer has verified the following correspondence, use claim and reliance finding under F.9 and A.10. `Bridge B-12 relates the pinned local senses in SN-12 and RN-12. UC-12 concerns B-12 as its EntityOfConcern and affirms that B-12 suits comparison from SN-12 to RN-12 for operator timing here. Compare elapsed time from alarm to first response. Loss of completion time is acceptable for that question. A current A.10 reliance finding supports reliance on UC-12 for this use. Keep SN-12 for completion. This correspondence leaves substitution unproved. Check authorization and any actual review Work separately. Card BC-12 is optional.`
 
 What the repair does:
 - restores the source references and verifies `bridgeOccurrenceRef`, the bounded-use claim's `EntityOfConcern`, its use/direction/rule/loss/polarity tuple, and current A.10 reliance for that positive use, while keeping any `bridgeCardRef` optional;
@@ -610,7 +614,7 @@ Fluent comparison can hide a stronger use. Make reader fit, interaction mode and
 
 ### E.17.ID.CR:7 - Conformance Checklist
 
-A conformance check is retained only if it changes the next bounded use of the comparative review unit, blocks a concrete overclaim, or preserves a source reference or reopen condition needed for the declared bounded use.
+Keep checks required by the commission or profile. Retain additional checks where they can change what the reader establishes, why or how the comparison can be used, prevent an overclaim or preserve a needed reference or return condition.
 
 Use ID.CR-Core for ordinary comparison notes. Conditional rows apply only when the note touches neighboring-pattern relation, bridge declaration, or reader-fit fields. For a fuller reading of a mixed case, use this checklist with the applicable neighboring pattern and the boundary conditions below.
 
@@ -716,7 +720,7 @@ Where applicable, the **Downstream-use limit** and **World-contact limit** rows 
 >
 > The applicable `C.29` output for the stated use can be cited only for the mathematical-lens use. If that output is `MathLensUse.LensCandidateNote`, retain its first-candidate recognition use and next lens-use action and output; `CandidateMathObject?` remains optional.
 >
-> When citing an output for a claim-bearing mathematical-lens use, use the exact `MathLensUse.OneLine`, `MathLensUse.MiniCard`, or `MathLensUse.FullCard` result required by C.29 and keep recoverable its candidate mathematical object, lens mapping mode, preserved and lost structure, and stop condition, plus `LensUseBoundaryValue` and `declaredLensUse` where C.29 requires them; include `blockedLensOverread?` only when it passes F.19's plausible-reader test.
+> When citing an output for a claim-bearing mathematical-lens use, use the exact `MathLensUse.OneLine`, `MathLensUse.MiniCard`, or `MathLensUse.FullCard` result required by C.29 and keep recoverable its candidate mathematical object, lens mapping mode, and stop condition. Work back from the comparison to the quantities or relations it needs and show how each source supplies them. Identify the connections the reader can recover from the representation. Vary what it leaves open and derive what the comparison can still establish. In §5.4.6.b the partners need the size of an intersection. Of the same 60 residents, 12 did not open the invitation. Put as many as possible of those 12 among the 24 who returned, then as few as possible. The number of returning residents who opened it ranges from 12 to 24 with both totals fixed. Keep these limits of the representation recoverable, plus `LensUseBoundaryValue` and `declaredLensUse` where C.29 requires them; include `blockedLensOverread?` only when it passes F.19's plausible-reader test.
 >
 > Keep the review unit's bounded use explicit. State a downstream limit where the reader needs it. The C.29 output does not create the comparison record, adjudicate rival publications, or authorize bridge, evidence, selector, or benchmark claims outside the comparative-review-unit record.
 

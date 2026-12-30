@@ -115,8 +115,8 @@ Use A.6.A when the intended claim or question remains unclear for the receiving 
 #### A.6.A:4.0a - Operational repair sequence
 
 1. **Recover the statement and receiving use.** Read the sentence with its source context. State which interpretation, decision or action the reader needs it for.
-2. **Compare the live interpretations.** Consider a physical opportunity, its detection, an operator prompt, a social response, a candidate inquiry, a proposed clarification, a learned policy tendency or a control option. Also consider an actual evaluation, ability, commitment or Work claim when the sentence supports that reading. Use §4.3 as a menu, not a required classification.
-3. **Select what the grounds support.** State the intended interpretation and why a consequential rival is excluded. If the grounds do not choose, preserve the rival meanings and return the fact or question that would distinguish them. A short note is useful when a later decision needs those grounds; it is not a prerequisite to every repair.
+2. **Compare the live interpretations.** Ask what someone could do or find out here. Change the prospective actor or the site. Keep them fixed and change who detects the cue, or what the instruction says, where these changes are possible. Which change would matter to what the sentence asserts? Consider a physical opportunity, its detection, an operator prompt, a social response, a candidate inquiry, a proposed clarification, a learned policy tendency or a control option. Also consider an actual evaluation, ability, commitment or Work claim when the sentence supports that reading. Use §4.3 as a menu, not a required classification.
+3. **Select what the grounds support.** Look at the surrounding instructions, what the speaker refers to next or what they can clarify. State each supported interpretation. Exclude a consequential rival only on the grounds that rule it out. If the grounds do not choose, preserve the rival meanings and return the fact or question that would distinguish them. A short note is useful when a later decision needs those grounds; it is not a prerequisite to every repair.
 4. **Recover the subject and relevant conditions.** Name the site, would-be actor, action and other participants only to the extent that they determine the claim. For an obtaining relation, recover its direct predicate and any needed occurrence identity under A.6.REL. For an inquiry, state the question and what an answer would resolve. A menu label supplies neither result.
 5. **Express the first useful result.** Return a sufficient ordinary sentence, supported bounded claim, explicit question or missing basis. Use one of §4.5's optional forms only when the receiving use needs it. Separate a detector, viewpoint, source or representation when that distinction changes the result.
 6. **Continue from that result.** Apply the subject pattern for a needed evaluation, Method selection, WorkPlan, actual Work, authority, gate or evidence claim. Use A.6.B for the actual boundary-bearing claim. Stop when the receiving question is answered; wording recovery creates no extra invitation occurrence to establish first.
@@ -207,7 +207,7 @@ Consider these candidate meanings and any source-local alternative that can chan
 
 * In **ecological and embodied** contexts, consider the physical-opportunity reading, while checking whether the claim instead concerns its perception or detection.
 * In **operator-interface, alarm, or operator-panel** contexts, consider the interface-prompt and control-option readings, retaining both only when the sentence makes both claims. If the wording instead claims module interface, functional port, API, protocol, signature, interface specification, or service-access compatibility, use `A.6.RSIR`, `A.6.M`, `A.6.F`, or `A.6.0` according to the recovered EoC rather than treating the cue as an action invitation.
-* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover that result directly.
+* In **epistemic exploration** contexts, "this suggests probing, formalizing, or reframing" can mean an inquiry question, candidate investigation or proposed clarification. Recover any question or proposal the source already gives. To propose one, try the step the draft leaves open. Which readings would lead to different answers, and what would distinguish them? For an unexpected observation, compare a change in the subject with a change in how it was observed. Look for a prediction on which the accounts differ. Keep your proposed question distinct from one the source posed.
 * In **learned world-model, active-inference, or policy** contexts, consider a learned policy tendency and a control option as different readings. A model state does not by itself establish a control decision, duty or performed action.
 * If the difficulty is what **better, worse, fit, or merit** means in the judgement, use **C.16.Q**.
 
@@ -415,7 +415,7 @@ Read an affordance-like sentence as a question about its intended meaning. The r
 
 Recover the proposed use: OpsTeam_Phoenix is considering RollbackMethod_R41 on Release_R41 in ProdCluster_EU_1 during RunWindow_RW. RollbackRunbook_R41 describes that Method. AlarmBundle_AB9 exposes the cue about ServiceState_S7; AnomalyPolicy_AP7 specifies the detection criteria. AlertTrace_91 and ErrorBudgetSeries_4 are candidate evidence for applying IncidentPolicy_IP2 over Horizon_H15m.
 
-Can this team use `RollbackMethod_R41` on `Release_R41` in this window? Check the incident policy and authority. Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
+Can this team use `RollbackMethod_R41` on `Release_R41` in this window? Check the incident policy and authority. For feasibility trace the runbook from the current release. Work back from the required finish through operation times, allowing for any earlier deadlines. Fit the operations together with the people, access and equipment actually available. For a guarantee, check that the team can choose each step in time even when an earlier result is still unknown (A.3.2.DE §4.1.1). Report any established permission, prohibition, duty and admission decision separately. State what the alarm leaves open. Nothing here establishes performed rollback.
 
 If the receiving operational review uses `VP.OperationsControl`, resolve its `U.ViewpointRef` under `OperationsControlScheme_2026`. `OperationsRollbackView_9` remains an independently identified C.2.1 episteme and a `U.View` only if its E.17.0 conformance obtains. These are optional, separately established references, not additional requirements to understand the alarm sentence.
 
@@ -451,7 +451,7 @@ This question is the first useful result. If further question construction is ne
 
 Recover the proposed clarification: `AuthorCollective_C1` would express `DraftHypothesis_H7` using `TypedInvariantSet_V1` within `ClaimScope_G1`. `ReviewPanel_R4` points to `AmbiguityMemo_8` and `ReviewCommentSet_5` as grounds for that move.
 
-Return the question: “Which unresolved claims in H7 can V1 express under G1, and which ambiguities would remain?” If the receiving rule establishes readiness, state its qualified result and the proposed action. The named memo and comments alone establish neither readiness, Formality F, acceptance nor performed formalization. A sufficient question can remain open without becoming a generic invitation record.
+Return the question: “Which unresolved claims in H7 can V1 express under G1, and which ambiguities would remain?” Try a step the claim is meant to support. Use the one that prompted the comment if known. Try expressing each reading still allowed by H7 in V1. Read each back under G1 and compare the choices left to the reader (A.6.3.RT.OE.LR §4.4.1). If the receiving rule establishes readiness, state its qualified result and the proposed action. The named memo and comments alone establish neither readiness, Formality F, acceptance nor performed formalization. A sufficient question can remain open without becoming a generic invitation record.
 
 ### A.6.A:6 - Bias-Annotation
 
@@ -530,7 +530,7 @@ A text or pattern conforms to A.6.A iff:
     An obtaining relation or individuated occurrence uses its own predicate and any needed identity rule under A.6.REL. A recovery note, menu label, detector change or publication event does not supply those semantics or establish world-side change.
 
 21. **CC-A.6.A-21 — Material alternatives remain recoverable.**
-    If a different interpretation changes a decision, retain the rival and the ground that excludes it, or return the missing discriminating question. Use a separate note only when the receiving use needs one.
+    If a different interpretation changes the answer, its grounds or what someone may do, retain the rival and the ground that excludes it, or return the missing discriminating question. Use a separate note only when the receiving use needs one.
 
 22. **CC-A.6.A-22 — Record inclusion grants no dependent-kind membership.**
     `viewpointRef` resolves under the effective reference scheme to an independently admitted `U.Viewpoint`; optional `view` names an independently identified episteme whose `U.View` membership follows only from E.17.0 conformance. Neither field nor a recovery note establishes either membership.
@@ -547,7 +547,7 @@ A text or pattern conforms to A.6.A iff:
 | **Capability-as-invitation**   | “The robot can do X” stands in for a situated affordance                                    | destroys local enactor and site conditions             | separate capability description from action invitation          |
 | **Latent cue as explanation**  | a model tendency is narrated as if it were already an explicit rationale                    | overstates articulation and evidence                   | state the supported model tendency; use a cue pack or option set only when that form helps the receiving use     |
 | **Premature automation**       | a cue is wired into a gate or controller without the evidence, authority basis or guard required by its governing rule | creates unsafe action-to-automation coupling                         | apply the existing controller or gate rule, recover its required evidence and any required authority basis, and use an explicit hook when its interface requires one                |
-| **ArticulationHint as F proxy**| `hook-explicit` is treated as "more formal"                                                | recreates a forbidden second formality characteristic          | keep F in C.2.3; reserve articulation and closure semantics for `A.16` |
+| **ArticulationHint as F proxy**| `hook-explicit` is treated as "more formal"                                                | recreates a forbidden second formality characteristic          | ask what rules for forming, reading or checking the expression now apply. Judge F under C.2.3 and articulation and closure under `A.16` |
 
 ### A.6.A:9 - Consequences
 

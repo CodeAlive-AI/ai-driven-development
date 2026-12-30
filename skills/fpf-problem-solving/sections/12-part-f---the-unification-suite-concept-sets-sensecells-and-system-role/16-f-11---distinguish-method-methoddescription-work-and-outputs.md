@@ -46,7 +46,7 @@ These questions are a reading aid, not a universal four-kind ontology. The fourt
 
 ### F.11:4 - Core idea (didactic)
 
-Use the questions that bear on the receiving task. Reading the procedure can settle what it prescribes. For a question about what a team achieved by using it, select the Work and the Method at the scales that bear on that outcome, then establish the relation that connects them.
+Use the questions that bear on the receiving task. Reading the procedure can settle what it prescribes. To find what a team achieved by using the procedure, start with the outcome in question. Which contributions did the procedure require (§6.1)? Trace what the team actually did and what it used from elsewhere (§§6.3–6.4). For the whole job or the part in question, check which Method that Work enacted. Check use of a particular edition separately when it matters (§6.5).
 
 * **Method — the way.** A.3 and A.3.1 govern the way of doing, such as a welding technique.
 * **MethodDescription — the description episteme.** An episteme is a `U.MethodDescription` only when A.3.2 finds one admitted Method as its exact `EntityOfConcern` and at least one substantive claim about that Method as a way of doing.
@@ -76,7 +76,7 @@ A claim that a System or Work used, followed, deviated from, conformed to, or re
 
 #### F.11:6.1 - Which way of doing?
 
-Work back from the result the way of doing is meant to obtain. If a submethod can be replaced, ask which condition its replacement must still meet for the whole method to work. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
+Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
 
 #### F.11:6.2 - Which description?
 
@@ -94,7 +94,7 @@ For a claim about how several performances made up a job, identify the contribut
 
 #### F.11:6.4 - Which output matters, if any?
 
-Name the signal, command, setpoint, transformation output, or resulting value the Work produced. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
+Start at the result the question concerns. Trace what the performer supplied and, if relevant, whether it reached the recipient. For a command, check the point of issue. To check the response, trace the command to the affected system and inspect what happened there (§12, step 8). To attribute the change to this command, check what else could have produced it and what would distinguish the explanations (C.28). Name the signal, command, setpoint, transformation output or resulting value that the evidence links to this Work. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
 
 #### F.11:6.5 - Which evidence and status claim?
 
@@ -237,6 +237,6 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 ### F.11:16 - Didactic distillation
 
-> “What does the reader need to establish? Use the relevant questions. What is the **Method**, the way of doing? Which **MethodDescription** has that one Method as its exact `EntityOfConcern`? Which substantive claim does it make about the Method? A precondition can suffice. Which edition, if any, did the performer use? What dated **Work** occurred? Which particular control or transformation output matters, if any? These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
+> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
 
 ### F.11:End

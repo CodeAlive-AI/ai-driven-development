@@ -26,7 +26,7 @@ Plain starting vocabulary:
 | `narrating or rendering worker` | The person, team or system preparing the narrative. A dated Work claim follows A.13 and independent A.15.1 admission; F.6 applies only when precise assignment-bound attribution matters. Any authority claim has its own grounds. |
 | `structural-information question` | How much of the selected source structure can this reader correctly extract from the narrative under the stated preparation, access and budget? Use `C.2.8` for the characteristic, `C.33` for architecture-use adequacy and the applicable domain evaluation for a local scale. |
 
-**First useful move.** What must the reader or listener follow? Try telling it in a different order. At a conclusion or choice, what can the reader work out from earlier facts? What has the telling already decided for them?
+**First useful move.** What must the reader or listener follow? For a new account, take one connection the reader needs to follow, make or test. Trace it back to what they need. Begin with something they can recognise and make the evidence available before they need it. Leave connections they must discover for their own attempt (§4.3.1). Try a different order (§4.3.1). At a conclusion or choice, what can the reader work out from earlier facts? What has the telling already decided for them?
 
 **What goes wrong if missed.** A memorable sequence substitutes for the source structure. Readers retain the story but cannot reconstruct the relations that licensed it, or they treat a connective sentence added for fluency as a source claim.
 
@@ -60,7 +60,7 @@ Without `A.6.3.NAR`:
 | --- | --- |
 | Selected source structure vs reader sequence | A reader often needs an ordered path, while the selected source structure may be a graph, mechanism, option set, architecture, or evidence field rather than a line. |
 | Engagement vs truth boundary | Tension, viewpoint, protagonist, and pacing can help attention, but they do not widen truth, evidence, authority, ethical permission, or admissible downstream use. |
-| Compression vs recoverability | A narrative foregrounds some structure and leaves other structure behind. The useful loss must be visible. |
+| Compression vs recoverability | A sequence can make it easy to follow one path but hide another option or suggest that a predecessor was indispensable. Which alternatives and dependencies must readers still be able to recover? |
 | Event comprehension vs non-event structure | Some selected source structures involve events and actions; others involve dependencies, constraints, alternatives, or architectures. The pattern must support both without forcing a fiction model. |
 | Domain richness vs a usable common method | Narrative domains use different ordering, viewpoint and evaluation conventions. Use the relevant domain distinctions while keeping the source-to-sequence comparison explicit. |
 
@@ -71,7 +71,7 @@ Build the account from the reader’s question. To assess or repair an existing 
 | What to decide | How to develop or check the account |
 | --- | --- |
 | Reader or listener and use | What should they understand, reconstruct, predict, discuss or do? |
-| Source material and selected structures | Locate the claims. Which relations must readers recover, and why? Give the time perspective or mediation when it affects order or reliance. |
+| Source material and selected structures | Which source relations will readers need, and why? Trace a conclusion to its grounds or a sequence to the order the source gives or requires. Try reversing two passages. For work, trace what each operation needs from the others and when. Reversing the telling may be possible even if reversing the work is not. Give the time perspective or mediation when it affects order or reliance. |
 | Ordering and connections | Will you follow events, causes, discovery, learning, tension, a traversal or another order (§4.3)? Which links come from the source? Which ones will you add to explain it? |
 | Telling | Write from the problem through the selected structure to the conclusion. Track the reasoning (C.39:4.3.5), signal changes where needed (§4.3.1) and apply F.19 to technical prose. |
 | Preservation and loss | Compare with the source. What can readers still recover? What did you foreground, rearrange, defer, omit or weaken? Which additions lack support? |
@@ -118,9 +118,9 @@ StructureToNarrativeRenderingCase:
   readerInterestOrUseHypothesis?:
   intendedReaderOrListenerUse:
   orderingRationaleOrTraversalRule:
-  preservedStructure:
-  foregroundedStructure:
-  coarsenedOrLostStructure:
+  preservedStructure: // which source relations the reader can recover, and how the account conveys them
+  foregroundedStructure: // which relations the ordering or emphasis makes conspicuous
+  coarsenedOrLostStructure: // which alternatives or distinctions the account groups or omits and what that prevents the reader from inferring
   unsupportedStrengtheningBlocked:
   epiplexityOrStructuralInformationRef?:
   recoverabilityClassOrSourceBasisReturnCondition:
@@ -155,8 +155,8 @@ NarrativeUnfoldingStructureBlock:
   narrativeOrderingStructureRef:
   readerActSequenceHypothesis?:
   receivingNarrativeEpistemeRef: Y
-  preservedStructure:
-  lostOrCoarsenedStructure:
+  preservedStructure: // which dependencies or options the reader can reconstruct from the telling and on what grounds
+  lostOrCoarsenedStructure: // which branches, constraints or other distinctions the reader must return to the source to check
   narrativeStructureUseReturnCondition: return to source episteme X, then through its designation relations to the selected source structure when an omitted branch or exact order matters; apply the relevant pattern for any stronger claim
   blockedOverread?: optional explanatory guard under F.19:4's plausible-reader test
 ```
@@ -231,7 +231,7 @@ If you are devising a method, [check what you carried over from an earlier step]
 
 When one operation needs a result from another, locate the dependency within each operation. When does the result become available to the recipient? If it arrives late, which parts of the work can still begin? Which have to wait, and at what point? Trace each use separately when several activities need the result. Could the result reach the recipient while the operation that produces it is still under way? Tell the reader what has to be available by which point. When work recurs, distinguish successive occurrences.
 
-Name the points you are comparing (C.29.PO:4.1–4.2). Distinguish the order of starts, the order of finishes and a requirement to finish one operation before another starts. A feasible overlap of operations of positive duration rules out both requirements to finish one before starting the other. To offer either successive arrangement, show that the work can finish in that arrangement too (§5.7).
+Name the points you are comparing (C.29.PO:4.1–4.2). Distinguish the order of starts, the order of finishes and a requirement to finish one operation before another starts. A permitted overlap of positive duration rules out both requirements to finish one operation before starting the other. A physically possible or observed overlap alone leaves the terms open. To offer either successive arrangement, show that the work can finish in that arrangement too (§5.7).
 
 Show how to finish under the arrangements you offer. One argument can cover many schedules. Bound simultaneous demand on each resource and show that each required result reaches its user in time and remains available and valid at every dependent step. Check that the same allocation satisfies all those bounds. To offer overlap, compare what the operations need together with what is available throughout the proposed overlap. Look for a resource either operation might occupy exclusively (B.1.5:4.2, A.22.CGUS:4.1.1).
 
@@ -286,7 +286,7 @@ These examples show how to choose an order for a particular reader. Follow what 
 
 A chemistry paper has calculations, candidate mechanisms, failed synthesis attempts and unresolved tension between theory and experiment. If the sources establish the discovery history, an internal explanation can follow it: failed attempts, structural clue, revised mechanism, new experiment, remaining uncertainty. Its note identifies the preserved claims and deferred calculations; any connective added to explain the sequence is distinguished from a source assertion. A mechanism-proof question returns to the calculations and experiment record.
 
-Suppose two candidate mechanisms gave the same prediction under a shared assumption and the measurement falls outside that prediction. Which mechanism failed? The discrepancy alone cannot choose between them. Before naming a replacement, recover what supported the assumption and seek a condition under which the mechanisms predict different observations (§4.4). If the records establish only the finished comparison, present this order as a way of examining the question. Establishing what prompted the scientists to try it requires evidence from before their choice (§4.3.1).
+Suppose two candidate mechanisms gave the same prediction under a shared assumption and the measurement falls outside that prediction. Which mechanism failed? The discrepancy alone cannot choose between them. Before naming a replacement, recover what supported the assumption and check how the measurement was made. Where do the proposed mechanisms differ? Trace that difference to a possible observation. Try changing an input or a condition that could expose it. If both accounts still give the same observable consequences, leave the choice open (§4.4). If the records establish only the finished comparison, present this order as a way of examining the question. Establishing what prompted the scientists to try it requires evidence from before their choice (§4.3.1).
 
 When a receiving use needs exact preservation of this account, identify source episteme `ChemistryMechanism-X` and narrative episteme `ChemistryDiscovery-Y` about the same reaction case. `DiscoveryNarrativization : X -> Y` states the selection, scheme relation, discovery order, preserved and lost claims, any grounded proof-use exclusion, and source return. The calculation files express source content; the paper form and carrier express the narrative. Their file labels alone identify neither episteme.
 
@@ -334,7 +334,7 @@ For an exact same-entity continuity account, identify the source episteme descri
 
 #### A.6.3.NAR:5.5 - Homotopy-theory explanation boundary
 
-A lecturer wants students to move a loop from one base point to another in the same path component. Start with a loop at x and a path p from y to x. Let the students follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
+A lecturer wants students to move a loop from one base point to another in the same path component. Give them a loop at x and the new base point y in that component. If they must devise the connection, let them try before asking how to reach x and get back. To explain the construction, point out that the given loop starts and ends at x. A journey from y that uses this loop still needs a way there and back. The shared path component ensures a path p from y to x. Let the students follow p, traverse the loop and return along p in reverse. They can now locate the beginning and end of the new loop at y. This order gives them a reason for introducing a connecting path before the formal statement about changing base points. One such path suffices to construct an isomorphism between the fundamental groups. When students calculate the image of a particular loop class, specify which path defines the isomorphism. Ask them to carry out the construction if their performance is the question.
 
 When a mathematical use needs exact preservation, identify `HomotopySource-X` and `HomotopyNarrative-Y` about the same mathematical EntityOfConcern and state the construction, ordering and loss. Mathematical-lens, proof, source-use, publication and teaching-evaluation claims retain their applicable tests.
 
@@ -416,8 +416,8 @@ Counterexample replay:
 | Anti-pattern | What fails | Repair move |
 | --- | --- | --- |
 | Identity dossier before narrative | Ordinary teaching or orientation stalls before anyone receives a useful account. | Draft the smallest reader-useful sequence and source comparison first; open exact identity only when a named receiving use triggers it. |
-| Good story as source replacement | The narrative is memorable, but later users cannot recover the selected source structure. | Restore the selected structures, preservation/loss, bounded use and source return in the narrative or its source comparison; add an exact construction account only when the receiving use requires it. |
-| Tacit selection as narrative success | The author or model picked structures, but no one can explain why they serve this reader. | Recover the selection rationale and intended reader use. Retain only a use supported by that account; if none is established, keep the narrative as a draft for revision. |
+| Good story as source replacement | The narrative is memorable, but later users cannot recover the selected source structure. | Take one step from the story. Trace what enabled it. Which continuations does the source allow or rule out (§4.3.1)? Try an alternative where one is open. Show where readers can recover those dependencies and alternatives. State what follows and where to check omissions, then add an exact construction account only when the receiving use requires it. |
+| Tacit selection as narrative success | The author or model picked structures, but no one can explain why they serve this reader. | Ask what the reader should be able to conclude or do. Leave one selected relation out. What would a reader now have to guess? Try the omissions together. Distinguish a reason you find now from evidence of the author's choice (§4.3.1). Retain only a use supported by that account; if none is established, keep the narrative as a draft for revision. |
 | Sequence by habit | Chronology, textbook order, or dramatic order is used without saying why it helps or what it hides. | State the ordering/connective account and compare it with the source. |
 | Engagement as evidence | Attention, transportation, or emotional uptake is treated as stronger truth or permission. | Keep engagement as a bounded use effect; use A.10, B.3, or D.1–D.5 only for the specific evidence, assurance, or ethics claim. |
 | Narratology word import | Plot, focalization, voice, protagonist, suspense, or narrator are treated as automatic Core kinds. | Keep domain vocabulary in narrative practice unless a separate Core decision admits a reusable distinction. |

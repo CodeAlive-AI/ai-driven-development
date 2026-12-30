@@ -17,7 +17,7 @@ Use it when the working question is:
 
 **Primary EntityOfConcern.** The `EntityOfConcern` is the evidence-use relation or status-use relation around an episteme.
 
-**First useful move.** Name the episteme and the claim or governed status for which it is being used. When the intended use needs more than this classification, use §4.6 to recover the additional claim and its direct governing pattern.
+**First useful move.** If you have only a report or label, trace a statement to the observation, calculation or rule behind it (§4.5). Establish what that source warrants about the subject and under which conditions. To establish actual use, trace the recipient’s reasoning or action back to that material. If the link is missing, leave actual use open. You can still assess a proposed use. Name the episteme and the claim or governed status for which it is being used. When the intended use needs more than this classification, use §4.6 to recover the additional claim and its direct governing pattern.
 
 **What goes wrong if missed.** Producing or evaluating work is attributed to the document itself, a dataset is treated as if it were classified under a work-facing system-role kind, a dashboard status is used as permission, a proof is used outside its theory-version fence, or a simulation-only counterfactual output is relabelled as realized causal evidence.
 
@@ -34,7 +34,7 @@ Unresolved role-shaped wording can lead to the following failures:
 1. **Episteme-as-holder drift.** A paper, proof, dataset, standard, or dashboard cell is treated as if it were classified under a work-facing system-role kind or filled the holder position of an assignment.
 2. **Evidence-word ontology drift.** `ModelFitEvidenceRole`, `MeasurementEvidenceRole`, or `AxiomaticProofRole` is treated as a kind merely because the source label ends in *Role*, instead of being resolved to an evidence-use relation classification or local evidence-use label.
 3. **Claim relation collapse.** Target claim, grounding holon, claim scope, polarity, relevance window, assurance use, weight model, and provenance constraints are hidden behind one source label ending in *Role*.
-4. **Evidence and status collapse.** A status badge, standard reference, approval-looking display, publication face, or requirement source is treated as evidence, status assertion, gate passage, permission, and assurance at once.
+4. **Evidence and status collapse.** A status badge, standard reference, approval-looking display, publication face, or source of an acceptance rule is treated as evidence, status assertion, gate passage, permission, and assurance at once.
 5. **Work confusion.** The work that produced an episteme and the later use of that episteme as evidence are folded into one relation.
 6. **Causal-use laundering.** Observational association, intervention, realized counterfactual sample, identified counterfactual estimate, and simulation-only output are relabelled by evidence-wording instead of being governed by `C.28`.
 7. **Cross-local leakage.** Evidence accepted under one source scheme, ClaimScope, and use is reused under another without recovering the changed meaning, source currentness, reliance, or assurance-use conditions and any actual F.9 relation.
@@ -52,7 +52,7 @@ Unresolved role-shaped wording can lead to the following failures:
 
 ### A.2.4:4 - Solution
 
-Do not create or use source spelling `U.EvidenceRole` as a durable FPF kind. Do not place an episteme in `U.SystemRoleAssignment` merely because it is used as evidence, source, standard, requirement, definition, explanation, publication, status bearer, or assurance input.
+Do not create or use source spelling `U.EvidenceRole` as a durable FPF kind. Do not place an episteme in `U.SystemRoleAssignment` merely because it is used as evidence, source, standard, applicable rule, definition, explanation, publication, status bearer, or assurance input.
 
 Use direct relation patterns instead:
 
@@ -63,7 +63,7 @@ Use direct relation patterns instead:
 | the episteme itself is being identified, versioned, or distinguished from publication faces and publication carriers | `C.2.1` |
 | the claim concerns what caused an outcome, what a change would achieve or what would have happened, including a claim based on simulation | Use `C.28` with the A.2.4 first-use classification and any required A.10 evidence path. For a report of simulator output alone, identify the run and what it produced. |
 | the source says "status", "approved", "current", "valid", "stale", "ready", or another status-like value | `F.10` or the direct status, gate, permission, safety, or release pattern; A.10 for bounded reliance and B.3 for an actual named assurance claim |
-| the source is a publication face, view, description, source citation, standard, requirement, explanation, or specification-use case | `E.17`, `E.17.0`, `E.17.2`, `E.17.EFP`, `E.10.D2`, or the direct source-use pattern |
+| the source is a publication face, view, description, source citation, standard, clause used to judge conformity, explanation, or specification-use case | `E.17`, `E.17.0`, `E.17.2`, `E.17.EFP`, `E.10.D2`, or the direct source-use pattern |
 | an admitted system is classified under an exact local system-role kind, holds an obtaining assignment, and performs or prepares Work | `A.2`, `A.2.1`, `A.15`, `A.15.1`, or `A.15.2` |
 
 #### A.2.4:4.0 - First-use split
@@ -82,7 +82,7 @@ An evidence-use relation obtains around an episteme and a claim or effect.
 | `EvidenceTargetClaimSlot` | claim or theory statement | Identity slot whenever the relation is claim-bound; a missing value blocks claim-bound evidence use. |
 | `EvidenceClaimGroundingHolonSlot` | exact `U.Holon` that participates in an obtaining C.2.1 `EpistemeEmpiricalGroundingRelation` covering the target claim | Identity or currentness-required when changing the grounding holon changes the evidence relation or the claim being evidenced. |
 | `EvidenceClaimScopeSlot` | claim-scope value governed by `B.3`, `A.10`, `C.28`, or a direct evidence pattern | Identity qualifier when changing scope changes the relation; currentness-required when scope changes admissible use. |
-| `EvidencePolaritySlot` | evidential polarity value such as supports, refutes, constrains, or neutral when that value set is current | Identity qualifier when changing polarity changes which evidence-use relation is asserted. |
+| `EvidencePolaritySlot` | evidential polarity value such as supports, refutes, constrains, or neutral when that value set is current | Compare what the report establishes with what would support or count against the particular claim. Identity qualifier when changing polarity changes which evidence-use relation is asserted. |
 | `EvidenceRelevanceWindowSlot` | temporal relevance window, theory-version fence, freshness policy, or decay policy | Identity or currentness-required when time, version, or freshness changes the evidence use; consideration slot for formal uses where the theory-version fence already carries the boundary. |
 | `EvidenceAssuranceUseSlot` | the named bounded reliance or assurance-facing use | Records the intended receiving use only; A.10 is the pattern for the local disposition and B.3 is the pattern for any assurance result. |
 | `EvidenceWeightModelSlot` | weight, confidence, reliability, likelihood, or scoring model reference | Consideration slot; currentness-required when weighted evidence is claimed. |
@@ -108,7 +108,7 @@ These names are repair vocabulary for status-use relations. Durable status famil
 
 #### A.2.4:4.3 - Minimal Evidence-Use Statement
 
-Write only fields that decide this first use:
+Keep the distinctions required by §4.1, including which subject the evidence concerns when that matters. Could the same short statement fit a different subject, period or reading that changes what the evidence supports? Restore any missing distinction or limit the use. Write only the fields needed for this first use:
 
 ```text
 Episteme evidence-use statement:
@@ -158,7 +158,7 @@ For any producing or evaluating Work, use A.13 to identify the actual performer 
 
 **Causal line.** C.28 is the pattern for the causal-use question, estimand, separate evidence/identification/estimate/sampling/simulation components, realizability, support result, supported use, and unsupported use. A.2.4 may classify the C.2.1 episteme used at first contact; evidence wording cannot turn simulator output into interventional or realized-counterfactual evidence.
 
-**Status line.** A visible status carrier is classified separately from the governed status assertion. F.10 or the status pattern contains the defining content for the status value, G.11 is the pattern for edition currentness, and a gate, permission, commitment, system-role-kind, assignment, Work, assurance, or decision pattern contains the defining content for its own result. Display presence establishes none of them.
+**Status line.** Find which event or test can set the displayed value, how it reaches the display and what could leave it there after a change (§5.3). A visible status carrier is classified separately from the governed status assertion. F.10 or the status pattern contains the defining content for the status value, G.11 is the pattern for edition currentness, and a gate, permission, commitment, system-role-kind, assignment, Work, assurance, or decision pattern contains the defining content for its own result. Display presence establishes none of them.
 
 #### A.2.4:4.6 - Work, result, provenance, and receiving-use boundary
 
@@ -209,11 +209,11 @@ Reopen the A.2.4 classification when the episteme, target claim/status, scope, p
 
 `PressureResult-E` is the C.16 measurement-result episteme for gas pressure at port P. It states the measurand, Characteristic, Scale, value, uncertainty, model, calibration basis, time stance, and dated measurement work. A.2.4 classifies it as evidence used for the pressure-limit claim.
 
-Suppose the measurement bounds the port pressure between 99 and 101 kPa, and the acceptance limit is 100 kPa. The governing clause accepts when the entire range is at or below the limit and rejects when the entire range is above it. Otherwise it requires `unknown`. Comparing the interval with the limit places one possible pressure on either side. The evaluator therefore returns `unknown` under that clause and records the verdict in a separate episteme. A.10/G.6 preserve provenance, G.11 currentness, and in later C.11 decision work, a decision-maker relies on the verdict episteme. Raw detector output, indication, pressure state, measurement result, verdict, and decision remain distinct.
+Suppose the measurement bounds the port pressure between 99 and 101 kPa, and the acceptance limit is 100 kPa. The governing clause accepts when the entire range is at or below the limit and rejects when the entire range is above it. Otherwise it requires `unknown`. The reported interval extends to both sides of the limit. The rule concerns that interval, so we need no further claim about which pressures can actually occur. The evaluator therefore returns `unknown` under that clause and records the verdict in a separate episteme. A.10/G.6 preserve provenance, G.11 currentness, and in later C.11 decision work, a decision-maker relies on the verdict episteme. Raw detector output, indication, pressure state, measurement result, verdict, and decision remain distinct.
 
 #### A.2.4:5.3 - Dashboard status cell
 
-A release dashboard displays `Ready`. Suppose its current register issues that status for a build only after successful compilation of that build. The release engineer can count compilation as complete for that build and continue with the checks the release rule still requires. The cell displays the register’s claim. The source register, scope, window, status value, G.11 currentness, and provenance must be recoverable.
+A release dashboard displays `Ready`. Suppose its current register issues that status for a build only after successful compilation of that build. The engineer checks that the entry comes from that register and identifies this build, including any replacement since the display was last updated. On those grounds the engineer can count compilation as complete for that build and continue with the checks the release rule still requires. The cell displays the register’s claim. The source register, scope, window, status value, G.11 currentness, and provenance must be recoverable.
 
 A.21 governs any gate decision, C.11 a choice among available release options, A.2.8.PER any permission, A.15.1 any performed Work, and B.3 any assurance claim. The cell's presence alone establishes none of them; its content may contribute to the argument under the applicable rule.
 
@@ -247,14 +247,14 @@ An evidence or status label can prompt readers to assume that the needed relatio
 | --- | --- | --- |
 | "The report has EvidenceRole for Claim A." | Treats a source label as a system-role kind or assignment without recovering the actual relation. | Use an evidence-use relation with `EvidenceEpistemeSlot`, `EvidenceTargetClaimSlot`, scope, polarity, window, and provenance constraints when current. |
 | "Dataset X proves safety." | Treats dataset presence as proof, assurance, and safety claim. | Recover its claim-bearing content and use `A.10` for the evidence relation. Use `B.3` for an actual safety-assurance claim and state the supported use and any consequential limit. |
-| "The standard has normative role." | Role word hides standard-use, requirement-use, source-use, or publication-use. | Recover the relation governed by the current claim and apply `E.10.D2`, `E.17`, `F.10`, or the direct requirement pattern. |
+| "The standard has normative role." | The reader may need the status of the standard, the force of a particular clause, the source of a claim or the published edition. | Identify the use. Apply `E.10.D2` to the specification, `E.17` to publication, `F.10` to status and `A.6.B` to the force of a clause where applicable. To establish what supports the claim, trace it to the cited passage and check what the passage warrants (§4.1, `A.10`). |
 | "The badge is current, so release is allowed." | Status display becomes gate passage or permission. | Use status-use relation plus gate or release subject pattern; dashboard display alone is not a decision. |
 | "Simulation output is counterfactual evidence." | Simulator output is promoted to realized or interventional causal evidence. | Use `C.28`; keep `simulationResultRef`, model assumptions, validation, and bounded supported/unsupported use distinct from empirical, identification, estimate, and direct-sampling results. |
 | "The work run is the evidence role." | Work occurrence, actual performer, assignment check, local result, result episteme, and later evidence-use are collapsed. | Use A.13 for the actual performer and A.15.1 for independent admission of the dated Work. Add F.6 only if the use must also identify the assignment under which the Work was performed. Use A.6.1 for actual bindings, the domain pattern for the local result, C.2.1 for its episteme, A.10/G.6 for provenance, and A.2.4 only for first-use classification. |
 
 ### A.2.4:9 - Consequences
 
-Admitted systems may be classified under exact local system-role kinds and may hold obtaining system-role assignments; epistemes are instead used through direct evidence-use, status-use, source-use, publication-use, requirement-use, definition-use, explanation-use, assurance-use, or causal-use relations.
+Admitted systems may be classified under exact local system-role kinds and may hold obtaining system-role assignments; epistemes are instead used through direct evidence-use, status-use, source-use, publication-use, rule application, definition-use, explanation-use, assurance-use, or causal-use relations.
 
 The cost is explicit relation recovery. A phrase such as "evidence role", "status role", "standard role", "proof role", or "benchmark role" no longer closes the claim. The user needs to recover which episteme, claim, scope, status, time window, provenance constraint, and direct pattern are current.
 
@@ -294,7 +294,7 @@ An episteme may be used for several claims or governed statuses. State each evid
   * A.15.PROD for episteme inception when current;
   * the patterns that define or constrain the domain-local results;
   * receiving-work patterns for actual later use.
-* **Precision-restoration route:** When source wording says "evidence role", "status role", "standard role", or another role-shaped phrase around an episteme, use `E.10.ROLE` to recover the governed object or relation. Use `A.6.RSIR` only when the result is a relation participant meaning, declaration place, interface place, or representation position; use `E.10.ARCH` for the wider ontology-first repair architecture.
+* **Precision-restoration route:** When source wording says "evidence role", "status role", "standard role", or another role-shaped phrase around an episteme, use `E.10.ROLE` to recover the governed object or relation. Use `A.6.RSIR` only when the result is a relation participant meaning, declaration place, interface place, or representation position; use `E.10.ARCH` for the wider method of finding which distinctions the reader needs before choosing terms.
 
 ### A.2.4:12 - Lowering, Repair, and Refresh
 

@@ -43,7 +43,7 @@ Identify the contribution the recognition concerns. Match credit to the individu
 
 Start from the work to be recognised. When its benefit to a recipient matters, use the available evidence or ask what became easier, clearer or possible and which part helped. A specific answer, a corrected explanation, preparation, translation, coordination or patient clarification can matter more than the most visible performance.
 
-Match the evidence to the claim. For credit based on use, establish what the recipient did with the contribution. To credit someone with preventing a particular loss, establish what they did, why the loss would have occurred without it and how their contribution averted it. Evidence that the contribution reduced a risk can support that narrower claim even when the loss might never have occurred. Where the later outcome is unknown, thank the person for the contribution you can identify and leave the later question open (§5.1).
+Match the evidence to the claim. For credit based on use, establish what the recipient did with the contribution. To credit someone with preventing a particular loss, trace what they did to the point where the loss was averted. Work out what would have happened without that contribution, allowing for other checks or remedies. Credit prevention only if the loss would otherwise have occurred. Evidence that the contribution reduced a risk can support that narrower claim even when the loss might never have occurred. Where the later outcome is unknown, thank the person for the contribution you can identify and leave the later question open (§5.1).
 
 Separate performing, developing and preparing the work. Trace each claim of credit to the part the person supplied and its connection to the result. A team acknowledgement can be appropriate when the rules and evidence concern the group. Identify individual contributions when the claim or award turns on them.
 
@@ -61,7 +61,7 @@ For a public acknowledgement or offered opportunity, establish the terms that ap
 
 People can contribute because they enjoy the activity, because they value its outcome, because they accept a responsibility or because provision is paid. A fitting response does not require the organiser to declare one motive authentic and the others defective. Ask whether the response respects the person's choice and helps them understand their contribution.
 
-Keep recognition and an agreement for work clear. Pay or reimburse what was agreed. A gift does not settle an outstanding obligation, and a thank-you does not obtain a new commitment. If continued work needs funding, access or protected time, arrange those conditions through their owners.
+Keep recognition and an agreement for work clear. Pay or reimburse what was agreed. A gift does not settle an outstanding obligation, and a thank-you does not obtain a new commitment. If continued work needs funding, access or protected time, find out who can allocate the funds, grant access or set the time aside and secure their agreement. Check that the promised funds, access or time will be available when the work calls for them.
 
 #### CB.6:4.3 - Construct a response that can actually be received
 
@@ -87,7 +87,7 @@ Check the receiving path for a material benefit. Can the person attend the event
 
 Use a recurring arrangement when contributions are repeatedly missed or a shared award needs consistent treatment. Begin with the useful work being recognised and the reason the arrangement is needed. Retain ordinary personal acknowledgement alongside it.
 
-Explain how a contribution becomes known, who examines it and what the recognition means. Use examples to show how the person doing the work, a collaborator or a recipient can bring preparation, correction and quiet help to notice within their permissions. Allow time for the effect being recognised to become visible. Where one group receives the more promising cases or sees others’ attempts first, find out what that advantage explains before crediting greater skill.
+Explain how a contribution becomes known, who examines it and what the recognition means. Use examples to show how the person doing the work, a collaborator or a recipient can bring preparation, correction and quiet help to notice within their permissions. Allow time for the effect being recognised to become visible. Where one group receives the more promising cases or sees others’ attempts first, compare work of similar difficulty with similar access to earlier attempts. Look for what each group did before seeing another answer. Where these influences cannot be separated, leave the skill difference open.
 
 If nominations or peer responses are used, ask for a concrete account of the contribution and its value. Popularity can help locate a candidate contribution, but it does not supply its correctness or receiving effect. Where a decision-maker has a relevant interest, apply the award’s rule. An independent decision needs a qualified independent judge. When a disclosed interest is permitted, tell the people relying on the award.
 

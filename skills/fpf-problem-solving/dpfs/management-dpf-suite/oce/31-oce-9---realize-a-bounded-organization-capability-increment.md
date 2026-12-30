@@ -9,7 +9,7 @@
 
 A design has been selected or a bounded attempt authorized. Determine whether the organization can supply its intended contribution under the receiving conditions. Use a sufficient existing implementation result. When a gap remains, establish the needed relations, exercise the relevant work and use the results to qualify the capability or locate a repair.
 
-Start with what the receiving work requires and what will trigger or sustain it. This may be a request, a scheduled action or a continuing duty. Identify the contributions, decisions and support it needs, including provision for exceptions when the promise covers them or they could defeat it. An initial result may be the missing access, authority, learning, support or service condition.
+Start with what the receiving work requires and what will trigger or sustain it. This may be a request, a scheduled action, a continuing duty or a change someone needs to notice. Identify the contributions, decisions and support it needs, including a response to exceptions that could defeat the intended use or that the organization has promised to handle. A first finding may identify a gap in access, authority, learning, support or service.
 
 A selected design or an authorized bounded attempt can still contain unrealized relations. Use established relations where they apply. Before dependent action, secure any missing authorization or enabling contribution from the party able to supply it. An arrangement recommendation alone supplies neither a choice nor trial permission.
 
@@ -25,7 +25,7 @@ The organization needs the ability to obtain a stated contribution under stated 
 
 Separate completion reports hide broken crossings. Staffing can be complete while access is ineffective. Training can be complete while the receiving task offers no opportunity to use it. A successful demonstration can depend on a facilitator who will not be present in ordinary work.
 
-The organization needs grounds for the contribution under the agreed conditions, including how an interruption will be handled when continued service requires it. It must retain which conditions were supplied, which actions occurred, and what the observed result can support.
+The organization needs grounds for the contribution in its intended use and on any terms already agreed, including how an interruption will be handled when continued service requires it. It must retain which conditions were supplied, which actions occurred, and what the observed result can support.
 
 ### OCE.9:3 - Forces
 
@@ -39,13 +39,13 @@ The organization needs grounds for the contribution under the agreed conditions,
 
 ### OCE.9:4 - Solution
 
-*What must the organization be able to supply? → Which part of the claim does the existing work support? → Where could the contribution still fail? → What must we secure before trying it? → Who can keep it working under the conditions we promised?*
+*What must the organization be able to supply? → Which part of the claim does the existing work support? → Where could the contribution still fail? → What must we secure before trying it? → Who can keep it working in the situations we expect and on any terms we have promised?*
 
 #### OCE.9:4.1 - Select a complete, small contribution
 
 Name the changed organization, receiving user, contribution, current arrangement and either the selected design or the duly authorized bounded attempt. Hold the acceptance basis and representative work family clear enough to recognize success and failure. If the desired result itself is disputed, return to OCE.1 or the result owner. When the OCE.8 comparison has yielded a recommendation and no decision yet authorizes action, report the missing arrangement or trial decision.
 
-Start with the receiving decision or useful output. Follow it back to the work the organization must do, including any challenge and correction needed to make the result usable. Can this work reach the recipient with the support we intend to retain? A test that ends as soon as one enabling condition is established leaves every untried connection to that recipient open (§5.1).
+Start with the receiving decision, useful output or condition that must hold throughout a period. For a continuing duty, trace what has to remain available during other work and at handovers, even if no request comes in. Follow it back to the work the organization must do, including any challenge and correction needed to make the result usable. Can this work reach the recipient with the support we intend to retain? A test that ends as soon as one enabling condition is established leaves every untried connection to that recipient open (§5.1).
 
 State the permitted variation, observation window, protection and recovery conditions. When the increment serves several product uses, retain the differences and joint demands that qualify its capability. To extend a result to another use, check that the needed action, its conditions and the demands on shared means are covered together. Use an existing work note if it carries these facts.
 
@@ -55,7 +55,7 @@ Otherwise name the organizational claim still unsupported and the first addition
 
 #### OCE.9:4.2 - Trace the contribution and exception paths with participants
 
-Trace the contribution from its required use back to the triggering request, scheduled event or standing duty. Where the work requires recovery or a reply to an exception, follow that connection through to its recipient. Use the available evidence to identify each input, contribution, recipient and acceptance or return condition. When an action or difficulty is unclear, consult the participant who performed or experienced it, or use a relevant observation or record of its execution.
+Trace the contribution back from its use to what starts or sustains the work, such as a request, a schedule, a standing duty or an event the participants must notice for themselves. Where the work requires recovery or a reply to an exception, follow that connection through to its recipient. Use the available evidence to identify each input, contribution, recipient and acceptance or return condition. When an action or difficulty is unclear, consult the participant who performed or experienced it, or use a relevant observation or record of its execution.
 
 Inspect the crossings that can defeat the slice: source/version interpretation, effective assignment, decision authority, access, equipment, provider response, information custody, available time and support. A chart or specification may establish the prescribed relation. Check the effective relation and any claimed performance on evidence about those facts.
 
@@ -67,13 +67,13 @@ When participants can perform separate tasks but the contribution still fails, s
 
 Use `B.1.5.EW` to follow those connections in both directions, while they help perform, explain or assess the contribution, learn the operation or allocate it. Recover an unclear operation, obtain a capable contributor, or practise an understood operation under the encompassing conditions. Stop at an understood operation or an available contribution sufficient for this use. For each constituent action, also check which results it needs from earlier work. An enabling tool or external service has its own relation to the work; needing it does not by itself make its production a constituent action.
 
-Use available knowledge to vary one whole condition and identify what must change in the selected action; then consider a limitation of that action and its effect on the whole. Distinguish the absent intermediate operation from inadequate access, a misleading cue or an infeasible demand. Further observation is useful when its attainable result can change the repair, what can be concluded about the capability or how the result may be used, and that gain warrants its full burden.
+Vary a circumstance the larger operation may face or the use it makes of the result. Establish what would then have to change in the selected action. Next, follow a limitation of that action through to the result of the larger operation. Distinguish the absent intermediate operation from inadequate access, a misleading cue or an infeasible demand. Further observation is useful when its attainable result can change the repair, what can be concluded about the capability or how the result may be used, and that gain warrants its full burden.
 
 #### OCE.9:4.3 - Obtain and exercise the missing conditions
 
-When a needed condition is missing, first use an adequate result or contribution already available. Use `A.15.9` to check who owes the missing contribution. For an optional addition, use `C.11.DUA` to compare the likely gain and full burden with a narrower return, another arrangement or continuation under the remaining uncertainty. For the selected request, name the participant or subject, configuration and window, missing condition, needed support for the claim, protection boundary and condition for trying again. Distinguish a promise from effective provision. If a required condition remains absent, keep the dependent action stopped and return the usable independent result.
+Identify what the work still lacks after using adequate existing results. Check the terms in force to establish whether anyone owes the contribution and to whom. Use `A.15.9` to obtain what is due or work out whether to seek an additional contribution. For an optional addition, use `C.11.DUA` to compare the likely gain and full burden with a narrower return, another arrangement or continuation under the remaining uncertainty. For any request, identify the participant or subject, configuration and time window. Specify what must be supplied or established, what evidence will support the claim, what to protect and when another attempt would be possible. Distinguish a promise from effective provision. If an input, permission or safeguard is still missing, hold the action that depends on it. Return any result the recipient can use independently.
 
-Use OCE.6 for assignment and enabling-relation questions. Use effective access or support where it is already available. Obtain the missing condition from Administration, the provider or another responsible participant as appropriate. Use OCE.11 when learning, dual operation or recovery conflicts with continuing service. Use LDR.1 when the missing contribution is explanation, constructive challenge, mutual help or another leadership activity.
+Use OCE.6 for assignment and enabling-relation questions. Use effective access or support where it is already available. For an unresolved fact, seek evidence. If access or support still needs to be arranged, identify who can authorize it and who can provide it. Obtain the needed contributions from Administration, the provider or other responsible participants and verify availability for the work in question. Use OCE.11 when learning, dual operation or recovery conflicts with continuing service. Use LDR.1 when the missing contribution is explanation, constructive challenge, mutual help or another leadership activity.
 
 When a person needs development, supply the representative later-work demand and the task conditions. HCD.1, HCD.3 and HCD.4 help establish the demand, distinguish a human capability target from non-training causes, and qualify a capability profile where those questions are open. HCD.6 helps design a sufficiently whole practice task that exposes the missing action; HCD.7 arranges its support; HCD.9 conducts attempts with feedback; HCD.11 assesses what the person performed. Use qualified instruction and criteria appropriate to the subject, obtaining them where needed. Establish the performance or contribution on which the capability claim depends.
 
@@ -83,7 +83,7 @@ When human capability development is selected, arrange the activities the target
 
 Before starting dependent trial work, confirm its decision and authority, protected conditions, effective access, capable participants, service coverage and recovery. Stop the defeated branch if one of these is missing. Independent preparation may continue under its own conditions.
 
-Exercise the ordinary request, contribution, challenge, acceptance and exception return needed to settle the remaining claim, using the configuration and participants whose performance is at issue. Reuse matching observations. Which required action could still fail despite those successes? Choose a permitted variation that would call for that action and let you observe whether the recipient could use its result. If the trial itself supplies what the participants would need to find, decide what narrower claim it can support. Keep the test small enough for the agreed recovery to remain credible (§§5.1–2).
+Start with the claim under test. Include the ordinary work and any challenges, acceptance decisions or return of exceptions on which the claim depends. Include whatever starts or sustains the service. Where someone must notice when to act, leave the normal cues in place. For continuing cover, check what remains available through other work and handovers, including intervals without a request. Use matching observations of the configuration and participants in question. Run a test where the evidence falls short or a test is due. Which required action could still fail despite those successes? Choose a permitted variation that would call for that action and let you observe whether the recipient could use its result. If the trial itself supplies what the participants would need to find, decide what narrower claim it can support. Keep the test small enough for the agreed recovery to remain credible (§§5.1–2).
 
 When intervention or taking work back is promised and remains untested, include a case in which the work has already changed hands. Let the responsible participant detect the need under the intended conditions. Can the replacement recover what is current, keep earlier commitments and complete the job in time? Test the promised combinations of losses, including loss of the means to ask for help. Use [C.32.MWA.TR §§4.3–5](../../../sections/09-part-c---kernel-extension-specifications/90-c-32-mwa-tr---choose-what-to-hand-over-and-keep-the-means-to.md#c32mwatr43---work-back-from-an-effective-correction) to locate a missing means of intervention. Return a broken transfer to the designers with the last opportunity for effective action.
 
@@ -179,7 +179,7 @@ A sponsor can choose an easy demonstration or hide exceptional assistance. Inclu
 
 ### OCE.9:7 - Conformance Checklist
 
-- The arrangement reaches the required contribution and receiving use over the promised conditions, including any required response to exceptions. An adequate current whole result is reused; additional realization answers a named remaining claim and warrants its full burden.
+- The evidence shows which contribution the organization can supply for the receiving use, under what circumstances and with what support, or where the claim remains open. Check coverage of any promises, including responses to exceptions. An adequate current whole result is reused; additional realization answers a named remaining claim and warrants its full burden.
 - The participants can distinguish selected design, effective conditions, performed attempt and capability conclusion.
 - Missing assignment, access, authority, learning, service or protection results stop their dependent action.
 - When adequate separate actions fail to form the intended contribution, the needed constituent/encompassing connection and the supported repair are explained.

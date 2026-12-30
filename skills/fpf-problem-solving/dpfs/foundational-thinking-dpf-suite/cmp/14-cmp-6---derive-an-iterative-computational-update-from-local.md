@@ -67,7 +67,7 @@ For example, suppose a differentiable minimizing objective satisfies
 
 `J(x+s)≤J(x)+grad J(x)·s+(L/2)*||s||²`
 
-on the relevant region, with known `L>0`. Choosing `s=-grad J(x)/L` gives
+on the relevant region, with known `L>0` and Euclidean norm. To make this upper bound as small as possible, complete the square in `s`. The term depending on `s` becomes `L/2` times the squared distance from `s` to `-grad J(x)/L`. If `s=-grad J(x)/L` is feasible and covered by the bound, it gives
 
 `J(x+s)≤J(x)-||grad J(x)||²/(2L)`.
 
@@ -131,7 +131,7 @@ Use MATH.20 for the bound and MATH.21 for the convergence construction when need
 
 #### CMP.6:4.5 - Choose a stopping test that supports the receiving answer
 
-Derive the test from the wanted conclusion. Exhausting a discrete neighborhood establishes local optimality for that neighborhood. A residual threshold answers a residual question; a condition or error bound is needed to convert it into distance from a solution. Small successive changes can result from a tiny step even while the candidate remains poor.
+Derive the test from the wanted conclusion. Checking every neighbour and ruling out improvement at each establishes local optimality for that neighbourhood. A residual threshold settles whether the residual is small enough. To infer how close the candidate is to a solution, establish a bound on distance in terms of the residual over the region in which the candidate lies. Small successive changes can result from a tiny step even while the candidate remains poor.
 
 For a constrained optimum, the full gradient need not vanish. Use the absence of a feasible improving variation, a suitable projected update or the relevant constrained condition. Report that condition at the scope it establishes.
 
@@ -141,7 +141,7 @@ When time runs out, return the best admissible candidate you can identify so far
 
 #### CMP.6:4.6 - Revisit the source of a failed improvement
 
-When the step fails, locate whether the direction, extent, feasibility repair, feedback or assumed relation to the objective changed. Revise that part. If local moves repeatedly stop at unsatisfactory candidates, enlarge or change the neighborhood, restart from another candidate, use CMP.4 to explore alternatives or obtain a bound through CMP.5.
+When a step fails, compare the proposed step with the one actually tried, including any change made to restore feasibility. Compare the predicted change with what you can establish from the available feedback. Check what the feedback measured and which objective the user needs. Vary the step size along the same direction if possible. Revise the first unsupported link or keep competing explanations open. If local moves repeatedly stop at unsatisfactory candidates, enlarge or change the neighborhood, restart from another candidate, use CMP.4 to explore alternatives or obtain a bound through CMP.5.
 
 Compare alternatives by the quality and cost relevant to the receiving use, using the existing characterization and improvement methods. Faster iteration is valuable only in relation to the result it obtains.
 
@@ -163,7 +163,7 @@ For a four-cycle with unit weights, start with all vertices in one group. Flippi
 
 Minimize `J(x)=(x-3)²` over real x. Its derivative is `2(x-3)`. The update `x'=x-2η(x-3)` multiplies the error `x-3` by `1-2η`. Thus `0<η<1` contracts its magnitude; with `η=1`, the error oscillates without decreasing.
 
-Choose `η=1/4`. From `x=0`, the iterates are `1.5, 2.25, 2.625, ...`; the objective values are `9/4, 9/16, 9/64, ...`. After k steps from the initial point, the distance to 3 is `3/2^k`. A requested distance at most epsilon therefore has a directly computable iteration bound.
+Choose `η=1/4`. From `x=0`, the iterates are `1.5, 2.25, 2.625, ...`; the objective values are `9/4, 9/16, 9/64, ...`. After k steps from the initial point, the distance to 3 is `3/2^k`. For a positive tolerance epsilon, double the denominator until the bound meets it. No finite iterate here reaches zero error.
 
 **Changed constraint:** require `0≤x≤1`. Projection of the same proposed first step onto this interval gives `x=1`. Further projected steps remain at 1. The derivative there is -4, so a full-gradient-zero stopping test would never recognize the constrained optimum. Every feasible point in the interval has `J(x)≥4=J(1)`, establishing the result. The changed feasible set requires a changed stopping argument, even though a related update can still be used.
 

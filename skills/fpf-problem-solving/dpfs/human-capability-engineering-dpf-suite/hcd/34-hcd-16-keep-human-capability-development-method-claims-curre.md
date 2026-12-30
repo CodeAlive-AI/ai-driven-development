@@ -9,7 +9,7 @@
 
 Identify the Method or candidate, its status, the human-development claim and the use in question. Return the strongest supported use and its limits. The evidence may support retaining a practice, narrowing a claim, leaving a comparison open or stopping a use at a protection limit. When a change or inquiry is warranted, give its disposition: adopt, revise, branch or retire the use, or select an obtainable, worthwhile further inquiry.
 
-Preserve the Method’s identity and status, the provider and learner conditions, the scope of the evidence and the relevant domain authority when reconsidering its use.
+Check which Method or proposal each finding concerns, who taught and learnt under what conditions, how far the evidence reaches and who can decide on its use. Changing an offer to learners leaves admission of the Method to the separate judgement in §4.2.
 
 Use Method Engineering for general questions about Method identity, construction or maintenance (§4.2). A bibliography update, publication rebuild, local choice or declaration of an already grounded set can proceed directly when it needs no assessment of a human-development claim.
 
@@ -26,9 +26,9 @@ Use this Method to assess the evidence for the specified human-development claim
 | Force | Working tension |
 | --- | --- |
 | Currentness and stability | Respond to material evidence without treating every new publication or tool version as a new Method. |
-| Method identity and HCD use | Preserve generic Method semantics and status while deciding whether a human-development use remains warranted. |
+| Method identity and HCD use | Decide whether to continue this particular use. Check the definition and status of the Method separately. |
 | Local evidence and transfer | Use direct observations where they fit without generalizing across learners, Work families, providers, supports, or horizons. |
-| Improvement and critical error | Reward useful performance while preventing aggregate gains from hiding unacceptable errors or protected losses. |
+| Improvement and critical error | Reward useful performance while preventing aggregate gains from hiding unacceptable errors or deterioration in another required part of the work. |
 | Assistance and human contribution | Use tools, AI, coaching and scaffolding where appropriate while separating equipped performance from later unassisted or changed-support performance. |
 | Decision and uncertainty | State the strongest supported use or a qualified unresolved comparison; select a new probe only for an obtainable contribution worth its full burden. |
 | Repertoire and selection | State what the evidence supports for this field and use. Local selection, admission and a decision about all uses each require grounds at their own scope. |
@@ -37,9 +37,9 @@ Use this Method to assess the evidence for the specified human-development claim
 
 #### HCD.16:4.1 - Fix the repertoire use and exact claim
 
-Identify the practitioner or receiver, the repertoire use, target human capability, later-work family, population, material conditions, the relevant evidence or qualification window and consequences to protect. Identify the decision holder and their authority when a decision is requested. For a historical finding, use the conditions of the period under examination and any authority relevant to that finding.
+Identify the practitioner or receiver, the repertoire use, target human capability, later-work family, population, material conditions, the relevant evidence or qualification window and the consequences of relying on a mistaken claim. Identify the decision holder and their authority when a decision is requested. For a historical finding, use the conditions of the period under examination and any authority relevant to that finding.
 
-Identify the Method or candidate and the claim to examine. State the action, relevant population, task or work, practice and feedback, provider or support, measure, horizon and inference to the extent they affect it. A claim that a Method works needs this scope before it can support reliance.
+Find a recommendation or an actual occasion on which someone relied on the method. Trace what the practitioner expected a particular learner to be able to do as a result. If the proposed use is new, start with what the learner needs on the job. Identify the Method or candidate and state the claim you can examine. State the action, relevant population, task or work, practice and feedback, provider or support, measure, horizon and inference to the extent they affect it. A claim that a Method works needs this scope before it can support reliance.
 
 If the repertoire use, subject, status or claim is unclear, identify the missing fact and what would establish it. Use an applicable record, source or observation. If the fact cannot be recovered, state which conclusion remains open. A school name, prompt, citation or activity label may help locate the evidence.
 
@@ -47,7 +47,7 @@ If the repertoire use, subject, status or claim is unclear, identify the missing
 
 Identify the reusable action and whether the item is an admitted Method or a candidate. Where construction, admission, description, lineage, provenance, trial, fit, worth, introduction or currentness matters to the claim, use the applicable Method Engineering result. Seek a missing specialist decision or contribution if required. A candidate keeps its status until a separate admission establishes otherwise.
 
-A change in a file, source, prompt, support, tool, provider or execution may leave the reusable Method unchanged. When the evidence suggests a change in a reusable operation, dependency or condition for entering or stopping, identify that feature and use **A.3.1.MV** to determine whether it is a variant. For a change in description, support, introduction or performed work, use the pertinent result or seek the missing contribution from its responsible holder.
+Try planning the next session from the earlier and revised accounts. At the point of change, compare what the practitioner may and must do. A change in a file, source, prompt, support, tool, provider or execution may leave the reusable Method unchanged. When the evidence suggests a change in a reusable operation, dependency or condition for entering or stopping, identify that feature and use **A.3.1.MV** to determine whether it is a variant. For a change in description, support, introduction or performed work, use the pertinent result or seek the missing contribution from its responsible holder.
 
 Use the established identity and status to interpret human-development evidence. Local repertoire judgements retain their stated scope.
 
@@ -55,7 +55,7 @@ Use the established identity and status to interpret human-development evidence.
 
 Recover the evidence needed for the particular claim. Identify the intended action and the starting conditions relevant to the inference. For a claim about later work, establish how the available tasks or observations represent it. Where they affect the inference, account for practice, feedback, timing, transfer or retention, how performance was assessed, the provider’s capability, tools and assistance permitted and used, critical errors, burden and protections. Use the level of assurance the intended reliance requires.
 
-Keep these evidence states separate:
+A single episode can support several claims. Distinguish the following observations and the grounds for each.
 
 - assisted practice performance;
 - unassisted performance after practice;
@@ -70,32 +70,32 @@ Use evidence at the scope of the observed performance. A corrected learner respo
 
 #### HCD.16:4.4 - Compare the current claim with serious alternatives
 
-Identify what the new evidence confirms, contradicts or leaves open. Compare the claim with a credible competing explanation or alternative where that distinction matters. If a decision is due, assess the consequences of retaining, narrowing, separating or withdrawing the use within its stated scope.
+Recover the work, people and circumstances that the new evidence describes. Reapply the earlier claim under those conditions. Compare what you would expect to see with what was observed. Check what still fits, what the observation rules out and what it leaves open. To find another explanation, try producing the result with a helper or an easier task taking over the very step the person was supposed to learn. Check whether that could have happened here. For other explanations try the comparisons below. If a decision is due, assess the consequences of retaining, narrowing, separating or withdrawing the use within its stated scope.
 
 If the evidence exposes a problem, locate it in the claim, the assessment or the conditions in which the learner or provider did the work.
 
-| Candidate locus | Decision-changing question |
+| Where the finding could matter | How to check its reach |
 | --- | --- |
-| Source and claim | Which population, task, measure, horizon, support or provider did the source cover? Does its evidence support the claimed transfer or causal relation? |
-| Method-use condition | Does the already admitted Method still fit this learner, later Work, provider, support, risk, and evidence need? |
-| Population or condition branch | Does evidence defeat only one subgroup, configuration, support posture, or qualification window? |
-| Assessment | Did the task, scoring, cue, tool, or missing criterion fail to expose the intended contribution? |
-| Provider or access | Was the Method available under the required conditions? Did a qualified provider perform it? If those conditions failed, what does the observation establish about the Method? |
-| Reusable Method semantics | Did an operation, dependency, entry, stop, or other reusable claim change, requiring an A.3.1.MV return? |
+| Source and claim | Check which population, task, measure, time span, help and providers the source covers. Compare them with the proposed use. Trace the observation to the claim of transfer or effect, allowing for differences in those conditions. |
+| Conditions for use | Apply the prerequisites of the admitted Method to this learner’s work, the provider and the help available. Identify who would bear the consequences of an error. Check what protections apply and what evidence those relying on the result need. Establish what the learner and provider can still do within those limits. |
+| Particular population or setting | Compare the finding across the groups, configurations, support arrangements and periods actually covered. Keep separate any group for which the evidence supports a different conclusion. |
+| Assessment | Try meeting the scoring rule with the cue or tool supplying the contribution under assessment. Check for a criterion that the work requires and the exercise omits. |
+| Provider or access | Check which provider was qualified, who performed each step and what access and help they had. Locate any interruption. If the method was unavailable, distinguish what this shows about provision from any evidence about work the method did support. |
+| Method itself | Check for a change to the operation, its dependencies, when to start or stop, or another part of how the work is to be done again. Use A.3.1.MV to examine a possible variant. |
 
 Reopen the claims that depend on the changed evidence. A later publication date, new name, interface or carrier warrants reconsideration where it changes a condition of use.
 
 #### HCD.16:4.5 - Settle the current result before selecting further inquiry
 
-State what the available evidence supports and any comparison still unresolved. Retain supported uses, narrow the claim or stop a use whose protection condition is unmet. Consider a new observation for a remaining question whose answer matters.
+State what the available evidence supports and any comparison still unresolved. Narrow the claim to the uses you can support. Stop any use that would impair work you must preserve or lacks a mandatory safeguard. Consider a new observation for a remaining question whose answer matters.
 
-Select a further probe when an observation is obtainable within the relevant window and its attainable contribution to the finding or its use warrants the full burden. Include design, preparation, attempts, feedback, comparison, learner and provider time, delay, specialist access and displaced work or protection. Establish that the required resources and authority are available. Use **C.11.DUA** if the evidence demand needs appraisal.
+For each option still in doubt, try reporting the result now. Identify what keeps you from going further and look for an observation that could settle that point. Work out what each possible result would tell you, including what remains open if nobody replies. Select an additional probe when you can get the observation in time and what you stand to learn warrants the full cost. Include design, preparation, attempts, feedback, comparison, learner and provider time, delay, specialist access and displaced work or protection. Establish that the required resources and authority are available. Use **C.11.DUA** if the evidence demand needs appraisal.
 
 For a selected probe, specify what or whose work would be observed, which help, sources, tools or provider contributions it requires, and which observations would affect the finding. Include a first response, changed case, delay, support comparison or critical-error observation where the claim depends on it. Establish the resources, protections and stopping conditions. Keep domain criteria and safety decisions with their responsible holders. An unavailable or unwarranted probe leaves the current supported conclusion and any dependent uncertainty.
 
 Use the Core Method-development family or direct responsible practice for a generic trial, admission, variant or organizational rollout. The choice or design of an HCD inquiry can establish a planned comparison. An observed result comes from its performance.
 
-#### HCD.16:4.6 - Return the supported slice and any selected change
+#### HCD.16:4.6 - Say Which Uses the Evidence Supports and What Should Change
 
 State the supported use and its limits, any comparison that remains open or the condition that prevents use. For a warranted change or inquiry, identify the applicable disposition and distinguish a recommendation from a decision the holder has authority to make.
 
@@ -109,21 +109,21 @@ State the supported use and its limits, any comparison that remains open or the 
 
 Keep the grounds, material alternatives, uncertainty and conditions of change with the finding. A comparison can remain open while the evidence supports a particular use. Describe a further probe if one has been selected. Keep separate claims and their warranted outcomes even when they draw on the same observations.
 
-#### HCD.16:4.7 - Return the current repertoire slice and route stronger results
+#### HCD.16:4.7 - Tell Practitioners Which Methods They Can Use and Where to Seek a Further Decision
 
-Retain the positions needed by the current repertoire slice and its receiving use:
+Give the practitioner what they need to judge the uses under consideration.
 
 | Position | Content for the receiving use |
 | --- | --- |
-| Use and authority | Practitioner or receiver, bounded repertoire use, population, later work, relevant evidence or qualification window and protected consequences. Identify the decision holder, mandate and any stopping constraint where relevant. |
-| Subjects and status | Exact admitted Methods and separately status-preserved candidates; current reusable semantics, descriptions and lineage supplied by ME. |
+| Use and authority | Practitioner or receiver, bounded repertoire use, population, later work, relevant evidence or qualification window and what is at risk if the judgement is wrong. Identify the decision holder, mandate and any stopping constraint where relevant. |
+| Subjects and status | Which Methods have been admitted and which are still candidates. Give the applicable operations, descriptions and history of changes established through Method Engineering. |
 | Human-development claims | Target contribution, learner starting state, practice and feedback, representative Work, transfer, retention, provider, support, safety, tool and AI conditions. |
 | Evidence and currentness | Direct observations and sources with population, task, comparator, measure, horizon, support, provider, causal, and currentness limits. |
 | Alternatives and result | Supported use and limits, material alternatives, any unresolved comparison or protection stop. Identify the scope and safeguards for any selected `adopt`, `revise`, `branch`, `retire` or `further probe`. |
 | Gaps and reopening | Identify what is missing, the affected use and conditions for reconsideration. Name a needed contribution and its holder where known. For retirement, give its scope. For a selected probe, give its burden, access, stopping rule and response. |
 
 
-When several exact already grounded members must be declared for one selector-facing use, pass the members and basis to G.5. When a shipped maintained set, source pack, publication, or other named currentness object needs targeted refresh, use G.11. HCD.16 does not recreate either result for an ordinary claim-sized decision.
+To declare a shortlist, ranked shortlist or set of methods to use together once the members have been chosen, pass those members and the grounds for the choice to G.5. When a shipped maintained set, source pack, publication, or other named currentness object needs targeted refresh, use G.11. HCD.16 does not recreate either result for an ordinary claim-sized decision.
 
 ### HCD.16:5 - Archetypal Grounding
 
@@ -133,7 +133,7 @@ Use E27’s review exercises to decide which development method the team can alr
 
 The E27 repertoire, its stipulated Method and candidate statuses, and the observations in this case are constructed.
 
-For the bounded 2026-Q4 development use, stipulate one admitted `Trace-and-Specialist-Return Method-E27` for developing source/configuration tracing and appropriate specialist return. Its learner attempts a representative review task, traces the claims to the supplied sources/configuration and returns a question to a qualified specialist when the case crosses the stated boundary. A provider gives criterion-bearing feedback; the learner corrects or justifies the response and retries the affected contribution on a changed case. These practice and feedback operations constitute the stipulated development Method; the review operation is the target being practised. Preserve it as admitted only inside the example. Also stipulate two status-preserved candidate accounts: `Cue-Led-Correction Candidate-E27` and `Counter-Hypothesis-First Candidate-E27`. Their names and derivation do not admit Methods or establish variants.
+For the bounded 2026-Q4 development use, stipulate one admitted `Trace-and-Specialist-Return Method-E27` for developing source/configuration tracing and appropriate specialist return. Its learner attempts a representative review task, traces the claims to the supplied sources/configuration and returns a question to a qualified specialist when the case crosses the stated boundary. The provider shows how the learner’s response measures up to the criteria. The learner corrects or justifies it and tries the affected step on a changed case. This practice with feedback is the development Method assumed to have been admitted in this example. The review itself is what the learner practises. Two other proposals are still candidates, namely `Cue-Led-Correction Candidate-E27` and `Counter-Hypothesis-First Candidate-E27`. Their names and derivation do not admit Methods or establish variants.
 
 In unfamiliar cases with a plausible but incorrect AI claim, E27 corrected the answer accurately after a cue. We still lack evidence that E27 independently generates and tests a rival explanation before deciding whether to rely on the claim. The earlier cases still support tracing claims and obtaining the required specialist results.
 
@@ -146,13 +146,13 @@ The current repertoire slice is:
 | `Trace-and-Specialist-Return Method-E27` for guided trace-and-return practice | `adopt` for this development use under the stipulated conditions. | The admission and relevant claims already have their stipulated grounds. Operational use in ReleaseWork-R9 needs separate evidence. |
 | “Accurate assisted practice demonstrates independent learning” | `retire` for this use. | Assisted correction remains useful practice evidence, but it cannot support the independent-challenge claim. |
 | `Cue-Led-Correction Candidate-E27` | `branch` as a candidate account for helped correction episodes only. | Keep candidate status; do not use its helped result as evidence for independent unfamiliar performance. |
-| `Counter-Hypothesis-First Candidate-E27` | Comparison unresolved; preserve the candidate account without selecting a new probe. | No independent-challenge, superiority, Method-admission, fit or worth claim follows. The narrower supported repertoire slice is complete for this window. |
+| `Counter-Hypothesis-First Candidate-E27` | Comparison unresolved. Keep the proposal as a candidate. No further observation is needed for this narrower finding. | No independent-challenge, superiority, Method-admission, fit or worth claim follows. The narrower supported repertoire slice is complete for this window. |
 
 Now consider a later decision about offering the independent-challenge use. The three learner-hours and two provider-hours, current criteria, specialist access, participation and authorization are available within the protected window. Distinguishing what E27 can do on a fresh case after both exercises from correction after a hint can change that offer enough to justify the full burden. Select `further probe` for this changed condition; the earlier limited result did not require it.
 
-The selected probe uses two matched unfamiliar release-review cases with current stipulated criteria. In each, capture the first trace, configuration hypothesis, challenge, action or refusal, critical error, and specialist return before help. One case then permits the ordinary cue-led correction; the other permits the candidate counter-hypothesis prompt only after the first attempt. A later fresh case under normal permitted support and, only if the decision needs it, a separately resourced delayed or perturbed-support observation can show what the learner now does before help. To test who comes up with a rival explanation, use a case where the earlier tasks and their selection leave that choice open (HCD.15 §5.3). Stop on missing criteria, unsafe use, absent specialist access, unacceptable burden, or damage to traceability.
+The selected probe uses two matched unfamiliar release-review cases with current stipulated criteria. In each case record E27’s first attempt before help. Include the sources traced, the hypothesis about the configuration, any challenge, action or refusal, any critical error and any question referred for specialist judgement. The first exercise may suggest a hypothesis for the second even before the second prompt. One case then permits the ordinary cue-led correction; the other permits the candidate counter-hypothesis prompt only after the first attempt. A later fresh case under normal permitted support and, only if the decision needs it, a separately resourced delayed or perturbed-support observation can show what the learner now does before help. To test who comes up with a rival explanation, use a case where the earlier tasks and their selection leave that choice open (HCD.15 §5.3). Stop on missing criteria, unsafe use, absent specialist access, unacceptable burden, or damage to traceability.
 
-Suppose both initial attempts need help, E27 corrects each, and on the fresh case E27 generates and tests the relevant counter-hypothesis before a coach or AI cue supplies it, while preserving traceability and the specialist return. The result now supports that observed contribution under the fresh-case conditions after both practice episodes. It does not identify which practice produced it or rank the two candidates: order, carryover between episodes and case differences remain possible explanations. Keep both candidate statuses and the earlier helped results.
+Suppose both initial attempts need help, E27 corrects each, and on the fresh case E27 generates and tests the relevant counter-hypothesis before a coach or AI cue supplies it, while tracing the claim to its source and referring the question that needs specialist judgement. The result now supports that observed contribution under the fresh-case conditions after both practice episodes. It does not identify which practice produced it or rank the two candidates: order, carryover between episodes and case differences remain possible explanations. Keep both candidate statuses and the earlier helped results.
 
 The observation question can finish with that result. If choosing between the practices depends on a comparative effect, use a suitable existing comparison or seek a qualified comparison design through **A.3.1.WT**. Before selecting a new trial, assess design, participant and provider time, access and displaced work. The present allocation covers the stated probe. Leave the ranking open if a further comparison is unavailable or not worth its burden.
 
@@ -161,7 +161,7 @@ Possible results remain bounded:
 
 | Observation | Repertoire response |
 | --- | --- |
-| Independent challenge appears in fresh unfamiliar cases after both practice episodes while tracing and specialist return are preserved | Report that performance under its observed conditions and preserve the two candidate statuses. Ranking their effects needs evidence that distinguishes them. Adopt only an admitted Method for a supported use. Branch when evidence supports different dispositions for different conditions. |
+| Independent challenge appears in fresh unfamiliar cases after both practice episodes and E27 still traces the claims to their sources and refers the questions that need specialist judgement | Report that performance under its observed conditions and preserve the two candidate statuses. Ranking their effects needs evidence that distinguishes them. Adopt only an admitted Method for a supported use. Branch when evidence supports different dispositions for different conditions. |
 | Correct challenge appears only after the counter-hypothesis prompt | Identify the learner’s contribution after the prompt and the resulting scope for helped practice. For a claim about independent challenge, use an observation in which the learner supplied the decisive challenge while the choice was still open, including after any previous hints. Seek another observation only where warranted. |
 | Traceability or specialist return worsens | Reject or revise the candidate use regardless of aggregate accuracy. |
 | The task, source, configuration or critical-error criterion is defective | Identify the affected inference. Use an adequate existing observation or repair the missing condition if a further observation is needed. Evidence from a defective assessment cannot by itself justify retiring the Method. |
@@ -172,7 +172,7 @@ Studies of AI-assisted customer service, consulting and school mathematics exami
 
 #### HCD.16:5.3 - A source contradiction can reopen one claim without opening treatment
 
-An emerging human counterconditioning review can reopen one source-to-claim row about an extinction-learning mechanism. A publication-bias critique can reopen a pooled claim about choice-architecture effects. HCD.16 may return `revise`, `retire`, or `further probe` for an exact HCD use, but it prescribes neither clinical treatment nor public-policy nudging. Use the competent domain judgement and applicable authority for an intervention decision, and subject evidence for a claim about its outcome.
+Suppose a teaching recommendation rests on a proposed mechanism of extinction learning. Use the human research reviewed by Bauer and colleagues (§11) to check what is known about that mechanism and what remains a research proposal. If another recommendation rests on a pooled estimate of the effect of changing how options are presented, examine how that estimate depends on which studies reach publication. Check whether the recommendation still has grounds without the disputed estimate. HCD.16 may return `revise`, `retire`, or `further probe` for an exact HCD use, but it prescribes neither clinical treatment nor public-policy nudging. Use the competent domain judgement and applicable authority for an intervention decision, and subject evidence for a claim about its outcome.
 
 ### HCD.16:6 - Bias-Annotation
 
@@ -182,7 +182,7 @@ A well-documented candidate, a successful local deviation or a revised descripti
 
 ### HCD.16:7 - Conformance Checklist
 
-- The account identifies the bounded repertoire use, population, later work, relevant evidence or qualification window and protected consequences. Any decision identifies its holder and authority.
+- The account identifies the bounded repertoire use, population, later work, relevant evidence or qualification window and what is at risk if the judgement is wrong. Any decision identifies its holder and authority.
 - The account identifies the admitted Method or the candidate with its status, and the particular human-development claim under examination.
 - The identity, status and semantics have the grounds the intended use requires. Use the relevant Core Method-development result for a claim that depends on it.
 - Assisted, unassisted, changed-support, same-job, unfamiliar-transfer, other-Work, delayed, provider, and organization evidence states remain distinct where material.
@@ -196,11 +196,11 @@ A well-documented candidate, a successful local deviation or a revised descripti
 
 | Anti-pattern | Better move |
 | --- | --- |
-| “A newer paper replaces the Method.” | Name the exact source-to-claim row and reopen only the use that consumes the changed claim. |
+| “A newer paper replaces the Method.” | Find what the recommendation took from the earlier paper. Reconsider each use that relied on a finding the new evidence calls into question. |
 | “The tool changed, so this is a new Method variant.” | Check whether the change suggests a different reusable operation, dependency or condition. Use A.3.1.MV to decide a possible variant. Use the applicable description, support or work result for a change confined to that item. |
 | “The candidate worked locally, so adopt it.” | Report the observed local use and preserve the candidate status. For admission, fit or worth beyond that finding, use the relevant Core result or identify what is missing. |
 | “Assisted scores improved, so learning occurred.” | Report performance under the assistance received. A stronger learning, transfer or retention claim requires relevant evidence. Seek new evidence when the remaining use calls for it and acquisition is feasible and worthwhile. |
-| “One subgroup failed, so retire the Method everywhere.” | Branch or retire only the defeated population, condition, or use and preserve supported uses. |
+| “One subgroup failed, so retire the Method everywhere.” | Find which uses the finding undermines and for which people. Revise or stop those uses. Continue the ones that still have adequate grounds. |
 | “Refresh the whole publication after every source change.” | Reopen the affected claim; use G.11 only for a maintained currentness object under its own conditions. |
 
 ### HCD.16:9 - Consequences
@@ -223,7 +223,7 @@ Separate evidence for a use from evidence of admission or lineage. A new observa
 
 Using the newest publication, a school name, an average score or a tool release as a shortcut costs less than checking each affected use. It may conceal a critical error, a difference between supported and independent work or a change in the conditions for transfer. The additional comparison is worthwhile where those differences affect the evidence for the intended use. An unresolved claim can remain open.
 
-Bauer and colleagues' [review of counterconditioning and reward-related extinction directions](https://doi.org/10.1016/j.nlm.2024.107994) and the Mertens/Maier [choice-architecture synthesis](https://doi.org/10.1073/pnas.2107346118) and [publication-bias critique](https://doi.org/10.1073/pnas.2200300119) serve as failure and contradiction evidence: a credible current line may be emerging, heterogeneous, or sensitive to bias without supporting a universal HCD or specialist intervention. This changes the source-row and `further probe` rules in §§4.4–4.6 and the domain return in §5.3.
+Bauer and colleagues’ [review of augmented extinction learning in humans](https://doi.org/10.1016/j.nlm.2024.107994) identifies research directions for studying how learning occurs. In a separate debate, Mertens and colleagues’ [meta-analysis of choice architecture interventions](https://doi.org/10.1073/pnas.2107346118) reported an average effect. Maier and colleagues [challenged the evidence for it after adjusting for publication bias](https://doi.org/10.1073/pnas.2200300119). Read the estimate with the critique and the authors’ [reply](https://doi.org/10.1073/pnas.2202928119). In §§4.4–4.6, separate a proposed explanation, a contested estimate and evidence for the specific use being considered. A further observation can be worth seeking even when these sources leave the choice of intervention open (§5.3).
 
 A.3.1.MV supplies generic Method semantics and lineage; A.3.1.MI supplies introduction, observations and later-use returns. Use those results when the bounded HCD judgement depends on them. Reopen the comparison when stronger direct evidence changes an affected population, Work, learner state, provider, tool, support, measure, horizon, causal limit, or source role, or when an improved Method-repertoire practice returns the same status distinctions and local repair at lower decision effort.
 

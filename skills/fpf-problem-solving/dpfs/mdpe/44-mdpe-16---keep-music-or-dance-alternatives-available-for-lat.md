@@ -117,7 +117,7 @@ Identify what counts as a distinct alternative for the receiving job. Two author
 
 A score or recording may supply material, a dancer or robot may perform, and a method or event format may organize the work. Compare proposed or existing branches as different ways to answer one question, including those whose feasibility remains open. Separate genuinely different questions, and examine components together when their joint contribution matters.
 
-When developing candidates, seek differences that can expose different failures or opportunities. Consider, for example,
+To find a missing alternative, start with an occasion a current branch cannot serve or can serve only at a cost. Trace the limit back to a part, cue, performer or arrangement. Try changing how that contribution is supplied (MDPE.9 §2.2). Consider, for example,
 
 - a locally reliable branch and a more distant exploratory branch;
 - low- and high-fidelity variants rather than only a middling compromise;
@@ -134,7 +134,7 @@ To assess a branch for a past, present or proposed use, identify what the claim 
 - The material, method, equipment or arrangement required for that use.
 - The performer or performing group and the capability the use requires.
 - Any dependencies on a body, partner, instrument, cue, venue, media, equipment, software, teaching, operations or source.
-- Provision at the relevant time. If a condition needs to be obtained, repaired or restored, identify a method that could supply it.
+- Provision at the relevant time. Trace the first step that would fail to the missing contribution. Find who could supply it in time or which other arrangement could let the performer continue.
 - Who is responsible and authorized for any required upkeep or reconstruction.
 - Applicable conditions for resources, consent, permission, attribution, access and rights.
 - Evidence covering the required conditions and any further observation worth obtaining for an unresolved claim.
@@ -149,13 +149,13 @@ Enrolment, views, bookings, a competition result or declining use can support mo
 | Available claim | What it supports here |
 | --- | --- |
 | association or trace | Describes a co-occurrence or change. It may answer a historical question, support a limited current finding or suggest another observation worth obtaining. |
-| rule, constraint, access, capability or resource condition | An applicable condition can establish why the branch was or is available or blocked. Changing that condition requires an authorized and feasible action. |
+| rule, constraint, access, capability or resource condition | Show which step the rule or circumstance enabled or prevented. For a proposed change, check what participants could alter, whose agreement they need and what remains beyond their control. |
 | causal hypothesis | Identify why an arrangement may have supported retention or loss, plausible alternatives and what the available evidence leaves open. Consider another comparison if it could distinguish the alternatives at a worthwhile cost. A present choice may be supportable under more than one explanation. |
 | bounded causal finding under `C.28` | Identify the attributable effect, the conditions it covers and any material limit. A further decision belongs to its authorized holder. |
 
 For example, suppose the electronic branch appeared at only one of four recent events. Equipment, venue rules, readiness, curation, audience response and sampling could all matter. A venue rule can establish an access constraint. A claim that latency led curators to reject the branch needs supporting evidence of that relation. The event count or a bounded availability finding may already answer the question.
 
-Check which distinctions the score, model or other representation preserves. A different representation may change the finding about a branch or what is worth maintaining. Use a further comparison when its likely contribution warrants the participants' work, expense and delay.
+Follow a score, model output or count back to what it records. With the same count of events, try varying whether a performer had access, was offered a place or could use the equipment in time. If the alternatives would mean different upkeep decisions, look for booking records, setup checks or performers’ accounts that can distinguish them. A different representation may change the finding about a branch or what is worth maintaining. Use a further comparison when its likely contribution warrants the participants' work, expense and delay.
 
 #### MDPE.16:3.5 - State the status for the specified use
 
@@ -172,7 +172,7 @@ These statuses refer to the stated use and time. A branch passed over in one sel
 
 #### MDPE.16:3.6 - Establish or restore availability
 
-Use §3.3 to establish availability for the occasion. What still needs upkeep, rehearsal, reconstruction, training, permission or access? Separate completed work from plans. Can the group maintain the alternatives together until the programme is chosen? Count shared rehearsal once, include separate work on each version and allow time for the switch.
+Use §3.3 to establish availability for the occasion. What still needs upkeep, rehearsal, reconstruction, training, permission or access? Separate completed work from plans. Can the group maintain the alternatives together until the programme is chosen? Place the work on one timetable. Count shared rehearsal once, include separate work on each version and allow time for the switch. At each step of preparation, check what each participant can tell by then. For the versions a participant still cannot tell apart, try a common step that leaves time and means to play their part in any of them. Repeat at the next choice, taking account of any news that reaches them by then. A participant may never need to identify the exact version. Check the participants’ plans together for each promised version, allowing time for the news to reach them and for the switch (MDPE.3 §2.6).
 
 Use the appropriate method for a required repair or reconstruction. Establish its result before relying on the restored branch. Existing evidence may already establish availability for rehearsal but leave public performance open, apply to one robot configuration only, or support use by one teacher with one group. State that scope.
 
@@ -323,10 +323,10 @@ For assurance, check the distinctions on which the finding relies.
 | “The maintenance record says it is preserved.” | Examine what the record establishes about the branch, performer, configuration and dependencies for this use. An existing record may show the needed work and its result. |
 | “These files are our repertoire.” | For a performance repertoire, identify the material, performers, method, intended work and evidence of availability. For an archive question, the files may already answer it. |
 | “Its use declined, so the platform removed it.” | State the observed change. Use an existing causal finding within its scope, or `C.28` if the causal question still needs work. A rule in force can establish an access constraint. The availability question may be settled while the cause remains open. |
-| “The top-scoring candidates are the answer.” | Identify what was scored, the requirements and any incomparability. For a selection still to be made, use `C.11`. |
+| “The top-scoring candidates are the answer.” | Identify what was scored. Check what each candidate would let people do in the intended setting, which conditions could rule it out and where the comparison leaves them unordered. For a selection still to be made, use `C.11`. |
 | “Not selected means eliminated.” | Establish separately what was selected and what remained usable for performance, source access, later combination or another task. |
 | “Popular means culturally retained.” | For a claim of cultural retention, examine evidence of reception and reproduction. A popularity measure can establish the particular response it counts. |
-| “All named styles belong to one space.” | Reidentify the development question and split the set when one alternative relation fails. |
+| “All named styles belong to one space.” | Try substituting one for another in the task. Compare different ways to run a party separately from different ways to dance a phrase. When the event needs both a track and a movement, check how they work together (§4.5). |
 | “The project kept it, so the culture retained it.” | Keep project availability separate from distributed recognition, selection, transmission, retention, and loss. |
 
 ### MDPE.16:7 - Consequences
@@ -371,7 +371,7 @@ Reconsider current availability when a relied-on source premise, configuration, 
 | `MDPE.9` | Use candidates or observations from a performance comparison. Wider membership and later availability require grounds for those questions. |
 | `C.17`–`C.19`, `G.5` and `C.11` | Use their results for characterization, archive or front stewardship, pool policy, selection or a local choice, where those issues matter. |
 | `MDPE.13` | Use a recognition or selection arrangement to establish how a rule, incentive or observed selection affected or could affect availability. |
-| `MDPE.14` | A conflict assessment or decision can identify separate uses or a requirement to keep alternatives available. |
+| `MDPE.14` | A conflict assessment can show which uses depend on keeping different alternatives available. Check what those who can decide have undertaken to maintain. |
 | Relevant domain method, including music, dance, teaching, capability development, archives, rights, events, production, tools, operations or engineering | Use it for needed upkeep, reconstruction, access, permission, skill, configuration, rehearsal or trial work. Establish what it actually supplied and how that affects the branch. |
 | `MDPE.7` | Use the supported alternatives and their limits for a finding about an earlier choice, comparison of feasible work, recommendation or authorized decision. |
 | `MDPE.20` | Use the alternatives and their conditions when comparing possible developments. A sufficient existing availability finding can be used directly. |

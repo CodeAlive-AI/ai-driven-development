@@ -49,7 +49,7 @@ Choosing to keep a practice leaves its provision to be established. Ending a gra
 
 Start with what the recipient relies on continuing. A record of ordinary work may show an existing dependency. Terms of a service or a proposed design can establish what must be available for future work. Examine a variation when it could reveal a condition the current grounds leave open. For example, a specialist may be absent, an input ambiguous, a source changed or two demands simultaneous. Use an existing account when it already establishes the condition that matters.
 
-Trace the actual contributions on which the work relies. They might include settling a difficult judgement, restoring access, selecting a method variant, correcting an obsolete instruction, answering a late question or authorizing an exception. Establish who supplied each relevant contribution and who could supply it under the proposed conditions.
+Trace the contributions on which the work depends. For an ordinary success, work back from the result through the inputs and decisions it needed. Compare what the recipient started with and what they used. Ask how a missing input appeared or an exception was resolved, including help outside the usual service (§5.1). For work still to come, follow the same steps from the result due under the arrangement. Contributions might include settling a difficult judgement, restoring access, selecting a method variant, correcting an obsolete instruction, answering a late question or authorizing an exception. For past work, establish who supplied each relevant contribution. For a continuation, check who could supply it under the proposed arrangement.
 
 #### IS.5:4.2 - Choose the continuation that obtains the wanted result
 
@@ -103,7 +103,7 @@ Use C.36 to establish the carriers and transmission relations required for a cla
 
 #### IS.5:4.6 - End the contribution without abandoning dependent work
 
-State what ends, such as target use, a support service, one provider’s participation, a subsidy or a strategy. Identify any unfinished work and the receivers who depend on it. Establish the disposition already in force or obtain an authorized disposition where still needed.
+State what ends, such as target use, a support service, one provider’s participation, a subsidy or a strategy. Review open cases and check earlier promises for work that can still fall due. Include a late question the recipient remains entitled to ask, even if no request appears in the queue yet. Identify who depends on that work. Establish the disposition already in force or obtain an authorized disposition where still needed.
 
 For a completed low-risk trial with no continuing promise, this may be a short explanation and closure of its remaining questions. For a continuing service, it may require transfer, a fallback or a staged reduction. For a target practice found unfit, it may require stopping its use and restoring a qualified alternative. Establish a safe stopping procedure with the governing practice when the target or its risks require one.
 

@@ -140,7 +140,7 @@ A designation can identify a `U.Entity` correctly in a negative assertion or whi
 | **relation-occurrence reference** | a reference value of one RefKind under an effective reference scheme | a system applying the governed resolution method obtains the already recoverable relation occurrence as referent | use the governed RefKind whose declared referent range admits this relation kind; a field ending in `Ref` names the reference value, not the occurrence | `F.18` and the direct RefKind pattern |
 | **representation element** | an element of a declared representation | represents an object, claim content, or declaration, or corresponds to one independently governed object in this relation-object architecture | keep the source representation's own name and state an explicit correspondence naming both the source element and the FPF object; do not rename the source element into that object | the applicable representation or representation-transition pattern; `C.29` when a mathematical-lens use is claimed |
 
-A source-specific term remains the name of its source-side object until an explicit correspondence is stated. That correspondence never identifies a source representation element with the represented FPF object. Representation preservation stays with the selected representation or representation-transition pattern; `C.29` governs a declared mathematical-lens use. Structural equivalence goes to `C.34`, and cross-context sameness goes to `A.6.9`.
+To find what a field or edge represents, trace how someone creates it and how the next operation uses it. Could two entries record one occurrence? Could the same entry be reused for another? Check the proposed correspondence against the source declaration and the direct identity rule. Leave an uncertain match open. Keep the source term for the source element. That correspondence never identifies a source representation element with the represented FPF object. Representation preservation stays with the selected representation or representation-transition pattern; `C.29` governs a declared mathematical-lens use. Structural equivalence goes to `C.34`, and cross-context sameness goes to `A.6.9`.
 
 ##### A.6.REL:4.1.6 - Use the subject pattern for the current object
 
@@ -174,7 +174,7 @@ This rule keeps elaboration additive. Each new receiving use introduces only the
 
 #### A.6.REL:4.2 - Apply the receiving-use test
 
-Start from the decision. Would it change if two reports concerned the same occurrence? Would you also have to say which one it was? If a particular occurrence matters, find out where it will be used. A claim or description can refer to it (C.2.1). It may itself participate in another relation, or supply an argument in an identified application of an operation (A.6.1). For a claim about work, establish separately who acted and what method they used (A.15.1).
+If you have two reports that might refer to the same occurrence, try the required count, explanation or choice twice. Treat them first as accounts of one occurrence, then as accounts of different occurrences, where both readings fit. With several reports, also try the matches together (§4.2.1). Compare the answers and their grounds. Would you also have to say which one it was? If a particular occurrence matters, find out where it will be used. A claim or description can refer to it (C.2.1). It may itself participate in another relation, or supply an argument in an identified application of an operation (A.6.1). For a claim about work, establish separately who acted and what method they used (A.15.1).
 
 1. Name the direct relation kind and participants in a readable sentence. For a report that it holds, check the relevant facts or constituting history against its predicate and applicability, or use an existing judgement with grounds for this case. When the facts leave it open, report that uncertainty. A relation sentence can also state a rule or a proposal without asserting an actual occurrence.
 2. **What does the receiving use require?** Does the direct sentence suffice? Is there a count to establish? Must you identify one occurrence or tell it apart from another, even with the same participants?
@@ -202,7 +202,7 @@ Can you prove a relation held on separate occasions even if no particular pair o
 * Fit matches, omissions and intervening events into one history. For a total, include unreported qualifying occurrences. Pairs can fit separately yet conflict together. On contradiction return to the last choice with an alternative. §5.1.1 can rule out many histories at once.
 * One complete history below the minimum defeats the guarantee. Ruling them all out proves it. To establish a shortfall, reverse the question. Could any consistent history reach the minimum, including occurrences the reports may have missed?
 
-**Can you list the matches?** Suppose each report concerns one qualifying occurrence. List its possible matches. For a count of the occurrences reported, how few distinct matches could explain all the reports?
+**Can you list the matches?** Suppose each report concerns one qualifying occurrence. For each report, take what the source could have recorded about the participants and occasion. Vary what it leaves open within the applicable period and terms. Use the identity rule to see which of the resulting possibilities could refer to one occurrence. List the possible matches where feasible. For a count of the occurrences reported, how few distinct matches could explain all the reports?
 
 With a finite list of possible matches per report, take a report with the fewest remaining alternatives. Try each match in turn and set aside the reports the chosen occurrence can also explain, where matching is independent. To challenge a lower limit of `h`, stop a branch once `h − 1` occurrences leave any report uncovered. This search needs no list of arbitrary unreported events. A claim that the actual total fell short needs separate grounds limiting what could have gone unreported.
 
@@ -286,7 +286,7 @@ To refer to a particular occurrence in a description, give it a stable identifie
 
 #### A.6.REL:4.7 - Keep world-side change separate from episteme editions
 
-Whenever current wording or work says that a relation occurrence, claim, reusable declaration, name, reference, description, or publication "changed," first name which object changed and apply that object's own continuity, identity, revision, or edition rule. This selection does not require an A.10 evidence relation:
+Whenever current wording or work says that a relation occurrence, claim, reusable declaration, name, reference, description, or publication "changed," ask what differed before and after. Compare the claim or record, if any, with the grounds for the relation to hold or cease. Could the record be different with the same relation, or the relation different with the same record? Identify each change the evidence supports and apply that object's own continuity, identity, revision or edition rule. This selection does not require an A.10 evidence relation:
 
 | Changed object | Move |
 |---|---|

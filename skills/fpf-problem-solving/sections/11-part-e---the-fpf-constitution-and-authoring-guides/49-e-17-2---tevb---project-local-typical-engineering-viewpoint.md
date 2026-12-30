@@ -111,7 +111,7 @@ The four positions are fixed for a project declaration that claims conformance t
 
 Each `P_*` variable must be bound to one C.2.1 episteme that independently gains `U.Viewpoint` membership under E.17.0.
 
-Reuse an adequate viewpoint. For new ones start with E.17.0's self-contained branch: give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
+Reuse an adequate viewpoint. For new ones, take a recurring engineering question. Try answering it from the design, the actual installation or the available records, as the question requires. Use the distinctions you relied on to draft the coverage rules. Try again with just what those rules require and the reader’s stated preparation (§4.3). Where would a reader still have to guess? Use the missing distinctions to set the rules (E.17.0 §§4.8 and 4.6.1). Start with E.17.0's self-contained branch and give P its admitted target kind as EntityOfConcern and put the complete fixed target-kind, concern, admissibility, semantic-form, coverage, consistency, completeness, omission, and describing-use test in its ClaimGraph.
 
 Use the structured branch only when the test in E.17.0:4.6.2 calls for it.
 
@@ -164,7 +164,7 @@ Each project-bound structured witness remains independently recoverable. Constit
 
 Changing only the Q edition leaves S unchanged when those selection inputs remain semantically unchanged. No topic list, citation, displayed edge, hidden O, D, template variable, or neighboring witness establishes that another structured witness meets these requirements.
 
-The dependency relation in this table is `ViewpointConventionDependencyRelation` from E.17.0. It obtains only when interpreting or replaying the fixed claims of the dependent episteme relies on a criterion, law, public name, or method claim of the base episteme, and replacing the base edition can change that interpretation or replay. Co-membership, citation, or a visible arrow is insufficient.
+The dependency relation in this table is `ViewpointConventionDependencyRelation` from E.17.0. It obtains only when interpreting or replaying the fixed claims of the dependent episteme relies on a criterion, law, public name, or method claim of the base episteme, and replacing the base edition or losing access to the required content can change that interpretation or replay. Co-membership, citation, or a visible arrow is insufficient.
 
 
 
@@ -172,7 +172,7 @@ When an A.22 selection judgment needs an explicit claim that one obtaining depen
 
 #### E.17.2:4.3 - Keep the four concern conventions distinct
 
-Choose among these concerns from the engineering question. Which difference in the holon, its use or its parts could change the answer? For example, a plant-wide flow bound during a pump change can establish a minimum total flow. If each outlet has a separate minimum, the same total can hide a loss at one outlet. Trace which paths serve which outlets during the change. Where supply depends on switching order, relate the operations of the switching Method to the equipment available at each stage. A claim that yesterday’s crew actually switched in that order draws on its work. A single view can already carry all the grounds for the particular answer.
+Choose among these concerns from the engineering question. Which difference in the holon, its use or its parts could change the answer? For example, a plant-wide flow bound during a pump change can establish a minimum total flow. If each outlet has a separate minimum, the same total can hide a loss at one outlet. Trace which paths serve which outlets during the change. Where supply depends on switching order, relate the operations of the switching Method to the equipment available at each stage. Use the connections, available capacity and rules for sharing flow to bound what reaches each outlet, including during a switch. For example, if all the measured supply goes to those outlets with no storage or loss, subtract upper bounds on what the others can take from a lower bound on the total over the same interval, using flow rates valid throughout. If the result falls short of the minimum, try to realise a shortfall under the actual dependencies between supply, demand and valve positions. A low estimate alone leaves that question open. For a guarantee, account for every permitted distribution unless the operators can enforce a suitable one with the indications available in time. A claim that yesterday’s crew actually switched in that order draws on its work. A single view can already carry all the grounds for the particular answer.
 
 **Functional.** A conforming candidate episteme foregrounds transformations, capabilities, effects, functional elements, or transformation-flow relations of its holon. It does not identify a module structure by functional vocabulary and does not mint `U.Function`. Any neighboring responsibility claim keeps the admitted System, local system-role kind, current C.3.2 classification judgment, assignment, kind-relation structure, capability, transformation, and direct responsibility relation separate. Use A.2, C.3.2, A.2.1, A.2.7, or the direct responsibility pattern for the claim made.
 
@@ -234,7 +234,7 @@ A project may bind its local four positions to reader names such as `Functional`
 
 A materialized local TEVB instance provides four project references. The template alone provides none. Neither instance nor template asserts correspondence among resulting views. When a later engineering use depends on a relation between a functional claim and a module claim, or between a procedural claim and a system-role-assignment claim:
 
-1. identify the participating entities or epistemes;
+1. start from the effect, procedure, module or assignment named in the claim. Trace the effect to an operation that could produce it or the named operation to what it acts on and what it changes. For a proposed allocation, follow what each module would supply across its interfaces. Compare what the operation uses with what the participating systems could supply together under the stated conditions. For an assignment, check the assigned system’s ability to do its part. Where authorisation matters, identify who may act and on what terms. Use the design for a proposed arrangement and inspect the configuration or work for claims about what actually happened (E.17.0 §5.6). Identify the participating entities or epistemes;
 2. state the realization, allocation, dependency, consistency, trace, or other direct relation claimed;
 3. use the pattern that defines and tests that relation, including its obtaining law;
 4. use A.6.RCD when no existing direct or derived relation is sufficient;
@@ -293,9 +293,9 @@ A responsibility-diagram episteme E concerns System H. Local reference `r_alloca
 
 **Diagram cue.** One box names `MaintainerSystemRole@Plant`. That spelling can help locate the plant-side definition. By itself it establishes neither a local system-role kind, an assigned-kind domain, a C.3.2 judgment, nor an assignment.
 
-**Classification-only claim.** Apply the criterion in `CoolingCirculatorKindSignature-2` to `PumpUnit-3` for `PlantSlice-7`. Report `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2 only if the pump meets that criterion. A label such as ‘spare’ can leave its present operation open. No assignment is required.
+**Classification-only claim.** Apply the criterion in `CoolingCirculatorKindSignature-2` to `PumpUnit-3` for `PlantSlice-7`. Report `J(PumpUnit-3, CoolingCirculatorSystemRole, CoolingCirculatorKindSignature-2, PlantSlice-7) = true` under C.3.2 only if the pump meets that criterion. If it requires current circulation in a particular loop, trace the connections and look for flow attributable to this pump in that loop during the interval in question. A label such as ‘spare’ can leave its present operation open. No assignment is required.
 
-**Assignment claim.** If a separate claim says admitted System S holds an assignment, first recover the local kind (here `MaintainerSystemRole`) through C.3 and declare the assigned-kind domain (here `PlantMaintenanceSystemRoleKindDomain`). The diagram cue identifies neither. Then recover `RA : MaintenanceWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with S in `HolderSystemSlot`, `PlantMaintenanceSystemRoleKindDomain` as the declaration-local assigned-kind domain, and `MaintainerSystemRole` as RA's assigned-kind value.
+**Assignment claim.** If a separate claim says admitted System S holds an assignment, first recover the local kind (here `MaintainerSystemRole`) through C.3 and find the declared assigned-kind domain (here `PlantMaintenanceSystemRoleKindDomain`). The diagram cue identifies neither. Then recover `RA : MaintenanceWorkAssignment <: U.SystemRoleAssignment` under A.2.1, with S in `HolderSystemSlot`, `PlantMaintenanceSystemRoleKindDomain` as the declaration-local assigned-kind domain, and `MaintainerSystemRole` as RA's assigned-kind value.
 
 E can assert or describe RA without becoming RA. Any responsibility of S remains a separately governed direct claim.
 
@@ -311,7 +311,7 @@ First determine whether the product is a claim-bearing episteme or only a diagra
 
 It becomes a `U.View` only if one viewpoint P admits E's EntityOfConcern and `EpistemeViewpointConformanceRelation(E,P)` obtains. Method enactment, product naming, diagram form, declaration position, publication, and visual resemblance grant no membership.
 
-If the map represents independently recovered domain regions or relations, recover how its elements correspond to those subjects. Use A.6.3.RT/A.6.3.RT.OE for constructing the expression or changing its representation language or reasoning medium for a particular use. Add C.29 when a mathematical inference or transfer depends on that correspondence. A carrier remains with E.24.PUB, and the drawing makes no represented world-side relation obtain.
+If the map represents independently recovered domain regions or relations, recover how its elements correspond to those subjects. For example, if a link is supposed to show how one team uses another’s data, trace which data the receiving team actually reads, how it interprets them and what it does with them. Match those data to the other team’s output through any copies or conversions. If the link describes a proposed use, check the design and keep actual use open until established. Use A.6.3.RT/A.6.3.RT.OE for constructing the expression or changing its representation language or reasoning medium for a particular use. Add C.29 when a mathematical inference or transfer depends on that correspondence. A carrier remains with E.24.PUB, and the drawing makes no represented world-side relation obtain.
 
 ### E.17.2:6 - Consequences
 

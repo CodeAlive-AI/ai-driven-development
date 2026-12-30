@@ -1,6 +1,6 @@
 ## C.3.4 - KindUseAdaptationDeclaration — Tailor the Use of an Existing Kind
 
-> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. If the team later drops a requirement, which earlier refusals can it reconsider (§5)?
+> **Summary.** A team can change how it uses a kind while keeping the kind. Identify the added condition or binding. Would an earlier refusal still stand if the local rule no longer called for one of the additional properties (§5)?
 
 **Normativity:** Normative in **Part C**. Identifier **C.3.4**.
 
@@ -9,7 +9,7 @@
 
 ### C.3.4:0 - Use This When
 
-Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. What would dropping a requirement do to an earlier refusal (§5)? Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
+Use C.3.4 when a procedure needs a named local way of using an existing kind without claiming another kind. To reconsider an earlier refusal, recover its grounds. To assess a change that drops an extra condition, check whether the remaining conditions hold (§5). New evidence can also settle a condition left open under the same rule. Typical cases include accepting `Vehicle` candidates only when they have ABS, requiring each participant to use the same declared binding of `X-Auth` to `AuthHeader`, or combining a candidate constraint with vocabulary bindings.
 
 Pin the base `KindSignature` and name the local constraints or bindings. For a candidate, establish admissibility under both declarations before evaluating the conditions. Stop when that gives the required result. For a new stable kind use C.3.1.
 
@@ -62,7 +62,7 @@ The third object is a C.2.1 declaration episteme. Its effective scheme makes sou
 
 ### C.3.4:5 - Solution — Declaration, Correspondence, and Judgment
 
-A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. Its claim content states:
+A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. To assess a proposed restriction, look for a case where a member of the base kind lacks the extra property. If the case is possible, trace what the recipient could still do and where the use would fail, if at all. Where a rule already restricts use, recover its exact test and scope. Assessing a proposed revision does not enact it. The declaration’s claim content states:
 
 1. the exact base kind and pinned base `KindSignature` edition;
 2. the receiving use and adaptation type: constraint, vocabulary, or composite;
@@ -72,7 +72,7 @@ A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration epistem
 6. scope expectations routed separately through A.2.6; and
 7. intended guard use and this declaration episteme's formality, when the receiving use requires that assessment.
 
-First check the candidate against the base `ValueKind`, any additional requirements for posing the question, and the slice against both declarations. Outside applicability return `not-applicable` without judgment. If admissibility remains open, withhold judgement. Only for an admissible candidate and slice use
+First check the candidate against the base `ValueKind`. Check whether both declarations apply to this candidate and slice before testing the additional properties. Outside applicability return `not-applicable` without judgment. If admissibility remains open, withhold judgement. Only for an admissible candidate and slice use
 
 `J_kindUse(candidate, kind, kindSignatureEdition, adaptationDeclarationEdition, slice) ∈ {true, false, unknown}`
 
@@ -82,7 +82,7 @@ An optional pinned-edition representation may list admissible candidates judged 
 
 **Can a rejected candidate come back?** Consider an admissible candidate with established base membership. Only the extra conditions can be dropped. Their meanings, evidence and applicability stay fixed. For example, when exactly one inspector signed but we cannot tell which, dropping one of the two requirements changes `false` to `unknown`. If a form records only a refusal, ask first whether anyone checked the signatures at all.
 
-For one proposed revision, first check that at least one combination fits the evidence. If so, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](65-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po424---which-requirements-do-i-still-have-to-check) gives a direct test for implications and forbidden combinations.
+For one proposed revision, first check that at least one combination fits the evidence. If so, ask whether the remaining conditions can all hold together and whether any could fail. Only success gives `true`. Only failure gives `false`. If both are possible return `unknown`. [C.29.PO §4.2.4](65-c-29-po---establish-what-an-order-allows-you-to-conclude.md#c29po424---which-properties-of-this-proposal-still-need-checking) gives a direct test for implications and forbidden combinations.
 
 **What if another team chooses the revision later?** Suppose you have a nonempty table covering exactly the possible combinations of outcomes. Write the set of failed conditions in each row, including the empty set for a complete pass. For a choice of at most `k` conditions to drop, save two things in this order.
 
@@ -95,7 +95,7 @@ For a single query scan the rows once. For repeated use, compare the short rows 
 
 When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
 
-**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. For each possible report, keep the combinations consistent with it and apply the same test. To settle the answer in every case, no possible report can leave both a pass and a failure. Include reports that other checks would have to resolve together.
+**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. Find out what the examiner can obtain and what can reach the decision maker in time. If the check can change the outcome, trace each possible starting case through the check to what could be reported. For each report, including silence when a reply may be late, keep every compatible case. Apply the test to the original or the resulting conditions as the question requires. To settle the answer in every case, no possible report can leave both a pass and a failure. Include reports that other checks would have to resolve together.
 
 The two summaries above suffice for changing waivers **on the same evidence**. When further evidence rules out a row, a discarded larger failure set may become minimal. Keep access to the underlying possibilities or a way to reconstruct them if this matters. If the supplier never sent the candidate, revisit the earlier selection (C.3.3 §7.2). A check now may establish present membership while leaving earlier membership open.
 
@@ -129,7 +129,7 @@ A recurring test may distinguish a narrower kind. Identify it by its criterion a
 
 #### C.3.4:6.4 - Cross-local Use
 
-**KUA-09 (Identity check before bridge).** Compare exact base-kind definitions on a locality change. For the same kind, use the receiving declaration. For distinct kinds establish any `KindBridge` the use depends on. In either case establish any required correspondence between the constraints or bindings. For a candidate, decide what the earlier grounds establish under the receiving conditions. Check additional constraints when they can change the answer. Apply a requirement for new independent work according to its terms. Justified bridge consequences affect R only.
+**KUA-09 (Identity check before bridge).** Compare exact base-kind definitions on a locality change. For the same kind, use the receiving declaration. For distinct kinds establish any `KindBridge` the use depends on. In either case establish any required correspondence between the constraints or bindings. For a candidate, decide what the earlier grounds establish under the receiving conditions. Check additional constraints when they can change the answer. If a separate rule or commission calls for new independent work, establish who must check what and carry it out on those terms. Justified bridge consequences affect R only.
 
 **KUA-10 (Definedness and fail-closed use).** Outside adaptation applicability, return `not-applicable` and form no judgment. For an admissible request, return `unknown` when an unavailable dependency leaves the conjunction unsettled under KUA-04; a known false conjunct still gives `false`. Outside correspondence definedness, the guard declines that cross-local use without rewriting an independently evaluated receiving result.
 
@@ -183,7 +183,7 @@ Surface, rig, and time conditions used only to bound the claim remain Scope. If 
 
 `FrontendAuthHeaderUse-2026` binds `authHeader` to local spelling `X-Auth` and adds no candidate condition. Its judgment therefore equals the admissible base judgment.
 
-When another team uses the same request kind, establish the classification its declaration requires. The earlier result may still apply to the request. If the receiving rule requires another check, identify who must perform it and on which request. For independently identified distinct kinds, establish any required bridge separately.
+When another team uses the same request kind, establish the classification its declaration requires. The earlier result may still apply to the request. For any further check called for by the receiving rule or commissioned separately, establish who must perform it and on which request (KUA-09). For independently identified distinct kinds, establish any required bridge separately.
 
 #### C.3.4:10.3 - `AdultPatient@Clinic` Composite Use
 

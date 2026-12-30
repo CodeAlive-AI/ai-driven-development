@@ -20,7 +20,7 @@ If the group hears the release but needs to see how to coordinate it with the ge
 
 Reproducing and varying the phrase without the demonstrator establishes performance with the remaining support. Later retention needs evidence over time (RHY.13). The recording documents this realisation. Use historical evidence for lineage (MDPE.18).
 
-The performance can qualify the group for rehearsal. If leading calls for inventing a variation, establish who devised it and what the teacher or score supplied. If choosing among available variations suffices, establish who made that choice.
+The performance can qualify the group for rehearsal. If leading calls for inventing a variation, establish who devised it and what the teacher or score supplied. If choosing among available variations suffices, establish who made that choice. Compare the first proposal or selection with the material and help available then. If you have only the finished performance, you may still lack evidence of who proposed or selected the variation.
 
 For continuation use MDPE.19. Can the later players recover and perform the phrase in time from a score, recording or available demonstrator? Arrange separately promised or necessary teaching and rehearsal. Reassess if the provider changes. One group’s success leaves population-wide continuation open.
 

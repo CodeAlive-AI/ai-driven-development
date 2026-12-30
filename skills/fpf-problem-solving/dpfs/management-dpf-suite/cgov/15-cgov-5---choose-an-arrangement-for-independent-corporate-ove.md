@@ -13,7 +13,7 @@ Begin with the question the board or another responsible organ needs answered. D
 
 A committee can have a recognized name but no usable contribution. It reviews reports after the relevant decision, lacks access to those who can explain the problem, or passes a recommendation that nobody is assigned to consider. Adding another committee can divide information further.
 
-An opposite error makes the committee a substitute for the board merely because it examined the matter closely. Expertise, a recommendation and corporate decision authority are different conditions.
+An opposite error makes the committee a substitute for the board merely because it examined the matter closely. Expertise can inform a committee’s recommendation. To decide the matter itself, the committee needs the power to do so under the corporation’s rules or a valid delegation.
 
 ### CGOV.5:3 - Forces
 
@@ -27,7 +27,7 @@ Concentrated attention can improve oversight but also isolate it from the rest o
 
 State the matter or recurring class of matters, the expected oversight result and its receiver. Recover any requirement concerning the committee's existence, composition or powers. Use the corporation's actual rules, including relevant listing or sector requirements. Establish which of them apply before borrowing an arrangement from another corporation.
 
-Work back from the decision or corrective action the judgement should inform. What could an informed objection uncover, who could raise it and when would an answer still matter? Identify where the present arrangement would lose the question, the evidence or the time to act.
+Work back from the decision or corrective action the judgement should inform. Try the grounds for the proposal with a key assumption missing or changed (CGOV.7 §4.1). Find who could spot the difference and work back from the decision to allow time for a challenge, an answer and any revision. Identify where the present arrangement would lose the question, the evidence or the time to act.
 
 Where the rules allow a choice, could earlier access or specialist advice remove the obstacle on the existing board agenda? What could a committee already empowered to hear the matter investigate and bring back? If the examination needs protected access, sustained attention or powers that the participants lack, compare changing an existing remit with establishing a temporary or standing committee. Match the term and capacity to the frequency and duration of the work and any continuing requirement (§§5.1–5.2).
 
@@ -81,7 +81,7 @@ This design requires the authorized appointment and access arrangements.
 
 After the appointments and access arrangements take effect, the finance team assumes production starts three months after purchase. The technical assessment requires six months for commissioning. The two committee members ask the specialists to reconcile these assumptions. On the six-month basis, the financial specialist's revised assessment raises the pre-production funding requirement from 12 to 18 million currency units. The technical specialist finds no supported way to bring commissioning forward. The committee returns that common timing basis and revised funding requirement to the board, retaining the unresolved conflict conditions. The existing advisory remit suffices. The board still has to resolve the participation question and decide whether to proceed. Splitting the work between a finance committee and a technical committee would still leave the board needing compatible assumptions (§4.2).
 
-Suppose the board still approves. Did the review reach the eligible directors in time (§4.4)? A record of their discussion before the vote could show them examining how to finance the extra six million and explaining why they accepted the revised requirement. If the report arrived after the vote, ask whether the committee conveyed the findings earlier by a permitted route. The vote alone tells us little about how the directors used the findings. Close the temporary arrangement when the rules permit and its work and any required handover are complete.
+Suppose the board still approves. Did the review reach the eligible directors in time (§4.4)? A record of their discussion before the vote could show them examining how to finance the extra six million and explaining why they relied on the revised estimate of the cash needed before production. If the report arrived after the vote, ask whether the committee conveyed the findings earlier by a permitted route. The vote alone tells us little about how the directors used the findings. Close the temporary arrangement when the rules permit and its work and any required handover are complete.
 
 #### CGOV.5:5.2 - A required committee with missing capability
 

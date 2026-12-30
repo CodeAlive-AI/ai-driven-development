@@ -65,7 +65,7 @@ If spelling variants, abbreviations, or explicit synonyms are interchangeable in
 
 #### F.3:6.2 - Split incompatible argument patterns
 
-Which role does each argument play, and what kind of participant does the source require in that role? Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
+Find what the source asserts about the item and what it relates to. This can include what someone can do with it or what it can do. Identify the part each participant plays and try a participant from one passage in that place in the other. Check what kind of participant the source requires there (§9). Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
 
 In one manual, ‘event’ can denote a node in a process diagram and an occurrence in the account of an outage. The diagram editor moves the node. The outage can interrupt service.
 
@@ -116,7 +116,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
 * **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
-* **Entailment probe.** Does one use imply an occurrence while the other implies a description, kind, or status? Split.
+* **Entailment probe.** Keep the facts fixed. Split when the expression itself requires an occurrence in one use and a description, kind or status in the other (§13).
 * **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
@@ -156,7 +156,7 @@ Section 12.2 supplies one source-grounded clustering case. The other entries are
 
 #### F.3:12.1 - BPMN 2.0
 
-**Process (workflow graph).** Claim: a graph of flow nodes and sequence flows that specifies orchestration among participants. Supporting expressions may include *process*, *process model*, and *business process* where the cited passages use them for the diagram. Counterexample: “this process took five minutes” describes an occurrence, not this design claim.
+**Process.** In [BPMN 2.0 ch. 10, p. 145](https://www.omg.org/spec/BPMN/2.0/PDF#page=175), a Process consists of flow elements. Together they describe how activities proceed in an organization. A graph depicts those elements. Moving a symbol on the page can leave the sequence of activities unchanged. Changing a sequence flow can alter which activity may follow another. To say what actually took five minutes, identify an occasion when the work was done. Group *process*, *process model* and *business process* only where the passages use them interchangeably.
 
 **Event (node).** If the passage uses *event* for a typed node marking a start, end or intermediate occurrence in a diagram, keep that meaning separate from a statement about what happened. “The outage event happened at 13:05” tells the reader when an occurrence took place. The two uses call for different answers even if the diagram depicts that outage.
 

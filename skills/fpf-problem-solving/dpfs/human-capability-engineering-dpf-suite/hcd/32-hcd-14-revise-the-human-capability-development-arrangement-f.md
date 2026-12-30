@@ -5,9 +5,9 @@
 
 ### HCD.14:1 - Problem Frame
 
-**Use this when** a performance, transfer or retention observation, or a change in help, puts a learning plan in doubt. Which lessons or assessments rely on the same assumption? Which can you keep?
+**Use this when** a performance, transfer or retention observation, or a change in help, puts a learning plan in doubt. Start with the job the learner was to perform. Trace what you counted on them to do and what the exercise or other people supplied. Follow the same expectation into other lessons and assessments (§4.1).
 
-The finding identifies which assumption the evidence supports, changes or leaves open. If a revision is requested, name the component to change, the improvement expected, the contributions to protect and an observation that could justify retaining, adapting or rejecting it. One compatible HCD.11, HCD.12 or HCD.13 result, or equivalent evidence, can suffice.
+The finding identifies which assumption the evidence supports, changes or leaves open. If a revision is requested, name the component to change, the improvement expected, what the learner and those helping must still be able to do and an observation that could justify retaining, adapting or rejecting it. One compatible HCD.11, HCD.12 or HCD.13 result, or equivalent evidence, can suffice.
 
 The arrangement includes tasks, practice, feedback, sources, tools, providers and other conditions for development. Its design may rely on a local model of proficiency and how it can change. Distinguish a finding about the person, a revision of the model and a change to the learning plan. When revision is warranted, identify the smallest part whose revision would address the finding. Propose or carry out that change as the task requires.
 
@@ -33,32 +33,32 @@ Two failures are common. One repeats the same exercise more often without identi
 
 #### HCD.14:4.1 - Identify the assumption affected by the evidence
 
-Identify the person, intended later Work, human contribution, observation and use of the judgement. State which component was expected to help and which assumption is under examination.
+Identify the person, intended later Work, human contribution, observation and use of the judgement. Work back from the observed action to the practice intended to prepare the person for it. Compare what the practice let the person try with what you expected them to manage later. State why you thought that practice would help. If the plan gave no reason, mark your own explanation as a proposal to test.
 
 State what the observation establishes. If it differs from the expectation, describe that difference in observable terms. Distinguish what the person did on the first attempt from what they could do after help (§5.1). Retain successful contributions and the conditions in which they were observed.
 
 If the evidence and target concern different people, work families, configurations or periods, qualify their relation before using the result. Use attributable evidence about this person before identifying their limiting contribution.
 
-**Which other lessons depend on this?** Follow the assumption about the learner, the teaching method or the support into later assignments and practice you decided to omit. Look for the same step under other names, even in successful work. What made you expect the learner to manage it, with what help (§5.2)?
+**Which other lessons depend on this?** Follow the assumption about the learner, the teaching method or the support into later assignments and practice you decided to omit. Look for the same step under other names, even in successful work. Check the evidence for expecting the learner to manage it with the help available in each lesson (§5.2).
 
 Set the disputed assumption aside. Before the next lesson, which decisions can you still justify? Keep those. Follow each changed judgement to the decisions it supported in turn. For each affected task, establish how it can still proceed or identify what is missing. If a repair takes time or help from another lesson, [check that lesson too](20-hcd-2---compose-and-compare-human-capability-development-pro.md#hcd242a---compare-a-new-start-with-unfinished-learning).
 
 #### HCD.14:4.2 - Distinguish explanations that matter to the finding or revision
 
-If the observation differs from the expectation, consider the plausible explanations. Establish which differences matter to the requested finding, the grounds for retaining the arrangement or a possible change.
+Trace how the learner got the result and how it came to your attention. If the observation differs from what you expected, check first where a change in the task, help, performance or scoring could have produced it. Try to account for the same observation another way with the means the participants had. Establish which differences matter to the requested finding, the grounds for retaining the arrangement or a possible change.
 
 | Live explanation | Finding or possible response |
 | --- | --- |
-| The target or later-Work demand changed | Identify the changed demand and retain the old claim within its conditions. Seek a new demand decision from the appropriate holder if it is still needed. |
+| The target or later-Work demand changed | Try the earlier contribution in the work as it now stands (HCD.1 §4.1). Check what the learner and the people using the result now want, what help will reach them and what they can still accomplish. Keep the earlier finding for the work it covered. Take any proposed change of goal or duty to those who can decide it. |
 | The task, criterion or scoring is defective | Identify the defect and the judgement it prevents. Use a suitable existing observation if it answers the question. If further evidence is needed, repair the assessment and obtain a discriminating observation where feasible. Limit the conclusion about learning until adequate evidence is available. |
 | Required source, tool, time or access was absent | State the missing condition and the limit it places on the inference about the person. If continued work needs that provision, restore it under applicable authority or seek it from the provider. |
 | A cue supplied recognition or adaptation that the target requires the person to contribute independently | If further practice is needed, adjust the cue and the task so the person can attempt that contribution before the cue. For a claim of independent performance, use evidence that locates the response before the cue. |
-| The development Method or provider does not fit the target | Identify the mismatch. For a needed replacement, use a compatible method or provider contribution and check its fit to the target. |
+| The development Method or provider does not fit the target | Locate the action the method gives no way to practise or the help the provider cannot give in time. Compare ways of obtaining that contribution in HCD.5 or HCD.7 or HCD.8 and try the proposed replacement on the same task. |
 | The evidence supports a limiting human capability, misconception or behaviour | Identify that target and retain any relevant unresolved explanation. When a development change is needed, select one qualified for the target. |
 
 A short inspection can establish a missing source or incorrect criterion. Use HCD.3 when a human diagnosis remains unresolved and the finding or response needs it. Use a qualified E.23.CAE differential when distinguishing access, selection, adaptation, enactment or apparent loss matters to that question. An affordable reversible trial can be warranted while the cause remains open if the competing explanations leave its use safe and informative.
 
-One well-observed miss can justify a bounded revision hypothesis. State what could disconfirm it and identify any credible competing explanation. When the evidence is insufficient even for that proposal, identify the limit and any attainable observation worth obtaining.
+One carefully observed miss can suggest a change. Take a possible cause and work out what you could alter to remove it. Predict what the learner or teacher would do differently, then try the other explanations in the same circumstances. Note what would count against your proposal. When the evidence is insufficient even for that proposal, identify the limit and any attainable observation worth obtaining.
 
 ##### HCD.14:4.2.1 - Decide Whether the Model or the Pathway Must Change
 
@@ -67,7 +67,7 @@ A surprising result can change different things. Use the observation and its con
 | What the observation changes | Appropriate revision |
 | --- | --- |
 | Evidence for this person's current contribution, while the descriptions and relations still fit | Update the current profile and retain the model. Use the new evidence for a further decision when one is needed. |
-| A category merges different strategies, a purported prerequisite is bypassed, or an omitted condition explains contradictory positions | Use HCD.4:4.2.1–HCD.4:4.3.1 if the local proficiency model needs revision. Revise the description or relation and identify which pathway assumptions used it (§5.3). |
+| One description hides different ways of working that matter to the assessment, someone succeeds without a supposed prerequisite, or taking account of the help or another omitted condition explains conflicting assessments | Use HCD.4:4.2.1–HCD.4:4.3.1 if the local proficiency model needs revision. Revise the description or relation and identify which pathway assumptions used it (§5.3). |
 | The model remains useful but the selected task, help, provider, time or learning mechanism does not fit | Identify the affected pathway assumption and preserve the supported model claims. For a needed revision, use the applicable contribution from HCD.5–HCD.10. |
 | The observation itself is defective or cannot distinguish the rival accounts | State the inference the observation leaves unresolved. Use a suitable existing observation or repair the assessment through HCD.11 when further evidence is warranted. |
 
@@ -77,11 +77,11 @@ Retain the tasks attempted, help received, first responses and subsequent correc
 
 #### HCD.14:4.3 - Specify the positive revised arrangement
 
-For a proposed revision, identify what would change and describe the replacement in terms someone could carry out. State what the learner will do, what the teacher will make available and when, and where the learner will next make the choice the revision is meant to develop (§5.1).
+To devise a revision, return to the step that failed or try the earlier way of working in the new circumstances. Look for the first point where someone could no longer proceed, would need help they could not get or would miss an aim that now matters. If the learner needed help they could not get, look for a way to supply it at that step or to teach a way of working that needs less help. If the exercise supplied a choice the learner will have to make on the job, let them try it before the hint. If the evidence failed, change what the assessor can observe. For each proposal, try doing the work again on paper before relying on it. Describe the replacement in terms someone could carry out. State what the learner will do, what the teacher will make available and when, and where the learner will next make the choice the revision is meant to develop (§5.1).
 
 For a change that requires a development method, use a qualified source or provider result and check its target, learner conditions, prerequisites, support and limits. If the method or provider competence is still missing, state which part of the proposed revision depends on it.
 
-Identify the protections affected by the change, including relevant successful contributions, required checks, accessibility, sources, tools, cost or time limits and specialist responsibilities. Change the target itself only when its holder has authorized that change, directly or through a rule or delegation covering it.
+Trace the effects of the change on what already works. Check that the learner still has the access, sources, tools and accommodations they need and can still perform the parts they had mastered. Allow for all required checks and specialist responsibilities within the cost and time limits. Change the target itself only when its holder has authorized that change, directly or through a rule or delegation covering it.
 
 #### HCD.14:4.4 - Pair the change with a test and stopping rule
 
@@ -89,7 +89,7 @@ For a revision to be tested, state the expected observable difference, a meaning
 
 Design the test to elicit the affected contribution with the support permitted for the target. For a claim of independent performance, obtain evidence of the required contribution before an answer-bearing cue. Keep the domain criteria, distinguish first performance from correction after feedback, and check the intended gain and affected protections.
 
-Try the proposed test using a shortcut that would fail in the work itself. Could it give every answer the assessor will see? Look first at what the learner already has to explain. Can a different but sound approach justify that answer too? A calculation may reveal the difference. If only answers will be visible, look for a task or set on which the shortcut cannot produce a justified sequence of answers (HCD.12 §4.2). Check what the learner could anticipate from earlier tasks and from knowing how you selected the set. Keep the other demands that matter. Where the observations leave the explanations open, limit the finding accordingly.
+Try answering by a shortcut (HCD.12 §4.2). Look for a value that stayed the same in the practice cases. Use that value again without checking what determines it. Compare the answers and reasons the assessor would see with those from sound approaches, including approaches you did not teach. Where the answers agree, inspect any required calculation. If only answers will be visible, choose a result the learner should be able to obtain. Work out how much time or material would be needed by the actual rules and by the shortcut. Try a limit that one meets and the other misses. More generally, look for a task or combination on which the shortcut cannot give all the required answers (§5.1). Check what the learner could anticipate from earlier tasks and from knowing how you selected the set. Keep the other demands that matter. Where the observations leave the explanations open, limit the finding accordingly.
 
 Set acceptable learner and practitioner costs, required resources and timing for the proposed test. Add a delayed observation only when needed for the claim. HCD.13 can supply that comparison given sufficient resources and qualified evidence.
 
@@ -101,11 +101,11 @@ Return a proposal when that is the requested result or when implementation still
 
 When implementation is part of the task and the change is authorized and resourced, the responsible practitioner can carry it out. Establish separately what was proposed, authorized and performed, and what was subsequently observed about the learner.
 
-Stop if the change would breach a protected condition or exceed the mandate. Restore the prior working component when restoration is needed, safe, feasible and authorized.
+Stop if the change would prevent work you need to preserve, breach a rule or commitment in force or exceed your authority. Restore the prior working component when restoration is needed, safe, feasible and authorized.
 
 #### HCD.14:4.6 - Update the hypothesis from the new observation
 
-Retain the change provisionally when the intended contribution improves under the test conditions without unacceptable loss. Adapt it when the result narrows the useful conditions or identifies a more local problem. Abandon or return it when the decisive prediction fails, a protected contribution worsens or the professional basis no longer fits.
+Retain the change provisionally when the intended contribution improves under the test conditions without unacceptable loss. Adapt it when the result narrows the useful conditions or identifies a more local problem. Abandon or return it when the decisive prediction fails, the revision impairs work that must remain at least as good or the professional basis no longer fits.
 
 Apply [§4.1](32-hcd-14-revise-the-human-capability-development-arrangement-f.md#hcd1441---identify-the-assumption-affected-by-the-evidence) again to the new evidence. Preserve supported claims and surviving explanations. Widen the revision as far as a changed demand or a lost assumption requires (§5.2).
 
@@ -131,7 +131,7 @@ The proposal changes the cue-led resource exercise (§4.3).
 | First five minutes | Recover L17's explanation of the earlier proposal and inspect whether the task clearly presented the changed time. If it did not, repair the task before interpreting the miss as a practice problem. |
 | Twenty minutes of practice | Use contrasting cases requiring a supported ten-change proposal at 24 hours and rejection of that proposal at 22 hours, with a feasible nine-change proposal. Obtain L17's first explanation before feedback names the decisive condition. |
 | Ten-minute fresh test | Give unrehearsed 20-hour and 28-hour variants with complete compatible reports and twelve new weekly changes in each. Ask L17 to propose the largest number of these changes that fits and explain why. Give the hours in each request. Keep the selection and sequence with the assessor. Leave L17 to identify which calculation to use and what changed. |
-| Expected contribution | At 20 hours, eight changes fit. Two batches of four take 18 hours in all. Nine changes would require at least three batches and 21 hours. At 28 hours, all twelve fit in three batches taking 27 hours. Accept any feasible grouping with a justified maximum. Preserve required checks, source fit and any existing-queue limitation. |
+| Expected contribution | At 20 hours, eight changes fit. Two batches of four take 18 hours in all. Nine changes would require at least three batches and 21 hours. At 28 hours, all twelve fit in three batches taking 27 hours. Accept any feasible grouping with a justified maximum. Verify that the grouping allows all mandatory checks, the report applies and the capacity is available for the new work after allowing for any earlier work that must also be done. Check any commitments on the earlier work. |
 | Protected conditions | Same source and calculator access, ordinary permitted AI assistance, accessibility arrangements, domain criteria and separate release authority. Use source and assistant traces to distinguish L17’s first response and explanation from work after a teacher or AI points out the change. Asking for the maximum already directs attention to capacity. It tests adaptation given that question. |
 | Cost and status | Allow forty learner minutes, including the final five-minute discussion. Allow fifteen practitioner minutes for preparation and book the practitioner for the required explanation, feedback and shared discussion at the learner’s times. Credit any existing bookings that cover that work. The return is a proposal until its responsible owner authorizes that use of time. |
 
@@ -141,7 +141,7 @@ The release manager retains the decision. Ruling out twelve in both cases would 
 
 **What does the explanation establish?** For example, a plan to handle eight changes in batches of four, three and one takes 19 hours and works. Four batches of three also work for twelve changes in 28 hours. Check the proposed grouping and the reason why no larger number fits or why the plan covers the whole request. To investigate the shortcut, first look for how L17 obtained the preparation time. A plan taking 19 hours leaves open how little time would suffice. If necessary, ask for the shortest feasible plan for eight changes and its grounds. Eight changes need at least two batches. Two batches of four achieve the minimum of 18 hours. Keep that added question separate from the first attempt.
 
-If only counts will be available, the assessor can replace the 20-hour case with an 18-hour case. Compare the least time needed for eight changes with the time predicted by the fixed three-hour allowance. At 18 hours the two batches just fit, while reserving three hours leaves time for only seven changes. This distinguishes those two predictions. Someone who always reserves two hours could still return eight and twelve. The original 20-hour case would expose that shortcut: it predicts nine instead of eight. The 18- and 20-hour counts together rule out both fixed allowances (A.3.1.WT:4.1.1). Keep 28 hours too if the test must include a request that fits in full, and allow time for the extra case. A learner who changes shortcuts needs a different check ([HCD.12 §4.2](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1242---design-a-discriminating-unfamiliar-task)). To judge L17's reasoning or the protected configuration checks, the assessor still needs evidence of that work. Counts alone leave the first decision in §5.2 open.
+If only counts will be available, consider an 18-hour case alongside the 20-hour case. Compare the least time needed for eight changes with the time predicted by the fixed three-hour allowance. At 18 hours the two batches just fit, while reserving three hours leaves time for only seven changes. This distinguishes those two predictions. Someone who always reserves two hours could still return eight at 18 hours and twelve at 28. The 20-hour case exposes that shortcut. It predicts nine instead of eight. The two answers of eight changes, one at 18 hours and the other at 20, rule out both fixed allowances (A.3.1.WT:4.1.1). In fact they rule out *any* rule that deducts one fixed preparation time, then fits as many of the twelve changes as possible at two hours each. If eight fit under that rule at 18 hours, two more hours would buy at least a ninth. In the actual work a ninth needs another batch as well. This is one way to choose a pair of test cases. Find where the next job needs a new preparation. Start with just enough time for the work up to that point. Then add the time for one job but leave out the extra preparation. Keep 28 hours too if the test must include a request that fits in full, and allow time for the extra case. A learner who changes shortcuts needs a different check ([HCD.12 §4.2](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1242---design-a-discriminating-unfamiliar-task)). To judge L17's reasoning or the protected configuration checks, the assessor still needs evidence of that work. Counts alone leave the first decision in §5.2 open.
 
 #### HCD.14:5.2 - The next observation decides the smallest update
 
@@ -149,10 +149,10 @@ If the test is authorized and conducted, interpret the observed response under i
 
 | New observation | Update to the hypothesis |
 | --- | --- |
-| Both fresh first attempts show how L17 found the maximum without a further hint and preserved configuration checking and calculation | Retain the local change provisionally for the tested variants. General transfer remains open. |
+| Both fresh first attempts show how L17 found the maximum without a further hint and correctly checked the configuration and calculated the required time | Retain the local change provisionally for the tested variants. General transfer remains open. |
 | The selection or order of tasks gives away a choice, or a teacher or AI cue supplies it | Report any error on a valid first attempt and its later correction with help separately. Leave independent selection open for the choice already supplied. Use suitable earlier work or a new comparison when it matters. |
 | The time value is ambiguous or a required source is unavailable | Identify the affected part of the assessment or its access. The attempt leaves the dependent learning contribution unassessed. If further assessment is required, use a suitable existing observation or restore the missing condition before relying on a new attempt. |
-| Adaptation improves but configuration checking or required checks deteriorate | Revise or abandon the change: the intended gain does not compensate for the protected loss. |
+| Adaptation improves but configuration checking or required checks deteriorate | Revise or abandon the change. The learner must still verify compatibility and allow for every mandatory check. |
 | Several tasks depend on a missing prerequisite | Reconsider each affected task (§4.1). Obtain any needed diagnosis, teaching method or authorisation. |
 
 **What else did the teacher’s question do?** Suppose L17 had also rescheduled a retest correctly. In both lessons the instructor pointed out the shorter window, then credited L17 with noticing when to reconsider a promise. Withdraw that inference in both. Keep the valid calculations. If a work record shows L17 independently noticing the change on a retest and reopening the booking, keep that judgement for retests on those grounds.
@@ -165,7 +165,7 @@ If delay or support dependence matters, a later HCD.13 observation can update th
 
 In the constructed N24 case (HCD.4:5.5 and HCD.6:5.6), a correct estimate in an unfamiliar service and an error in a familiar service occur under different headings. All four responses agree with following the salient label. The evidence warrants revising a familiarity-only account of correct performance. Whether N24 can choose the unit independently from the receiving question remains open.
 
-For planning, the teacher now distinguishes observed performance under helpful and misleading headings, keeping the arithmetic that N24 demonstrated. The earlier hypothesis ordered independent choices in familiar and unfamiliar contexts. The four responses leave that ordering untested. The teacher proposes twenty minutes of practice contrasting the cues and letting N24 devise a way to check the choice. That practice fits the remaining allocation. A fresh response can help decide what to entrust next. To assess what this change contributed, compare selection before and after it on comparable material. Could earlier practice or an identifying cue explain the improvement?
+For planning, the teacher now distinguishes observed performance under helpful and misleading headings, keeping the arithmetic that N24 demonstrated. The earlier hypothesis ordered independent choices in familiar and unfamiliar contexts. The four responses leave that ordering untested. The teacher proposes twenty minutes of practice contrasting the cues and letting N24 devise a way to check the choice. After route A in HCD.6 §5.6, 30 of the 90 learner minutes and 40 of the 120 teacher minutes remain. The proposed 15 minutes together, five more for teacher preparation and five for the learner’s independent attempt fit both budgets. When booking, check the shared time and the order of these steps too. A fresh response can help decide what to entrust next. To assess what this change contributed, compare selection before and after it on comparable material. Could earlier practice or an identifying cue explain the improvement?
 
 ### HCD.14:6 - Bias-Annotation
 
@@ -192,7 +192,7 @@ Check whether a revision compromised independent selection, source access, corre
 | “One miss proves the training Method failed.” | Identify the hypothesis the observation supports and what existing or obtainable evidence could distinguish it from a credible rival. |
 | “Replace the whole course.” | Preserve supported components and enlarge the change only when evidence warrants it. |
 | “The new plan means the person has developed.” | Separate the proposal, performed work and observed outcome. |
-| “The final score rose, so the revision worked.” | Use evidence of the targeted human contribution and protected conditions. Establish the grounds for any claim that the revision caused a gain. |
+| “The final score rose, so the revision worked.” | Compare what the person now does with the earlier work. Recheck the contributions the change could impair and any errors that would rule out a pass. Establish the grounds for any claim that the revision caused a gain. |
 
 ### HCD.14:9 - Consequences
 

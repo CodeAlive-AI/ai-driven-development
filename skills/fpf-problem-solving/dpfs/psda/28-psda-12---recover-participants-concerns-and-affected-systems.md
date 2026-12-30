@@ -59,7 +59,7 @@ Identify whose circumstances, contribution, duty, interest or possible change co
 
 #### PSDA.12:4.2 - Discover affected Systems before equating them with participants
 
-Start from the change the inquiry concerns and what would count as a material consequence for the question or decision at hand. Follow the use of the affected service into the work of its recipients, including people who did not participate. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
+Start from the change the inquiry concerns and what would count as a material consequence for the question or decision at hand. Follow the use of the affected service into the work of its recipients, including people who did not participate. Work back from the need as well. Consider who might never get through to the service under one arrangement or who might bear a burden without using it. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
 
 An affected System may be a participant, be represented by a participant, or have no feasible participation channel. Participation can reveal a bearer or path, but it does not prove System construction, a relation occurrence, a consequence, or authority. For a claim that a particular relation held, use the applicable relation criteria and evidence. If that finding suffices, stop there. For a count or a particular occurrence use [A.6.REL §4.2](../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/12-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md#a6rel42---apply-the-receiving-use-test). The same participants can take part on several occasions. See §§5.1–5.2.
 
@@ -67,7 +67,7 @@ An affected System may be a participant, be represented by a participant, or hav
 
 For each material contribution, identify who provided it or whose input was sought, the basis for relying on it, and any channel or condition that affected receipt, protection or use. Identify participation that was needed but unavailable or unsafe.
 
-Establish representation when the finding relies on someone speaking or acting for others. State whom the participant represents, for what question, under which basis, and with what limit. Keep self-report, specialist evidence, advocacy, delegated representation, duty, interest, sponsorship, facilitation, and choice authority distinct.
+Establish representation when the finding relies on someone speaking or acting for others. Trace the statement or act to the appointment, rule or instructions relied on. Check who could give that authority, whom it covers and for which questions or acts. State the basis and limits of the representation. Keep self-report, specialist evidence, advocacy, delegated representation, duty, interest, sponsorship, facilitation, and choice authority distinct.
 
 #### PSDA.12:4.4 - Attribute concerns, duties, interests, and dissent
 
@@ -164,7 +164,7 @@ For an unlike case, “access granted” can mean that permission was issued whi
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “The stakeholder register is complete.” | Ask which plausible consequence bearer or participation condition could change the receiving use. |
+| “The stakeholder register is complete.” | Follow the change into the work of those using the service. Whose access or burden could change? Check whose account could reach the inquiry and which omissions matter to its use (§§4.2–4.3). |
 | “Everyone agreed in the workshop.” | Preserve who expressed what, under which channel and limits; establish consensus only through its direct basis. |
 | “The community representative speaks for residents.” | Establish whom the representative can speak for and about what, any material dissent, and any remaining limit. |
 | “Affected means invited.” | Discover consequence bearers independently of participation. |

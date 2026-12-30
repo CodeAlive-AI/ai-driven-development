@@ -58,7 +58,7 @@ Find where the promised result would become visible. A participant can report wh
 
 An indicator needs a recoverable unit and population. For returning participation, distinguish people from visits and say who could have returned during the period. For a known eligible group, count distinct eligible members known to have returned as a lower bound. Add members whose return is unknown for an upper bound. Divide by group size if positive and compare both rates to the decision threshold (IS.Reference §6). For response, distinguish an initial acknowledgement from a useful answer. If the observation method changes, retain that difference before interpreting a trend.
 
-When personal accounts could resolve the question, use activity patterns to find them. A relevant contrast might involve someone who returned, someone who left after one attempt, a quiet user, or a contributor whose work stopped. Select the contrast because it can change the explanation. A few purposeful conversations can expose a repair without representing the whole population.
+When personal accounts could resolve the question, use activity patterns to find them. To include people missing from the activity record, try reaching them through an earlier invitation, the service they approached or the guide itself, where permitted. A relevant contrast might involve someone who returned, someone who left after one attempt, a quiet user, or a contributor whose work stopped. Select the contrast because it can change the explanation. A few purposeful conversations can expose a repair without representing the whole population.
 
 Provide an appropriate way to answer. People may need a private conversation, an accessible format or someone other than their organiser to receive criticism. Explain how the account will be used, obtain permission for attributed reuse and retain only detail needed for the inquiry. A refusal or missing response remains missing evidence.
 
@@ -87,7 +87,7 @@ Keep the person's experience and the investigator's interpretation distinguishab
 
 #### CB.10:4.4 - Compare the account with other observations
 
-Seek the observation most capable of changing the account's meaning. It may be a recipient's response, an actual work product, an existing activity record or a relevant outcome indicator maintained for another purpose. Recover how it was obtained and whether it concerns the same people, work and period.
+Take a claim you rely on. Reconstruct how the same report could arise with a different outcome. Follow the difference to a point where someone could observe it. Prefer evidence that would settle the most consequential doubt. It may be a recipient's response, an actual work product, an existing activity record or a relevant outcome indicator maintained for another purpose. Recover how it was obtained and whether it concerns the same people, work and period.
 
 Compare the parts that can conflict. A participant may report that an answer resolved the issue while a later request shows that a necessary step remained unclear. A reported improvement may coincide with a different workload or new tool. Ask what the discrepancy changes; do not discard it to preserve the preferred story.
 
@@ -111,7 +111,7 @@ Include burdens and distribution in the judgement. More answers can coexist with
 
 #### CB.10:4.6 - Change the condition that the inquiry exposes
 
-When a proposal is needed, identify a change the account supports and who could act on it. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
+When a proposal is needed, compare what the recipient wanted to do with what the exchange enabled. Trace a shortfall to a missing contribution or obstacle. Propose how someone in a position to help could supply the contribution or remove the obstacle. For a successful use, consider extending the support that made it possible. A person who cannot find the first task may need a clearer entry through CB.3. A useful discussion that never reaches its intended work may need a recipient or application opportunity through CB.5. Missing time or access returns to CB.9; an inadequate practice returns to CB.14 or the practice that supplies the method.
 
 Compare a change with a credible alternative, including retaining the current arrangement. Ask what useful result should appear, what burden it adds and what would make the change unsuitable. Return a recommendation with its grounds when that is the order. Before committing to implementation, establish the necessary permissions, people and resources.
 

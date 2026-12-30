@@ -40,7 +40,7 @@ Repeating all checks can also be harmful. It imposes burden without improving th
 
 #### ADM.7:4.1 - State the claim and receiving action
 
-Specify what needs to be true, for whom or what, under which relevant rule and time, and what the recipient needs the answer for. Separate parts of a claim when their grounds, supported conclusions or resulting actions differ.
+Take the requested finding or proposed action back to the condition in the applicable rule or instruction. Specify what needs to be true, for whom or what, under which relevant rule and time, and what the recipient needs the answer for. Separate parts of a claim when their grounds, supported conclusions or resulting actions differ.
 
 Consider the consequences of a mistaken positive or negative answer for this use. That consequence helps identify the applicable evidence requirement and any needed specialist contribution; it does not authorize the handler to invent a numerical confidence threshold.
 

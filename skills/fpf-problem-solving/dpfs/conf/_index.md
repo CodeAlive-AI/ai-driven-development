@@ -6,7 +6,7 @@ A pattern language for doing shared work while protecting what the work itself c
 
 - **Version:** 27 December 2026
 - **Edition:** 1
-- **Status:** Draft
+- **Status:** Stable
 - **Publication:** [FPF Library — Confidentiality Design](_index.md)
 
 Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Third-party material retains its own terms.
@@ -17,8 +17,8 @@ Original framework text: © 2026 Anatoly Levenchuk, [CC BY 4.0](https://creative
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [CONF.1 - Arrange the Work Without Giving Away the Protected Fact](06-conf-1---arrange-the-work-without-giving-away-the-protected.md) | Draft | What could someone infer from our actions, even if every message is permitted? | The work to preserve, the observer’s prior knowledge and the fact to protect. |
-| 2 | [CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure](07-conf-2---preserve-confidentiality-through-handover-exit-and.md) | Draft | What changes when someone leaves, even without a successor? | Any remaining work or duties, prior knowledge and current authority. See CONF.1 for what the work reveals. |
+| 1 | [CONF.1 - Arrange the Work Without Giving Away the Protected Fact](06-conf-1---arrange-the-work-without-giving-away-the-protected.md) | Stable | What could someone infer from our actions, even if every message is permitted? | The work to preserve, the observer’s prior knowledge and the fact to protect. |
+| 2 | [CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure](07-conf-2---preserve-confidentiality-through-handover-exit-and.md) | Stable | What changes when someone leaves, even without a successor? | Any remaining work or duties, prior knowledge and current authority. See CONF.1 for what the work reveals. |
 
 # Confidentiality Design DPF Readme
 

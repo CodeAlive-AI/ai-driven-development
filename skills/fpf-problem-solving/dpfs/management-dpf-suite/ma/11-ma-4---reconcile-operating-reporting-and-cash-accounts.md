@@ -6,7 +6,7 @@
 
 ### MA.4:0 - Use this when
 
-Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Begin with the difference that changes a decision or interpretation.
+Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Start with the figures that seem to disagree and what each is meant to tell you. If you already know which difference matters to a decision or interpretation, start there.
 
 The pattern governs an explanation connecting the relevant accounts while retaining each account's purpose and rules. Its result is a reconciled difference, or a located discrepancy requiring correction or specialist interpretation.
 
@@ -52,7 +52,7 @@ A sufficient source account can supply aggregate movements. Reconstruct individu
 
 Use each account's recognition and valuation rules to fill the terms. Physical production can be the same in two views while the cost admitted to inventory differs. Carry opening inventory on the corresponding view's basis and apply its rule for identifying the cost released when goods are sold. Purchases, consumption and payment are separate events; equating them would erase the difference being explained.
 
-Extend the movement account when other events occur. A write-down changes inventory without buying or selling units. A customer advance may create a liability before revenue is earned. An equipment purchase, depreciation or financing transaction needs its own balance and flow treatment. Obtain that treatment from the responsible reporting or financial practice. Locate an unexplained residual in the missing event, valuation, period or scope; an invented balancing entry cannot explain it.
+Extend the movement account when other events occur. A write-down changes inventory without buying or selling units. A customer advance may create a liability before revenue is earned. An equipment purchase, depreciation or financing transaction needs its own balance and flow treatment. Obtain that treatment from the responsible reporting or financial practice. If a gap remains, compare the opening amounts and movements by kind against the source records. Follow a difference down to the transaction and check its date, scope and valuation under each policy. Leave an unexplained amount open.
 
 #### MA.4:4.3 - Derive the connection between the views
 

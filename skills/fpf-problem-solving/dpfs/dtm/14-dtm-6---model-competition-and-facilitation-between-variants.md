@@ -42,7 +42,7 @@ Do not call one variant a competitor merely because its name occupies a neighbor
 
 #### DTM.6:4.2 - Recover the intermediary
 
-Ask what the first variant changes that the second uses or encounters. Possibilities include a resource, a shared response, compatibility with partners, prerequisite capability or the contact network.
+Follow what the first variant takes up, releases, teaches or changes, from preparation through any later effects. Trace the second variant’s use or spread back to what it needs or encounters. Look for a connection where and when it could make a difference. Possibilities include a resource, a shared response, compatibility with partners, prerequisite capability or the contact network.
 
 For the selected relation, identify the changing quantity or condition, its effect on the second variant and any return effect. Use observations of that relation where possible. Retain independent action or common external cause when the connection remains unresolved.
 
@@ -134,7 +134,7 @@ To test whether conversion work explains refusal, look for a change in that work
 
 A group encounters a useful construction but cannot reconstruct its diagrammatic operations. A notation-learning practice may change that capability. The proposed connection is therefore capability → reconstruction of the transmitted method, not contact → uptake alone.
 
-Compare reconstruction on unfamiliar tasks with and without notation practice, accounting for prior knowledge and exposure. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
+Give learners a new task that changes a dependency shown in the diagram. Let them find the relevant operation, redraw the connection and use it to solve the task before showing the solution. Compare reconstruction with and without notation practice, accounting for prior knowledge, exposure and other help. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
 
 ### DTM.6:6 - Bias-Annotation
 
@@ -156,7 +156,7 @@ A second bias is to treat observed dominance as intrinsic superiority. A variant
 
 **Co-occurrence proves facilitation.** Check shared exposure and other common causes.
 
-**Everything competes for one resource.** Identify what is actually limiting and how use changes availability.
+**Everything competes for one resource.** What does one variant change that the other needs (§4.2)? Before inferring competition, check whether use by one limits what remains available to the other.
 
 **Restricting both must reduce both.** Follow indirect effects through the intermediary and later state.
 

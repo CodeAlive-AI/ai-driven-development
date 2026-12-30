@@ -1,8 +1,8 @@
 ## DTM.Reference:5 - What counts as a useful result
 
-A first result can be a bounded relation with a discriminating next observation. More detailed modeling can help when it changes the explanation, prediction or choice.
+A first result can be a bounded relation with a discriminating next observation. To choose the observation, trace what the proposed relation would change in the work or its continuation. Would you be able to observe a difference from what another account allows? For an interaction, try modelling the same work without the proposed link (DTM.6 §§4.4–5). More detailed modeling can help when it changes the explanation, prediction or choice.
 
-For a connected use, ask:
+For a connected use, follow the result of one inquiry to where the next uses it. Compare what the earlier account establishes with the event or quantity the next account takes for granted. For a team adopting a procedure, follow what reaches the team into its work and any further exchange. For example, a download can precede first use by a month. Then ask:
 
 - Does the account distinguish the continuing variant, its realization and a copied description?
 - Does the transmission law refer to the receiving event actually counted?

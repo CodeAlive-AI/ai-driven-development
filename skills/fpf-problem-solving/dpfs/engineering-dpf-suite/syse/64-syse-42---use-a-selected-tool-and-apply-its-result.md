@@ -27,11 +27,11 @@ An aid can give the same correct answer in two situations that call for differen
 
 #### SYSE.42:4.1 - Bind the selected means to the supported action
 
-Start with the question that led you to this tool. Which answers are still possible? Which possibilities must you distinguish for the requested finding, its grounds or your action? Ask what the tool would return in each case. Where the same reading leaves a necessary distinction open, look for an observation that separates the cases. When only the action matters, look for one action that works for all the answers still possible on that reading. For a calculation with known inputs, it may suffice to check how the expression gives the quantity you want.
+Start with the question that led you to this tool. Which answers are still possible? To find alternatives, trace how the required result depends on the inputs or conditions of use. Vary them in combinations consistent with what you know. Which cases must you distinguish for the requested finding, its grounds or your action? Ask what the tool would return in each case. If the same reading hides a necessary difference, trace it back to where someone could observe it or check the original record. When only the action matters, look for one action that works for all the answers still possible on that reading. For a calculation start with the quantity wanted. Follow how the work contributes to it and express that relation using the quantities available. For a total, account for each contribution once. Repeated equal contributions can become a product. With known inputs, checking this relation and the calculation may suffice.
 
 Identify the intended input or target and the permitted operation. What does the aid do? If it holds an external representation, check that the performer can read it and carry out the operation. If the aid performs the operation, check its range and the interpretation of its output. For a generated call distinguish who proposes it, what executes it and what the executor is allowed to do.
 
-For each consequential argument, establish its source, units and any conversion. Before an operation, resolve a missing value or target distinction that could change what is permitted, what the operation affects or what the recipient can conclude. If all admissible readings already give the requested value and only that value is due, give it with its grounds. Use a default when the contract assigns it that meaning.
+For each consequential argument, establish its source, units and any conversion. Before relying on a particular value or target for an operation, resolve any uncertainty that could change what is permitted, what the operation affects or what the recipient can conclude. If all admissible readings already give the requested value and only that value is due, give it with its grounds. Use a default when the contract assigns it that meaning.
 
 Check that the executor can perform the proposed operation on this target and recover from an interruption as required. Use [SYSE.28 §4.3](49-syse-28---place-qualified-controls-in-a-supported-platform-u.md#syse2843---compare-placements-by-the-question-they-answer) to decide where to enforce these conditions. If the aid cannot supply the needed contribution, return to the choice of means with the gap identified.
 
@@ -41,7 +41,7 @@ For an invocation, check the expression or layout against the required operation
 
 For a state-changing call, preserve any identity the interface needs for recovery. Distinguish rejection before effect, accepted work in progress, a confirmed result and an unresolved effect. Under SYSE.26, reuse a recovered result where it [still serves the task](47-syse-26---design-a-supported-platform-use-path.md#syse2643---make-progress-result-and-uncertainty-distinguishable). A permitted repeat can serve the task when its contract covers every still-possible outcome, including partial or external effects and intervening changes. If those states require different actions, resolve the difference or return the limit. Attribute a historical effect to an attempt only on evidence for that attempt.
 
-Keep the effort and waiting within the task's remaining budget. SYSE.40 supplies combined resource and retry limits when several calls or services share them. On exhaustion, return the unfinished condition and recoverable state.
+Keep the effort and waiting within the task's remaining budget. SYSE.40 supplies combined resource and retry limits when several calls or services share them. When the budget runs out, deliver any supported result. Identify any work still due or effect still unknown, and preserve the state and identifiers needed to resume or check what happened.
 
 #### SYSE.42:4.3 - Interpret the return and test its receiving use
 
@@ -98,7 +98,7 @@ Tool-friendly tasks can hide missing authorization, physical action or specialis
 
 ### SYSE.42:8 - Common Anti-Patterns and How to Avoid Them
 
-**Schema success becomes task success.** Inspect the target/result relation and the downstream use, not just parser acceptance.
+**Schema success becomes task success.** After checking the form of the call, trace the input actually used and the calculation or action performed. Try using the return for the intended target and question (§§4.1–4.3).
 
 **Retry every exception.** Recover the earlier attempt and its possible effects. Return unresolved state when the provider cannot establish replay conditions.
 

@@ -45,7 +45,7 @@ If the repair itself needs a scarce contribution, establish who could provide it
 
 #### ECO.8:4.3 - Carry the boundary into the work
 
-Identify how each participant can act under the terms of this relationship. If a person acts in several capacities, how will the others know which terms apply? Distinguish a request for help from an exercise of an existing right. How can the person receiving the request tell which response they owe ([§5.1](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md#eco851---a-community-kitchen-buys-reliable-maintenance))?
+Identify how each participant can act under the terms of this relationship. If a person acts in several capacities, how will the others know which terms apply? Distinguish a request for help from an exercise of an existing right. Compare the requests as the recipient would receive them. If a call for help could sound exactly like a call under the contract, indicate whether the caller is invoking the contract or asking for voluntary help, or agree how to clarify that distinction in time ([§5.1](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md#eco851---a-community-kitchen-buys-reliable-maintenance)).
 
 What did the parties actually commission? For each operation of the agreed method, identify what it contributes to the whole. Identify the work that must be performed as part of this undertaking. Which contributions does it only require as results? Check whether a result obtained independently or earlier still meets the terms and can be used in time. A fee or exchange of information alone leaves the composition of the methods and work open.
 
@@ -73,7 +73,7 @@ Identify which cooperation or exchange the relation can support and who could be
 
 ### ECO.8:7 - Conformance Checklist
 
-Which use does the coordination have to support, and which decisions may participants make under each relevant relationship? For a rule used in another setting, establish whether its conditions hold there. For a proposed arrangement, establish how the contributions together meet the requirement under the applicable rule. Include any necessary handovers, terms for external services and decisions or shared limits that can change the result. When the order concerns a single relationship, return the conclusion that its terms support.
+Which use does the coordination have to support, and which decisions may participants make under each relevant relationship? For a rule used in another setting, establish whether its conditions hold there. For a proposed arrangement, trace how each contribution would reach the participant who needs it. Check what each participant can count on under the applicable rule and whether the contributions together make the intended use possible. Include any necessary handovers, terms for external services and decisions or shared limits that can change the result. When the order concerns a single relationship, return the conclusion that its terms support.
 
 ### ECO.8:8 - Common Anti-Patterns and How to Avoid Them
 

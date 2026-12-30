@@ -187,7 +187,7 @@ Consult C.27 when effort, braking, redirection, stabilization, recovery rate or 
   - `A.15` for role, Method and Work alignment, `A.21` for a gate decision;
   - `C.16.P` for unresolved characteristic, scale, score, metric, or proxy wording inside a quality-family statement;
   - `C.16.Q` for overloaded quality or evaluative-characterization wording;
-  - `C.33`, `C.34`, and `C.35` when captured structure, lost structure, preservation, or generated-result adequacy becomes part of a composite architecture quality family;
+  - `C.33`, `C.34`, and `C.35` when a question about what a description or observation establishes about the arrangement, which conclusions carry from one structure to another, or what a generated or discovered result supports becomes part of a composite architecture quality family;
   - `C.17`, `C.18`, and `C.19` for adjacent quality-family measures;
   - `F.9` when bundle comparison needs semantic correspondence between local senses with different interpretation bases, or `F.9.1` when Bridge stance annotation is required.
 - **Constrains:** engineering quality authoring whenever a quality term would otherwise drift between single-CHR and composite-bundle readings.
@@ -286,7 +286,7 @@ Keep measures distinct from mechanism and scope claims. A narrow claim carried b
 
 #### C.25:16.1 - For authors
 
-Start from the failure the reader must distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
+Start with what the recipient expects to achieve. Trace how the proposed or existing system could deliver that result. What would a failure look like under those conditions? If a measure is proposed, could the failure occur even at its target value? For a service, follow one request and vary a step the figure leaves out. Include any failure the reader already needs to distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
 
 #### C.25:16.2 - For assessors
 
@@ -295,7 +295,7 @@ Hold the supplied claim true. Can the recipient still fail? Look for different c
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-Translate *resilience must be high* into the acceptance conditions of this decision (§19.2). Leave unused slots out.
+For *resilience must be high*, trace whose work might fail under a disturbance and what they must still be able to do (§16.1). Use that to propose limits and check which limits govern acceptance here (§19.2). Leave unused slots out.
 
 ### C.25:17 - Repair and Boundary Notes
 
@@ -318,7 +318,7 @@ A report, summary publication, or executive summary may express only one slice o
 
 #### C.25:17.4 - Serviceability and supportability
 
-For serviceability and supportability check which support scope, service or restoration interval, access arrangement, replacement procedure or trace could change the conclusion.
+For serviceability and supportability, start with the work the user needs to resume or the maintenance someone must be able to perform. Which systems and requests does the claim cover? For a time limit, identify its start and end events (§15.2). With the same reported measures, could a change in access or replacement procedure prevent that work (§4.1)? For a claim about actual service, seek evidence of the work performed and, where required, its timing.
 
 #### C.25:17.5 - Boundary to description-side and selector-side evaluation
 
@@ -335,7 +335,7 @@ This boundary matters because the same word *quality* appears across those zones
 Align each measure with the corresponding measure, each scope with its scope, and likewise mechanisms, statuses, windows and evidence. Check the relation between them. A mechanism on one side cannot stand in for measured performance on the other.
 
 #### C.25:18.2 - Narrow slice versus whole family
-Identify a published slice as one contributor to the source claim. **What would the summary have to preserve?** Take two realizable cases with the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
+Identify a published slice as one contributor to the source claim. **What must readers still be able to tell from the summary?** Trace how the summary was made. Look for two possible cases giving the same summary. If it pools test results, try moving a failure from one reply to another without changing the totals (§5). For other summaries, vary a feature the calculation omits or change several contributions so their effects cancel. Check that both cases can occur and still give the same summary. If the answer or required justification differs, keep the distinction or restrict the use. Show how to obtain the required result from the summary throughout the proposed range (§13).
 
 **Can one service replace another across different continuations?** Compare services supplying the same usable result, followed by the same work requiring `k` free units of an interchangeable resource. Each service needs `h` units at its peak, then keeps `d` of them through the remaining work, with `0 ≤ d ≤ h`. With sequential use and these as the only limits, the requirement is `max(h, d + k)` (C.24 §4.1). Assume exact requirements and a fixed pair for each service throughout the family.
 
@@ -356,7 +356,7 @@ Keep observed loss in evidence, use `A.10` for ordinary reliance, and open `B.3`
 Apply the report-only proxy rule in section 14.4 to the exact source episteme or addressed claims.
 
 #### C.25:19.2 - Gate binding rule
-When a gate uses a quality family, take its acceptance conditions from the receiving decision. Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
+When a gate uses a quality family, identify what the gate decides and recover the criteria from the rule or agreement governing that decision. If they are still being designed, distinguish the proposed criteria from any already in force (§17.1). Cite the quality-claim episteme or its addressed claims and identify which conditions each supports, such as a measure in a specified window or a required mechanism. Reuse other evidence for any condition the supplied claim leaves open. The gate's own rule determines what to do with a known failure or an unresolved condition.
 
 #### C.25:19.3 - Roll-up caution
 A roll-up about the receiving whole has its own claim-bearing episteme. Cite the source epistemes or ClaimAddresses. Direct observation may settle the question. Otherwise establish how the contributions determine the result.
@@ -381,7 +381,7 @@ For actual performance with unresolved outcomes, the lower bound on confirmed su
 
 Return to the affected requests to decide a repair. Which answer reached which action? Which arrangement could the next operator change? A count for the old order cannot establish what would happen after reordering if later inputs or responses would change.
 
-Before losing access, ask which revised requirements the next developer must handle. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. For alternatives excluded before testing or never generated, reopen selection or generation (C.40:4.2). Establish separately who actually resumed the search.
+Before losing access, check which changes in use or in the acceptance rule the next developer may need to assess. Today's first failure can settle rejection. If that one limit might be relaxed, find out whether the other conditions hold or can still be checked later (C.39.MC:4.4.1). Preserve or recover the candidate and the grounds for changing it. If a change could make an excluded or untried alternative relevant, find where it was rejected or what kept it from being proposed. Use earlier observations where they suffice. If the successor will need to try it, preserve a way to reopen selection or generate it in time (C.40:4.2.10). Establish separately who actually resumed the search.
 
 ### C.25:20 - Review Matrix and Repair Tests
 
@@ -395,9 +395,9 @@ Before losing access, ask which revised requirements the next developer must han
 
 Stay here for the quality claim. Use C.26.3 for joint viability under disturbance or its restoration, and C.27 when a change of rate, effort, window, resistance or cadence matters to an explanation or a choice. Uncertainty, feedback or multiple qualities alone do not warrant a quantum-like model. Mentioning speed or recovery alone does not require a bundle.
 
-For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, derive the relevant conditions from ways that work can fail, and obtain bounds from the receiving requirements and actual provision. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. A supported diagnosis can finish the use: a known violation establishes failure of the conjunction even while another condition is unknown; a positive viability claim needs all required conditions supported.
+For an envelope question, use `C.26.3:4.5` to recover the exact bearer and protected work or result, identify ways that work can fail, and derive the corresponding limits from what the recipient needs to do and what the available means can sustain. Identify any further limits set by a promise or rule. Keep each bound's subject explicit. Compare the available observations with those bounds under the disturbance. One established violation rules out joint success even when another quantity is unknown. To establish viability, show that the bounds hold together and that the other conditions for the protected work are met. For a guarantee that depends on a choice, check what the performer can tell in time to act. They need a response that works in every case still possible on that information (C.26.3 §4.5.1).
 
-For proposed regulation, identify the intervention and which constraint each predicted effect concerns. Retain the grounds, unknown effects, displaced work, trade-offs and adaptation costs needed to judge that proposal. Recover needed authority or execution conditions for the proposed action. Unknown acceptability limits remain a requirement question or an explicit scenario assumption; observed averages do not supply normative bounds. These conditions are part of the claim and its use, not a compulsory envelope form.
+For proposed regulation, identify the intervention and which constraint each predicted effect concerns. Retain the grounds, unknown effects, displaced work, trade-offs and adaptation costs needed to judge that proposal. Recover needed authority or execution conditions for the proposed action. If an acceptance limit is unknown, check the applicable rule or agreement. Where the limit remains to be set, establish who can agree or decide it. For a scenario, label any assumed limit and try varying it. Observed averages alone cannot set that limit. These conditions are part of the claim and its use, not a compulsory envelope form.
 
 Useful outputs:
 

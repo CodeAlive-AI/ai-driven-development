@@ -93,7 +93,7 @@ Use an existing release decision if it covers this use, configuration, evidence 
 
 #### SYSE.14:4.1 - Perform the Move
 
-1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Which parts of the requested outcome can the recipient use separately? For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
+1. **Bound the release question.** Identify the subject, use, effective interval and deciding authority. Try withholding one contribution while keeping the others available. Check whether the recipient can still complete a useful part of the work and meet any conditions that apply jointly. For a smaller release, find out whether the authority may release that subset and what each party still owes under any agreement. The options may include release, trial, withholding, rejection or obtaining a missing result.
 
    **Who will choose which units to use together?** Check the interfaces, shared support and permissions for any group already specified. If the project may select one group now, it can settle feasibility by identifying one combination that meets all the conditions for the service. For a choice left to the recipient, ask what combinations the proposed release would allow. Check the same dependencies for every combination the recipient could select, including any overlap during changeover. A common argument can cover many combinations. Use `SYSE.6:4.1` when the design needs to change.
 
@@ -102,7 +102,7 @@ Use an existing release decision if it covers this use, configuration, evidence 
    configurations, units, sites, intervals and conditions relevant to this release. When a necessary correspondence
    is missing, identify it and the release decision it prevents.
 3. **Separate the trigger from the candidate.** Record the event that prompted reconsideration—for example, a request, criticism,
-   incident, opportunity, or source change—with its evidence status. Describe viable change candidates separately.
+   incident, opportunity, or source change—with its evidence status. If a proposal is missing, follow the event into the work it affects. What could the recipient no longer do, or what might now be possible? At that step, try changing what the system supplies or how the recipient uses it. Check whether restoring the earlier behaviour would help. Test the alternatives in the proposed use (SYSE.2 §§4.1–4.4). Describe viable change candidates separately.
    Keep the unchanged-System option when viable; treat deferral as a decision to await an event or obtain another
    result.
 4. **Trace the consequences that bear on the choice or its conditions.** Identify the affected Systems and relations,
@@ -246,11 +246,11 @@ These errors can change which action is permitted next.
 | Failure | Repair |
 | --- | --- |
 | Request equals decision | Keep the request as a trigger and compare viable change options. |
-| Signed form supplies authority | Identify the deciding Agent and the authority relation for this decision. |
+| Signed form supplies authority | Identify who signed and what that act meant. Check the applicable rule or delegation for authority to release these units for this use at that time. |
 | Gate pass equals release | Use the gate result as one premise and state the release subject, kind, and effectivity separately. |
 | Release equals implementation | Check what Work took place and what changed. Establish the connection where the decision depends on it. Identify what remains to be done. |
-| Updated status equals actual configuration | Obtain evidence about the identified units and keep the status as a claim. |
-| Apply one software pipeline to every engineered System | Identify the approvals and assurance the applicable rules call for. Choose any additional review and automation in light of the consequences and reversibility of this use. When the question is acceptance by a creator, apply those criteria to the activity or use that creator is accepting. |
+| Updated status equals actual configuration | Trace the status to the event that set it. Check the relevant units directly or use installation and operating evidence for that time (§5, S009). |
+| Apply one software pipeline to every engineered System | Identify the approvals and assurance the applicable rules call for. For additional review or automation, trace a possible loss back to the last point where someone could prevent or reverse it. What signs of failure could a reviewer or an automated check distinguish from acceptable behaviour there? Who could still act? Weigh the losses they could avert against the cost and delay (§4.1). For acceptance by a creator, assess the consequences and reversibility of the activity or use that creator is accepting. |
 | All units inherit one release | Name the units and combinations supported for this use. Restrict or withhold the rest. |
 | A changed source reopens everything | Trace the changed claim and reconsider only the affected decisions. |
 

@@ -72,7 +72,7 @@ $$
 
 A quantized symbol instead denotes its whole quantizer cell, including the noise bound. A saturated extreme cell may be unbounded; do not replace it with a small symmetric error interval. For adaptive thresholds, retain or communicate the thresholds used for that sample.
 
-For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. State which loss and delay combinations are allowed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
+For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. Trace a sample from acquisition to use under that load. From the sampling rule, queue service and loss policy, determine which combinations of gaps, delays and losses are allowed. An observed maximum alone describes the runs observed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
 
 A rapid narrow channel, a slow complete channel and their combination are useful candidates when the problem suggests them. Future-disturbance preview is different from a delayed observation of the current plant; give it its own prediction model rather than treating its timestamp as negative measurement delay.
 
@@ -95,7 +95,7 @@ T(\xi_k,u^a_k,w_k)
  =(A x_k+B u^a_k+w_k,\mspace{5mu}x_k,\ldots,x_{k-D+1}).
 $$
 
-For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. The projection onto the first component gives the possible current states $X_k=\pi_0\Xi_k$.
+For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. If delivery carries information, retain histories that could also produce the observed arrival pattern, including silence by the decision time. A missing report can rule out a threshold crossing only if the crossing would have triggered a report that had to arrive by then. Project the updated set onto its first component to obtain $X_{k+1}=\pi_0\Xi_{k+1}$.
 
 This construction gives a sufficient internal state. It preserves the correlation between a past observation and the present through intervening dynamics and actions. A smaller representation may also suffice. Separate marginal intervals need not preserve that correlation; using them as a Cartesian outer approximation is safe only when the ensuing larger uncertainty is carried into control.
 
@@ -113,7 +113,7 @@ Once no future packet can refer to a state older than $D$, project it out if the
 
 If the compatible set becomes empty, the current model, bounds, packet, timestamp or executed-input record is inconsistent. A reset to an arbitrary point would discard the inconsistency. Use a separately qualified fallback, obtain a new trusted initialization, or declare the demanded continuation unsupported. Packet loss or delay outside the allowed family likewise invalidates the relevant bound until a qualified recovery applies.
 
-Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, the admissible future disturbances, errors and packet arrivals can be determined from the retained state and history, and the control law and constrained quantities depend only on $s$. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
+Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, the admissible future disturbances, errors and packet arrivals can be determined from the retained state and history, and the control law and constrained quantities depend only on $s$. To construct $T_r$ for linear observations, constrained outputs and feedback, start with a basis of their combined row space. Multiply those rows by $A$ and add a basis for the new directions. Repeat until the span stops growing. Express the products in that basis to obtain $A_r$. Check the dependence of errors, disturbances and arrivals separately. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
 
 Thus two histories may be merged only when the merged representation still supports every required future update and action under the allowed future observations and disturbances. Equal current estimates are not enough. A.3.3.PI develops this general sufficiency test; here the joint-state construction provides a control-specific realization.
 
@@ -148,7 +148,7 @@ $$
 n_i=C_i\sum_{s=k-L}^{\tau_i-1}A^{\tau_i-1-s}w_s+v_i.
 $$
 
-Obtain $N$ by applying these linear maps to the allowed joint disturbance and measurement-error set; separate component bounds give a conservative enclosure if the joint set is unavailable. Retain shared disturbances when practical. If $O$ has full column rank, choose a left inverse $J$, $JO=I$, and form
+Obtain $N$ by applying these linear maps to the allowed joint disturbance and measurement-error set; separate component bounds give a conservative enclosure if the joint set is unavailable. Retain shared disturbances when practical. If $O$ has full column rank, choose a left inverse $J$, $JO=I$. For example, select independent rows with a matrix $S$ until $SO$ is square and use $J=(SO)^{-1}S$. Other choices may amplify noise less. Form
 
 $$
 \hat x_k=A^LJr+\sum_{s=k-L}^{k-1}A^{k-1-s}B u^a_s.

@@ -33,7 +33,7 @@ Identify the relevant interests, their holders and the terms that affect this ma
 
 For each material interest, recover from its terms the rights that bear on this question. Examples include participation in a specified distribution, votes for this resolution, class approval, appointment or removal, transfer, or conversion. Record dates, expiry, default or conversion can change the answer. An unexercised option can matter to a future scenario without supplying present votes.
 
-Keep the source and uncertainty with a contested right. Reuse sufficient established terms. Investigate an additional holding, agreement or intermediary only when its resolution can change the receiving result.
+Keep the source and uncertainty with a contested right. Reuse sufficient established terms. Investigate any holding, agreement or intermediary the assignment or applicable rules require you to examine. For further inquiry, identify what it could change in the answer or its grounds and whether that warrants the work.
 
 #### CGOV.2:4.3 - Calculate the relevant entitlement and possible outcome
 
@@ -41,7 +41,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-Distinguish what holders can do alone or together. Is the proposed outcome attainable? If so, is a holder’s support necessary? Identify the act that would count as support. Could any permitted route succeed without that act? To show that the holder can block an otherwise attainable outcome, find one course of action open to them that prevents it whatever the others may permissibly do. Each choice must be possible in time on the information then available. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
+Distinguish what holders can do alone or together. To establish that an outcome is attainable, trace a permitted route through the votes, appointments or consents it needs and show one way to secure them together. To test whether this holder’s support is necessary for an attainable outcome, specify what would count as support and try to reach the outcome without it. One such route disproves necessity. To establish necessity, rule out all such routes. To test whether the holder can block an otherwise attainable outcome, fix a course open to that holder and try to achieve the outcome through the others’ remaining choices. One course that defeats every permitted route suffices. To rule out that blocking power, show how the others could still succeed for each course open to the holder. That leaves a further question if the others need to secure the outcome without knowing the holder’s choice. They need one way to act on what they can tell in time that succeeds whatever the holder does. At each choice check what the participant knows and may do. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 
@@ -106,6 +106,6 @@ This pattern adopts their rights-sensitive approach and specifies the relation e
 
 CGOV.1 bounds the corporation and matter; CGOV.3 uses the resulting rights to establish authority. Conflict analysis, disclosure and minority protection can consume the same account.
 
-FIN.11 compares financing mixes and can use the consequences of a proposed rights change. Its financial comparison does not establish the rights this pattern recovers. FPF A.6.REL supports distinguishing the participants and conditions of a relation; the corporate rules provide the domain predicates.
+FIN.11 compares financing mixes and can use the consequences of a proposed rights change. Its financial comparison does not establish the rights this pattern recovers. FPF A.6.REL supports distinguishing the participants and conditions of a relation; the corporate rules determine, for example, who is entitled to a distribution and which votes or consents count for this act.
 
 ### CGOV.2:End

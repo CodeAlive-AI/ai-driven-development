@@ -36,7 +36,7 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Recover the live alternatives, any selection, why it holds and what would reopen it (§16.2). If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
+Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Read what the note or applicable rule permits now. For a claim of narrowing, recover the wider possibilities from the earlier terms or from the options available before applying the restriction. Apply each stated reason for dropping an option. Which options does the account still allow? Check for a selection, its grounds and what would reopen it (§16.2). A newly imagined alternative can challenge the choice without showing what the author considered. If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
@@ -152,7 +152,7 @@ When routing, endpoint use or reopening depends on words such as "settled", "clo
 ### C.2.5:16 - Closure Publication Package Discipline
 
 #### C.2.5:16.1 - Minimal closure package
-A publishable `CD` claim should name what has narrowed:
+For a published `CD` claim, identify the choice and what remains open. Report any narrowing or fixation, giving the following where they apply:
 
 - the rival routes or frames that remain live;
 - the route, frame, or interpretation that is currently privileged or fixed;
@@ -190,7 +190,7 @@ High `CD` may coexist with obligations. When prose treats "closed" as "must now 
 #### C.2.5:18.1 - Review matrix
 An assurance reader should ask:
 
-- what was narrowed;
+- which alternatives remain open and what, if anything, was narrowed;
 - what evidence, choice or applicable rule supports that narrowing, with a `governingPatternRef`, `authoritySourceRef` or guard when one is used;
 - what would reopen it;
 - which gate, release, work, evidence-use, assurance, policy, or adjudication claims depend on the stated closure conditions and remain supported;

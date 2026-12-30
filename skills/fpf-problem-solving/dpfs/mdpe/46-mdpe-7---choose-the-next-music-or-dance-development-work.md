@@ -119,7 +119,7 @@ Use an adequate existing result directly. Seek a missing contribution when the a
 
 #### MDPE.7:4.3 - Identify the options for this decision
 
-For a current decision, identify the proposals and assess whether the decision holder can select or test them under the actual conditions. Identify any requirement a proposal fails or any feasibility question that remains open. To examine an earlier choice, establish which options were then available or considered and which remain unknown. Typical work options include the following.
+If no work has yet been proposed, start with what someone hopes to achieve, for instance at the next rehearsal. Walk through it with the people and means available. Where would a contribution be missing, arrive too late or limit what the participants could do? Try changing who supplies it, when or how. For a current decision, check what the chooser can select or test. For each proposal, trace what it would let the participants do. Look for ways it could fail or breach a commitment and say what remains uncertain (§§4.1–4.2). To examine an earlier choice, establish which options were then available or considered and which remain unknown. Typical work options include the following.
 
 - continue or vary creation Work;
 - investigate a specific uncertainty through performance, an existing observation or a feasible trial,
@@ -155,7 +155,7 @@ Use `A.19.CPM` for a needed formal comparison. Preserve binding constraints, tie
 
 #### MDPE.7:4.5 - Apply or recover the rule for choosing
 
-Apply or recover the `ChoiceRule` for this comparison. A feasible option can lose to keeping the programme. If preferences leave a trade-off open, identify it and who can decide. Possible outcomes under `C.11` include the following.
+For a current choice, apply the agreed `ChoiceRule`. If none is fixed, identify which outcomes matter most to the chooser. Use their stated priorities or ask where a gain could justify a loss. Exclude options that cannot work or would violate a binding condition (§4.4). Compare what the remaining options would achieve and displace in light of those priorities. For a past choice, look for the rule then in force and the decision maker’s reasons. Several rules can favour the same winner. A new comparison alone cannot show how the earlier choice was made. A feasible option can lose to keeping the programme. If preferences leave a trade-off open, identify it and who can decide. Possible outcomes under `C.11` include the following.
 
 - **Return the supported choice or set.** Apply the agreed rule. If asked for all nondominated options, keep each feasible option for which no other feasible option does at least as well on every criterion and better on one. Trade-offs need not be ties. For a tie, apply the agreed rule for choosing one or returning several. For a single choice, establish what resolves any remaining trade-off and who may decide. If missing evidence could change the requested set or choice, give only the supported result and identify the gap.
 - **Reject the current set.** Each available option fails at least one binding requirement for the occasion. A required permission or confirmation that cannot be obtained in time can settle this decision while playability remains open. Identify a different question if further work is wanted.
@@ -237,7 +237,7 @@ In the [constructed social-dance and live-music application](48-mdpe-application
 
 Two dancers perform one Urban Kiz phrase fluently together. In the trial, partner readability declines under the reported faster-tempo and denser-floor conditions. The result establishes what happened to this pair under these conditions. A general class or party involves other partners and conditions.
 
-The teacher or school can compare a varied-partner trial, a cue repair at a slower tempo, an advanced branch and a teaching format for lower floor density. It can reject all proposed options for the crowded floor if none meets the requirement. Identify the dancers' contribution, venue and relevant practitioner population. Use `System` for a community or arrangement only when its organization warrants that kind. Select an optional partner trial when it is feasible and its expected contribution to the finding or choice justifies time, effort and displaced practice.
+The teacher or school can compare a varied-partner trial, a cue repair at a slower tempo, an advanced branch and a teaching format for lower floor density. For the crowded floor, specify what partners need to notice and how soon they must respond. Reject all the proposals for that use only on grounds that rule out each of them (§4.5). Identify the dancers' contribution, venue and relevant practitioner population. Use `System` for a community or arrangement only when its organization warrants that kind. Select an optional partner trial when it is feasible and its expected contribution to the finding or choice justifies time, effort and displaced practice.
 
 The observations and decision conditions are stipulated for this example.
 
@@ -248,9 +248,9 @@ uses for different outputs can motivate another project's comparison, while leav
 broader dancer preferences open. `MDPE.9:4.1` shows how to adapt it when needed. Identify
 any locally selected branches, their intended uses and the evidence of availability.
 
-To select a dancer trial that uses the branch now, establish access to its output, a capable and permitted performer and whichever model, interface and configuration the named use requires. If a condition is missing, a feasible repair or reconstruction can itself be selected. Compare its required material, rights, skills, costs and expected result. A surviving description can support a proposal without establishing the branch's present usability. Reject the set if none of the available options meets the requirements.
+To select a dancer trial that uses the branch now, establish access to its output, a capable and permitted performer and whichever model, interface and configuration the named use requires. If the trial cannot proceed, identify what blocks it. You can consider a feasible repair or reconstruction in its own right. Compare its required material, rights, skills, costs and expected result. A surviving description can support a proposal without establishing the branch's present usability. Reject the set only if every option fails for this use (§4.5). Distinguish a missing fact about playability from permission or confirmation that cannot be obtained by a binding deadline.
 
-The project team or other holder decides within its established authority. Making a release available, transmission and cultural recognition each need grounds from the relevant work. A model score that would leave the performer-facing comparison unchanged need not delay the choice.
+The project team or other holder decides within its established authority. Making a release available, transmission and cultural recognition each need grounds from the relevant work. An optional model score need not delay the choice if it would change neither the comparison for the performers nor any grounds the team has to provide.
 
 #### MDPE.7:5.4 - Shimon: the team chooses a configured trial; the robot performs it
 

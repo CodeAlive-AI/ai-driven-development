@@ -7,9 +7,9 @@
 
 Use this pattern when HCD.7 or an equivalent assessment identifies a contribution a development activity needs and cannot currently obtain. An assessor may miss an error that calls for correction even when the learner meets every other criterion. A practice environment may lack a safe reset procedure. A provider may be unable to supply a required result in time.
 
-To return a **bounded operating development arrangement**, obtain the missing contribution from a qualified provider or build it, and establish representative operation under the required access, timing, capacity, authority and consequence conditions. Use applicable evidence of that operation where it already exists. If the task asks for a comparison, return the supported routes and their conditions. If operation remains unestablished, identify any useful preparation and what remains unsupported.
+Find a provider who can supply the service or prepare a provider or facility for it. To report a **bounded operating development arrangement**, establish that the recipient has obtained the result in representative use with the access, time, capacity and authority available and within the limits on consequences. Use applicable evidence of that operation where it already exists. If the task asks for a comparison, return the supported routes and their conditions. If operation remains unestablished, identify any useful preparation and what remains unsupported.
 
-Start from the first judgement, feedback or practice opportunity the learner needs. When must it reach them? Allow for review and handoff. What must a teacher notice and decide? What should the learner still get to do? What must a practice environment make possible? A qualified provider or existing facility may already suffice.
+Start with the first opportunity the learner would miss. Trace what the learner must do and what the teacher or practice environment must supply to make it possible. Work back from the last moment they could use the help on the planned attempt or in a later review, allowing for review and handoff. Separate what the teacher needs to notice and decide from what the learner must still do for themselves. A qualified provider or existing facility may already suffice.
 
 Use HCD.7 to assess availability and arrange existing contributions. Use the relevant organization, platform, safety, privacy, legal, technical, domain or operations practice for a contribution it must establish, create or authorize. HCD.8 can use that result. Evidence of human learning concerns the person’s performance.
 
@@ -18,13 +18,13 @@ Use HCD.7 to assess availability and arrange existing contributions. Use the rel
 | Name in this pattern | What it denotes |
 | --- | --- |
 | missing development contribution | The exact provider, assessment, environment, access, coordination, or support result that an HCD.7 arrangement needs but cannot currently obtain under its required conditions. |
-| provider target task | The work a provider must perform to supply that contribution. Specify the recipient, input, output, criteria, protected errors, support, timing and authority. Distinguish it from the learner’s later-Work target. |
-| protected error | An error that meeting other criteria cannot offset. Establish from the work requirements how the provider must respond, for instance by requesting a correction or stopping the attempt. |
+| provider target task | The work a provider must perform to supply that contribution. Specify the recipient, input, output, criteria, errors that other successes cannot offset, support, timing and authority. Distinguish it from the learner’s later-Work target. |
+| error that rules out a pass | An error that meeting other criteria cannot offset. Use the rules of the work, including any assessment criteria, and the provider’s authority to determine how to respond, for instance by requesting a correction or stopping the attempt. If the rules leave a choice, check which responses still allow the task to continue safely. |
 | obtain route | Use of an existing capable provider or environment when the evidence supports its fit, availability and operation for the contribution. |
 | build route | Preparation or change intended to enable a person, group, organization, tool, service or environment to supply the missing contribution. The relevant practice establishes technical or domain correctness. Authorizations come from the holders of those rights. |
 | operating test | A representative enactment in which the intended provider or environment supplies the exact contribution under material service conditions, with observable criteria, timing, handoffs, and failure signals. |
 | blocking dependency | A missing provider or enabling result without which the selected route cannot supply or operate the required contribution. |
-| recursive build question | Applied to a blocking dependency, which result is missing, could an existing source supply it, what might have to be built and what evidence would establish the required operation? |
+| recursive build question | When the provider in turn needs help, apply the same inquiry to the work of helping that provider. Find the missing result, try an existing source and establish what would have to be built and how to check it in use if the source falls short. |
 | bounded operating development arrangement | A provider or environment contribution established in use under stated conditions, with its dependencies, access, capacity, authority, operating evidence, fallback or safe stop and limits for HCD.7. Identify who supplied the contribution, who received it and what each was observed doing. A learning effect requires separate evidence. |
 
 Work back from the contribution required. At an unsupported dependency, find who could supply it, how to build it or which route avoids it. A gap can settle whether a particular route is ready. Return to the whole service and its alternatives before ruling out provision.
@@ -51,21 +51,21 @@ Materials, credentials, reserved hours or configured software can establish prep
 - Developing a provider can preserve local knowledge and future capacity, while it consumes time and may miss the present programme window.
 - Building an environment can make representative practice possible. Identify who can provide the data, configure, reset and maintain the environment, establish safety and authorize its use. These responsibilities can be divided.
 - Standard preparation makes provider work more comparable, while a script can conceal whether the provider can handle a changed case or dispute.
-- A recursive dependency view can expose the real bottleneck, while following every imaginable dependency creates delay and false structure.
+- Tracing what a provider in turn needs can expose a delay. Following every possible connection takes time and can make optional help look indispensable.
 - Representative operation can establish service under the task, provider, load and period observed. A design describes the service expected under proposed conditions.
 - A provider may use help that the intended service permits. Claims about independent performance or persistence after support changes require evidence under those conditions.
 - You can coordinate the contributions to a learning activity. Decisions about the work itself, employment, safety, legal obligations, privacy and how to run the organization and platform remain with those responsible for each.
 
 ### HCD.8:4 - Solution
 
-From the gap established by HCD.7 or an equivalent assessment, identify the provider’s task. Compare obtaining, building and combining support to the extent needed. For a claim of operation use suitable existing evidence or a representative test.
+Start where HCD.7 or an equivalent assessment found a gap. Follow the activity up to the first step that cannot go ahead. Compare what the learner or teacher needs at that step with what is available. Describe the missing work in terms of what someone would have to supply and when, even if no provider has been chosen. Compare obtaining, building and combining support to the extent needed. For a claim of operation use suitable existing evidence or a representative test.
 
 #### HCD.8:4.1 - Bind One Missing Contribution
 
 Establish the following facts to the extent needed for the requested result.
 
 1. the learner, class, programme, practice, or evidence use that is blocked;
-2. the missing contribution, recipient, required time, output form, criteria, protected errors, and consequence boundary;
+2. the missing contribution, recipient, required time, output form, criteria, errors that rule out a pass and limits on the consequences of a mistake;
 3. what the availability assessment has already established about providers, access, capacity, constraints and fallback;
 4. the sources of technical, domain, competence, safety or privacy evidence and the holders of any permission or decision the route requires; and
 5. the observation or operating evidence that would establish the missing contribution for HCD.7, including any applicable result already available.
@@ -74,7 +74,7 @@ For an instructor, identify the work they must perform for the recipient. For an
 
 #### HCD.8:4.2 - Compare Obtaining with Building
 
-One qualified, available route can settle a request for support. To construct alternatives, work back from each occasion when the learner needs help. Which parts can the present providers already supply? What would still have to change? A teacher may be able to explain a specialist’s judgement to the learner but need help reaching it. Compare arranging that judgement in time with preparing the teacher to make it. Consider obtaining help now while preparing a successor. Combine contributions only where providers can meet the conditions together. Check what remains uncertain before excluding a route.
+One qualified, available route can settle a request for support. To construct alternatives, work back from each occasion when the learner needs help. Try the work with what the present providers can supply. Where a step would fail, look for someone who already performs it, or use the difference between what the provider can do and what the step requires to propose a change in their preparation or working conditions. A teacher may be able to explain a specialist’s judgement to the learner but need help reaching it. Compare arranging that judgement in time with preparing the teacher to make it. Consider obtaining help now while preparing a successor. Combine contributions only where providers can meet the conditions together. Check what remains uncertain before excluding a route.
 
 | Comparison position | Obtain an existing contribution | Build the missing contribution |
 | --- | --- | --- |
@@ -85,7 +85,7 @@ One qualified, available route can settle a request for support. To construct al
 | operating evidence | Representative sample or observed service under the intended conditions | Evidence of representative operation after preparation or change, including an applicable test already performed |
 | continuation | Renewal, backup, transfer, or replacement condition | Maintenance, refresh, supervision, fallback, and a condition that reopens the choice |
 
-For a specified comparison report the advantages and limits on the requested criteria. To find all feasible routes, cover all permitted combinations and handovers, including costlier ones. If only non-dominated routes are wanted, compare on the agreed consequences over the same horizon. Establish any programme choice or authorization separately.
+For a specified comparison report the advantages and limits on the requested criteria. To find all feasible routes among specified alternatives, start with the work that must be covered. Take each required contribution in turn. Extend the arrangements still possible with each permitted supplier or combination of suppliers, including any additional preparation or handover. Check joint feasibility with the timing and information in HCD.7 §4.3. Include costlier ways. For a claim to have found them all, show that the initial alternatives and the extensions cover the agreed field and justify every exclusion. In an open search, state what remains unexplored. To keep only the non-dominated routes, exclude a feasible route when another feasible route does at least as well in every agreed respect and better in at least one over the same period. Keep unresolved comparisons visible. Establish any programme choice or authorization separately.
 
 #### HCD.8:4.3 - Specify the Provider or Environment Target Task
 
@@ -93,20 +93,20 @@ For a human provider, define the work they must perform, including what it requi
 
 - representative inputs and cases;
 - required explanation, feedback, assessment, preparation, coordination, or specialist output;
-- criteria, protected errors and the required response to each, as determined by the target domain;
+- criteria, errors that other successes cannot offset and the response required for each, as determined by the target domain;
 - permitted references, tools, AI, colleague or supervisor help;
 - required response time, volume, handoff, independence, and authority; and
 - available performance evidence, uncertainty and any preparation, correction or further operating observation that the intended use still requires.
 
-**Choosing help, including after a handoff.** Start with the judgement or action the learner needs to try next. Trace the answer back through what the learner could see, consult or do. Could they have used a different rule? Did someone else choose the rule for them? For each plausible approach find the first step where help could make a difference. Keep what already works (HCD.9 §4.4).
+**Choosing help, including after a handoff.** Start with the judgement or action the learner needs to try next. If you have an answer, work back from it through what the learner could see, consult or do. Try another rule or let someone else supply the rule and see if you get that answer too. Without a first attempt, start from the work itself and try the instructions with the resources the learner will have. Keep these possible approaches separate from evidence of what the learner actually tried. For each plausible approach find the first step where help could make a difference. Keep what already works (HCD.9 §4.4).
 
-Try choosing help from what the teacher will actually receive. Look for a response that lets the learner take the next step whichever approach they took. The learner may need the original attempt even if the teacher never sees it. If the teacher needs to respond differently, find the step or prediction that would change the help. Can the teacher ask about it? Could the first observer pass it on in time and with permission? Could learners recognise their own approach and choose what to try without being told the answer? Check the choice again for every attempt still possible. If it remains out of reach, arrange another exchange or identify whose need the service cannot meet (HCD.6.2 §§4.3–4.4).
+Try choosing help from what the teacher will actually receive. Look for a response that lets the learner take the next step whichever approach they took. The learner may need the original attempt even if the teacher never sees it. Where the help would differ, follow the plausible approaches side by side to the first step where their reasons or calculations differ. Ask for that part of the attempt or arrange for the first observer to pass it on in time with permission. For a new attempt, vary a fact one approach uses differently and work through both predictions. Use the change if it lets the teacher tell which help to give. The response now can leave the earlier reasoning unknown. Learners who can recognise their own approach may be able to choose what to try from the alternatives without seeing the answer. Check the choice again for every attempt still possible. If it remains out of reach, arrange another exchange or identify whose need the service cannot meet (HCD.6.2 §§4.3–4.4).
 
 For a human provider, [distinguish a capability gap from lack of opportunity](18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md#hcd342---compare-decision-changing-rivals). For a platform or environment, establish technical, safety, privacy, access and operating conditions through the responsible practices. Identify what to obtain from other contributors and decision holders.
 
 #### HCD.8:4.4 - Expose Only Blocking Dependencies
 
-Work back from the missing judgement or opportunity. Does calibrating an assessor require a key that only an already calibrated assessor may approve? If each contribution in the cycle needs another one already complete and none is available, the cycle cannot start unaided. Find an existing qualified contribution, bring in another provider or change the procedure. Joint preparation without that prior requirement can work.
+Work back from the missing judgement or opportunity. Take the provider’s proposed way of supplying it and try the first step that needs another person or facility. If the step cannot proceed, apply §§4.1–4.3 to what it needs. Trace each missing contribution back to someone or something that could supply it in time, or identify where this way of working stops. If you encounter the same unfinished work again, check what has to be ready before anything else can begin. Does calibrating an assessor require a key that only an already calibrated assessor may approve? If each contribution in the cycle needs another one already complete and none is available, the cycle cannot start unaided. Find an existing qualified contribution, bring in another provider or change the procedure. If the participants can start together, try preparing the contributions jointly.
 
 Use A.1.STM’s long mantra to follow what each contributor needs and supplies. For a claim that one transformation flow supplied another, establish the flows and the actual exchange (E.18.NET).
 
@@ -117,11 +117,11 @@ Stop tracing this branch when any of the following holds.
 - The selected route can proceed without this contribution.
 - The missing result blocks this route and the task allows you to return the gap, its consequence, any known source and how work could resume.
 
-For an operating service, resolve the gap or try another route. Recheck omissions together. Two substitute providers may each be dispensable only while the other remains. Can the same people cover preparation, peak demand, handoffs, corrections and disputes (HCD.7 §4.3)? Report the result under §4.7.
+For an operating service, resolve the gap or try another route. Recheck omissions together. Two substitute providers may each be dispensable only while the other remains. Fit preparation, peak demand, handoffs, corrections and disputes into the same people’s actual schedules (HCD.7 §4.3). Report the result under §4.7.
 
 #### HCD.8:4.5 - Prepare the Provider or Environment for the Missing Contribution
 
-[Choose preparation](21-hcd-5---select-human-capability-development-methods.md#hcd542---generate-a-small-candidate-set-by-mechanism) from the difference in performance. Preserve any starting attempt with the help received and the other evidence of prior competence. If assessors disagree on a criterion, compare their grounds. If they agree but miss the error in use, rehearse the judgement on contrasting answers. If access is missing, arrange it. [Combine methods](21-hcd-5---select-human-capability-development-methods.md#hcd544---select-a-coherent-method-set) where needed.
+[Choose preparation](21-hcd-5---select-human-capability-development-methods.md#hcd542---generate-a-small-candidate-set-by-mechanism) by comparing what the provider can already do with what the service needs. Keep any initial attempt together with an account of the help received and other evidence of prior competence. Where evidence is missing, first give the provider an opportunity to try the work safely with the support allowed on the job, or report which comparison remains open. If assessors disagree on a criterion, compare their grounds. If they agree but miss the error in use, rehearse the judgement on contrasting answers. If access is missing, arrange it. [Combine methods](21-hcd-5---select-human-capability-development-methods.md#hcd544---select-a-coherent-method-set) where needed.
 
 When the grounds for a judgement are hard to see, ask an experienced teacher to show what they noticed in a learner’s attempt, how they interpreted it and why they chose that response. Try any competing interpretation against the same work. When teachers must decide which difficulty to pursue, let them interpret a fresh attempt before offering a diagnosis. Can they explain their response and leave the learner the intended work? If they must in turn prepare another teacher, look for evidence of that work too (HCD.17 §4.7).
 
@@ -132,20 +132,20 @@ For human practice, give feedback on a specific action and obtain another attemp
 Use evidence of the intended provider or environment supplying the contribution in a safely bounded representative use. If further evidence is needed and attainable, run a permitted test under the material service conditions. Identify the following details when they affect the conclusion.
 
 1. the provider, recipient, task, configuration, support, and the sources or decision holders relevant to that use;
-2. the input, output, criteria, protected errors and the response to them, timing, volume, handoffs and access conditions;
+2. the input, output, criteria, errors that rule out a pass and how the provider responded to them, timing, volume, handoffs and access conditions;
 3. the first operating result, any disagreement or failure, any feedback or correction, and the result of a repeat if one occurred;
 4. the observed load, latency and consequences, and any escalation or fallback needed or exercised; and
 5. the exact claim supported, its limits, and a change that reopens it.
 
-Repetition can establish execution of a known procedure. Test the [discrimination or adaptation the service needs](28-hcd-10---choose-whether-and-how-to-vary-space-interleave-or.md#hcd1043---design-variation-around-the-needed-discrimination). Can the assessor revise the answer or its grounds when the requirement changes? Can they keep the warranted answer when only a misleading cue changes? Observe the judgement with only the help allowed in service. If a script or colleague selected the intervention, what choice remained with the provider? Use a new case if needed. A test without a dispute leaves dispute handling open.
+Repetition can establish execution of a known procedure. Test the [discrimination or adaptation the service needs](28-hcd-10---choose-whether-and-how-to-vary-space-interleave-or.md#hcd1043---design-variation-around-the-needed-discrimination). Take a reason for accepting an answer. Trace it to a fact or rule in the task. Design a second case in which that fact or rule changes enough to alter the judgement or its grounds. In another case change a cue the assessor might follow while leaving all grounds for acceptance intact. Compare their reasons and judgements with what the work requires in each case. Observe the judgement with only the help allowed in service. If a script or colleague selected the intervention, what choice remained with the provider? Use a new case if needed. A test without a dispute leaves dispute handling open.
 
-Which learners received usable feedback? Follow the help through any handoff to the decision it must support. Can the next teacher still choose an appropriate response (§4.3)?
+To find out who received usable feedback, match the work sent with evidence that the response reached that learner in time and in a form they could use. Follow it through any handoff to the decision it must support. Try choosing the next response from just what reached the next teacher (§4.3). If you also need to know how the learner used the feedback, trace their next steps and other help they received. Where several accounts still fit, report what the work shows and leave the use of the feedback open.
 
 Share an answer or a session only where content, access and timing fit each learner and sharing is permitted. Count common work once. Include the individual work that remains, even within one session, when checking combined demand and other calls on the same staff ([HCD.7 §4.3](25-hcd-7---arrange-providers-access-tools-and-ai-support-for-hu.md#hcd743---test-competence-access-timing-and-capacity)). What could each learner infer from earlier attempts, the sequence of questions or the moment help arrived? If that disclosed a choice they needed to make, keep the episode as supported practice. Give them another opportunity to choose where needed (HCD.9 §4.4).
 
 Extending a claim to another population, load, transfer, retention or learning effect needs its own evidence.
 
-#### HCD.8:4.7 - Return the Obtained or Built Contribution or Exact Stop
+#### HCD.8:4.7 - Report What Is Available and Where the Work Still Stops
 
 Return the result and the conditions under which a recipient can use it.
 
@@ -159,7 +159,7 @@ Return the result and the conditions under which a recipient can use it.
 | disposition | A supported comparison or proposal, `qualified existing contribution obtained`, `bounded operating development arrangement`, `preparation only` or `exact unsupported dependency` |
 | continuation | The intended HCD.7 use, any further operating evidence or provider result needed, applicable maintenance or fallback, and conditions for reconsideration |
 
-Starting with the assessor’s or other provider’s first deadline, follow the work through delivery to the recipient. Give HCD.7 the contribution or identified limit with its conditions. Evidence about provider preparation, operation of the service, receipt by a learner, the learner’s performance and the effects on learning each supports its own claim.
+Find when the recipient could still use the result. Allow for preparation and delivery to work out when the provider would have to act. Check any agreed deadline too. Follow what the provider can supply through to use and report the contribution or its limit for HCD.7. Evidence about provider preparation, operation of the service, receipt by a learner, the learner’s performance and the effects on learning each supports its own claim.
 
 #### HCD.8:4.8 - Recognition and Assurance
 
@@ -175,7 +175,7 @@ Identify the missing contribution, whether an existing provider can supply it an
 
 #### HCD.8:5.1 - Calibrate Assessors on Three Contrasting Answers
 
-The availability check found that assessors could not apply the engineering-case criteria consistently. They need to judge short answers against the specified requirement and evidence, retain supported parts, distinguish a sound limited proposal from a resource error or justified request, and resolve disagreements within the final-week assessment window.
+The availability check found that assessors could not apply the engineering-case criteria consistently. They need to check which release the evidence covers and whether the proposed changes fit the available test time, retain supported parts, distinguish a sound limited proposal from a resource error or justified request, and resolve disagreements within the final-week assessment window.
 
 For preparation, assessors use the batching rule in HCD.6 §5.3. The twelve requests can form three homogeneous batches of four. Each change takes two hours and each batch of up to four takes one more to prepare. Compare three answers.
 
@@ -185,7 +185,7 @@ For preparation, assessors use the batching rule in HCD.6 §5.3. The twelve requ
 | The same data are supplied, but the learner promises twelve changes because batching is faster. | Unsupported: twelve changes require at least 27 hours, exceeding the 24-hour limit. |
 | The changed report does not identify the tested firmware, and the learner asks which version was tested before relying on it for FW8. | The learner has grounds to ask. The first report already identifies FW8. With that report, look for a judgement about what fits. A report for FW7 would give a reason to withhold reliance (HCD.6 §5.3). |
 
-Give each assessor the first column. Obtain their separate judgements before showing the key or discussing the answers. They locate any disagreement in the requirement, answer fragment and supplied evidence. A judgement from a qualified specialist or calibrated key can settle the domain question. In a further case only 22 hours are available for the ten changes that need 23. The assessors must reject that promise while retaining the finding that the report applies and use the dispute route if a disagreement arises. The judgement and handoff must fit the service window. If the assessors already know the answer, shorten preparation to 40 minutes per batch. The three preparations now take two hours in all. The same ten changes just fit. Ask what justifies the new judgement.
+Give each assessor the first column. Obtain their separate judgements before showing the key or discussing the answers. For each disputed part of an answer, compare which release each assessor understood the report to cover and how they applied the batching rule and time allowance. Trace each judgement back to the facts supplied and what the learner actually proposed or promised. A judgement from a qualified specialist or calibrated key can settle the domain question. In a further case only 22 hours are available for the ten changes that need 23. The report still applies. If the learner promises ten, the assessors must reject that promise. Use the dispute procedure if they disagree. The judgement and handoff must fit the service window. If the assessors already know the answer, shorten preparation to 40 minutes per batch. The three preparations now take two hours in all. The same ten changes just fit. Ask what justifies the new judgement.
 
 **Can the next teacher choose feedback?** Return to the original hour of preparation per batch. Two learners say that twelve changes do not fit in 24 hours. One calculated 27 hours for three batches. The other took ten changes as a fixed limit. From the verdict alone the teacher cannot tell who used that limit or even whether anyone did.
 
@@ -197,7 +197,7 @@ The examples, key and reserved time support preparation. Check that each assesso
 
 The programme needs control-logic errors checked before releasing feedback. The block opens in ten days. Answers submitted that day need feedback within forty-eight hours. A six-week preparation cannot supply the first check. Evidence of the local teacher’s competence is missing. Can earlier work or an immediate assessment settle it? An external specialist is also available. The contract and title leave the same question open.
 
-For the external route, establish performance on a representative answer, the protected-error criteria, permitted data access, the forty-eight-hour feedback window and the handoff to the teacher. Check the independence, confidentiality, peak capacity and backup the service requires. If representative operation and the service conditions fit, obtain the contribution and return it to HCD.7. Local provider development can remain a candidate for later use.
+For the external route, establish how the specialist judges a representative answer, which errors would rule out a pass and how the specialist deals with them, permitted data access, the forty-eight-hour feedback window and the handoff to the teacher. Check the independence, confidentiality, peak capacity and backup the service requires. If representative operation and the service conditions fit, obtain the contribution and return it to HCD.7. Local provider development can remain a candidate for later use.
 
 #### HCD.8:5.3 - Build a Safe Practice Environment
 
@@ -247,8 +247,8 @@ Lenses: **Gov**, **Arch**, **Onto/Epist**, **Prag**, **Did**. The table concerns
 | “The assessor passed the course” | Completion does not show consistent judgement on the target cases. | Use the available target-case attempts, resolve any criterion-level disagreement, and use another representative case if the required judgement remains open and can be tested. |
 | “The lab has been designed” | A description does not establish safe access, reset, load, or operation. | Use qualified results about the required access, reset, load and operation. Test remaining conditions when a bounded and permitted trial can establish them. |
 | “We bought the platform” | Acquisition does not establish configuration, capacity, provider work, or recipient access. | Establish representative performance of the required service and handoffs, using a new test if sufficient evidence is missing and a test is available. |
-| “Every builder needs a builder” | Following titles can hide both a usable contribution and a circular prerequisite. | Who can start? Stop at an available qualified contribution. For a gap try §4.4 before ruling out the service. |
-| “The specialist will enable it” | The specialist's result, timing, authority, and relation to the provider task are hidden. | Use a qualified domain result already available. Ask for the particular missing contribution where necessary, and preserve its conditions. |
+| “Every builder needs a builder” | Following titles can hide both a usable contribution and a circular prerequisite. | Follow each provider’s needs back to someone who can start with what is available. Where they depend on one another, check which step can start first. For a gap try §4.4 before ruling out the service. |
+| “The specialist will enable it” | The specialist's result, timing, authority, and relation to the provider task are hidden. | Use a qualified domain result already available. When requesting a result, specify what the recipient will use it for and when. Apply it only where the specialist’s grounds hold. |
 | “One calibrated answer is enough” | Memorized reproduction can conceal inability to discriminate a changed case. | If required discrimination or adaptation remains untested, use another representative case when available. Include disagreement handling if it is part of the provider’s task. |
 | “The service test proves the programme works” | A provider can operate without establishing learner receipt, learning, transfer or retention. | Keep any observed delivery with its recipient and conditions. Route learner-attempt and effect questions to HCD.9 and HCD.11–HCD.13. |
 

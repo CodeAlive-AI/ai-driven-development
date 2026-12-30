@@ -8,7 +8,7 @@
 
 **Start here when.** You have a cue or claim-bearing episteme and need to choose its next publication or use, including reopening or retiring it. For an early cue, preserve what is available without claiming that it already meets a downstream pattern's entry conditions.
 
-**First useful move.** Identify the cue or claim-bearing episteme and the work for which someone may use it. When the next use is still to be chosen, ask which decision, explanation or further inquiry each available publication would support, and whether the recipient needs one use, several uses together or a choice among them. For each proposed move, establish which identity case applies.
+**First useful move.** Identify the cue or claim-bearing episteme and the work for which someone may use it. If you have only the cue, return to the occasion when someone noticed it. Follow what they were trying to do and what they might now want to check or explain. If you have a claim but no intended use yet, follow one conclusion it supports. Look for work in which someone needs that conclusion or has to check it. Try each available publication there. If none supplies what is needed, use the missing contribution to design one (§4.4). Find out whether the recipient needs one use, several uses together or a choice among them. For each proposed move, establish which identity case applies.
 
 1. a precursor cue or witness is being preserved in its first typed publication;
 2. the same episteme edition is being reused as issued, reissued on another carrier or presented in another form, or
@@ -28,7 +28,7 @@ The existing publication or a short local note can make the move recoverable. A 
 
 ### A.16:2 - Problem
 
-Without one coordination rule, authors force cues into anomaly or requirement language too early, describe every change as maturation, hide reopen and backoff, confuse a new form with a new episteme, treat route selection or publication as authority, or wrap every move in a trajectory account.
+Without one coordination rule, authors too soon treat a cue as an established anomaly, a request for change or a binding instruction, describe every change as maturation, hide reopen and backoff, confuse a new form with a new episteme, treat route selection or publication as authority, or wrap every move in a trajectory account.
 
 ### A.16:3 - Forces
 
@@ -57,7 +57,7 @@ This is the canonical move table. Later examples apply it; they do not define an
 | `stabilize` | the noticed cue needs a steadier local shape before route or endpoint choice | `PreArticulationCuePack` or an equivalent early form may become admissible | cue nucleus, anchors, contrasts, witnesses, and preservation rationale |
 | `route` | a stabilized cue has several plausible downstream directions or one route must be selected | `RoutedCueSet` or another route-bearing publication makes plurality and any selection explicit | live routes, selected route if any, selection reason, and reopen condition |
 | `projection` | one aspect of an explicit route must be foregrounded without claiming endpoint admission | a typed route-bounded partial publication on an existing MVPK face | what is foregrounded, what is omitted or lost, and how reopen remains possible |
-| `formalize` | articulation or closure can increase under a named later rule | a more explicit symbolic, slot, or normal-form publication | the rule used, changed facets, and any new evidence-generating Work boundary |
+| `formalize` | articulation or closure can increase under a named later rule | a more explicit symbolic, slot, or normal-form publication | the rule used, which properties of the expression changed, what the reader can now interpret or check, what they must still decide and any new work needed to obtain evidence (§4.5). Show any change in what the account asserts separately (§4.3) |
 | `operationalize` | selected content is ready to face a method, Work, gate, or other operational question | the recipient uses the pattern governing the intended task to test whether the episteme or project record supplies the required input | the downstream contribution, its guard, and any world-facing Work boundary |
 | `reopen` | the inquiry or intended use remains appropriate, but closure was over-committed | the publication expresses the reopened alternatives and reduced closure claim | reopened rivals, retained witnesses, and which prior endpoint-use or current-use claim no longer holds |
 | `sketchBackoff` | an endpoint-bound or operational form over-commits the available grounds | an exploratory cue-bearing form becomes admissible again | retained anchors and witnesses, withdrawn closure, and the next safe question |
@@ -88,7 +88,7 @@ The same discipline applies to project records through their own identity patter
 
 #### A.16:4.4 - Minimum content for a move
 
-**What must the next reader be able to test?** Could two sets of observations support the same published account but yield different answers to the reader's question? If so, retain enough to recover the answer or narrow the use (C.29.1 §4.4). Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
+**What must the next reader be able to test?** Work back from that test to a fact it uses. Try varying the fact, along with any other observations that would have to change with it, while keeping the published account fixed. A report that both readings exceeded 8 mm/s can omit which bearing was measured (§5.1). Where the facts would change the answer, give the reader a way to recover the difference in time or narrow the use. Here the reader needs to know whether the readings concern the same bearing (C.29.1 §4.4). For a choice among several acceptable actions, look for one that works in all the cases still open to the reader. Check what the selection itself reveals. For instance, did an analyst pick out two conflicting reports or receive them already paired? To credit the choice, recover what the analyst received and selected before the pairing was pointed out (A.15.9 §4.1).
 
 In the publication or a short note make the following recoverable to the extent needed for that use.
 
@@ -105,7 +105,7 @@ Add an `EpistemePublicationRelation` occurrence only when bounded availability m
 
 #### A.16:4.5 - Work crossing and actual relation changes
 
-A `formalize` or `operationalize` move can just re-express content. If it needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
+A `formalize` or `operationalize` move can just re-express content. In §5.1 let `v` denote a vibration speed reading, including its unit. A checker with a rule for comparing speeds in compatible units can evaluate `v > 8 mm/s` on the same readings. The test accepts exactly the readings described by “above 8 mm/s”. Writing `≥` instead would admit exactly 8 as well. To explain how to get confirmation, show the operator how to locate the first bearing from the alarm record and match a reading from a second instrument to it under the required conditions. Try the explanation on an alarm from another bearing. Compare the rules of expression (C.2.3 §4.3), which answers each model allows (B.5.MR §4.2), and what the operator has to work out (A.6.3.RT.OE.LR §4.4.1). If the move needs measurement, experiment, instrument installation or use, or other execution, identify the pending action or establish it and its result under the applicable pattern. For a distinct dated `U.Work`, establish the A.13 basis and independent A.15.1 admission before using F.6 for any required assignment-bound attribution.
 
 A recipient may already have authority to act. Establish any change of authority, responsibility, permission or commitment separately under A.2, A.2.1 and the governing pattern. Identify the participants in that relation's roles, including any required giving and receiving admitted systems and the `U.SystemRoleAssignment` occurrences through which they participate. Specify the object or action, scope, effective interval and any required act of assignment, institution, revocation or supersession.
 
@@ -131,7 +131,7 @@ Open route plurality is not a lineage fork. A multi-route state keeps several di
 
 **What must the history still let us establish?** For each permitted later question, identify which source occurrences could settle it. May a different occurrence answer each part, or must one occurrence support the whole conclusion? In the second case intersect the sets of suitable occurrences before choosing what to keep. Each set can be nonempty while their intersection is empty.
 
-If the question will be chosen later, preserve an answer for each allowed combination that the original evidence could settle. For a finite family where any subset of the tests may remain, compare occurrences by the tests each fails. Another occurrence failing only a subset can stand in whenever the first qualifies. [A.15.9 §4.3](25-a-15-9---use-or-request-a-bounded-result-from-another-practi.md#a15943---persist-only-what-another-use-must-recover) derives which representatives to retain and how independent losses change the requirement. When the question names the occurrence itself, a substitute may supply the same verdict but cannot establish that history.
+If the question will be chosen later, preserve an answer for each allowed combination that the original evidence could settle. For a finite family where any subset of the tests may remain, compare occurrences by the tests each fails. Another occurrence failing only a subset can stand in whenever the first qualifies. [A.15.9 §4.3](25-a-15-9---use-or-request-a-bounded-result-from-another-practi.md#a15943---persist-only-what-another-use-must-recover) derives which representatives to retain and how independent losses affect how many to keep. When the question names the occurrence itself, a substitute may supply the same verdict but cannot establish that history.
 
 Local publication content is sufficient when the move or short chain is reconstructible without extra lineage machinery. Use `A.16.0` only when at least one of these is load-bearing:
 
@@ -146,7 +146,7 @@ A.16 defines move admissibility and A.16.0 packages the trajectory account. A gr
 
 #### A.16:5.1 - Incident-control line
 
-A vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. Preserve the first reading with its time, bearing and unit. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
+Suppose a vibration alarm on pump P reads 9 mm/s. The plant’s rule calls for a controlled stop when a second instrument at the same bearing confirms a reading above 8 mm/s. Trace the alarm channel through the instrument assignment in force at that time to the bearing it monitored. Keep the reading, unit, time and bearing, with a way to recover which instrument produced it and the operating circumstances the rule needs. Before comparing values, verify that the second reading came from a different instrument on that bearing under the specified circumstances. If the second instrument reads 9 mm/s under the same conditions, the operator has the confirmation needed to start the controlled stop. If it reads 3 mm/s, pass both readings to the team investigating the discrepancy. To report that the pump stopped, consult the operating record.
 
 #### A.16:5.2 - Inquiry and admissible retreat
 
@@ -166,7 +166,7 @@ A `RoutedCueSet` may keep evaluative and abductive routes live. If review later 
 
 #### A.16:5.5 - Premature endpoint capture
 
-`notice -> gate decision` is not admissible merely because the cue sounds urgent. Recover the contributions required by the applicable endpoint test; stabilize or publish a route when that test or the receiving use needs it. Reopen an over-committing requirement label and publish the earlier safe form.
+`notice -> gate decision` is not admissible merely because the cue sounds urgent. Recover the contributions required by the applicable endpoint test; stabilize or publish a route when that test or the receiving use needs it. If someone has presented a proposed response as mandatory, look for a rule or commitment that would make it so. Where the evidence supports only the observation or proposal, reconsider the stronger claim and publish only what the evidence supports.
 
 #### A.16:5.6 - Silent route drift into Work planning
 
@@ -178,7 +178,7 @@ If an evaluative note starts guiding Work planning, keep the same edition if the
 
 #### A.16:5.8 - Short compound histories
 
-`notice -> stabilize -> route -> projection` and `endpoint admission -> reopen -> sketchBackoff -> route` can be summarized only when each intermediate move, changed rule, loss, and independent status claim remains reconstructible. Retreat preserves the earlier endpoint result in the history. When comparing histories, do not treat `route -> projection` and an unsupported `cue -> requirement` leap as one “formalization speed”; compare the moves, forms, applicable rules, and independent status claims.
+`notice -> stabilize -> route -> projection` and `endpoint admission -> reopen -> sketchBackoff -> route` can be summarized only when each intermediate move, changed rule, loss, and independent status claim remains reconstructible. Retreat preserves the earlier endpoint result in the history. When comparing histories, do not treat `route -> projection` and an unsupported leap from a cue to a claim that someone requested or mandated a response as one “formalization speed”; compare the moves, forms, applicable rules, and independent status claims.
 
 ### A.16:6 - Bias and common mistakes
 
@@ -193,7 +193,7 @@ A.16 biases authors toward typed movement and away from “it naturally matured.
 - **Status bundle.** Do not call route selection, endpoint admission, publication, current use, and actual authority one state.
 - **Hidden Work.** Formal wording, a gate-facing form, or an operational hook establishes no Work or Work result.
 - **Endpoint substitution.** A.16 identifies the pattern that governs the later use. That pattern determines whether its conditions are met.
-- **Old formality-only climb.** Unpack “informal to formal” into the move, facet change, route selection, identity case, and use change.
+- **Old formality-only climb.** Give the move, facet change, route selection, identity case and any change of use. Try the reader’s task before and after the rewrite (§4.5). A clearer threshold can leave the reader unable to tell which observation to compare with it.
 - **Hidden-lineage laundering.** If an endpoint claim depends on earlier move publications that cannot be recovered anywhere in the publication chain, treat the history as incomplete until those records or an adequate A.16.0 account are supplied.
 
 ### A.16:7 - Conformance checklist

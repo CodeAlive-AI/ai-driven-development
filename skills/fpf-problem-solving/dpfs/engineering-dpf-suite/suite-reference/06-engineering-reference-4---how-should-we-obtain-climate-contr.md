@@ -8,7 +8,7 @@ A controller can issue a command while the available heating or ventilation cann
 
 | What could reverse the choice? | Evidence to obtain |
 | --- | --- |
-| Control performance or fallback fails in the intended configuration. | The applicable control performance and electrical safety criteria and grounds for assessing this configuration. An existing result or a known violation may settle the decision. Use a permitted test where a consequential condition remains open or a new test is due. |
+| Control performance or fallback fails in the intended configuration. | The applicable control performance and electrical safety criteria and grounds for assessing this configuration. An existing result or a known violation may settle the decision. If the evidence leaves control or fallback in doubt, establish what would resolve it for this installation. Use a permitted test where it can resolve the issue at justified cost. Carry out any separately prescribed test on its own terms. |
 | The attractive price hides a continuing access or support problem. | The actual offer, funding limit, access and update terms, data arrangements, support duties, remedies and exit costs over the intended period. |
 | The receiving team may lack the means to finish its part. | Which operations can it perform with the help it will retain? Identify the agents, responsibilities, authority and capability evidence. Include any training or other preparation the team needs. |
 | The arrangement cannot be kept operating. | The maintenance, recovery, reliability and operating results required for the intended service, including capacity where it matters. |

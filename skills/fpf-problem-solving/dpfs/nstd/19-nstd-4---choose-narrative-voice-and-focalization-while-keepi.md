@@ -69,7 +69,7 @@ To see how a voice can carry across subjects, consider an author who invites the
 
 Write a connected unit such as an exchange, scene or passage. Include its joins to the previous and following thought where they affect its work. The chosen relationship may call for a different order, sentence connection or placement of example and explanation.
 
-Retain the distinctions and intellectual demands appropriate to the reader. Give them the difficulty that makes the next move worth taking. A surprise, image or sharp observation can carry a relation that a flatter summary would lose. Use it when that contribution matters.
+Retain the distinctions and intellectual demands appropriate to the reader. Try doing what the opening seems to invite. Show where it fails or leaves a doubt. If you pose the difficulty as a question, give readers what they need to pursue it or show how the speaker investigates it. Leave room for an intended discovery. A surprise, image or sharp observation can carry a relation that a flatter summary would lose. Use it when that contribution matters.
 
 Ground attributed recollections, observations, uncertainty and judgements. Mark a hypothetical or constructed account when its reader might take it as experience. In fiction, the premises can give a character a memory or feeling. In a factual account, first person can express the author’s own reasoning or documented experience. Use “we” when its intended participants and their relation are clear.
 
@@ -124,7 +124,7 @@ Use the distinctions that affect the claim.
 1. A **narrative function**, such as narrator, protagonist or actant, explains a contribution to the account. “Role” often has this ordinary meaning in a discussion of stories.
 2. For a **real participant**, identify the person, organization or technical system that played the relevant part. If a precise classification matters, `A.2` defines the local system-role kind for `U.System` individuals. Use `A.2.1` for the obtaining `U.SystemRoleAssignment`.
 3. For a **precise agency claim**, use `A.13` to identify the System, applicable local kind and actual assignment. For a claimed dated Work occurrence, apply the independent `A.15.1` conditions. Use ordinary contributor language when the passage makes no such claim.
-4. A **capability or responsibility claim** needs its own grounds. Use `A.2.2` for capability. For responsibility, identify who bears the responsibility for the action and on what basis. A viewpoint can reveal a consequence for a group without qualifying its speaker to state the group’s decision. Use `D.1` through `D.5` for the value, harm or affected-party question.
+4. A **capability or responsibility claim** needs its own grounds. Use `A.2.2` for capability. For responsibility, trace the action to the assignment, agreement or rule in force then. Check whose duty it was and what it covered. A viewpoint can reveal a consequence for a group without qualifying its speaker to state the group’s decision. Use `D.1` through `D.5` for the value, harm or affected-party question.
 5. An **agency measurement or profile** uses the selected characteristic and scale through `A.19.ECS`, `C.16` and `A.13` when that additional claim is needed.
 
 Consider the following questions where the viewpoint could change the reader's understanding or action.
@@ -165,7 +165,7 @@ A viewpoint can be retained while clarifying the relation it obscures. Identify 
 NarrativeViewpointRecord@ArchitecturePersonification:
   narrativeRenderingRef: ArchitectureExplanation@v1
   viewpointOrVoiceKind: didactic personification
-  focalizedSourceStructureRef: consistency and latency trade-off across selected architecture structures
+  focalizedSourceStructureRef: when waiting for a replica before confirming a commit makes the caller wait longer
   narrativeFunction: introduce the consistency and response-time trade-off through personification
   hiddenOrWeakenedSourceStructureRefs: commit condition, critical path, decision record and observed timings
   agencyOrResponsibilityRisk: component metaphor may be read as actor agency or authority
@@ -179,7 +179,7 @@ Before:
 
 After:
 
-> This configuration requires acknowledgement from a replica before the database confirms a commit. The requirement protects the stipulated consistency condition. Waiting for acknowledgement increases the service’s response time when that wait extends the critical path to the response. An overlapping, longer operation can hide the delay. For an observed request, consult its timing evidence. For a proposed change, check the configuration decision and who may change it.
+> In this configuration the database waits for a replica to acknowledge the update before confirming the commit. To check what the confirmation tells a client about the update, trace when the replica receives it, stores it and makes it available to readers. Identify which step the replica acknowledges. Check whether that step suffices for the consistency guarantee the client relies on. Waiting for acknowledgement increases the service’s response time when that wait extends the critical path to the response. An overlapping, longer operation can hide the delay. For an observed request, follow its timed calls back from the response. Check whether an earlier acknowledgement could have moved the response forward with the other work unchanged. For a proposed change, check the configuration decision and who may change it.
 
 
 
@@ -193,7 +193,7 @@ An imagined user can describe a possible consequence of a future design. Identif
 ```text
 NarrativeViewpointRecord@FutureUserScenario:
   viewpointOrVoiceKind: prospective scenario voice
-  focalizedSourceStructureRef: expected use situation and system interaction
+  focalizedSourceStructureRef: what a user could still do after sending a request if confirmation never arrived
   narrativeFunction: expose usability and risk questions before design is final
   hiddenOrWeakenedSourceStructureRefs: actual user evidence, policy claim, safety claim
   agencyOrResponsibilityRisk: imagined voice is treated as real stakeholder authority
@@ -258,7 +258,7 @@ NarrativeViewpointAgencyDiscipline@ArchitecturePersonification:
 NarrativeViewpointAgencyDiscipline@FictionalProtagonistProbe:
   viewpointOrVoice: close protagonist viewpoint for private storycraft testing
   focalizedObjectRef: protagonist function in continuation route
-  revealedSourceStructureRefs: character agency constraint; premise; causal plot support
+  revealedSourceStructureRefs: what the protagonist believes the key will open and why that belief leads to trying it
   hiddenOrWeakenedSourceStructureRefs: alternative viewpoints; broader canon conflicts; publication rights
   narrativeFunctionTerms: protagonist; actant; motivation
   relevantSourcesAndAuthorityIfNeeded: selected canon and premises for the character’s choices, and an applicable licence or rights holder for a proposed publication
@@ -292,7 +292,7 @@ Mira wants an editor to continue a reflective essay for technically capable read
 
 In the first passage the warm room narrows the claim. After the dash Mira turns the reader’s attention from the useful result to the reach of the evidence. The second passage asks what difference a detail makes. The editor decides to give the reader the test condition and the operating range before saying what to do about the purchase. Mira recalls opening a notebook in the first passage. A memory of another occasion would need its own basis.
 
-The new report describes three tests at 20 °C, each within 1 °C absolute error. It supplies no results below 5 °C. The proposed cold store operates below 5 °C and requires the same error limit. The essay has introduced the purchase and will now discuss what evidence would support it.
+The new report describes three tests at 20 °C, each within 1 °C absolute error. It supplies no results below 5 °C. The proposed cold store operates below 5 °C. For this purchase, take the same 1 °C limit on absolute error to apply throughout that operating range. The essay has introduced the purchase and will now discuss what evidence would support it.
 
 An initial treatment tries to make the voice warmer:
 

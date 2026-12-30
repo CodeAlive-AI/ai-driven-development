@@ -46,7 +46,7 @@ State who needs the answer, the claim or choice it concerns, the period it cover
 
 Define the cases or attempts relevant to that use. Include unfinished and abandoned cases, repeated attempts and pre-entry failures where omitting them changes the conclusion. For a count, state its unit and link repeated attempts when the unit is the request.
 
-Use available evidence of what the service record omits. When a missing observation depends on a participant’s experience, ask the affected participant. Evidence of one omitted attempt can disprove completeness before we can estimate how many are missing. Preserve that limited finding while deciding what further evidence matters (§5.1).
+Trace how a request gets into the register. At each step where an attempt could disappear, look for evidence independent of registration, such as a report to the help desk. Match repeated attempts before counting requests. When a missing observation depends on a participant’s experience, ask the affected participant. Evidence of one omitted attempt can disprove completeness before we can estimate how many are missing. Preserve that limited finding while deciding what further evidence matters (§5.1).
 
 #### ADM.15:4.2 - Choose observations for the requested finding or decision
 
@@ -69,7 +69,7 @@ For each chosen quantity, recover the subject, unit or category, observation per
 
 For the laboratory shorthand `T+N`, choose the start T for the receiving question. For need-to-result delay, use evidence of when the recipient needed the result. For registered handling, use the time the identified request entered the service’s register. Name the selected event, its source and its supported time or interval. Keep the time of a report separate from the onset it reports. If the question instead concerns delay after a request became eligible or an action became permitted, identify the applicable rule, relevant facts and event that met its condition. A reported need alone does not establish that condition.
 
-On a common clock, when both durations end at the same event, subtract registered handling time from need-to-result time. The common end cancels, leaving registration time minus the onset of need. If times are uncertain, take the range of this difference over jointly possible pairs of starts. Treating the same uncertain end as two independent observations can widen the range unnecessarily. If the end events differ, calculate both durations in each possible history and compare them there. Which part of the difference comes from the choice of end?
+On a common clock, when both durations end at the same event, subtract registered handling time from need-to-result time. The common end cancels, leaving registration time minus the onset of need. If times are uncertain, take the range of this difference over jointly possible pairs of starts. Treating the same uncertain end as two independent observations can widen the range unnecessarily. If the end events differ, calculate both durations in each possible history and compare them there. In that same history subtract the difference between the starts (registration minus onset of need) from the difference between the durations (need-to-result minus registered handling). What remains is the first end time minus the second.
 
 Define the usable ending condition and the evidence for its time. State the time unit and calendar. Retain missing times as unknowns or give supported bounds. For an unprovided result, report elapsed time to a stated observation cutoff with its unfinished status (§5.3). N measures elapsed time. Account separately for provider and recipient labor (§5.2).
 
@@ -89,7 +89,7 @@ Keep a walkthrough estimate, observed count, participant report, forecast and ca
 
 #### ADM.15:4.5 - Return the supported consequences for their intended use
 
-Report what the available evidence establishes about the service and affected participants. When comparing arrangements or periods, state what improved, worsened, stayed the same or remains unknown. Preserve valid restrictions and obligations before comparing optional gains. If an alternative would violate a required condition, identify who could change it, if anyone, before counting that alternative as available (§§5.1–5.2).
+Report what the available evidence establishes about the service and affected participants. When comparing arrangements or periods, state what improved, worsened, stayed the same or remains unknown. Preserve valid restrictions and obligations before comparing optional gains. If an alternative would breach a restriction or obligation, establish whether it can be changed and by whom. Count on the alternative only for uses the terms in force at the time permit (§§5.1–5.2).
 
 For a financial choice, use [OPS.14][OPS] with the alternatives and horizon of that choice. Freed capacity has a financial consequence only through the relevant avoided payment, supported additional use or other qualified receiving account. A revised forecast does not grant spending authority.
 
@@ -123,7 +123,7 @@ A walkthrough compares two feasible handling arrangements for the same stated ex
 
 Under that estimation basis, provider effort falls by 4 minutes while applicant effort rises by 6. The estimated combined labor rises from 13 to 15 person-minutes. This sum is meaningful only for the declared labor boundary and compatible units; it is not elapsed service time or a financial net benefit.
 
-Suppose no staffing payment changes within the decision horizon. The freed provider time may still be useful for another supported service, but it is not automatically a cash saving. OPS.14 asks what actual payment or displaced use changes. The authorized owner compares that consequence with applicant burden and the service's required conditions.
+Suppose no staffing payment changes within the decision horizon. The freed provider time may still be useful for another supported service, but it is not automatically a cash saving. OPS.14 asks what actual payment or displaced use changes. The authorized decision maker checks that each option respects the service rules and promises, then weighs the value of any other use of the time against the extra work for applicants.
 
 Return to §§4.3 and 4.5. The walkthrough estimates the effects under the stated assumptions. Use adequate evidence to select or retain an arrangement. If important uncertainty remains, weigh what a feasible observation could establish against the burden of obtaining it.
 

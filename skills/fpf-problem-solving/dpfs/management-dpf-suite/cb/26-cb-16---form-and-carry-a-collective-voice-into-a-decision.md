@@ -70,7 +70,7 @@ Compare materially different options when the choice remains open. Include the u
 
 Make the resource implications visible. State what the community can offer within its actual commitments and what must come from the recipient or another owner. A group of practitioners can propose protected review time; it cannot create that allocation by promising enthusiasm.
 
-Prepare a joint position that can carry meaningful disagreement. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
+Compare what each group can accept with what it needs to keep doing (§4.2). Try attaching a condition that protects a threatened use and check with the affected group whether the revised offer works. Keep any remaining disagreement visible. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
 
 If the contribution is advice, say what it can establish and which decision remains with its receiver. A request to be consulted may be justified by a useful professional contribution; it does not by itself establish an exclusive right to represent the domain.
 

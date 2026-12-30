@@ -78,7 +78,7 @@ Bring your working question. If none of these examples fits, search the Table of
 ### MKT-ENTRY-MEDIA - Keep the promise intact when an intermediary changes it
 
 - **Situation:** A placement combines or generates material, offers incomplete reporting, or cannot be stopped at the level the offer needs.
-- **Question:** Can the permitted expressions and controls preserve this offer and its receiving work?
+- **Question:** What might the intermediary show, including material it generates? Can we honour the offer as presented, handle the responses and prevent misleading versions in time?
 - **First useful result or blocker:** A supported placement and response arrangement, or the missing control, information or provision that prevents reliance on the proposed arrangement.
 - **Start with:** [The intermediary application](32-mkt-application-2---app-mkt-media---keep-a-supportable-offer.md), using MKT.3 and MKT.11.
 - **Stop or return:** Revise the affected family, route or promise when its conditions fail; preserve existing customer obligations.

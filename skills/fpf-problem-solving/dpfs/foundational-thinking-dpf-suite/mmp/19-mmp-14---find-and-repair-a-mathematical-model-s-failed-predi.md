@@ -41,7 +41,7 @@ The working problem is to construct a comparison that can expose the relevant mi
 
 #### MMP.14:4.1 - Choose the prediction and the discrepancy together
 
-Which quantity must the recipient predict, at what horizon and under what conditions? Identify the observational unit and the unit for which a decision will be made. A prediction for one member of a group can require different evidence from a prediction about the whole group (§5.1).
+Use the specified prediction target, horizon and circumstances when these are given. To find them, trace how the recipient would use the forecast. Vary the load, timing or mix of cases. Trace how the change could affect what the recipient does or what they can conclude from the forecast. Identify what they need to predict for that use and how far ahead. Distinguish the unit observed from the unit to which the forecast or a decision applies. A prediction for one member of a group can require different evidence from a prediction about the whole group (§5.1).
 
 Recover the model and its observation law. Retain units, inputs, initial conditions, exposure, recording rules and material dependence. Separate unknown parameters from assumptions such as constant response, independent errors or complete recording.
 
@@ -52,7 +52,7 @@ Choose a discrepancy $D$ that can reveal the failure that matters for this use.
 - A run length or $D(r)=\sum_{i=2}^n r_i r_{i-1}$, with residuals in observation order, can expose dependence hidden by a histogram.
 - A distribution of recorded categories can reveal that predictions concern unfiltered events while observations concern selected records.
 
-What could vary while the fitted summary stayed fixed? Use a conditional plot, statistic or bound sensitive to that variation. A statistic that fitting nearly forces to agree has little power to expose the omitted structure. Identify which repair could change the chosen feature.
+Compare the information the prediction needs with the summary used in fitting. Vary a feature absent from that summary, compensating elsewhere to keep the summary fixed if necessary. For a fitted overall mean, try exchanging a timely outcome in one group for a late one in another while keeping the total and group sizes fixed. Calculate how the observed group rates would differ. Use a conditional plot, statistic or bound sensitive to that variation. A statistic that fitting nearly forces to agree has little power to expose the omitted structure. Identify which repair could change the chosen feature.
 
 If the calculation needs specialist help, ask for a way to generate comparable records or derive the reference distribution. Before relying on it, recover the target, the assumptions and the interpretation of the conditional distributions or bounds.
 
@@ -71,7 +71,7 @@ Decide what repeats. When continuing a dependent series, condition the new obser
 
 A **non-Bayesian comparison** can use a specified parameter value, an exact conditional reference distribution that eliminates a nuisance parameter, or a fitted-model simulation. State which is used. When the reference concerns a statistic of a fitted procedure, reproduce the fitting step on each simulated dataset; a simulation that holds its fitted coefficients fixed generally answers a different question. A parametric bootstrap can give an approximate reference distribution.
 
-For an exact conditional comparison on discrete records, look for a summary such that all records with the same summary have probabilities equal to known nonnegative weights times a common factor containing the unknown parameter. Condition on that summary when it has positive probability. Divide each weight by the sum of the weights in the group. The common factor cancels. Check whether the discrepancy can still vary within the group. Conditioning away the difference under investigation leaves the comparison powerless to detect it.
+For an exact conditional comparison on discrete records, factor the record probabilities. Collect the counts, sums or other features that enter the factors involving the unknown parameter. Try them as a summary. Within each group with that summary the probabilities must be known nonnegative weights times one common factor containing the unknown parameter. Condition on that summary when it has positive probability. Divide each weight by the sum of the weights in the group. The common factor cancels. Check whether the discrepancy can still vary within the group. Conditioning away the difference under investigation leaves the comparison powerless to detect it.
 
 For a **held-out comparison**, match the information available when predicting. Withhold new observations within a known group, a whole group for prediction in a new group, or future records beyond each forecast date, as appropriate. Keep the records being predicted out of preprocessing, fitting, tuning and selection. To use a more convenient partition, show why its bias and variability allow the intended conclusion.
 
@@ -230,7 +230,7 @@ Preserve the intended use, the role of each data portion and the compatible alte
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Fit the overall mean and infer adequacy for every conditional forecast | Compare the feature on which the receiving use depends. |
+| Fit the overall mean and infer adequacy for every conditional forecast | Which conditions define the requested forecast? What could vary enough to affect its use while the overall mean stays fixed? Compare that feature in predicted and observed records under those conditions, allowing for the expected variation (§§4.1–4.3). |
 | Call every residual an error in the model | Compare with the model's permitted variation and relevant numerical or recording error. |
 | Simulate latent states and compare them with selected records | Pass replications through the recording law that produced the observations. |
 | Treat a predictive tail fraction as the probability that the model is wrong | Retain the reference distribution and the probability statement it supports. |

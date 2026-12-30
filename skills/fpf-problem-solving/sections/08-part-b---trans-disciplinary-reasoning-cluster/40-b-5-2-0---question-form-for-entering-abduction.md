@@ -37,7 +37,7 @@ If anomaly is the only admissible input, pre-anomaly opportunity cues and route-
 #### B.5.2.0:4.1 - Starter canonical species and conditional extension species
 - starter canonical species:
   - `AnomalyStatement` asks how a failure, contradiction or surprising departure from the current model arose.
-  - `ProblemCuePrompt` asks what sustains a difficulty in obtaining an intended result.
+  - `ProblemCuePrompt` can ask what sustains a difficulty in obtaining an intended result. The difficulty may instead be a gap in our account of an ordinary success. Start with the success to be explained. Trace the work back to an effect you cannot account for and ask how it arose. Explain how that effect contributes to the success if the original question calls for the connection (§17).
   - `OpportunityCuePrompt` asks what explains an indicated advantage.
   - `ProbeCuePrompt` asks for explanations of an observation or predicted contrast associated with a stated probe.
 - conditional extension species:
@@ -70,7 +70,7 @@ Resolve the terms against their intended referents and interpretation. These thr
 
 For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
 
-When you may choose the scope, vary a condition the initiating observation held fixed. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
+When you may choose the scope, trace how the work and the report came about. Try changing a feature the first observation left fixed, such as who could take part or which events were counted. Would an explanation adequate for one occurrence still answer the commissioned question? Use C.39.SA:4 when the relevant composition scales or model distinctions are unclear.
 
 Distinguish making an existing condition explicit from changing that condition. Use the earlier expression and its recoverable context to establish which happened. If a table drops an essential condition, first restore the damaged expression. When the earlier question cannot be recovered, leave its continuity unresolved; do not carry an earlier answer across the gap as an answer to the new formulation.
 
@@ -155,7 +155,7 @@ In a constructed service case, latency rises from 8 ms to 40 ms under the same d
 An opportunity cue may raise an explanatory question about an indicated advantage without a failure. For example, an unexpectedly stable response in one operating range invites rival explanations of that stability. Whether to exploit the opportunity is a separate action choice.
 
 #### B.5.2.0:13.3 - Probe-style prompt
-A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? A comparison of costs or discriminating power can stand on its own. For a decision among available probes use C.11. Neither question requires an abductive prompt.
+A probe-related observation may prompt an explanatory question: which rival explanations predict the measured contrast under the stated perturbation? Comparing the costs or discriminating power of given probes and deciding which to run are separate tasks. Use C.11 for the decision. Neither task by itself requires an abductive prompt.
 
 #### B.5.2.0:13.4 - Specialization-sensitive prompt set
 Use a specialization-sensitive species for its explanatory question in §4.1.1. For example, a measured performance contrast can prompt rival explanations tied to a declared task family and budget. Acquiring a specialist Method or competence bundle instead requires the applicable option or alternative-development decision. Retain task family, threshold, budget and cue provenance in whichever receiving use needs them; prompt publication does not select the acquisition.
@@ -220,7 +220,7 @@ A common failure mode is drift from cue -> prompt -> hypothesis without anyone n
 
 ### B.5.2.0:17 - Scope, rival-set, and comparative-validity discipline
 
-Declare which cases and conditions the explanation has to cover. Choose a tractable subquestion when its answer could settle the inquiry, distinguish live explanations, or establish a premise the inquiry needs. Identify that contribution before sending the subquestion for comparison. If it leaves part of the commission open, return its result with that remaining question. When the subject is fixed, propose a promising change to whoever has authority to revise the inquiry.
+Declare which cases and conditions the explanation has to cover. If you have only a report, try separating questions about the work from questions about what was reported (§4.2.1). Choose a tractable subquestion when its answer could settle the inquiry, distinguish live explanations, or establish a premise the inquiry needs. Identify that contribution before sending the subquestion for comparison. If it leaves part of the commission open, return its result with that remaining question. When the subject is fixed, propose a promising change to whoever has authority to revise the inquiry.
 
 A prompt need not list hypotheses yet. Its explanatory demand and scope must make clear what a candidate explanation would have to explain; any already identified answer types can help clarify that demand.
 

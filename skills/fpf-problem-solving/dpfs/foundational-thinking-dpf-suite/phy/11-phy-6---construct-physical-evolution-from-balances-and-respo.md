@@ -62,7 +62,7 @@ Identify which terms remain undetermined. A momentum balance may need forces; a 
 
 For each unresolved interaction that affects the answer, state how its response depends on the physical conditions. Use an applicable theory, an established material response, an available measurement or a stated working hypothesis. PHY.4 helps constrain a law whose form is unknown; MMP.11 helps represent its remaining freedom.
 
-Recover the conditions under which the relation is used. Does it describe the current state, dependence on earlier states, a spatial gradient, an average response or fluctuations? Does it assume a settled contact, a constant material parameter or a particular preparation? Supply the configuration relations needed to connect that response to the retained variables.
+Trace the relation to its derivation or measurement. Compare what was varied, held fixed and averaged with the intended preparation. Check for omitted history or gradients, changes in material properties and fluctuations that averaging can hide. A law measured after contact settles may miss the initial response. Supply the configuration relations needed to connect that response to the retained variables.
 
 Keep physical restrictions that the chosen description relies on. A passive damping law transfers mechanical energy into other forms; it does not destroy total energy. If that heating changes the response during the intended use, include the resulting dependence. A fitted or learned response can also supply a relation, but its construction or other evidence must establish the physical restrictions it respects and the range in which it can be used.
 
@@ -72,7 +72,7 @@ When several physically plausible laws remain, derive what each changes in the r
 
 State what a connection makes common and what it transfers. Match quantities, units, frames and orientations at that connection. Equal values require a physical reason: two locations in contact can still have a finite resistance or an intervening store. If the connection has its own consequential dynamics, describe those dynamics.
 
-Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. For an energetic connection, derive its power expression from the physical variables; variable names such as *potential* and *flow* alone do not establish their product as power.
+Combine the part balances through the common transfer. Transfers internal to the combined boundary cancel when they describe the same exchange over the same interval. Retain conversions between quantities and energy forms. To find the power at one connection, identify the energy transferred there during a short interval. If you use the change in stored energy, account for the other transfers and conversions in that balance. Choose a positive direction. Divide the signed transfer there by the duration to get average power. For instantaneous power take the limit as the duration tends to zero, where that limit exists. For the capacitor in §5.3 differentiating `C*v^2/2` at constant C gives `v*(C*v')`, voltage times current into storage. Names such as *potential* and *flow* alone do not establish their product as power.
 
 Keep the equations as simultaneous relations while constructing the physical account. They can include derivatives, algebraic constraints, spatial dependence or statistical response. In a differential-algebraic description, some relations constrain values while others describe change. Which variable is solved for is a later mathematical or computational choice; changing that order need not change the physical interaction.
 
@@ -80,7 +80,7 @@ Eliminate a variable only while retaining the relation or reconstruction needed 
 
 #### PHY.6:4.5 - Make the preparation compatible with the connected account
 
-Supply the independent initial, boundary and driving conditions needed by the requested evolution. Substitute the proposed preparation into the connected relations. Solve for dependent initial values and reactions. Preserve the difference between a physical initial condition and a numerical starting guess.
+Trace the preparation up to the chosen starting instant. Separate what was set before connection from what the supports and drive impose at that instant and afterwards. From these facts propose the independent initial, boundary and driving conditions needed for the evolution. Substitute the proposed preparation into the connected relations. Solve for dependent initial values and reactions. Preserve the difference between a physical initial condition and a numerical starting guess.
 
 For a twice differentiable motion, differentiate a continuing smooth position constraint along the motion to obtain necessary conditions on velocity and acceleration. Where differentiation loses restrictions, use a regular form of the constraint or check admissible motions directly. Solve these with the balances for the initial motion and reactions. An electrical connection can constrain initial potentials. A spatial description needs boundary conditions appropriate to its transport and response. Determine which conditions can be chosen freely and which follow from the others.
 

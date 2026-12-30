@@ -42,7 +42,7 @@ A common form can hide the distinct decisions or move unresolved work into anoth
 
 Name the recipient's condition, scope, time and completion evidence. Recover who has undertaken to supply or arrange it and under which terms. Distinguish the desired target and expected result from what a provider has undertaken. Use OPS.13 if the promise itself needs to be established.
 
-Identify the provider contributions needed to supply the condition or establish whether it can be supplied. Use existing assignments, permissions and adequate decisions from ADM.2–ADM.3 and ADM.8. An unassigned future provider is a proposal, not available capacity or a current undertaking.
+Start with the action that would put the proposed or promised result within the recipient’s reach. Trace each input or decision it needs back to whoever could supply it. Continue until you reach available contributions or identify a gap. For a feasibility inquiry, establish which of these contributions could be obtained together in time. Use existing assignments, permissions and adequate decisions from ADM.2–ADM.3 and ADM.8. An unassigned future provider is a proposal, not available capacity or a current undertaking.
 
 If nobody has undertaken to resolve a combined-service failure, identify the missing assignment or commitment. Take that question to the holder of the assignment authority when known. A proposed coordinator needs an effective assignment before the service can rely on that responsibility.
 
@@ -74,7 +74,7 @@ If an earlier effect is uncertain, use ADM.9–ADM.10 to identify what the avail
 
 #### ADM.11:4.5 - Establish what the connection supports
 
-Terms and capacity can settle feasibility. Trace the handoff where the connection is uncertain. To assess whether the receiving provider can identify the next action, examine their choice with the intended help. Reuse an earlier check if it covers that choice. Examine a failing connection when its handling matters. For a deadline, establish when access became usable. A supported latest time can settle that question. For a promise of continuous access, establish availability across the promised interval. One successful use leaves other times open. A claim that timely service can be promised in future cases uses the terms and feasible responses established above. Timely configuration and continuing availability can establish readiness even if first use came later. If use itself was promised, establish the required use at the relevant time. The recipient’s account may supply either result under the appropriate conditions.
+Terms and capacity can settle feasibility. Trace the handoff where the connection is uncertain. To assess whether the receiving provider can identify the next action, examine their choice with the intended help. Reuse an earlier check if it covers that choice. Examine a failing connection when its handling matters. For a deadline, establish when access became usable. A supported latest time can settle that question. For continuous access, check when the grant, account, resource and means of access each became and remained usable. Compare their common coverage with the whole promised interval, allowing for outages and any permitted alternative channels. One successful use leaves other times open. A claim that timely service can be promised in future cases uses the terms and feasible responses established above. Timely configuration and continuing availability can establish readiness even if first use came later. If use itself was promised, establish the required use at the relevant time. The recipient’s account may supply either result under the appropriate conditions.
 
 A bounded operational trial can establish actual transfer, performance and use under its observed conditions. A reliability claim needs evidence covering the providers and conditions to which it applies.
 
@@ -115,7 +115,7 @@ An adequate direct provider arrangement may operate without another intermediary
 
 ### ADM.11:7 - Conformance Checklist
 
-**Recognition.** The account connects the promised condition to consequential provider contributions, the receiving actions’ prerequisites and any provision for resolving a failure. If the providers cannot yet deliver the condition, the account identifies the missing input or undertaking. It distinguishes coordination from the authority and commitments of the participants.
+**Recognition.** The account connects what the recipient needs and any promises in force to the provider contributions each depends on, the receiving actions’ prerequisites and any provision for resolving a failure. Where delivery is in doubt, the account identifies what the provider lacks or what still needs checking. It distinguishes coordination from the authority and commitments of the participants.
 
 **Assurance for reliance.** Use adequate grounds for the join. For an actual handoff establish what reached the receiver. For an operating connection, establish that the receiver gets a usable result for the right subject and conditions. Where a mismatch can defeat the promise, check how valid earlier work survives it and who has undertaken recovery, or identify the missing undertaking. A claim about wider reliability or capacity needs evidence for that claim.
 
@@ -125,7 +125,7 @@ An adequate direct provider arrangement may operate without another intermediary
 
 **The future output is an entry condition** prevents a check from starting because its result is demanded first. Recover the prerequisites of the actual next action.
 
-**A common catalogue creates one provider** substitutes publication grouping for capability and responsibility. Identify the actual contributions and obtaining relations.
+**A common catalogue creates one provider** substitutes publication grouping for capability and responsibility. Trace what each provider has undertaken, what reaches the next provider and who must resolve a failure (§§4.1–4.4).
 
 ### ADM.11:9 - Consequences
 

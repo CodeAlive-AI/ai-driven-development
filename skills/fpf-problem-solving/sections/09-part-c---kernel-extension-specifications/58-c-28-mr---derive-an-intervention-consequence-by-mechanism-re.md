@@ -8,7 +8,7 @@
 
 Use this pattern with a causal model to derive what would follow from replacing a mechanism. For example, a controller changes rules, a quantity is held fixed or an action occurs at a specified event. Recover what the variables mean, change the model and derive the requested value, distribution, contrast or bound under its assumptions. Use computational help if needed. A hand calculation may suffice.
 
-**First useful move.** Point to what would receive the instruction. Which equation represents the way it acts? Replace that equation and re-evaluate the variables needed for the question. Would changing the recorded value alone have the same effect (§5.2)?
+**First useful move.** Locate where the instruction, replacement or direct intervention would act. Which rules for producing an output would it change there? Replace those rules. Keep the others and recompute their outputs where the inputs have changed. Would changing the recorded value alone have the same effect (§5.2)?
 
 Reuse an adequate derivation. Observation alone needs no replacement. To infer the effect from an observed distribution recover causal assumptions or an identification result through C.28.
 
@@ -84,7 +84,7 @@ For a difference, subtracting an independent upper bound on the second outcome f
 
 #### C.28.MR:4.6 - Return the result and reopen only what changes it
 
-Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice. Use C.28 for a referenced conclusion.
+Return the consequence with its replacement, assumptions, comparison and horizon as needed. Equations may suffice for a question about the model. For a question about the work, explain what the replacement means there, what follows for the result in question and under what conditions. To act on it, establish who can make the change and how. Use C.28 for a referenced conclusion.
 
 For a device or organization, match action to replacement and check omitted interactions that could change the answer. B.5.MPC connects physical account, mathematics, computation and observations. Seek evidence where it could change the use.
 

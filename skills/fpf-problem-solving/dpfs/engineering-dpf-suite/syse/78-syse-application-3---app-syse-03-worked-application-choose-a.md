@@ -18,7 +18,7 @@ The architecture Agent develops three alternatives with different components and
 
 With `SYSE.6`, identify what would settle each question. A controlled replay supplies observations for the three service limits and the duration of acceptance after revocation. Use that duration in the tested configuration. The nominal lifetime of a credential leaves open when the service stops accepting it. For the protection of regional replication the operator relies on a separate specialist assessment.
 
-The table gives the replay results under the same five-minute interruption for each alternative in its own configuration. For A the team used `AS-7.5-rc2`.
+For this comparison replay the same set and timing of eligible login attempts under the five-minute interruption in each configuration. Use the operator’s rule for when an attempt has failed. Count failures even when no reply arrives. For the latency limit, establish with the operator which attempts count, what starts and ends the clock and how failures and missing replies enter the percentile. Apply the same rules to all three alternatives. The table stipulates results under the operator’s rules. Recalculate from the attempts if a different rule is intended. For A the team used `AS-7.5-rc2`.
 
 | Alternative | Failed logins | Revoked-credential exposure | p95 login latency | Rollback | Result of the four replay checks |
 | --- | ---: | ---: | ---: | ---: | --- |

@@ -70,7 +70,7 @@ If intervention on the subject is unavailable, look for an accessible physical c
 
 #### PHY.10:4.3 - Construct the experiment that can realize the contrast
 
-Translate the mathematical change into physical preparation and operation. For a controlled change, establish how the input will be imposed. For a naturally occurring contrast, establish how to recognize the relevant conditions and obtain a comparable observation. In either case identify the required preparation or background and the observable response. Include timing when a transient, memory or change of state is decisive.
+For a controlled change, trace the required input back through the apparatus to the settings and supply it would need. Under each account work out what the apparatus must deliver throughout the test. Look for settings you can choose before knowing which account applies. For a naturally occurring contrast, establish how to recognize the relevant conditions and obtain a comparable observation. In either case identify the required preparation or background and the observable response. Include timing when a transient, memory or change of state is decisive.
 
 Determine which shared conditions must survive. Maintaining geometry, material state or a reference can be more consequential than increasing the number of readings. When the intervention itself changes one of these conditions, either include that change in both predictions or construct another contrast.
 
@@ -112,7 +112,7 @@ Develop a subsequent test from what remains unresolved. One outcome can identify
 
 When a revision changes the physical account, propagate it to the mathematical formulation, computation and interpretation that depend on it. Use B.5.RR and B.5.MPC.R for the corresponding reasoning and cross-contribution revision.
 
-For a decision about the physical accounts, stop investigating when the obtained distinction suffices or another test has no worthwhile bearing on the decision. A separately commissioned test has its own completion conditions. Preserve a promising unresolved physical question when it opens a useful later construction or investigation.
+For a decision about the physical accounts, stop investigating when the obtained distinction suffices or another test has no worthwhile bearing on the decision. For a separately commissioned test, check which preparation, observations and report are due. Carry out the agreed work or report what prevents it even if the calculation already answers the physical question. Preserve a promising unresolved physical question when it opens a useful later construction or investigation.
 
 ### PHY.10:5 - Archetypal Grounding
 
@@ -124,7 +124,7 @@ At v=1 m/s, an earlier calibrated force comparison places the true drag between 
 
 At 1 m/s the two laws allow the same range of forces. Repeating the measurement at that speed may narrow the coefficient estimates, but it cannot distinguish the two laws. Impose v=2 m/s while retaining specimen geometry and the fluid conditions on which the coefficients depend. L predicts a force between 1.9 and 2.1 N; Q predicts between 3.8 and 4.2 N. With an additional bounded force-readout error of ±0.1 N, the possible indications lie in [1.8,2.2] N and [3.7,4.3] N. They are disjoint.
 
-The drive and readout must sustain that comparison. Under Q the required mechanical power can reach 8.4 W, since P=Fv. A 5 W drive cannot establish the proposed steady speed for every admitted Q response. A 10 W drive at that speed can meet this particular power demand, while its other operating limits remain relevant.
+The drive and readout must sustain that comparison. Under Q the required mechanical power can reach 8.4 W, since P=Fv. A 5 W drive cannot establish the proposed steady speed for every admitted Q response. A 10 W drive at that speed can meet this particular power demand, while its other operating limits remain relevant. With 5 W, try a smaller change. At 1.5 m/s the largest steady demand is `1.05 × 1.5³ ≈ 3.54 W` under Q and `1.05 × 1.5² ≈ 2.36 W` under L. Even allowing for readout error, L gives at most 1.675 N and Q at least 2.0375 N. For the following readings return to the proposed 2 m/s test with adequate drive power.
 
 Suppose the comparison returns 2.05 N. It is compatible with L and incompatible with Q under the stated ranges and conditions. A return of 2.9 N instead disagrees with both. It prompts examination of the retained physical regime, parameter constraints and readout; it does not justify selecting whichever nominal curve is closer.
 
@@ -162,7 +162,7 @@ Apply a refocusing rotation at time tau and read the signal at 2 tau. In the ide
 
 For Gamma=10 s⁻¹ and tau=0.1 s, the predicted refocused signals are 1 and approximately 0.135. The intervention exposes a difference hidden by the equal free decays.
 
-A physical pulse has finite duration, range and accuracy. Its response over the occupied frequency range, other relaxation during the sequence and readout error must be included where they can change this separation. For illustration, if their combined effect on each predicted normalized signal is bounded by 0.05, the predicted indication intervals around 1 and 0.135 remain disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
+A physical pulse has finite duration, range and accuracy. Use the pulse response and preparation to bound how much signal lies outside the effective frequency band. For the offset distribution in S, integrate the density over the two excluded tails. Their total probability times two bounds the error in the normalized mean if each affected contribution can change from one unit vector to another. Include errors inside the band, other relaxation and readout error as well. For illustration, if their combined effect on each predicted normalized signal is bounded by 0.05, the predicted indication intervals around 1 and 0.135 remain disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
 
 If the pulse cannot refocus a consequential part of the ensemble, a small return can have that cause as well as irreversible dephasing. Change the pulse or reference comparison, retain its bounded effect, or leave the interpretation conditional. A partial echo can also motivate an account with both static variation and changing noise. If the comparison is performed, its result can guide the choice of hidden dynamics to retain.
 
@@ -186,7 +186,7 @@ A finite candidate set can exclude a useful account before the test begins. A re
 
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
-| Better data from an uninformative drive | The resistor and capacitor retain identical ramp traces. | Change the physical input that made the laws coincide. |
+| Better data from an uninformative drive | On the exponential ramp in §5.2, the resistor and capacitor give the same current trace when `C = G tau`. | Change the physical input that made the laws coincide. |
 | Nominal curves treated as complete accounts | Adjustable coefficients make the predicted response families overlap. | Compare the responses allowed by the admitted parameter information. |
 | Increase the drive until the curves separate | A new physical regime defeats the retained laws or apparatus. | Derive the changed interactions and check attainable preparation. |
 | Distinct states, identical indications | The detector erases the predicted difference. | Change the measuring interaction or readout. |

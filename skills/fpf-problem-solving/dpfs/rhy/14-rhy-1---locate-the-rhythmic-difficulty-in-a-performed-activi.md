@@ -75,7 +75,7 @@ When someone needs to continue the work, give them the passage, intended use, ob
 
 Suppose a keyboard player replaces a short sound with one that rises slowly. The note starts at the same sequencer position, but another musician hears the new entrance as late.
 
-The player compares the two sounds in the same passage at the same physical start time. This gives RHY.4 a specific question about the effect of the envelope on the heard position. The comparison has yet to establish the size of a correction or a general difficulty with the player’s rhythm.
+The player checks the sounding result for any delay between the sequencer command and the acoustic onset. Using the same onset criterion for both recordings, the player then compares the sounds in the same passage at the same physical start time. This gives RHY.4 a specific question about the effect of the envelope on the heard position. The comparison has yet to establish the size of a correction or a general difficulty with the player’s rhythm.
 
 #### RHY.1:5.2 - Known steps fail during a turn
 

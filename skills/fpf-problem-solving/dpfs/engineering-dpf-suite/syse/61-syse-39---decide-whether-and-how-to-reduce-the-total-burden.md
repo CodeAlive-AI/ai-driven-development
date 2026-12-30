@@ -39,7 +39,7 @@ Follow a request through the work of its users and providers, including any auto
 
 #### SYSE.39:4.2 - Find what makes the activity recur
 
-Ask what condition recreates the work. Is a resource leaking, a result undiscoverable, an interface ambiguous, an input repeatedly incomplete, or a provider obligation missing? Compare plausible causes using evidence from the task.
+Follow the request through the users’ and providers’ work (§4.1). Take the next occasion for the work. Compare what the previous attempt left available with what the recipient now needs. Follow a missing contribution back to its source. Look also for something the earlier operation set in motion that calls for another response. Is a resource leaking, a result undiscoverable, an interface ambiguous, an input repeatedly incomplete, or a provider obligation missing? Compare plausible causes using evidence from the task.
 
 Distinguish repair of a defect from automation of its symptom. A cleanup script may be a justified temporary mitigation, but its maintenance and risk remain part of the intervention. Do not erase required evidence or disable an independent control merely to reduce operator effort.
 
@@ -51,7 +51,7 @@ For an assessment of one proposed replacement, establish whether it supports the
 
 Keep the user result and conditions comparable. For each alternative, find out how many requests will reach each participant and how many will need help, repair or another attempt. Include construction, maintenance and support over the same period. Check whether the participants who will take on work can provide it when needed. An hour released on one team need not be available to another.
 
-If the preferred alternative depends on an estimate, vary that estimate until the choice changes. Can the work in question reach that point? Use a bound when it settles the choice. If a trial could resolve a consequential uncertainty, compare its likely benefit with its cost and delay under C.11.DUA. When the comparison stays open, identify what can still proceed.
+If the preferred alternative depends on an estimate, compare remaining costs and results over the range the work could actually reach. Try finding a tie and check both sides of it. Vary related estimates together under their joint constraints. The choice can also change abruptly or hold throughout. Use a bound when it settles the choice. If a trial could resolve a consequential uncertainty, compare its likely benefit with its cost and delay under C.11.DUA. When the comparison stays open, identify what can still proceed.
 
 After a trial, ask what work each alternative would still entail, including any cost of stopping or switching. To assess the whole investment, include costs from the start. Check which comparison the people funding the work used to authorize it. If their decision depended on savings that are now in doubt, take the revised estimate back to them before spending beyond your authority. Use effort arithmetic for comparable units and examine waiting, reliability, risk and lost opportunities in their own terms. A low-frequency task can reasonably remain manual.
 
@@ -67,7 +67,7 @@ Provide a qualified stop or return for unsupported cases and uncertain effects. 
 
 For a selected intervention, use applicable observations of ordinary, exceptional and failed attempts, and exercise any consequential case they leave unanswered. Check that the same intended result is obtained and identify any work transferred to other participants.
 
-Observe comparable use after the intervention, including maintenance and newly created tasks. Compare the proposed mechanism with the changes observed in use. A shorter ticket queue can result from users abandoning the path; that is not evidence of reduced task burden.
+Start from comparable occasions for the user’s task, including those that led to no request. Follow the work before and after the intervention, including maintenance and newly created tasks. Check whether changed demand, staffing or another improvement could explain the difference before attributing it to this intervention. Compare the proposed mechanism with the changes observed in use. A shorter ticket queue can result from users abandoning the path; that is not evidence of reduced task burden.
 
 Before retiring a platform procedure, distinguish work that disappears at its source from requests that callers still need served. If the change prevents the trigger, establish where the trigger can no longer recur and what users still need from the platform. For continuing requests, identify the results and permissions callers depend on. Establish where the supported interface preserves them and how it returns an exception to someone who can resolve it. One eligible request that appears to succeed with the wrong result can rule out retiring the old procedure for all requests. Retain the old procedure for exceptions that callers can identify in time. If callers would accept a wrong answer as a success, repair or restrict the interface before relying on it. A cost calculation can establish which alternative wins for a specified workload. A claim of savings in production also depends on the work and exceptions that actually occur. Use the observed result, remaining burden and uncertainty to decide whether to continue, revise or retire the intervention.
 
@@ -75,7 +75,7 @@ Before retiring a platform procedure, distinguish work that disappears at its so
 
 Follow what recreates the work. Where can a change prevent another request while preserving the needed result? If every request still calls for fresh professional judgement, look at the recurring preparation for that judgement.
 
-Estimate effort over the same external conditions and horizon for each arrangement. With an initial cost C, H periods, f relevant tasks per period and recurring whole-task effort e per task, the simple total is C + H × f × e plus maintenance and any exceptions counted separately. Use the number and mix of tasks that each arrangement would generate. Repairing the source of an error can remove recurrences. A cheaper interface can attract new requests. A bound on those counts may settle the comparison. Account for waiting, reliability and other consequences in the measures the decision uses.
+Estimate effort over the same external conditions and horizon for each arrangement. With an initial cost C, H periods, f relevant tasks per period and recurring whole-task effort e per task, the simple total is C + H × f × e plus maintenance and any exceptions counted separately. For changing volume or effort, multiply the count in each period and task class by the corresponding effort per task, then add. A busy week can also be the expensive one. Use the number and mix of tasks that each arrangement would generate. Repairing the source of an error can remove recurrences. A cheaper interface can attract new requests. A bound on those counts may settle the comparison. Account for waiting, reliability and other consequences in the measures the decision uses.
 
 Test the choice against plausible changes before investing heavily. A solution that pays back only at today's peak volume may be unattractive after demand falls. A provider interface about to retire can shorten the available horizon. A small increase in the exceptional fraction can dominate a fast ordinary path when every exception needs a specialist. Identify which uncertain values could change the choice or the conditions under which it pays off. Obtain further evidence when the expected improvement in that judgement warrants its cost. If no feasible intervention improves the relevant result within the available horizon, retaining the present supported method is a useful outcome.
 
@@ -156,7 +156,7 @@ Operator-visible work is easier to count than user search, interruptions or aban
 | Question | What to check |
 | --- | --- |
 | Do fewer tickets mean less work? | Compare the whole task, including user and other-provider effort. |
-| Should we keep automating the response to a recurring symptom? | Inspect the cause and retain the workaround's cost and limits. |
+| Should we keep automating the response to a recurring symptom? | Trace what brings the work back (§4.2). Compare the remaining work, costs and limits of the workaround with those of preventing recurrence where possible (§4.6). Keep any operation still required. |
 | Is every manual action a defect? | Identify its contribution and whether professional judgment remains necessary. |
 | Is the successful automatic path enough to judge the work? | Include exceptions, failed attempts, support and maintenance. |
 

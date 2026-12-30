@@ -11,6 +11,6 @@ Several tensions shape the choice of method:
 | A mathematical comparison and a changed physical situation | Which participants, preparation and surroundings must transform together? |
 | A predicted difference and an observable difference | Can the actual interaction and readout expose the distinction? |
 | Agreement and criticism | Does the observation separate the accounts, or do their free parameters and apparatus effects still overlap? |
-| Further inquiry and available effort | Would another computation or experiment change a decision worth its cost? |
+| Further inquiry and available effort | What could another calculation or experiment establish? For optional work, compare the cost with what the possible findings would let you explain or do (C.11.DUA §4.2). |
 
 These choices can occur in theory construction as well as in an applied project. An unexplained dependence, a failed comparison or an impossibility can open a useful new question. The next question may seek another law, a different observation, a new way to prepare the system or an application of an established result.

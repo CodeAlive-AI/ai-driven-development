@@ -8,7 +8,7 @@
 
 **Use this when.** Use `A.3.4.P` when source or FPF-governed wording such as "pipeline", "dataflow", "flow", "network", "circuit", "path", "slice", "workflow", "process", "operation", "transformation", or "change" seems to name the thing under concern, but the kind of object or claim meant by the passage remains unclear.
 
-**First useful move.** State what the passage claims and about which subject. Recover the meaning of the ambiguous word and the conditions that change its use. Test an actual-change claim under A.3.4; open actor, influence and other neighboring questions only when the passage makes those claims. Then rewrite the affected wording, preserving its useful content. Keep a `TransformationWordingRepair` note only when the receiving use needs inspectable detail.
+**First useful move.** What does the passage claim, and about what? For an unclear term, try the meanings suggested by the surrounding actions, definitions and references (§4). Keep the conditions that distinguish those uses. Test an actual-change claim under A.3.4; open actor, influence and other neighboring questions only when the passage makes those claims. Then rewrite the affected wording, preserving its useful content. Keep a `TransformationWordingRepair` note only when the receiving use needs inspectable detail.
 
 **Not this pattern when.**
 
@@ -51,13 +51,13 @@ Without this repair:
 
 Restore the change situation in this order.
 
-1. **Name the working concern.** State what the text is trying to do: identify a change, describe a flow, choose a method, claim evidence, compare architectures, describe functioning, or use a publication.
+1. **Name the working concern.** State what the text is trying to do: identify a change, describe a flow, choose a method, claim evidence, compare architectures, describe functioning, or use a publication. Try each plausible meaning of the expression in the sentence. Could the statement be true on one reading and false on another? Check which reading the source supports by following its references to what was specified, acted on or observed. If the source leaves the difference open, state what follows on each reading or ask the author which was meant.
 2. **Test an actual-change claim when one is made.** Under A.3.4, identify the continuing changed subject, temporal extent or formal ordering boundary, boundary conditions, actual characteristic and relation facts, and continuity or reidentification rule. A plan, prediction or assertion alone leaves occurrence unresolved; its content can support occurrence facts when its evidence or derivation use warrants them.
 3. **Separate an acting-System claim from influence when either is asserted.** For dated Work, recover each performer’s A.13 core and independently admit the Work under A.15.1; add F.6 afterward only for attribution to that same assignment. Establish the Work-to-change relation required by the claim separately. A non-Work action needs the System and the participant, operation-application, functioning, causal or other actor-side relation defined by its subject pattern. An influence source keeps its own kind: for example, an organization, toolchain, selected structure or Method. Identify the architecture, Work, communication, constraint or other relation by which that source influences the subject; leave an unsupported claim unresolved. When the wording credits the change to a particular recommendation or command, use §4.4.1.
 4. **Recover the neighboring claims the passage needs.** A way of doing, performed Work, a flow structure and evidence for a result require different objects and relations. Use the selection table in 4.2 for those questions.
 5. **Use the governing relation for each neighboring value.** A neighboring object keeps its own kind and governor; state its relation to the transformation, changed referent, work, architecture candidate, or receiving use instead of placing it inside a transformation record.
 6. **Rewrite after kind and relation recovery.** Keep ordinary domain wording when it conveys the recovered kind and relation unambiguously. Keep quoted source wording within its supported source use. Use F.19 to preserve the complete claim while removing unnecessary apparatus; an unresolved meaning leaves the dependent wording unresolved.
-7. **Make the next use recoverable.** The reader should be able to use the identified object or claim under its subject pattern, retain the bounded source use, or recognize the missing basis that limits the claim.
+7. **Make the next use recoverable.** Try the rewritten sentence in the reader’s job. What could they trace, calculate or decide from it? Compare their grounds with what the source actually offers. For an account of a change, follow the report back to how it was produced. Could a different event, or no change at all, have produced it (§4.4.1, A.3.4 §4.1.1)? Can the reader tell which event occurred, or see why that question is still open? Keep the route back to the applicable rule, original use or missing evidence.
 
 #### A.3.4.P:4.1 - TransformationWordingRepair note
 
@@ -86,7 +86,7 @@ TransformationWordingRepair:
 
 Use the actor and influence tests in 4.4 only for the claims represented in those fields.
 
-If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern's requirements when creating a project record, gate decision, work plan, or work occurrence.
+If an episteme asserts possible, intended, planned, modelled, predicted, or actual change, identify that episteme separately through C.2.1 when the passage concerns that assertion. Empirical grounding remains optional and, when used, has its own relation; neither the assertion nor its grounding relation substitutes for the actual transformation basis. Use the governing subject pattern to establish what to record for a project, how to decide whether an action may proceed, how to plan the work or how to establish what actually took place.
 
 #### A.3.4.P:4.2 - Subject pattern selection
 
@@ -152,7 +152,7 @@ A diagram or report, for example, may describe a transformation, state a claim a
 
 A design reader wants to trace the connections on a single-stage vapour-compression schematic. Its arrows show the refrigerant path. Its caption says, “The refrigeration circuit moves heat through the cycle.” An operator may read the same words while asking whether heat actually left the compartment during a particular interval.
 
-For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. For the operating question, establish the relevant heat transfer over that interval from the operating conditions and evidence that can distinguish the answer. Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
+For the design reader, identify the compressor, condenser, expansion and evaporator loci and their connections in the selected `TransformationFlowStructure`. The same schematic can describe a unit that stood idle throughout the operator’s interval. To relate the schematic to the installation, check what the arrowheads mean in the drawing and follow the actual connections at the evaporator. In normal operation the refrigerant circulates. Heat can enter it there from the compartment and leave it at the condenser. For the operating question, establish whether heat left the compartment during that interval. To credit the circuit, check the transfer from the compartment to the evaporator (§5.5). Where the use of the caption is unknown, retain those readings until the surrounding account or the recipient identifies the intended claim.
 
 #### A.3.4.P:5.2 - Neural-network block
 
@@ -187,7 +187,7 @@ TransformationWordingRepair:
   RemainingReaderUse: use `E.18` for `RefrigeratorHeatTransferFlowStructure-1`; open the applicable subject pattern when an additional claim is needed.
 ```
 
-For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To determine whether heat left the compartment during the operator’s interval, use observations of heat transfer or an applicable account relating the observed conditions to heat transfer. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
+For the designer, the repaired caption reads “Follow the refrigerant from the compressor to the condenser, through the expansion device to the evaporator, and back to the compressor.” If the supplied drawing shows only the four positions, identify them and obtain the connections before claiming a path. To decide whether the evaporator removed heat over the interval, use a directional measurement or a model connecting the observed conditions to that transfer. An energy balance on the compartment can give the net transfer to the evaporator if the change in stored energy and all other transfers are known. To detect a shorter episode of removal even if a reverse flow could cancel it, look for observations within the interval. For example, if the only transfers are a known heat gain and heat leaving through the evaporator, subtract the increase in stored energy from the gain. Check for other transfers, such as warm goods brought in. A steady temperature alone can be consistent with removal balancing a heat gain. A compressor can run with the evaporator out of thermal contact with the compartment. Its motor log alone leaves the operator’s question open.
 
 ### A.3.4.P:6 - Bias-Annotation
 

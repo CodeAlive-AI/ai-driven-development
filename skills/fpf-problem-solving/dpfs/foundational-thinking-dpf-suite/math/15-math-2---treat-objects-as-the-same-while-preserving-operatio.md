@@ -81,7 +81,7 @@ Use this when you want to know **what you have to remember now to keep answering
 
 Thus the number of groups is the least number of distinct memory states for this task. Preparing the groups can cost more than keeping the original states. If observations arrive with the changes, use whatever they tell you in the comparison. If the task is to select any one satisfactory action, several different answers may all work. In that case ask whether a common action works throughout a group (MMP.8:4.4). The minimality argument above relies on preserving all specified answers and availability.
 
-**Is there a coarsest partition when I only need one workable response?** Suppose a sender sees one of finitely many records. They can send any one mark determined by the record. A recipient with only that mark and an agreed rule must select a response. Start with a nonempty set of workable responses for each record. If one record has none, even sending it in full would not solve the problem.
+**Is there a coarsest partition when I only need one workable response?** Suppose a sender sees one of finitely many records. They can send any one mark determined by the record. A recipient with only that mark and an agreed rule must select a response. For each record, take the responses that work in every situation that could produce it. Use these sets directly if supplied. If one record has none, even sending it in full would not solve the problem.
 
 A partition is sufficient if every group has a response that works for all its records. Ask two questions. How few groups will do? Is there a sufficient partition I could recover from **every** sufficient partition just by merging groups?
 
@@ -116,7 +116,7 @@ The right side is independent of the chosen representatives precisely because co
 
 This argument is reusable for unchanged conditions. The useful result is an operation on classes, together with the relation and the reason it is valid.
 
-Preserve a representative or a way to construct one when later work needs an individual object. Knowing only a class may be sufficient for one answer and insufficient for a later request about a member.
+If any member will do, keep a representative or a way to construct one. To recover the original object, retain it or the information that identifies it within the class. Knowing only a class may be sufficient for one answer and insufficient for a later request about a member.
 
 #### MATH.2:4.5 - Check which answers can be recovered and use the result
 
@@ -179,7 +179,7 @@ A temperature-checking method accepts values labelled Celsius or kelvin. It conv
 
 Let n(v,C)=v+273.15 and n(v,K)=v. Identify inputs when their n-values agree. Every input has a normalization result, and identified inputs have equal results; both the normalization and the following interval test therefore descend to these classes. This uses the separate input and output sorts of :4.1.
 
-A later question about the original unit cannot be answered from the class alone. Retain the label when that question matters. If the description of the working method places comparison before normalization, Method Engineering A.3.1.CC:4.4 helps locate and repair that contradiction. The mathematical compatibility test and the repair of the described work answer different parts of this example.
+A later question about the original unit cannot be answered from the class alone. Retain the label when that question matters. If the description places comparison first, check which interval it uses. Testing Celsius values against [0,30] gives the same decision here. Using the kelvin limits on those numerals does not. Check any separate requirement to normalize or to do so first. Use Method Engineering A.3.1.CC:4.4 to locate and repair a conflict. The mathematical compatibility test and the repair of the described work answer different parts of this example.
 
 ### MATH.2:6 - Bias-Annotation
 

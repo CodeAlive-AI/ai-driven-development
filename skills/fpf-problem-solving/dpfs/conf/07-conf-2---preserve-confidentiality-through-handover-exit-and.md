@@ -1,7 +1,7 @@
 ## CONF.2 - Preserve Confidentiality Through Handover, Exit and Partial Disclosure
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### CONF.2:1 - Problem frame
 
@@ -37,7 +37,7 @@ If some disclosure has occurred, distinguish what was possible to learn, what wa
 
 #### CONF.2:4.4 - What can still be done?
 
-Find who could take the decisive step with the evidence, authority and means retained. Could those entitled to challenge a decision still do so without reopening unrelated material? If the duty is to keep that possibility open, the opportunity may need protection now even though no challenge is due for consideration. If a demonstration is required, arrange an authorised trial. When action falls due, establish what the responsible party actually does.
+Find who could take the decisive step with the evidence, authority and means retained. Where someone may contest a decision or finding, start with what they could dispute, even if nobody has objected. Trace it back to the evidence they would need and follow the authorised route from the person entitled to object to whoever can act in time. Check whether that route would reopen unrelated material. A duty to preserve the opportunity to challenge may call for action now. If a demonstration is required, arrange an authorised trial. When action falls due, establish what the responsible party actually does.
 
 Can a former participant still act through the previous arrangement? Check both protection and the work that remains possible. Where permitted, notify those relying on earlier terms of any change in what they can use, in time to revise their plans. Reopen the comparison when the purpose, affiliation, audience or publicly available knowledge changes.
 

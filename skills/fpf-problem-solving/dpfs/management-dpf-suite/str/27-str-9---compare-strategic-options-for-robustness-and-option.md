@@ -33,7 +33,7 @@ Compare each option against the stated criterion or protected condition. When th
 
 Identify the strategic subject, current configuration, option or alternatives, horizon, criterion and protected conditions. Use existing accounts of the options and their conditions when they fit. STR.6 can supply missing alternatives and STR.8 can identify supported conditions and gaps. Apply a common question to the alternatives being compared.
 
-Distinguish an option excluded by a current condition from one with a low expected benefit or an unresolved premise. Required permission is an eligibility question; uncertain demand is a consequence question. Leave an unestimated effect open.
+Distinguish an option excluded by a current condition from one with a low expected benefit or an unresolved premise. Check when a required permission must be in force. Estimate how demand would affect the outcome and whether it could also breach a condition of the offer, such as a limit on waiting time. Leave an unestimated effect open.
 
 Use a qualified PSDA.9 robustness account when it already covers the relevant configuration and variation. Strategy adds the effect on direction, commitment timing, capability and future exercise. Check the horizon and configuration before transferring a result.
 
@@ -65,7 +65,7 @@ Compare the attainable addition with the current arrangement. Include the cost o
 
 #### STR.9:4.4 - Find holding regions and meaningful reversals
 
-Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter; changing one input at a time can miss them.
+Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter. For a claim about the whole range, state what has to hold throughout, such as meeting a deadline, recovering the cost or retaining an advantage over a rival. Check every case or show why the cases or bounds used cover the rest. Where later action depends on what happens, check that the people responsible can choose in time using what they will then know (STR.4 §4.5). A failure at one permitted combination can defeat the claim even when varying each input alone reveals none.
 
 Separate the uncertain input, such as future demand, from the response created by a particular service or resource arrangement. If a central-input estimate could hide a material nonlinear response, use PSDA.9 section 4.3.1's paired test or reuse a sufficient qualified analysis. Carry back the response values, tested domain, threshold result and limits on extrapolation. Equal weights describe the test. Event probabilities need a separate basis, and two arrangements can respond differently to the same demand.
 
@@ -189,7 +189,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 **The average winner.** Good mean performance hides failure of a required condition. Separate eligibility from the comparison among eligible options.
 
-**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. Test the materially different mechanism that could reverse the choice.
+**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. What did all three assume about demand, supply or when you would learn of a change? Try changing one shared assumption on its own where that is possible. Also test combinations the conditions allow. If one change requires another, carry both through the comparison. Where would the option fail or another become preferable (§§4.4–4.5)?
 
 **Free option value.** The fallback requires maintained interfaces and scarce support that the plan omits. Include them or state the option's expiry.
 
@@ -199,7 +199,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 The recipient can use the conditions under which an option is acceptable, any supported preference or reversal, and the cost of keeping a later choice available. These results can guide a recommendation or a further inquiry when either is needed.
 
-The result can remain set-valued or conditional. Its limits can follow from the model, evidence or an unsettled value rule. It can still support a bounded current commitment.
+Several options may remain in contention, or the answer may depend on a condition still to be established. Its limits can follow from the model, evidence or an unsettled value rule. It can still support a bounded current commitment.
 
 ### STR.9:10 - Rationale
 

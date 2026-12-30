@@ -10,7 +10,7 @@ Use this pattern when a mathematical proof says that an object can be obtained, 
 
 Recover the values and operations carried by the argument. A proof that a number is divisible by four can supply the quotient; a proof connecting two function types can supply transformations between their functions. When a step supplies only existence, the same reading identifies the construction still needed.
 
-**First useful move:** find where the wanted object is introduced. Write the expression for that object and the inputs used to form it. Follow each needed input back to a supplied value, an available operation or a missing construction.
+**First useful move:** start at the required conclusion. Follow its justification back to a value used to establish it, looking inside any pair, case or cited lemma (§4.2). If you find one, write the expression for it and the inputs used to form it. Otherwise locate the step that asserts existence without supplying the object. Follow each needed input back to a supplied value, an available operation or a missing construction.
 
 The reader needs functions, pairs, case distinctions and elementary mathematical reasoning. The arithmetic cases use integers and fractions. The function case explains its own notation. Use an already available operation directly when it returns the required object. An existence conclusion can be sufficient when the receiving question does not require obtaining a witness.
 
@@ -172,7 +172,7 @@ Merely reporting that one of the two conclusions holds loses the branch informat
 
 Now replace the rational representation by access to successively narrower rational intervals enclosing an arbitrary real number. The rational procedure's test p=0 is no longer available. A nondegenerate rational interval containing zero does not by itself establish that the represented real is zero, because it also contains nonzero values. An interval [0,0] would establish equality, but the representation does not guarantee reaching such an interval. The previous proof does not supply a terminating zero test for this representation.
 
-The next move is to obtain an appropriate decision procedure under additional input conditions, change the requested output to allow an unresolved case, or retain the existence conclusion without claiming the obtaining operation. The rational construction remains usable on its stated inputs.
+Look for information that separates zero from the remaining possibilities. For example, suppose the input is either zero or has magnitude at least a known positive rational d, and intervals of arbitrarily small width can be obtained. Refine to width below d. An interval still containing zero then establishes equality. Otherwise invert its endpoints in reverse order and refine for the accuracy needed. More generally, obtain an appropriate decision procedure under additional input conditions, find out whether the recipient can accept an unresolved case and agree on any change to the requested output, or retain the existence conclusion without claiming the obtaining operation. The rational construction remains usable on its stated inputs.
 
 ### MATH.12:6 - Bias-Annotation
 

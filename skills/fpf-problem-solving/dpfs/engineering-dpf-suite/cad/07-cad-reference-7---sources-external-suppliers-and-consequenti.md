@@ -6,7 +6,7 @@ CAD.1–CAD.4:11 compare decomposition, reduced-model interfaces, invariant marg
 
 | External supplying publication | Contribution used here | Receiving use and return |
 | --- | --- | --- |
-| [FPF Core](../../../sections/03-first-principles-framework-readme/_index.md), C.32.LCA | General construction of complete control-architecture alternatives and their joint conditions | CAD supplies the specialized numerical constructions. A changed general architecture requirement reopens the affected framing, not an unchanged algebraic identity. |
+| [FPF Core](../../../sections/03-first-principles-framework-readme/_index.md), C.32.LCA | General construction of complete control-architecture alternatives and their joint conditions | CAD supplies the specialized numerical constructions. When the task or the wider design changes, check which conclusions the system designer now needs and which premises of each calculation still apply. For instance, if a decision moves, will its inputs and the resulting command still arrive in time? Reuse derivations whose assumptions still hold. |
 | FPF Core, C.30.LCA | Adequacy of a control-structure view | A view must expose the information, authority, timing and lower guarantees needed for its use. Its adequacy does not prove a control bound. |
 | FPF Core, A.3.3.PI | Retaining information needed by future prediction and update | CAD.5 constructs a sufficient internal state and explains what a reduction must preserve. |
 | FPF Core, C.39 and C.32 | Construction of useful connected ways and whole architecture alternatives | CAD.1 and CAD.4 use those general operations with control-specific models, alternatives and constraints. |

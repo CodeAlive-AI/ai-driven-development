@@ -57,7 +57,7 @@ Work downward from the selected action. What must the performer be able to do or
 
 For a determination governed by a rule, establish the applicable rule and who applies each part of it. Which facts and participants qualify? Which inputs should be combined, on what basis and by whom? For a vote, trace the exact proposal, eligibility, voting weights, denominator and threshold into the calculation. Check the selection, combination and interpretation separately (§5.1).
 
-For a judgement based on someone else’s analysis, follow it from access through interpretation to its use. Which assumptions must a participant understand, whose challenge must be heard and who must answer it? What would show that they could do this while the choice was still open (§5.2)?
+For a judgement based on someone else’s analysis, follow it from access through interpretation to its use. Try changing a premise on which the advice rests. Trace any change in the advice or its grounds to the person who must judge it. Establish which differences that person must understand to carry out their part. Apply the procedure to identify whose challenge they must hear and who owes an answer. Check whether participants could examine and answer the challenge while they could still revise the decision (§5.2).
 
 **Who supplied the judgement?** Locate the moment when the participant could have taken a different view. What evidence, choice and help did they have then? Find out who first noticed a reason to object, who worked out its consequence and who put it to the decision makers. If the same record fits several accounts, retain what they establish in common. Look for evidence from before the answer was supplied if the distinction affects reliance on the participant (§5.3).
 
@@ -139,7 +139,7 @@ The worked examples emphasize decisions because their participation and counting
 
 | Anti-pattern | What fails | Useful correction |
 | --- | --- | --- |
-| Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | What larger work is being performed through this action? |
+| Treating the reporting structure as the composition of the work. | Reporting or supplier relations do not explain constituent performance. | Trace how a participant selected, applied or questioned a contribution in the larger act, or would do so under the proposed procedure. Identify the part of that act performed or planned. Distinguish using a report there from preparing it elsewhere (§4.2). |
 | A correct constituent is assumed to establish the whole. | Eligibility, interpretation or coordination conditions can still fail. | Carry the whole's conditions into the constituent operation. |
 | Training covers each operation only in isolation. | Coordination under actual conditions remains untested. | Practise or obtain the contribution within the needed combination. |
 | Every diagnosed failure triggers governance redesign. | A local execution or capability repair is displaced by a larger project. | Identify what would restore the failed contribution. Check what that would allow, including who could deliberate on an amended proposal (§4.5). |

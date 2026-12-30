@@ -17,7 +17,7 @@ Use an existing comparison when the configuration, horizon and commitments fit. 
 
 A programme's benefit is described at full scale while its cost covers only the first step. A pilot is considered reversible even though it creates customer expectations or removes the staff needed for current service. Costs shifted to another department or to participants disappear from the sponsor's comparison.
 
-A second failure treats requirements as either unquestionable labels or negotiable weights. The requirement's present force and the merits of its protection are different questions. Apply the current condition to the commitment. To judge whether it is proportionate, examine its protection and burden.
+A team may let a high aggregate score outweigh a binding safeguard or treat every requested safeguard as binding. Establish what an applicable rule, decision or agreement already protects and apply it to the proposed commitment. To judge whether the protection is proportionate, compare what people could lose without it with the burden it imposes.
 
 ### STR.10:3 - Forces
 
@@ -31,7 +31,7 @@ Describe the commitment in question and any serious alternatives on a common bas
 
 #### STR.10:4.1 - Name what would actually be bound
 
-State what the commitment would bind, for whom, for how long, and under which conditions or exclusions. Identify the holder of any required decision, or name the authority still to be established. Identify obligations that start immediately and those that depend on a later decision.
+State what the commitment would bind, for whom, for how long, and under which conditions or exclusions. Identify the holder of any required decision, or name the authority still to be established. Follow the terms through events that could put an obligation into effect. Distinguish duties that start immediately, those triggered by a later event such as a customer order and those that require a further decision.
 
 Separate preparation from execution and a bounded trial from continuing provision. If four days obtain an estimate, compare those four days and their result. If a service promise creates ongoing support, include that whole obligation in the relevant larger choice. A possible future benefit does not retroactively enlarge a current authorization.
 
@@ -61,9 +61,9 @@ Check interactions. Two initiatives may claim the same benefit or compete for th
 
 #### STR.10:4.4 - Keep protected conditions and their merits distinct
 
-Identify the condition governing the dependent action, its source and its applicability. Where a revision is in question, establish who can amend it. Use a competent ruling or published rule already in force. If a needed interpretation or exercise of authority is still missing, obtain it from the competent party where possible, or state how its absence limits the conclusion.
+Trace a proposed safeguard to the people or systems exposed and the loss it could prevent. Use the applicable rule, decision or agreement to identify each party’s duties and restrictions and when they apply. A request for more protection can warrant appraisal before anyone has adopted it. For a change to an existing duty or restriction, establish who can amend it. Use a competent ruling or published rule already in force. If a needed interpretation or exercise of authority is still missing, obtain it from the competent party where possible, or state how its absence limits the conclusion.
 
-When the requirement itself is in question, examine the contribution it protects, its burden, alternatives and displaced protection. C.11.DUA supplies that appraisal with the relevant professional evidence. The appraisal can support retaining, revising, replacing or removing the requirement.
+To appraise an existing or proposed safeguard, examine what it protects, its burden, alternatives and any protection displaced. C.11.DUA supplies that appraisal with the relevant professional evidence. The appraisal can support adopting or declining a proposal, or retaining, revising, replacing or removing an existing safeguard.
 
 Report the appraisal and, if revision is under consideration, the available route to an amendment or any unresolved authority. Until an authorized revision applies, the current condition still constrains action. If no acceptable commitment or timely revision is available, return that impasse rather than compensating for it with benefits elsewhere.
 
@@ -75,7 +75,7 @@ For a retained fallback, identify the enabling contribution and the sacrifice ma
 
 A temporary trial also needs responsible closure. Ending inquiry does not cancel an obligation already incurred. Compare a smaller commitment where it could preserve the worthwhile contribution and avoid an exposure the present basis cannot justify.
 
-Try ending the trial when withdrawal would put the greatest strain on the participants. Who can notify customers, restore the old service and honour obligations incurred up to then? What other work needs those same people or assets? A different date may leave less notice or coincide with a different peak in demand. For a promise covering any permitted withdrawal, check all such differences, including what happens if a participant can decline at the outset. A smaller offer can leave the full cost of being ready to restore service. Carry the remaining obligations into [the joint comparison](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str1644---build-the-joint-resource-account-and-repair-the-whole).
+Test withdrawal on paper. Work back from the deadlines for notice, restoration and outstanding orders to the people and equipment needed. Try dates when other work also claims them. If the withdrawal date will be learnt late, check which preparations have to cover several possible dates together. A different date may leave less notice or coincide with a different peak in demand. For a promise covering any permitted withdrawal, check all such differences, including what happens if a participant can decline at the outset. A smaller offer can leave the full cost of being ready to restore service. Carry the remaining obligations into [the joint comparison](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str1644---build-the-joint-resource-account-and-repair-the-whole).
 
 In STR.4:5.3 the provider can still restrict the interface after announcing that it will maintain it. The stipulated prior-transfer arrangement removes restriction for the required window. Compare the work, rights and opportunity costs of the actual arrangement, including any credible alternative that changes the provider's incentives. A favorable calculation establishes neither the transfer nor the other party's agreement. Verify that the interface can be used where the result depends on it.
 
@@ -137,7 +137,7 @@ Attention can also overextend into speculative remote harm. Qualify the path and
 - Material consequences identify affected bearers, pathways, horizon and evidence limits.
 - Full burden includes displaced work, shared resources, support and responsible exit.
 - A fallback's enabling work and opportunity cost are counted once.
-- Current requirements constrain action while their merits and amendment are examined separately.
+- The comparison respects the protections in force, identifies proposals still awaiting a decision and keeps appraisal separate from amendment.
 - The comparison gives the supported consequence, preference, exclusion or unresolved condition. A recommendation identifies any decision or authorization still required.
 
 ### STR.10:8 - Common Anti-Patterns and How to Avoid Them

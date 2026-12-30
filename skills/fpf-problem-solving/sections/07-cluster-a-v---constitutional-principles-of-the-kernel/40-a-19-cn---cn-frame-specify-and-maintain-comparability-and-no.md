@@ -49,7 +49,7 @@ When the comparison basis is missing or changes silently, these failures can occ
 
 #### A.19.CN:4.1 - The **CN‑Spec** (comparability and normalization specification)
 
-A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
+Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Check which requests enter each summary and how it treats missing replies. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
 
 ```
 CN‑Spec {
@@ -94,7 +94,7 @@ The normalization block is needed for normalization-based comparison; coordinate
 
 The space reference selects the space itself. Add `characteristicSpaceDescriptionRef` when the selected use needs one definition or description edition; UNM and UINDM require this pin for their applications. Resolve the pair under A.19:5.1.1.1 and check that the description supplies the basis of that same space. An unchanged space may have a different description episteme, and a changed basis may require a different space even when the description retains its familiar title.
 
-**How far back must I go to compare again?** Recover the comparison now wanted. What has changed in the measured property, the observation, the conversion or the preference? Could two sets of original observations agree on the retained values yet give different answers to the new comparison? If so, trace both sets forward to the first operation that erased the distinction. Recover its inputs or obtain the distinction afresh. If at least one set fits and all give the same comparison, carry that conclusion forward on those grounds. The original values can still be unknown. If preferences do not settle the exchange between properties, keep their separate readings available.
+**How far back must I go to compare again?** Recover the comparison now wanted. What has changed in the measured property, the observation, the conversion or the preference? Could two sets of original observations agree on the retained values yet give different answers to the new comparison? If so, trace both sets forward to the first operation that erased the distinction. Recover enough of its inputs or use other evidence for those observations. A fresh measurement can answer a new comparison. To establish a past value from it you also need grounds linking the two occasions. If at least one set fits and all give the same comparison, carry that conclusion forward on those grounds. The original values can still be unknown. If preferences do not settle the exchange between properties, keep their separate readings available.
 
 **Did the change occur before or after the calculation?** To reuse a difference, substitute the new readings at its two ends. The same [positive affine conversion](34-a-18---cslc-in-kernel.md#a1842---scale-order-preference-and-calculation) at both ends of every pair multiplies all differences by the same positive factor. Their order survives. A strictly increasing conversion by itself preserves the order of the endpoints. It can stretch one part of the Scale more than another. If the same old difference can then have different values, recover the endpoints or establish bounds sufficient for the comparison. For a revised calibration, include the uncertainty shared by the readings ([C.16.IR §4.3](../09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir43---obtain-values-or-bounds-without-losing-alternatives)).
 
@@ -194,7 +194,7 @@ On the welding line, we need to distinguish a difference in physical porosity fr
 
 * `cs_basis`: *BeadWidth\[mm] (target 6.0±0.2)*, *Porosity\[ppm] (↓)*, *SeamRate\[1/min] (↑ until limit)*
 * `chart`: reference jig, fixture ID, torch type; `MethodDescription#Weld_MIG_v3`
-* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. Does the uncertainty still support the decision?
+* `measurement`: apply the affine gray-level calibration within its validated range. Recompute porosity using the correspondingly calibrated pore criterion. For each weld keep the inspected region and denominator fixed when recalculating. Across welds apply the same rules for selecting the region and forming the denominator. Carry the allowed calibration errors through the pore test, applying a shared correction together wherever the model requires it. For the 500 ppm limit below, an upper bound of 500 suffices for the porosity condition. To disprove a guarantee, exhibit an admissible result above 500. A loose upper bound above 500 leaves the question open.
 * `comparability`: compare the recomputed values coordinatewise on the common chart.
 * `aggregation`: a minimum bound only for a declared bottleneck quality model; commutative count addition only for disjoint contributions; time = per-shift histograms
 * **RSG hook.** This frame lets the evaluator compare bead width with its width tolerance and calibrated porosity with its porosity limit for the same seam. To evaluate `WelderRole.Ready`, recover the actual holder, the assigned role, its readiness rule and which welds that rule admits as evidence for this decision. If an identified operator made this seam under the required conditions and the rule accepts that single demonstration at 6.0 ± 0.2 mm and at most 500 ppm, its compliant readings satisfy that condition. If the order concerns several operating conditions, establish the coverage the rule requires.
@@ -246,7 +246,7 @@ System + SystemRoleKind ── obtaining assignment predicate of its declared sp
 Entry check ── tests assignment coverage ──> required scope and window
 Role-state graph ── lists ──> State
 Checklist ── tested by evaluation Work ──> StateAssertion
-Work ── performedBy ──> assigned System
+Work ── performed by ──> performer System
 Work ── enacts ──> Method
 ```
 
@@ -328,7 +328,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 | Anti‑pattern            | Symptom                                   | Why it hurts                 | Fix (CN‑Spec slot)                           |
 | ----------------------- | ----------------------------------------- | ---------------------------- | --------------------------------------- |
-| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Fill `cs_basis` + `chart`                          |
+| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Trace the events timed, the clock and unit used and, for a percentile, the requests and calculation behind it (§8.2). Fill `cs_basis` and `chart` from that evidence or leave the comparison open.                          |
 | **Normalization smuggling**     | Quiet “per‑unit” normalisation mid‑stream | Trend reversal               | Declare UNM normalization references (`NormalizationMethodId` / `NormalizationMethodInstanceId`) + named invariants (see A.19.UNM)        |
 | **Bridge-by-name** | Reusing equal labels under different schemes | False comparability | Test the needed F.9 predicate; cite a Bridge only when it obtains, then ground the separate receiving-use claim and reliance. An unsupported required correspondence blocks that use. |
 | **Free-hand averaging** | An arithmetic mean is used without a model for the intended risk result | The number can answer the wrong question | Use A.9 to select a justified law, bound or separate-input result; declare a `Γ_fold` only for the selected fold |
@@ -345,7 +345,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 6. **When independence is required, check who made the basis.** A later role assignment does not remove self-certification; a sufficient uncertified comparison remains possible when no independent certification is required.
 7. **Ground each chart value.** Name the reference state and coordinate patch. For measured values, cite the applicable measurement method and protocol; for evaluated or otherwise ascribed values, cite their rule and basis.
 8. **Make deprecation recoverable.** A maintained edition identifies its retirement conditions and any supported successor relation.
-9. **Keep the characteristics needed by the use.** Omit irrelevant coordinates; retain every distinction that changes the comparison.
+9. **Keep the characteristics needed by the use.** Start from the inputs the comparison rule uses. Could two admissible profiles agree on the coordinates you would keep yet yield different results or require different grounds? Omit irrelevant coordinates. Keep the distinctions the comparison needs or a way to recover them in time (§§4.1, 13).
 10. **Identify the normalization used.** Cite its method and instance under A.19.UNM; ordinary mathematical mapping language alone identifies neither.
 
 ### A.19.CN:11 - SCR / RSCR Harness (acceptance & regression)

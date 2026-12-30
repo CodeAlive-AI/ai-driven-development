@@ -31,7 +31,7 @@ To present a tree, graph, mechanism, set of alternatives or architecture view in
 
 ### NSTD.2:4 - Solution
 
-Start at the point where a reader will need to draw an inference, make a choice or form an expectation. Work back from the inference, choice or experience to what the reader must have encountered by then. For a disputed connection, use NSTD.3 to establish what supports it. Distinguish the dependencies in the material from the order in which the reader needs to learn about them. Then take the reader’s starting knowledge and follow the telling forward to that point. What does it state, what does it suggest and what can the reader now infer? Try this with the existing order or sketch one that supplies the missing grounds in time. A short clarification or a usable return to the source can be enough.
+Start at the point where a reader will need to draw an inference, make a choice or form an expectation. Work back from the inference, choice or experience to what the reader must have encountered by then. For a disputed connection, use NSTD.3 to establish what supports it. Distinguish the dependencies in the material from the order in which the reader needs to learn about them. Then take the reader’s starting knowledge and follow the telling forward to that point. What does it state, what does it suggest and what can the reader now infer? Try this with the existing order. To make a first sequence, place each needed clue or premise just before the reader would first use it. Work back through what they need in order to read that clue. If two passages seem to require each other, try introducing both from one scene or showing what can already be understood provisionally. A short clarification or a usable return to the source can be enough.
 
 **What could change the order?** Hold the reported events fixed. Would the reader’s judgement change if a different reason explained the same outcome? Find what would tell those reasons apart. Give the reader access to it before they must decide, or show what remains open. If the reader must discover the reason, check whether a heading, the selection of details or the order of two clues gives it away. Try delaying the cue until after the attempt. Keep the evidence available. For a moment of suspense, try the same change and ask what the reader could still hope or fear (NSTD.5).
 
@@ -67,7 +67,7 @@ Follow the inferences at the points where someone must use them. If a second rea
 
 A lesson can introduce an example, recount the discovery that made a distinction interesting and then supply its proof. A live account can follow observed events in time, while a later recap examines causes. A story can show effects before revealing their cause. Make the transition recognizable when the reader’s task depends on which relation the order expresses. For a decision made before a later update, reconstruct when the fact was observed, when the decision holder could have received it and when the choice was made. A dated observation can establish what happened. A receipt or another warranted account of access can establish what was knowable to that actor. What reached the reader in the opening scene may have reached the actor only after the choice.
 
-For a constraint-governed unfolding structure (CGUS), identify the path the account presents and preserve its applicable constraints. Show a branch, return, exit or stop when the reader needs it to explain what happened or determine what could happen. A demonstration of one path need not prescribe that sequence for future work.
+For a constraint-governed unfolding structure (CGUS), follow the path the account presents. At each choice compare what the rule then allowed with what the reader could take to be allowed from the order alone. Show a branch, return, exit or stop when the reader needs it to explain what happened or determine what could happen. A demonstration of one path need not prescribe that sequence for future work.
 
 The following difficulties can arise in a passage or appear in a reader’s response. Check the proposed explanation against the passage and the circumstances of the reading.
 
@@ -97,12 +97,12 @@ NarrativeOrderingRule@HomotopyIntro:
     - topological space
     - path
     - deformation under constraints
-    - invariant
+    - what must remain fixed, here the endpoints of each path
     - example and counterexample
     - proof-status boundary
   orderingRuleKind: didactic prerequisite plus analogy-first cue
   orderRationale: an initial image can introduce the deformation question; the formal dependency must remain recoverable
-  preservedSourceRelations: prerequisite relation; analogy-to-definition return; example-to-counterexample contrast
+  preservedSourceRelations: the endpoints stay fixed throughout a continuous deformation in the specified space. Test the pictured deformation against the definition, including where it would leave that space
   foregroundedSourceRelations: deformation intuition and invariant question
   coarsenedOrLostSourceRelations: full proof order; advanced generality; categorical reformulation
   sourceReturnCondition: use the formal statement and proof when deciding a theorem, equivalence or proof claim
@@ -155,7 +155,7 @@ The account identifies the observed sequence and a specific remaining question a
 | The sequence is readable but a necessary relation disappears. | Restore that relation or change the order. |
 | The order has a name, but a reader reports a different dependency. | Check the passage and what informed the response. If the passage obscures the intended dependency, revise the wording or order. |
 | The reader recovers the relations needed for this use. | The result supports the sequence for that reader under the observed conditions. Retain it where adequate. Consider a change if its expected contribution warrants the effort. |
-| The route will be reused with changed material or audience preparation. | Check the condition that matters to transfer. Where sufficient evidence is already available, apply it. Where the changed use leaves a consequential question open, compare a representative case. |
+| The route will be reused with changed material or audience preparation. | Find where the new readers first need a relation or clue. Compare what they could know by then with what made the earlier order work (§4). Where sufficient evidence is already available, apply it. Where the changed use leaves a consequential question open, compare a representative case. |
 
 Use `NSTD.6` when the task requires an evaluation of the order for a particular reader and use.
 
@@ -199,12 +199,12 @@ Case matrix for ordering work:
 | Case | Candidate order | Preserves | Hides or weakens | Required source return |
 | --- | --- | --- | --- | --- |
 | FPF learning route | Entry difficulty, useful distinction, attempted application, result and continuation. | Pattern-use relationships and learner build-up. | Monolith order, advanced variants and source history. | Source pattern body; supporting definitions when needed. |
-| Homotopy explanation | Teaching order, with an analogy before the formal proof. | An entry for learners and the relevant dependencies. | Full proof order, lemmas and advanced generality. | Formal statements and proofs, with the analogy’s limit. |
+| Homotopy explanation | Teaching order, with an analogy before the formal proof. | The image suggests a deformation. Its permissibility depends on the definition and the space (§5.1). | Full proof order, lemmas and advanced generality. | Formal statements and proofs, with the analogy’s limit. |
 | Franchise continuation | Causal plot order plus reveal order. | Continuity, motivation, event consequence and return to the chosen canon. | Canon details outside this continuation's scope. | The selected canon and continuity constraints; a separate permission question only when the proposed use raises one. |
 | Live commentary | Live chronological order plus provisional interpretation markers. | Event stream, uncertainty, listener orientation. | Later tactical recap, off-camera sources, official correction. | Official event record, telemetry, recording. |
 | Architecture explanation | Decision-memory order or trade-off route. | Problem, candidate, selected trade-off, residual exception. | Implementation order, full structure, rejected-candidate detail. | Architecture description, candidate set, decision record, telemetry. |
 
-Use the matrix to compare available orders, draft a passage or assess an existing sequence. A historical question about why the author chose one order needs evidence of that choice. A textual assessment can establish the structure of the published passage directly.
+Use the matrix to compare available orders, draft a passage or assess an existing sequence. Pause where the reader first needs one of the listed connections. Try recovering it from the passage and sources available by then before crediting it to the sequence. A historical question about why the author chose one order needs evidence of that choice. A textual assessment can establish the structure of the published passage directly.
 
 When two orders matter, preserve their distinct relations. A lesson can introduce prerequisites before recounting historical discovery. A mystery can present effects before their causes. A commentator can follow events in time and later explain a tactical sequence. Use a transition or source return where the intended reader needs to recognize the change of order.
 

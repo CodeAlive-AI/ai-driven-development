@@ -46,7 +46,7 @@ Specify the reader's available operations. It may be reasonable to presuppose ar
 
 #### NOT.3:4.2 - Interpret components, composition and context
 
-For the parts used by the question, specify what they denote or instruct and how their combination is interpreted. Include grouping and reference rules from NOT.2. An arrow may supply an input to an operation, express a precedence condition or prescribe a movement; choose its role in this scheme before deriving a consequence.
+For the parts used by the question, specify what they denote or instruct and how their combination is interpreted. Include grouping and reference rules from NOT.2. An arrow may supply an input to an operation, express a precedence condition or prescribe a movement; try each plausible reading on a use that separates them. An ordering alone can leave the second operation free to use a different input. For an existing scheme, check its convention and evidence of use. If designing the scheme, choose the role that lets the reader perform the required operation.
 
 Give the interpretation of a compound expression in terms that permit its use. For a compositional mathematical scheme, interpret the parts and then apply the corresponding operation to their interpretations. MATH.5 and MATH.18 develop that construction and its preservation questions. When context contributes to interpretation, include the relevant context among the inputs.
 
@@ -54,7 +54,7 @@ Give the interpretation of a compound expression in terms that permit its use. F
 
 #### NOT.3:4.3 - Construct the reading operations
 
-Show how the intended reader moves from the expression and available inputs to the result. For each indispensable step, identify what is inspected or changed and how the next step uses what was obtained. The procedure may reuse an established method rather than explain that method again.
+Work back from the result to a step the reader knows how to perform. Locate its inputs in the expression or the available context. If an input itself needs deriving, repeat for that input. Then follow the proposed reading forwards, checking how the reader recognises when to apply each rule. For each indispensable step, identify what is inspected or changed and how the next step uses what was obtained. The procedure may reuse an established method rather than explain that method again.
 
 For a formula, this can mean resolving a parameter, evaluating selected subexpressions and combining their values. For a diagram, it can mean identifying a boundary, following the admitted connections and applying the corresponding inference. For a performed notation, it can mean recognizing a cue and executing a learned action. Choose operations that the reader can perform under the stated conditions.
 
@@ -123,7 +123,7 @@ Choose `(start, duration)`. Give the reader two operations: add duration to star
 
 The pair's two numeric entries did not establish this interpretation by themselves. The chosen convention and the comparison procedure make the answer obtainable. A timeline can support another reading by locating the queried point against a drawn interval, provided its scale and endpoints carry the same values.
 
-This answers a question about the plan. To determine whether a device actually emitted the signal at time 5, obtain the relevant observation and the conditions relating it to emission. The notation can retain that observation or a model of the device, but the planned interval alone supplies neither.
+This answers a question about the plan. To determine whether a device actually emitted the signal at time 5, look for a recording of the device output. Check that it covers time 5 on the same clock or with a known conversion, allowing for timing uncertainty. A command log alone may still be consistent with a failed emitter. The notation can retain that observation or a model of the device, but the planned interval alone supplies neither.
 
 ### NOT.3:6 - Bias-Annotation
 

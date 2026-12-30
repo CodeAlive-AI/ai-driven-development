@@ -42,7 +42,7 @@ A person's ability to coordinate a turn and a robot controller's learned paramet
 
 #### DTM.3:4.2 - Convert the state into a transmission contribution
 
-Determine the quantity delivered to the next model. Examples include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
+Work back from the question the next model must answer. To estimate how many pupils still need help, compare what each can do with what the next task calls for. A count of correct performances could come from one pupil or from many. Trace each performance to the learner and the help received if those differences matter. To forecast bookings, look at how many pupils sign up among those offered another lesson on comparable terms. Use evidence of need in that forecast if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
@@ -72,7 +72,7 @@ Choose the population result from the question. For a mean event contribution q(
 
 Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---intervention-card)).
 
-To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Test that approximation, rather than choosing a fixed number of classes.
+To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. For a later lesson, try two classes with the same reported readiness but different numbers of newcomers. Check whether the time needed from the teacher could change what the class can do.
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
 

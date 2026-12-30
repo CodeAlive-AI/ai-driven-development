@@ -59,7 +59,7 @@ Keep an assumed rule available as an assumption. A conclusion derived under it c
 
 #### A.1.RI:4.3 - Construct the materially different connections
 
-Construct the associations still possible under the available account. A connection states which observations concern the continuing object and how the subject rules permit the intervening change. In a small finite case, listing the alternatives can be enough. Larger cases can use the domain's assignment, constraint or probabilistic Methods.
+Construct the associations still possible under the available account. A connection states which observations concern the continuing object and how the subject rules permit the intervening change. In a small finite case, start with one observation and try each permitted continuation, including an end where possible. For each choice, extend the remaining connections in turn, respecting the rules for detection. If one connection leaves no way to complete the rest, go back and try another (§5.2). Listing these alternatives can suffice. Larger cases can use the domain's assignment, constraint or probabilistic Methods.
 
 Include a missed observation, new object, ended object or reused identifier when the observed situation and subject rules make that alternative live. For example, a process can terminate between reports and its number can later be reused. A fixed two-object motion exercise can instead supply persistence and complete detection as premises.
 
@@ -86,7 +86,7 @@ Try the receiving calculation on the surviving alternatives. If they give the sa
 
 For example, inspectors A and B checked in at terminals 1 and 2 respectively. Only A still owes a report. You must deliver a reminder to A alone. If they stayed put, send the reminder to terminal 1. If they swapped places, use terminal 2. You cannot tell which happened. Can you reply to A’s earlier message? Check whether the service delivers to A alone in time at either terminal. If so, you can act without locating A. If the service sends replies to the original terminal, the same button leaves the problem unsolved. To establish who supplied the eventual report, trace that contribution separately (A.15 §4).
 
-If the choice still depends on the association, determine which available fact, observation or subject constraint would distinguish the alternatives. Prefer an already available discriminator. Obtain more information when its likely contribution warrants its cost and delay; C.11.DUA supplies that choice.
+If a required answer, its grounds or the choice still depends on the association, follow two rival histories to where they diverge. Check which subject rule might exclude one history. Look for a witness, a record from the time or a difference still observable now. Use the rules for the object and the observation to exclude only histories that conflict with what you establish. Repeat for remaining alternatives that matter. Use an available distinction first. Carry out any observation required in its own right or report what prevents it. Weigh the likely contribution of further inquiries against their cost and delay (C.11.DUA).
 
 Some work permits a provisional action with the unresolved risk. State what that action assumes and what observation would call for correction. Work that requires the identity to be settled must return to the missing identifying contribution. An unresolved identification need not stop other work whose result is unaffected.
 

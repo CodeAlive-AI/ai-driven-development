@@ -1,6 +1,6 @@
 ## MKT.Reference:3 - Solution - Enter through the result that is missing
 
-Start by naming the decision and what its recipient needs to act or to support a claim. Recover relevant facts and existing results before commissioning more work.
+Start with what the recipient needs to decide or establish. If the question itself is unclear, [examine an episode of the customer’s work](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md#mkt1241---define-the-receiving-question-and-try-the-existing-answer). What did the customer try to do, what did they obtain and what else might now be possible? Recover relevant facts and existing results before commissioning more work.
 
 | Missing contribution | Construction and usable return | Receiving use and consequential return |
 | --- | --- | --- |

@@ -51,7 +51,7 @@ Where several actual structures interact, use OPS.11 to recover the relevant cou
 
 #### OPS.8:4.3 - State what each buffer protects
 
-If the service needs protection, identify what must be protected and a quantity that represents it.
+Consider a late delivery, a burst of orders or loss of a resource. Follow the work to where a shortage or too many simultaneous starts could put the result at risk. If protection is needed, identify what would let the work continue. Measure a reserve by what can be used there or a limit by what it must keep from building up.
 
 | Arrangement | What its policy controls or protects | Useful quantity |
 | --- | --- | --- |
@@ -167,8 +167,8 @@ These questions help identify whether the policy specifies usable actions. Assur
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| Count every board item as ready supply. | Some items lack prerequisites or use another service. | Recover membership and missing-input populations. |
-| Treat commitment as buffer membership. | A promise does not establish eligibility or physical protection. | State the two relations separately. |
+| Count every board item as ready supply. | Some items lack prerequisites or use another service. | Match each job to the next service. Count jobs with usable inputs and permission separately from those still waiting for them (§4.2). |
+| Treat commitment as buffer membership. | A promise does not establish eligibility or physical protection. | Check what the customer is owed. Then check what the arrangement actually protects against and which ready jobs, materials or capacity are available for that purpose (§4.3). |
 | Size a “never empty” buffer from averages. | A mean relation does not establish the shortage tail. | Qualify replenishment scenarios and consequences through OPS.10. |
 | Improve the metric by moving its start boundary. | The customer can wait just as long outside the reported queue. | Preserve the end-to-end origin and show local waiting separately. |
 | Use one pooling or batch rule everywhere. | Compatibility, failure, setup and service objectives differ. | Compare the concrete alternative under the receiving operation's conditions. |

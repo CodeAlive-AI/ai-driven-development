@@ -43,7 +43,7 @@ Recognize a possible opportunity by explaining how a technical effect could cont
 
 #### STR.17:4.1 - Bound the use and the difference an answer could make
 
-Identify the work, recipient, result, constraints and period the question concerns. For a choice, establish who can make it and over what horizon. The intended result can guide the search before anyone has chosen an offer. To compare how far the technology has advanced, what task or characteristic would show a difference that matters?
+If the use is still unknown, start with the new means in §4.2 and return here with a possible use. For a known use, identify the work, recipient, result, constraints and period the question concerns. For a choice, establish who can make it and over what horizon. The intended result can guide the search before anyone has chosen an offer. To compare how far the technology has advanced, what task or characteristic would show a difference that matters?
 
 Identify the current or earlier way of working if known, and the obstacle or opportunity under examination. Determine what different answers would establish. They may change the account of a past result, justify developing a contribution, alter an existing premise or identify a worthwhile research question. Use the longer horizon when learning or a later possibility is the intended gain.
 
@@ -67,7 +67,7 @@ Select the times the question needs. **Observation windows** identify the period
 
 Choose periods that can reveal differences at the pace of the work. Consider production and development cycles, seasons, source frequency and publication delay. Compare exposure and definitions as well as calendar length. When duration or coverage differs, establish which quantities remain comparable. Counts from different collections, on their own, describe reporting volume.
 
-For each consequential observation establish what was observed, by whom, in which task and configuration, with which resources, against what comparison and when. Distinguish the event or experiment date from publication and collection dates. Trace each claim to its source. Group reports of the same performance and count that performance once. Count the reports separately when asking how much attention it received.
+For each consequential observation establish what was observed, by whom, in which task and configuration, with which resources, against what comparison and when. Distinguish the event or experiment date from publication and collection dates. Trace the reports to their sources. Match runs by the underlying records, tasks, inputs, versions and dates. Count reports of the same performance once for the performance comparison. Where the evidence cannot distinguish a repeated report from a new run, say how that limits the count. Count the reports separately when asking how much attention it received.
 
 Select sources for the claim. Technical papers, reproducible demonstrations, production records and qualified user studies concern different aspects of performance. Announcements and investment records can reveal intent, commercial change or access. Seek a different source when coverage leaves a material function or perspective unresolved.
 
@@ -78,7 +78,7 @@ Retain adverse observations and consequential gaps with the positive findings. D
 - no relevant measurement;
 - evidence known to exist but unavailable to this inquiry.
 
-A failed search establishes that the collection examined yielded no relevant evidence. Other collections or inaccessible measurements may still bear on the question. The documented search limit determines what can be concluded from an empty map cell.
+If a completed search found nothing, say which sources, periods and search terms yielded no relevant evidence. If access or the search itself failed, identify what you could not examine. Other collections or inaccessible measurements may still bear on the question. The documented search limit determines what can be concluded from an empty map cell.
 
 #### STR.17:4.4 - Compare technical possibilities separately from attention
 
@@ -112,7 +112,7 @@ When the question concerns what caused a difference or what it could enable, exp
 
 Compare serious explanations supported by the observation and map. Increased attention could follow a new capability, awareness of an old one, wider provision or a relabeled test. Quiet technical improvement may leave another constraint in place. Apparent stagnation can arise from stable performance, insensitive comparison or delayed evidence. State which alternatives still matter to the answer.
 
-For a rival that could change the conclusion, its grounds or the next action, identify an observation that would distinguish the explanations, if one is attainable. A replay on the same task, a qualified interface or production result, or a dated record may suffice. Use suitable existing evidence. When a distinguishing observation cannot be obtained at worthwhile cost, report what remains unresolved.
+For each rival that could change the conclusion, its grounds or the next action, trace how it could produce the reported result. Compare what would happen on the way, including which cases would enter the report. Seek an observation where the accounts differ, if one is attainable. A replay on the same task, a qualified interface or production result, or a dated record may suffice. Use suitable existing evidence. Report what remains unresolved. Carry out any checks due. Weigh the cost and delay of further optional inquiry against what it could establish (§4.6).
 
 Test the explanation against contrary evidence and conditions that may fail. Which recipients can actually supply the inputs this way requires? Limit the possibility to uses for which the conditions hold. If one advance exposes another constraint, include it in the account of the whole. A conditional hypothesis can justify an investigation. Use a quantitative estimate only to the extent its inputs support it.
 
@@ -161,7 +161,7 @@ Why do the checks take so long? The firm considers misread fields, inaccessible 
 | Customer-record connector | A supplier announces an interface. The firm has no applicable test and cannot access the supplier’s supporting evidence. | The announcement identifies a possibility. Interface capability and integration effort remain unknown. |
 | Reviewer support | Reconstructing some checks requires the versions of both the extracted fields and the evidence accessed. The map grouped this dependency under “workflow tools”. Records from the earlier window show the same difficulty. | The earlier records date the dependency to at least that window. The investigation has uncovered an omitted function. |
 
-From the totals alone, the three documents that fail now could all have passed before or all have failed before (§4.4). Pairing the outcomes shows that two of these three passed before. One failure persists and seven have gone. The net fall of five hides two regressions. Removing human review would require accounting for them and establishing performance on the intended work. A service retaining review may still meet the effort and traceability requirements. Check which customers can supply the required inputs.
+From the totals alone, the three documents that fail now could all have passed before or all have failed before (§4.4). Pairing the outcomes shows that two of these three passed before. One failure persists and seven have gone. The net fall of five hides two regressions. Before dropping a human check, account for both regressions and establish performance on the intended work. Show how people would retain responsibility for every check and how the evidence for each could be recovered. With review retained, compare total preparation effort on the same work, including the time to recover that evidence. Check which customers can supply the inputs needed for each arrangement.
 
 Suppose one named invoice passed before and the new service must still handle it correctly. The supplier tells a buyer that two documents regressed without saying which ones. One could be that invoice. Both could come from the other 91 earlier successes. Check the paired result for that invoice before using this condition to select a design.
 
@@ -224,7 +224,7 @@ For the result in question, examine the relevant observations and the subject ex
 | Treating an empty cell as a stable technology | Source delay, poor coverage and unavailable evidence can produce the same blank. | Identify the missing observation or access limit. Report any required check that remains outstanding. Weigh the benefit of resolving the gap against the cost of any optional inquiry. |
 | Declaring the whole contribution feasible from a component gain | A missing complement or unchanged bottleneck can defeat delivery. | Follow the gain through its dependencies, resources and adverse effects to the receiving result. |
 | Discovering a category and calling it a new wave | Redrawing a map moves old facts without changing their dates. | Reclassify the earlier evidence explicitly and identify any separately supported technical event. |
-| Continuing a scan after it can no longer improve the answer or its grounds | Collection consumes interpretation capacity and delays a useful result. | Return what is established. Retain a possibility for later work when it has a foreseeable use. |
+| Continuing a scan after it can no longer improve the answer or its grounds | Collection consumes interpretation capacity and delays a useful result. | Stop the optional search. Complete any required checks or report what prevents them (§4.1). Return what is established. Retain a possibility for later work when it has a foreseeable use. |
 
 ### STR.17:9 - Consequences
 

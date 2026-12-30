@@ -39,7 +39,7 @@ Name the carrier sets, constants, operations and relations that may vary. Retain
 
 Write the proposed implication in the form “under these assumptions, this conclusion holds.” Keep a definition or assumption separate from the conclusion being tested. For example, adding transitivity to the assumptions would remove all nontransitive relations from a test of whether reflexivity and symmetry imply transitivity.
 
-If the claim comes from another practice, first recover its mathematical formulation and the intended interpretation through FPF C.29. The mathematical countermodel will test that formulation. Its consequence for the practice depends on that correspondence.
+If the claim comes from another practice, first recover its mathematical formulation and the intended interpretation through FPF C.29. The mathematical countermodel will test that formulation. To challenge a guarantee about the practice, recover the permitted choices and what the chooser could know at the time. Check that each case needed for the refutation can occur as described. For a guarantee of success in every case, one case in which the specified policy can fail refutes its guarantee. To rule out every policy, show how each could fail on an allowed case (§4.2). To say the failure happened, obtain evidence from the work itself.
 
 #### MATH.6:4.2 - Work out what failure requires
 
@@ -132,7 +132,7 @@ Let `X=Y={0,1}` and let `R(x,y)` mean `x≠y`. For every x there is a y satisfyi
 
 To defeat that conclusion, take any proposed y and choose `x=y`. Then R fails. This gives the required argument for both possible choices of y.
 
-The useful result can instead be a function `h(x)=1-x`, satisfying `R(x,h(x))` for every x. MATH.4 supplies inductive witness construction when a comparable task has finite inductively formed inputs and suitable base and constructor clauses. The countermodel identifies which input dependence the requested result must retain.
+The useful result can instead be a function `h(x)=1-x`, satisfying `R(x,h(x))` for every x. MATH.4 supplies inductive witness construction when a comparable task has finite inductively formed inputs and suitable base and constructor clauses. For a decision, check whether the chooser can learn x before choosing y. If both inputs still look alike at that point, this function supplies no guaranteed choice then. A later record of x can settle which y would have worked.
 
 ### MATH.6:6 - Bias-Annotation
 

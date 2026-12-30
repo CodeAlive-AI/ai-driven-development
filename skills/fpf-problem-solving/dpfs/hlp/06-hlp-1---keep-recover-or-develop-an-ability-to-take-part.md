@@ -1,7 +1,7 @@
 ## HLP.1 - Keep, Recover or Develop an Ability to Take Part
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### HLP.1:1 - Problem frame
 
@@ -21,7 +21,7 @@ An aid may increase freedom while making some unaided performances harder to obs
 
 Ask what the person wants to be able to do, rather than how often they must do it. Find when, where, how often and with what assistance it must be possible, and what must still be possible afterwards. Include a choice to abstain. Ask what they would miss if the occasion went away. That can uncover a purpose achievable another way. Ask which properties of the experience, the body or the manner of doing it matter in their own right. Keep them when comparing alternatives. Seek the person's account in a form they can use. Establish the scope of any representation; distinguish the person's wishes from a helper's aims.
 
-Reconstruct the last relevant opportunities, including those declined, cut short or never offered. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
+For past activity, ask the person about the last relevant occasions where possible. Use available evidence such as schedules and offers to help distinguish opportunities they took, declined or cut short from those they never had. For a first visit, trace a possible date through the available arrangements, including the return trip. A proposed route can still leave actual participation unknown. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
 
 #### HLP.1:4.2 - Find what makes the activity possible
 
@@ -31,7 +31,7 @@ Use the contrasts to propose explanations. If support varies with need, success 
 
 #### HLP.1:4.3 - Construct alternatives and protect what each one uses
 
-If a person wants a new bodily property as an end in itself, specify how to recognise its appearance, persistence and, if wanted, renewal. They need not be failing at any task. For an activity, work backwards from the first demand the person may fail to meet. Could a different setting remove it? Could someone or something supply the missing contribution? Could the person learn a way around it or acquire the capacity itself? Trace each change forward: who must now do what, how much activity becomes possible, how does exposure change, and can the arrangement be used again? Combine changes if one makes the next attainable. Include retaining an effective aid. Identify who controls the setting and what would let them change it.
+If a person wants a new bodily property as an end in itself, specify how to recognise its appearance, persistence and, if wanted, renewal. They need not be failing at any task. Ask what the person would notice or want measured. Compare that feature before and after the proposed change under comparable conditions, then check what persists over the period that matters to them. To tell renewal from persistence, look for evidence that what was lost or replaced formed again. If the observations cannot settle the distinction, leave it open or ask a qualified practitioner what could establish it. For an activity, work backwards from the first demand the person may fail to meet. Could a different setting remove it? Could someone or something supply the missing contribution? Could the person learn a way around it or acquire the capacity itself? Trace each change forward: who must now do what, how much activity becomes possible, how does exposure change, and can the arrangement be used again? Combine changes if one makes the next attainable. Include retaining an effective aid. Identify who controls the setting and what would let them change it.
 
 For each alternative, ask separately:
 

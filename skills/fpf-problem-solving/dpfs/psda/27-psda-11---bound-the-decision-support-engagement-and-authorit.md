@@ -61,7 +61,7 @@ Identify the decision or work that can use the result, the subject, horizon, par
 
 #### PSDA.11:4.1 - Name the receiving use before the problem statement
 
-Specify what the adviser will deliver, for whom, about what and by when. If the advice informs a later choice, name the person or body responsible for it.
+If the request gives only a topic, take the next occasion on which someone could use the answer. Try giving them a fact, a comparison or a proposal. Find what each would still leave them to do. Confirm the needed contribution and work back from that occasion to the latest useful delivery. Specify what the adviser will deliver, for whom, about what and by when. If the advice informs a later choice, name the person or body responsible for it.
 
 > Make **[kind of decision-support return]** available to **[recipient]** about **[holder or subject]** for **[receiving decision or Work]** by **[time needed]**, considering consequences over **[horizon]**. **[choice owner]** retains the later choice.
 
@@ -86,7 +86,7 @@ Recover assignment, capability, permission, responsibility, conflict, commitment
 
 #### PSDA.11:4.3 - Bound the subject, horizon, receiving Work, and consequence
 
-State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval only when they change the answer. State the receiving decision or Work and the horizon over which the return is expected to remain useful.
+State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval where they distinguish what you were asked to assess, the grounds you need or the answers you owe. State the receiving decision or Work and the horizon over which the return is expected to remain useful.
 
 If competing boundaries could change the advice or the service delivered, identify what would be missed or wrongly included. An agreed order can already settle which party and work belong in a one-time engagement. When affected Systems, missing participants, duties, interests, or representation can change the engagement, continue with `PSDA.12`. When several formulations would change the findings, their grounds or the indicated actions, continue with `PSDA.1`. When included and excluded concerns need a deliberate scope decision, continue with `PSDA.2`.
 
@@ -115,7 +115,7 @@ Give enough information for the result to be used within its declared scope.
 | --- | --- |
 | intended return | The decision-support result needed for the agreed use, including any joint or separately commissioned contributions. Identify the part a constraint or missing premise prevents. |
 | Recipient and use | Who uses the result, the question, decision or work it informs, when they need the answer and how far ahead the consequences matter. |
-| holder or subject | Name what the question concerns. When the answer depends on a configuration, place, population or interval, give that condition as well. A place or period can itself be the subject when the question concerns it. |
+| holder or subject | Name what the question concerns. Specify the configuration, place, population, operating circumstances or interval when they distinguish the work commissioned, the findings owed or the evidence for them. A place or period can itself be the subject when the question concerns it. |
 | Participant positions | Who prepares the result. For a decision, who holds it. Include the assignments and authority on which this use depends. |
 | current boundary | Included concerns and consequences, important exclusions, and why that cut is usable now. |
 | missing value or next branch | Any missing participant, scope, source, evidence, authority or other result, and what remains open because of it. |

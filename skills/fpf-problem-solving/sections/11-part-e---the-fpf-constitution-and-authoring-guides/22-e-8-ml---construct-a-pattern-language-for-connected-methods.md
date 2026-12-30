@@ -8,7 +8,7 @@
 
 **Use this when.** The Method-related content has been recovered and allocated, but a linear description leaves recurring users without a way to start from their own problem, reach a neighboring decision or return to a source when they need to. You must decide which patterns and relations will make that content usable as a language.
 
-The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Then identify the smallest body or cooperating set that can supply it. If a shorter account could make readers dependent on another text, [find what must remain available together](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns).
+The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Work back from that result to what the user needs to obtain or choose at each step. Match those needs to the available contributions and try a direct account, then a cooperating set where necessary (§4.1). If a shorter account could make readers dependent on another text, [find what must remain available together](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns).
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
@@ -49,7 +49,7 @@ Build the language around the questions it must answer and which results each an
 5. **Assign the contributions to bodies.** Give each body its own recognizable problem, useful move, grounding under E.7 and stop. Explain the shared conditions and the reasons for the selected combination in the profile's account of the whole. For each inherited answer, point readers to where the contributing body gives that answer.
 6. **Name the material relations.** State in ordinary language which result another use consumes, what condition enables that use, what is an alternative, what conflicts and where a failed or missing result returns. Apply the defining FPF relation when a stronger relation claim is needed.
 7. **Provide direct reader entries.** A reader should reach the relevant full body from a problem question without reading the complete production account. The explanation of the whole remains available to readers choosing, combining or adapting the language.
-8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct-description or smaller-language answer when it is sufficient.
+8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct description or a smaller language when it serves the required uses. Test proposed omissions together (§4.3.1). To claim a smallest arrangement, say what you are minimising and why no smaller eligible arrangement serves those uses. Otherwise report the reduction you can justify.
 
 The list is an authoring aid. It does not prescribe the order of every user's Work.
 
@@ -76,7 +76,7 @@ Use the relation on which the commissioned action, explanation or construction d
 | Result dependency | This review of the description needs the qualification of these claims. If it is missing, return to the work of qualifying them. |
 | Alternative | Either representation can serve this action under its stated loss limits; choosing one does not prove the other false. |
 | Source support | This assertion relies on this recovered passage for the named use. If that basis changes or becomes unavailable, reopen the decision to rely on it. |
-| Conflict | These candidate conditions cannot both govern the same selected use; retain the conflict for the owning decision. |
+| Conflict | These proposals call for incompatible actions in the same situation. State what each would have the practitioner do and on what grounds. Keep the conflict open for those entitled to decide which proposal to adopt. |
 | Reuse or specialization | This profile reuses the general action and adds this source-specific condition. |
 | Method composition | This independently admitted Method is a part of that whole under the B.1.5 result. |
 | Publication grouping | These bodies are shown together to help discovery; their display order makes no stronger relation claim. |
@@ -138,7 +138,7 @@ The proposed arrangement gives users three entries.
 | Reader's question | Contribution | Material connection |
 | --- | --- | --- |
 | What did we decide to carry from these sources? | F.0.2.MA's allocation answer | The review can cite the allocated claim and its retained conditions. |
-| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | A contradiction returns to the maintained claim that owns it. |
+| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | If the evidence defeats a claim, return the finding to the account that makes it. If you cannot tell which claim to change, keep the question open. |
 | What promised source contribution can no longer be recovered? | F.0.2.RC's reconstruction answer | A missing allocation or source relation returns to that affected question before dependent reuse. |
 
 These are independently useful entries. Their colocation does not make these pattern subjects parts of one review Method. The A.3.2.DE description retains its one-Method subject; the profile explanation concerns the broader arrangement.

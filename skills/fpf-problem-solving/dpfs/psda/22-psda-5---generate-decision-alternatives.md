@@ -47,7 +47,7 @@ Use a qualified direct result where it supplies the needed premise. If a premise
 
 #### PSDA.5:4.2 - Vary the decision-changing contents
 
-**Start with what is valued.** Take each objective in turn. Why does it matter? If all proposals achieve it, what do they still make you give up? Try dropping a means they share. What else could serve the underlying end particularly well? How would it work? Try the objectives together, especially where the proposed means for one would make another hard to achieve. Change the arrangement to remove the conflict or find what would have to give. Restore all the requirements before offering any of these ideas for use. If early advocacy could anchor a group, ask participants to make this first search independently before exchanging proposals. What did each find that the others missed? Use a difference or an objection to complete a candidate or construct another one. See [§5.1](22-psda-5---generate-decision-alternatives.md#psda551---flood-pump-alternatives-beyond-a-purchase-contest).
+**Start with what is valued.** Take each objective in turn. Why does it matter? If all proposals achieve it, what do they still make you give up? Try dropping a means they share. Trace what the next person or operation would lose. Look for a way to supply just that contribution from another task, earlier preparation or a resource already at hand. Try carrying the change through to the desired result. Try the objectives together, especially where the proposed means for one would make another hard to achieve. Change the arrangement to remove the conflict or find what would have to give. Before offering an idea for use, trace what each participant could achieve with it. Check the objectives together again, including any you set aside. Keep within the resources, protections and commitments that apply (§4.1). If early advocacy could anchor a group, ask participants to make this first search independently before exchanging proposals. What did each find that the others missed? Use a difference or an objection to complete a candidate or construct another one. See [§5.1](22-psda-5---generate-decision-alternatives.md#psda551---flood-pump-alternatives-beyond-a-purchase-contest).
 
 Consider changing the mechanism, obtaining arrangement, scale, timing, resource allocation or commitment. Other possibilities include combining compatible actions, retaining the present arrangement, declining a change or obtaining information before committing. Use the prompts that expose a material alternative.
 
@@ -63,11 +63,11 @@ For a staged direction, establish who may make each choice, which facts they can
 
 Suppose each later choice has a plan but they require incompatible commitments now. What has to be settled so early? Could we secure access now and decide how to use it later? Could the supplier wait for instructions, or could we obtain the missing information sooner? An earlier report cannot settle a choice someone is still free to make. Follow the new proposal forward, including what it costs to hold an option and what the supplier would have to keep available.
 
-**When would we have to change course?** For each possible development find the condition at which the present approach would cease to meet the objective. For every proposed switch, work back from that limit through the time needed to implement the change and decide on it. Could an observation trigger the decision soon enough? If not, change the first commitment, start preparing sooner or rule out that path. Recheck the timing under [PSDA.9 §4.6](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md#psda946---examine-adaptive-alternatives-without-assuming-free-flexibility).
+**When would we have to change course?** For each development under consideration, follow what the present approach would deliver to the people or operations relying on it. Compare that with the objective over time. Where it could fall short, use the timing of the failure or a supported bound to work back through the time needed to make and implement each proposed switch. Could an observation trigger the decision soon enough? If not, change the first commitment, start preparing sooner or rule out that path. Recheck the timing under [PSDA.9 §4.6](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md#psda946---examine-adaptive-alternatives-without-assuming-free-flexibility).
 
 #### PSDA.5:4.3 - Turn labels into sufficiently complete candidates
 
-Give the material change from the baseline, affected subjects, intended result, enabling conditions and substantial burdens for each candidate. Identify the evidence and any unresolved premise the next use needs.
+Try each proposal on the same occasion for use, taking an actual request where one exists. Follow the work from preparation to use, including any handover and who would cover the work displaced. Compare with the baseline and give the material change, affected subjects, intended result, enabling conditions and substantial burdens for each candidate. Identify the evidence and any unresolved premise the next use needs.
 
 Use `C.38` when several whole ways aim at the same receiving result and their descriptions still hide different burdens. When they aim at different results, preserve that difference in the comparison.
 
@@ -93,7 +93,7 @@ Check also for a baseline, combination or staged trial overlooked because one te
 
 Stop when the candidates or stated gaps cover the material differences for the requested comparison, each candidate is intelligible and protected-condition exclusions are clear. Continue searching where an attainable additional alternative would warrant the effort. For a commission to design the search, return the means for generating and distinguishing alternatives and how its results can change the next step. A sound selection from an existing list may finish a different commission.
 
-If the recipient needs one eligible option, a supported option can finish the search. Report it as the only one, or the requirement as infeasible, only on grounds covering the permitted alternatives. A common constraint can rule out a whole family at once. If the search found none and some possibilities remain open, report that result with its scope.
+If the recipient needs one eligible option, a supported option can finish the search. To claim uniqueness or to conclude that no permitted option can deliver the result, give grounds covering all permitted alternatives. A common constraint can rule out a whole family at once. If the search found none and some possibilities remain open, report that result with its scope.
 
 #### PSDA.5:4.6 - Return the set without making the choice
 
@@ -107,7 +107,7 @@ Return the subject, question, horizon and candidate descriptions. Include their 
 
 In this illustrative case, the board needs a pre-season return for the next flood season. The inquiry distinguishes nominal capacity, deployment reliability, unequal service, and downstream consequences. The model account says that nominal permanent and mobile capacity can meet the assumed inflow when the stated units are operating, but mobile arrival under road loss is not yet supported. Reachable assistance remains a separate service concern.
 
-Looking first at capacity, one participant proposes a permanent installation. Another, asked about access, proposes stationing crews close to the people who may need them. Could that crew also bring pumping capacity to the places at risk? Bring both ideas back to the remaining requirements, including access when the road closes (§4.2).
+Looking first at capacity, one participant proposes a permanent installation. Another, asked about access, proposes stationing crews close to the people who may need them. Could that crew also bring pumping capacity to the places at risk? Follow both proposals through a road closure. Which properties could the crews protect, who could still get help and what would happen downstream (§4.2)?
 
 The inquiry turns those premises into three candidate descriptions and one unfinished proposal for staging:
 
@@ -146,7 +146,7 @@ A repairer has two qualified ways to restore a machine. To choose between them, 
 
 **Scope:** alternatives for bounded decision inquiries. **Lenses:** **Prag** tests useful differences; **Onto/Epist** separates proposed arrangements from facts; **Arch** exposes combinations and dependencies; **Gov** preserves protected conditions and later authority; **Did** replaces label lists with intelligible candidates.
 
-Incumbency, sponsor anchoring, technology availability, and novelty bias can each shrink or distort the set. Challenge the omitted mechanism and baseline, not merely the number of ideas. Counter the opposite bias toward endless variety by asking which attainable candidate could change the comparison or the grounds for it.
+Incumbency, sponsor anchoring, technology availability, and novelty bias can each shrink or distort the set. Try dropping a means the proposals share. How else could you obtain the result? Check what continuing the present work would achieve (§§4.2, 4.5). Counter the opposite bias toward endless variety by asking which attainable candidate could change the comparison or the grounds for it.
 
 ### PSDA.5:7 - Conformance Checklist
 

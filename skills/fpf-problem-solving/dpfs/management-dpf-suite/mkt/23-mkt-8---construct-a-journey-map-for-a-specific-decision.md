@@ -53,7 +53,7 @@ For a common route, establish what connects the encounters and what would keep t
 
 Stop adding detail once the reader can make and explain the decision. A short story can recover a sequence; a table can compare actors, conditions and evidence; a diagram can show alternative continuations or overlapping work. A graphical template is useful only if it preserves the distinctions needed here.
 
-Make the meaning of the representation explicit. Identify the actors or activities represented by rows or nodes, what an arrow means, and how a reader can distinguish observed, reported, inferred and proposed content. An arrow for time order does not assert a cause; an arrow for a planned handover does not establish that the receiving team can perform it.
+Make the meaning of the representation explicit. Match each row or point to a participant or activity. Say what each arrow means and follow it back to the account, proposal or rule that warrants it. Check whether the same order of events could occur without the handover you intended to show. Distinguish what was observed, reported, inferred or proposed. An arrow for time order does not assert a cause; an arrow for a planned handover does not establish that the receiving team can perform it.
 
 At each relevant connection, retain the following content in whatever form serves the reader:
 
@@ -61,7 +61,7 @@ At each relevant connection, retain the following content in whatever form serve
 - the useful result or condition sought there;
 - what is observed, reported, inferred or proposed there, with the relevant sources and limits;
 - the prerequisite, response or contribution needed for a continuation; and
-- the party able to change that condition, or the fact that it lies outside the provider's control.
+- who can supply or change what the next step needs, and which circumstances the provider cannot control.
 
 Add reported experience or evaluation when the decision concerns it. Establish how the person experienced the activity separately from what an observer could record about performance (§5.1). Keep an evaluation at the scope for which the person supplied it. A judgement about the whole service can leave individual encounters unevaluated.
 
@@ -71,9 +71,9 @@ Read the representation from the receiving activity, not only along the provider
 
 Challenge the connection that would justify the intended intervention. Establish what else could account for the sequence. Temporal proximity can direct an inquiry without identifying a causal effect. For a handover, recover what is transferred, who receives it, what they need and what happens if they cannot act.
 
-**What can we infer when the record ends?** Ask whether the activity in question would necessarily have left a trace available to us by now. Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response on the same grounds? If the response or its justification could change, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
+**What can we infer when the record ends?** Trace how the activity would enter the record, who could see the entry and when. Check for routes around that recording step and for delay or loss. Could we count on seeing the entry by now if the activity took place? Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response on the same grounds? If the response or its justification could change, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
 
-For a map of possible futures, preserve the variations that could change the intervention. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
+For a map of possible futures, preserve the variations that could change the intervention or the grounds you must give for it. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
 
 #### MKT.8:4.5 - Select an intervention, inquiry or justified non-change
 
@@ -136,8 +136,8 @@ Provider records favour visible contacts and successful completions. A customer 
 
 | Misuse | Repair |
 | --- | --- |
-| Fill a standard funnel before finding the problem. | Start from the decision and retain the activity that could change it. |
-| Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision. |
+| Fill a standard funnel before finding the problem. | Keep an adequate proposal. If the choice or the reasons you must give still need checking, start with the customer’s aim and hold the known contacts fixed. Could waiting, seeking permission or doing the work elsewhere change your choice or its grounds (§§4.2, 4.4)? |
+| Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision or its grounds. |
 | Turn a missing record into proof that nothing happened. | Would this action necessarily have left a trace available by now (§4.4)? If so, its absence rules out that action. Otherwise keep the alternatives open and seek an outside account if it could change the decision or its grounds. |
 | Infer a cause from the order of boxes. | Establish the needed causal basis through MKT.10 or return a narrower explanation. |
 | Announce an improved journey after redrawing its map. | Obtain the actual changes and evidence of their receiving use. |

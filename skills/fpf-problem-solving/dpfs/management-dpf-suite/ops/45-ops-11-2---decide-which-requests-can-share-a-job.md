@@ -1,7 +1,7 @@
 ## OPS.11.2 - Decide Which Requests Can Share a Job
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 
 ### OPS.11.2:1 - Problem frame
 

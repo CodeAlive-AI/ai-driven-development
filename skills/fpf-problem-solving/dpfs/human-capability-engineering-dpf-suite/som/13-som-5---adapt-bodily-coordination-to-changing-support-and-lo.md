@@ -15,7 +15,7 @@ A writer can hold and guide a pen in two positions yet lose contact when moving 
 
 ### SOM.5:3 - Forces
 
-When preparing an attempt, reduce unnecessary demands while preserving the support change being investigated. Slowing the movement may make the change easier to observe and may alter its mechanics. Where the adjustment depends on a timing cue, the performer must be able both to use the cue and to produce the response while the other actions continue.
+When preparing an attempt, simplify other parts of the movement so that the performer still goes through the change of support or load being investigated. Slowing the movement may make the change easier to observe and may alter its mechanics. Where the adjustment depends on a timing cue, the performer must be able both to use the cue and to produce the response while the other actions continue.
 
 ### SOM.5:4 - Solution
 
@@ -23,31 +23,31 @@ When preparing an attempt, reduce unnecessary demands while preserving the suppo
 
 Locate the relevant interval and identify the required movement result. Use SOM.1 if their relation is unclear. Establish where support acts, which contact must continue and how the load changes. Link this observation to the performer’s experience or regulation where those accounts are available. State the limits of each finding.
 
-Use existing observations where they cover the transition. If checking each part during one movement interrupts it, distribute observations across comparable attempts and identify any observer assistance. The evidence may suggest a relation worth testing before it establishes the cause of failure. If it supplies neither a supported finding nor a useful hypothesis, identify what is missing. Obtain a discriminating observation when the next task warrants it and it is feasible.
+Use existing observations where they cover the transition. If checking each part during one movement interrupts it, distribute observations across comparable attempts and identify any observer assistance. The evidence may suggest a relation worth testing before it establishes the cause of failure. If the cause is unclear, look at the last action the performer could carry through and what the next one required. Check for a change in the support itself, in how the performer used it or in the cue that guided the adjustment. Work out what you would expect to see first in each account. If an observation could help tell them apart, seek it when feasible and warranted. State what is still missing, including when you cannot yet suggest an explanation.
 
 If several trials are used, ask whether the proposed relation applies across those trials or whether the order calls for a finding about one particular transition. Identify the attempt as well as the time within it. If one recording shows a release on one stroke and another shows contact on a different stroke, matching clock marks leave their coexistence in either stroke open. A common reference can align observations of the same attempt. A relation established for every relevant stroke can also supply a condition needed for this one. When only the continuous mark is required, the mark itself may give a sufficient answer.
 
 #### SOM.5:4.2 - Preserve the transition in preparation
 
-Start with the movement whose transition the performer needs. Keep the whole movement when it is manageable. If preparation would benefit from shorter practice, choose an interval that starts before the support change and ends after it. Reduce demands that can be removed while preserving the contact, support and concurrent actions that matter.
+Start with the movement whose transition the performer needs. Keep the whole movement when it is manageable. If preparation would benefit from shorter practice, choose an interval that starts before the change of support or load and ends after it. Compare what the performer has to do during those moments in the short and the full movement. If the shorter version lets them release a contact early or finish one action before starting another that must overlap it, trace what kept the contact or the overlap necessary in the full movement. Try extending the interval or restoring the missing load, support or cue within familiar limits. Check whether the shorter attempt now calls for the same coordination (§§4.3–4.4).
 
 Use familiar slower execution, pauses or static positions when they help locate a relation. If they change the demand, use the result for preparation. A claim about successful continuous movement at the required speed needs evidence from those conditions.
 
 #### SOM.5:4.3 - Extend an available coordination
 
-Establish how far the necessary actions already work together. When a familiar cue gives the whole transition under the required conditions, that movement is available for use or practice. If the transition fails, locate where the relation is lost as far as the evidence permits. Several changes can interfere together. Compare suitable familiar adjustments under the conditions the resulting movement must preserve.
+Establish how far the necessary actions already work together. When a familiar cue gives the whole transition under the required conditions, that movement is available for use or practice. If the transition fails, look for the earliest point you can establish where the performer lost contact, missed a cue or could no longer do one action while continuing another. Several changes can interfere together. Try suitable familiar adjustments during the change of support or load and compare what the performer can do as the movement continues.
 
-When the performer can manage only part of the transition, extend that portion through more of the support change. Compare how the movement feels and what it achieves as the interval grows. Use SOM.2 if a needed difference remains indistinguishable there, SOM.3 if the required regulation is missing, and SOM.4 if available actions still need to be combined.
+When the performer can manage only part of the transition, extend that portion through more of the change in support or load. Compare how the movement feels and what it achieves as the interval grows. Use SOM.2 if a needed difference remains indistinguishable there, SOM.3 if the required regulation is missing, and SOM.4 if available actions still need to be combined.
 
 When a join has to remain continuous, rehearse overlapping portions if useful and establish what happens through that join in motion. If the required adjustment remains unavailable, establish which relation is lost. The performer can explore a familiar alternative, retain permitted support or obtain instruction. Seek qualified guidance before going beyond the technique or physical conditions the performer knows. If the task was to establish the limit of this attempt, report that finding.
 
 #### SOM.5:4.4 - Connect adjustment and cue
 
-For an adjustment that needs a cue, work back from the action still available to the performer. To prevent a loss, allow time to recognize the cue and act before the loss. To recover afterwards, a later cue can suffice if the performer can still make the required return. A shift in support or an external change can serve as a cue. If two cues look alike until preparation must begin, can one preparation serve both responses? For a rhythmic cue see RHY.9 §4.3. Connect the cue with a response the performer can use in time. It may already be available throughout the movement or may first become available during a shorter portion.
+For an adjustment that needs a cue, work back from the action still available to the performer. To prevent a loss, allow time to recognize the cue and act before the loss. To recover afterwards, a later cue can suffice if the performer can still make the required return. A shift in support or an external change can serve as a cue. If the performer cannot yet tell which response is needed when they have to start preparing, compare how those movements begin. Try a shared preparation. At each later choice check whether the performer can respond in time using only what they can distinguish then, including when a cue is absent (SOM.1 §4.3). For a rhythmic cue see RHY.9 §4.3. Connect the cue with a response the performer can use in time. It may already be available throughout the movement or may first become available during a shorter portion.
 
 Use a suitable observation of the adjustment with its cue, or try them together when a new attempt is needed. Identify a teacher’s prompt or temporary marker as part of the support. To claim performance without it, use observations under that condition. If the cue or response is missing, identify which contribution the task still needs.
 
-A partner's changing cue can belong to the task. Keep it available when assessing the performer's ability to respond to it. For an observed performance, establish whether the performer used the cue. A reliable record of its use can settle that question even when memory would have suggested the same action. To test one-way response, try varying a cue the performer can interpret in time. Check whether the response follows the variation when memory alone would give a different result. For mutual adjustment, preserve both directions of influence. If the commission only calls for completing that sequence together, evidence of its completion can settle the decision.
+A partner's changing cue can belong to the task. Keep it available when assessing the performer's ability to respond to it. For an observed performance, establish whether the performer used the cue. A reliable record of its use can settle that question even when memory would have suggested the same action. To test one-way response, try varying a cue the performer can interpret in time. Check whether the response follows the variation when memory alone would give a different result. If the partners have to adjust to one another, let each partner give and respond to the signals their role calls for. Follow how the first partner signals, what the second does in response and how that in turn affects the first. Check for common cues that could make the partners look responsive to one another even if each were following only the music. If the commission only calls for completing that sequence together, evidence of its completion can settle the decision.
 
 #### SOM.5:4.5 - Return to the required action
 
@@ -71,7 +71,7 @@ A change of support at the point of failure gives a relation to investigate. To 
 
 ### SOM.5:7 - Conformance Checklist
 
-For an account of a transition, identify the changing relation, the movement result and the conditions observed. If a shorter task is used for practice, preserve the relevant support change. For a conclusion about continuous coordination, use evidence of movement through that change. When separately practised portions meet, this includes what happens where they join. If the adjustment requires a cue, connect an available cue to an available response. Base a claim about the whole transition on observations in the required conditions. Identify assistance, any change of speed and any explanation the evidence leaves open.
+For an account of a transition, identify the changing relation, the movement result and the conditions observed. For a shorter practice task, show where the performer still has to adapt to the change in support or load. For a conclusion about continuous coordination, use evidence of movement through that change. When separately practised portions meet, this includes what happens where they join. If the adjustment requires a cue, connect an available cue to an available response. Base a claim about the whole transition on observations in the required conditions. Identify assistance, any change of speed and any explanation the evidence leaves open.
 
 ### SOM.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -87,11 +87,11 @@ The performer can develop a usable portion before the full transition works. Sta
 
 ### SOM.5:10 - Architectural Rationale
 
-A change of support or load can alter which actions must work together. Compare suitable observations to establish what happens through that change. If coordination needs work, identify the affected relation and use SOM.4 when it must be combined with other actions. When varying practice, preserve the relation the learner needs to develop.
+A change of support or load can alter which actions must work together. Compare suitable observations to establish what happens through that change. If coordination needs work, identify the affected relation and use SOM.4 when it must be combined with other actions. When varying practice, check that the learner still needs to make the adjustment while the support or load changes.
 
 ### SOM.5:11 - SoTA-Echoing
 
-To carry coordination through changed conditions, we **adapt** HCD.6’s preservation of the relation being learned and HCD.10’s condition-sensitive variation and progression of practice to bodily support, contact and load. Rehearsing endpoints can prepare those positions. Investigate a failure in motion using evidence from the transition.
+To carry coordination through changed conditions, we **adapt** two teaching methods. From HCD.6 we take how to give the learner a shorter task in which they still have to adjust as support, contact or load changes. From HCD.10 we take how to vary the task and extend practice in response to the learner’s performance. Rehearsing endpoints can prepare those positions. Investigate a failure in motion using evidence from the transition.
 
 The proposed teaching procedure identifies what changes with support and load, prepares any missing regulation and joins it to the continuing action. A comparative learning advantage remains unestablished. When suitable movement instruction already gives the performer a working transition, use it directly.
 

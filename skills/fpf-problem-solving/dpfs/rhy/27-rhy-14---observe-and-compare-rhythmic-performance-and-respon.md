@@ -32,7 +32,7 @@ Choose an observation that preserves the relation the question concerns. Examine
 
 Identify the rhythmic result needed. The question may concern event placement, duration, reference continuation, coordination, whether a partner can use a signal, effort, desire to move, pleasure or another specified response. Keep distinctions that can change the answer or its use.
 
-Use evidence from an adequate observation task or construct one if needed.
+Use an adequate observation if available. To design one, imagine the passage with and without the required contribution. Follow each version through the proposed recording or listener task. Where both could give the same answer, look for another sign at the point of divergence or limit the finding to what that answer supports.
 
 - For **event placement**, identify the events whose positions matter and what they are to be related to. The reference may be another observed event or one prescribed by the work.
 - For **continuation**, examine the sound, movement or contact through the relevant span, including its preparation and release where they matter.
@@ -75,7 +75,7 @@ For an actual record, extend each observed elapsed time by `2e` in each directio
 
 When the question concerns sustained sound, continuous movement, changing pressure or a shaped envelope, select the portion that must continue or change. Observe that portion at a resolution that can reveal the consequential interruption, peak, release or reversal.
 
-A few snapshots may establish the sampled positions. To establish the intervening course, use observations of that interval or a justified model or bound. State which features it supports. Equal starts, ends and peaks permit different paths between them.
+A few snapshots may establish the sampled positions. To assess a break between frames, compare the gap between observations with the shortest break that matters. If such a break could fit unseen, use closer observations or a justified model or bound for the movement. More frequent images alone cannot establish changes in pressure that the camera cannot detect. State which features it supports. Equal starts, ends and peaks permit different paths between them.
 
 For a human or partnered passage, a short demonstration, recording or observation of the partner’s response may answer the question. If continuation was lost, locate where it became unavailable. Visible motion may continue while contact pressure is lost. Use an adequate observation of pressure for that claim, or report what the partner experienced on the basis of their account.
 

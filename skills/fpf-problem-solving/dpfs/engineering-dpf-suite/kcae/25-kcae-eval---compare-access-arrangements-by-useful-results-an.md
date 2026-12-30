@@ -43,7 +43,7 @@ Use the same comparison for the *order* of recall when both fractions have the s
 
 Synthetic questions generated from an index can be useful development probes. Keep that origin visible and do not use them as the only evidence that the same index finds unfamiliar distinctions. Check the languages and forms of negation and qualification that affect the decision in each intended use.
 
-For a broad synthesis, vary the underlying evidence independently of its presentation. Duplicating an old edition or adding an overlapping summary must not create another population member or inflate a count. A new current counterexample or changed qualifying note must be able to alter the claim it defeats. Inspect whether a rare consequential position survives the map, reduction and delivery, and whether unknown membership remains unknown. Compare the final claims with original-source coding on a manageable dossier. A count of processed summaries alone leaves this question open. [KCAE.SURVEY §5.1](18-kcae-survey---report-what-a-collection-of-documents-says.md#kcaesurvey51---one-consultation-two-summaries) provides a constructed example, not an empirical success rate.
+For a broad synthesis, vary the underlying evidence independently of its presentation. When counting current positions of distinct respondents, duplicating an old edition or adding an overlapping summary must not create another respondent or inflate the count. To count files or mentions, use the corresponding unit instead. A new current counterexample or changed qualifying note must be able to alter the claim it defeats. Inspect whether a rare consequential position survives the map, reduction and delivery, and whether unknown membership remains unknown. Compare the final claims with original-source coding on a manageable dossier. A count of processed summaries alone leaves this question open. [KCAE.SURVEY §5.1](18-kcae-survey---report-what-a-collection-of-documents-says.md#kcaesurvey51---one-consultation-two-summaries) provides a constructed example, not an empirical success rate.
 
 #### KCAE.EVAL:4.3 - Observe the complete useful result and full cost
 
@@ -59,7 +59,7 @@ Report uncertainty appropriate to the data and decision. Observing a mechanism r
 
 #### KCAE.EVAL:4.4 - Isolate the failed contribution before repairing
 
-For a failure still to be located, identify explanations that would change the finding or the proposed repair. Choose a controlled substitution that could distinguish them. Which earlier choices and which conditions of use must stay fixed for the comparison? To locate the earlier failure, ask which explanations the original evidence and the comparison together rule out. A replay alone may show only what works now.
+Work back from the missing or incorrect result. At each step compare what could have reached the next participant with what they would have needed. A condition may already be absent from the input, may have been overlooked or may have been dropped on delivery. To distinguish explanations that would change the finding or repair, vary the suspected contribution while holding the other relevant choices and conditions fixed. To locate the earlier failure, ask which explanations the original evidence and the comparison together rule out. A replay alone may show only what works now.
 
 - Supply an adequate source to the same assessor and delivery path, then compare with the original run. Was the source already among the candidates? Did the assessor receive its qualifying passage in usable form? What part of the judgement reached the recipient? If adding a previously absent candidate restores the result with the other relevant conditions held fixed, candidate availability contributed to the failure. Moving an existing passage into view or drawing attention to it tests a different change. Where several conditions changed together, report what the combined change achieved and what remains unlocated.
 - Hold the candidate pool and source context fixed while comparing assessors. This separates candidate availability from ranking and condition judgement.
@@ -74,7 +74,7 @@ For an encounter implemented with retried events and stored claims, interrupt th
 
 #### KCAE.EVAL:4.5 - Qualify scores for the decision they control
 
-For retrieval, recall over known relevant units, rank-sensitive measures and coverage can help diagnose finding. Their meaning depends on the judgement set. For screening, inspect false positives, false negatives, abstentions and unknown inputs at the proposed threshold. For claimed probabilities, test calibration on the relevant population and scoring event. For typed group choice, retain its within-group meaning; test logical relations among questions separately when the application depends on them.
+For retrieval, recall over known relevant units, rank-sensitive measures and coverage can help diagnose finding. Their meaning depends on the judgement set. For screening, inspect false positives, false negatives, abstentions and unknown inputs at the proposed threshold. For claimed probabilities, test calibration on the relevant population and scoring event (KCAE.ASSESS §4.4). For example, compare the predicted probability of finding a usable article with how often a usable one was found under that search rule. Estimating acceptance of its advice needs observations of acceptance. For typed group choice, retain its within-group meaning; test logical relations among questions separately when the application depends on them.
 
 For a threshold chosen from performance data, use the costs of missed and incorrect actions on the development set. A threshold prescribed by the receiving agreement is an input to the evaluation. Freeze the thresholds for the held-out comparison, or account explicitly for adaptive tuning. Include near-boundary cases and no-use outcomes. Include difficult cases drawn from the intended material as well as deliberate mismatches. A calibrated score cannot create missing source evidence or domain permission.
 
@@ -84,7 +84,7 @@ Use executable calculation for counts, ratios, confidence intervals or cost arit
 
 #### KCAE.EVAL:4.6 - Make the adoption and refresh decision
 
-Relate observed gains and losses to the original use. Keep the incumbent when it still meets the receiving requirements and the proposed change does not earn its build and maintenance burden. For a narrower profile, check whether the gain in one stratum warrants the cost. Can you recognise that stratum before choosing and still serve the others? Change the source preparation, route, assessor, delivery, observer or memory indicated by the evidence. A source gap may require obtaining a source rather than improving retrieval.
+Relate observed gains and losses to the original use. Keep the incumbent if it still delivers what recipients need within the limits on its use (§§4.1–4.3), fulfils any service obligations and the gain from changing it does not justify the cost of building and maintaining the alternative. For a narrower profile, check whether the gain in one stratum warrants the cost. Can you recognise that stratum before choosing and still serve the others? Change the source preparation, route, assessor, delivery, observer or memory indicated by the evidence. A source gap may require obtaining a source rather than improving retrieval.
 
 Name what the evidence supports, what it leaves untested and which condition reopens the decision. A changed corpus, model, language population, authority rule, workload or privacy constraint can defeat the original comparison. Preserve an operational fallback and observation during a bounded rollout if that is the selected use. A favorable laboratory result alone is not deployment or human benefit.
 
@@ -122,7 +122,7 @@ Engineering choices become revisable on evidence relevant to the receiving work.
 
 ### KCAE.EVAL:10 - Architectural Rationale
 
-A requirement can be decided directly from evidence about the whole arrangement. A claim of advantage depends on what another feasible arrangement would provide. Where a consequential failure still has several possible causes, controlled substitutions can identify which operation to change. Return that repair to the result its recipient needs.
+Evidence about the whole arrangement can settle whether it delivers a specified result, respects a restriction on access or meets a performance threshold. A claim of advantage depends on what another feasible arrangement would provide. Where a consequential failure still has several possible causes, controlled substitutions can identify which operation to change. Return that repair to the result its recipient needs.
 
 ### KCAE.EVAL:11 - SoTA-Echoing
 

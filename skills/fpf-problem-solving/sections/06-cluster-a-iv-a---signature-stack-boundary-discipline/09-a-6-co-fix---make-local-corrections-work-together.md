@@ -1,7 +1,7 @@
 ## A.6.CO.FIX - Make Local Corrections Work Together
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### A.6.CO.FIX:1 - Problem frame
 
@@ -21,15 +21,15 @@ Find out **what each agent would set right** and what would prompt it to act. Wo
 
 #### A.6.CO.FIX:4.1 - What would count as recovery?
 
-From the use of the shared result, establish which conditions must hold together, what must never be interrupted and what may wait. Must the agents reach a usable condition once, stay within a usable range, stop making changes or agree on a particular outcome? Check each requested property. Stable service can require continuing changes.
+Consider each use of the shared result. Trace what would happen if it were delayed, changed or interrupted. Find who could still proceed, for how long and with what help. Use that comparison to identify what must hold together for their work, what must never be interrupted and what may wait. Check separately what continuity anyone has promised. Must the agents make the result usable at least once, stay within a usable range, stop making changes or agree on a particular outcome? Check each requested property. Stable service can require continuing changes.
 
 For each agent find what it examines, when it reads it, what would satisfy it, and what it can actually change. Get the effect from the procedure, permissions and observed work. A rule may merely report a deviation. Include any effect on service during a change. Keep pending changes and the readings that prompted them whenever they affect what can happen next. Include any new disturbance that must be tolerated during recovery. State when you may assume the disturbance has ceased.
 
-If all local conditions have to hold together, try to meet them together with the conditions of use. Where they conflict, isolate the incompatible contributions. Change the local targets, separate what each may alter or renegotiate the result. Merely changing turn order cannot make incompatible conditions hold together.
+If all local conditions have to hold together, try to meet them together with the conditions of use. If the permitted states are known and finite, cross out those that fail each condition in turn. An empty remainder rules out satisfying them all. Otherwise start where the rules permit and try to reach one of the remaining states (§4.2). For an infinite range take one local target and work out what meeting it would force. Look for a conflict with another target or with what the others imply together. To isolate a conflict, drop one condition at a time whenever the rest still conflict. Keep the conditions of use fixed if only the local targets may change. Check who can revise each target and what the users would lose. Propose changing the targets, separating what each agent may alter or renegotiating the result, then check which changes can take effect. Merely changing turn order cannot make incompatible conditions hold together.
 
 #### A.6.CO.FIX:4.2 - Which correction can undo which?
 
-Start wherever an agent can change something another uses, including the sign by which the other recognises success. Apply the first change. What will the next agent now see and do? Can a decision taken before the change still take effect? Compare the opposite order and any actual overlap. If reading and writing can be separated, [treat them as separate steps](../05-part-a---kernel-architecture-cluster/34-a-3-3-tr---construct-a-rule-for-state-change.md#a33tr41---choose-the-state-step-and-inputs). Follow the changes until the agents can stop, the promised recovery occurs or an earlier situation recurs. Look also for an unusable result nobody will correct.
+Start wherever an agent can change something another uses, including the sign by which the other recognises success. Apply the first change. What will the next agent now see and do? Can a decision taken before the change still take effect? Compare the opposite order and any actual overlap. If reading and writing can be separated, [treat them as separate steps](../05-part-a---kernel-architecture-cluster/34-a-3-3-tr---construct-a-rule-for-state-change.md#a33tr41---choose-the-state-step-and-inputs). In a finite model, follow each branch to a permitted stop, the promised recovery or a repeated situation, including pending actions (§4.1). At a possible stop, check what could happen if work continues too. For an infinite range try bounding the number of changes from each start, or find a nonnegative integer that decreases with every change. Check possible waits separately. Leave termination open if the grounds fall short. Look also for an unusable result nobody will correct.
 
 Two shortcuts can justify a design. Use the one for which you can establish the premises.
 
@@ -45,7 +45,7 @@ Start with the [possible changes and stops](../09-part-c---kernel-extension-spec
 For this test take a finite set of states and rules. Include enough of the past in each state to determine all possible next steps. Suppose every rule can be called at any time, even when it does nothing. Each call makes one step. Every rule must be called infinitely often on an endless run and there are no other restrictions on order. Include all outcomes of the calls and keep the rule name on every step. Assume every infinite path of such steps that meets the call rule is possible. A separate assurance that failures stop after some finite but unknown number of calls would change this assumption.
 
 1. From the allowed starts follow all paths until they reach the required condition. Keep the states reached **without** meeting it and the steps between them. Exclude any permitted final stop there before claiming recovery.
-2. Group these states by mutual reachability along the retained steps. In any one such group, can you find a step staying inside for **each** rule? Count a call that leaves the state unchanged.
+2. Group these states by mutual reachability along the retained steps. For an ungrouped state, mark what can be reached from it and, by following the steps backwards, what can reach it. Their intersection, including the state itself, is one group. Repeat until all are grouped. In any one such group, can you find a step staying inside for **each** rule? Count a call that leaves the state unchanged.
 3. If so, take one such step for each rule and connect them within the group into a round trip. Repeating it gives every rule a turn and never restores the result. Conversely, an endless failure eventually visits only states it visits infinitely often. They can reach one another, and each rule takes a step among them. Thus finding no such group rules out endless failure on these terms.
 
 If instead only continuously enabled rules must eventually run, look for a group containing a cycle. For each rule require either an internal step or a state in the group where the rule is disabled **in the original work**. Having only steps out to success is not being disabled. Connect the steps and visits, including the cycle, as before. Repeated disablement excuses an omitted rule under this weaker condition. This test does not apply if even a fleeting but recurring opportunity must be taken.
@@ -78,7 +78,7 @@ An observation taken only after an agent finishes may miss a failure during the 
 
 * What can trigger each intervention and what can it change, including after a delay?
 * What excludes unwanted stops and indefinitely repeated failures under the actual terms of participation?
-* Does the resulting behaviour meet the promised use during and after recovery?
+* Can the users do what they need during and after recovery? Does the resulting behaviour meet any commitments to provide service at those times?
 
 ### A.6.CO.FIX:8 - Common Anti-Patterns and How to Avoid Them
 

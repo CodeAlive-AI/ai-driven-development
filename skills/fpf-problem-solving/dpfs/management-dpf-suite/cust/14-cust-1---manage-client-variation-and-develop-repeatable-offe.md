@@ -31,7 +31,7 @@ Urgent local work can put the next delivery first. Shared development can turn t
 
 #### CUST.1:4.1 - Recover the two receiving results
 
-Describe what the customer needs to be able to do, with whom, under which conditions and by when. Identify the evidence of an adequate result and the parties whose acceptance matters. Then recover the provider's present offering: supported inputs, configurations, delivery work, assistance, exclusions and continuing obligations. Use the actual agreement and operating practice, not only the sales description.
+Follow the work with the people who do it. If someone has requested a change, try carrying on with exactly that change. If the setting has changed, try using the current offering there even if nobody has asked for more. Locate the step that fails, takes extra work or could now be improved. Describe what the participants need to do there, with whom and by when. Where you must start from records or plans, check your interpretation with those affected when possible. Identify the evidence of an adequate result and the parties whose acceptance matters. Check which inputs and configurations the provider supports now, how it delivers and helps, what it excludes and which duties continue. Check operating practice and any terms already agreed as well as the sales description.
 
 Ask separately what the present case needs and what a later customer or performer might receive. The second result might be a reusable component, an extension, a delivery method, a training contribution or no common change. Treat it as a candidate until its scope and provision are supported. A local success does not select its shared form.
 
@@ -100,7 +100,7 @@ State how local work can proceed and what was decided or remains open about shar
 
 Leave the receiving participants able to recognize what was decided, what remains uncertain, who supplies the next contribution and what change reopens the decision. A short agreed explanation can suffice.
 
-Return recurring practice results to the general knowledge they test. If the proposed way of supplying the offer fails under its stated conditions, establish which assumption failed. Does it concern this family or the reason for expecting repeatability across families? Revise the claim at the scope the finding warrants. Before admitting a local exception, ask whether the claim already covered it.
+Return recurring practice results to the general knowledge they test. If delivery fails under the stated conditions, compare what the method required with what happened (CUST.Reference §6). Trace any defeated assumption into the advice for this family and for others that depend on it. If the cause is still open, distinguish the failed prediction from its possible explanations. Revise the claim at the scope the finding warrants. Before admitting a local exception, ask whether the claim already covered it.
 
 ### CUST.1:5 - Archetypal Grounding
 
@@ -127,7 +127,7 @@ The examples emphasize observable delivery. Less tangible service results requir
 ### CUST.1:7 - Conformance Checklist
 
 - Can the participants distinguish the customer's result from the proposed common result?
-- Have the requirements for the customer’s work, including assistance and continuing support, been established for the proposed or actual use?
+- Can the customer do their part in the proposed or actual use? What assistance and continuing support would that take, and what have the parties agreed to supply?
 - Do those making promises have the required contributions and authority?
 - Can customers make and obtain support for the changes they were promised, on the information and with the means available to each side?
 - Does the selected combination have compatible conditions, resources and evidence?

@@ -6,9 +6,9 @@
 
 ### C.29.1:1 - Problem frame
 
-**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. The difficulty is whether the correspondence preserves the operation, distinction or condition on which that result depends. Before losing the original inputs, decide what to keep for the next calculation or the next person who may change it.
+**Use this when** you have two mathematical accounts of a working situation, or a proposed change of representation, and want to carry a result from one to the other. For example, an inventory total may give the number of items recorded as on hand. To tell whether you can reserve another item, you may also need to know how many have been promised. Check which operations you can perform in the new account and which conclusions you can still justify. Before losing the original inputs, decide what to keep for the next calculation or the next person who may change it.
 
-Mathematical Lens Use, C.29, covers choosing a mathematical account and returning its consequence to a working question. Within that broader use, this pattern develops transfer of a mathematical result: construct the correspondence, compare the relevant operations, and obtain a consequence that survives the change. The work is to establish when a result obtained in one account can serve as an answer or premise in the other.
+Mathematical Lens Use, C.29, covers choosing a mathematical account and returning its consequence to a working question. Within that broader use, this pattern develops transfer of a mathematical result: construct the correspondence and compare the operations to establish which results of one account can serve as answers or premises in the other.
 
 **What changes in practice.** Identify what the inputs to a familiar formula represent and check whether its conclusion still holds after the change. A first useful result can be an equality, a sufficient bound or two allowed cases that look the same in the new account yet give different answers. If each case requires its own exact answer, you have to tell them apart. If any one of several actions will do, try finding one that works in both. To guarantee success, it must work in every case the performer still cannot distinguish (§4.4). How much more would you need to know? A single comparison may suffice. You may also be able to answer a narrower question with the information you have.
 
@@ -44,7 +44,7 @@ The central question is: **what can be concluded in the receiving account, and r
 
 ### C.29.1:4 - Solution
 
-**What will we have to answer or do, and when? Which result might carry over? What represents what? Does it matter whether we act or translate first? What could look the same and need different answers? Which conclusion survives? Can we use it in the original work? If we change the question, what must we still be able to recover?**
+**To recall the transfer.** Start from the next use. Match the inputs, operations and results. Try both orders of calculation and translation. Where cases now look alike, try one answer across the entire group. To refute exact recovery, find two that require different answers. Carry back the result you can justify. Keep enough to answer again after any changes you have undertaken to handle.
 
 An existing map or proof can supply several steps. A counterexample can send the work back to the choice of representation. A sufficient bound can end the inquiry before an exact answer is constructed.
 
@@ -52,20 +52,20 @@ An existing map or proof can supply several steps. A counterexample can send the
 
 What difference will the answer make? Do you need to [check permission once or keep updating it](61-c-29-1---mathematical-result-transfer.md#c29151---transfer-a-reservation-update-to-available-stock), [evaluate one option or find a best one](61-c-29-1---mathematical-result-transfer.md#c29152---separate-route-cost-minimum-cost-and-a-relaxation-bound), [check a limit at one time or guarantee it throughout a period](61-c-29-1---mathematical-result-transfer.md#c29153---change-temperature-coordinates-then-choose-what-can-be-forgotten)? To offer a plan you may also have to produce one that achieves the reported result.
 
-Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Can you reproduce the relevant step? Use the existing derivation or recover what a final formula omits (B.5:4.2–4.3). Choose the direction of transfer.
+Recover the source result, allowed inputs, meaning of quantities, operations or relations, premises and conditions of use. Follow the step you will use in the existing derivation, or reconstruct it if needed. Find where each relevant premise lets you perform the operation or interpret its result. With only the final formula, recover the missing argument (B.5:4.2–4.3). For an unfamiliar entry, [trace how it was produced](60-c-29---mathematical-lens-use.md#c29414---from-a-representation-back-to-the-work-then-to-another-use). Choose the direction of transfer.
 
 | Intended use | Correspondence to establish |
 |---|---|
-| Represent a source result in another account | Source inputs and steps have receiving counterparts, with the needed conclusion preserved. |
+| Represent a source result in another account | Match each required input and step. Establish which result in the second account expresses the conclusion you need. |
 | Calculate in another account and answer about a source input | The receiving calculation, applied to that input's representation, returns the sought source quantity or a justified bound on it. |
 | Choose a receiving solution and carry it back as an action | The selected receiving solution has an allowed source counterpart, and the returned counterpart has the claimed properties. |
-| Transfer a theorem to an entire receiving domain | The theorem's premises and inference steps survive, and the domain claimed in the conclusion is covered. |
+| Transfer a theorem to an entire receiving domain | Show that the premises hold, that the proof steps are valid there and that the argument covers the claimed domain. |
 
 The last two uses require more than mapping source cases forward. A relaxation can give a bound even when its solution cannot be carried back (§4.5).
 
 #### C.29.1:4.2 - Construct the correspondence from the required distinctions
 
-What variable, relation or operation might carry the answer? Map allowed source cases X into receiving representations Y. Explain the map F in working terms. Starting from the required answer, write down which source differences it depends on and which new quantities you could actually obtain.
+**Devise a summary or test one you were given.** Start with an allowed case. Try varying an input on which a step in the calculation relies. Follow any changes it forces in the other inputs. For an exact answer, a change in the required value means the recipient must be able to tell those cases apart. For a choice of actions, check instead for an action that works in all the cases they cannot distinguish (§4.4). Try representing just the difference they need, then check it on all the permitted cases. To decide whether one more item can be reserved, begin with the comparison between stock and reservations (§5.1). For a proposed representation, take the allowed source cases `X` and work out which value in `Y` each would give. Call the rule `F` when it gives one value per case. Explain how the recipient would get those values.
 
 Calculate F on source cases. Which ones merge? Try expressing the receiving operation with what remains. Does an omitted quantity cancel? Would a comparison or difference suffice? When changing the quantity changes the answer under the same summary, use §4.4.
 
@@ -73,7 +73,7 @@ Calculate F on source cases. Which ones merge? Try expressing the receiving oper
 * **Several representations per case.** Use the relation explicitly. Selecting one per case needs its own justification. For a coordinate change, construct the inverse if the receiver needs the complete source state.
 * **Where the map applies.** Derive the domain of each operation and check where the correspondence assigns a unique value. If several values remain possible, what selects one, or does the answer hold for all of them? A receiving value outside F(X) needs further grounds before you treat it as possible in the source ([§5.4](61-c-29-1---mathematical-result-transfer.md#c29154---return-a-rational-result-from-a-real-number-construction)).
 
-Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For a conclusion, preserve the property it uses in the required direction. Give the correspondence as a formula, table, diagram or familiar map.
+Moving from a part to its whole changes the subject. To compare levels of model abstraction, fix the question and interpretation and compare the possibilities each model admits (B.5.MR). For example, to use a guarantee from a model admitting more cases, show how each case at issue corresponds to one it covers. For any such case, show how passing the test in the model establishes the promised result for the original use. To carry a proposed solution back, find a way to realise it by varying only what the original problem lets you choose (§4.5). For a guaranteed plan, find rules that work together throughout the required range using only what each performer can know at each choice (§4.4). Give the correspondence as a formula, table, diagram or familiar map.
 
 #### C.29.1:4.3 - Compare performing and representing in both orders
 
@@ -147,7 +147,7 @@ Express q in the retained variables. If the others drop out, you have g. Two all
 
 **What extra information would suffice?** Within each summary value separate cases giving different answers. If you know which question to answer and still have the inputs, try keeping the answer itself. A yes or no needs at most two marks. What could you actually learn before recording it?
 
-With only traces left, take two plausible histories giving different answers. Who could have observed or recorded the difference? For an actual finding require at least one compatible history and agreement among all that fit. For a guarantee check every possible finding, including silence if a reading can be missing.
+With only traces left, reconstruct one history that fits. Try changing the event in question while accounting for the same entries. Look for a witness or a record from the point where those histories diverge. For an actual finding require at least one compatible history and agreement among all that fit. For a guarantee check every possible finding, including silence if a reading can be missing.
 
 **Which readings should I keep?** Could the conflicting cases also give the same extra evidence? Then revise the evidence or limit the claim. Two readings together can distinguish cases neither separates alone. Check feasible combinations (SIE.5 §4.1.1).
 
@@ -163,7 +163,7 @@ For any listed interval `[a,b]`, answer yes exactly when `r(a) ≤ mark ≤ r(b)
 
 **What if each Level must cover consecutive readings?** A code may reuse “outside” below and above an interval. A report in consecutive bands cannot. For `m` disjoint closed intervals separated by gaps, with all intervals, gaps and both outer ranges attainable, the answers change at every transition. You need all `2m + 1` bands.
 
-**Choose the fewest bands for the work.** Take a nonempty finite ordered list of readings or elementary ranges between allowed cuts. For each, recover the situations that could give it, including measurement error. The recipient gets the band and may have other information by the time they act. Within a proposed band, group the possible situations by what else the recipient will know. Does each group have a response that works throughout it ([C.45 §4.5](151-c-45---design-how-signs-guide-thought-and-action.md#c4545---design-what-to-show-and-what-to-leave-to-the-receiver))? For an exact answer require agreement. Apply this test to all promised uses. Where one choice must serve several, check the combined requirement.
+**Choose the fewest bands for the work.** Take a nonempty finite ordered list of readings or elementary ranges between allowed cuts. For each, recover the situations that could give it, including measurement error. The recipient gets the band and may have other information by the time they act. Within a proposed band, group the possible situations by what else the recipient will know. Does each group have a response that works throughout it ([C.45 §4.5](151-c-45---design-how-signs-guide-thought-and-action.md#c4545---design-what-to-show-and-what-to-leave-to-the-receiver))? For an exact answer require agreement. Apply this test to all promised uses. Where one choice must serve several uses, keep only responses that work for all of them together in every situation in the group.
 
 Start at the lowest reading. Extend the band as far as that test allows. At the first failure, cut just before the failing addition and start again with it. A failure even on one elementary range calls for a finer observation, other information or a change in the available responses. A larger band cannot repair it.
 
@@ -199,7 +199,7 @@ Before testing *j*, compare the extremes left by each answer. For a pass, does `
 
 Halving takes at most `⌈log₂ n⌉` evaluations for *n* ≥ 1. Add two for the extremes and at most two for the final comparisons. Can you afford those calculations and still obtain and use the observation? If you stop after finding a feasible option in the all-fail case, you can offer it even if optimality remains open. For a yes or no verdict that can only improve, compare verdicts directly (C.39.MC §4.4.1). With linked outcomes, check the cases that can actually occur and what each observation can reveal.
 
-**Which earlier trials would settle a new choice?** Now take the possible fixed rules as rows, cases as columns and yes or no decisions as entries. To guarantee the answers in advance, choose trials separating every pair of rules that disagree on a required case. Otherwise the same trial results allow different decisions there. If the trials separate every such pair, all rules fitting the observations agree on the required decisions. To find who chose the rule, trace the selection itself (A.6.RCD §4.5a).
+**Which earlier trials would settle a new choice?** Now take the possible fixed rules as rows, cases as columns and yes or no decisions as entries. For each pair of rules that disagree on a required case, mark the trials on which they predict different decisions. To guarantee the answers with a fixed set of trials, cover every such pair with at least one trial marked for it. Check that you can carry out and read the selected trials together in time. A missed pair could give identical results on the selected trials and different decisions on the required case. For trials already run, check the actual inputs and establish that the same rule applied throughout. A change of rule calls for a different table. Keep the rules that agree with the observations. If none fit, revisit the evidence and assumptions. If any fit, their agreement settles the decisions they all predict alike, even if the trials could not guarantee an answer in advance. To find who chose the rule, trace the selection itself (A.6.RCD §4.5a).
 
 **What could I leave out because I will learn something later?** Now a later report can rule out some possibilities. I can make one mark based only on what I observe now. I must answer exactly from the mark and report. I know the finite table of possible observations, reports and required answers. Include silence if possible. Neither my actions nor the mark affect the report or required answer.
 
@@ -341,7 +341,7 @@ An integer minimum-cost flow solver accepts this graph. For a small graph, flip 
 
 **Before handing over the records**, partition the contributors according to distinctions a later question may require (§4.4.1). For a sum in a common unit, report each group’s subtotal if known. The recipient can add these for any union of groups. A rule cutting through a group may require finer records.
 
-**Suppose only the grand total R is known.** Recover the possible contributions from each group before imposing R. Combine independent groups by adding each attainable subtotal from one to each from the other. This works when every combination is possible. If the choices depend on each other, retain only combinations that meet those dependencies.
+**Suppose only the grand total R is known.** Before using R, find how a contributor is credited. If several items must stand or fall together, first count what those items can supply together (§5.9). Work out the possible subtotals for each group under its own rules. Combine independent groups by adding each attainable subtotal from one to each from the other. This works when every combination is possible. If the choices depend on each other, retain only combinations that meet those dependencies.
 
 For independent groups, find the attainable sums A inside the selection of interest and B outside. An empty collection contributes zero. For finite lists keep exactly
 
@@ -447,9 +447,9 @@ This query count is exact in the worst case if all grades can be at their lower 
 
 ##### C.29.1:4.4.3 - How many sources should I ask when recommendations can differ?
 
-After a change of requirements some sources may still be using obsolete instructions. How does the number of recommendations you need change if reliable sources must agree? Separate **what would work** from **what the sources can recommend**. Use the calculation below when one suitable method will do, even if nobody named it.
+When the user's task or the means available change, some sources may still be recommending methods for the old situation. The rules on what they may recommend can change separately. How does the number of recommendations you need change if reliable sources must agree? Separate **what would work** from **what the sources can recommend**. Use the calculation below when one suitable method will do, even if nobody named it.
 
-**Set up the comparison.** Start with a finite list of methods. For each possible case record the nonempty set `G` of methods that would work. If one works in every case, use it without asking. Otherwise make one row per case and permitted agreement in that case. Put `G` beside the set `R` of replies a reliable source may give under the agreement. Require `∅ ≠ R ⊆ G`. Within a row the reliable sources can give any combination of replies from `R`. To require unanimity, give each possible common reply its own row with a singleton `R`.
+**Set up the comparison.** Start with a finite list of methods. In each possible case, test what every method requires and what its user could achieve. Collect the methods that would work in `G`. If any case has none, more advice alone cannot guarantee a solution. In the calculation below each `G` is nonempty. If one works in every case, use it without asking. Otherwise make one row per case and permitted agreement in that case. Put `G` beside the set `R` of replies a reliable source may give under the agreement. Require `∅ ≠ R ⊆ G`. Within a row the reliable sources can give any combination of replies from `R`. To require unanimity, give each possible common reply its own row with a singleton `R`.
 
 You know this finite table. Choose the sources together before any reply. You can ask any source once. Each request costs the same. Each source asked names one method. For every row, any set of up to `k` sources may be unreliable. Allow all combinations of their replies from the full list, including imitations of reliable replies. All replies arrive in time. You learn only who was asked and what each replied. Minimize the worst-case number of requests that guarantees a suitable choice. Check separately what it takes to arrange agreement, compute the rule and use it in time.
 
@@ -490,7 +490,7 @@ Return to [§5.5](61-c-29-1---mathematical-result-transfer.md#c29155---how-many-
 
 #### C.29.1:4.5 - Derive the consequence in the strength that survives
 
-Derive the receiving consequence from the comparison.
+Take the result back to the work. If someone needs only to decide whether a limit can be met, try a bound first. For an actual plan keep enough of the construction to show how the required outcome can be achieved.
 
 For an exact calculation, substitute the represented inputs and derive the receiving output. When returning an answer, express it in the quantity originally asked for. For a transported derivation, identify which premises and inference steps are covered. For an identity built from compositions of the compared operations, apply the comparison at each step. Equality of the source results gives equality of their images, hence the receiving identity on represented inputs. If a proof also uses order, division or an existence premise, establish how that contribution applies in the receiving account. A quantified claim depends on the cases over which it ranges.
 
@@ -500,7 +500,7 @@ When the exact queried value is not determined, construct the values compatible 
 
 For the threshold q ≤ b, an upper bound U(y) ≤ b establishes the threshold for every compatible case. A lower bound L(y) > b excludes it for every compatible case. When L(y) ≤ b < U(y), the enclosure alone leaves the answer open for one unspecified case. Its bounds can include unattainable values. To establish that the retained information cannot decide the threshold for that case, exhibit a compatible case meeting the limit and another exceeding it, or prove both outcomes are possible. C.16.IR applies this test to quantities inferred from readings. A single permitted case above b already refutes a guarantee that every case meets it.
 
-Preserve the domain, units and relevant time of the comparison. A bound for one sampled instant can settle the decision for that instant. To guarantee a condition throughout a period, also establish what can happen between samples.
+Make the comparison for the required cases and times, converting the quantities to the same scale and units where needed. A bound for one sampled instant can settle the decision for that instant. To guarantee a condition throughout a period, also establish what can happen between samples.
 
 A relaxation offers another useful transfer. Let S be the allowed source solutions, let T be receiving solutions, and suppose every solution in S has an image in T with the same cost. If the receiving account permits additional solutions, minimizing there can give a lower bound on the source minimum. When the minima exist:
 
@@ -597,7 +597,7 @@ The operation conditions also agree: U is defined exactly when F(n,r) ≥ 1, whi
 
 For n = 5 and r = 2, the source becomes (5,3), and the display moves from 3 to 2. After k reservations, the same reasoning gives available stock a − k, for integer 0 ≤ k ≤ a. Each intermediate reservation is allowed; the next reservation at k = a is not.
 
-**Returned result.** Available stock is sufficient to decide and update this reservation operation. It does not determine n and r separately: (5,2) and (7,4) both give a = 3. If the next question asks how many items are reserved, retain that distinction. If the next operation is shipment or cancellation, recover its definition and compare it separately. Correct transfer of the reservation equation does not establish that a physical stock count is accurate. Return to [§4.3](61-c-29-1---mathematical-result-transfer.md#c29143---compare-performing-and-representing-in-both-orders) for the new update and [§4.4](61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer) for the distinctions to keep.
+**Returned result.** Available stock is sufficient to decide and update this reservation operation. It does not determine n and r separately: (5,2) and (7,4) both give a = 3. If the next question asks how many items are reserved, retain that distinction. If the next operation is shipment or cancellation, recover its definition and compare it separately. Before relying on an actual display, check the display rule. If possible, trace a reservation made while the stock on hand stayed fixed. Check which total the display reads and when it updates. Establish separately how the count of physical items was checked. Return to [§4.3](61-c-29-1---mathematical-result-transfer.md#c29143---compare-performing-and-representing-in-both-orders) for the new update and [§4.4](61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer) for the distinctions to keep.
 
 #### C.29.1:5.2 - Separate route cost, minimum cost and a relaxation bound
 
@@ -618,7 +618,7 @@ The equality holds because the same continuation is available after both alterna
 
 **Change the compatibility premise.** Now r is allowed only after q; taking p consumes a permission needed for r. The two arrivals at B have the same location but different permitted continuations. The allowed complete route is q followed by r, with cost 6.
 
-The arithmetic min(1,4)+2 = 3 still holds. Its use as the attainable minimum fails because its selected prefix p cannot be followed by r. Equality of locations did not preserve route composition.
+The arithmetic min(1,4)+2 = 3 still holds. Its use as the attainable minimum fails because its selected prefix p cannot be followed by r. Recording just the location at B hid the loss of permission after p.
 
 Repair the state at B by retaining whether the continuation permission remains. Let p arrive at (B,0) and q at (B,1). Only (B,1) has the r transition to C. Minimizing over the allowed complete routes in this expanded account yields 4 + 2 = 6. Returning q followed by r supplies an allowed source witness.
 
@@ -701,7 +701,7 @@ Compute rational bounds:
 
 Squaring is increasing on the positive reals, so the root lies between those endpoints. Choose the rational setting `x = 1.414` and check the requested result: `|x² − 2| = 0.000604 ≤ 0.01`. The returned setting and its error calculation answer the original question. C.29.2 develops a procedure when obtaining such bounds requires one.
 
-Now change the requirement to a rational setting with `x² = 2`. Suppose `x = p/q` is in lowest terms, with integers p and nonzero q. Then `p² = 2q²`, so p is even. Substituting `p = 2r` shows that q is also even, contradicting lowest terms. The real root therefore has no rational counterpart. Return that obstruction; the requester can retain a tolerance or change the allowed number domain.
+Now ask for a rational setting with `x² = 2` exactly. Suppose `x = p/q` is in lowest terms, with integers p and nonzero q. Then `p² = 2q²`, so p is even. Substituting `p = 2r` shows that q is also even, contradicting lowest terms. The real root therefore has no rational counterpart. Report that obstruction. For a revised task, check whether the calculation can use a rational approximation within tolerance or accept a setting from a larger domain containing the root.
 
 The extension supports a useful approximation and an existence argument in the larger domain. Which result can be returned depends on the requested property and the allowed source settings. Check the range of the correspondence in [§4.2](61-c-29-1---mathematical-result-transfer.md#c29142---construct-the-correspondence-from-the-required-distinctions) before carrying an existence claim back.
 
@@ -795,11 +795,11 @@ Can a tighter first bound of 6 help us certify eight? The rightmost remaining en
 
 **Bias toward convenient summaries.** Aggregates are easy to display and compute. Test them against the receiving question by constructing cases with the same aggregate and different answers. In the thermal case, the mean is sufficient for mean evolution and at α = 1/4 leaves the later maximum open. At α = 1/2 the mean determines both temperatures after one update.
 
-**Bias toward familiar structure.** A recognized matrix, graph or algebra can make a proposed correspondence feel established. Recover the represented participants and operation conditions before applying its theorem. The route graph needs permission state when permission changes continuation.
+**Bias toward familiar structure.** A recognized matrix, graph or algebra can make a proposed correspondence feel established. Pick a step of the argument. Find how the practitioner could take it in the case at hand and check what could prevent it. For a link in a graph, identify the participants and the rule for drawing it before reasoning about a route. The route graph needs permission state when permission changes continuation.
 
 **Bias toward exact answers.** Insisting on reconstruction of every source detail can hide a cheaper sufficient answer. Derive a bound over the compatible cases and compare it with the decision threshold. If the bound crosses the threshold, a tighter argument may still settle it. Establish which threshold outcomes the compatible cases can actually attain before claiming that both are possible.
 
-**Bias from machine-generated fluency.** An AI can produce a plausible mapping and a correct algebraic simplification while omitting the premise that connects them. Ask a contributor for the domain, operation comparison and returned conclusion. Use subject expertise to assess an unfamiliar proof; a persuasive explanation does not settle its premises.
+**Bias from machine-generated fluency.** An AI can produce a plausible mapping and a correct algebraic simplification while omitting the premise that connects them. Have the contributor perform one step in both accounts and justify the comparison over its claimed domain. Trace the result back to the original task. Try a counterexample by changing something the new account leaves out. Use subject expertise to assess an unfamiliar proof; a persuasive explanation does not settle its premises.
 
 
 ### C.29.1:7 - Conformance Checklist
@@ -812,7 +812,7 @@ These checks concern a claimed use of mathematical transfer. Recognition of a pr
 | CC-C29.1-2 | The transfer argument SHALL identify the source inputs, relevant operations and premises, including operation conditions that affect the conclusion. Recover a missing source rule before relying on its transfer. |
 | CC-C29.1-3 | The account SHALL define the correspondence on the domain used by the conclusion and explain the meaning of its relevant values. A conclusion outside the represented domain needs a further argument. |
 | CC-C29.1-4 | An exact operation-transfer claim SHALL be supported by the comparison in C.29.1:4.3 over its stated domain. Include availability or return conditions when the receiving use depends on them. |
-| CC-C29.1-5 | For each reachable summary, an exact answer recovered from it SHALL equal the requested value in every source case it represents. For one guaranteed action, justify a choice that meets the requirement in every case compatible with the information available to its performer. A bound or a set of possibilities needs the corresponding coverage argument. |
+| CC-C29.1-5 | For each reachable summary, an exact answer recovered from it SHALL equal the requested value in every source case it represents. For one guaranteed action, justify a choice the performer can carry out to achieve the intended effect in every case compatible with the information available to that performer at the time of choice. A bound or a set of possibilities needs the corresponding coverage argument. |
 | CC-C29.1-6 | A bound or approximation claim SHALL explain why it covers the allowed cases, the direction of its inequality and the subsequent error propagation needed by the receiving use. |
 | CC-C29.1-7 | A returned receiving solution claimed to be feasible in the source SHALL identify an allowed source counterpart with the stated properties. For a route promised to actual performers, these include the access and capabilities its steps require. A relaxation optimum alone supplies no such counterpart. |
 | CC-C29.1-8 | The returned conclusion SHALL retain its answer-changing assumptions and distinguish the result obtained from the further work still needed. A physical application includes the physical premises; a changed premise reopens the dependent comparison. |

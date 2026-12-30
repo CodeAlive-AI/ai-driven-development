@@ -6,7 +6,7 @@ A salsa team has an exciting rehearsed showcase and is considering a larger fest
 
 The [social dance and live music worked application (MDPE.Application:1)](../../mdpe/48-mdpe-application-1---a-constructed-social-dance-and-live-mus.md) combines characterization, practice architecture, support testing, observation and choice. Its team selects an unfamiliar-partner trial and defers the larger slot. The one-month duration belongs to that example's circumstances.
 
-If this team chooses a probe, arrange the permitted observation with the intended participants, partners and support conditions. Record failures as well as successes, then use the observations in the transfer and scale decision.
+If this team chooses a probe, arrange the permitted observation with the intended participants, partners and support conditions. From the intended social dance, agree what unfamiliar partners must be able to do together. Observe and record where they succeed, lose coordination or recover, and who gets no opportunity to try. Compare the participant mix, room, simultaneous pairs and access to help with the proposed larger event. Identify which demands the probe actually exercised. Use the observations within those limits in deciding about transfer and scale.
 
 | A further question | Method or result to use |
 | --- | --- |

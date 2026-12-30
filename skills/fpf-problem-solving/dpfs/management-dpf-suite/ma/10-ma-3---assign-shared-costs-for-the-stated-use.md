@@ -102,7 +102,7 @@ For a question about an avoidable payment, does its amount or a sufficient bound
 
 ### MA.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**Saving an allocated share by deleting its recipient.** Inspect which payments and opportunities disappear.
+**Saving an allocated share by deleting its recipient.** Compare payments with and without the activity over the same period. For a closure decision, include receipts and opportunities gained or lost (§4.4).
 
 **Calling a convenient driver causal.** Establish the consumption relationship or label the warranted convention.
 

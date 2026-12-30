@@ -1,7 +1,7 @@
 ## GOALS.11 - Build a priority scale for offers and replacements
 
 **Type:** Method pattern.
-**Status:** Draft.
+**Status:** Stable.
 
 ### GOALS.11:1 - Problem frame
 
@@ -78,7 +78,7 @@ More ranks can resolve a shortage of steps. They cannot resolve a demand that a 
 
 1. For one combination, write the comparisons between the **individual options** that gave rise to them. Keep ties demanded by the display itself. Add ties between options solely because the rule cannot yet tell them apart. Count each tie as two comparisons, as in §4.4. Include a display that had to be dropped because it split a category when testing whether finer distinctions could make it work.
 2. Follow a chain back to itself with a strict comparison, or a chain with at least *r* strict comparisons if only *r* ranks are available. When you pass through a group tied in §4.4, recover the comparisons that let you get from the entry option to the exit. Even if you could distinguish every option, the demands alone might force the chain. No refinement of categories can then save this combination.
-3. Otherwise, which comparisons along the chain come solely from giving indistinguishable options the same score? **At least one such pair must be separated.** If all those ties remain, every step of the chain still holds. Look for facts you are entitled to use that would separate one of those pairs in time. One fact may separate many pairs. Rebuild the categories with that distinction and try again. A difference the scale can use does not oblige it to give two different scores.
+3. Otherwise, which comparisons along the chain come solely from giving indistinguishable options the same score? **At least one such pair must be separated.** If all those ties remain, every step of the chain still holds. Look for facts the rule may use in time to separate one of those pairs. If you need a starting point, take the offers in the pair back to the requirements that gave rise to the comparisons. What differed in the terms of use or in what the offers could supply? Who could establish such a difference from the records or the work itself before scoring? One fact may separate many pairs. Rebuild the categories with that distinction and try again. A difference the scale can use does not oblige it to give two different scores.
 
 **Which facts shall we ask for?** Suppose there is a finite list. Within each original category, two options will still be in the same category exactly when they agree on every fact we use. If the rule can use a derived fact but not its inputs, take that fact as a whole. Can you obtain and combine the inputs in time, and who is entitled to do so?
 
@@ -86,7 +86,7 @@ Try adding each of the facts that can break the chain, one at a time in separate
 
 #### GOALS.11:4.6 - Take the priorities back to the work
 
-The order calculation is exact for fixed sets and comparisons. Different situations need not occur together for their demands on the same standing rule to conflict. But can every situation used in the argument still arise **under that rule**? If the priorities themselves change what gets offered or attempted, reconstruct the reachable choices under each proposed rule. A conflict confined to cases the rule prevents cannot refute it. Check what the prevention itself costs the recipients.
+The order calculation is exact for fixed sets and comparisons. Different situations need not occur together for their demands on the same standing rule to conflict. But can every situation used in the argument still arise **under that rule**? Start before the first offer. Follow the responses each proposed rule allows, including declining or waiting. After each response work out which jobs, evidence and time would still be available for the next choice. Use actual booking or submission terms to rule out a sequence. A conflict confined to cases the rule prevents cannot refute it. Check what the prevention itself costs the recipients.
 
 If the scale fails, ask which decision it would be better to make separately. Could you show the whole set and test a proposed replacement on its merits? If someone can authorize exceptions, include those choices too. If the scale works, check with the performer how the promised [range can actually be supplied](../cust/17-cust-4---configure-a-customer-solution-and-place-differentia.md#cust4421---what-can-the-customer-choose-before-they-know-the-final-variant) and what [choices the implementation preserves](../../engineering-dpf-suite/cad/13-cad-3---construct-a-jointly-admissible-command-domain.md#cad344---construct-a-continuation-not-only-one-permitted-command). Can the customer exercise the right while it is useful?
 
@@ -98,7 +98,7 @@ If the scale fails, ask which decision it would be better to make separately. Co
 
 Now suppose the shop is allowed to rank jobs only by the time left until collection, with every order due today having less time left than any order due tomorrow. The clerk obtains the time both batches became available for scheduling and each promised collection time, and passes on the interval. The press can give priority to the shorter interval even if it may not rank customers by either time separately. If the clerk obtains the second time only after assigning the slot, return to §4.5: this distinction would arrive too late.
 
-**The draft on offer (§§4.3–5).** In [the editor’s choice](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md#goals1052---may-the-assistant-replace-its-answer), the full draft with the extension must beat the complete shorter one at first, yet the editor wants to be able to switch to the shorter one. The resulting conflict survives even with a distinct category for every draft. Change what is shown or use a separate condition for the switch.
+**The draft on offer (§§4.3–5).** In [the editor’s choice](19-goals-10---design-how-goal-measures-guide-the-choice-of-work.md#goals1052---may-the-assistant-replace-its-answer), the full draft with the extension must beat the complete shorter one at first, yet the editor wants to be able to switch to the shorter one. The resulting conflict survives even with a distinct category for every draft. If the editor agrees, offer both complete drafts initially. To keep the original offer, propose allowing a switch on request when the shorter draft preserves both prices and their applicable limitations (GOALS.10 §5.2).
 
 **Who can stop the revisions (§§4.4, 4.6)?** This time either complete draft may already be in use, independently of its score. Only those two drafts are eligible and their scores stay fixed. Each time the editor receives a draft, the service holds it for five minutes. Up to and including the end of the fifth minute the editor may request a switch exactly when the other draft scores at least as high. The service takes ten minutes to supply the replacement. The same terms apply again. Without a timely request the service delivers the current draft. Delivery takes another five minutes and must finish within 25 minutes of first showing the editor a draft.
 

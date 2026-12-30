@@ -12,7 +12,7 @@ Begin with the operation whose cost or reliability matters. Find what the reader
 
 The result is a repaired notation with a reason to prefer it for the intended work, or a decision to retain the existing form. A useful diagnosis may instead identify missing subject knowledge, an unavailable operation or inaccessible content that a notation change cannot supply.
 
-The reader needs the subject criterion for a correct result and enough knowledge of the existing notation to inspect its interpretation. NOT.1 supplies a missing use requirement; NOT.2–.3 supply formation and interpretation. A sketch and a worked comparison can be enough for a local repair.
+The reader needs the subject criterion for a correct result and enough knowledge of the existing notation to inspect its interpretation. NOT.1 helps identify the operation readers need to perform and the distinctions it depends on; NOT.2–.3 supply formation and interpretation. A sketch and a worked comparison can be enough for a local repair.
 
 Keep a sufficient familiar form when no consequential reading or change difficulty is present. If the underlying account is wrong, repair that account. Use EXD.1–.3 when the needed work is to construct an explanation; use the instructional method appropriate to the missing capability when the reader cannot yet perform the required subject operation.
 
@@ -40,7 +40,7 @@ The repair also has to separate expression from assistance. An author can explai
 
 #### NOT.7:4.1 - Locate the operation and its failure
 
-Identify the operation at issue and the conditions under which a reader must perform it. For a claim about the work imposed by the notation, follow its reading and editing rules. For a claim about a reader’s difficulty, recover what the reader actually did, including what they looked for, the references they followed and where their answer or edit went wrong.
+Identify the operation at issue and the conditions under which a reader must perform it. For a claim about the work imposed by the notation, follow its reading and editing rules. For a claim about a reader’s difficulty, recover what the reader actually did, including what they looked for, the references they followed and any mistake, delay or extra work even when the final result was right.
 
 The available editing operations can settle a design question directly. If values can only be changed one field at a time, changing one shared parameter requires one edit and changing the same value in n independent fields requires n edits. Time taken and mistakes made by readers require evidence of their use. When plausible responses could lead to different repairs, observe the operation under the intended conditions or state the remaining uncertainty.
 
@@ -52,7 +52,7 @@ Keep the intended result in view. If the reader has correctly recovered the nota
 
 Describe the burden through operations: repeated searching, uncertain grouping, reconstruction of an unstated dependency, simultaneous retention of distant values, or many edits for one intended change. Establish which operations the form requires and which the reader chose in the observed case, when that case is the subject.
 
-**Where does the extra work first arise?** Are they searching again, holding a result in mind or repairing another entry? What would they need within reach at that point? Look for it in the expression, the rules the reader knows and the operations their tools offer. Can they get it another way under the same conditions?
+**Where does the extra work first arise?** Trace one reading or edit. At each return to an earlier entry, identify the value or link the reader still needs. For a step performed without looking back, check what the reader has to remember. Try obtaining that information directly from the expression, a known convention or an available tool under the same conditions.
 
 Try a change that would separate two possible causes. If the relation is already expressed, keep the marks and the reading rule fixed and change what the reader can see together. Which search or act of recall would that remove? A change to the editor may suffice. If the same expression and context would still fit two different dependencies, find what distinguishes them in the work before devising a sign for the difference. If the reader needs both a new sign and an explanation of its use, assess that combination (§4.4).
 
@@ -62,7 +62,7 @@ Retain successful uses of the current form. They identify what the repair must p
 
 #### NOT.7:4.3 - Construct a change at the source of the burden
 
-What does the reader have to reconstruct? Can the writer show it at the point of use? Can a tool recover it from the expression when needed?
+Try placing the missing result or relation at the point of use. To see if a tool can supply it, derive it from the available entries and their rules. If different dependencies fit the entries, try an allowed edit on each reading. If no single update serves all the readings, obtain the missing distinction from the author or the work before automating that edit.
 
 **Which occurrences should change together?** Trace each to the decision, definition or observation it expresses. If two rules fit the current values, try a later change that would separate them. Check the source or ask the person who can settle the question. If the choice belongs to a later user, keep both options available. Try changing how the notation names the occurrences or how the editor selects them. What can the reader still edit separately? Compare what each alternative asks the reader to do. The following constructions give starting points.
 
@@ -76,7 +76,7 @@ What does the reader have to reconstruct? Can the writer show it at the point of
 
 A local label, grouping mark or rearrangement can suffice. Use NOT.4 when an expression transformation needs a preservation argument, NOT.5 when the alternative omits distinctions, and NOT.6 when both forms will remain in joint use.
 
-Keep the alternative small enough to inspect. If construction reveals that the original question was wrong or incomplete, revise the requirement through NOT.1.
+Keep the alternative small enough to inspect. If construction reveals that the original question was wrong or incomplete, return to NOT.1 and try the newly identified operation or case with the proposed notation.
 
 #### NOT.7:4.4 - Preserve what the work needs from the expression
 

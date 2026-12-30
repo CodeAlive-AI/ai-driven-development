@@ -61,7 +61,7 @@ Use [FPF A.2.8][DUTY] to establish whether a particular duty exists. Use [FPF A.
 
 #### FDM.1:4.3 - Relate descriptions and resources to the position
 
-Identify what each source describes, the time it concerns and any limitation affecting reliance. Accounts of the same position can differ in date, purpose or evidential support. Check which difference could change the answer.
+Starting with a disputed entry, use the field definition and follow the entry back to the calculation or act that produced it. Compare the dates of that act, its recording and any change it represents. Identify what each source describes and any limitation affecting reliance. Accounts of the same position can differ in date, purpose or evidential support. Check which difference could change the answer.
 
 When the question concerns resources, establish what the party can use at the required time. Hold the claim fixed and vary what the party has received and can spend. Then hold those resources fixed and ask what the terms still require. If the answers can vary separately, establish each from its own grounds (§5). Before relying on a displayed balance, check what it measures, when and subject to which restrictions, including any obligation to account for someone else’s money.
 
@@ -77,7 +77,7 @@ Use FDM.3 when the question needs conditional events and flows. Use FDM.4 when i
 
 Suppose a lender considers advancing 100 to a borrower. The example stipulates currency, valid agreement formation and terms under which successful funding creates a position with 105 due on day 30. Identify the lender’s right, the borrower’s duty and the proceeds made available on funding.
 
-The lender has a score of 0.72 produced by a scoring method. To interpret it as a probability, establish the meaning and scale the method assigns to it. Establish the decision from its record and the repayment duty from the operative terms and evidence of funding.
+The lender has a score of 0.72 produced by a scoring method. Read the model’s output definition. It might give a rank or a probability for a specified event over a stated period. To judge how well the latter predicts that event, compare with outcomes for the relevant cases. Establish the decision from its record and the repayment duty from the operative terms and evidence of funding.
 
 Suppose the signed arrangement also obliges the lender to advance funds once a specified condition is met. This is a separate pre-funding duty under the stipulated terms. It can matter before any disbursement. If formation or the term is disputed in an actual case, report what the uncertainty leaves open.
 

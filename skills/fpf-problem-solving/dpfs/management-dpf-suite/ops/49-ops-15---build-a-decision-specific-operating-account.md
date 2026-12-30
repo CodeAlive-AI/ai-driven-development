@@ -45,7 +45,7 @@ For each quantity needed for the account, make its meaning recoverable. A ratio 
 
 Choose the measure for the decision. For example, cycle times of completed requests describe those requests. To judge progress on all admitted work, include the time the open requests have already spent waiting or in service. A due-date cohort contains work whose deadline falls within the selected period. Open work whose deadline has passed differs from open work whose deadline lies in the future.
 
-Use the following questions only where their answers affect the claim:
+Use the following questions where their answers affect the claim. Follow a case from the population in §4.1 through the work and the records. Compare what counts for the question with what the measurement counts. Where relevant, include cases that never reached the reporting system and check what any service terms cover.
 
 | Question | Consequence for the account |
 | --- | --- |
@@ -59,7 +59,7 @@ Describe uncertainty that matters to the decision. Show which cases remain uncla
 
 #### OPS.15:4.3 - Reconcile source events and subjects
 
-Trace the quantities to the events or observations that establish them. Recover which request, case, configuration, test, resource and result an event concerns. One event can concern several subjects, and one subject can have many events. Use their actual relationships when joining accounts. If the claim or decision depends on which configuration or provider relation held at a particular time, obtain evidence for that interval; a relation record alone may not supply it.
+Trace the quantities to the events or observations that establish them. Recover which request, case, configuration, test, resource and result an event concerns. One event can concern several subjects, and one subject can have many events. Use their actual relationships when joining accounts. If the claim or decision depends on which configuration or provider relation held at a particular time, check when the assignment or installation took effect and what could have changed it by then. A current association alone may not establish which provider served the job or which configuration ran.
 
 For example, a second test attempt may add rig-hours while leaving the number of accepted test packages unchanged. Issuing an invoice for a package and receiving its payment are different events. A release can depend on several test results and a safety decision. Counting these records as interchangeable “completed items” loses the question the account must answer.
 

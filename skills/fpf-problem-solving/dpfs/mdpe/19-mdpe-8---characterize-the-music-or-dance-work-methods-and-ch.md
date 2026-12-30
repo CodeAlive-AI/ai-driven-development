@@ -65,7 +65,7 @@ Revisit a distinction when new evidence changes the question or the answer that 
 
 #### MDPE.8:2.1 - Begin with the question or decision
 
-State the question in the terms of the work. For a decision, identify the choice and who will use the result. For example, ask one of the following.
+If you have only a name or a request such as “save this dance”, follow a performer, teacher or listener through an occasion they would like to keep or make possible. From their account, a record or your proposed occasion, pick out what they need to do or experience and what might prevent it. Check that interpretation against the request. State the question in the terms of the work. For a decision, identify the choice and who will use the result. For example, ask one of the following.
 
 - Which Zouk teaching and partnering change should we trial next?
 - Can this robot–instrument configuration perform the selected material under live tempo changes?
@@ -96,7 +96,7 @@ unknown or unavailable. A score can establish the intended phrase, and a perform
 
 #### MDPE.8:2.3 - Recover the Work and Method that matter
 
-Identify the work and method relevant to the question. For a proposal, describe the work that would use the method. For a past event, establish what its participants did. Look for distinctions such as the following.
+Identify the work and method relevant to the question. For a proposal, describe the work that would use the method. For a past event, match the passage to witnesses or traces of the players’ or dancers’ actions. Compare what they could hear or feel before acting with what they did next. A repeated sequence may fit both following a partner and following a count. To attribute the choice, look for their account or a point where those guides differed. Look for distinctions such as the following.
 
 - who performs the Work, which other participants support it, and which material or descriptions are used;
 - a reusable Method from its MethodDescription and from dated Work;
@@ -120,7 +120,7 @@ A style name can document how a practice was labelled, an archive can preserve i
 
 #### MDPE.8:2.5 - Keep live alternatives and uncertainty visible
 
-Retain competing subjects or explanations when they would change the answer or the next work. A difficulty with a turn could concern individual capability or partner
+To find another explanation, follow the action back to the preparation, signals, space and support it needed. Try accounting for the observation first by a change in the performer’s response and then by a change in what was available. Retain competing subjects or explanations when they would change the answer or the next work. A difficulty with a turn could concern individual capability or partner
 coordination. A change in an artifact could leave the performing method unchanged. Identify what could discriminate the live accounts, using available evidence
 where sufficient. If the evidence leaves a question open, state what remains possible. Treat local recurrence and wider recognition at their respective scopes.
 

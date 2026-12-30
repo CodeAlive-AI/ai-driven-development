@@ -36,7 +36,7 @@ These accounts can use different horizons and revision rules. Their comparison r
 
 Ask what the number is meant to do: describe an expectation, set an ambition, request resources or record an authorization. Identify the relevant participant, period, quantity and assumptions.
 
-Read each number according to how it is used. A document called “forecast” can contain a negotiated spending envelope; a budget can legitimately contain several distinct accounts.
+Follow the figure into the work. Look for the assumptions behind an estimate, the result someone aims to achieve, the resources sought in a request or the act authorizing someone to commit them. Check each use you find separately. A document called “forecast” can contain a negotiated spending envelope; a budget can legitimately contain several distinct accounts.
 
 #### MA.6:4.2 - Give the meanings their own revision and decision rules
 

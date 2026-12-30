@@ -1,7 +1,7 @@
 ## A.21.AU - Put Authority Checks Where They Can Still Govern Action
 
 **Type:** Method
-**Status:** Draft
+**Status:** Stable
 
 ### A.21.AU:1 - Problem frame
 
@@ -21,13 +21,13 @@ The deciding party may lack local facts. Local performers may not see a withdraw
 
 Identify who would do what, for whom, on which object and under which rule. Establish [who can confer, limit or withdraw authority](../05-part-a---kernel-architecture-cluster/18-a-2-8-rt---establish-who-can-require-or-change-what.md#a28rt4---solution). If checking conditions cannot settle an exercise of discretion, obtain the required decision from its holder. Separate permission to decide, to check, to disclose the answer and to act.
 
-What has to be true at request, decision, start, each further use and completion? Include the effect of a change on work already authorised. Find the last point at which the responsible participant can still prevent, alter or safely interrupt the governed action. Work backwards through communication and execution to when the answer must be usable. For a continuing condition, repeat this for the first use a change could affect. If no response after learning of a change can arrive in time, alter how authority takes effect where empowered, protect the transition in advance or restrict the action.
+For the stages that apply, establish what has to be true when someone makes a request, decides, starts, exercises the right again or finishes. Include the effect of a change on work already authorised. Find when the responsible participant can still prevent, alter or safely interrupt the governed action. Check whether acting exactly at the limit suffices. Work backwards through communication and execution to when the answer must be usable. For a continuing condition, repeat this for the first use a change could affect. If no response after learning of a change can arrive in time, alter how authority takes effect where empowered, protect the transition in advance or restrict the action.
 
 #### A.21.AU:4.2 - Construct the evidence available at that point
 
-For each decision maker, try two permitted histories requiring different conduct. Which fact, decision or order of events separates them? Which source can establish it? Can the participant learn it in time within the permitted disclosure? Try sending a narrower decision instead of the underlying facts. Include the action, parties, object version, conditions and period necessary to apply it without enlarging its scope.
+For each decision maker, take a condition of the rule or a decision left to its holder (§4.1). Vary the facts or the decision within the possible histories. When timing matters, try placing the change just before the act and just after it, where both orders are possible. Apply the rule to each history. Trace a difference that affects the available courses to a witness or record capable of establishing it, including the order of events where needed. Check that the decision maker can obtain the distinction in time within the permitted disclosure. Try sending a narrower decision instead of the underlying facts. Include the action, parties, object version, conditions and period necessary to apply it without enlarging its scope.
 
-If the two histories still look alike, ask whether one permitted course meets all duties in both. Include waiting only if waiting itself is allowed and leaves enough time. Check all histories still indistinguishable together. If none share a course, provide an earlier distinction, move the decision or change the arrangement. A local copy of an old answer cannot resolve this. Where several parties choose, try their local rules together under [C.32.LCA §4.4](../09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence). One party may have to select the first alternative to cover a case it cannot distinguish while another must select the second. Check that the choices agree wherever agreement is required.
+If two histories still look alike, start with the courses permitted in one. Eliminate each that fails a duty or violates a restriction in either. Include waiting only if waiting itself is allowed and leaves enough time. Now strike out any course barred in even one of the other histories the person cannot tell apart. If none remains, provide an earlier distinction, move the decision or change the arrangement. A local copy of an old answer cannot resolve this. Where several parties choose, try their local rules together under [C.32.LCA §4.4](../09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence). One party may have to select the first alternative to cover a case it cannot distinguish while another must select the second. Check that the choices agree wherever agreement is required.
 
 #### A.21.AU:4.3 - Compare where to decide and how to keep the result usable
 
@@ -49,7 +49,7 @@ Four theatres must each learn whether they may start a reading. All four request
 
 If the same licence determination covers all four and the rules allow it, one assessment followed by simultaneous delivery may suffice. Now suppose the licence allows one reading in total. Every theatre can learn in time that the licence is valid and still be unable to start on that basis. Reserve the exercise for a specified theatre under a valid allocation, or have one decision settle which request consumes it. Check any obligation to the other theatres again.
 
-Return to the licence covering all four readings. Suppose withdrawal bars new starts but preserves readings already begun. A withdrawal after the common answer and before one start matters for that theatre. The others need evidence of when they began. If withdrawal also ends ongoing use, there must instead be a timely means to end it under the rule.
+Return to the licence covering all four readings. Suppose withdrawal bars new starts but preserves readings already begun. A withdrawal after the common answer and before one start matters for that theatre. For a theatre relying on an earlier start, compare evidence of that start with the effective withdrawal. If both records give only the same minute, look for a common event log. Check how each entry was made. Could a delayed notice put an earlier start after the withdrawal in the log? Use the log order only if it establishes the order that governs the reading. If the order remains open, apply §4.2. If withdrawal also ends ongoing use, there must instead be a timely means to end it under the rule.
 
 ### A.21.AU:6 - Bias-Annotation
 

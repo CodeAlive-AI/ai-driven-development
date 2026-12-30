@@ -8,7 +8,7 @@
 
 Use this pattern when a claim about an assembly, its architecture or its assurance depends on connections among parts, members, phases, portions or outside suppliers. A single arrow can stand for order, mapping, parthood, supply of a resource or several relations at once.
 
-**First useful move.** What change could alter the conclusion, its grounds or the decision? Identify the participants and the relation that could transmit the difference (§4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
+**First useful move.** Take the conclusion or decision at issue. In the design, records or argument, follow a step needed to reach that conclusion. What connects it to earlier work or to another part? Try changing what the connection carries or when it holds. For a supply, trace the input back to its source and try dropping or delaying it. Follow the consequences for the result and its grounds. Check which relations could carry the effect (§§4.2–4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
 **What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
 
@@ -86,7 +86,7 @@ DependencyGraphRepresentation@Context:
   publicationOrViewRef?
 ```
 
-Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To use a finding about the subject, state the correspondence, what it preserves or loses and where it holds. For unresolved questions of mathematical representation, transfer or reliance use C.29.
+Acyclicity, reachability, cutsets, weak links and flow are properties to examine on the graph. To interpret a path, check the rule for drawing each edge against what the participants can supply, use or do in the work. For a delivery, follow the same item or its required transformation through the handovers. Verify that they can occur together and in time. To rule delivery out because no path exists, establish that every permitted route would appear as a path. State the correspondence and limits needed for your conclusion. For unresolved questions of mathematical representation, transfer or reliance use C.29.
 
 #### B.1.1:4.3 - Relation Grounding Guide
 
@@ -172,7 +172,7 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| DependencyGraph as ontology | The graph is treated as the thing being built. | Name the dependency structure and relations first. |
+| DependencyGraph as ontology | The graph is treated as the thing being built. | Check what the line stands for against the design or the assembly, or follow the work it depicts. Use §4.2 for the inference from the graph and §4.3 for the relation you find. |
 | External supplier as part | Drawing a supplier inside the product is used to justify parthood. | Apply §4.3. To unpack contract wording use `A.6.C`. |
 | Mapping as parthood | A model, dashboard or digital twin is counted as a part solely because it represents the asset. | Recover the representation, publication, architecture-description or evidence relation. Check any parthood claim separately (§4.3). |
 | Order as component | A subsequent step is represented as a component of an earlier step. | Use the pattern that defines the order, method, description, or Work-occurrence claim. |

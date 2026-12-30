@@ -54,7 +54,7 @@ For the events used in the calculation, recover the subject, event meaning and o
 
 Recover the relationships needed by the question. A dispatch can concern several order lines; one machine cycle can process several parts; one invoice can cover charges for several deliveries. Keep the common event identifiable while following each related subject. A row per event-subject relation is a useful representation, but its row count is not automatically an event count.
 
-Check what the recorded label establishes. “Completed” may mean that a worker reported completion, that inspection accepted the result or that the customer received it. If the receiving comparison needs a later event, use evidence for that event when it is available, seek it if needed, or report the result under the available boundary.
+Find out what causes that label to appear. Compare the recording rule with how someone actually entered it or the program produced it for the case in question. “Completed” may mean that a worker reported completion, that inspection accepted the result or that the customer received it. If the receiving comparison needs a later event, use evidence for that event when it is available, seek it if needed, or report the result under the available boundary.
 
 Use MMP.7 when selection, censoring or the recording procedure affects an inference. Missing records do not by themselves show that the corresponding work did not occur.
 
@@ -64,7 +64,7 @@ For each relevant subject or visit, pair the boundary events belonging to that e
 
 For resource use, reconstruct the intervals during which the resource is occupied under the chosen meaning. Occupied machine time, operator attention and reservation can differ. A machine can run unattended while its operator serves another machine.
 
-Combine intervals according to the quantity. For a single resource's occupied fraction, take the duration of the union of its occupied intervals; overlapping descriptions of the same occupation are counted once. To measure total occupied resource-hours across distinct resources, sum those resource-specific durations. To measure part residence during batch processing, retain each part's interval.
+Combine intervals according to the quantity. For a single resource’s occupied fraction, mark the occupied intervals within the time being assessed. Take their total duration, counting any overlap just once. Divide by the total time being assessed if it is positive, using the same clock and availability rules for both. To measure total occupied resource-hours across distinct resources, sum those resource-specific durations. To measure part residence during batch processing, retain each part's interval.
 
 Calendar time and available working time are also different quantities. For working time, intersect the interval with the relevant open-calendar intervals before adding durations. A calendar conversion does not remove a customer's overnight wait from elapsed service time.
 
@@ -94,7 +94,7 @@ This finite observation identity does not estimate an unseen tail, establish a l
 
 #### OPS.15.1:4.5 - Aggregate only compatible observations
 
-Keep the population, event pair, clock and weighting rule consistent. For a mean over distinct cases, sum group totals and counts when the groups partition those cases. If a case belongs to several groups, account for its repeated contributions to both the sum and count, or use an adequate overall aggregate. An equal-weighted mean of departmental means answers a question about departments.
+Keep the population, event pair, clock and weighting rule consistent. For a mean over distinct cases, sum group totals and counts when the groups partition those cases. If a case belongs to several groups, remove each extra copy of its contribution from both the sum and the count, or use an adequate overall aggregate. Knowing how many cases overlap need not tell you how much time to subtract. An equal-weighted mean of departmental means answers a question about departments.
 
 Choose the weighting from the question. A case-weighted mean gives each counted case equal weight. Resource-demand weighting describes a different burden. Retain classes when the proposed change affects them differently or an aggregate conceals a service commitment.
 

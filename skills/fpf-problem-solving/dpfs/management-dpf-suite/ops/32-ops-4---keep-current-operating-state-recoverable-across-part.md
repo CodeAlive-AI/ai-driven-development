@@ -7,9 +7,9 @@
 
 Use this pattern when participants must coordinate continuing Work but act from stale, partial, conflicting, differently authorized, or differently grained accounts of the same operating subjects. Typical cues are “we need one source of truth”, a control room with no claim provenance, a board that hides field state, a case handoff that loses the next decision, or a dashboard whose users cannot tell what they may change.
 
-The first useful move is to use or repair the account needed by one participant decision:
+Take one decision a participant must make. Establish which jobs and commitments it concerns and which claims they can rely on, for what period and on what evidence (§4.1):
 
-> For subjects `S` and commitments `C`, current claims `Q` at horizons `T` have support `E`, with the provenance and uncertainty needed by this decision. Preserve any consequential disagreement, missing condition, access or decision authority, next action and condition for updating the account.
+> For example, the next shift needs confirmation of rig access for the test we promised today. The owner confirmed the morning booking. If the test slips to the afternoon, check access again before starting. Preserve any consequential disagreement, missing condition, access or decision authority, next action and condition for updating the account.
 
 Participants can coordinate from different screens and can retain a material disagreement. Each needs the subjects, claims, evidence, permissions and next decisions relevant to its Work.
 
@@ -69,7 +69,7 @@ Maintain the account each participant needs for the decision at hand. Identify w
 5. **Show material disagreements and gaps.** Where claims conflict, preserve their grounds and the decision they affect. Identify any missing observation or specialist result, stale evidence or uncertainty about authority that limits the decision.
 6. **Recover applicable permissions and authority.** For a restricted access, account change or operating decision, establish who may act, on what and under which conditions. Preserve the existing basis when current. Keep assignment, capability, responsibility, permission and authority separate. A factual observation can support a state claim without itself granting permission to alter that state or a commitment.
 7. **State next decisions and permissible Work.** Name what is enabled, blocked, awaiting evidence, or returned to a specialist; include the condition and participant that can advance it.
-8. **Use a suitable view for each participant.** Use a sufficient current representation or develop the one the action needs. Preserve subject identity and claim correspondence; show what the view omits and where claims conflict, and provide a return to the owning account. Do not require one screen.
+8. **Use a suitable view for each participant.** Start from the decision and try it with what the participant can see. If the same display could call for incompatible actions, work back to the missing information or an available source. Keep an adequate view. Preserve subject identity and claim correspondence; show what the view omits and where claims conflict, and provide a return to the owning account. Do not require one screen.
 9. **Qualify a selected control view.** Relate its depicted observation and intervention to the actual participants, evidence and authority. Obtain stronger control claims, such as stability or rate adequacy, from their direct analysis; the picture cannot supply them.
 10. **Assess interruption and handoff when they matter to the work.** Use `A.15.8` for the general Work or WorkPlan performance-configuration question. Establish whether the next participant can recover the question, current claims and evidence, permissions, next Work and stop from what will be available. A known loss of required information can already rule out a handoff. Reuse an adequate previous performance or arrange a representative handoff when it would settle the open question or is itself due.
 11. **Keep the account current for its use.** Identify the source or event that changes a relied-on claim and how affected participants will receive the update. Specify cadence, expiry, supersession or conflict handling where the claim or its use requires them. Reopen only the affected claim, view or decision.
@@ -152,8 +152,8 @@ The next coordinator cannot open the raw field source. The handoff therefore inc
 | “Latest update wins.” | Apply claim-specific currentness, source reach, conflict, and supersession rules. |
 | “Make everyone agree.” | Preserve qualified disagreement and name the evidence or authority needed for resolution. |
 | “If it is editable, the team owns it.” | Separate access, permission, responsibility, assignment, and decision authority. |
-| “The control room closes the loop.” | Recover the in-life relation sides and rate claims; treat the display as a representation. |
-| “The handoff failed because attention was low.” | Identify the missing subject claim, carrier, update/use relation, cue, permission, or stop. |
+| “The control room closes the loop.” | Trace a report to the decision it informed and the instruction back to the work. Check how often each can change. The display shows only what it was set up to report. |
+| “The handoff failed because attention was low.” | Try resuming with the next shift’s access. Check what changed, where the update went, what would alert the receiver and whether they could act or know when to stop. |
 
 ### OPS.4:9 - Consequences
 

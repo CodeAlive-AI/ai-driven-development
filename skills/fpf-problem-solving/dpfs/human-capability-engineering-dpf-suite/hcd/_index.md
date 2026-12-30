@@ -53,18 +53,18 @@ Use the Readme when you have a working difficulty but do not yet know the direct
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [HCD.1 — Derive Human Capability Demand from Representative Later Work](17-hcd-1-derive-human-capability-demand-from-representative-lat.md) | Stable | What must the person contribute in representative later Work, and what evidence makes the demand current? Which choice passes to the person when the help changes (§4.1)? | FPF A.15.1, E.23.CDI; direct later-Work and target-domain evidence |
 | 2 | [HCD.3 — Diagnose Whether a Capability, Misconception, or Behaviour Limits Work](18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md) | Stable | What explains the observed difficulty? Does the evidence support a changeable human limitation or an external constraint? What question or observation, if any, is still needed? | HCD.1 or equivalent qualified input; FPF E.23.CAE |
-| 3 | [HCD.4 — Architect a Balanced Human Capability Profile Across Simultaneous Work](19-hcd-4-architect-a-balanced-human-capability-profile-across-s.md) | Stable | What does the evidence show about this person’s contributions in simultaneous work? If a priority choice is needed, which contributions should be preserved or developed? Would a local model help distinguish learning opportunities? | HCD.1 or equivalent qualified input; FPF C.32.MWA, C.11 |
+| 3 | [HCD.4 — Architect a Balanced Human Capability Profile Across Simultaneous Work](19-hcd-4-architect-a-balanced-human-capability-profile-across-s.md) | Stable | What does the evidence show about this person’s contributions in simultaneous work? If a priority choice is needed, what must this person still be able to do, and what should they learn next? Would a local model help distinguish learning opportunities? | HCD.1 or equivalent qualified input; FPF C.32.MWA, C.11 |
 | 4 | [HCD.2 - Compose and Compare Human Capability-Development Programmes for Later Work](20-hcd-2---compose-and-compare-human-capability-development-pro.md) | Stable | Which programme options fit this person’s later work and available support? What does each make possible and at what cost? Who needs to find and combine methods in a new field (§4.2)? | HCD.1, HCD.3 and HCD.4 values or qualified equivalents; FPF C.11.CRC |
 | 5 | [HCD.5 - Select Human Capability-Development Methods](21-hcd-5---select-human-capability-development-methods.md) | Stable | Which development Method plausibly fits the target action, observed or proposed entry conditions, mechanism, task, provider, risk, and evidence need? | Use the qualified target and starting evidence for a person, or the intended contribution and proposed entry conditions for a future audience. HCD.2 when comparing a programme. |
-| 6 | [HCD.6 - Design Representative Practice Tasks](22-hcd-6---design-representative-practice-tasks.md) | Stable | Which tasks, help and alternative pathways could develop the target action, and what observation would redirect them? How can a learner use the explanation in a fresh task (§4.2.2)? | HCD.5 Method requirements; HCD.4 local model when needed; target-domain criteria and safe-task constraints |
+| 6 | [HCD.6 - Design Representative Practice Tasks](22-hcd-6---design-representative-practice-tasks.md) | Stable | Which tasks, help and alternative pathways could develop the target action, and what observation would redirect them? How can a learner use the explanation in a fresh task (§4.2.2)? | Action to practise, selected Method and any task features or help it calls for (HCD.5); HCD.4 local model when needed; target-domain criteria and safe-task constraints |
 | 7 | [HCD.6.1 - Help a Learner Discern a Needed Distinction in Practice](23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md) | Stable | How can a learner notice a needed difference, use it and distinguish it from a misleading cue? | Subject distinction and action criteria; learner access and starting capability; HCD.6 whole-task use |
-| 8 | [HCD.6.2 - Prepare a Learner to Use an Explanation](24-hcd-6-2---prepare-a-learner-to-use-an-explanation.md) | Draft | Should learners try first or study other people’s attempts? What can I do before a recorded explanation (§4.3)? When should I stop the search (§4.4)? | The explanation, subject criteria, learner’s starting skills and opportunities to compare and respond |
+| 8 | [HCD.6.2 - Prepare a Learner to Use an Explanation](24-hcd-6-2---prepare-a-learner-to-use-an-explanation.md) | Stable | Should learners try first or study other people’s attempts? What can I do before a recorded explanation (§4.3)? When should I stop the search (§4.4)? | The explanation, subject criteria, learner’s starting skills and opportunities to compare and respond |
 | 9 | [HCD.7 - Arrange Providers, Access, Tools, and AI Support for Human Capability Development](25-hcd-7---arrange-providers-access-tools-and-ai-support-for-hu.md) | Stable | Which provider, source, tool, AI, environment or checking contributions does this use require, and are they available in time? | Selected programme, Method or practice contributions; actual access and capacity evidence |
 | 10 | [HCD.8 - Obtain or Build Missing Human Capability-Development Support with Bounded Recursion](26-hcd-8---obtain-or-build-missing-human-capability-development.md) | Stable | How could we obtain the missing support, and what can we establish about the options or an operating contribution? | An identified gap in development support, with any applicable provider, environment and domain evidence or authority |
 | 11 | [HCD.9 - Perform Deliberate Practice with Feedback](27-hcd-9---perform-deliberate-practice-with-feedback.md) | Stable | What did this person attempt with which help, what did feedback support correcting or retaining, and does a question still require another attempt? | HCD.5 Method, HCD.6 task, HCD.7 support arrangement, and HCD.8 operating support when a missing contribution had to be obtained or built |
 | 12 | [HCD.10 - Choose Whether and How to Vary, Space, Interleave, or Progress Practice](28-hcd-10---choose-whether-and-how-to-vary-space-interleave-or.md) | Stable | Which practice conditions were used? Which conditions should the next episodes keep or change, and why? | Prior attempts, including relevant HCD.9 results; intended later conditions; E.23.CAE when a failure differential matters |
 | 13 | [HCD.11 — Assess Human Performance in Representative Work](29-hcd-11-assess-human-performance-in-representative-work.md) | Stable | What did this person contribute under the required conditions, and what further claim about capability, if any, does the evidence support? | HCD.1 or equivalent demand frame; qualified target-domain criteria |
-| 14 | [HCD.12 — Test Transfer to Unfamiliar Work or Learning from a New Source](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md) | Stable | Which contribution survives a material unfamiliar change, or what can this person do after access to a new source, with what help? Could they find suitable sources and use the results together (§§4.2, 4.5)? | HCD.11 or equivalent prior performance for transfer; qualified preparation and source conditions for new-source learning; E.23.CAE when a differential is needed |
+| 14 | [HCD.12 — Test Transfer to Unfamiliar Work or Learning from a New Source](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md) | Stable | What can this person still do in an unfamiliar situation that matters to the work? What can they do once a new source is available, and with what help? Could they find suitable sources and use the results together (§§4.2, 4.5)? | HCD.11 or equivalent prior performance for transfer; evidence of prior preparation, source access and use of help for new-source learning; E.23.CAE when a differential is needed |
 | 15 | [HCD.13 — Test Human Capability Retention and Dependence on Tools or Other Support](31-hcd-13-test-human-capability-retention-and-dependence-on-too.md) | Stable | What remains demonstrable after the interval? How does the contribution depend on a particular support? | Earlier performance and practice history for retention, an applicable comparison for support dependence, and E.23.CAE when an apparent-loss differential is needed |
 | 16 | [HCD.14 — Revise the Human Capability-Development Arrangement from Evidence](32-hcd-14-revise-the-human-capability-development-arrangement-f.md) | Stable | What does this evidence imply for the development arrangement? If a revision is warranted, how can it be tested? | Relevant evidence about performance, transfer, retention or dependence on support; a qualified development Method if the proposed revision needs one |
 | 17 | [HCD.15 — Sustain Continuing Human Capability Development](33-hcd-15-sustain-continuing-human-capability-development.md) | Stable | What can this person learn from successful Work? How should the continuing arrangement respond if the work or evidence changes? | Compatible evidence from the work or HCD.14; E.23.CDI and relevant provider, access and support results where a continuing arrangement needs them |
@@ -81,6 +81,60 @@ Use the Readme when you have a working difficulty but do not yet know the direct
 | 28 | [HCD.26 - Regulate Shared Learning](44-hcd-26---regulate-shared-learning.md) | Stable | What does the work show about this shared attempt, or is there a reason to keep or change its course? | The shared task and relevant evidence of its course; available help when the work needs it |
 | 29 | [HCD.27 - Coordinate Personal Learning Routes with a Shared Rhythm](45-hcd-27---coordinate-personal-learning-routes-with-a-shared-r.md) | Stable | Can the shared and personal work be connected in time, or what reached the intended participants under the conditions of a past attempt? | Personal or audience conditions; the contributions and support the task depends on |
 | 30 | [HCD.28 - Construct and Revise a Whole Learning Product for a Future Audience](46-hcd-28---construct-and-revise-a-whole-learning-product-for-a.md) | Stable | Can the intended audience use this learning offer, which connection needs work, or how do the feasible designs compare? | Later work, assumptions about the audience, and available subject, teaching and supply evidence |
+
+## Links from earlier editions
+
+### “HCD.6.1:5.5 - Finding the requirement and the item it concerns”
+
+In this edition, [choose a flight to test the promised service or check which probe was calibrated](23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd6155---which-flight-would-test-the-service-which-probe-was-calibrated).
+
+### “HCD.7:4.2 - Allocate Contributions, Not Labels”
+
+[Work out who can give each kind of help](25-hcd-7---arrange-providers-access-tools-and-ai-support-for-hu.md#hcd742---work-out-who-can-give-each-kind-of-help).
+
+### “HCD.7:4.4 - Arrange AI and Tool Support without Attribution Drift”
+
+In this edition, [plan what help to allow from AI or other tools and identify the learner’s own work](25-hcd-7---arrange-providers-access-tools-and-ai-support-for-hu.md#hcd744---arrange-ai-and-tool-support-and-identify-the-learners-own-work).
+
+### “HCD.8:4.7 - Return the Obtained or Built Contribution or Exact Stop”
+
+[Report what is available and where the work still stops](26-hcd-8---obtain-or-build-missing-human-capability-development.md#hcd847---report-what-is-available-and-where-the-work-still-stops).
+
+### “HCD.16:4.6 - Return the supported slice and any selected change”
+
+[Report which uses the evidence supports and what should change](34-hcd-16-keep-human-capability-development-method-claims-curre.md#hcd1646---say-which-uses-the-evidence-supports-and-what-should-change).
+
+### “HCD.16:4.7 - Return the current repertoire slice and route stronger results”
+
+[Explain which methods practitioners can use and where a further decision is needed](34-hcd-16-keep-human-capability-development-method-claims-curre.md#hcd1647---tell-practitioners-which-methods-they-can-use-and-where-to-seek-a-further-decision).
+
+### “HCD.17:4.3 - State one cultural value and predicate”
+
+In this edition, [state what you want to establish about a teaching or learning practice and how to tell](35-hcd-17-deliberately-continue-and-change-human-capability-dev.md#hcd1743---say-what-happened-to-the-practice-and-how-to-tell).
+
+### “HCD.18:4.3 - “Select properties by the decisions their values change”?”
+
+[Choose what to assess and why](36-hcd-18---select-or-construct-a-characterization-and-evaluati.md#hcd1843---choose-what-to-assess-and-why).
+
+### “HCD.19:5.2 - Keep the teacher contribution and test a changed denominator”
+
+[Check what the teacher supplied and how the reader chose the denominator](37-hcd-19---evaluate-instructional-material-through-representat.md#hcd1952---what-did-the-teacher-supply-and-how-did-the-reader-work-out-the-share-used).
+
+### “HCD.20:4.1 - Fix what must survive the comparison”
+
+[Find out what learners need to practise in each arrangement](38-hcd-20---compose-and-compare-arrangements-for-individual-and.md#hcd2041---decide-what-learners-need-to-practise-in-each-arrangement).
+
+### “HCD.20:4.6 - Preserve interpretable observations and revise the right object”
+
+In this edition, [plan or interpret observations and identify any change they warrant](38-hcd-20---compose-and-compare-arrangements-for-individual-and.md#hcd2046---establish-what-happened-and-what-needs-to-change).
+
+### “HCD.23:4.1 - Give the exchange a reasoning object”
+
+[Choose what learners will explain to each other](41-hcd-23---learn-through-explanation-and-comparison-of-solutio.md#hcd2341---choose-what-the-learners-will-explain-to-each-other).
+
+### “HCD.25:4.2 - Obtain a permitted case that preserves the relation”
+
+[Choose a case you may share that lets learners judge whether the action would help and why](43-hcd-25---learn-transfer-through-comparison-of-projects.md#hcd2542---choose-what-learners-may-see-and-can-use).
 
 # Human Capability Development Principles Framework Readme
 
@@ -102,9 +156,9 @@ You can ask an assisting agent to explain or apply these methods in the language
 
 **Start with:** [HCD.28 - Construct and Revise a Whole Learning Product for a Future Audience](46-hcd-28---construct-and-revise-a-whole-learning-product-for-a.md). Its solution explains how to join the contributions; the links below locate the suppliers.
 
-For a lesson on reasoning across fields, [show how a general category directs a professional question](23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd61421---make-a-relation-in-the-next-explanation-noticeable). Give learners a chance to decide what to ask in their own project. When assessing independent recognition, [look at what the learner selected before a cue](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1243---observe-the-first-attempt-under-its-declared-conditions).
+For a lesson on reasoning across fields, [show how a general category directs a professional question](23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd61421---make-a-relation-in-the-next-explanation-noticeable). Let learners start with a request or an observation from their own project. Show how to get from an idea to something they could check in that work. Leave them a fresh occasion to decide what to ask. When assessing independent recognition, [look at what the learner selected before a cue](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md#hcd1243---observe-the-first-attempt-under-its-declared-conditions).
 
-**Stop or return:** Stop with the construction needed for the design or offer decision. Use an applicable subject method. If a required criterion has yet to be established, return that question to the practice responsible for it. For a material defect, use HCD.19. Use HCD.7 to arrange available help or HCD.8 to obtain or build a missing contribution. For a named learner, use a suitable activity directly when its entry conditions and support fit the work. If the person needs a programme designed or compared, take the relevant options and requirements to HCD.2.
+**Stop or return:** Stop with the construction needed for the design or offer decision. Use an applicable subject method. If a required criterion has yet to be established, return that question to the practice responsible for it. For a material defect, use HCD.19. Use HCD.7 to arrange available help or HCD.8 to obtain or build a missing contribution. For a named learner, use a suitable activity directly when its entry conditions and support fit the work. For a personal programme, take the options to HCD.2 with evidence of what the learner can do now, what they want or have been asked to learn, the work it would enable and the time and help they can use. Identify any commitments separately.
 
 Future diagnosticians may calculate an indicator correctly while choosing the wrong model. HCD.28 first checks whether the subject selection criterion is available, implicit in expert action or unresolved. With an adequate subject basis, HCD.5 and HCD.6 construct the learning mechanism and task; HCD.7 establishes available assistance, with HCD.8 used for a contribution that must be obtained or built. HCD.20 compares individual and group options, and HCD.22 constructs the selected shared task. An individual arrangement remains an option when it provides the needed practice. The [constructed whole-product application](51-hcd-application-5---app-hcd-04---constructed-whole-learning.md) shows how the complete load can change the design.
 
@@ -130,7 +184,7 @@ To establish or change actual membership and contact, use [HCD.21](39-hcd-21---f
 
 **Situation:** A development proposal contains useful topics and exercises, but its complete tasks, learner effort and provider contribution have not been shown to fit together.
 
-**Question:** What can be offered within the available time and support while preserving the intended contribution to later work?
+**Question:** What can we offer within the time and help available that would still prepare learners to do the intended work?
 
 **First useful result or blocker:** What the proposed arrangement can supply, a constraint that rules it out, or a comparison of the feasible alternatives when the recipient needs to choose.
 
@@ -153,12 +207,12 @@ A useful substitution may emerge from comparing the fragments. Establish whether
 
 **First useful result or blocker:** A bounded performance conclusion and, when needed, a targeted change to the task or assistance; an unresolved transfer, delay or support question remains separate.
 
-**Start with:** [HCD.11 - Assess Human Performance in Representative Work](29-hcd-11-assess-human-performance-in-representative-work.md), using the attempt and its actual conditions. If practice is being conducted, [HCD.9 - Perform Deliberate Practice with Feedback](27-hcd-9---perform-deliberate-practice-with-feedback.md) preserves the first attempt, supplied help, feedback, learner correction or supported retention. An observed repair can establish how the learner used feedback. Repeat the affected requirement when the practice question or the agreed method calls for it.
+**Start with:** [HCD.11 - Assess Human Performance in Representative Work](29-hcd-11-assess-human-performance-in-representative-work.md), using the attempt and its actual conditions. If practice is being conducted, [HCD.9 - Perform Deliberate Practice with Feedback](27-hcd-9---perform-deliberate-practice-with-feedback.md) helps you distinguish the first attempt, the help given, the feedback and what the learner then corrected or had good reason to keep. An observed repair can establish how the learner used feedback. Carry out any agreed retest on its stated terms. If you need another attempt to see what the learner can now do, give them a comparable task that leaves that action to them.
 
 **Stop or return:** Use sufficient evidence for the finding or local revision. Complete any required observation or report the obstacle. Seek optional evidence when it can improve a consequential conclusion or its grounds enough to warrant the cost.
 
 1. **Separate the successful product from the person's contribution.** In the constructed [APP-HCD-02](49-hcd-application-3---app-hcd-02---constructed-performance-tra.md), a teacher initially helps Learner-L17 reject a release proposal supported by the wrong firmware evidence. That correction is assisted. In two fresh attempts L17 compares the supplied and required configurations and identifies the mismatch before any cue supplies that comparison. This supports independent checking in those cases.
-2. **For a transfer question, examine the change relevant to the next use.** [HCD.12 - Test Transfer to Unfamiliar Work or Learning from a New Source](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md) uses unfamiliar work when transfer matters. The release case allows the compatible changes to share batches of at most four. It requires two hours per change plus one hour per batch. Ten changes need `20 + 3 = 23` hours and fit a 24-hour allowance. At 22 hours, ten no longer fit; nine need `18 + 3 = 21`. L17's corrected nine-change answer after feedback supports helped resource adaptation while preserving the earlier configuration result.
+2. **For a transfer question, examine the change relevant to the next use.** [HCD.12 - Test Transfer to Unfamiliar Work or Learning from a New Source](30-hcd-12-test-transfer-to-unfamiliar-work-or-learning-from-a-n.md) uses unfamiliar work when transfer matters. The release case allows the compatible changes to share batches of at most four. It requires two hours per change plus one hour per batch. Ten changes need `20 + 3 = 23` hours and fit a 24-hour allowance. At 22 hours, ten no longer fit; nine need `18 + 3 = 21`. The answer of nine after feedback shows how L17 adjusted to the shorter time with help. The earlier evidence of independent configuration checking still applies to those cases.
 3. **Repair the development contribution exposed by that result.** [HCD.14 - Revise the Human Capability-Development Arrangement from Evidence](32-hcd-14-revise-the-human-capability-development-arrangement-f.md) can replace a cue-led resource exercise with cases requiring both a justified proposal and a justified refusal. It need not discard sound arithmetic or configuration practice. [HCD.10 - Choose Whether and How to Vary, Space, Interleave, or Progress Practice](28-hcd-10---choose-whether-and-how-to-vary-space-interleave-or.md) uses the attempt history to select a consequential variation, separated return, competing task or assistance change; select the condition that matters to the learner’s next use.
 4. **Check delay or dependence on help when required or when the answer or its grounds depend on it.** [HCD.13 - Test Human Capability Retention and Dependence on Tools or Other Support](31-hcd-13-test-human-capability-retention-and-dependence-on-too.md) compares earlier and later performance for retention. To examine dependence on help, you can compare current attempts under different support conditions. A delayed attempt with AI also removed tests the combined condition. Isolating either effect requires a comparison that distinguishes delay from the withdrawal of help. Keep intervening practice and remaining tools visible. An immediate local repair need not wait for this separate investigation.
 
@@ -193,7 +247,7 @@ A useful substitution may emerge from comparing the fragments. Establish whether
 **Stop or return:** Finish with the requested material finding or the supported use or repair conclusion. Identify any gap that limits a stronger claim. For a requested improvement, use E.23 with the affected material and use. Apply a human-performance method when the question concerns the person’s contribution or learning.
 
 1. **Use the specification to decide what must be inspected.** The [instructional-material evaluation profile](47-hcd-application-1---instructional-material-evaluation-profil.md) explains how HCD.18 and HCD.19 work together. Select the properties needed for the requested finding or decision. Inspection can establish a local false relation.
-2. **Distinguish what the material supplies from what the reader adds.** In M0 one person works continuously on a note from start to handoff. In minutes, active effort and elapsed turnaround have the same numerical value. In the interrupted task the question names both quantities. The prepared reader knew how to separate them. Check who supplied each distinction (HCD.19 §5).
+2. **Distinguish what the material supplies from what the reader adds.** In M0 one person works continuously on a note from start to handoff. In minutes, active effort and elapsed turnaround have the same numerical value. In the interrupted task the question names both quantities. The prepared reader knew how to separate them. Set the handout beside the question. Cross out what the question has already supplied and locate the grounds for the remaining steps. To find out who would have thought of comparing the two times, start before either is named (HCD.19 §5).
 3. **Repair the relation and inspect its affected use.** The revised handout distinguishes the quantities and corrects the columns. Asked to compare totals for two people, the same agent applied the rule stated in the handout and compared three person-hours used with four available.
 4. **Keep each finding within reach.** Both contrasts were available in the replay. Check which ones reached the intended learners. Inspection of the offered task, key and feedback and evidence from those learners remain incomplete. Arrange any observation due while you can still make it. For an optional check, what could you still change and would the finding be worth the effort?
 
@@ -254,7 +308,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [HCD.25 - Learn Transfer through Comparison of Projects](43-hcd-25---learn-transfer-through-comparison-of-projects.md) (176 lines)
 - [HCD.26 - Regulate Shared Learning](44-hcd-26---regulate-shared-learning.md) (164 lines)
 - [HCD.27 - Coordinate Personal Learning Routes with a Shared Rhythm](45-hcd-27---coordinate-personal-learning-routes-with-a-shared-r.md) (178 lines)
-- [HCD.28 - Construct and Revise a Whole Learning Product for a Future Audience](46-hcd-28---construct-and-revise-a-whole-learning-product-for-a.md) (354 lines)
+- [HCD.28 - Construct and Revise a Whole Learning Product for a Future Audience](46-hcd-28---construct-and-revise-a-whole-learning-product-for-a.md) (356 lines)
 
 ### Cross-Pattern Application
 

@@ -9,7 +9,7 @@
 
 Use this pattern when the contribution of a score, report, advice, interface or transaction service to a participant’s financial result needs explanation. Start with the participant and the result at issue. The question may concern a service already delivered or a proposed use.
 
-Identify the service output, the work in which it is or would be used and the financial effect or participant result being claimed. Give the basis for each part the question requires and any material uncertainty. For a proposed improvement, identify what the participant could do instead and which condition the change would remove.
+Identify the service output, the work in which it is or would be used and the financial effect or participant result being claimed. Give the basis for each part the question requires and any material uncertainty. For a proposed improvement, identify what the participant could do instead and how the proposed change could affect what the participant can pay, receive or do, and when.
 
 Use an adequate existing account of the contribution directly. A routine service can be described from its established result.
 
@@ -43,7 +43,7 @@ Where several participants matter, preserve their different objectives and conse
 
 #### FDM.5:4.2 - Locate the output and its actual receiver
 
-Identify the service output and its intended or actual use. Distinguish the method, its implementation, the work done on this occasion and what it produced when the conclusion depends on the difference (§5).
+Identify the output and the use in question. If only the output is known, look for its destination in the delivery record or service description. Follow it past any intermediary to an operation that could use it. Check separately who received this version and how, if at all, it was used. Distinguish the method, its implementation, the work done on this occasion and what it produced when the conclusion depends on the difference (§5).
 
 For a proposed service, trace how the receiver could act on the output and identify any authority, information and time the design assumes. A promise of timely use also needs grounds that those conditions can be secured. For a factual account, trace the delivery or use that the question asks about through records, observation or the receiver's account. If the service acts on its own output under a mandate, establish that action where claimed. A receipt can establish delivery. A claim of influence on a decision also needs grounds that the recipient used the output in making it.
 
@@ -63,7 +63,7 @@ Follow the connection as far as the participant’s question requires. Establish
 
 For a claim about improvement, reconstruct what the participant could have done instead with the information, authority and resources then available. Include declining or deferring a transaction where feasible. To estimate what would have happened, justify which alternative the participant would have used or how the choice varies. Would the same decision follow without this output? Did another source already provide the information? For a proposed gain, check that the output can reach the user in time and that the user will have the authority, information and funds needed to act on it.
 
-**Where could a change help?** Work back from the position the participant needs by the deadline. Find the decisions, terms and transfers required to reach it. Starting with the participant’s present means, locate the first condition that fails. If information arrives too late, test whether earlier delivery would change the decision. For a constraint that remains, examine what it would take to change the offer, obtain consent, make funds usable sooner or choose a different service. Check whether the parties can make that change. Follow the proposed arrangement forward again, including any new cost or obligation and any remaining reason it might fail.
+**Where could a change help?** Work back from the position the participant needs by the deadline. Find the decisions, terms and transfers required to reach it. Starting with the participant’s present means, locate the first condition that fails. If information arrives too late, trace whether earlier delivery could change the choice, when the parties could act or what grounds they could provide in time. For a constraint that remains, examine what it would take to change the offer, obtain consent, make funds usable sooner or choose a different service. Check whether the parties can make that change. Follow the proposed arrangement forward again, including any new cost or obligation and any remaining reason it might fail.
 
 To attribute an improvement to the service, establish which difference changed the outcome. For a decision fixed by a rule, apply that rule to the same case with the service and with the available alternative. Check how the decision maker handles absent information. For an observed gain, check competing explanations. Did the provider change whom it admitted or the terms it offered at the same time? Include refusals and unsuccessful attempts when the claim covers them. Seek evidence that separates the explanations or limit the result to what they support in common. Use [RMP.2 §4.2](../rmp/32-rmp-2-choose-a-criticism-bearing-research-design-or-stop.md#rmp242---test-the-evidence-sufficient-stop) to decide when the evidence suffices. Qualify remaining uncertainty.
 
@@ -87,7 +87,7 @@ Suppose a scoring team gives a lender a score concerning a proposed borrower. Th
 
 Suppose the lending rule produces the same decision and terms at the old and new scores. Better score accuracy leaves that route to the borrower’s financial outcome unchanged. A different benefit, such as a reduction in the effort required to obtain information, can be assessed by its own comparison.
 
-Suppose instead that the service tells the borrower about a fee before the offer expires. The borrower declines the loan and incurs no fee. That can be the intended decision. Did the service save the fee? Check whether the borrower would have accepted and incurred it without that information. If the borrower had already decided to decline, timely delivery is still established but the claimed saving lacks that basis. To judge the overall benefit of avoiding the fee, also consider the value of the financing the borrower gave up.
+Suppose instead that the service tells the borrower about a fee before the offer expires. The borrower declines the loan and incurs no fee. That can be the intended decision. Did the service save the fee? Look for a prior decision and for other notices available before the choice. If those leave the borrower’s alternative open, show the saving conditional on acceptance and the fee falling due. If the borrower had already decided to decline, timely delivery is still established but the claimed saving lacks that basis. To judge the overall benefit of avoiding the fee, also consider the value of the financing the borrower gave up.
 
 Suppose an authorized decision maker uses the score and reaches a different decision under its applicable rule. Use FDM.4 to establish the effects of any decision, agreement formation or funding that actually occurs. Under the supplied terms, successful funding makes proceeds usable by the borrower and establishes the funded positions.
 
@@ -120,7 +120,7 @@ Check the following for the service contribution claimed.
 
 ### FDM.5:8 - Common Anti-Patterns and How to Avoid Them
 
-**Calling score accuracy a financial return.** Establish the receiving use, relevant comparison and financial consequence.
+**Calling score accuracy a financial return.** Follow the score to whoever could act on it in time (§4.2). Whose financial position or access to funds could that action change? Compare the effect with what the parties could achieve without the score on the terms available then. To attribute an actual gain, establish how the score was used, what would otherwise have happened and what changed (§§4.3–4.4).
 
 **Requiring the tool supplier to be the final decision maker.** Locate the actual receiver and the supplier's contribution to that receiver's work.
 

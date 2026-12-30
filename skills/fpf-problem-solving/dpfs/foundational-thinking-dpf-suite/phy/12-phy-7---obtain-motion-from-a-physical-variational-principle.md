@@ -40,7 +40,7 @@ These choices can change the resulting motion. A missing velocity-dependent inte
 
 State the consequence needed and the physical situation it concerns. Choose the retained participants, interactions and regime. PHY.5 helps decide which physical detail matters.
 
-Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Select the one appropriate to the question.
+Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Try to move a retained part in a way its supports allow. Trace which forces would act and what energy could pass to the surroundings. Compare these contributions with those the principle includes. A test for a resting configuration can leave the response to a sudden release entirely open.
 
 For a smooth classical configuration history `q(t)`, a common form is
 
@@ -52,7 +52,7 @@ If the action or its physical grounds are missing, identify the interaction or a
 
 #### PHY.7:4.2 - Construct the histories and their action
 
-Choose coordinates or fields that represent the retained physical configuration. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
+Try varying one position or orientation at a time, moving the connected parts as the constraints require. Use the settings you can vary independently as candidate coordinates. Try to reconstruct the configuration from them, including any choice between branches. For a distributed system try a field of local values. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
 
 For a classical mechanical description with the appropriate conservative interactions, construct kinetic energy from those velocities and potential energy from the interactions, then use `L=T-V`. Check the interaction rather than infer this form from the word *energy*. A velocity-dependent coupling, a dissipative interaction or an eliminated environment can require another term or another principle.
 
@@ -120,7 +120,7 @@ Varying theta with fixed temporal endpoints gives
 
 `m*l^2*theta_ddot+m*g*l*sin(theta)=0`.
 
-For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. It can be recovered from the physical acceleration if a later question concerns the rod load.
+For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. For the rod load project the force balance towards the pivot. Gravity contributes `-m*g*cos(theta)`, so the inward force from the rod must be `m*l*theta_dot^2+m*g*cos(theta)`. We still need the speed at that angle.
 
 **Changed support.** Prescribe a horizontal pivot position X(t). The physical position becomes `x=X(t)+l*sin(theta)` while y is unchanged. Differentiating the complete position gives
 

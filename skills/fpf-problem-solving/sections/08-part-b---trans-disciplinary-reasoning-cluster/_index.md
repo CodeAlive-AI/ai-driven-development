@@ -24,7 +24,7 @@
 - [B.3.5 - Assurance Grounding for Working-Model Relation Claims (CT2R-LOG)](20-b-3-5---assurance-grounding-for-working-model-relation-claim.md) (389 lines) — At a glance. B.3.5 helps an author connect a readable relation claim to the grounds a recipient must be able to inspect. Its elected profile covers structural parthood, collection belonging and other...
 - [B.4 - Coordinate Repeated Adaptation (Canonical Evolution Loop)](21-b-4---coordinate-repeated-adaptation.md) (214 lines) — Use this when. How should repeated use or changing conditions guide the next choice? Did they actually change the way the work was done? What may the recipient keep, change or rely on, for whom and...
 - [B.4.1 - Publish Candidate Routes for a Stabilized Cue (RoutedCueSet)](22-b-4-1---publish-candidate-routes-for-a-stabilized-cue.md) (254 lines) — Type: Architectural (A)
-- [B.5 - Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)](23-b-5---choose-the-next-reasoning-contribution.md) (478 lines) — Type: Method-description pattern
+- [B.5 - Choose the Next Reasoning Contribution (Canonical Reasoning Cycle)](23-b-5---choose-the-next-reasoning-contribution.md) (484 lines) — Type: Method-description pattern
 - [B.5.EA - Articulate a Distinction from Experience](24-b-5-ea---articulate-a-distinction-from-experience.md) (178 lines) — Normativity: Normative unless marked informative
 - [B.5.WN - Develop Lines of Thought with Notes](25-b-5-wn---develop-lines-of-thought-with-notes.md) (288 lines) — Normativity: Normative
 - [B.5.MPC - Connect Physical, Mathematical and Computational Reasoning](26-b-5-mpc---connect-physical-mathematical-and-computational-re.md) (528 lines) — Normativity: Normative unless marked informative
@@ -33,9 +33,9 @@
 - [B.5.RC - Recover a Construction from Its Description](29-b-5-rc---recover-a-construction-from-its-description.md) (243 lines) — Normativity: Normative unless marked informative
 - [B.5.RA - Recover an Argument for Use](30-b-5-ra---recover-an-argument-for-use.md) (389 lines) — Normativity: Normative unless marked informative
 - [B.5.RR - Revise Reasoning After a Premise or Question Changes](31-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md) (244 lines) — Normativity: Normative unless marked informative
-- [B.5.FM - Construct a Model for the Question](32-b-5-fm---construct-a-model-for-the-question.md) (260 lines) — Normativity: Normative unless marked informative
-- [B.5.MR - Compare Models by Refinement and Abstraction](33-b-5-mr---compare-models-by-refinement-and-abstraction.md) (191 lines) — Use this when you need a model to determine something left open by another model, or need an abstraction that leaves some determinations open while retaining a useful conclusion. The practical...
-- [B.5.TU - Construct a Use of an Unfamiliar Theory](34-b-5-tu---construct-a-use-of-an-unfamiliar-theory.md) (208 lines) — Type: Method-description pattern
+- [B.5.FM - Construct a Model for the Question](32-b-5-fm---construct-a-model-for-the-question.md) (274 lines) — Normativity: Normative unless marked informative
+- [B.5.MR - Compare Models by Refinement and Abstraction](33-b-5-mr---compare-models-by-refinement-and-abstraction.md) (199 lines) — Use this when you need a model to determine something left open by another model, or need an abstraction that leaves some determinations open while retaining a useful conclusion. The practical...
+- [B.5.TU - Construct a Use of an Unfamiliar Theory](34-b-5-tu---construct-a-use-of-an-unfamiliar-theory.md) (227 lines) — Type: Method-description pattern
 - [B.5.TC - Compare Theoretical Accounts for a Question](35-b-5-tc---compare-theoretical-accounts-for-a-question.md) (214 lines) — Type: Method-description pattern
 - [B.5.QD - Develop a Question from a Result or Construction](36-b-5-qd---develop-a-question-from-a-result-or-construction.md) (310 lines) — Type: Method-description pattern
 - [B.5.QD.CF - Reformulate a Problem by Examining Its Conflicting Assumptions](37-b-5-qd-cf---reformulate-a-problem-by-examining-its-conflicti.md) (235 lines) — Normativity: Normative

@@ -32,7 +32,7 @@ Design how the exchanged variables affect the connected system over time.
 
 Use MMP.18 to establish meanings, units, coordinate frames, observation times, validity intervals and the operation performed between messages. A target, an input, an output trajectory and a constraint are different commands. State which one the lower computation receives.
 
-Choose how the upper model represents the lower behavior. For a planning state z and plant state x, a reconstruction $Pz$ can define an error $e=x-Pz$. A measured projection $z=\Pi x$ is a different map. Even if $\Pi P=I$, initializing $z=\Pi x$ leaves $e=(I-P\Pi)x$, which need not vanish.
+Start with the quantities the plan must deliver. For each planning coordinate, trace how changing it should affect the plant outputs in their own units and frame. For linear reconstruction, propose a plant deviation for each unit planning deviation and use those vectors as the columns of $P$. Test their output effects below and their motion in §4.2. For a planning state z and plant state x, a reconstruction $Pz$ can define an error $e=x-Pz$. A measured projection $z=\Pi x$ is a different map. Even if $\Pi P=I$, initializing $z=\Pi x$ leaves $e=(I-P\Pi)x$, which need not vanish.
 
 If the controlled quantity is $y=Cx$ and the planner predicts $y_p=C_pz$, then
 
@@ -40,7 +40,7 @@ $$
 y-y_p=Ce+(CP-C_p)z.
 $$
 
-Output agreement requires the second term to vanish or be included in the bound. State reconstruction, output matching and physical identity are separate questions.
+For exact agreement the sum must vanish. To remove the second term for every planning state, try solving $CP=C_p$ column by column. Otherwise bound the sum, retaining any established cancellation. State reconstruction, output matching and physical identity are separate questions.
 
 #### CAD.2:4.2 - Derive the error instead of assuming tracking
 
@@ -70,7 +70,7 @@ Use MMP.9 to construct and qualify a reduced model before relying on it here. A 
 
 #### CAD.2:4.3 - Add the clock, held values and reset events
 
-Specify the fast interval, slow update interval, which variables evolve between slow updates, and the event order at a shared instant: observation, computation, command acceptance and actuation. Derive the state just before and just after each event.
+Specify the fast interval, slow update interval, which variables evolve between slow updates, and the event order at a shared instant: observation, computation, command acceptance and actuation. Apply each update to the values then available, carrying unchanged variables forward. If the timing allows either event to run first, derive both orders. To identify the order used in a run, trace the sample and command identifiers through acceptance to the drive. Equal readings alone can leave the order open.
 
 When $z$ and $v$ are held for $N$ fast steps, derive the dynamics for constant $z$ by setting $A_p=I, B_p=0$ in the residual equation. With F, H and G for that mode, repeated substitution gives
 
@@ -115,7 +115,7 @@ Give CAD.3 the combined evolution, initial-error condition, admissible command c
 
 A failed error bound has several possible repairs: change the reconstruction, retain an omitted mode, alter feedforward, reduce command jumps, supply an interpolated segment, shorten latency or choose another split. The error equation identifies which change addresses the failure. Do not reflexively raise every update rate.
 
-For a design, determine the effect of boundary events admitted by the interface contract, such as a simultaneous update, delay, reset or missing command. For a claim about an implementation, establish how it handles the events relevant to the duty. Exercise an event when its effect is unresolved and the test can distinguish the alternatives, or when the test itself is required. Such a test can expose a discrepancy with the interface model.
+For a design, determine the effect of boundary events admitted by the interface contract, such as a simultaneous update, delay, reset or missing command. For a claim about an implementation, establish how it handles the events relevant to the duty. Exercise an event when its effect is unresolved and the test can distinguish the alternatives, or when the test itself is required. To design the test, propagate the competing event orders or command rules from the same allowed initial conditions. Select a permitted command change that gives observably different responses after allowing for measurement error. If outputs coincide, try observing the internal update or its time. Such a test can expose a discrepancy with the interface model.
 
 ### CAD.2:5 - Archetypal Grounding
 

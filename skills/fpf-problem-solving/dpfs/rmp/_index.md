@@ -148,7 +148,7 @@ A supplied result can support analysis, a credibility comparison or synthesis di
 - **Start with:** RMP.1 if monitoring and research remain confused. With a selected field design, start at RMP.3; with inherited material, start at RMP.4.
 - **Stop or return:** Report the supported observations and explain the limit on attribution. Use a qualified measurement result from the laboratory or another competent provider. Site access, use of community data and decisions about the environmental response depend on their respective permissions and responsibilities.
 
-1. **Check what the monitoring rule answers.** In the [ResidentStream-S17 application](44-rmp-application-2---app-rmp-02-residentstream-s17-salinity-a.md), sampling under an established threshold and response rule can finish with the requested monitoring result. If the question concerns the cause, ask what would distinguish road-salt transport, seasonality and sensor drift. The question and the work establish whether this is research, whoever performs it.
+1. **Check what the monitoring rule answers.** In the [ResidentStream-S17 application](44-rmp-application-2---app-rmp-02-residentstream-s17-salinity-a.md), sampling under an established threshold and response rule can finish with the requested monitoring result. For a possible cause, trace each account to what the residents would observe at a particular time and place. If only the instrument drifted, a suitable independent measurement of the same water could expose the discrepancy. To distinguish road-salt transport from a seasonal change, look for a comparable reach outside the proposed route and compare the changes during the same thaw. Check what else differs before attributing the contrast. The question and the work establish whether this is research, whoever performs it.
 2. **Relate the measurements to the design.** Given qualified measurement, safe access and suitable comparison periods, use RMP.3 to specify the site, period, hydrological conditions, sample and procedure. A laboratory can supply the measured value. The residents can then connect it to their site-period comparison.
 3. **Account for the missing thaw observation.** Suppose the reference reach becomes inaccessible during the informative thaw and observations downstream continue. Use RMP.4 to record the downstream observations, the missing site-period and why it was missed. A later dry-weather reference reading concerns different conditions. If the design needs the paired thaw observation, return that loss to RMP.2. Use the surviving record for any narrower claim it supports.
 4. **Report the pattern and the limit on its explanation.** With RMP.5, the residents may be able to describe the downstream pattern while its source remains open. They can finish with that finding. If a later matched observation could answer a remaining question, use RMP.6 to assess whether it is feasible and worth obtaining.
@@ -159,10 +159,10 @@ In the [historical application](45-rmp-application-3---app-rmp-03-factory-closur
 ### RMP-CORRECTION — Repair an analysis and return its consequence without discarding a suitable method
 
 - **Situation:** A completed analysis contains a calculation defect, and a later change in the observations may also challenge the method's fit.
-- **Question:** Is the defect in the computation or the method? Under what conditions would a comparison of methods answer a further question?
+- **Question:** Is the defect in the computation or the method? If the team now wants to estimate a different quantity, how can it decide whether to compare methods?
 - **First useful result or blocker:** A verified correction and any resulting change in the analysis or claim its users rely on. Under different conditions, the researcher may be able to select a method or explain which question about its suitability remains open.
-- **Start with:** [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md), using the actual difficulty and receiving conditions.
-- **Stop or return:** Keep the suitable method after repairing the computation. If conditions have changed, report a proposed comparison as a plan until results are available.
+- **Start with:** [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md), starting with the suspected error, the observations available and the quantity the result is meant to estimate.
+- **Stop or return:** Keep the suitable method after repairing the computation. If a new target or a change in the observations calls the method’s fit into question, report any proposed comparison as a plan until results are available.
 
 1. **Locate the calculation error.** In the [calculation application](46-rmp-application-4---app-rmp-04-retain-the-method-and-correct.md), the method for the independent observations 2, 4, 6 and 8 specifies sample variance with denominator `n−1`. The mean is 5 and the sum of squared deviations is 20. Dividing by `n` gives the reported 5. The specified denominator gives `20/3`. With RMP.4 the researcher can trace the computation and find the analyses that used it.
 2. **Correct and verify the affected result.** Use RMP.9 to repair the denominator and retain the method. With RMP.5, recalculate the affected analysis. With RMP.8, return any changed uncertainty or conclusion to those who relied on it. Inspect the corrected divisor. The known-answer check confirms the result on these data. Earlier analyses that did not use the faulty calculation retain their support.
@@ -231,7 +231,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part V - Improve and Refresh Research Methods and Practice
 
-- [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md) (244 lines)
+- [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md) (248 lines)
 
 ### Part VI - Reconstruct Practice and Explain Method History
 

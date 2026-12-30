@@ -44,7 +44,7 @@ Start with the practice and the relation at issue. For an account of past practi
 
 Identify the Method or variant as practiced in the engagement or community. Name the practitioner population, place, period, relevant carriers and the professional result whose continuation is in question.
 
-Identify the judgement that must survive a change of practitioner. What would the recipient have to notice, qualify or refuse to conclude? A count of published applications can help locate accounts to inspect. It cannot establish which judgements reached the recipient (§§5.1, 5.3).
+Take a claim in an earlier return. Change one of its grounds while keeping the familiar wording. Try to use the claim again. Where the answer or its justification would fail, identify what the next practitioner would need to notice, qualify or refuse to conclude. A count of published applications can help locate accounts to inspect. It cannot establish which judgements reached the recipient (§§5.1, 5.3).
 
 State the professional consequence at issue. Material dissent might remain attributable, a missing premise might stay visible, or a receiving team might preserve the difference between a conditional comparison and an overall recommendation. Assess relevant costs in time, access, capability or analytical independence.
 
@@ -89,7 +89,7 @@ When assessing continuation, compare the feasible options that matter to this us
 | Keep a separate branch | Do different access, participant or evidence conditions warrant different supported ways? | Preserve plural practice without pretending that all variants fit the same engagement. |
 | Stop or revert | Does the change remove a protected condition, exceed authority, create an unmanageable burden or fail its stated purpose? | Return to a qualified arrangement, narrow the offering, or leave the receiving result explicitly blocked. |
 
-Compare what can reach the recipient with the judgement they still need to make. Which distinction would a different presentation preserve? Where would they still need to practise making that judgement? If they can already make it, what conditions influence whether they use it? Compare the cost of changing access, teaching and incentives at that point (§§5.1–5.2).
+Compare what can reach the recipient with the judgement they still need to make. Try preparing the advice from each presentation before consulting the old recommendation. Locate where a label or an example supplies a choice, where the practitioner can derive it and where the grounds run out. Use that comparison to decide what needs practice. If they can already make it, what conditions influence whether they use it? Compare the cost of changing access, teaching and incentives at that point (§§5.1–5.2).
 
 A bundle of teaching, exemplar and peer-feedback changes may be one usable arrangement. When tried together, record what occurred under the combined arrangement. Attributing the outcome to the combination or to one component requires evidence for the corresponding causal claim. If the reusable decision-support action itself changes, return that Method or variant question to `PSDA.16`; cultural desirability does not admit a proposed Method.
 
@@ -97,7 +97,7 @@ Keep the receiver's circumstances in the comparison. Translation, remote partici
 
 #### PSDA.18:4.4 - Choose continuation or a bounded intervention
 
-For a continuation choice, use the feasible options, intended participation or recommendation outcome, protected conditions, resources and period. Identify the holder and any applicable decision already in force. For a new decision, the holder can retain the present arrangement or choose a change within that authority. Give the conditions for retaining, stopping, narrowing or redirecting the chosen course.
+For a continuation choice, use the feasible options, intended participation or recommendation outcome, resources and period. Trace what participants could lose in the new arrangement to the step where they need it. Check which protections follow from professional rules or commitments and which the team proposes. Identify the holder of the decision right and any applicable decision already in force. For a new decision, the holder can retain the present arrangement or choose a change within that authority. Give the conditions for retaining, stopping, narrowing or redirecting the chosen course.
 
 Use `C.11` for an already formed bounded choice. Before developing or commissioning a new inquiry, use `C.11.DUA` to compare its attainable contribution with formulation, design, participant and facilitator time, access, interpretation, delay and displaced work. A missing formulation, alternative or probe-design result can remain the limit on a stronger answer; acquire it only when the current question warrants that work.
 
@@ -135,7 +135,7 @@ When assessing a consequence, compare the observation with the intended result a
 
 Distinguish a useful local outcome from an explanation of why it occurred. An improved return might reflect the exercise, prior experience, a more skilled facilitator, additional time, a different problem, easier evidence or changed authority. Identify the alternatives the evidence leaves open.
 
-When the next question is how this practice may develop, retain credible rivals whose difference can change the answer; do not manufacture a fixed number. Return the supported forecast or continuation with its material uncertainty. Select a new discriminating observation only when it is obtainable and worthwhile for that question. For competing accounts of transmission, trace both what practitioners could learn from each other and what a tool made visible or supplied itself. Compare settings where one route changes and the other remains available. If both vary, qualify any claim about the separate effects. To test independent use on unfamiliar material, keep the difficulty and change the material. Leave the practitioner to find the occasion for the judgement. A question that points to it tests what happens after a cue. Keep the help ordinarily allowed and check who did which part (§§5.1–5.2).
+When the next question is how this practice may develop, retain credible rivals whose difference can change the answer; do not manufacture a fixed number. Return the supported forecast or continuation with its material uncertainty. Select an optional discriminating observation only when it is obtainable and worthwhile for that question. For competing accounts of transmission, trace both what practitioners could learn from each other and what a tool made visible or supplied itself. Compare settings where one route changes and the other remains available. If both vary, qualify any claim about the separate effects. To test independent use on unfamiliar material, keep the difficulty and change the material. Leave the practitioner to find the occasion for the judgement. A question that points to it tests what happens after a cue. Keep the help ordinarily allowed and check who did which part (§§5.1–5.2).
 
 Use `B.5` and `B.5.2` for hypotheses and testable consequences, `C.28` for an actual causal claim, and `A.3.3` only if a state-space and transition-law claim is needed. An ordinary uncertainty about continuation does not require a mathematical cultural-evolution model.
 
@@ -167,7 +167,7 @@ Distinguish changes to support, visibility, the practitioner’s ability, the me
 
 For known reliance on a source, use `A.10` when the connection to the use is implicit or a needed reproducible account is missing. When a material change to a source claim puts earlier uses in question, use `A.10.1` to discover the affected uses or jointly revalidate several known uses. Use `G.11` for currentness or refresh planning under its conditions. Publication and access have their own evidence. To establish continuation, examine the receiving practice.
 
-Close with the supported answer and its material limits. If a later observation has been selected, retain its conditions. If a protected condition fails, costs outweigh the intended contribution or continuation lacks grounds, apply the authorized stop or recovery rule. Where a decision is still needed, return the condition to its holder.
+Close with the supported answer and its material limits. If a later observation has been selected, retain its conditions. If participants lose a protection, costs outweigh the intended contribution or continuation lacks grounds, apply any authorized stop or recovery rule. Where a decision is still needed, tell those who can make it what has changed or remains unresolved and how that affects continuation.
 
 ### PSDA.18:5 - Archetypal Grounding
 
@@ -281,11 +281,11 @@ An open link can limit a claim about a population or cause while leaving a local
 | Anti-pattern | Repair |
 | --- | --- |
 | Announce cultural adoption from a new edition or course | Recover actual transmission, receiving enactment and the population/period covered; retain the rest as gaps. |
-| Teach only the finished model or recommendation format | Preserve the interpretation, material dissent, qualification and stop that made the result usable. |
+| Teach only the finished model or recommendation format | Let practitioners try the case up to the point of disagreement or missing evidence. Show how to use the sources to decide which claims stand, whose dissent to report and where to stop (§5.2). |
 | Make every receiving practice copy the source exactly | Compare the necessary meaning with actual access, capability and participation conditions; qualify an adaptation or retain a separate branch. |
 | Treat a team title as intervention authority | Establish who may make the named change and the basis for that authority. For a precise Agent claim, use the performer and assignment evidence in §4.1. |
 | Call one project choice population selection | State who chose what locally. For a population claim, use evidence covering selection or continuation across the relevant practitioners. |
-| Infer causation from a better-looking result after training | Establish what the observation covers and which explanations remain plausible. Test a causal claim when the requested conclusion needs it and the test is worthwhile. |
+| Infer causation from a better-looking result after training | Establish what the observation covers and which explanations remain plausible. If a test is required, carry it out on the agreed terms or report what prevents it. Otherwise test a causal claim when the requested conclusion needs it and the test is worthwhile. |
 | Use popularity or publication counts as a fitness score | State what the measurement observes and recover the professional consequence that matters. |
 | Keep intervening until all cultural links are proved | Return the bounded finding or decision, material uncertainty and any next observation that has been justified. |
 

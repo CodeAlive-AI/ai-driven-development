@@ -48,7 +48,7 @@ An unavailable policy, unassigned payment provider or missing qualified test is 
 
 #### ADM.5:4.2 - Work backwards to the minimum request
 
-For each condition on which the handling or its conclusion depends, identify the fact, evidence or existing result that the handler needs. Reuse a sufficiently current assignment, permission or prior check within its actual scope. Ask the applicant only for information that cannot adequately be recovered and that matters to handling.
+For each condition on which the handling or its conclusion depends, identify the fact, evidence or existing result that the handler needs. Reuse a sufficiently current assignment, permission or prior check within its actual scope. Try handling the permitted requests without the proposed extra fields together. If the requests still indistinguishable to the handler have no common permitted response that meets the terms, find information that separates them in time (§4.6). Keep any evidence the terms require in its own right. Ask the applicant only for what the service still needs and cannot recover adequately elsewhere.
 
 Specify how the handler relates the evidence to the claimant and request. A receipt must concern this expense; an assignment must cover the relevant participant and time. “Upload documents” leaves these questions unanswered. ADM.7 supplies the case check when the correspondence or support is disputed.
 
@@ -60,7 +60,7 @@ For each consequential branch, name who applies the rule or makes the decision, 
 
 Keep the handler's preparation, a specialist's judgment, authorization by the competent holder and the provider's performance distinct. Completing a checklist neither transfers approval authority nor performs payment. ADM.8 resolves a permission question; OPS.5–OPS.6 can supply admission or situated continuation when actual handling needs one.
 
-State which independent action may proceed while another condition is pending. An instruction for obtaining a price quote need not inherit the spending authorization required for a later booking unless the applicable rule makes that authorization a condition of the inquiry.
+For each proposed early action, check its own prerequisites and whether it could use up time, funds or a choice still needed after the pending decision. State what may proceed. An instruction for obtaining a price quote need not inherit the spending authorization required for a later booking unless the applicable rule makes that authorization a condition of the inquiry.
 
 #### ADM.5:4.4 - Connect authorization to provision and completion
 
@@ -74,13 +74,13 @@ Specify what each participant must receive about the decision, effect, effective
 
 Give the handler the existing response for a correctable omission or an established negative condition. A missing receipt may receive the policy's correction request. A clearly excluded expense may receive its reasoned refusal and applicable challenge route. Use a separate decision only when the applicable policy or challenge requires it.
 
-Use ADM.6 when an actual gap prevents ordinary handling: conflicting facts, an inapplicable rule, unresolved authority, incompatible requirements or provision whose effect cannot be established. Name the competent destination and the bounded question. A transfer to “support” without anyone assigned to resolve it is still a gap.
+Use ADM.6 when conflicting facts, an inapplicable rule or unresolved authority prevent ordinary handling. Also use it when ordinary handling cannot resolve incompatible responses prescribed for the same case or the usual recovery procedure cannot establish whether provision took effect. Name the competent destination and the bounded question. A transfer to “support” without anyone assigned to resolve it is still a gap.
 
 For potentially duplicate actions, include recovery of the earlier attempt before repetition. The instruction should state what remains permitted while the uncertain effect is investigated, rather than calling the entire service complete or restarting it blindly.
 
 #### ADM.5:4.6 - Exercise and publish the usable instruction
 
-From the service terms find which differences change the response, decision holder or deadline. At each choice, use only what the participant authorized to make it can tell by then. If every request must receive a timely response, find one permitted next step for the cases that participant still cannot tell apart. Follow the remaining choices in the same way through to a timely response in each case. For a promised proportion or an accepted risk, assess the timely responses against that criterion and check any individual obligations (ADM.11 §4.4). Can the participants meet overlapping requirements together? Before relying on a later ruling, check when it can reach whoever must act and whether the remaining time suffices. If the arrangement falls short, consider earlier information, different preparation or another authorized participant who could act in time. Refer any proposed change of promise to those entitled to make it.
+From the service terms find which differences change the response, decision holder or deadline. At each choice, use only what the participant authorized to make it can tell by then. If every request must receive a timely response, find one permitted next step for the cases that participant still cannot tell apart. Follow the remaining choices in the same way through to a timely response in each case. For a promised proportion or an accepted risk, assess the timely responses against that criterion and check any individual obligations (ADM.11 §4.4). Where requests overlap, check whether the same people and resources can cover them together on those terms. Before relying on a later ruling, check when it can reach whoever must act and whether the remaining time suffices. If the arrangement falls short, consider earlier information, different preparation or another authorized participant who could act in time. Refer any proposed change of promise to those entitled to make it.
 
 When a walkthrough is needed, use a representative case to check whether the instruction identifies each participant’s next action. A human handler can explain what they would do, and an automated handoff can be examined against its stated inputs and outputs. Repair missing handoffs and unnecessary requests. To establish that a person or service can perform the work and that the provider can deliver the promised condition, use applicable evidence of performance or a trial that covers the claimed result.
 

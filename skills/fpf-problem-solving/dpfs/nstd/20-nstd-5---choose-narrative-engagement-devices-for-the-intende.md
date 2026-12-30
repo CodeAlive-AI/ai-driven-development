@@ -54,7 +54,7 @@ For a design or an assessment, use the parts of this comparison that answer the 
 
 1. Identify the intended effect, such as attention, curiosity, emotional salience, identification, suspense, memory or willingness to continue.
 2. Identify the relations, qualifications or choices the reader still needs to recover.
-3. What should the reader notice, wonder or still be able to do after the episode? At the point of need, find what is unfamiliar, easily missed or forgotten. Try an analogy for an unfamiliar relation, put an unresolved choice before its outcome to invite inquiry, or repeat a distinction just where it could be lost. If the experience itself fulfils the purpose, judge the device by that purpose. If the reader is to learn a method, [work back from the result](../exd/11-exd-3---coordinate-the-expression-of-an-explanation.md#exd3411---choose-how-the-reader-can-reason-before-writing) to the choice that the episode makes visible. Set the episode aside. How could the reader obtain the information needed to choose, and what change would call for a different choice? Give that reasoning where the reader will use it.
+3. What should the reader notice, wonder or still be able to do after the episode? At the point of need, find what is unfamiliar, easily missed or forgotten. Try an analogy for an unfamiliar relation, put an unresolved choice before its outcome to invite inquiry, or repeat a distinction just where it could be lost. If the experience itself fulfils the purpose, judge the device by that purpose. If the reader is to learn a method, [work back from the result](../exd/11-exd-3---coordinate-the-expression-of-an-explanation.md#exd3411---choose-how-the-reader-can-reason-before-writing) to the choice that the episode makes visible. Set the episode aside. Try using the old choice again after changing the conditions it relied on. Trace the first difference that affects the result to something readers could check in time. If you raise the issue in a question, try answering it from the material they will have. Give that reasoning where the reader will use it.
 4. For a comparison of devices, identify what each treatment adds, changes or removes in order, salience, wording or repetition. Use an available relevant alternative where it helps. For an actual response, establish what the reader reported or did. Examine prior knowledge and other conditions when they bear on a claim about change, independent understanding or the device’s contribution.
 5. Read the scenes together with their headings, transitions and repetitions. State the conclusion the arrangement suggests. Whom does it cover, with what certainty, and what alternatives might disappear from view? Compare that reach with the sources, including where an analogy ceases to hold. For example, one former library user’s testimony may explain that person’s loss of a meeting place. The heading “What every resident lost” needs grounds about the others.
 6. Report the finding. If an editorial choice is needed, keep, change or remove the device according to its contribution and cost. A sufficient simpler passage can be retained. Use `NSTD.6` for a qualified quality evaluation and `NSTD.8` for a learning question.
@@ -69,7 +69,7 @@ Select the further question by the reader’s use.
 | Remember a relation | What does a reader reconstruct after the relevant interval, with the stated support? | Use `NSTD.6` for a qualified recovery assessment or `NSTD.8` to design learning. |
 | Care about a problem | Does the device clarify the stakes and available choices? | Examine a relevant affected-party or manipulation concern through `D.1`–`D.5`. |
 | Believe a claim | Are belief and confidence appropriate to its grounds? | Inspect the source; use `A.10` when the source-to-use account is implicit or must remain replayable, and `B.3` for an actual named assurance claim. |
-| Decide or act | Does the account preserve the conditions and alternatives needed for that choice? | Use the method for the actual decision if a decision is required. Its holder needs the relevant authority. |
+| Decide or act | Can the reader tell what they can do, what is at stake and what they can know in time to choose? | Use the method for the actual decision if a decision is required. Its holder needs the relevant authority. |
 
 When readers leave early, their responses or access conditions can help locate the difficulty. A different opening, example, rhythm or viewpoint may help. When they become overconfident, check whether the account omits a condition, presents a hypothesis as settled or overlooks another source of the belief. Change the passage if its contribution to the problem is established.
 
@@ -95,10 +95,10 @@ NarrativeEngagementBoundary@FPFFailureStory:
   narrativeRenderingRef: FPFLearningRoute@v1
   engagementDevice: failed-use contrast with tension and repair
   protectedSourceStructureRefs:
-    - pattern conditions
-    - forces
-    - neighboring exits
-    - evaluation and improvement route
+    - how much work the old procedure can finish before the deadline
+    - how more orders increase the time needed for the batch while the time per check stays the same
+    - when to turn to another method to schedule the work
+    - how to check the changed schedule against demand and revise it if the checks no longer fit
   intendedEffect: keep attention and make misuse recognizable
   persuasionOrHarmRisk: reader treats story as proof of FPF superiority or as blame of a real group
   sourceFidelityRisk: checklist failure hides the actual source relation being taught
@@ -112,7 +112,7 @@ Before:
 
 After:
 
-> In this fictional case, the team reused a checklist that assumed a stable workload after demand had changed. Before repeating the old action, compare its assumptions with the present workload. The case illustrates the mismatch. Whether FPF improves actual projects requires evidence from their use.
+> In this fictional case the team plans to finish each batch within half an hour of its arrival. Each check takes five minutes. One checker is available and starts at once, taking one order at a time. Six orders just fit. Friday’s eight need forty minutes in any order. Before reusing a procedure, trace what limits its output and compare what it can deliver with what is due. If no ordering works, find what else can change. Here, if another qualified checker can start at once and help for ten minutes, assign two orders to the helper and six to the first checker. With independent checks, the helper finishes in ten minutes and the first checker in thirty. Take any proposed change in a promised deadline to those entitled to agree it. Whether FPF improves actual projects requires evidence from their use.
 
 
 
@@ -124,7 +124,7 @@ A homotopy lesson asks the learner to imagine a loop around a missing point. A l
 ```text
 NarrativeEngagementBoundary@HomotopyLoopImage:
   engagementDevice: vivid analogy
-  protectedSourceStructureRefs: deformation under constraints, invariant, formal definition, proof-status boundary
+  protectedSourceStructureRefs: how the constancy of the winding number during deformation in the punctured plane rules out shrinking this loop to a point, what the image suggests and what the argument establishes (NSTD.8 §5.3)
   intendedEffect: sustain attention through abstraction
   persuasionOrHarmRisk: low, unless used to make a false certainty claim
   sourceFidelityRisk: analogy replaces condition-bound definition
@@ -160,11 +160,11 @@ Compare the intended effect with the information the reader needs. An editorial 
 
 Identify which reader and activity matter. Interest in an unresolved problem can help a reader explore it while leaving the grounds for belief and choice visible.
 
-Suppose a handbook teaches when a familiar procedure can be reused. A reader can identify the result to protect, recover the condition that made a particular step adequate, then examine whether the changed conditions affect its ability to deliver that result. Where the step still suffices, the reader has grounds to retain it. Where the result no longer follows, they can qualify the promise or find a step that supplies the missing contribution.
+Suppose a handbook teaches when a familiar procedure can be reused. Start with the result the next person needs. Follow the old procedure up to delivery. At each step vary what it consumes or relies on, including resources shared with other jobs. Find where the next person could first be left without what they need. Compare the present workload and available means with what the step can handle. Check any promise of delivery on its own terms. A step that still suffices can be kept. Where the result no longer follows, qualify the prediction or find a step that supplies the missing contribution. Refer any change in a commitment to those entitled to make it.
 
 An opening scene in which a team follows its checklist as demand changes can raise that difficulty. Once the reader sees the question that recurs elsewhere, give them the reasoning they will need for their own decision. In the team's story, steady demand was an assumption of the old checklist. Recounting the eventual repair at length can settle what this team did while leaving another reader to guess what to examine in a different job. Compare the scene and its continuation with a plain explanation of the same judgement. An expert can identify which relations each treatment supplies. Observed attention, memory or a claim that the story caused an improvement need evidence bearing on that outcome. A small expressive gain may justify the longer version, and a sufficient plain explanation can stand.
 
-A science communicator can use tension around a measured result with several live explanations. Preserve the measurement, its scope and the open alternatives. If readers use the account in a policy argument, establish which inference the scientific evidence supports. An actual policy decision has additional conditions and a decision holder.
+A science communicator can use tension around a measured result with several live explanations. Preserve the measurement, its scope and the open alternatives. If readers use the account in a policy argument, establish which inference the scientific evidence supports. For a policy choice, also establish who can decide, what alternatives are open and whose interests their consequences affect. Check the rules that govern that choice.
 
 A homotopy lesson can invite learners to imagine stretching a loop. For a task that depends on the permitted deformations, include the relevant domain and restrictions. If the passage supplies them and a response still treats every deformation as allowed, establish what contributed to that reading before revising the source content or the illustration.
 
@@ -189,7 +189,7 @@ Working examples for a continuing revision or team comparison follow.
 ```text
 NarrativeEngagementBoundary@FPFLearningRoute:
   intendedEngagementEffect: motivation and memory for pattern-use reconstruction
-  protectedSourceStructureRefs: EntityOfConcern; forces; solution; relations; source-return condition
+  protectedSourceStructureRefs: what the pattern helps the reader do, what makes it difficult, how the solution works and which changes call for a related method or a return to source
   languageStateFacetProfileRef: plain teaching narrative with repeated anchors
   affectedReaderOrGroupRefs: new FPF authors and reviewers
   persuasionBoundary: may motivate study; may not prove FPF authority or tell readers to bypass checks
@@ -200,7 +200,7 @@ NarrativeEngagementBoundary@FPFLearningRoute:
 ```text
 NarrativeEngagementBoundary@HomotopyAnalogy:
   intendedEngagementEffect: curiosity and retention for abstract structure
-  protectedSourceStructureRefs: definitions; examples; proof-status boundary; formal return
+  protectedSourceStructureRefs: how excluding the point restricts the deformation, what the drawing shows and where to find the winding number argument (NSTD.8 §5.3)
   languageStateFacetProfileRef: analogy plus formal boundary markers
   persuasionBoundary: analogy may invite exploration, not replace proof
   nonAdmissibleUse: theorem proof, formal definition, or exam solution without source return
@@ -210,7 +210,7 @@ NarrativeEngagementBoundary@HomotopyAnalogy:
 ```text
 NarrativeEngagementBoundary@FranchiseContinuationProbe:
   intendedEngagementEffect: suspense, identification, and stakes for private storycraft critique
-  protectedSourceStructureRefs: canon constraint; continuity; character agency; causal plot support
+  protectedSourceStructureRefs: how the archivist could obtain and choose to use the captain’s key before the transfer is revealed to the reader (Reference §7.2)
   affectedReaderOrGroupRefs: private reviewers; no public audience permission implied
   persuasionBoundary: emotional satisfaction does not override source-pack or rights boundary
   nonAdmissibleUse: publication, canon authority, or rights claim
@@ -229,7 +229,7 @@ NarrativeEngagementBoundary@LiveCommentary:
 
 ### NSTD.5:6 - Bias-Annotation
 
-Interest, confidence and sympathy can matter to a narrative’s purpose. To support a factual claim, explain its subject grounds. For a real decision or permission, identify the relevant authority and conditions. When persuasion conceals a material alternative or consequence for a reader or another affected party, examine that loss in the passage and its use.
+Interest, confidence and sympathy can matter to a narrative’s purpose. To support a factual claim, explain its subject grounds. For a real choice, identify who may decide and what each option would mean for the people affected. For permission, check who may grant it, to whom, for which acts and on what terms. When persuasion conceals a material alternative or consequence for a reader or another affected party, examine that loss in the passage and its use.
 
 ### NSTD.5:7 - Conformance Checklist
 
@@ -247,8 +247,8 @@ Interest, confidence and sympathy can matter to a narrative’s purpose. To supp
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
 | Fluency as truth | A smooth account invites reliance beyond its grounds. | State what the subject evidence supports. Use `NSTD.6` for a needed recovery assessment and `A.10` when the route from source to claim is implicit or must remain reproducible. |
-| Identification replacing a condition for action | Sympathy with a protagonist is taken as sufficient grounds for a choice whose relevant condition or alternative is missing. | Restore the needed condition or alternative. Examine a further policy, work or affected-party question only when the actual proposed action raises it. |
-| Literary appeal treated as overall adequacy | Memorable wording is preferred even when it loses a distinction needed for the task. | Compare the passage on the intended expressive and subject requirements. Use `NSTD.6` for a needed qualified judgement or `A.6.3.CSC` to assess a deliberate coarsening. |
+| Identification displacing grounds for action | Sympathy with a protagonist takes the place of grounds for a choice or hides an alternative. | Follow the proposed action into use. Restore the missing premise, consequence or alternative that could affect the choice. Examine a further policy, work or affected-party question only when the actual proposed action raises it. |
+| Literary appeal treated as overall adequacy | Memorable wording is preferred even when it loses a distinction needed for the task. | What should the wording help the reader notice, feel or remember? Compare how this passage and an alternative could produce that effect. Try using each version to recover the distinction or make the choice the task calls for. Use `NSTD.6` for a needed qualified judgement or `A.6.3.CSC` to assess a deliberate coarsening. |
 | Engagement taken as proof of understanding | A reader reports liking the passage. The work also requires comprehension of a relation. | Use a suitable response if understanding needs to be established. If the passage omits required material or misstates the link, repair the affected contribution through `NSTD.1`–`NSTD.3`. |
 
 ### NSTD.5:9 - Consequences

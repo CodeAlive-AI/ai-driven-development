@@ -8,7 +8,7 @@
 
 **Use this when.** You know what a mathematical answer would mean, but the available expression, data and operations do not yet explain how to obtain it. An equation may characterize a solution without giving a procedure; a proposed procedure may need information its stored state has discarded; or a short calculation may expand into an unaffordable representation.
 
-The practical question is: **What should be represented, and how will the available computation obtain an interpretable answer?** Begin with the distinction the answer must make. For example, if an executor must accept either “increment, then double” or “double, then increment”, storing only the two operation names loses a distinction: on input 3 the required answers are 8 and 7. Ordered instructions and a current position make that distinction operable.
+Try a permitted change in the input. If that calls for a different result, find how the computation can tell the two inputs apart. For example, if an executor must accept either “increment, then double” or “double, then increment”, storing only the two operation names loses a distinction: on input 3 the required answers are 8 and 7. Ordered instructions and a current position make that distinction operable.
 
 **The object being developed** is a computational construction for a stated question: represented quantities or state, computational rules, and a way of obtaining and interpreting the requested result. *Computational formulation* names this work. The construction may leave evaluation order to a solver or describe a stochastic or continuing process. Its account can be a short derivation, pseudocode or a program with an explanation; these are ways to communicate the construction, not additional required records.
 
@@ -28,7 +28,7 @@ Knowing a condition that the answer satisfies does not always tell a practitione
 
 Three failures make this gap expensive:
 
-- A representation identifies cases that require different answers. No later procedure using only that representation can recover the missing distinction without another input.
+- A representation gives the same value to inputs that need different answers. No later procedure using only that representation can recover the missing distinction without another input.
 - An operation such as “solve”, “update” or “sample” hides the construction that is unavailable. Giving it a name does not make it elementary or obtainable.
 - A procedure is assessed under the wrong semantics or cost model. Exact integers, fixed-width words and rounded values have different operations; a single arithmetic instruction may manipulate a growing number of bits.
 
@@ -38,7 +38,7 @@ The repair is to connect the requested answer to a construction, then follow the
 
 | Force | Choice the practitioner must make |
 | --- | --- |
-| Answer specification and obtaining a result | Preserve what counts as an answer while finding operations that can produce one. |
+| Answer specification and obtaining a result | Work back from the requested answer and its tolerance to operations the performer can use (§4.1). Check what they produce. |
 | Sufficient state and affordable representation | Retain distinctions needed by later steps without storing the whole history by default. |
 | Familiar algorithm and problem-specific structure | Reuse an understood construction when applicable; exploit special structure when its gain warrants another argument. |
 | Exactness and useful approximation | Match error to the receiving question instead of treating every real number as exactly available or every approximation as adequate. |
@@ -51,20 +51,20 @@ Establish how the computation obtains the requested result and why that result h
 
 #### C.29.2:4.1 - Specify the answer before selecting its representation
 
-Which inputs are allowed? What answer does the receiver need? Distinguish the condition on the answer from the calculation that obtains it.
+Locate the step that needs the answer, starting from the request if there is one. Work back from that step and any applicable acceptance rule to the properties the output needs. Where possible, try varying one output value. If the recipient can use one but must reject the other, express the reason in terms of the inputs and output. Check the task for the full range of inputs, the operations it permits and what else the recipient must receive, such as grounds for rejecting a candidate. This gives you a test for a proposed answer. You still need a way to obtain one.
 
-* **Value, bound or witness.** How will you calculate the value or construct and test a witness? What excludes every candidate if none works? A search can find a witness whenever one exists yet run forever when none does.
+* **Value, bound or witness.** Work back from a result you could recognise to an operation that could produce it (§4.3). For a finite search, establish that the candidates cover the allowed possibilities and test each as needed (§4.5). If you also owe a negative verdict, show how to rule out all candidates. A search can find a witness whenever one exists yet run forever when none does.
 * **Approximation.** Bound the error in the requested quantity. For absolute error use `|y_hat - y| <= epsilon`. Relative error needs care near zero. A small residual in another equation or a favorable average can leave this error open.
 * **Distribution, samples or statistic.** Specify the random quantities and event behind a probability guarantee. For distributional accuracy, name the events, statistics or distance. Obtain a sampler for draws. To infer a population quantity from a sample average, justify the connection. Price the construction actually needed.
-* **Continuing response.** What will the performer know at each step? What could a later input require?
+* **Continuing response.** Follow the arrival of each input to the performer who must respond. At each choice use only what that performer can then know. Try two later requests to find a conflict. For a guarantee, keep one response for each group of histories the performer cannot yet distinguish. Check that every possible next request still admits a timely response on the information then available. Continue that check at each choice (C.29.3 §4.3).
 
-Inputs sharing one representation must agree on any exact answer required. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
+If the computation must give one exact value from the representation alone, inputs sharing it must require the same value. When any satisfactory witness will do, one common witness can suffice. Show how to obtain the acceptable answer. Restore a missing distinction, change representation or agree on narrower scope (C.29.1).
 
 #### C.29.2:4.2 - Choose represented state and operations together
 
 Choose state and operations together. An integer, interval and symbolic expression for one quantity support different next moves.
 
-* **State.** How do I initialise and interpret each value? What does each step read, change and preserve? Include control and intermediate values. Recover distinctions between histories requiring different continuations (A.3.3).
+* **State.** Trace the first operation from the input and the next one from its result. Include the position in the instructions and any temporary values still needed. Give each stored value an initial meaning and show how the operation updates it. Try changing the history without changing what the computation has stored. Continue both histories with the same input. If they require different responses, work back to where the information first became available and arrange to retain or recover it (A.3.3).
 * **Operations.** State what each elementary operation means. Exact addition or wraparound? Compare rationals or rounded readings? Include implementation conditions and cost when consequential.
 * **Equations and constraints.** Mark what is given, what you can choose and which results must follow. To reverse the question, release the value that is now to be found. Keep independent constraints on it. Isolate an unknown where the relation and its domain allow it. Substitute into the remaining relations and retain the reconstruction rule. Where several values fit, carry every branch needed by the question. Solve the coupled remainder together. Derive consistent initial values from the constraints. A solver’s starting guess supplies no extra condition. Choose the numerical procedure and its accuracy separately.
 
@@ -72,9 +72,9 @@ Choose state and operations together. An integer, interval and symbolic expressi
 
 #### C.29.2:4.3 - Obtain the computational construction
 
-Recover a known construction, its inputs, steps and assumptions (B.5). Check executability and interpretation, including the inputs, guarantees and failures of libraries and solvers.
+Look first for an applicable calculation. Follow a solved instance or a library call back to the inputs, steps and assumptions it needs (B.5). If you have only a specification, try expressing the required output using operations you already have. Work back from one such operation to its inputs until you can obtain them or locate the missing operation. Check executability and interpretation, including the inputs, guarantees and failures of libraries and solvers.
 
-**Change what I compute with.** What operation could give the output? How would I get its inputs? Can I [move the question through the program](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent)? For a terminating deterministic step `f` and a test `Q` on its result, derive the earlier test by substituting `f(x)` for that result in `Q`. Simplify before evaluating. If nothing cancels, writing `Q(f(x))` may save no work. Can I use the simplified test on many inputs? Or compute one state for many tests?
+**Can we test the result without computing it in full?** [Work back through the calculation](105-c-39---find-and-develop-a-way-to-obtain-a-result.md#c394344---which-paradigm-should-i-learn-or-invent). Suppose an exact integer calculation doubles a count and adds one. You only need to know whether the result reaches 11. Write the test on the output `y`, namely `y ≥ 11`. Replace `y` by the expression for the result. The test `2x + 1 ≥ 11` asks exactly whether the initial count `x` is at least 5. In general, for a terminating deterministic step `f` and a test `Q` of its output, try simplifying `Q(f(x))`. Check that the arithmetic and domain justify the simplification. Without one the substitution may save no work. For repeated use, compare preparing a test for many inputs with preparing a state that can answer many tests.
 
 For a longer computation, ask what the next step could require from each earlier result. Try retaining just those answers. Can you also update them from what you kept (§4.2 and [C.29.1 §4.4](61-c-29-1---mathematical-result-transfer.md#c29144---determine-whether-a-merged-representation-defines-the-answer))? If every available operation preserves a restriction the result must break, work back from the required change and forward from the effects you can produce ([C.39.INV §§4.1–4.4](106-c-39-inv---invent-a-method.md#c39inv4---solution)). Try changing what is represented so an available operation has the required effect. Check the return to the original question. Specify a missing contribution by inputs, available operations, required result and constraints (C.39). To vary a construction or design a search, use C.40. If §5.3 calls for an alternative to the dense array, seek a representation, update and readout for the circuit family and observable with justified error and peak memory within budget, including conversions ([two directions](../../library/reference/08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7333---which-way-of-thinking-should-i-learn)).
 
@@ -98,9 +98,9 @@ among available candidates. The two cases again exhaust the choices. Earlier cho
 
 Trace a particular input when its result is wanted or the state, order or output meaning is unclear. For a whole class derive the result from the operations.
 
-* For a loop relate the state to the work done and the answer sought. Establish this invariant initially and after each iteration. Derive the answer at exit. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
+* For a loop, try describing the answer for the part already processed. For a running count this can be “after reading the first `j` items, `s` counts the successes among them”. Both numbers may change. Check the statement before the first iteration. Assume it holds at the start of an iteration and show why it holds again when that iteration ends. Such a statement is a **loop invariant**. Derive the answer from it and the exit condition. If that leaves something missing, try including the missing relation and check the stronger statement from the start. Show separately why exit occurs, for example by a decreasing nonnegative integer. For recursion explain the base, smaller calls and combination of answers.
 * For a finite composition substitution may suffice. For randomization give the probability argument. Relate sampling assumptions and sample count to the error claimed.
-* For continuing interaction establish the required response or preserved property and the conditions for progress.
+* For a continuing interaction, identify the responses due on particular occasions and what has to hold throughout. Check each that applies, including the intervening states where they matter. Show what lets the next step take place.
 
 A trace covers that case. Tests can expose failures or support empirical findings. For a device or finite precision arithmetic, check how far the exact argument carries (§4.5 and C.29.3).
 
@@ -194,7 +194,7 @@ while u - l > 2*epsilon:
 return (l + u)/2
 ```
 
-**Meaning and argument.** The preserved statement is `1 <= l <= sqrt(2) <= u <= 2`. The square comparison preserves it, and every iteration halves the interval width. After `k` iterations that width is `2^(-k)`. The returned midpoint therefore differs from the root by at most `2^(-k-1)`. Choosing the first `k` for which this is at most `epsilon` supplies both the stopping rule and a finite bound on the iteration count for every positive requested tolerance.
+**Meaning and argument.** We want the midpoint to approximate the root, so keep the root between the endpoints. Initially `1 <= l <= sqrt(2) <= u <= 2`. If the midpoint squared is less than 2, the root is above the midpoint. Otherwise the root is at or below it. Each update therefore leaves the root in the new interval and halves its width. After `k` iterations that width is `2^(-k)`. The returned midpoint therefore differs from the root by at most `2^(-k-1)`. Choosing the first `k` for which this is at most `epsilon` supplies both the stopping rule and a finite bound on the iteration count for every positive requested tolerance.
 
 | Halvings | Retained interval |
 | --- | --- |
@@ -275,7 +275,7 @@ For a larger differential-algebraic model, obtain the needed consistent-initiali
 
 **State and procedure.** Retain two integer counters: observations read j and ones observed s, initially zero. For each observation x, set s = s+x and j = j+1. After the selected n observations, return p_hat = s/n. The invariant is that s counts the ones in the first j observations. Thus the counters obtain the sample mean without retaining every observation.
 
-**Choose n from the guarantee.** For a binary observation, E[X]=p and Var(X)=p\*(1-p) ≤ 1/4. Independence gives E[p_hat]=p and Var(p_hat) ≤ 1/(4\*n). On the event |p_hat-p| ≥ epsilon, the squared error is at least epsilon². Therefore
+**Choose n from the guarantee.** For a binary observation, E[X]=p and Var(X)=p\*(1-p) ≤ 1/4. Averaging the expectations gives E[p_hat]=p. To bound the variance we use independence. The variances add for the sum, and division by n divides the variance by n², giving Var(p_hat) ≤ 1/(4\*n). On the event |p_hat-p| ≥ epsilon, the squared error is at least epsilon². Therefore
 
 ~~~text
 epsilon² * P(|p_hat-p| ≥ epsilon)
@@ -325,7 +325,7 @@ Apply these checks to the computational claim being made.
 
 | Misuse | Repair |
 | --- | --- |
-| “Solve the constraints” is the algorithm | Supply an applicable solver or construct the search/update procedure, with its input class and result guarantee. |
+| “Solve the constraints” is the algorithm | Check a solver’s input conditions and guarantee against the task. To construct a procedure, work back from the required answer to operations you can perform (§4.3). If you can list finitely many candidates covering all possibilities and test each, estimate the cost of trying them in turn (§4.5). Show which inputs the procedure handles, what it returns and why (§4.4). |
 | Store only the current answer estimate | Recover the control position, bounds, pending work or other information the next operation needs. |
 | A branch chooses an exactly known sign of an arbitrary real value | Explain how that sign is obtainable from the available representation; use a justified enclosure or return the unresolved comparison. |
 | The invariant holds, so the loop finishes | Supply the separate progress argument or state the continuing behavior intended. |
@@ -365,7 +365,7 @@ The [Dafny tutorial, “Loop Invariants” and “Termination”](https://dafny.
 
 [Park et al., §1](https://lmcs.episciences.org/13822) give semantics for exact real computation with partial comparison and a choice between overlapping alternatives. Section 4.5 derives the obstruction from the permitted replies. It calls for agreement on acceptable outcomes before using overlap.
 
-[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Use the receiver's accuracy requirement. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
+[SciPy bisection](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.bisect.html) states its bracketing premises and absolute and relative tolerances. Check which error in the returned value the receiving operation can tolerate (§4.1) and any tighter bound agreed for that value. Choose tolerances that secure those bounds. For §5.2 exact bisection gives a short bound. [Brent’s method](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html) combines bracketing with interpolation and may save costly evaluations. Reassess when the function class, precision or cost changes.
 
 #### C.29.2:11.3 - Cost the represented objects, not the problem label
 

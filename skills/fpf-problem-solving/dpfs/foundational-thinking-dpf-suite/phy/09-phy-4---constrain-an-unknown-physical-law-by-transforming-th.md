@@ -47,7 +47,7 @@ Retain the status of the premises. A studied physical law, an idealization and a
 
 #### PHY.4:4.2 - Construct the transformation of the situation
 
-Describe what happens to every relevant participant and condition under the proposed change. If an apparatus is rotated, what happens to gravity, nearby surfaces, an applied field and its preparation? If two participants are exchanged, which material properties and connections move with them?
+To look for a symmetry, try interchanging two participants or carrying one direction or position into another. Look for anything in the surroundings or interactions that would favour one over the other. Apply the change to the participants, their interactions and the surroundings on which the prediction depends. If an apparatus is rotated, what happens to gravity, nearby surfaces, an applied field and its preparation? If two participants are exchanged, which material properties and connections move with them?
 
 Separate two comparisons:
 
@@ -126,7 +126,7 @@ Now the body is oriented or the environment has an aligned surface. Include its 
 
 A rotation fixing w can now change n. The earlier argument that fixed all inputs while rotating a perpendicular output component is no longer available.
 
-For example, one admissible linear resistive family is:
+To try a linear law, resolve w into its projection `(n dot w)*n` and the remaining perpendicular velocity. Try resistance coefficients `alpha+beta` along n and `alpha` across it. Adding the two opposing force contributions gives one possible family:
 
 `F(w,n)=-alpha*w-beta*(n dot w)*n`.
 
@@ -140,7 +140,7 @@ If n is fixed in the laboratory while only the body motion changes, retain that 
 
 Two identical chambers at the same temperature exchange one kind of particle through a symmetric passage. Let a and b be their concentrations. Let `J(a,b)` be the signed mean particle current. Count crossings from chamber 1 to chamber 2 positively and crossings from 2 to 1 negatively, then take the mean net rate. Assume this current depends on the two concentrations at that instant, with no additional passage state or directional bias from the surroundings.
 
-Keep the chamber labels and the positive counting direction fixed, and exchange the concentrations in the two preparations. Because the chambers and passage are symmetric and the surroundings supply no bias, this physical exchange predicts a reversed measured transfer rate:
+Keep the chamber labels and the positive counting direction fixed, and exchange the concentrations in the two preparations. Because the chambers and passage are symmetric and the surroundings supply no bias, the exchange reverses the predicted mean net rate in the fixed counting direction. A single count in a finite interval can still fluctuate.
 
 `J(b,a)=-J(a,b)`.
 

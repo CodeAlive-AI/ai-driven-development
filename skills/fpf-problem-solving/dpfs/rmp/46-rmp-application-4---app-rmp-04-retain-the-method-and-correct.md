@@ -2,7 +2,7 @@
 
 Suppose a team completed an analysis under a suitable Method and found an error in its variance calculation. Start with the recorded computation and the applicable specification.
 
-For the observations 2, 4, 6 and 8 in RMP.9, the specified sample variance is 20/3. The software used the denominator n and returned 5. The stipulated Method and receiving conditions still fit.
+For the observations 2, 4, 6 and 8 in RMP.9, the specified sample variance is 20/3. The software used the denominator n and returned 5. The team still wants the specified statistic on these same observations. The recorded divisor conflicts with the Method.
 
 Use RMP.4 to locate the computation and its dependent material. A historical inquiry can report which denominator the implementation used and what any saved check of its repair established. If correction is commissioned, use RMP.9 to retain the suitable Method and correct its implementation. Use adequate prior checks or verify what is still untested. With RMP.5 recalculate affected analyses and with RMP.8 return any change to the content or grounds of a claim. An analysis record may suffice. Retain unaffected work.
 

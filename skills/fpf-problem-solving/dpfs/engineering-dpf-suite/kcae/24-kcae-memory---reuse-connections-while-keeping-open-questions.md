@@ -21,7 +21,7 @@ Rich episodes preserve future distinctions and consume storage, attention and pr
 
 #### KCAE.MEMORY:4.1 - Retain the smallest revisable episode
 
-*What did we notice? What were we trying to do? What did we rule out, on what evidence? What else could this observation mean? What might bring us back to it? What will we still be able to find and check then? When must we let it go?*
+*Keep the original observation with the work it concerned and the evidence behind any conclusion. Try reopening the question from a different interpretation, with only what the next reader may still use (§4.1). Trace what could bring them back to it (§4.3) and check when retention ends (§4.5).*
 
 Preserve the original expression or observation that matters, the receiving use, allowed source return, current interpretation, rejected interpretations that could otherwise recur, unresolved questions and the grounds of any conclusion. Keep source text separate from the system's interpretation. An early cue may have no selected method, no confirmed anomaly and no confidence score. That unresolved cue is a legitimate result of inquiry and can be retained for later work.
 
@@ -53,9 +53,9 @@ Publish a changed connection only after inspecting the relevant source and curre
 
 #### KCAE.MEMORY:4.4 - Improve recognition questions from consequential misses
 
-Take a consequential miss or a false match. To discover omissions, compare the returns with work reached independently of the old selection (§4.3). Reconstruct what the recognition aid actually received at the time. Look for another episode it treated alike that needed a different response. Work back from the difference in what was needed. Which dependency made the earlier result transferable in one and unusable in the other? Trace it to a fact that could already have been noticed before selection.
+Take a consequential miss or a false match. To discover omissions, compare the returns with work reached independently of the old selection (§4.3). Reconstruct what the recognition aid actually received at the time. Look for another episode it treated alike that needed a different response. If none is known, try changing a condition of the work while keeping the input to the aid fixed. Use this as a proposed test, distinct from evidence of another miss. Work back from the difference in what was needed. Which dependency made the earlier result transferable in one and unusable in the other? Trace it to a fact that could already have been noticed before selection.
 
-Turn that fact into a question this recipient can answer in time. On each reply, including “unknown”, what could they do or which source could they still consult? Look across the whole group of episodes that could produce that reply. Does one response still serve them all? If identical permitted inputs leave no common response, rewording alone cannot help.
+Trace the fact to an event or record the recipient can inspect in time. Ask about what they can see there. If it is an equipment setting at an earlier event, for instance, ask which setting the dated receipt shows. Check that the receipt records the setting used then. On each reply, including “unknown”, what could they do or which source could they still consult? Look across the whole group of episodes that could produce that reply. Does one response still serve them all? If identical permitted inputs leave no common response, rewording alone cannot help.
 
 Where did the difference disappear? If the source retains it, form the question over the source before summarizing or ask an authorized reader there. If the act of screening first elicited the evidence, try obtaining it separately from the person or operation that supplied it. Check whether doing so influences the event you meant to recognize. When the distinction cannot be recovered, look for one response that serves all the remaining cases or limit the intended use. [Check what a change would displace](22-kcae-change---keep-source-reading-and-derived-views-coherent.md#kcaechange46---test-update-recovery-and-dependent-use). [Try a question about the earlier event](24-kcae-memory---reuse-connections-while-keeping-open-questions.md#kcaememory5---archetypal-grounding).
 
@@ -67,7 +67,7 @@ Keep the question as a useful aid, not an exclusive admission gate for every fut
 
 Use dependency changes from KCAE.CHANGE to reopen stored connections. Distinguish changed source content, changed case facts, changed authority, changed model and an expired receiving opportunity. A newer rule can invalidate current advice without falsifying the earlier historical record. Correct a past factual error with its grounds. Preserve the original observation as such where permitted.
 
-Periodically inspect whether retained material is still permitted and useful. Remove obsolete prompts and expired copies. Preserve only the evidence needed for any legitimate historical or accountability use. Measure the effort saved by reuse against maintenance, false suggestions and exposure. Memory that produces more unhelpful work than it saves should be narrowed or removed.
+Periodically inspect whether retained material is still permitted and useful. Remove obsolete prompts and expired copies. Preserve only the evidence needed for any legitimate historical or accountability use. Measure the effort saved by reuse against maintenance, false suggestions and exposure. For optional reuse, compare the value of what the memory still enables with its full cost. Narrow or remove an unhelpful aid while meeting any duties to retain or erase the evidence.
 
 ### KCAE.MEMORY:5 - Archetypal Grounding
 

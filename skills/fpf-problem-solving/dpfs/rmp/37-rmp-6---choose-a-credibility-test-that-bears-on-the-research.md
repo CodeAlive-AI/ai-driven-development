@@ -44,7 +44,7 @@ Identify the claim, the uncertainty and the question the answer must serve. Use 
 
 Identify the claim and scope, the analysis or sources supporting it, the intended use and any consequential uncertainty. Use the relevant RMP.5 result or other suitable inputs already available.
 
-Which uncertainty could an examination remove?
+Take a step from the evidence to the claim. Try to account for the evidence even if that step fails (RMP.5 §4.3). Trace the rival accounts to an observation or source that could favour one over the other (RMP.2 §4.4). The following questions suggest where to look.
 
 - Is the reported computation obtainable from the identified data and analysis?
 - Does a plausible analytical choice change the substantive interpretation?
@@ -74,7 +74,7 @@ When the existing basis answers the question, return that answer with the qualif
 | Robustness or sensitivity | Examine plausible analytical choices, parameters, missingness or model assumptions under the declared question. | State what changed over the examined range. A different target quantity calls for a separate claim and comparison. |
 | Validation for a use | Examine the empirical and conceptual relation between the model, measure or result and its intended use under supplied domain criteria. | Fitting to calibration material or checking implementation does not by itself establish adequacy for the intended use. Use challenging material separate from fitting where the claim requires it. |
 | Triangulation or corroboration | Compare what different methods or sources establish, how their limitations are related and what agreement or disagreement would mean. | Copies may trace to one account. A discrepancy can reveal a serious difference in target or method that a single average would conceal. |
-| Transfer examination | Identify differences in populations, settings, periods, materials or practices that affect the claimed relation. | Limit the transferred claim to conditions for which the relation has adequate grounds. |
+| Transfer examination | Trace the steps on which the relation depends. Compare the populations, settings, periods, materials or practices at each step. Try substituting the conditions of the proposed use and identify where the argument changes. | Limit the transferred claim to conditions for which the relation has adequate grounds. |
 
 Use the meaning and criterion of the examination in the relevant discipline. Select one or combine several when the question needs their distinct contributions and their results can be related meaningfully.
 
@@ -140,15 +140,15 @@ Where both the material and the analysis changed, look for one more result: the 
 
 The change y₂₂ − y₁₁ can be written as (y₁₂ − y₁₁) + (y₂₂ − y₁₂), or as (y₂₁ − y₁₁) + (y₂₂ − y₂₁). Switching analysis contributes y₁₂ − y₁₁ on the first path and y₂₂ − y₂₁ on the second. The second contribution minus the first is (y₂₂ − y₂₁) − (y₁₂ − y₁₁). Regrouping gives (y₂₂ − y₁₂) − (y₂₁ − y₁₁): the change in the material contrast across analyses. Account for the joint uncertainty of the contrasts. Without the fourth result or a justified restriction, the observed path need not give a unique division. Even a stable division describes differences under those operations. It does not explain by itself why a researcher chose them. [Which comparison would locate the difference?](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp651---from-a-reproduced-model-to-a-relevant-field-comparison)
 
-For an interpretation, ask which distinctions each reading preserves on the same passages and whether they still hold in another setting. If an exchange of methods would destroy the context, seek an earlier record on which the explanations differ, compare the part that does correspond or give the narrower finding. An unavailable comparison leaves its result unknown. It need not prevent a bound under [RMP.5 §4.2.1](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md#rmp5421---what-can-we-conclude-without-seeing-all-the-material).
+For an interpretation, apply both readings to the same passage. Trace each claim to what a participant said or did and to the circumstances that give it that meaning. Look for a passage that one reading fails to explain. Check what the same words or actions could mean in the other setting. If an exchange of methods would destroy the context, seek an earlier record on which the explanations differ, compare the part that does correspond or give the narrower finding. An unavailable comparison leaves its result unknown. It need not prevent a bound under [RMP.5 §4.2.1](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md#rmp5421---what-can-we-conclude-without-seeing-all-the-material).
 
 When deciding what to repeat, name the uncertainty that could still change the conclusion. If it concerns a shared assumption, repeating the calculation unchanged may establish reproducibility while leaving the assumption untouched. To distinguish a limitation of the method from a defect in its description or use, follow [RMP.9 §4.1](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md#rmp941---locate-the-question-and-try-the-supported-present-answer).
 
 #### RMP.6:4.7 - When a protective requirement itself is disputed
 
-If the necessity or proportionality of a record, independent check, evidence threshold or participation condition is disputed, consider two questions. What protection does it provide at what cost, and who can change the requirement under the applicable rules?
+If the necessity or proportionality of a record, independent check, evidence threshold or participation condition is disputed, trace it to the proposal or rule and the loss it was meant to prevent. Check the relevant protocol, rules and commitments for what already binds whom, for how long and who may change it. Assess whether the protection justifies the burden.
 
-Identify what is protected, the unwanted outcome, the baseline and the time horizon. Compare the expected incremental protection, uncertainty, burden and any protective work displaced by the requirement. Where a change is under consideration, compare the practical options for retaining, revising, replacing or removing it. A label or cost estimate alone cannot establish the protection it provides.
+Identify what is protected, the unwanted outcome, the baseline and the time horizon. Trace a possible failure through the controls already in place. If a safeguard is proposed, try the same failure with that safeguard added. For a safeguard already in place, compare what would happen if it were changed or removed. Where would an error be caught in time under one arrangement and missed under the other? Include errors or delays either arrangement could introduce. Compare the expected difference in protection, the uncertainty, the burden and any protective work displaced. Where a change is under consideration, compare the practical options for retaining, revising, replacing or removing it. A label or cost estimate alone cannot establish the protection it provides.
 
 Use research evidence for the causal, measurement and evidential questions. Apply the responsible practice’s protection duties, value criteria and authority to any amendment. A binding requirement governs conduct until it expires under its terms or a competent authority changes it. [When could the same requirement merit different recommendations?](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp655---two-different-merits-answers-one-authority-boundary)
 
@@ -186,7 +186,7 @@ In the [inquiry about Directive-D](36-rmp-5---analyze-and-criticize-the-research
 
 The historian looks for a dated ledger kept to record the work as it happened. An entry added later from the notice would repeat the dependence. An authentic entry made before the directive and documenting the practice would defeat the proposed chronology. If the available sources cannot settle the sequence, the historian can report that limit. Even a decisive entry would leave open what led to the earlier practice and whether the directive changed later adoption.
 
-A recipient asks whether most workers share the [proposed interpretation of record keeping as a means of blame](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md#rmp554---a-situated-theme-is-not-a-workforce-percentage) from a reflexive analysis of interviews. That is a new prevalence question. Agreement among coders would not supply a population basis. Give the warranted interpretation and identify the sampling and measurement the stronger claim needs. If the question concerns a discordant account that the interpretation may have omitted, examine that material under the selected qualitative approach. Can the same entry protect its writer and help the next shift? What supports a claim that someone actually used it to assign blame? The team tests its reading in context ([§4.3](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp643---match-the-credibility-move-to-the-threat)).
+A recipient asks whether most workers share the [proposed interpretation of record keeping as a means of blame](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md#rmp554---a-situated-theme-is-not-a-workforce-percentage) from a reflexive analysis of interviews. That is a new prevalence question. Agreement among coders would not supply a population basis. Give the warranted interpretation and identify the sampling and measurement the stronger claim needs. If the question concerns a discordant account that the interpretation may have omitted, examine that material under the selected qualitative approach. Can the same entry protect its writer and help the next shift? What supports a claim that someone actually used it to assign blame? The team traces who read the entry, what each person did with it and what they cited when assigning responsibility. In the absence of such evidence, blame may remain an interpretation of the wording ([§4.3](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp643---match-the-credibility-move-to-the-threat)).
 
 #### RMP.6:5.4 - Two useful examinations and ten days
 
@@ -204,13 +204,13 @@ In the first case, examination records show that the additional check detects a 
 
 In the second case, the proposed check repeats the same source and procedure. The records show no additional ability to detect the protected failure under these conditions, and the extra check displaces an examination that can expose a consequential error. The comparison supports revising or replacing the requirement under the stated premises.
 
-Report the evidence, uncertainty, burden and protection that led to each recommendation. The requirement continues to govern while it remains in force. A participant authorized to amend it can make the decision within that authority. Others seeking an amendment must obtain the appropriate decision. See [§4.7](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp647---when-a-protective-requirement-itself-is-disputed) for both questions.
+Report the evidence, uncertainty, burden and protection that led to each recommendation. In both cases follow the protocol’s instruction to obtain the additional independent check for as long as that instruction applies. A participant authorized to amend it can make the decision within that authority. Others seeking an amendment must obtain the appropriate decision. See [§4.7](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp647---when-a-protective-requirement-itself-is-disputed) for both questions.
 
 ### RMP.6:6 - Bias-Annotation
 
 | Recurring bias | Likely drift | Corrective move |
 | --- | --- | --- |
-| Repetition bias | Any repeat is treated as a stronger test of the substantive claim. | Name the precise relation being challenged and the result that could change it. |
+| Repetition bias | Any repeat is treated as a stronger test of the substantive claim. | Trace the claim back to the evidence. Which step does the repeat test? What result would change your assessment of that step, and what could still be wrong if the results agreed? If both material and analysis changed, could you hold one fixed (§4.6.1)? |
 | Favorable-outcome bias | Criteria or tested variants are selected after seeing agreement. | Preserve the intended criterion, justified changes and unexamined range. |
 | Counting methods | Each method or source is counted as independent support. | Identify the contribution and dependence of each, and what any disagreement would mean. |
 | Acquisition bias | Every remaining uncertainty is treated as grounds for another study. | Compare what an attainable examination could add with its full cost. A bounded answer can finish the task. |
@@ -222,7 +222,7 @@ Assess the credibility question, the decision if one was requested, and any actu
 
 - [ ] The account identifies the bounded claim, its current basis and the use or credibility question at issue. For a proposed new test, it identifies the uncertainty that test would examine.
 - [ ] The selected question identifies a possible result that would matter to the support, interpretation or use of the claim.
-- [ ] An adequate existing examination is used within its scope. The answer accounts for any requirement to make a fresh measurement, perform a specified test or reach an independent judgement.
+- [ ] An adequate existing examination is used within its scope. Identify any rule or undertaking that calls for a fresh measurement, a specified test or an independent judgement. State what remains to be done.
 - [ ] Reproduction, replication, robustness, validation, corroboration and transfer retain their different comparisons and limits.
 - [ ] The Method, relevant correspondence and criterion make the selected examination interpretable.
 - [ ] For a requested choice, the comparison covers the realistic options and the criteria material to that choice.

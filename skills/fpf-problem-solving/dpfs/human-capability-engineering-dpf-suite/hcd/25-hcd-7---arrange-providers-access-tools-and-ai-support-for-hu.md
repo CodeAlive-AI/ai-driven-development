@@ -5,7 +5,7 @@
 
 ### HCD.7:0 - Use This When
 
-Use this pattern to determine whether the learner or those responsible for the practice can obtain the support they need when they need it. Start with the contribution and its timing. The work might need an explanation, prepared tasks, safe access, feedback, a check, independent assessment, specialist input or a fallback. Identify which people, sources, tools, services or organizations could supply the required contributions.
+Use this pattern to determine whether the learner or those responsible for the practice can obtain the support they need when they need it. Follow someone through the work they are to practise. At each point where they need another person, material or a service, note what they need and when they can still use it. Include preparation before they start and any assessment or correction afterwards. The work might need an explanation, prepared tasks, safe access, feedback, a check, independent assessment, specialist input or a fallback. Identify which people, sources, tools, services or organizations could supply the required contributions.
 
 An **enabled development arrangement** identifies who or what supplies each required contribution, within what scope and with enough capacity when it is needed. Establish applicable competence, authority, access, data and privacy conditions, human checks and fallback or safe stopping conditions. If a necessary contribution remains unavailable, return the supported design and the result, time or access condition it still lacks.
 
@@ -23,7 +23,7 @@ Use HCD.8 when you need to compare ways of obtaining or building a required cont
 | access condition | A permission, credential, data boundary, physical or digital route, timing, environment, interface, or participation condition needed to obtain a contribution. |
 | capacity window | The attention or system capacity available for the required work in a particular interval, taking account of simultaneous demands and peaks. |
 | human-check contribution | Any judgement, verification, explanation, authorization or accountability the intended use requires a person to supply when a tool assists. Establish who can provide it and how much time it requires. |
-| fallback | A separately feasible way to preserve the required result or return safely when the preferred provider, tool, data, or timing becomes unavailable. |
+| fallback | Another way to finish the work or return to a safe state when a provider, tool, source of data or time slot becomes unavailable. Check that it would work under the circumstances that defeat the first plan. |
 | enabled development arrangement | An allocation with sufficient evidence that the required providers, access, capacity, checks and fallback or safe stop can support the bounded use. Evidence of execution or learning concerns what happens during or after use. |
 
 Distinguish help intended by a programme, help permitted during a task, help available and help the learner received on a particular attempt. HCD.7 establishes availability. HCD.9 and HCD.11 can establish what help was received and what the attempt supports.
@@ -58,7 +58,7 @@ Automated search, drafting or calculation can save time while adding work to pre
 
 ### HCD.7:4 - Solution
 
-Start with the contribution each selected activity needs and who will use it. Identify the capable provider, suitable source or resource for each contribution, and any authority the work requires. Use applicable evidence to establish access, timing, capacity and any required human checks or fallback. Where a necessary condition remains open, identify how it limits the supported design.
+Take the learner’s part in each planned activity. Work back from what they must do to the materials, permission, workspace and guidance they need. Do the same for those who will prepare, check or use the result. To find a possible supplier, trace who provides these things on comparable jobs or who controls access to them. Check who could provide them for this activity and who can authorise the work. Use applicable evidence to establish access, timing, capacity and any required human checks or fallback. Where a necessary condition remains open, identify how it limits the supported design.
 
 #### HCD.7:4.1 - Bind the Development Use
 
@@ -72,7 +72,7 @@ Establish the conditions that determine whether the support will be available.
 
 For a class design, state the audience assumptions and capacity range. Before an identified learner relies on that design, establish whether their task, access, participation, support and accommodation conditions fit. Use relevant evidence already available for that person.
 
-#### HCD.7:4.2 - Allocate Contributions, Not Labels
+#### HCD.7:4.2 - Work Out Who Can Give Each Kind of Help
 
 Start with the work for which the person or group needs support. Establish what they can already accomplish with the help allowed there. Where a contributor can remove a barrier to that work, allocate the access, time or specialist service it requires. Where a capability still needs to develop, arrange practice in the holder’s part of the work. A group can divide that work among its members when its undertaking permits. Match the evidence to whichever holder and support conditions the claim concerns.
 
@@ -87,22 +87,22 @@ Separate choosing the development aim from obtaining or developing the subject M
 | capacity | The effort needed for preparation, delivery, checking, correction, coordination and fallback, including peak demand, competing uses and unavailable periods. |
 | evidence and fallback | Evidence of availability for this use, how a failure would be recognized, and a feasible fallback or safe stop. If something is missing, identify its effect and what would allow the work to resume. |
 
-One provider may supply several contributions. Check competence, workload and constraints for each. If several providers supply one result, establish how they exchange their contributions and who is responsible for any required final judgement. Establish that the designated judge or body has the necessary authority. Use contracts, accounts and calendar entries for the conditions they actually establish.
+One provider may supply several contributions. Check competence and restrictions for each. Put all that provider’s assignments on the same schedule to test the combined load (§4.3). If several providers supply one result, establish how they exchange their contributions and who is responsible for any required final judgement. Establish that the designated judge or body has the necessary authority. Check what each provider promised against the terms they accepted. Compare the booked times with the work each must cover. For past delivery, trace the provider’s account to what the recipient received and when.
 
 #### HCD.7:4.3 - Test Competence, Access, Timing, and Capacity
 
-Use current applicable evidence for each required contribution. Where it leaves a condition open, establish that condition or return the resulting limit.
+Use current applicable evidence for each required contribution. Start with a task the recipient will have to perform. Follow the proposed help all the way to that task, including who must prepare it and how the recipient can use it. Check what the available evidence establishes at each step. Where it falls short, seek the missing evidence or say how far the recipient can rely on the arrangement.
 
 1. **Check competence and scope.** Match the evidence to the task and its consequences. Determine whether it establishes the needed subject knowledge, teaching, facilitation, judgement or assessment skill (§5.5). If the evidence depends on preparation or a trial that has yet to take place, check who will provide and assess it, including any necessary retry. Until then keep the offer conditional on the result.
 2. **Check authority and independence.** For each step that needs permission, establish who may grant it, who may act and when. Check any independence requirement against the other work of each proposed contributor (§5.4). A participant can supply a required assessment when their competence, independence and authority fit it.
-3. **Check access for the use.** Establish which edition, data, credentials, permission, environment, tool or model, interface and accessibility conditions the task needs and whether they will be available during its window. A credential can be valid while the learner still cannot reach the intended data.
-4. **Check total and peak capacity.** Include the work of preparation, delivery, review, correction, coordination, disputes and fallback, along with competing work. Compare demand with availability in the busiest interval and across the promised feedback window (§5.1). For a guarantee, work out which requests can fall due together while the provider is shared. A later choice of provider can help if someone able to assign the work can distinguish the requests in time. If the offer instead allows a stated risk of delay, use evidence for its frequency or a justified bound for that population.
-5. **Check handoffs and fallback.** For each needed handoff, identify its provider, recipient, due time, usable result and failure signal. Work back from the last usable answer. Allow for detecting failure, switching, transferring work and obtaining the answer. Can the substitute act with the required skill, access, capacity, authority and any necessary independence in that interval?
+3. **Check access for the use.** Establish which edition, data, credentials, permission, environment, tool or model, interface and accessibility conditions the task needs and whether they will be available during its window. If a login is the only evidence, try the retrieval with the intended user’s permissions in an authorised test. Check whether they can get and use the required material in time. Where you can only test a substitute, establish which of those access requirements the test covers.
+4. **Check total and peak capacity.** Include the work of preparation, delivery, review, correction, coordination, disputes and fallback, along with competing work. Work back from when each recipient needs the result. Fit the work into the periods when the materials, providers and recipients will be ready, allowing for the steps that must finish first. Check the busiest interval and the whole feedback window (§5.1). For a guarantee, try the requests that can arrive together. Where the person allocating the work cannot yet tell requests apart, find an assignment or preparation that leaves time to finish in every case still possible. At each later choice repeat the check with what the person making it can then know, even if a reply is late. Cover all the demands allowed by the offer (C.11.DUA §4.1). If the offer instead allows a stated risk of delay, use evidence for its frequency or a justified bound for that population.
+5. **Check handoffs and fallback.** For each needed handoff, identify its provider, recipient, due time, usable result and failure signal. Work back from the last usable answer. Allow for detecting failure, switching, transferring work and obtaining the answer. Check that the substitute has the skill, access, capacity, authority and any necessary independence at that time. Try the same failure on the substitute. If both depend on the unavailable source, seek a different source or arrange a safe stop.
 6. **Return remaining gaps.** If a contribution is unavailable, identify the practice or evidence use it limits and what can still be done (§5.6). If a later attempt is relevant, state what would justify it. Identify any safe way to continue in the meantime. Use HCD.8 when the task calls for comparing ways to obtain or build the missing contribution, or for putting a selected route into operation.
 
 An arrangement for one learner might need a task, a source, a feedback window and qualified checking. Include a fallback or safe stop that fits the use. Use only as much of an institutional service as the bounded activity requires.
 
-#### HCD.7:4.4 - Arrange AI and Tool Support without Attribution Drift
+#### HCD.7:4.4 - Arrange AI and Tool Support and Identify the Learner’s Own Work
 
 For each AI or tool use, establish the following conditions where they affect the activity or the conclusion drawn from it.
 
@@ -113,11 +113,11 @@ For each AI or tool use, establish the following conditions where they affect th
 - a fallback for outage, unsafe output, incompatible data, or unacceptable uncertainty; and
 - the practice or evidence questions that require observing the person with changed support or without a specified aid.
 
-AI access can improve performance under the equipped conditions. Establishing that the person learned requires evidence about their performance over time under specified conditions. An observation without AI can establish the person’s contribution under the conditions examined. HCD.10 helps select a justified change to support. HCD.11–HCD.13 interpret the resulting evidence.
+AI access can improve performance under the equipped conditions. Establishing that the person learned requires evidence about their performance over time under specified conditions. To find out what the learner can do before the tool suggests a way forward, observe the first attempt before showing a suggestion. If a suggestion has already revealed a choice, use a fresh task that leaves that choice to the learner. An observation without AI bears on performance under those test conditions. HCD.10 helps select a justified change to support. HCD.11–HCD.13 interpret the resulting evidence.
 
 #### HCD.7:4.5 - Keep Peer, Teacher, Assessor, and Specialist Work Distinct
 
-Peers can expose alternative reasoning, rehearse feedback, notice a question, and help a learner prepare a revision. Those contributions can reduce avoidable teacher burden. A peer can supply a required teacher or assessor contribution only when they meet the competence, calibration, independence, authority and protected-error requirements for that work (§5.2).
+Peers can expose alternative reasoning, rehearse feedback, notice a question, and help a learner prepare a revision. Those contributions can reduce avoidable teacher burden. A peer can supply a required teacher or assessor contribution only if they have the required competence, independence and authority, meet the practice’s rules for calibration and can detect and handle errors that other successes cannot offset (§5.2).
 
 A teacher may coach while another assessor judges the independent result. A specialist may establish a domain fact, and an organization may grant access to the project. Connect those contributions where they depend on each other. Evidence about the learner’s capability must concern the learner’s own performance.
 
@@ -127,11 +127,11 @@ A colleague can provide mentoring without managerial authority, and several peer
 
 #### HCD.7:4.6 - Return the Arrangement or Exact Missing Contribution
 
-Return enough of the following information to establish what use is supported and what remains open.
+Show which activities can go ahead, which have to wait and what the people involved can count on for each. Use the following information as needed.
 
 | Result position | Required content |
 | --- | --- |
-| arrangement boundary | The person or class, programme or practice, later work, participation basis, calendar, evidence use, protected conditions and receiving question or decision. |
+| arrangement boundary | Identify the person or class, the programme or practice, the later work and the question to answer. State how people take part, the calendar and how the evidence will be used. Include what the learner still needs to do, errors that would invalidate the result, limits on time and access, rules and commitments in force and who can change them. |
 | contribution allocation | Each contribution the use needs, the provider or source that supplies it, and its recipient. Include fallback where the use requires one. |
 | provider basis | The supplier, competence and authority for this work, any required independence, access or data limits, and evidence that capacity will be available within the needed window and at peak demand. |
 | human checking and attribution | Consequential AI or tool outputs, required human checks, checking capacity, and the distinction among joint, supported, and independent performance. |
@@ -165,9 +165,9 @@ For twenty-four participants, work out which promised contributions each person 
 
 #### HCD.7:5.2 - Supply Both Sides of Peer Learning and the Required Assessment
 
-Participants learn to judge whether a diagnostic recommendation follows from its evidence and to revise their own work. A peer compares two permitted observation-to-conclusion fragments, identifies the relevant condition and writes a grounded comment. The author explains why to use or reject the comment, then makes the warranted revision. HCD.24 develops this bilateral exchange. The reviewer's judgement and the author's response are learning contributions even when no teacher time is saved.
+Participants learn to judge whether a diagnostic recommendation follows from its evidence and to revise their own work. A peer reads two authorised extracts showing how the authors reached a conclusion from observations. The peer tries explaining the same observations another way. To comment on the recommendation, the peer shows what would rule that explanation out or why the recommendation would still be justified if the explanation held. If the recommendation depends on a point the observations leave open, the peer identifies that point. The author explains why to use or reject the comment, then makes the warranted revision. HCD.24 develops this bilateral exchange. The reviewer's judgement and the author's response are learning contributions even when no teacher time is saved.
 
-Provide accessible cases, preparation in the criteria and time for the peer to read and judge the work and for the author to respond and make any warranted correction. Reserve a qualified dispute window before the next block. If peers endorse an unsupported cause, a prepared teacher establishes the relevant domain ground and gives it to both. Each then repeats the affected action. Record the help each participant received so the practice account and any later assessment can use it.
+Provide accessible cases, preparation in the criteria and time for the peer to read and judge the work and for the author to respond and make any warranted correction. Reserve a qualified dispute window before the next block. Have a qualified teacher check the reasons as well as any reported disagreements. If both peers endorse an unsupported cause, the teacher can show how another cause could produce the observations, using the evidence and mechanisms of the field. Each then repeats the affected action. Record the help each participant received so the practice account and any later assessment can use it.
 
 For the consequential assessment, the teacher or designated assessor applies the domain criteria. Peer preparation may reduce search and coordination work. Establish the size of any saving from the work performed. The peer exchange has its own learning purpose.
 
@@ -175,7 +175,7 @@ For the final attempt, allocate time for reading, the individual conversation an
 
 #### HCD.7:5.3 - AI Search and Critique with Human Checking
 
-AI may search public sources, propose examples, calculate, draft, or critique within the permitted data boundary. The learner first states the question and acceptable-result condition, then checks decisive sources, assumptions, configuration, and calculations and explains why the selected Method applies. A human assessor retains the final protected-error judgement.
+AI may search public sources, propose examples, calculate, draft, or critique within the permitted data boundary. In this exercise the learner first states what they want to establish and what would count as adequate grounds for it. They check the sources, assumptions, configuration and calculations on which the recommendation rests and explain why the selected Method applies. The human assessor decides whether the work contains an error that rules out a pass however good the rest of the work is.
 
 Include the time to prepare permitted prompts, check consequential output, correct failures and use a route that keeps closed project data out of the tool. Keep AI help when it forms part of the intended later work. A task with one specified aid removed may show a contribution that is hard to isolate there. Use observations suited to a learning claim. If the group later adds translation or accessibility support, check the permissions and the learner’s remaining contribution for those uses too (§4.4).
 
@@ -187,7 +187,7 @@ The learner and teacher are available, but the learner lacks access to the requi
 
 Two prospective mentors will help groups compare rival diagnostic explanations. Give each a qualified case, the intended personal action, representative learner mistakes and the limits of the mentor's authority. Each independently selects a response to the same two learner attempts, explains its grounds and identifies the question that would require a specialist. A prepared teacher compares their responses against the case criteria, corrects incompatible advice and observes another attempt where needed. HCD.8 supplies the obtain-or-build and operating-test work if that competence is still missing.
 
-For the pump case, an AI suggestion asks the learner to take a fresh pressure reading. The mentor must notice that this variant already supplies the reading and allows no further worthwhile observation. They reject that suggestion, use the qualified reference to ask about the pressure implication, and leave the model-selection operation with the learner. If the subject implication itself is unresolved, the mentor returns that exact question rather than improvising a criterion.
+Consider a variant of the pump task in HCD.6 §5.1. The learner already has the pressure reading and no worthwhile further observation is available. The tool suggests a fresh reading. The mentor checks the task, rejects the suggestion and draws on the pressure calculation in §5.1. They can ask the learner to compare the measured rise across the pump with the rise expected at unchanged efficiency, allowing for measurement uncertainty. This gives the learner the comparison to make. The learner still has to decide which explanations it supports. If the mentor cannot establish what a proposed explanation predicts, they refer that particular question for specialist judgement.
 
 Count a mentor as available for this work only when there is evidence that they can select, adapt or reject the tool’s suggestion in the task, as required by §4.4. Reserve time for preparation, checking, live help and fallback. For the initial check, two thirty-minute mentor attempts and forty minutes for a teacher to compare the written responses require 100 provider-minutes before delivery. Add time for any correction and further attempt, including the mentor’s time and the teacher’s, before counting on the mentor in a teaching slot (§4.3). Include that work once in fixed preparation and include live support and maintenance in their own windows.
 
@@ -195,7 +195,7 @@ Count a mentor as available for this work only when there is evidence that they 
 
 #### HCD.7:5.6 - One Learner Can Start with Available Feedback
 
-In this fictional case, a learner has agreed to practise making a catalogue record from a supplied photograph and its metadata. The selected task uses anonymized dataset D2 and rubric R3; one protected error is inventing a date when the supplied information requires an "unknown" entry. The learner may use the rubric and write the practice record on paper or in the practice folder. The teacher is authorized to give formative feedback and check this error, and has already judged two representative records correctly against R3 within the required checking time.
+In this fictional case, a learner has agreed to practise making a catalogue record from a supplied photograph and its metadata. The selected task uses anonymized dataset D2 and rubric R3. Under R3, inventing a date where the information calls for “unknown” rules out a pass even if every other entry is correct. The learner may use the rubric and write the practice record on paper or in the practice folder. The teacher is authorized to give formative feedback and check this error, and has already judged two representative records correctly against R3 within the required checking time.
 
 The learner has reserved 09:00–09:40 for the attempt and correction. The teacher has reserved eight minutes before 09:00 to prepare the task, verify that D2 fits rubric R3, check access and confirm the appointments. Feedback is scheduled for 09:10–09:15, checking the correction for 09:25–09:32, and questions, correction or rescheduling for 09:32–09:37. Those periods require `8 + 5 + 7 + 5 = 25` teacher minutes and have no competing work. The learner can make the first record from 09:00 to 09:10 and revise it after feedback from 09:15 to 09:25.
 
@@ -225,7 +225,7 @@ Lenses: **Gov**, **Arch**, **Onto/Epist**, **Prag**, **Did**. The comparison con
 - [ ] Evidence establishes competence, scope, authority and any required independence for the particular contribution.
 - [ ] Data, source, project, tool, AI, interface, privacy, confidentiality, accessibility, safety, legal, and organizational conditions are explicit where material.
 - [ ] The capacity estimate includes the time needed for preparation, delivery, review, correction, coordination, resolving disagreements and fallback, together with competing demands.
-- [ ] Compare peak demand, concurrency, feedback deadlines and handoffs with provider availability in the relevant windows. Identify any demand the windows cannot cover.
+- [ ] Compare peak demand, concurrency, feedback deadlines and handoffs with provider availability in the relevant windows. If an assignment must be made before the requests are known, check that it leaves time to complete the work for every combination of requests covered by the offer (§4.3). Report any demand the available time cannot cover.
 - [ ] Distinguish the functions needed from learners, providers, sources and tools, including who must make any independent judgement.
 - [ ] For AI or tool contributions, identify the permitted work, data restrictions, needed verification and its capacity, attribution and fallback. Establish who can perform any check reserved to a person.
 - [ ] Identify the help intended, permitted, available and received as needed for each claim about the arrangement or performance. For a performance claim, distinguish what the learner did jointly with another provider, what they did using permitted support and what they did independently.
@@ -237,11 +237,11 @@ Lenses: **Gov**, **Arch**, **Onto/Epist**, **Prag**, **Did**. The comparison con
 
 | Anti-pattern | Why it fails | Repair |
 | --- | --- | --- |
-| “We have 20 teacher hours per learner” | A costing allocation is mistaken for individual contact and peak capacity. | Reconstruct the actual shared, individual, preparation, checking, and final-week rows. |
+| “We have 20 teacher hours per learner” | A costing allocation is mistaken for individual contact and peak capacity. | Work out how much of the total goes to group meetings, preparation, individual contact and checking. Fit the final assessments into the weeks available (§5.1). |
 | “One meeting supports twice the class” | Some contributions can be shared. Others are due to particular learners by a particular time. | Identify the promised work for the larger class. Compare the joint demand with available qualified capacity before relying on the new arrangement. |
 | “Any peer can supply the required assessment” | Peer status does not establish domain competence, calibration, independence or authority. | Qualify the provider for the assessment contribution. A peer may supply it when those conditions hold; otherwise retain the required assessor contribution and use peer work for learning and support. |
 | “The platform gives feedback” | The provider, information content, latency, and correction opportunity are hidden. | Name the exact feedback contribution and its evidence, timing, and recipient. |
-| “AI saves the teacher's time” | Prompting, checking, correction, data limits, and escalations are omitted. | Compare the complete human-plus-tool workload and preserve consequential judgement. |
+| “AI saves the teacher's time” | Prompting, checking, correction, data limits, and escalations are omitted. | Compare the time for the whole job with and without the tool, including every check or decision a person must make. |
 | “A licence means access” | Credentials can coexist with missing data, permission, interface, or usable timing. | Test access for the actual task and window. |
 | “Supervised participation proves capability” | Participation, entrusted access, and supported output answer different questions. | Record the support configuration and obtain the applicable performance evidence. |
 | “We should train every provider” | Existing qualified contributions are ignored. | Use a suitable qualified contribution already available. For a missing contribution that the practice needs, compare obtaining it with building it. |

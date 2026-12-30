@@ -50,7 +50,7 @@ The following questions lead to different findings.
 | **later Music-or-Dance observation** | Evidence of the work, recognition, transmission, selection, memory use or recurrence that followed. An adequate comparison can establish improvement, no change or worsening. |
 | **causal contribution** | Evidence qualified through `C.28` links the environment change to the later difference, taking other changes and plausible explanations into account. |
 
-Identify the practical relation behind each name. For example,
+To unpack a name like “school”, take a past or possible occasion when someone needs its help. Compare what the person could do with and without help. Find who could supply the contribution that matters. Trace any request or undertaking separately. Compare what became available with what anyone used. For a proposed service, follow a likely need to the point where the user could obtain and use the help. For example,
 
 | Ordinary word | Recover the practical relation |
 | --- | --- |
@@ -109,7 +109,7 @@ In a continuing programme, support, performance, observation and revision can ov
 
 #### MDPE.22:3.1 - Name the Music-or-Dance result before the infrastructure
 
-Identify the work or cultural relation to examine, provide or improve. For example,
+If you start with a resource, find what it lets someone do that they might otherwise have to give up or do differently. Trace that change to a possible performance, rehearsal or other use. Ask the participants which result, if any, they seek. Identify the work or cultural relation to examine, provide or improve. For example,
 
 - another receiving Agent performs representative partner-dance Work outside class;
 - musicians can rehearse and present a live-coding Method under usable acoustic and technical conditions;
@@ -271,7 +271,7 @@ Engineering and maintenance work establish the robot configuration and the condi
 
 In Bench and Elswit’s [Dunham Technique collaboration](https://doi.org/10.1017/cfc.2025.10009), the team found that a human-like motion avatar obscured aspects of spinal articulation. Dynamically connecting nearby optical markers made that movement more visible. Teaching encounters and the contributions of custodians informed the design. This is evidence about the representation. A claim that later learners reconstructed the movement more successfully requires evidence of their learning or performance.
 
-The following extension is constructed. A community archive holds an authorized recording, motion data and a teacher's explanation of one exercise. A visiting teacher preparing a workshop can retrieve a generic animated figure but cannot relate its apparent torso movement to the recorded cue or determine what the excerpt can support teaching. The present question is which source and guidance to use for that workshop; it is not whether a learner can already execute the exercise.
+The following extension is constructed. A community archive holds an authorized recording, motion data and a teacher's explanation of one exercise. A visiting teacher preparing a workshop can retrieve a generic animated figure but cannot relate its apparent torso movement to the recorded cue or determine what the excerpt can support teaching. To choose the source and guidance for the workshop, take the moment the cue calls for a change. Locate it in the recording and compare what the figure, the markers and the teacher’s account would each let a visitor recover about that change. Leave the learner’s ability to perform the exercise open.
 
 The custodian can allocate four staff days and two paid teacher hours. Three alternatives fit that ceiling:
 

@@ -16,7 +16,7 @@ For advice, use the engagement and authority already established for the service
 
 An engineering-services unit hears that a new model can handle long records. It treats adoption as a possibility to investigate. The unit has ninety days to explore related uses, technologies and characteristics within its confidentiality, independent-acceptance and service-continuity requirements.
 
-Who needs to find what in a long record, and what will they do with it? Change the reader and the decision. The unit finds two possibilities worth comparing with what people can already do without the model.
+Ask users of long records which claims they must check or which actions they must take. For each use, trace what they would have to find and how the entries would bear on that work. A report drawing on distant entries can show where to start. Check what material the team may use before trying the search. The unit finds two possibilities worth comparing with what people can already do without the model.
 
 | Candidate opportunity | Worthwhile receiving question | Dependency and first return |
 | --- | --- | --- |

@@ -37,7 +37,7 @@ Establish whether the proposed way can supply the requested contribution. If the
 
 ### IS.3:4 - Solution
 
-Establish the contribution the receiver needs and whether existing provision meets it. If a different arrangement is needed, specify its operations, inputs, handoff and support. Work with the parties whose knowledge, action or agreement is required. Where comparison is needed, assess what each proposal can supply, which conditions it meets and the full work it requires. Obtain the necessary conditions before starting the selected work.
+Establish the contribution the receiver needs and whether existing provision meets it. If a different arrangement is needed, specify its operations, inputs, handoff and support. Work with the parties whose knowledge, action or agreement is required. Where comparison is needed, check what each proposal would supply, what the recipient could do with it, whether it honours the agreed terms and how much work it would take. Before starting, secure the inputs, permissions and support the work needs, allowing for when each will be used (§4.5).
 
 #### IS.3:4.1 - Recover the contribution and preserve a sufficient incumbent
 
@@ -45,9 +45,9 @@ Use the IS.1 undertaking and IS.2 response or equivalent inputs when available. 
 
 Establish whether the next use requires a change. If a reference has moved, restoring the route may suffice. When a person needs to acquire an operation, arrange appropriate demonstration, practice and feedback on that person’s work. When the task needs the result, use qualified provision that meets the conditions, or compare available ways if selection remains open. An explanation may help someone use the delivered result. Reconsider an unsuitable target with the practice responsible for it.
 
-Specify the receiving result and horizon for the comparison. A completed task and a promise of later mastery can have different value to the recipient. Compare them against the declared requirements and preferences, and use the appropriate decision authority if a trade-off must be settled.
+Specify the receiving result and horizon for the comparison. A completed task and a promise of later mastery can have different value to the recipient. Check what the recipient needs to do now and later and what each party has undertaken. Among arrangements that meet those commitments, compare what the participants value. Refer any trade-off or proposed change of terms to those entitled to decide it.
 
-**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). Can a person who never attends discover the need and get a suitable contribution in time?
+**What could a recipient do without the rest of our help?** Include anything they can already use, even if the first meeting supplied it. When deciding whether to keep that meeting, [reconstruct the alternatives before it](../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c4642---go-back-to-the-first-difference-the-offer-could-make). For someone who never attends, start with what the ordinary job would show them. Follow the first sign of trouble through the help they could then find to the result they could still use in time.
 
 #### IS.3:4.2 - Generate alternatives by changing the obtaining way
 
@@ -88,7 +88,7 @@ Choose the interaction to fit the result. Expert provision can deliver current w
 
 A forecast review can supply a corrected forecast, help its author learn to judge later forecasts or reveal a defect in the forecasting Method. For today’s forecast, a competent reviewer can supply the complete result. For learning, have the author make the relevant judgement and obtain feedback. If the method is prescribed, the author can learn to use it while its selection remains with another decision holder. A defect in the method can be reported to the holder or subject practice responsible for it.
 
-When an instruction is needed, make it usable where the action occurs. Explain how to recognize the situation, which input the performer needs, what to do, how to inspect the result and when to seek help or stop. Use A.3.2.DE if what is missing is a reusable explanation.
+When an instruction is needed, make it usable where the action occurs. Explain how to recognize the situation, which input the performer needs, what to do, how to inspect the result and when to seek help or stop. Try the instruction with just what the performer has before the choice. If it asks them to judge a change, show how to reach that judgement from the material, unless they already know how or the choice is an exercise before instruction. Use A.3.2.DE if what is missing is a reusable explanation.
 
 Check that each party has the information it needs for its work. The receiver may need to know how to obtain, use or question the result. The provider needs the relevant inputs, conditions, responsibilities and route for a disagreement. Match them to the capabilities and authority of the actual participants.
 
@@ -110,7 +110,7 @@ If a required condition remains unavailable, compare a smaller slice, another pr
 
 Use an adequate C.32.MWA.PP comparison directly. When a support choice remains, use the same current baseline, receiving use and relevant horizon. Include preparation, participant time, provider time, tools, coordination, inquiry, retained support, transition and displaced work where they can change the choice. Separate total effort from the demand on a particular scarce contributor.
 
-Exclude options known to violate a required condition. Keep unresolved feasibility explicit. Compare the relevant differences among the remaining options, including time to usable result, future dependence, promised mastery, error exposure, response delay, effort and adaptability. Use C.11.CRC for finite comparison and C.11 for a choice by its authorized holder. Combine ordinal ratings only under an applicable rule that supports the comparison.
+Exclude proposals known to break a binding rule or promise, or to be incapable of supplying the result at issue on the terms being compared (§4.5). Keep unresolved feasibility explicit. Compare the relevant differences among the remaining options, including time to usable result, future dependence, promised mastery, error exposure, response delay, effort and adaptability. Use C.11.CRC for finite comparison and C.11 for a choice by its authorized holder. Combine ordinal ratings only under an applicable rule that supports the comparison.
 
 When results differ, make the trade-off explicit. A temporary expert service can be preferable for immediate continuity while a learning arrangement remains necessary for the promised later independence. For a combined offer, establish that the additional work and transition can be supplied. To report a completed service or learning outcome, use evidence of each promised result.
 
@@ -154,7 +154,7 @@ The target requires identifying whether a source revision changes the support fo
 
 A walkthrough shows that the analyst cannot find the source pair and that the technical lead receives only an unqualified approval flag. The local instruction is changed:
 
-> When a package cites a revised source, open the cited edition and the proposed current edition. Locate the passage supporting the claim. State whether the change affects that support, with the relevant passage. Send an unresolved or changed-support case to the technical lead before release recommendation. If you cannot open one or both editions, name each unavailable edition in your message to the technical lead and state which comparison remains open. Keep any finding that has independent support.
+> When a package cites a revised source, open the cited edition and the proposed current edition. Trace the claim to the passage it relies on. Compare what each edition establishes and under which conditions. Try deriving the claim for this package from each. A new exception can leave the wording of a conclusion intact while excluding this case. State what support remains, citing the passage or identifying what is missing. Send an unresolved or changed-support case to the technical lead before release recommendation. If you cannot open one or both editions, name each unavailable edition in your message to the technical lead and state which comparison remains open. Keep any finding that has independent support.
 
 The source owner supplies the two-edition route. The technical lead agrees the receiving response and timing. The learning provider uses representative pairs to teach the missing comparison where needed. The instruction is a local explanation of the selected operation.
 

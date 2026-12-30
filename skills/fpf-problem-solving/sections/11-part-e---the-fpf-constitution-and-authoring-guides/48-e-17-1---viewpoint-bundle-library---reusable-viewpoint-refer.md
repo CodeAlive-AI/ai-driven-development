@@ -10,7 +10,7 @@
 
 **Use this when.** The same coherent family of already admitted viewpoint editions recurs across projects, schools, or publication uses, and users need one editioned catalogue from which they can import viewpoint references without restating or reidentifying the viewpoints.
 
-**First action.** Resolve one already admitted catalogue edition L and its family designator, retrieve the local declaration, and resolve only the `U.ViewpointRef` members needed now. If L or the declaration is new, missing, or disputed, use §4.2 to recover `<G_L, K_L, R_L>` and verify L's C.2.1 constitution for that edition. Reuse that result while the edition, effective scheme, and relied-on premises stay unchanged.
+**First action.** Resolve one already admitted catalogue edition L and its family designator, retrieve the local declaration, and resolve the `U.ViewpointRef` members needed for the present question. If you need to choose the subset, use §14.1. If L or the declaration is new, missing, or disputed, use §4.2 to recover `<G_L, K_L, R_L>` and verify L's C.2.1 constitution for that edition. Reuse that result while the edition, effective scheme, and relied-on premises stay unchanged.
 
 **First useful result.** One catalogue edition L, one ordinary family designator retrieving a local declaration claim block, and one finite non-empty member set of `U.ViewpointRef` values that each resolve to an E.17.0 viewpoint episteme edition. L retains its C.2.1 identity. The compact locator `<editionDesignator(L), familyDesignator>` aids retrieval under `R_L` but is neither L's identity nor a separate bundle kind or entity.
 
@@ -121,7 +121,7 @@ A bundle declaration is a bounded claim block inside `G_L`. It states one finite
 Its minimum claim content is:
 
 - one ordinary `familyDesignator`, unique within `G_L` under `R_L`;
-- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, the declaration states the compatibility rule rather than inventing a common superclass token;
+- one target-kind compatibility condition: either the by-value criterion used for this family or a reference that resolves to the ClaimGraph defining or constraining the admitted target kind. If member viewpoints use different fixed target-kind criteria, compare them against the work the family is to serve. Use the intended questions to distinguish viewpoints needed together from alternatives. For each combination needed together, must one subject meet all its criteria, or will separate accounts concern related subjects? In the latter case state the needed connection. State the compatibility rule rather than inventing a common superclass token;
 - `viewpointRefs`, one finite non-empty set of `U.ViewpointRef` values;
 - optional references that resolve under their applicable schemes to archetypal-grounding examples or sections, with their intended recognition use stated;
 - optional alignment claims naming the source and relation when a correspondence is asserted; and
@@ -305,7 +305,7 @@ A `MultiViewDescribing` use may import only a subset of a bundle's viewpoint ref
 - which viewpoint members are in local use,
 - and whether the omitted members are unused or are intentionally excluded because the local scope does not require them.
 
-To choose a subset, recover the question the descriptions must answer. Which claims would let the recipient act or explain the result? Select the viewpoints whose rules call for those claims. A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
+To choose a subset, recover the question the descriptions must answer. Compare it with the concerns each viewpoint addresses (§13.1). Try answering with just what a candidate viewpoint requires (E.17.0 §4.8). Could two situations agree on all of it yet require different answers or grounds? Follow the work to the first missing distinction. Which contribution from one part could change what another needs to do? Select viewpoints whose rules together require the claims the recipient needs. A single member may cover a whole service. If the decision depends on how two parts of the service work together, establish that the descriptions can be related under the conditions of that decision. If the catalogue leaves a needed claim uncovered, identify where to obtain it. A commission confined to importing a specified subset ends when its members and provenance are recoverable.
 
 #### E.17.1:14.2 - Local overlays vs new bundles
 
@@ -370,7 +370,7 @@ A project may likewise consider local variables `r_theory`, `r_experiment`, `r_i
 
 A project may use one materialized local TEVB instance for its design family, another local governance family for program oversight, and another local publication-oriented family for publication faces and forms. `E.17.1` keeps these relation positions reviewable by preserving which catalogue and declaration each viewpoint came from and by preventing a final publication face or form from masquerading as the catalogue itself.
 
-Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
+Suppose the pump project publishes two views labelled ‘operations’. The design view describes the order in which the pump is brought into service. The governance view identifies which office can authorize a date change under the project rule. Read the sequence in the design account and the rescheduling rule in the governance account or its cited source. Use each catalogue to recover the conventions for that account. To assess a proposed change, match the operation to be moved with the operation covered by the rule. Check which dates that office may change. Place the operation at the proposed time. Could its prerequisites be met by then? Can the people and equipment still cover the affected work together within the required windows? Check what the accounts establish and seek any missing durations or availability in the schedule and allocations. On a page presenting both views, cite the design declaration beside the sequence and the governance declaration beside the rescheduling rule.
 
 ### E.17.1:16 - Authoring and Review Guidance
 
@@ -414,7 +414,7 @@ Renaming an external alias can leave L unchanged. Changing a family designator i
 
 For a legacy `MultiViewDescribing` list, migrate the groupings worth reusing:
 
-1. Identify the recurring viewpoints and recover their selection grounds and exceptions.
+1. Start with the recurring references in the lists. Compare their coverage rules, the questions the authors intended them to serve and, where available, the questions and grounds in earlier uses. Which viewpoints were selected together, which did the work require and why? Trace exceptions back to the conditions that made a different choice possible or necessary.
 2. To constitute a family, establish every member’s admitted viewpoint edition, their collection and the catalogue declaration.
 3. On import resolve the referenced editions you need. Name any omitted positions in a partial import. Keep earlier references resolvable and preserve exceptions and selection grounds.
 

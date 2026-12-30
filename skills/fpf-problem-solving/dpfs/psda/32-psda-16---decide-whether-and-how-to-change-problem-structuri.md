@@ -58,7 +58,7 @@ State each serious candidate as a way of doing: the conditions and actions, what
 
 When performances leave the reusable way unclear, use `A.3.1.MR` to recover candidate accounts. Use `A.3.1.DR` for the meaning or status of a proposed way in documentary guidance. If a design choice is missing, use a qualified existing design where it settles the question. If construction is needed, propose the action and conditions yourself or obtain that contribution from a capable designer. Identify who must authorize any consequential selection. A record of past practice may inform the design but cannot enact that choice.
 
-Decompose a heavyweight school or package only far enough to compare contributions. Use the recurring difficulty to decide which contribution and which conditions to compare. Check those conditions in the practice that would receive the method.
+Take a job the school shows how to do. Start before its demonstration supplies a choice. Follow how a practitioner finds the question, selects what to represent, reasons with it and uses the answer. Now try that job with the proposed contribution alone and the support available here. Restore any missing operation or state the narrower use. Stop separating the package when you can compare the contributions. Use the recurring difficulty to decide which contribution and which conditions to compare. Check those conditions in the practice that would receive the method.
 
 | Recurring difficulty | Contribution to recover | Condition that must not be silently supplied |
 | --- | --- | --- |
@@ -75,13 +75,13 @@ For assessment or combination in one engagement, use `PSDA.4`. Preserve the mean
 
 #### PSDA.16:4.3 - Assess the current Method and compare alternatives where needed
 
-Identify the current or proposed offering, its recurring result and the conditions the work requires. A qualified existing assessment can establish its fit or its limit. When an alternative or adaptation is worth considering, compare the contributions the alternatives could make under the same receiving requirements and external conditions. Include the work each alternative would actually require, any work it would displace and any effects on others. Equal spending belongs in the comparison when the brief fixes it.
+Identify the current or proposed offering and its recurring result. Trace a use of that result back to the work and support it takes to produce it. A qualified existing assessment can establish the offering’s fit or its limit. When comparing alternatives or adaptations, keep the intended use, any agreed scope and the external circumstances fixed. Compare what each would contribute to the participants’ work. Include the work each alternative would actually require, any work it would displace and any effects on others. Equal spending belongs in the comparison when the brief fixes it.
 
 Determine what each offering lets practitioners and participants do, which conditions it needs and where the evidence leaves fit open. In addition to analytical adequacy, consider meaningful challenge, unequal power, facilitation burden, interpretation skill, source qualification, time to a usable return and cost of maintaining the offering. State a deliberately accepted trade-off when the richer result costs more.
 
 Judge the promised contribution under the conditions of its intended use. A precise score, a satisfying workshop or a large option set supports only what the evidence establishes. One qualified Method can suffice for a narrow recurring use. Another use may need several formulations followed by numerical comparison.
 
-When a change is needed, state its mechanism: which reusable action, input condition, dependency, decision rule or stop changes, what remains, and why that difference could repair the failure. Distinguish this from a change in wording, display, software, local staffing or performance. The latter may require maintenance or a new fit check without identifying another Method.
+At the first step that would still lose the contribution (§4.1), try keeping it available for the next participant or changing who can supply it and when. Follow the result through to the answer. For a proposed change, state its mechanism, including which reusable action, input condition, dependency, decision rule or stop changes, what remains, and why that difference could repair the failure. Distinguish this from a change in wording, display, software, local staffing or performance. The latter may require maintenance or a new fit check without identifying another Method.
 
 Trace the actions before and after a change in support. Can the same people still challenge an attribution or preserve an unresolved claim? A change in access can prevent performance of the old method. A change in the rule governing how practitioners must handle the challenge can change the method itself (§5.2).
 
@@ -131,7 +131,7 @@ For each entry that matters to the task, make the relevant conditions and ground
 | Method or candidate | Exact reusable action and status; entry, joins, allowed variation and stop; where the full description can be obtained. |
 | Reason for the assessment | Grounds for retaining, limiting or changing the offering. For a comparison, the relevant alternative, gain, effort and other losses. |
 | Evidence and source basis | Sources or trials that support the claim, their conditions and limits, any contrary evidence and any question still open. |
-| Lineage | The source Method or candidate, preserved and changed semantics, and the evidence for derivation; cultural links only where established. |
+| Lineage | The source Method or candidate, what claims, choices and actions the two methods support in the same situations and where their scope or grounds differ, and the evidence for derivation; cultural links only where established. |
 | Current offering | What is available for this use, conditional, retained for trial, narrowed or withdrawn; required performer/support conditions and source responsibility. |
 | Refresh and exit | Which changed claim, failed condition or receiving need would reopen this entry, and what remains usable elsewhere. |
 
@@ -283,7 +283,7 @@ The practice question is **how to develop a usable professional repertoire under
 
 - `PSDA.15` supplies bounded follow-up evidence when it can affect the repertoire assessment or decision under the same relevant conditions and horizon. A local observation neither entails nor authorizes the repertoire result.
 - Use `PSDA.4` to assess, choose or combine Methods for a particular engagement. Use `PSDA.16` to assess or change what can be offered across engagements.
-- `PSDA.13`, `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9`, `PSDA.14`, `PSDA.15` and `PSDA.17` expose participation, alternative, comparison, recommendation, follow-up and arrangement requirements that a Method offering may need to preserve.
+- `PSDA.13`, `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9`, `PSDA.14`, `PSDA.15` and `PSDA.17` show how participants can contribute and challenge claims, how alternatives are developed and compared, and how advice is given and reconsidered. Check which of these contributions the work needs and whether the proposed Method still makes them possible together.
 - `A.3.1` governs Method identification; `A.3.1.DR` recovers documentary contributions when their source meaning or status is unclear; `A.3.1.MR` recovers candidate ways from performance evidence. `A.3.2` governs a MethodDescription rather than admitting every multi-Method package.
 - `A.3.1.MV` can supply qualified generic variant, derivation and non-variant maintenance guidance. Resemblance or shared repertoire vocabulary does not by itself establish a formal Method-specialization relation.
 - Use A.15.9 to recover the undertaking for an owed source or specialist contribution. For a discretionary inquiry, compare its value and burden and reuse adequate existing results. Use A.10 when the basis for use needs reconstruction, A.10.1 for the affected-use question, and G.11 for currentness or refresh. The repertoire judgement uses the subject evidence.

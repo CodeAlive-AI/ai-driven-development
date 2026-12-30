@@ -35,7 +35,7 @@ Construct whole alternatives for a stated strategic question, or develop reusabl
 
 Use a direction from STR.5 or another sufficient source. State the result, recipient, situation, horizon and conditions that an option in this family must address. Recover continuing obligations and the question or decision the family will inform.
 
-Identify what each proposed option needs to supply the result to its recipient. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Keep the proposals in one family when both meet the same receiving requirement, even if their implementations or additional benefits differ. If only one supplies the result as commissioned and the other addresses a different need, identify the separate families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
+Identify what each proposed option needs to supply the result to its recipient. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Try using the result of each proposal in the recipient’s work. Keep proposals in one family if each could deliver the result sought for that use on the terms that matter there, even if their implementations or additional benefits differ. Retain any result or means expressly commissioned. If only one proposal could meet the need in question and the other addresses a different need, distinguish the families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
 
 #### STR.6:4.2 - Find and explain complete ways
 
@@ -47,7 +47,7 @@ Propose the missing connecting action and explain why it could close that gap. S
 
 Follow an unresolved constituent contribution further only when a difference in how it is obtained could change the whole way's result, feasibility or burden. The answer may be an existing professional Method, an external contribution or another bounded construction question. Stop when the available results suffice for the next use, or identify the missing Method or support. If the search changes which contribution is worthwhile, return that finding to STR.5.
 
-Describe how each serious option could obtain the contribution. Identify who or what could perform the work, the needed means, how the result will reach its user, the acceptance conditions, and how a consequential interruption would be handled. Include access, support, recovery and exit when their omission could change the choice.
+Describe how each serious option could obtain the contribution. Identify who or what could perform the work, the needed means, how the result will reach its user and how a consequential interruption would be handled. Establish how users could tell the result served their purpose. If acceptance is required, check who may accept the result, on what terms and with what evidence. Include access, support, recovery and exit when their omission could change the choice.
 
 Distinguish an available premise, a proposed arrangement and an unresolved condition. An existing tool may be usable now, while the specialist, permission or incident response needed around it is still missing. A proposed external provider is not an available service until the relevant contribution and terms are established.
 
@@ -71,7 +71,7 @@ Separate retaining an explanation from retaining a capability to act. Keeping re
 
 When a useful next possibility requires developing material, begin with usable material, such as an editable design, a working operation with its inputs, or a retained intermediate result. Recover the conditions and permitted use needed for that change. An already selected contribution guides the examination; an unsettled receiving contribution does not prevent a bounded exploration of the material. FPF C.40, *Develop Branching Search from Reusable Material*, supplies this material-development Method across domains.
 
-1. Choose a feasible variation, recombination or different use and apply the relevant professional operation. State what it changes and what can be examined. If that operation is unknown, return to the bounded obtaining question in section 4.2; a proposed variation is not its performed result.
+1. To find a variation, examine what the material can do and, where known, how it was made. Try changing one input or setting, restoring something previously left out, combining it with another contribution or using it on a different task. Choose a feasible move and apply the relevant professional operation. State what it changes and what can be examined. If that operation is unknown, return to the bounded obtaining question in section 4.2; a proposed variation is not its performed result.
 2. Examine the resulting difference against the question and protected conditions. Keep intended properties separate from observed ones. A useful unexpected difference can support another continuation even when the variant is worse for today's comparison.
 3. Keep the reusable material and the settings, inputs or explanation needed for the justified next use. Include a failed or mixed result when it changes the next question. Preserve the original material when comparison or recovery needs it.
 4. Compare further work, inexpensive retention and stopping against the full burden and displaced work. Keep only the continuations that warrant that burden.
@@ -82,7 +82,7 @@ Keep a possibility when its difference can matter to a plausible later choice, r
 
 Distinguish three questions before using an archive or front claim. What is worth retaining for exploration? Which candidates are currently non-dominated under a stated comparison? What should the chooser select? FPF C.18 governs the archive and front records when those claims matter; C.17 supports a claimed difference; C.11 governs local choice. State the retention or selection grounds if either conclusion is needed.
 
-For a small set, describe the alternatives and their retention reasons directly. To claim that a direction is non-dominated, compare it with the eligible rivals on the characteristics chosen for this strategic decision (STR.9:4.2). A direction may merit further investigation while its standing is open. Funding joint use requires its own grounds and authority.
+For a small set, describe the alternatives and their retention reasons directly. First check that the direction itself qualifies. To establish that it is non-dominated, rule out any eligible rival in the stated comparison that is at least as good on every chosen characteristic and better on at least one (STR.9:4.2). A direction may merit further investigation while its standing is open. Funding joint use requires its own grounds and authority.
 
 Stop carrying a possibility when its plausible continuation no longer warrants the full burden. STR.7 can compare retention with a worthwhile experiment, but retention alone does not demand a test.
 
@@ -141,7 +141,7 @@ A one-off explanation addresses a possible receiving problem distinct from conti
 
 The team examines its existing service Method. In this teaching case, that Method compares a reading with configured limits and returns an exception; it does not explain why exceptions recur. Searching by the missing result leads to a neighboring fault-investigation Method that compares error and non-error cases under sufficiently similar conditions, then distinguishes rival explanations. The two Method descriptions and their stated limits are stipulated professional inputs, not claims about the effectiveness of any real diagnostic product.
 
-Following the neighboring Method on the available local material exposes a missing connection. Timestamps do not establish whether two inspections used the same setup. The team proposes linking each case to equipment, shift and setup records before comparing matched cases. A changed setup could explain a difference otherwise attributed to the inspected object. The connecting operation is a candidate inference; if the records cannot recover the relevant setup, the proposed comparison cannot support that distinction.
+Following the neighboring Method on the available local material exposes a missing connection. Timestamps do not establish whether two inspections used the same setup. The team proposes linking each case to equipment, shift and setup records before comparing matched cases. Check when the equipment actually ran each setup and how the inspection times were recorded. A log updated at the end of a shift can hide a mid-shift change. That change could explain a difference otherwise attributed to the inspected object. The connecting operation is a candidate inference; if the records cannot recover the relevant setup, the proposed comparison cannot support that distinction.
 
 The team therefore refines this one constituent contribution: can the permitted records link enough relevant cases to comparable setups? A qualified existing explanation of result checking is reused. The whole candidates can now be stated:
 
@@ -220,7 +220,7 @@ Generation can also overfit to the current comparison characteristics. Include a
 
 **A result label mistaken for a Method.** “Diagnose the error” or “AI will explain it” hides how the result would be obtained. Examine how a relevant Method works. Use a target case where needed to identify a missing connecting action or premise.
 
-**A tool priced against a service.** One estimate excludes checking and recovery. Complete each way against the same receiving result before comparing.
+**A tool priced against a service.** One estimate excludes checking and recovery. Work back from what the recipient must get. Where does each offer stop? Try moving the handover to cover any missing work (§4.2). Compare on the same terms and say what any remaining gap prevents you from concluding.
 
 **Archive membership as current merit.** An old possibility survives because it once taught the team something. State its present retention reason; remove a current-choice claim that has no support.
 

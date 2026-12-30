@@ -8,9 +8,9 @@
 
 Use this pattern when an instruction or account depends on who says, reads or acts on it, and copying its words could change the intended object or action. “My left”, “our account”, “here”, “now” and an omitted actor can remain understandable to their originator while becoming ambiguous or misleading for another participant.
 
-The subject is the interpretation and use of such an expression. Recover what it refers to at its source and what the recipient needs to preserve. When the recipient must act from their own position, establish the correspondence before deriving the instruction.
+The subject is the interpretation and use of such an expression. Find what the expression refers to at the source and what the recipient is to do. Reporting the speaker’s words, reaching the place the speaker meant and following the same rule from another position can require different words (§2). When the recipient must act from their own position, establish the correspondence before deriving the instruction.
 
-The first useful result is an interpretable account or instruction for the receiving work, or a specific missing reference or transfer condition. Sometimes it is enough to preserve an attributed report; sometimes another performer needs a different instruction to obtain the same result.
+The first useful result is an interpretable account or instruction for the receiving work, or a specific missing reference or transfer condition. When passing on a report, it can suffice to identify who said what about whom. Another performer may need a different instruction to obtain the same result.
 
 If the participants, relative expressions and intended action are already clear, proceed directly. Use this method where a difference of speaker, recipient, position, time or other reference condition could change what happens next.
 
@@ -18,18 +18,18 @@ If the participants, relative expressions and intended action are already clear,
 
 Two people can understand “left” and still move an object in opposite directions. Two systems can share the same description of a workplace while lacking the link that identifies which described participant each system is. A teacher can repeat a learner's first-person report while unintentionally presenting it as an observation the teacher made.
 
-Making an account explicit helps, but does not settle how to use it after transfer. The recipient may be asked to preserve the same external destination, repeat a rule relative to their own body, or merely understand what the original speaker meant. These purposes can require different results even when everyone agrees on the participants and their orientations.
+Making an account explicit helps, but does not settle how to use it after transfer. The recipient may be asked to reach the place the speaker meant, repeat a rule relative to their own body, or merely understand what the original speaker meant. These purposes can require different results even when everyone agrees on the participants and their orientations.
 
-The difficulty is to preserve the relevant meaning without assuming that a copied expression retains its reference or that understanding an instruction supplies the means to perform it.
+Copied words can refer to a different person, place or occasion for a new recipient. Even a recipient who understands exactly where to go may have no way to get there.
 
 ### A.6.P.RI:3 - Forces
 
 | Need | Difficulty |
 | --- | --- |
-| Preserve the source meaning | A relative expression can acquire a new referent when copied. |
+| Tell what the speaker was referring to | A relative expression can acquire a new referent when copied. |
 | Make the result usable by another participant | The recipient may occupy a different position or have different means of action. |
 | Keep ordinary language useful | Expanding every pronoun creates work without resolving a live ambiguity. |
-| Change an instruction deliberately | Preserving a result and repeating a relative rule are different tasks. |
+| Change an instruction deliberately | Reaching the same destination and following the same rule from a new position are different tasks. |
 | Relate experience and observation | The person experiencing a sensation and the person describing it have different access. |
 
 ### A.6.P.RI:4 - Solution
@@ -38,7 +38,7 @@ Recover the source reference, establish the receiving purpose, then derive only 
 
 #### A.6.P.RI:4.1 - Find the expression whose reference matters
 
-Start with the statement and the work it is meant to support. Identify a word or omitted participant whose interpretation changes the result: for example, whose account, whose left side, which location or which time.
+Start with the statement and the work it is meant to support. Try relaying the statement unchanged. Read it once as spoken at the source and once at the point of use. What would now refer to a different participant, account, side, place or time? Include the actor even when the words leave that actor implicit.
 
 Use A.6.P to recover the relevant participants and relation. Read a quotation relative to its attributed speaker until the use calls for another interpretation. An imperative may leave the intended actor implicit; distinguish that actor from the participant or service relaying the message.
 
@@ -52,7 +52,7 @@ C.2.1 supplies the distinction between the content and the rules used to designa
 
 Keep unknown conditions visible. Where several interpretations permit the same safe continuation, that continuation may proceed without settling every detail. Where they lead to materially different actions, obtain the missing condition or give the conditional alternatives instead of silently selecting one.
 
-#### A.6.P.RI:4.3 - Establish what the receiving use must preserve
+#### A.6.P.RI:4.3 - Find out what the recipient has to report, achieve or repeat
 
 Ask what the recipient is being asked to do with the source. For example:
 
@@ -61,7 +61,7 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Ask what stays fixed when someone else takes over. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
+Compare what two people taking turns would have to say or do under the same instruction. The occasion may change as well as the person. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
 
 A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 
@@ -69,7 +69,7 @@ Read the assignment or working agreement for the purpose. Knowing the team or bo
 
 #### A.6.P.RI:4.4 - Express the relation for the receiving use
 
-Make the participants and preserved result recoverable in the form the recipient can use. This may be an ordinary sentence, a diagram or an instruction using an established coordinate convention. The relevant subject method supplies a spatial transformation, financial classification or other domain operation when one is needed.
+Give the recipient a way to identify the participants and find the place, result or rule their task calls for. This may be an ordinary sentence, a diagram or an instruction using an established coordinate convention. The relevant subject method supplies a spatial transformation, financial classification or other domain operation when one is needed.
 
 Use A.6.3.RT when the EntityOfConcern stays the same and the operation the receiver needs depends on a change of representation language or reasoning medium. Extra information needed for the new expression remains an additional input. If C.2.1 identifies different EntitiesOfConcern, use A.6.4 for the invariant, visible loss and bounded receiving use. Changing the performer, notation or coordinates alone does not establish such a change.
 
@@ -79,9 +79,9 @@ For a report of experience, retain who experienced and expressed it. B.5.EA supp
 
 If the interpretation or action depends on the recipient's position, establish how that position relates to the participants described. An assignment, an authenticated exchange, direct observation or other evidence can supply the link. To explain what an earlier speaker meant, recover the speaker and the reference conditions for that utterance. A reader outside the reported situation can give that account.
 
-Then interpret the account or derive the instruction under the purpose selected in §4.3. Recompute relative descriptions when necessary. When a message is only being quoted, preserve its original attribution rather than making the quoting recipient its speaker.
+Then interpret the account or derive the instruction under the purpose selected in §4.3. For a fixed destination or result, identify it in the source account. Look for a shared reference or an established way to translate it for the recipient. Work back to what would reach it from the recipient’s position at the time of action. Give the shared reference directly if the recipient can already act on it. To repeat a relative rule, keep the rule and apply it at the new position. When a message is only being quoted, preserve its original attribution rather than making the quoting recipient its speaker.
 
-Before acting, retain the receiving work's requirements for authority, capability and resources. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method. Even after you establish which occasion “then” refers to, you may need to reconstruct [what the participant could know and still do at that time](../09-part-c---kernel-extension-specifications/55-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta43---reconstruct-what-could-guide-the-choice).
+Before acting, check what the recipient is authorised to do under the rules that apply and whether they can do it with the means available at the time. This method repairs the reference and transfer; the recipient performs the action using the relevant domain method. Even after you establish which occasion “then” refers to, you may need to reconstruct [what the participant could know and still do at that time](../09-part-c---kernel-extension-specifications/55-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta43---reconstruct-what-could-guide-the-choice).
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 
@@ -93,21 +93,21 @@ Stop once the recipient can proceed or knows which condition blocks the work. An
 
 ### A.6.P.RI:5 - Archetypal Grounding
 
-The following constructed cases show different things a transfer can preserve.
+The following constructed cases show how the task affects what to quote, what to translate and what to work out afresh.
 
-#### A.6.P.RI:5.1 - Preserve a displacement across orientations
+#### A.6.P.RI:5.1 - Move the crate the same distance in the same direction
 
-A faces north and asks B to displace a crate one metre in the direction A calls left. B faces south. The assignment is to preserve the external displacement, and both headings are known.
+A faces north and asks B to displace a crate one metre in the direction A calls left. B faces south. B must move it that far in the direction A indicated. Both headings are known.
 
 The source direction is west. For B, facing south, west is right. The receiving instruction is therefore to move the crate one metre to B's right. If B turns east before acting, west becomes backward. Copying “left” would now send the crate north.
 
-Change the assignment to “move the crate one metre toward your own left”. With B facing east, the correct displacement is now north. The known headings did not settle the instruction; the preservation condition did.
+Change the assignment to “move the crate one metre toward your own left”. With B facing east, the correct displacement is now north. Both headings were known in the two tasks. What changed was whose left B had to use.
 
 If B's heading is unavailable, “one metre west” can still be a complete instruction for a performer who can act in that frame. Otherwise the body-relative instruction remains unresolved. The method asks for the information needed by the chosen means, not for every possible position description.
 
 A mobile robot receiving the same external displacement needs a usable relation between the shared frame and its action representation. Obtaining that relation and the capability to perform the movement is a separate technical task.
 
-#### A.6.P.RI:5.2 - Preserve the speaker when relaying a request
+#### A.6.P.RI:5.2 - Identify the right folder when relaying a request
 
 Dana writes to an assistant, “Put the comparison in my project folder.” Relaying those words to another worker could send the file to that worker’s folder.
 
@@ -139,7 +139,7 @@ For a consequential interpretation or transfer, ask:
 
 - Which expression depends on its speaker, user or situation?
 - Are the source participant and action-changing reference conditions recoverable?
-- What does the receiving use preserve?
+- What is the recipient to report, achieve or repeat, and whose position counts?
 - Where the receiving use depends on the recipient's position, can the recipient establish that position?
 - Does the derived action still satisfy that purpose when the consequential condition changes?
 - Are missing information, authority, capability and support distinguished?
@@ -153,7 +153,7 @@ Use the questions needed for the receiving decision. An already clear instructio
 
 **Replacing every “I” with the recipient.** A quotation or relayed instruction loses its original speaker. Preserve the source attribution unless the new task deliberately applies a rule to another participant.
 
-**Treating shared facts as self-identification.** Several systems receive the same participant description, but none has been linked to its own entry. Obtain that link from the working configuration.
+**Treating shared facts as self-identification.** Several systems receive the same participant description, but none has been linked to its own entry. Compare a participant’s own assignment, connection or observation with the entries (§4.5). If none fits, check the assignment and the account. If several fit, ask what could distinguish them. Use an instruction that works throughout if that suffices. If identification itself is required, obtain the missing link or state what is unresolved.
 
 **Turning a felt report into a bodily cause.** “The dancer reports tension here” becomes “this tissue causes the failure”. Preserve the report and use the appropriate subject method to examine the causal claim.
 
@@ -165,7 +165,7 @@ The method can expose missing information and thereby postpone an action that pr
 
 ### A.6.P.RI:10 - Architectural Rationale
 
-Relational precision restoration recovers missing participants. Agent-relative use adds the question of what the transfer must preserve. To report an earlier utterance, the source participant and reference conditions may suffice. To act relative to a position, the recipient must also establish whose position governs the action and how to locate it.
+Relational precision restoration recovers missing participants. For agent-relative use, find out whose position determines what to say or do. To report an earlier utterance, the source participant and reference conditions may suffice. To act relative to a position, the recipient must also establish whose position governs the action and how to locate it.
 
 The construction connects source interpretation to the receiving purpose. Representation change and EntityOfConcern retargeting retain their existing conditions. Domain operations compute the conversion or classification when one is needed.
 
@@ -173,15 +173,15 @@ An interpreter can resolve a reference from the earlier situation, evidence abou
 
 ### A.6.P.RI:11 - SoTA-Echoing
 
-The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. The method recovers the source reference, chooses what the receiving use preserves and connects the recipient to the account. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
+The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. The method recovers the source reference, distinguishes the job of reporting the speaker’s meaning from the jobs of achieving an outcome or repeating a relative rule, and locates the recipient in the account. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 
-Section 4.3 adds a choice that self-identification leaves open. Are we to preserve the displacement or repeat the movement relative to the new performer? The crate in §5 illustrates this distinction. The preservation test is developed here.
+Section 4.3 adds a choice that self-identification leaves open. In §5.1, a person moving a crate can follow the direction the speaker indicated or move it to their own left. This pattern develops the test for which task the instruction assigns.
 
 **Reuse representation and retargeting methods under their own conditions.** A.6.3.RT is sufficient when the receiving use needs only a representation change under already available bindings. A.6.4 is needed when the independently identified EntitiesOfConcern differ.
 
-Use the simpler direct clarification when it already settles the action. Reopen the construction when it cannot determine which reference changed, when the recipient cannot bind itself to the supplied account, or when the intended preservation condition fails under changed use. Technical conversion and learning methods require their own current subject evidence.
+Use the simpler direct clarification when it already settles the action. Reopen the construction when it cannot determine which reference changed, when the recipient cannot bind itself to the supplied account, or when the recipient now has to obtain a different result. Technical conversion and learning methods require their own current subject evidence.
 
 ### A.6.P.RI:12 - Relations
 

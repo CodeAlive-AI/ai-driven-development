@@ -12,7 +12,7 @@ Use this pattern when one wording of “the problem” is becoming naturalized e
 
 Start with a question of your own, an opportunity you notice in the work or a question someone brings you. A professional engagement can supply a question through `PSDA.11`. Use `PSDA.12` when participation, affected Systems, duties, interests or dissent call for its work. Construct formulations that change what needs explanation, what evidence would count or what responses merit consideration. Return their differences to the inquiry.
 
-Comparing frames early lets the practitioner see what a familiar brief assumes before building models or alternatives. When one formulation already fits and no credible rival could change the answer or its grounds, use that formulation. For alternatives to a settled problem use `PSDA.5`. For management of an archive or search front use `C.18`.
+Comparing frames early lets the practitioner see what a familiar brief assumes before building models or alternatives. If a difficulty prompted the question, imagine it resolved. What could still prevent the recipient from doing what they set out to do (§4.2)? If the work already succeeds, what else could the recipient use its result for (§4.1)? When one formulation already fits and no credible rival could change the answer or its grounds, use that formulation. For alternatives to a settled problem use `PSDA.5`. For management of an archive or search front use `C.18`.
 
 #### PSDA.1:1.1 - Working Distinctions
 
@@ -54,7 +54,7 @@ Construct materially different formulations for one receiving inquiry. Show what
 
 #### PSDA.1:4.1 - Fix the receiving inquiry, not the problem answer
 
-**Where could I make a difference?** Take a result you already obtain. Why does it matter? What else could its use make possible that you would value? What choice would advance that end? Look back to a decision that might close off that choice, or the contribution on which it depends. Try changing that decision or securing the contribution another way while keeping the old result. What would you now ask, and what could you do differently if you knew the answer? A new question can merit its own inquiry even if the old answer stands.
+**Where could I make a difference?** Take a result you already obtain. If someone uses it, follow it into their work. Imagine taking it away. What work becomes harder or impossible? Look for another occasion when that same help would be valuable, or for something else the result would let you do. If nobody uses it yet, compare what you can now do or tell with what you could do or tell before. Search descriptions of work or accounts of failed attempts for the change you obtained, what it affected or a sign of its absence. Find where someone waits for that change, works to produce it or has to manage without it (C.40.NU §4.2). Imagine supplying your result at that point and follow the work through to its outcome. Check the proposed benefit with those concerned. Pick an action that could secure it. Look back to a decision that might close off that choice, or the contribution on which it depends. Try changing that decision or securing the contribution another way while keeping the old result. What would you now ask, and what could you do differently if you knew the answer? A new question can merit its own inquiry even if the old answer stands.
 
 State the subject, receiving question or Work and horizon. Identify any recipient and, where a later choice is involved, its authorized holder. A professional engagement can supply these premises through PSDA.11. Import a qualified PSDA.12 account only where participants, affected Systems, concerns, duties, interests or dissent can change this inquiry. Other direct sources may supply adequate premises. Keep the original question in view as you vary the account of what needs attention. A formulation can concern a component, the work of the service as a whole or what happens to its users. Show how a finding about that subject would bear on the original question. If the new question calls for a separate decision, give it its own scope.
 
@@ -64,7 +64,7 @@ Establish the current formulation, its source, factual support, assumptions and 
 
 #### PSDA.1:4.2 - Generate structural contrasts
 
-**Try removing the named difficulty.** Suppose the change now being sought has already succeeded on its own terms. Follow what the intended recipients can do next. Whose problem could persist, where and through what dependence? Make that dependence the subject of another formulation. Now suppose that it too is resolved while the original difficulty persists. Which conclusion or action would differ? When the changes cannot be made separately, use the connection itself to formulate the problem.
+**Try removing the named difficulty.** Suppose the change now being sought has already succeeded on its own terms. Follow what the intended recipients can do next. Try finishing their work with that improvement alone. Look for a step that could still fail, for whom and what else it depends on. Make that dependence the subject of another formulation. Now suppose that it too is resolved while the original difficulty persists. Which conclusion or action would differ? When the changes cannot be made separately, use the connection itself to formulate the problem.
 
 To give the contrast a test, trace the proposed responses up to the first difference in what somebody could do or experience. Identify who could observe it and what record the inquiry could use. Treat a condition introduced by this reasoning as a possibility until you have grounds for it. See [§5.1](18-psda-1---generate-plural-problem-formulations.md#psda151---four-formulations-of-the-flood-pump-situation) and [§5.2](18-psda-1---generate-plural-problem-formulations.md#psda152---development-direction-advice).
 
@@ -79,7 +79,7 @@ Other sources of contrast include the following.
 - Which actions, inquiries or reasons to wait become plausible, and which cease to fit?
 - Who can prepare, receive, authorize, or implement a response?
 
-Combine relevant contrasts into coherent candidate formulations. If two accounts have the same boundary, evidence, explanatory claims, possible responses and consequences for this use, merge them or identify the remaining difference as one of wording.
+For each concern link the observed or possible condition to what it would prevent or enable for someone. Try removing that condition and derive a response or inquiry worth considering. Keep only combinations that could hold together. If two accounts have the same boundary, evidence, explanatory claims, possible responses and consequences for this use, merge them or identify the remaining difference as one of wording.
 
 #### PSDA.1:4.3 - Give every formulation a usable face
 

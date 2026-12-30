@@ -1,6 +1,6 @@
 ## RMP.Reference:8 - Connect operationalization and actual trace
 
-With a selected design, use [RMP.3](34-rmp-3---operationalize-the-research-design-without-replacing.md) to follow an observation or source choice that matters to the answer. Specify its units, selection, comparison, timing, method and intended use. A qualified domain protocol may already specify much of this. Explain how these choices preserve the question and what change would undermine the comparison.
+With a selected design, use [RMP.3](34-rmp-3---operationalize-the-research-design-without-replacing.md) to follow an observation or source choice that matters to the answer. Specify its units, selection, comparison, timing, method and intended use. A qualified domain protocol may already specify much of this. Try obtaining the same readings from cases the inquiry needs to tell apart. If three readings could all come from one seal, trace the specimen behind each before counting three seals. Show how the proposed choices support the comparison and which change would undermine it.
 
 The ResearchProtocolAndOperationalizationMap identifies the operations that can be performed and any that remain blocked. A missing input may hold one operation while every admissible combination of values preserves the selected design. A measure, source or comparison that could defeat the intended criticism reopens RMP.2. A changed question or useful stopping point reopens RMP.1. Include joint access, resource and retention conditions in this assessment.
 

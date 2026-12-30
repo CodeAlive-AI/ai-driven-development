@@ -50,13 +50,13 @@ In a structural model, write the relevant variables as functions of their parent
 
 For each action a, let Y_a(u) denote the output of the modified model at the same underlying input u. A response-type representation can instead give a joint vector such as (Y_0,Y_1) directly. Its joint distribution states which responses belong to the same modeled unit. Having the two marginal distributions alone does not supply this dependence.
 
-Keep common conditions common, and identify which changes the action itself causes. Two runs with independently drawn U describe different modeled cases. Reusing a random seed is a numerical way to implement a specified coupling; the seed does not justify that coupling in the subject. Repeating work later with changed conditions likewise needs an account of which inputs persist and which are newly drawn.
+Trace each proposed input back to what produced it. Keep a condition of the same case fixed across the alternatives when the subject account warrants this. If the action can change it, model how it arises under each action. In the routing model (§5.1), the same residual latency U is used for both routes. To check that assumption in practice, separate time already spent before routing from any waiting time that the choice of queue could change. Two runs with independently drawn U describe different modeled cases. Reusing a random seed is a numerical way to implement a specified coupling; the seed does not justify that coupling in the subject. Repeating work later with changed conditions likewise needs an account of which inputs persist and which are newly drawn.
 
 Use a model with well-defined responses for the requested inputs. In the finite acyclic case, evaluation in dependency order suffices. Continuous, cyclic or multiple-solution models require their own existence and solution-selection conditions; a solver's returned trace does not settle an unspecified response relation.
 
 #### MMP.19:4.3 - Infer case conditions from the factual observations
 
-Let e denote the available factual record. Use the model and recording procedure that produced it, including the actual action regime. MMP.7 constructs the recording law; MMP.13 supplies the needed conditioning.
+Let e denote the factual record available for this question. An outcome learned later can narrow a retrospective explanation. To assess a choice on the information then available, reconstruct what reached the chooser before acting and condition only on that information. Use the model and recording procedure that produced it, including the actual action regime. MMP.7 constructs the recording law; MMP.13 supplies the needed conditioning.
 
 For a finite supplied input law and record likelihood k(e given u), form
 
@@ -83,7 +83,7 @@ Here the indicator is one when both conditions hold. A single response or expect
 
 For a nested response Y_(a,M_b)(u), first compute the intermediate value M_b(u) under b. In the second model set A to a and M to that computed value for the same u, then evaluate Y. Averaging M_b before this replacement generally changes the target. The construction defines a model consequence even when no available physical procedure can jointly realize every term; C.28:4.5 governs a separate claim about obtaining samples.
 
-For a pathway decomposition, state both component contrasts and verify that their sum is the intended total. Interactions can make another choice of reference mechanism give different components. A component's numerical size does not by itself establish the adequacy of the explanation or the feasibility of a proposed physical intervention.
+To split a total change into two pathway contrasts, insert and subtract the response obtained by changing the action while holding the mediator at its original case value, or change the mediator first if that is the comparison requested. State both contrasts and check their sum against the intended total (§5.4). Interactions can make another choice of reference mechanism give different components. A component's numerical size does not by itself establish the adequacy of the explanation or the feasibility of a proposed physical intervention.
 
 #### MMP.19:4.5 - Determine what the available information fixes
 
@@ -182,7 +182,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 | Recognizable failure | Repair |
 | --- | --- |
 | Use the population input law after receiving information about the case. | Condition under the factual account before evaluating its alternative response. |
-| Independently simulate two marginals and interpret the pairs as the same units. | Construct or bound the joint response law the interpretation needs. |
+| Independently simulate two marginals and interpret the pairs as the same units. | If the question depends on pairing, use the same underlying input for both actions in the model. Account for any evidence about the case (§§4.2–4.4). Given only the marginals, vary the pairing within those laws and any further restrictions to bound the requested comparison (§4.5). |
 | Replace a nested intermediate value by its population mean. | Compute the intermediate response for each common input before evaluating the outer mechanism. |
 | Report a uniquely identified answer because one chosen model yields a number. | Examine the target across the admissible models, or report the result as conditional on that model. |
 | Demand a benefit probability for a choice determined by expected outcomes. | Recover the criterion and use the sufficient marginal comparison. |

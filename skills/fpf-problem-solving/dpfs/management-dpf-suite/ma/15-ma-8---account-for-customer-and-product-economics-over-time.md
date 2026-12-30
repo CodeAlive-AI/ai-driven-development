@@ -34,7 +34,7 @@ A detailed lifetime model can look more authoritative than a modest period accou
 
 #### MA.8:4.1 - Define the unit, population, observation date and any decision date
 
-State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Preserve differences in acquisition channel, tenure or use when they can change the answer.
+State whether the account concerns a customer, subscription, household, product, cohort or another justified unit. Define membership, the observation date and the horizon. Check what triggers each receipt, payment or call on a shared resource. Would different mixes of acquisition channels, customer tenures or levels of use give the same total count but different amounts or work due on a given date? Keep the distinctions needed for the answer (§§4.2–4.5).
 
 Distinguish a prospective new customer from an existing one. Recover historical acquisition spending when explaining lifetime returns or a remaining obligation. For a continuation choice, identify the future receipts, payments or opportunities that choice can still change.
 
@@ -52,7 +52,7 @@ State whether a reported margin includes allocated costs, resource consumption v
 
 #### MA.8:4.3 - Put cohort activity on calendar time
 
-For an observable subscription renewal, count the customers eligible for that renewal and those who renew. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
+When renewals are observable, use the unit in the question. For a subscription renewal rate, count eligible subscriptions and those renewed. For a customer renewal rate, establish which customers qualify and what counts as renewal for each, especially when one customer holds several subscriptions. Count eligible customers once each and count how many of them renewed. For either unit, divide renewals counted on that basis by the eligible count if positive. With no eligible units the rate is undefined. For the final observed rate, establish the eligible population and its outcomes over the agreed window. For a threshold, a bound may suffice before the final rate is known. If 80 distinct members of a fixed cohort of 100 have irrevocably renewed, at least 75% have renewed even while the other twenty decisions are open. If every combination of the remaining renewals is possible, the final rate could be any whole percentage from 80% to 100%. Preserve age, channel or other group distinctions where pooling would change the result.
 
 To project a cohort under supplied or supported successive renewal rates, multiply each period's remaining population by the rate for its next renewal. For example, a 100-customer cohort at 80% and then 70% gives 80 and then 56 under the stated rates. When the rates are estimated renewal probabilities for the corresponding survivors, these are expected counts. When they specify realized fractions in one scenario, the resulting counts hold in that scenario. An existing cohort begins with its current active population and tenure. Applying a new-customer lifetime formula to it would repeat time that has already passed.
 
@@ -64,7 +64,7 @@ Use an appropriate supplied forecast through MA.5 when behavior needs estimation
 
 Use a model appropriate to the customer relationship. A subscription can provide an observable renewal or termination event. A customer who makes no purchase this month may merely be between purchases; treat their future activity with an adequate model for that setting.
 
-Inspect whether behavior changes with tenure, cohort, channel or proposed scale. A constant rate can be a supplied scenario assumption; an aggregate historical rate does not establish that it applies to every customer or future period.
+Check which customers or subscriptions qualify for each comparison. To compare what groups contribute in a period, put their receipts and service on the same calendar (§4.3). To compare cohorts or channels at like ages, align the time since joining. To examine change with tenure, follow a cohort over comparable intervals and count the activity in question, including renewals where they occur. To assess expansion, compare the customers and provision the new scale would bring with those in the observations. If tenure, channel, scale and calendar conditions changed together, state which effects the observations leave open. A constant rate can be a supplied scenario assumption. An aggregate historical rate does not establish that it applies to every customer or future period.
 
 Check how scale changes acquisition and resource supply. A larger audience may cost more to reach, while a new server, service team or warranty obligation can change the cost pattern.
 
@@ -78,7 +78,7 @@ For a continuation or expansion choice, establish the future baseline without th
 
 Supply the qualified future differences to OPS.14 or the responsible financial practice. For liquidity, put unchanged obligations and other available receipts back into the dated account of the party that must pay. If funding comes from another participant, establish the conditions for that participant to provide it in time. Discounting, taxes, risk and financing require the applicable financial method.
 
-If the whole product or customer account fails a required economic condition and a suitable alternative is not yet known, use MA.10 to construct one with the responsible design practices. This can change the offer, population, service model or provision rather than merely improve a cost number. Rebuild the affected time and obligation account here. If an adequate alternative is already supplied, this account construction and the receiving comparison can suffice.
+Compare the whole product or customer account with the limits on funding and resources and with any return the people considering the investment seek. A shortfall against a proposed return can lead them to reconsider the target. Check what changes the terms already allow and whose assent any further change needs. If a suitable alternative is still needed, use MA.10 to develop one with the people who could change the offer or its provision. This can change the offer, population, service model or provision rather than merely improve a cost number. Rebuild the affected time and obligation account here. If an adequate alternative is already supplied, this account construction and the receiving comparison can suffice.
 
 ### MA.8:5 - Archetypal Grounding
 

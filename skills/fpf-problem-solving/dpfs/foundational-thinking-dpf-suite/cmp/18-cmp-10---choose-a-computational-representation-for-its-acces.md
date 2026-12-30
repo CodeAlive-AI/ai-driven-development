@@ -169,7 +169,7 @@ Derive the structure from what the computation must read and what each update su
 
 Algorithmic cost becomes changeable through a deliberate representation choice. A reader can replace an expensive access pattern, expose hidden maintenance or decoding work, and retain the original computational meaning through the change.
 
-The best choice can vary with workload and realization. A new operation can reveal that a previously adequate summary is insufficient, opening a return to the richer source or a revised answer requirement.
+The best choice can vary with workload and realization. A new operation can reveal that a previously adequate summary is insufficient, so check whether the richer source is still available and what to retain for the new operation. If a different answer would serve, check that with the recipient and agree on any change to the commission.
 
 ### CMP.10:10 - Architectural Rationale
 

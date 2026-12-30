@@ -39,7 +39,7 @@ The scope must be large enough to retain the result and small enough to investig
 
 #### MKT.1:4.2 - Recover the roles and the alternatives available to each
 
-Identify who does the work, chooses, pays, gives permission or maintains the offering, and who is materially affected. Record only distinctions that change the present question. The same participant may choose, pay and use the result. One organisation may contain several independent opportunities; its name is not a single goal or purchasing state.
+Identify who does the work, chooses, pays, gives permission or maintains the offering, and who is materially affected. Keep distinctions that affect the answer or what you need to establish it. The same participant may choose, pay and use the result. One organisation may contain several independent opportunities; its name is not a single goal or purchasing state.
 
 For each consequential role, ask what useful result or protection matters, what effort or exposure it would accept, what it can decide, and what it would do without this proposal. Verify an attributed authority when the next action relies on it. A friendly contact may supply insight while having no ability to commit a budget or permit access.
 
@@ -51,7 +51,7 @@ Use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md)
 
 #### MKT.1:4.3 - Construct and challenge useful groupings
 
-Derive the group boundary from what the customer and provider must be able to do. Compare actual cases where that can reveal a relevant difference. Ask whether the same contribution would address their difficulty under compatible conditions. Compare the activity, desired result, available alternative, access, preparation, buying arrangement and supply constraints. Keep a distinction only when it changes the offer, evidence needed, way to reach the people, acquisition route or capacity to supply.
+Derive the group boundary from what the customer and provider must be able to do. Compare actual cases where that can reveal a relevant difference. If you have only one case, trace the difficulty to where it arose. Look for something that could have caused it or enabled the offer to help. Imagine the same activity without that feature. Would the difficulty arise? Would the proposed help still work? Treat the difference you predict as a hypothesis until you can check it. Compare the activity, desired result, available alternative, access, preparation, buying arrangement and supply constraints. Keep a distinction only when it changes the finding about the difficulty, the offer, evidence needed, way to reach the people, acquisition route or capacity to supply.
 
 State how someone could tell whether a customer belongs to the proposed group. What fact about the work, access or choice would put an otherwise similar customer outside it? A convenient way to locate prospects may leave that question open (§5.1).
 
@@ -75,7 +75,7 @@ Choose the next move supported by the comparison:
 - retain the lead as a hypothesis with a return condition; or
 - stop because the relevant problem, attainable improvement or commercial contribution is not supported.
 
-A worthwhile difficulty can remain outside the offer. If the customer already has an adequate solution and finer distinctions would change neither the proposed action nor its grounds, the market comparison can end there.
+A worthwhile difficulty can remain outside the offer. If the customer already has an adequate solution and finer distinctions would change neither the proposed action nor its grounds, the market comparison can end there unless a separate finding or check is due.
 
 #### MKT.1:4.5 - Carry the hypothesis into an offer and keep its conditions live
 
@@ -127,7 +127,7 @@ Descriptive categories can become stereotypes when inferred characteristics stan
 | Misuse | Repair |
 | --- | --- |
 | Treat every employee of a named organisation as sharing one need and buying state. | Recover the opportunities and consequential roles within it. |
-| Use an easy database attribute as proof of a shared problem. | Check whether it predicts a difference that changes the offer or action in the actual cases. |
+| Use an easy database attribute as proof of a shared problem. | Compare how people with the attribute do the work. Do they all face the difficulty (§4.2)? To check whether the attribute predicts it, compare cases without it too. For a common offer, test the fit (§4.3). |
 | Fragment every customer into a separate persona. | Retain common work and supply conditions where a reusable offer remains valid. |
 | Call willingness to discuss a product established demand. | Preserve it as the particular response observed and test the missing use or acquisition condition. |
 

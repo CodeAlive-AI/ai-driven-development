@@ -62,7 +62,7 @@ Other constructions can use symmetry, a conserved quantity, a norm inequality or
 
 **How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To raise a whole set excluding s, use the edges entering it. A path attaining the bound proves optimality (§5.1).
 
-**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
+**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. For a matrix in the maximum norm, subtract the sum of off-diagonal magnitudes in each row from its diagonal magnitude. If the least difference d is positive, take K=1/d. At an index of largest absolute error, the diagonal contribution outweighs any cancellation by at least d times that error. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
 
 #### MATH.20:4.3 - Establish the bound over its claimed domain
 
@@ -90,11 +90,11 @@ A bound computed with approximate arithmetic must preserve the claimed direction
 
 Inspect where the proof introduces slack. It may enlarge the feasible set, forget a dependency, replace a quantity by a worst-case value, or use one norm for effects that could be bounded separately.
 
-Improve the part that can change the receiving result. Construct a better feasible candidate, strengthen the inequality, partition the domain, retain a lost relation, or add an available premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible.
+Improve the part that can change the receiving result. For an optimum, try solving the equality conditions of a bound together with the original constraints. To improve a feasible candidate, vary a quantity in the objective and work out which changes to other quantities would keep the candidate feasible (MATH.10 §§4.2–4.3). To strengthen a bound, try sharpening the inequality, splitting the domain, restoring a lost relation or adding a justified premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible.
 
 Check attainability and equality conditions. When a feasible value meets a proved bound in the opposite direction, the optimum is established. When equality conditions conflict, the current bound can remain valid while failing to identify an attainable result. A sequence approaching a bound can establish an infimum or supremum without an attaining object.
 
-To expose an information limit, construct two cases that agree on the information available but give different answers to the question. A guaranteed interval must cover both and be at least as wide as their absolute difference. Look for an observation that distinguishes the cases.
+To expose an information limit, construct two cases that agree on the information available but give different answers to the question. A guaranteed interval must cover both and be at least as wide as their absolute difference. To narrow that interval further, trace a difference between the cases to an observable quantity. Allow for uncertainty and the recording procedure (MMP.16). Could both cases yield the same record? If so, the interval for that record must still cover both values.
 
 #### MATH.20:4.6 - Use the bounded result and stop at the needed strength
 
@@ -162,7 +162,7 @@ The diamond `L={(x,y): |x|+|y|≤1}` lies inside S, because `x²+y²≤(|x|+|y|)
 
 Over L, `x+y≤|x|+|y|≤1`, attained at (1,0). Over U, `x+y≤2`. Therefore the maximum over S lies between 1 and 2. Its existence follows, for example, from continuity of g on the compact disk.
 
-The point (1,1) attaining the outer bound is outside S. To tighten that bound, retain the relation between the coordinates:
+The point (1,1) attaining the outer bound is outside S. Try squaring the objective to bring in the known sum of squares. The extra term is `2xy`. Bound it by `x²+y²`. This gives
 
 `(x+y)²≤2(x²+y²)≤2`,
 

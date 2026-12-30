@@ -35,7 +35,7 @@ Use STR.16 when the proposed combination still lacks a joint account of independ
 
 Identify the receiving question and, when a choice or commitment is at issue, who made it or has authority to make it. Establish that authority from the applicable arrangement. A job title alone can leave the right to commit resources unresolved.
 
-Identify the selection that the question concerns. For a past decision, use evidence of the choice made. For a prospective choice, establish what is to be decided. It may be a strategic direction, a bounded preparation, one commitment, a jointly used configuration, continuation, deferral or rejection of the present set. If the task is to recommend, return the recommendation and its limits. Report a decision only when there is evidence that the responsible holder made it.
+Identify the selection that the question concerns. For a past decision, establish what those entitled to decide actually chose. If they considered a proposal, compare their decision with the version before them. For a commitment triggered under standing terms, check the terms, the event and any assent needed (§4.3). A later list of funded projects may omit alternatives deliberately kept open. For a prospective choice, establish what is to be decided. It may be a strategic direction, a bounded preparation, one commitment, a jointly used configuration, continuation, deferral or rejection of the present set. If the task is to recommend, return the recommendation and its limits. Report a decision only when there is evidence that the responsible holder made it.
 
 Use FPF C.11 for the local choice over an adequate option set and comparison basis. Establish the reach of the requested choice. One qualifying direction can settle a request for a feasible next move. For a claim about the best direction or all directions that qualify, cover the permitted alternatives, directly or by an argument that settles the unexamined ones. Return to STR.5 or STR.6 if missing alternatives could alter the answer. If an attainable inquiry could improve the choice or its grounds, use STR.7 to compare its contribution with its burden.
 
@@ -45,11 +45,11 @@ Use the comparison for these alternatives, configuration, horizon and criterion.
 
 A PSDA.7 uncertainty result can supply the bounded claim or unresolved question. Use it within its population, conditions and source limits. An interview can establish the interest expressed. A conversion or revenue forecast needs evidence for that forecast.
 
-Recommend or select a scope the evidence can support. A sound preparation decision may leave the larger direction open. A sufficient negative result can justify continuation or rejection without another experiment. When a necessary condition is missing, narrow the commitment or return the gap.
+Recommend or select a scope the evidence can support. A sound preparation decision may leave the larger direction open. A sufficient negative result can justify continuation or rejection without another experiment. If something essential is missing, identify the affected work. Narrow the proposed commitment where a smaller one would still serve the purpose, or report what prevents it. Keep existing obligations in force until an authorised change takes effect.
 
 #### STR.11:4.3 - Say what kind of set is being retained or selected
 
-Identify how the participants intend to use the members of the proposed portfolio.
+Check what the proposal would let each participant start, decline or count on from the others. For a past choice use the terms actually adopted. Where readings differ, try leaving one member out of the work. Would that break an undertaking, or only close a later option? Check any separate authorization for work or funding.
 
 | Intended result | Meaning for the participants |
 | --- | --- |
@@ -74,7 +74,7 @@ Use an existing decision account when it carries the needed reasoning. Retain en
 
 #### STR.11:4.5 - Make assumptions and reconsideration usable
 
-Name the premises whose change could affect the conclusion, its grounds or the scope selected. Include an adopted criterion or filter where a changed rule would alter future selection. State what answer would matter and who can reconsider.
+Trace what supports the selection and its scope. For a preference or exclusion, vary the expectations behind it, including unspoken ones (STR.2 §4.2). For retained alternatives, check what must remain available to exercise each choice later. Name the premises whose change could affect the conclusion, its grounds or the scope selected. Include an adopted criterion or filter where a changed rule would alter future selection. State what answer would matter and who can reconsider.
 
 Distinguish a warning, an occasion for renewed judgement and an already authorized stop. STR.12 can establish the observation and response relation when ongoing follow-up is needed. Meet any observation commitments. Arrange further monitoring where continuing reliance requires it.
 
@@ -156,7 +156,7 @@ A single executive view can also hide separate holders of access, service, parti
 
 Participants receive a usable decision whose scope and dependencies can be understood without reconstructing the meeting. A qualified recommendation can complete an advisory task, and a small commitment can advance the question while a larger choice remains open.
 
-The result can expose that different holders must still supply different conditions. Identify the branch that depends on each missing condition.
+For each part still on hold, identify any decision or contribution still needed and who could supply it. If the work depends on an outside event, say how those responsible could tell when to proceed.
 
 ### STR.11:10 - Rationale
 

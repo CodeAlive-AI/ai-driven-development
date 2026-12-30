@@ -112,7 +112,7 @@ The practitioner **MUST** use only objects needed by the selected branch:
 | `actualTransformation` | one or more independently identified `U.Transformation` occurrences under A.3.4 | names what changed without becoming the work or the produced entity |
 | work-to-change basis | one named domain predicate with Work and transformation participants and obtaining case facts, or one filled local compound claim selected under A.6.RCD disposition 2 | establishes that selected changes are effects of work; coincidence is insufficient |
 | `completionSubject` | the state-bearing entity or continuing referent judged by the completion criterion | keeps the criterion's subject explicit instead of applying a product-state test to Work |
-| `productionCompletionCriterion` | one C.2.1 predicate-definition episteme whose subject pattern states the state-satisfaction rule; any continuing-edition relation to another criterion episteme is stated separately | states what state of `completionSubject` counts as satisfying the production requirement at the candidate boundary |
+| `productionCompletionCriterion` | one C.2.1 predicate-definition episteme whose subject pattern states the state-satisfaction rule; any continuing-edition relation to another criterion episteme is stated separately | specifies which state of `completionSubject` counts as complete under that rule at the candidate boundary |
 | production-work closure governor | one declared subject predicate or one filled local A.6.RCD claim that connects criterion satisfaction for `completionSubject` to closure of `productionWork` at the boundary | states why the Work is complete; criterion satisfaction alone does not supply this link |
 | local assertion | one C.2.1 episteme | states one answer, including a separate claim for state satisfaction and another for Work completion when both matter |
 
@@ -140,7 +140,7 @@ The two branches can support different bounded uses. A nut-fastening occurrence 
 
 #### A.15.PROD:4.4 - Ground actual effects without inventing transformation composition
 
-The practitioner **MUST** first recover every transformation independently through A.3.4: changed referent, exact extent or formal boundary, boundary conditions, before/during/after facts, and continuity or reidentification rule. The practitioner **MUST** then name the declared domain predicate for each Work-to-transformation pair, state its participant order, and show the case facts that make it obtain.
+The practitioner **MUST** first recover every transformation independently through A.3.4: changed referent, exact extent or formal boundary, boundary conditions, before/during/after facts, and continuity or reidentification rule. For each direct link claimed, the practitioner **MUST** then name the declared domain predicate for the Work and transformation, state its participant order and show which facts establish that link.
 
 If no one direct predicate suffices, use a local compound claim selected under A.6.RCD disposition 2 only when its constructor, governed base predicates, participants, and case facts are recoverable.
 
@@ -160,11 +160,11 @@ If the selected production claim uses only independently identified transformati
 
 Plain: **when this entity first exists**. `inceptionBoundary` is a case-local boundary designator, not a second technical term, claim kind, or relation kind.
 
-**When did it first exist?** Find the boundaries where the identity rule applied and held for this candidate. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
+**When did it first exist?** Read the identity rule for this candidate. Trace each required condition to what could establish or end it, including a change in the rule’s applicability. Look for the relevant events in the production history. Where the list may be incomplete, test whether an earlier qualifying state could have come and gone between observations. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
 **When must several conditions hold together?** Use the rule for the same candidate throughout. For example, suppose a bilingual issue first exists when both approved versions of the same edition are available together. Match the edition before comparing dates. If approval for the first version expired before the other appeared, the later release date alone tells you too little. Check for renewed approval.
 
-For each condition, collect all the times it holds, including renewals. Intersect these sets for the conditions required together, including applicability. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
+For each condition, establish when it holds, including renewals, as far as needed to locate or bound the first common time. Make the comparison within one possible history at a time. For example, one issue may have approval only on Monday or only on Tuesday. If a second approval always follows a day later and each lasts just that day, Tuesday is possible for each but never for both together. Within each history keep only the times at which all required conditions, including applicability, hold together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
 
 **Which Work brought it about?**
 
@@ -192,7 +192,7 @@ In the bilingual example, establish what each publisher released. If the two rel
 
 #### A.15.PROD:4.6 - Recover state satisfaction and historically indexed production completion
 
-Completion wording often hides two claims. First ask whether the state-bearing subject satisfied the applicable criterion. Then ask whether the subject practice makes that satisfaction sufficient to close the production Work.
+Completion wording often hides two claims. Find the rule for counting this product as complete at the time in question. Establish what state the product was in then and any history the rule calls for. Use observations from that time or other evidence that establishes those facts. Apply the rule to that state and history. Then check the order or closure procedure for what the producer still owed. A build can make a file available at 09:11 and still have to keep it accessible for a full minute (§5.9). Check whether the rule for closing that Work makes the product’s state and history sufficient. If it calls for anything else, establish that separately. Where no such rule is available, retain the finding about the product and leave closure open.
 
 The **state-satisfaction claim** names:
 
@@ -224,7 +224,7 @@ A.15.1 Work identity and a subject-practice closure predicate or local claim sep
 
 The default A.6.RCD disposition is **local compound relation-bearing claim**. For an ordinary positive answer, the practitioner **MUST**:
 
-1. name the receiving action or decision, state what it must decide, and select one production question;
+1. select one production question the recipient needs answered. If the recipient needs the answer for a further action or decision, name that action or decision and state what the answer must settle;
 2. recover the participants, direct predicates, applicability facts, and boundary facts needed by that question;
 3. state the smallest readable conjunction of those governed facts and the one answer it supports, or return the missing-information, missing-governor, criterion, applicability, work-granularity, or boundary-state blocker; and
 4. keep any durable answer in one truthful C.2.1 episteme with claim content, one `EntityOfConcern`, and an effective reference scheme, then stop without introducing a relation kind, relation signature, or relation occurrence.

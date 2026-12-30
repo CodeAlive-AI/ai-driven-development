@@ -17,4 +17,4 @@ inconclusive results and missing professional Methods.
 The framework leaves the remaining specialist application-profile Methods, a full history of Systems Engineering,
 curricula for developing human capability, organization design, general operations management, corporate governance,
 finance, law, safety, security, ethics, and detailed domain standards to their own patterns, DPFs, or sources.
-Return there when those results change the engineering decision.
+Return to the relevant practice when you need its result to decide, justify a choice or supply a required finding.

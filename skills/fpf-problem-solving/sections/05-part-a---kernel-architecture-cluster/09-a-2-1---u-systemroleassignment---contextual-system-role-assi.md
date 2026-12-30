@@ -23,7 +23,7 @@ Typical moments:
 
 **Working reader.** A practitioner who must identify an assignment and any needed Work attribution while keeping their neighboring claims separate.
 
-**First useful move.** Write the ordinary claim first: “Robot-7 is assigned as inspector for Shift-17.” Then identify the declared assignment species, the participant meanings and predicate it declares, and the participant values that satisfy that predicate in this case. Expose an occurrence reference only when another claim must distinguish or cite this episode.
+**First useful move.** Start with a claim a colleague could check, such as “Robot-7 is assigned as inspector for Shift-17.” Look up how inspectors are appointed here. Identify who or what was selected, for which role and by which act or arrangement. Check whether that selection was in force during the shift. If another appointment could run alongside this one, find what could end one while leaving the other in force (§4.2). Use these facts to pick the declared assignment species and identify its participants. Check the rule it gives for when the assignment holds, its *predicate*, against the facts. Cite a particular occurrence when another claim needs to distinguish it.
 
 **What goes wrong if missed.** A kind name is mistaken for an assignment, a permissive generic signature accepts arbitrary kinds, two real commissions collapse into one record, or a taxonomy and scheme become world-side participants. Work can then be attributed to the wrong occurrence while capability, authorization, and evidence hide as assignment fields.
 
@@ -92,13 +92,13 @@ When the holder and assigned kind exhaust the participants, establish what selec
 
 Hold the system, assigned kind and time fixed. Could two assignments coexist? What could end one while leaving the other in force? Use the appointment or installation rule to find the difference. If a commission, position, locus or other participant changes the predicate or occurrence identity, declare it in this species ([§5.3](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2153---motor-assigned-as-drive) and [5.5](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2155---two-review-commissions)).
 
-The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Check separately whether the record itself plays any part in constituting the assignment.
+The domain rule determines which values participate. A decision record, roster entry or evidence about a participant can help identify it. Find what brings the assignment into force under the appointment or installation rule. Where a record is involved, check how the entry is made. Could someone correct it without a new assignment, or could the assignment end before the entry changes? Check separately whether making that entry helps constitute the assignment.
 
 If no current pattern admits the proposed participant kind or direct predicate, return `A.6.RCD missing-governor` for that specialized assignment. Do not hide the gap in an optional field.
 
 #### A.2.1:4.3 - Occurrence Identity
 
-An occurrence of a declared species begins when that species' direct predicate starts obtaining for fixed participant values. It continues over the maximal uninterrupted predicate-true interval. It ends when a participant changes or the predicate ceases to obtain. A later resumption is another occurrence even when every participant value is the same.
+Identify the event or circumstances that put the assignment into effect under the rule for that species. Follow the assignment until it ceases to be in force or one of the participants changes. A pause in the work can leave the assignment in force. A brief release followed by reinstatement separates two assignments even if no work fell due during the break. In the formal description one occurrence spans the maximal uninterrupted interval during which the direct assignment predicate is true for those fixed participant values. A later resumption is another occurrence.
 
 A reference field ending in `...SystemRoleAssignmentRef` uses `U.RelationRef constrained to U.SystemRoleAssignment` and resolves to the exact occurrence while keeping its declared species recoverable.
 
@@ -121,7 +121,7 @@ holderSystem(RA : U.SystemRoleAssignment) = RA.HolderSystemSlot
 assignedSystemRoleKind(RA) = RA.AssignedSystemRoleKindSlot
 ```
 
-The projection does not erase additional participants or assert that another occurrence exists.
+Reading off the holder and kind from an established assignment leaves all its participants in place and adds no occurrence. Keep the link to the assignment if the reader must recover those other participants. The two projected values alone can be identical for different commissions (§5.5).
 
 #### A.2.1:4.5 - Assignment and Classification Are Independent
 
@@ -206,7 +206,7 @@ The two fields designate the species participants. The interval is assertion con
 
 #### A.2.1:5.2 - Repeated Assignment Episodes
 
-Robot-7 is assigned again on the next day under the same species and kind. The predicate does not obtain continuously across the two shifts, so the second shift is another `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes. Now suppose the log is missing overnight. A binding end to the first appointment and a new appointment next day still establish two episodes. Without evidence of either interruption or continuation, the two entries alone leave their number open ([§4.3](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2143---occurrence-identity)).
+Suppose the controller’s selection of Robot-7 expires at the end of the shift. Next day the controller selects the same robot for the same role under the same rule. No assignment was in force overnight, so this is a second `U.SystemRoleAssignment` occurrence. Reusing one staffing-row identifier cannot collapse the episodes. Now suppose the log is missing overnight. A binding end to the first appointment and a new appointment next day still establish two episodes. Without evidence of either interruption or continuation, the two entries alone leave their number open ([§4.3](09-a-2-1---u-systemroleassignment---contextual-system-role-assi.md#a2143---occurrence-identity)).
 
 #### A.2.1:5.3 - Motor Assigned as Drive
 
@@ -277,12 +277,12 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 | Assignment-as-classification drift | Assignment is used as proof of kind membership. | Evaluate the C.3.2 judgment; use assignment only if the signature names its independently obtaining predicate. |
 | Assignment-as-Work drift | Current assignment is treated as completed Work. | Recover the performer and its assignment under A.13. Establish `W : U.Work` from the action and the other grounds required by A.15.1. For a claim that the performer did `W` under `RA`, name that occurrence and apply F.6. |
 | Episteme-as-holder drift | A standard, report, model, or dataset fills `HolderSystemSlot`. | Keep the episteme in its evidence, reliance, external-rule, source-use, or publication relation. |
-| Responsibility or authority drift | The kind or assignment is treated as the responsibility or authority result. | Cite the direct admitted predicate and actual bearer, or return `missing-governor`. |
+| Responsibility or authority drift | The kind or assignment is treated as the responsibility or authority result. | Cite and apply the rule for responsibility or authority. State whose responsibility or authority it establishes and which facts remain open. Return `missing-governor` when the required rule is absent. |
 
 ### A.2.1:7 - Working Guidance
 
 1. State the assignment claim in ordinary language.
-2. Select or admit the direct assignment species; do not start from a universal root signature.
+2. Select the direct assignment species if already admitted. To admit a new species under §4, hold the system, role kind and time fixed. Use the appointment or installation rule to find which other participants the assignment depends on. What could end one assignment while leaving another in force (§4.2)? Do not start from a universal root signature.
 3. Confirm the holder and exact local system-role-kind domain.
 4. Declare every real additional participant and the species predicate; reject placeholder fields.
 5. For a positive claim establish the predicate for these participants over the claimed interval. Stop at the readable assertion if the receiver needs no explicit occurrence identity.
@@ -299,7 +299,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 | `CC-A2.1-2` | Every species declares `HolderSystemSlot : U.System` and one declaration-local `AssignedSystemRoleKindSlot` with an exact local system-role-kind domain. |
 | `CC-A2.1-3` | Every additional participant changes the predicate or occurrence identity and has an admitted kind and complete SlotSpec. |
 | `CC-A2.1-4` | The direct predicate, applicability, and occurrence-identity rule are explicit. |
-| `CC-A2.1-5` | One occurrence spans the maximal uninterrupted predicate-true interval for fixed participant values; after a demonstrated gap, a later resumption is another occurrence. |
+| `CC-A2.1-5` | One occurrence covers the entire period the assignment stays in force without a break or a change of participants (§4.3). Resumption after an actual break begins another occurrence. |
 | `CC-A2.1-6` | `assignmentInterval` describes known extent and is not a participant or proof of obtaining. Ordinary interval content stays local; a relied-on positive temporal aspect uses `C.27.TA`, while temporal-claim adequacy uses `C.27`. |
 | `CC-A2.1-7` | Taxonomy, scheme, signature, assertion, evidence, publication, and model-use structure are not generic assignment participants. |
 | `CC-A2.1-8` | A specialized occurrence is itself a `U.SystemRoleAssignment`; no weaker generic duplicate is created. |
@@ -307,7 +307,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 | `CC-A2.1-10` | Classification and assignment remain independent; assignment is a criterion feature only when the signature explicitly says so. |
 | `CC-A2.1-11` | A.13 identifies the actual performer and A.15.1 independently admits the dated Work. F.6 checks the same assignment only if the current use must also say exactly under which assignment the Work was performed; attribution failure alone leaves independently admitted Work intact. Recheck any admission premise it undermines. |
 | `CC-A2.1-12` | A `...SystemRoleAssignmentRef` field is typed by `U.RelationRef constrained to U.SystemRoleAssignment`, resolves to one exact occurrence, and keeps its declared species recoverable. |
-| `CC-A2.1-13` | Preserve established findings. Mark the claim `unknown` if the available evidence leaves it unresolved. Actual predicate cessation or participant change ends the occurrence; evidence supports a conclusion about its boundary. |
+| `CC-A2.1-13` | Preserve established findings. Mark the claim `unknown` if the available evidence leaves it unresolved. The occurrence ends when the assignment ceases to be in force or a participant changes. Use evidence of what brought that about to establish the boundary. |
 | `CC-A2.1-14` | Reduced use stops before explicit individuation when no receiver needs an assignment reference. |
 
 ### A.2.1:9 - Common Anti-Patterns
@@ -317,7 +317,7 @@ In a separate example, a commission appoints `ReviewService-4` to review a submi
 | `Alice is reviewer`, used as assignment identity | It names neither species nor occurrence. | Recover the direct species and the obtaining occurrence needed by the receiver. |
 | One universal binary assignment relation over `U.Kind` | It admits arbitrary kinds and hides stronger participant laws. | Use one exact local assigned-kind domain in every direct species. |
 | Generic assignment plus appointment occurrence | One world-side episode receives two competing identities. | Make the appointment species a subtype of `U.SystemRoleAssignment`; use its holder projection. |
-| One assignment row reused for every shift | Storage identity collapses repeated occurrences. | Distinguish maximal uninterrupted predicate-true intervals. |
+| One assignment row reused for every shift | Storage identity collapses repeated occurrences. | Check whether the assignment continued across shifts or ended and was renewed. |
 | Assignment proves Work | Holding is confused with dated performance. | Establish the actual performer and the assignment in force under A.13, then admit the Work under A.15.1. Test precise attribution separately under F.6 when needed. Failure of attribution alone leaves independently admitted Work intact. Recheck any admission premise the finding undermines. |
 | Durable `RoleEnactment` object | It duplicates Work and attribution. | Use the dated Work admitted under A.15.1. For attribution, apply F.6 to that Work and the assignment already established under A.13. This requires no duplicate occurrence. |
 | Report holds a system-role assignment | An episteme is made a holder by usefulness. | Use its direct evidence, result, source-use, or publication relation. |

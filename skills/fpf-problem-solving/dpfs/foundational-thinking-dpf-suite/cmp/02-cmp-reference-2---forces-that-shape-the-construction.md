@@ -1,6 +1,6 @@
 ## CMP.Reference:2 - Forces that shape the construction
 
-| Requirement | Choice it creates |
+| What matters in the computation | How it affects the choice |
 | --- | --- |
 | A useful answer | A decision, one witness, every witness, an approximation and a continuing response can require different procedures. |
 | Feasible resources | Conversion, preprocessing, memory, communication and output can dominate the apparent main computation. |

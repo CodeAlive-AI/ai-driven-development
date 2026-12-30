@@ -7,9 +7,9 @@
 
 **Use this when** the question concerns what a person did in representative work or what that performance supports for later work. A document, grade, helped answer or completed task can supply part of the evidence. Identify the contribution, the required conditions and the use of the judgement. A compatible HCD.1 demand account or an equivalent qualified account can supply that frame.
 
-The assessment can establish what the person did, with which means, against which criteria, and what that supports for the receiving use. Where the evidence is insufficient, it can identify a missing observation or a defect that prevents the inference. A practitioner planning further practice can use the finding to decide which contribution to preserve, practise or assess.
+The assessment can establish what the person did, with which means, against which criteria, and what that supports for the receiving use. Where the evidence is insufficient, it can identify a missing observation or a defect that prevents the inference. A practitioner planning further practice can use the finding to decide which parts of the job the person can already do, which need practice and which still need assessment.
 
-Assess the human contribution within equipped work. If the work requires a current source, calculator, accessibility support or specialist return, competent use of that support may be part of the target. An internally available contribution is a different target and needs its own task.
+Assess the human contribution within equipped work. If the work requires a current source, calculator, accessibility support or specialist return, competent use of that support may be part of the target. To find out what the person can recall or decide without a particular aid, use a task they can undertake without it and identify the other help they receive.
 
 Establish the demand, domain criteria, assignment and access to the extent the intended inference requires. If an indispensable premise is unavailable, identify the affected judgement. HCD.12 addresses transfer to unfamiliar work and HCD.13 retention after a delay. Release, credentialing or employment decisions remain with their authorized decision makers. They may require stronger evidence.
 
@@ -33,7 +33,7 @@ A single score compounds the problem when correct calculation offsets an unsuppo
 
 #### HCD.11:4.1 - Frame one assessable contribution
 
-Identify the person, representative work, relevant configuration, permitted means, evidence window and receiving use. Describe an observable contribution. Which action would make the difference to the recipient? Could someone else supply it and leave the same result (§§5.1, 5.3)?
+Identify the person, representative work, relevant configuration, permitted means, evidence window and receiving use. Work back from what the recipient needs to a step you want to see this person perform, whether already assigned or still proposed. Describe what you could see or hear them do there. Try producing the same result with a colleague, template or tool doing that step for them. Look for the first point where you could tell who did it (§§5.1, 5.3).
 
 Distinguish contributions whose evidence can differ by asking which could succeed while another failed. Identify any contribution the person must make before an answer-bearing cue and which sources, equipment or assistance belong to the work. Keep the partner if responding to that partner is the skill. Inspect what the partner communicated while a decision was open and how the person’s next action depended on it. One joint action can establish this contribution when the evidence distinguishes it from the partner doing all the adapting.
 
@@ -46,13 +46,13 @@ For a planned attempt, establish the claim, task, evidence and permitted inferen
 | Question | Minimum answer needed |
 | --- | --- |
 | What is claimed? | The person's contribution under the stated conditions. |
-| What task could elicit it? | A representative task that elicits the action or distinction on which the claim depends, with the required access and information (§5.2). |
+| What task could elicit it? | Take a job where the person has to make the choice or perform the action in question. Include the access and information it requires. Check that the instructions or aids still leave that work to the person (§5.2, HCD.6 §4.3). |
 | What will count as evidence? | The action, explanation, work product, error or omission that would distinguish successful contribution from a plausible rival. |
 | What may be inferred? | The claim these observations support, with its conditions and limits. |
 
-Use domain criteria from an applicable qualified Method, result or competent specialist. Specify material errors, acceptable variants and any condition that must hold for overall success. Keep that condition decisive in scoring.
+Use domain criteria from an applicable qualified Method, result or competent specialist. Specify material errors and acceptable variants. Identify what must be demonstrated for the intended use or for a pass, even if everything else goes well. Apply the scoring rule for each contribution. Where essential evidence is missing, withhold the finding it would support and distinguish that gap from a demonstrated error.
 
-Select tasks that cover the variation on which the inference depends. Include changes in the applicability of sources, feasibility and coordination wherever they could alter the required response. Explain how the selected tasks cover the conditions required for this use and identify any material gap. If a consequential condition remains untested, limit the claim or obtain appropriate evidence before relying on a broader one.
+Start with an acceptable answer and follow its reasons back to the working conditions. Vary those conditions within the proposed use. Look for instances that require another action or another justification, including combinations that matter only together. If you lack a starting task or answer, obtain or construct one with HCD.6. Include changes in the applicability of sources, feasibility and coordination wherever they could alter the required response. Explain how the selected tasks cover the conditions required for this use and identify any material gap. If a consequential condition remains untested, limit the claim or obtain appropriate evidence before relying on a broader one.
 
 Identify a missing criterion, unsuitable task or unavailable qualified assessor and state which judgement this prevents. Obtain any contribution the assessment requires or identify what prevents it. For an optional inquiry, weigh the attainable gain against the effort.
 
@@ -62,9 +62,9 @@ If a learner might be following a cue, hold it fixed and change what the work re
 
 #### HCD.11:4.3 - Observe the attempt without hiding help
 
-For a new attempt, explain the conditions and permitted means. Observe the contribution or use an adequate record of the attempt. Establish the relevant source use, choice, adaptation, action, result and any recognition required before a cue. Retain material errors, assistance, corrections and unfinished work.
+For a new attempt, give the task and explain the limits and permitted means. If the learner has to notice when a fact matters, keep the evidence available and leave that judgement to them. Observe the contribution or use an adequate record of the attempt. Establish the relevant source use, choice, adaptation, action, result and any recognition required before a cue. Retain material errors, assistance, corrections and unfinished work.
 
-Use the product alone if its origin and means of production are clear enough for the inference or make no difference to it. Otherwise, what would distinguish the contributions at least cost? For a past choice, look for evidence from that attempt. A trace or explanation may help. To see who makes the choice now, observe fresh work. State what remains open if further observation is unwarranted or unavailable.
+Use the product alone if its origin and means of production are clear enough for the inference or make no difference to it. Otherwise compare ways to observe the step you identified in §4.1 and use the least costly one that will suffice. For a past choice, look for evidence of who had already supplied what by the time it was made. Earlier drafts, messages or a participant’s account may help. To see who makes the choice now, observe fresh work. State what remains open if further observation is unwarranted or unavailable.
 
 Preserve the first attempt and what changed after feedback. Identify what a cue supplied and what the person did with it. If it directed attention to the relevant condition, a correction can show use of that condition with help. It leaves open whether the person would have noticed it in time (§5.1).
 
@@ -72,7 +72,7 @@ Preserve the first attempt and what changed after feedback. Identify what a cue 
 
 Compare each observed contribution with its criterion. Distinguish a demonstrated error, a missing observation, an inaccessible task and a disputed judgement. Count a non-response as a failure only when the criterion required a response, the task afforded it and the observation establishes that the person did not respond.
 
-For a material scoring disagreement, return to the observation and criterion. Clarify an ambiguous criterion or seek another qualified judgement when needed. Averaging incompatible scores cannot settle what happened. If the task could not distinguish the alternatives, leave their difference unresolved. Select a new task when the possible finding warrants the full cost for the receiving use.
+For a material scoring disagreement, have the assessors identify the observation each used and how they applied the criterion. Compare their accounts up to the first difference. Check a disputed observation against the work. Clarify an ambiguous criterion or seek another qualified judgement when needed. Averaging incompatible scores cannot settle what happened. If the task could not distinguish the alternatives, leave their difference unresolved. Select a new task when the possible finding warrants the full cost for the receiving use.
 
 If feedback or task repair changes the conditions, retain the first result. If a later attempt takes place, assess it under its own conditions.
 
@@ -85,7 +85,7 @@ Match the conclusion to the finding.
 | Finding | Useful return |
 | --- | --- |
 | The required contribution was observed | State the supported performance and any capability claim it warrants, with tested conditions and sample limits. |
-| A material criterion failed | State which contribution failed in which attempt; preserve successful contributions. |
+| A material criterion failed | Name the action and attempt that fell short. Credit what the person did correctly on that attempt. |
 | Observations fit both the claim and a plausible rival | State which difference remains unresolved and retain independent findings. If further discrimination matters, identify an attainable observation or explain which evidence is unavailable. |
 | Task, access or criterion was defective | Identify the defect and the judgement it limits. If repair is needed, use the available remedy or direct the missing contribution to a participant who can provide it. |
 
@@ -103,7 +103,7 @@ In this constructed engineering change service, a recommendation must meet the H
 
 With 24 test hours available, ten changes need 20 + 3 = 23 hours and twelve need 24 + 3 = 27. C supports a proposal for ten. If twelve arrive that week and ten are completed with no other exits, the queue grows by two. The release manager must agree to the limit and retains the release decision. The batch limit alone gives a minimum of three batches for ten changes. Now suppose the ten changes fall into five groups of two. Only changes within a group can share preparation. The work takes at least five batches and 25 hours. Before making a positive proposal, check which changes may share preparation.
 
-The assessed contribution is to inspect configuration evidence, preserve required checks, and explain a supported continuation and its queue consequence. L17 has the reports, task tables, calculator and ordinary AI assistance; no teacher hint is permitted during an independent attempt. The assessor observes source and assistant traces and asks for an explanation only where needed to attribute the conclusion. In the two fresh cases below, neither the assignment nor its place in the sequence reveals whether the report matches. The traces show L17 selecting the report and checking the tested configuration against the requirement before any teacher or AI suggests the check, points to the report or names the mismatch.
+The assessed contribution is to inspect configuration evidence, allow for all mandatory checks in the proposal, and explain a supported continuation and its queue consequence. L17 has the reports, task tables, calculator and ordinary AI assistance; no teacher hint is permitted during an independent attempt. The assessor observes source and assistant traces and asks for an explanation only where needed to attribute the conclusion. In the two fresh cases below, neither the assignment nor its place in the sequence reveals whether the report matches. The traces show L17 selecting the report and comparing the tested configuration with the one specified for release before any teacher or AI suggests the check, points to the report or names the mismatch.
 
 | Attempt and conditions | Constructed observation | Judgement and inference |
 | --- | --- | --- |
@@ -112,7 +112,7 @@ The assessed contribution is to inspect configuration evidence, preserve require
 | Fresh representative case, ordinary means, no cue | L17 finds a mismatching report and explains why the higher financial value cannot settle compatibility; L17 proposes the supported C limit and queue return. | Independent configuration checking and bounded continuation are supported in this case. |
 | Second fresh representative case, ordinary means, no cue | L17 again detects the mismatch, traces the relevant evidence and explains the 23 hours needed for ten changes within the 24-hour limit and how the queue would change if ten were completed with no other exits. | The specified contribution is supported across the two fresh cases, with a small-sample boundary. |
 
-For local practice planning, retain the first miss, the helped correction and the later independent observations. The two fresh cases support the calculation and configuration contribution under their tested conditions. If a material resource change matters to a later use, use suitable existing evidence or select a further observation when its attainable result is worth the cost. A release decision remains with the release manager.
+For local practice planning, retain the first miss, the helped correction and the later independent observations. In both fresh cases L17 checked the configuration before a hint. The second also shows how L17 calculated the time. Both reports mismatched. To find out whether L17 can proceed on matching evidence, look for an attempt with such a report (HCD.6 §5.3). If a material resource change matters to a later use, use suitable existing evidence or select a further observation when its attainable result is worth the cost. A release decision remains with the release manager.
 
 #### HCD.11:5.2 - An inaccessible assessment is not a demonstrated deficit
 
@@ -125,7 +125,7 @@ In this fictional dispatch task, M28 maintains the pickup list and partner P09 r
 Two constructed histories end with the same accepted list: parcel Q is booked for 11:00.
 
 - In the first history, P09 reports that Q will be ready at 10:20. Before P09 or another helper names a new pickup, M28 identifies that the 10:00 booking no longer fits, changes it to 11:00, and asks P09 to confirm readiness for that handoff. P09 confirms it. The trace supports M28's recognition, adaptation, and coordination in this interaction with this partner and these means.
-- In the second history P09 has selected 11:00 and corrected the row before the trace starts. M28 copies that row into the final list. This establishes an accepted shared product and M28's copying. M28's own recognition and selection remain unknown on this evidence.
+- In the second history suppose P09 selected 11:00 and corrected the row before the trace starts. What the assessor sees is the corrected row and M28 copying it into the final list. This establishes an accepted shared product and M28's copying. M28's own recognition and selection remain unknown on this evidence.
 
 For a reversible practice decision, retain the team's accepted list and the individual action the trace supports. If a later use needs evidence of M28's independent selection in response to the partner's changed input, use an adequate existing observation or select a worthwhile observation of that interaction. A quiz without the partner's change assesses a different task. The trace can establish M28's contribution without assigning numerical shares of the team's success or evaluating the whole team.
 
@@ -135,7 +135,7 @@ Apply §4.2. Would familiarity alone explain when N24 succeeds? Or does the head
 
 ### HCD.11:6 - Bias-Annotation
 
-Visible fluency, confidence, speed and polished AI output can draw attention away from the contribution that matters. Inspect the criterion-bearing action, including a justified refusal or a justified positive proposal.
+Visible fluency, confidence, speed and polished AI output can draw attention away from the contribution that matters. Look for what the person actually did to meet the criterion, including a justified refusal or a justified positive proposal.
 
 A familiar task can favour prior exposure, while an unfamiliar interface can make access the limiting condition. Identify the familiarity and access conditions the evidence establishes, and qualify any affected inference where they remain unknown. Obtain the accessibility and fairness evidence required for a high-consequence use.
 
@@ -143,7 +143,7 @@ A familiar task can favour prior exposure, while an unfamiliar interface can mak
 
 - The same person, contribution, conditions and receiving use are recoverable.
 - The selected task and sample support the claimed contribution and variation, or the account identifies what they leave unassessed.
-- The account identifies the domain criteria, material errors, non-compensable conditions and when each criterion was selected. For a planned assessment, establish the criteria before seeing the answer.
+- The account identifies the domain criteria, material errors, requirements that good results elsewhere cannot offset if missed and when each criterion was selected. For a planned assessment, establish the criteria before seeing the answer.
 - The observation distinguishes the person's contribution from assistance where that distinction matters.
 - First attempts, feedback, corrections and unfinished work remain separately interpretable.
 - Missing evidence, assessment defects, scoring disagreements and performance errors receive different returns.
@@ -155,13 +155,13 @@ A familiar task can favour prior exposure, while an unfamiliar interface can mak
 | --- | --- |
 | “The submitted answer is good, therefore the person can do the work.” | Inspect the person's contribution where the producer or means could change the inference. |
 | “The corrected answer counts as independent success.” | Identify the cue and what the person did with it. Use existing evidence of independent performance or select a fresh uncued attempt when that stronger use warrants the attainable observation. |
-| “The total score passes despite the compatibility error.” | Keep the non-compensable criterion decisive and preserve the correct calculation separately. |
+| “The total score passes despite the compatibility error.” | Credit the calculation. If the assessment requires compatibility, an error there rules out a pass however high the total. Leave approval of the release to the decision holder. |
 | “Removing every tool reveals real capability.” | Assess the required equipped contribution; specify an independent core only when the work needs it. |
 | “One success proves the whole capability.” | State the contribution and conditions demonstrated. If a broader claim matters, determine whether existing evidence covers the additional conditions or further observation is feasible and worth its cost. Leave unsupported conditions outside the claim. |
 
 ### HCD.11:9 - Consequences
 
-The assessment can establish which contribution to preserve or practise and which remains unknown. A targeted observation can cost less than a longer examination and reveal a consequential error that the longer examination misses.
+The assessment can establish what the person has demonstrated, what to practise and what remains unknown. A targeted observation can cost less than a longer examination and reveal a consequential error that the longer examination misses.
 
 Selecting tasks and determining the part played by help take effort. The receiving use determines whether richer scoring or independent assessment is worth that effort. A high score can conceal failure of a required condition.
 

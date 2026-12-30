@@ -105,7 +105,7 @@ When an episteme is described, use C.2.1's ordinary recursion. A review episteme
 
 **Relation language.** Prefer the direct governing verb: a description carries claims about an entity; a publication occurrence makes an edition available; a carrier bears a particular expression; a representation corresponds under a scheme; evidence supports an assertion; an admitted system performs work. Do not turn those verbs into one generic description link.
 
-**Ambiguous role language.** When source wording says that a description, source, standard, requirement, evidence item, publication, dashboard, or view “has a role,” recover its exact evidence-use, source-use, standard-use, requirement-use, publication-use, assurance-use, or gate-use relation. For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants.
+**Ambiguous role language.** When source wording says that a description, source, standard, clause, evidence item, publication, dashboard, or view “has a role,” identify its actual use, for example as evidence, a source, a standard, a publication, assurance or grounds for a gate decision. For a clause, establish what it states and how someone uses it. A proposed test can guide a trial. If a party is said to be bound, identify the agreement, rule or act that makes the clause apply to them (§4.1.3). For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants.
 
 For a missing relation, try a supported combination under A.6.RCD §4.7. Return `missing-governor` for a predicate or distinction still without a rule. Do not assume a general description-to-Work relation.
 
@@ -145,7 +145,7 @@ Open one exact occurrence of a directly declared `U.SystemRoleAssignment` specie
 
 ### E.10.D2:8 - Neighboring use routing
 
-Open a neighboring object only after naming the receiving use and recovering the description episteme. The same episteme can participate in several of the uses below. Each use retains its subject pattern, participants, obtaining condition, and identity.
+Name the receiving use first. To recover the account itself, you may need to inspect the particular file, display or other source and establish how to read it. Once you know which account you have, pursue further questions about it only as the use requires. The same episteme can participate in several of the uses below. Each use retains its subject pattern, participants, obtaining condition, and identity.
 
 #### E.10.D2:8.1 - Describing use, viewpoint, and view
 
@@ -203,7 +203,7 @@ For an inspection card, distinguish the organized claims that constitute E, the 
 
 #### E.10.D2:8.4 - Representation
 
-For a representation use, recover the identified expression, its correspondence to the subject, and the interpretation and operations supported by that correspondence. A.6.3.RT and A.6.3.RT.OE explain expression construction. C.29 supplies additional grounds for mathematical inference or transfer. What can be returned to the subject follows from those operations and their conditions.
+For a representation use, recover the identified expression, its correspondence to the subject, and the interpretation and operations supported by that correspondence. A.6.3.RT and A.6.3.RT.OE explain expression construction. C.29 supplies additional grounds for mathematical inference or transfer. To use a result, trace the signs to the rules, design assumptions or observations that supplied them. Identify their counterparts in the proposed or actual work. Check the conditions the inference needs there. Try varying a connection. Could the answer, its grounds or the way to obtain it change? Give the conclusion the verified conditions warrant.
 
 A diagram therefore has distinct branches:
 
@@ -219,7 +219,7 @@ No branch follows from visual appearance, generation history, a heading, or a re
 
 Only admitted systems perform authoring, evaluation, revision, publication, viewing, query, rendering, and use work under the corresponding work relations. The episteme carries the claims. A carrier may also be a performing System. To attribute an action to it, establish its operation, such as a terminal recalculating a result while displaying its record.
 
-Epistemic and deontic statuses over epistemes are not `SystemRoleAssignmentStateRelation` occurrences, system states, or runtime facts about the EntityOfConcern. A gate verdict, permission, commitment, acceptance, requirement use, standard use, source use, or Work authorization needs the pattern that defines, constrains, or tests that claim. Neither a description nor its publication grants those effects by label, approval mark, or availability.
+Epistemic and deontic statuses over epistemes are not `SystemRoleAssignmentStateRelation` occurrences, system states, or runtime facts about the EntityOfConcern. A gate verdict, permission, commitment, acceptance, application of a clause, standard use, source use, or Work authorization needs the pattern that defines, constrains, or tests that claim. Neither a description nor its publication grants those effects by label, approval mark, or availability.
 
 ### E.10.D2:9 - Archetypal grounding and bias annotation
 
@@ -243,7 +243,7 @@ The dominant bias is substitution by the most visible object: a reader sees a fi
 | **View by appearance or construction** | A generated table, diagram, query result, or published face is called a `U.View`. | Apply E.17.0 conformance for view membership; use A.6.3 for actual source-to-receiving construction, E.24.PUB for publication, and A.6.3.RT/A.6.3.RT.OE for expression construction and correspondence; add C.29 when the use needs a mathematical lens. |
 | **Publication as authority** | A reader infers permission, evidence, assurance, a gate result, a decision or performed work from the mere presence of a mark, card, dashboard or file. | Use the rule governing the claimed result. Establish publication when the rule gives publication effect or the claim concerns publication. An authorized entry may itself institute the assignment or decision. |
 | **Carrier identity** | A file path, screen, sheet, or repository entry is treated as the episteme or EntityOfConcern. | Identify the exact carrier and bearing relation while keeping form, publication occurrence, episteme, and EntityOfConcern separate. |
-| **Status-state leakage** | Evidence, requirement, approval, or standard status becomes an assignment-state relation or runtime value. | Keep status claims on their exact epistemic or deontic subject; use A.2.5 only for one exact `U.SystemRoleAssignment` satisfying one `SystemRoleAssignmentStatePredicate`. |
+| **Status-state leakage** | The status of evidence, a clause, an approval or a standard becomes an assignment-state relation or runtime value. | Keep status claims on their exact epistemic or deontic subject; use A.2.5 only for one exact `U.SystemRoleAssignment` satisfying one `SystemRoleAssignmentStatePredicate`. |
 | **Episteme-role shortcut** | “The standard plays the compliance role”; “the evidence has the approval role”; “the source authorizes work.” | Recover the exact standard-use, evidence-use, source-use, assurance-use, gate-use, or publication-use relation. For a claimed Work use, name the exact premise, governed reference, decision-use relation, or A.6.1 operation-argument binding and its actual participants; try A.6.RCD §4.7 when a direct rule alone is insufficient. Reserve `U.SystemRoleAssignment` for exact assignments of independently admitted systems to local system-role kinds. |
 
 ### E.10.D2:11 - Worked examples
@@ -260,7 +260,7 @@ The receiving use needs recognizability, not specification force, so the practit
 
 #### E.10.D2:11.2 - Method description
 
-A team wants to teach `BacklogRefinement`, an independently admitted `U.Method`. `BacklogRefinementMethodDescription` is one C.2.1 episteme about that exact method. A.3.2 admits the same episteme as `U.MethodDescription` only when its claims make a substantive statement about the method as a way of doing—for example its applicability, preconditions, effects, bounds, enactment concern, or internal composition. A description of when to refine can qualify. To teach how to split an item, recover the grounds for the split or give the missing instruction.
+A team wants to teach `BacklogRefinement`, an independently admitted `U.Method`. `BacklogRefinementMethodDescription` is one C.2.1 episteme about that exact method. A.3.2 admits the same episteme as `U.MethodDescription` only when its claims make a substantive statement about the method as a way of doing—for example its applicability, preconditions, effects, bounds, enactment concern, or internal composition. A description of when to refine can qualify. To teach how to split an item, find or supply an instruction the team can use before it has a split. For example, if the aim is earlier use, follow what the recipient plans to do with the full delivery. Try postponing one part. What could the recipient still do? Work back to everything that action requires. Try separating the work that supplies it and check that the recipient could start sooner and the rest could still be finished as promised. If only an earlier delivery is required, check what can be handed over and accepted separately.
 
 The organized claims expressed by a practice card may constitute that episteme. Its filled expression X can follow reusable form F and be borne by sheet or file C; any representation correspondence is established separately.
 
@@ -272,7 +272,7 @@ A.15.1 separately states the exact relation by which an actual dated Work occurr
 
 An architecture review asks how `PaymentService` is organized for the operations concern. The architecture-description episteme has that exact holon as its EntityOfConcern; its claims identify the selected structure and state whether C.30's `ArchitectureRelation` obtains. The named review use selects the exact operations viewpoint because that concern changes which claims it reads and checks. If it did not change the reading, checking, or permitted conclusion, the use would remain named and the viewpoint selection would be omitted.
 
-The episteme is a `U.View` only if the E.17.0 conformance relation to an exact viewpoint obtains. Distinguish asserted structure in G, a graph expression X representing that structure, and reusable formation rules F. Use an adequate mathematical result with its interpretation and subject-side grounds. C.29 applies when a separate choice, transfer or reliance question about that mathematical representation remains. An ADR or dashboard creates no permission, assurance, or work relevance without the corresponding direct claim.
+The episteme is a `U.View` only if the E.17.0 conformance relation to an exact viewpoint obtains. Distinguish asserted structure in G, a graph expression X representing that structure, and reusable formation rules F. For example, if each arrow denotes an allowed call, a path can suggest how to reach a payment processor. At each step compare what the component receives with the data and permissions needed for its next call under the same operating conditions. For a completed payment, follow the transaction through the corresponding events. Use an adequate mathematical result with its interpretation and subject-side grounds. C.29 applies when a separate choice, transfer or reliance question about that mathematical representation remains. An ADR or dashboard creates no permission, assurance, or work relevance without the corresponding direct claim.
 
 If work uses the description, state the exact premise, reference, decision-use, or operation-argument relation through which the performed work consumes it.
 
@@ -310,7 +310,7 @@ A project note says, “The architecture dashboard approves the deployment role.
 * no checkable-claims-plus-harness basis has been named, so specification force is not admitted;
 * no gate verdict, permission relation, acting system, system-role assignment, or performed deployment work has been established.
 
-If the operations audience can obtain the selected edition for its discussion from a dashboard expression on the identified display or file, and that same expression follows the dashboard form, state that this publication occurrence makes the edition available for that use. “Approves” and “deployment role” remain non-assertable until their direct governors and case facts are named. The practitioner stops there instead of replacing the original sentence with another overloaded noun.
+If the operations audience can obtain the selected edition for its discussion from a dashboard expression on the identified display or file, and that same expression follows the dashboard form, state that this publication occurrence makes the edition available for that use. “Approves” and “deployment role” remain non-assertable until their direct governors and case facts are named. That settles which description the team can discuss. For the authority question, consult the release terms and check what grants or decisions cover this deployment and who may carry it out. If the evidence is unavailable, report that gap.
 
 ### E.10.D2:12 - Consequences
 
@@ -365,7 +365,7 @@ Use these repairs on live prose; retain old spellings only as quoted source-side
 3. Replace local episteme-slot, subject-field, tuple, card, or context-record constitution with the exact C.2.1 ClaimGraph, EntityOfConcern, and effective ReferenceScheme test.
 4. Replace peer-layer I-D-S wording with EntityOfConcern, description episteme, and admitted specification use; specification is not a third peer kind.
 5. Replace a positive source-side `DescriptionContext` with the named describing use and the exact viewpoint it selects when that selection changes the reading. Keep selection outside episteme identity, conformance, and view membership; do not recreate the rejected tuple under another name.
-6. Replace “the role contains a characteristic space, state relation, or checklist” with a precise claim: the system-role-kind-description episteme characterizes one exact local system-role kind using claims that cite those independently governed objects or relations.
+6. For “the role contains a characteristic space, state relation, or checklist”, establish what “role” refers to here (E.10.ROLE). If the passage describes a local system-role kind, name the kind, explain what its description asserts about it and identify the characteristic space, state relation or checklist the description cites. Check the cited item under its own rule.
 7. Identify the expression and carrier when the claim requires them. For publication, establish the availability of that expression on that carrier for the audience and use. Check form conformance when a form is selected.
 8. Replace `...Spec` names missing either checkable claims or a named harness or validation relation with `...Description`. Preserve or update the selected viewpoint only when the relying describing use depends on it.
 9. Route permission, evidence, assurance, gate, decision, promise, commitment, work, publication, view, Bridge, retargeting, currentness, and representation claims to their exact direct governors.
@@ -386,7 +386,7 @@ Use these repairs on live prose; retain old spellings only as quoted source-side
 | **CC-D2-7** | Are publication occurrence, form, carrier, representation, file, dashboard and work-record uses recovered under their own rules, and is `U.View` membership a separately established property of the same episteme rather than another identity? |
 | **CC-D2-8** | Is current prose free of peer-layer I-D-S vocabulary, `intensional object`, `DescribedEntity*`, `EntityOfInterest`, `EoI`, `EoIClass`, mandatory context recursion, and a local DescriptionContext tuple? |
 | **CC-D2-9** | Is the word `plane` absent for this distinction, with `ReferencePlane` reserved for a subject pattern such as CHR that defines it? |
-| **CC-D2-10** | Is wording about the “role” of a description, source, standard, requirement, evidence item, publication, dashboard, or view resolved to its exact typed use rather than a spurious `U.SystemRoleAssignment`? |
+| **CC-D2-10** | Is wording about the “role” of a description, source, standard, clause, evidence item, publication, dashboard, or view resolved to its exact typed use rather than a spurious `U.SystemRoleAssignment`? |
 | **CC-D2-11** | Do systems perform work while epistemes carry claims, and are statuses, gate verdicts, permission, acceptance, assurance, and runtime state kept under their subject patterns? |
 | **CC-D2-12** | Does the application stop at the smallest sufficient result or return one exact missing-fact or missing-governor blocker? |
 
@@ -394,8 +394,8 @@ Use these repairs on live prose; retain old spellings only as quoted source-side
 
 | Avoid | Use |
 |---|---|
-| “The role contains the state graph.” | “The system-role-kind description carries claims about one exact local kind and may cite a separately governed `SystemRoleAssignmentStateRelation`; the graph is a representation only when that use is current.” |
-| “The diagram is the architecture.” | Identify what the diagram represents and how. If it conveys architecture claims, recover the description. Check view membership, form or mathematical inference where needed. |
+| “The role contains the state graph.” | If the passage is about the local kind, write what its description says. For example, “The description of this local system-role kind cites a `SystemRoleAssignmentStateRelation`. The graph shows when a particular assignment was in force and met the stated readiness condition (A.2.5).” Check that the source supports both claims. |
+| “The diagram is the architecture.” | Identify what the diagram represents and how. If it conveys architecture claims, recover the description. For a claim about the installation, match the symbols to the equipment and verify the connections the claim needs (§8.4). Check view membership, form or mathematical inference where needed. |
 | “MethodSpec draft.” | Keep the proposed specification if its use satisfies §4.1.3. Otherwise identify the method description and what remains to make it checkable. |
 | “The PDF is the method.” | Find what the PDF conveys. It may carry a method description, plan or work record. Identify the method from the relevant claims. |
 | “Same label, same thing.” | “Identify each entity under its own identity rule. For epistemes compare ClaimGraph, EntityOfConcern and effective scheme. Use F.9 only when a receiving claim also needs a semantic relation between exact local senses with different interpretation bases; keep the bounded-use claim and reliance separate.” |

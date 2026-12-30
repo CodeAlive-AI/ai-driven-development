@@ -16,7 +16,7 @@ Use this pattern when a phrase such as “the system is ready”, “the source 
 
 > What item is this sentence about, what does it say about that item, and which rule or criterion gives the statement its meaning?
 
-**Repair.** Write the answer as one ordinary technical sentence. Name the item, the value, relation, result, or claim, and the rule or criterion only when the reader needs it to understand or act. If that sentence is clear and safe for the intended use, stop. Do not create a repair note or list every claim the sentence does not make.
+**Repair.** If the wording leaves this open, trace who or what supplied the label, what had to happen for it to appear and what use is intended. Check past use separately when it matters (§4.1). Write the supported answer as one ordinary technical sentence. Name the item, the value, relation, result, or claim, and the rule or criterion only when the reader needs it to understand or act. If that sentence is clear and safe for the intended use, stop. Do not create a repair note or list every claim the sentence does not make.
 
 **What this buys.** A reader can understand the statement and its next use without learning a hidden status vocabulary.
 
@@ -100,7 +100,7 @@ A relation, classification, assertion episteme, evaluation result, decision resu
 
 #### A.19.SPR:4.1 - Repair
 
-For ordinary prose, inspect the sentence and the nearby text needed to recover its participants and referents:
+For ordinary prose, start with the sentence and its neighbours. If several readings fit, find a condition required by one reading. Try changing it while keeping the others fixed where possible. If other conditions must change with it, check the readings on that combination. A technician can lose access while the pump readings stay the same. Check the rule, the source of the message or the speaker’s account to see which change would affect the statement. If the claim concerns the equipment, check the corresponding observations (§5.1). Then:
 
 1. **Find the item.** For system-role wording, distinguish a local system-role kind, an obtaining assignment, its state condition, the world-side assignment-state relation, and an assertion about either. Do not stop at bare `role`.
 2. **Write the claim.** Say that the item has a value, that a relation obtains, that an assertion or result says something, or that a project record has a field value.
@@ -190,7 +190,7 @@ For replay, make the plan, item, intended performance, criterion, input facts, r
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. The ordinary compensation range in edition E2 included that temperature. The current E3 range starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
 
 When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 
@@ -198,7 +198,7 @@ When the decision relies on the earlier claim from E2, assess that claim’s cur
 
 - **Evidence.** Reliance on claim C remains unestablished because the required calibration basis is missing. If the recipient needs to decide now whether that basis is established, this can settle the question. When further work depends on relying on C, establish who can supply the basis and assess it when available. Add evidence and currentness references when the receiving decision uses them.
 - **Publication.** Replace “publication posture allows decision input” with “This publication exposes candidate input X for the decision; the decision rule still evaluates X.”
-- **Mathematical lens.** Keep `LensUseBoundaryValue` in C.29 when its possible values and intended lens use are defined. State what the value permits for the intended lens use under C.29.
+- **Mathematical lens.** Keep `LensUseBoundaryValue` in C.29 when its possible values and intended lens use are defined. State the use that the value permits and where it must stop under C.29. For a calculation, trace its assumptions and result back to the work (C.29 §4.1). For example, a total of six available technician hours can rule out work requiring seven in that period. Six hours may still fall short for a three-hour test requiring two technicians together. Check their overlap before promising the test.
 - **Temporal claim.** For a C.27 classification, name the temporal claim and its Dyn0, Dyn1 or Dyn2 reading. State the supported use; add the intervention account only when the claim is intervention-sensitive.
 - **Project-side state.** Keep current framework-development status in its project record. Retain reusable guidance and worked examples that help the reader handle project status in the pattern’s stated practice.
 

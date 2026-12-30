@@ -8,7 +8,7 @@
 
 Use this pattern when you have an indication or a proposed measurement procedure, but the relation between that indication and the property you want to determine is missing or unsuitable. A connected voltmeter can change the voltage. A test response can depend on both capability and the assistance offered. A counter can report the remainder after a wrap rather than the total number of events.
 
-**First useful move.** Follow one indication back through the procedure that produces it. Name the sought property, the conditions under which it is sought, and one interaction or transformation that can make the indication differ from it. Express the relation supplied by that interaction. For an ideal source with open-circuit voltage E and series resistance Rs, a voltmeter of resistance Rm reads V=E\*Rm/(Rs+Rm). This shows why the indication alone need not determine E.
+**First useful move.** Follow an indication back through the procedure that produced it. For a proposed procedure, start with a possible value of the property. Follow what the equipment or assessor would do, deriving the response at each step as far as the available laws or observations allow (§4.2). Name the sought property and conditions. Which interaction or transformation relates the property to the indication? Express that relation, even if it gives equality under these conditions. For an ideal source with open-circuit voltage E and series resistance Rs, a voltmeter of resistance Rm reads V=E\*Rm/(Rs+Rm). This shows why the indication alone need not determine E.
 
 The Method constructs a measurement relation: how sought values, the measuring arrangement and relevant influences produce an indication, or how those contributions jointly constrain the sought value. The relation may use laws, an applicable calibration, an empirical response model or their combination. It can be used to plan a measurement or interpret an obtained indication.
 
@@ -163,7 +163,7 @@ Here d is the least nonnegative remainder of r1−r0 modulo 16. The nonnegative 
 
 With fewer than 16 events, N = 5. With w observed transitions from 15 to 0, N = 16w + r1 − r0, since each wrap takes 16 off the running count. Without such information the displayed difference and even d may mislead. For later measurements choose a wider counter or shorter intervals against a bound on events, or record the wraps.
 
-To infer elapsed time, another relation is needed: the counter must count timing ticks with an applicable tick-duration account. A counter of arbitrary work events alone measures no duration. This identifies a missing relation.
+To infer elapsed time, establish what the events tell you about time. For regular ticks, count those after the start up to and including the end. Multiply by the period. Add the time since the last tick at the end and subtract the time since the last tick at the start. If the two offsets are unknown, allow for a difference of up to one period. For jobs of known duration, count only time inside the interval, count overlapping time once and include any gaps when finding total elapsed time. A count of arbitrary work events alone gives no duration. This identifies a missing relation.
 
 ### C.16.MR:6 - Bias-Annotation
 

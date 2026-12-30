@@ -75,7 +75,7 @@ Choose the work from what is missing:
 
 | Situation | Useful move and its result |
 | --- | --- |
-| A useful need has been established but is absent from the comparison. | Derive a criterion from that need: what would distinguish an adequate result, under which conditions, and how could the customer judge it? Use an applicable criterion already agreed. Seek the affected parties’ judgement where the need or its meaning remains open. To adopt a new criterion, follow the decision and consultation arrangements for that choice. |
+| A useful need has been established but is absent from the comparison. | Use an applicable criterion already agreed. If one is missing, follow the customer's work to the point where failure would matter. Compare a case where the customer achieves the intended result on acceptable terms with one where they fall short. Use the observable difference to propose how the customer could judge adequacy in use. Seek the affected parties’ judgement where the need or its meaning remains open. To adopt a new criterion, follow the decision and consultation arrangements for that choice. |
 | An important criterion is understood and an option meets it. | Make its warranted importance and that option's fit inspectable. Carry the same meaning and evidence into the later decision; repetition of a product claim is insufficient. |
 | A potentially consequential difference receives little attention. | Find out whether it was never considered or deliberately set aside. Examine the relevant consequence and evidence. Restore its importance only if that changes a justified comparison; retain the customer's reason for setting it aside when that reason still holds. |
 | An important criterion is not met by the present offering. | Establish whether a different comparison or provision can meet the receiving need. Use the alternatives below; retain another provider, deferral and refusal as possible answers. |
@@ -105,7 +105,7 @@ Work out what each party can achieve without this agreement. Compare the whole p
 
 Use known needs, available competing offers and the consequences of rejection to select a realistic opening and a working range of proposals. A hoped-for maximum may be implausible; the largest allowed concession need not be offered. Too ambitious an opening can make a useful proposal unworthy of further attention; an unnecessarily low one can consume room to meet a later consequential need. These are reasons to prepare, not a formula for discovering the other party's limit. Keep an uncertain expectation uncertain.
 
-Construct complete packages across issues when their values differ. Look for a change the customer would prefer to a concession already under consideration and that the provider could supply at lower cost than that concession. Compare the resulting packages for each party separately, including timing, reciprocal contributions, conditions and full support demand. Use ECO.3 and ECO.5 to check participation and actual provision. Establish who can supply each condition of a conditional service. Check which concessions could be exercised together, including those drawing on the same scarce resources (§5.4).
+Construct complete packages across issues when their values differ. Look for a change the customer would prefer to a concession already under consideration and that the provider could supply at lower cost than that concession. Compare the resulting packages for each party separately, including timing, reciprocal contributions, conditions and full support demand. Use ECO.3 and ECO.5 to check participation and actual provision. For a conditional service, specify what would trigger delivery and how the parties could tell in time. Establish who can provide the work and resources then due. Check which concessions could be exercised together, including those drawing on the same scarce resources (§5.4).
 
 During the exchange, explain the proposal and inquire into the response. Show that a concern is understood without claiming agreement. Revise the part whose grounds have changed, then compare the whole revised package with the protected conditions and feasible alternatives. A new request outside discretion returns to the responsible owner; it is not a promise awaiting later approval. Pause, narrow, change counterparties or decline when no supported package is mutually acceptable.
 
@@ -196,10 +196,10 @@ A conversion target can encourage treating informed refusal as failure or hiding
 
 | Misuse | Repair |
 | --- | --- |
-| Interpret every delay as a need for more persuasion. | Identify the unanswered condition and its competent owner. |
+| Interpret every delay as a need for more persuasion. | Compare what the next step requires with what each participant can do now (§4.2). Who can clear any obstacle? When waiting is warranted, what event should prompt a return? |
 | Make a trial easy to enter by hiding the work needed to use or end it. | Explain the preparation, support, end and next decision with the offer. |
 | Optimise a checkout while the offer promises an unavailable service. | Repair or reduce the proposal before improving acquisition. |
-| Require every customer to traverse every sales stage. | Use the live prerequisites and skip a question already answered sufficiently. |
+| Require every customer to traverse every sales stage. | Use the prerequisites for this order. Reuse an adequate answer unless a fresh response or test is due (§§4.5, 5.2). |
 
 ### MKT.4:9 - Consequences
 

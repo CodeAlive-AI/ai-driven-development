@@ -33,11 +33,11 @@ Comparing only one attractive option compounds the problem. Its positive net cas
 
 #### OPS.14:4.1 - Name the alternatives and the operating change
 
-State who will use the comparison, which organization or participants the financial result concerns, the alternatives and the decision horizon. Include current practice or deferral when either is a real option. Establish which alternatives satisfy applicable service, protection and authority conditions. Use OPS.12 and OPS.13 when their contribution is needed to establish or change those conditions.
+State who will use the comparison, which organization or participants the financial result concerns, the alternatives and the decision horizon. Include current practice or deferral when either is a real option. Establish which alternatives satisfy applicable service, protection and authority conditions. Where provision is in doubt, use OPS.12 or OPS.13 to check it and identify what would have to change. Establish who can authorize each change and when it would take effect before counting on it.
 
 Describe the operating difference. The service due can change, or it can stay the same while the work, resource use or timing of payments changes. Follow the consequences relevant to the recipient, including displaced work or a response to failure. Use a schedule or bounded scenarios when timing matters. Keep unresolved assumptions visible.
 
-Follow the proposed gain to its receiving use. Saving preparation time can matter because it changes a payment, frees a resource for another accepted job or protects service. Name the actual consequence before attaching a monetary value to the saved time.
+Follow the proposed gain to its receiving use. Saving preparation time can matter because it changes a payment, frees a resource for another accepted job or protects service. Locate the released minutes on the resource calendar. Check whether the payment terms allow a reduction or another job can use that interval with the people and equipment it needs. Use the resulting change in payment, work or service to value the saving.
 
 #### OPS.14:4.2 - Choose quantities that answer the decision
 
@@ -53,7 +53,7 @@ Keep the accounting basis with the quantity being compared.
 
 Choose the quantities that support the comparison, including any common amount needed to establish whether an alternative can be funded. A throughput-accounting model can be useful for a short-horizon product or service mix when one resource is limiting and its assumptions fit. The common direct-material treatment presumes that other costs remain largely fixed over that horizon. Per-use cloud charges, contracted labor or changed support costs can defeat that presumption.
 
-For a suitable model, compare contribution per unit of the scarce resource together with demand limits. With coupled resources, indivisible jobs, sequencing requirements or binding commitments, obtain the feasible schedule or corresponding optimization result. A ranking alone does not determine the feasible mix.
+Start with the orders already accepted. Count each once and honour it in the plan. Use supplied demand limits where they settle the question. If a forecast is needed, use orders or comparable offers to estimate further purchases or use on those terms. For competing offers, use evidence of joint choice or compare plausible combinations without counting the same purchase twice. Distinguish a forecast from a limit on orders. If one resource limits output and the model fits, compare contribution per unit of that resource up to the quantities customers would take. When jobs depend on linked resources, come in indivisible lots, must run in a particular order or affect promises already made, try whole combinations against that demand, commitments and resource windows (OPS.10.2), or obtain a scheduling or optimization result covering those conditions. To claim a best mix, account for the other feasible combinations too. A ranking alone does not determine the feasible mix.
 
 #### OPS.14:4.3 - Build the incremental financial comparison
 

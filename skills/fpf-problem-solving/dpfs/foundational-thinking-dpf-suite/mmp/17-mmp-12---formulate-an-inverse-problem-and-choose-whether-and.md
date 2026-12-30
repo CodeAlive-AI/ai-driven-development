@@ -76,13 +76,13 @@ If the supported target bound is sufficient, stop. If the premises are inconsist
 
 #### MMP.12:4.3 - Turn the added structure into a reconstruction problem
 
-State which alternatives should be excluded or discouraged, and why. A known nonnegative quantity can justify a hard domain restriction. A supported slowly varying response can justify discouraging rapid changes. A reference state can justify penalizing departure from it. When the structure is only a preference for selecting one nominal model, say so; the selected model then remains one conditional representative.
+Take a change that the observations miss or barely register (§4.2). Trace what would have to happen to produce it. Check whether the process rules it out or gives grounds to expect a smaller change. For a nominal input, use the simulation or other intended use to decide which departures to discourage. A known nonnegative quantity can justify a hard domain restriction. A supported slowly varying response can justify discouraging rapid changes. A reference state can justify penalizing departure from it. When the structure is only a preference for selecting one nominal model, say so; the selected model then remains one conditional representative.
 
 A useful variational formulation is
 
 `(x_lambda,z_lambda) in argmin over (x,z) in C of D(F(x,z),y_delta) + lambda*R(x,z).`
 
-C contains the hard conditions. D measures discrepancy in records. R is the regularizer. A larger value makes the candidate less attractive at positive weight. Choose `lambda ≥ 0`. At zero weight minimize D alone on C. Explain each term's subject meaning and scaling. Adding squared errors with different units, or changing units without changing the weights, changes the problem.
+In C keep the pairs (x,z) admitted by the domain restrictions and any additional limits imposed on the reconstruction. Identify which limits follow from the process and which you chose for this use. D measures discrepancy in records. R is the regularizer. A larger value makes the candidate less attractive at positive weight. Choose `lambda ≥ 0`. At zero weight minimize D alone on C. Explain each term's subject meaning and scaling. Adding squared errors with different units, or changing units without changing the weights, changes the problem.
 
 Choose R by deriving which variations it penalizes. For a quadratic penalty on transformed deviations from a reference, write
 
@@ -150,7 +150,7 @@ Regularization changes the grounds for selecting an answer; it creates no new ob
 
 You can propose a formulation, calculate its consequences and compare alternatives under stated assumptions. For the intended use, establish the needed subject relation and mathematical argument yourself or obtain them from a qualified source. If a premise remains open, state which conclusion depends on it and what would settle it. B.5.RR carries a changed premise through the reasoning; B.5.MPC.R helps coordinate a revision spanning subject, mathematical and computational contributions.
 
-If the distinction remains invisible, ask what change in recording could reveal it. If recovery is unstable, ask which less sensitive quantity would still support the original use (§5.3). Change the target only if the receiving work can use that answer.
+For two cases that the records fail to distinguish, trace a difference to something you can observe, directly or through its effects (MMP.16). For instance, count the units dispatched from a store even when its stock is unchanged (§5.2). Check the proposed recording rule on both cases and then over the required range. If recovery is unstable, follow the next calculation to see whether it uses only a total, difference or other less sensitive quantity (§5.3). Check that the receiving work can use the proposed answer. If a different result was promised, seek agreement before changing it.
 
 ### MMP.12:5 - Archetypal Grounding
 

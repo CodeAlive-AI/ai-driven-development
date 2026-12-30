@@ -7,9 +7,9 @@
 
 **Use this when** a rhythmic variant must retain a relation that the passage needs. An ending can change length but still have to arrive at the agreed point. An accent may move while the cycle must remain usable, or an articulation may change while the continuous movement must leave the next action available. Use the method to construct a variant or assess one already proposed.
 
-Start with the passage or seed, the intended difference and the relevant performing conditions. State the timing, duration, articulation and realization requirements the variant changes or retains. The result may justify a trial, establish compatibility with a constraint or identify one the proposal fails. Existing performance evidence can also establish that the variant works under the conditions it covers.
+Start with the passage or seed, the intended difference and the relevant performing conditions. Trace what performers do before, during and after the change. Use the musical aim, any score and the cues each performer relies on to distinguish what may vary in timing, duration and articulation from what must stay. Check what the change would take to perform. The result may justify a trial, establish compatibility with a constraint or identify one the proposal fails. Existing performance evidence can also establish that the variant works under the conditions it covers.
 
-Use a familiar variant directly when it meets the requirements. If reproducing an unchanged passage presents a difficulty, use RHY.1 to locate it and RHY.12 when practice is needed to develop missing coordination or technique.
+Use a familiar variant directly when it gives the intended change and performers can keep the relations they need. If reproducing an unchanged passage presents a difficulty, use RHY.1 to locate it and RHY.12 when practice is needed to develop missing coordination or technique.
 
 ### RHY.8:2 - Problem
 
@@ -40,7 +40,7 @@ Choose an operation from the rhythmic material and the intended change.
 
 | Wanted change | Construction | Relations to examine after the change |
 | --- | --- | --- |
-| Enter at a different place in a cycle | Add a displacement to each selected occurrence and reduce positions modulo the cycle length. Move associated duration and sound labels with the occurrence when that is the intended transformation. | Entry cue, phase relative to other layers, and material crossing the cycle boundary. |
+| Enter at a different place in a cycle | Locate the entry itself on the cycle, allowing for any gap after its cue. Count both positions from the same origin, including any whole cycles. Subtract the present position from the intended one to get the displacement. Add it to each selected occurrence. Count whole cycles crossed and use the remainder for the position within the cycle. Move associated duration and sound labels with the occurrence when that is the intended transformation. | Entry cue, phase relative to other layers, and material crossing the cycle boundary. |
 | Expand or compress a phrase | Scale its durations or add or remove a specified part of each repeated statement. Recalculate the phrase’s total span. | Tempo, internal articulation, available action intervals and fit with adjoining material. |
 | Make a repeated ending reach a chosen point | Choose the statement and gap durations, calculate the span and work back from the endpoint. When the start moves, adjust the setup by the amount the new start requires. | The final articulation convention, the maintained reference and the available preceding material. |
 | Distribute a given number of attacks over a cycle | Mark the required and forbidden onsets. If the interval pattern must be preserved, compare permitted rotations with these landmarks. If spacing is open, place the remaining attacks between the marked ones and check both neighbouring gaps, including across the cycle boundary. Try another permitted placement if an earlier choice leaves too little room. | Minimum intervals, entry, accent and intended style. |
@@ -55,9 +55,9 @@ For three equal statements, let `s` be the duration of each statement and `g` th
 
 Apply the construction and examine the retained relations. Include the last-to-next-first transition when the cyclic result depends on closure. For a phrase joined to adjoining material, check its entry and exit. If an enlarged ending starts earlier, establish whether preceding material can be shortened or moved within the intended passage.
 
-An onset-only syllable string can leave sustain or silence open. When the transformation must preserve a prescribed duration, recover it from a suitable source or report the limit on that use. When the player is to devise a duration, identify the conditions it must meet and let the player choose. A choice entrusted to a partner during performance must remain available to that partner, with enough information for the other player to respond in time. For a positional question the onsets alone may suffice. RHY.5–RHY.6 develops the selection and translation of representations.
+An onset-only syllable string can leave sustain or silence open. When the transformation must preserve a prescribed duration, recover it from a suitable source or report the limit on that use. When the player is to devise a duration, trace what depends on the release, such as a partner’s preparation for the next entry. Leave the player free to choose among durations that preserve those relations and fit the musical conventions. A choice entrusted to a partner during performance must remain available to that partner, with enough information for the other player to respond in time. For a positional question the onsets alone may suffice. RHY.5–RHY.6 develops the selection and translation of representations.
 
-When transformations are combined, calculate their joint effect in the specified order. Displacing a phrase before changing its duration may give different boundaries from making those changes in the opposite order. Explain the chosen order through the resulting positions, durations and retained contributions.
+When transformations are combined, calculate their joint effect in the specified order. For example, when stretching a phrase from a fixed cycle origin, moving it before the stretch scales that displacement too. Moving it afterwards adds the displacement unchanged. Explain the chosen order through the resulting positions, durations and retained contributions.
 
 #### RHY.8:4.4 - Establish the next warranted performance step
 

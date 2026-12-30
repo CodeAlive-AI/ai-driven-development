@@ -42,7 +42,7 @@ A trial may require preparation before use while staff continue to handle incide
 
 #### STR.14:4.1 - Anchor the conflict in actual or proposed work
 
-Name the strategic subject, question or decision to be informed, useful contribution, relevant horizon and specific interference. Distinguish an observed conflict in performed work from a prospective conflict in a plan or intended-use case.
+Name the strategic subject, question or decision, useful contribution and relevant horizon. To find possible interference, work back from each commitment to the people, support, permissions and time it needs. Look for competing claims on the same means and actions that would remove another’s support. Distinguish an observed conflict in performed work from a prospective conflict in a plan or intended-use case.
 
 For work that took place, use evidence of what happened and under which conditions. For a proposed arrangement, state the configuration, assumptions and what would establish that it can work. Use evidence of performance if a later conclusion concerns successful execution.
 
@@ -65,7 +65,7 @@ Preserve these relations when comparing a narrower trial, changed timing or a qu
 
 Identify the result and time each commitment requires, its possible or confirmed supplier and the shared resources or permissions it uses. Include exception handling, support, recovery and closeout where the promised result depends on them.
 
-Compare quantities in compatible units over the same interval. A monthly total can establish overload. If it fits within capacity, check any time window, skill or permitted-use condition that could still prevent the work.
+Compare quantities in compatible units over the same interval. A monthly total can establish overload. If it fits, try scheduling the work when qualified people, access and equipment are available together. Check what has to be ready before a call or incident is known. For uncertain demands, test one preparation across the cases still possible when resources are reserved (STR.16 §4.4.1).
 
 Distinguish who can set an operating condition, who can provide the means and which capability is needed. A customer may control data access, a service owner may have to protect operating limits, a platform provider may supply a tool, and a learner may need a new ability. Identify which results are already established and what remains to be supplied.
 
@@ -160,7 +160,7 @@ Roadmaps can also overemphasize sequential progress. Preserve real precedence wh
 
 - The account identifies the strategic subject, contribution, horizon and question or decision the possible conflict affects.
 - Actual work and a prospective configuration remain distinct.
-- Selected structures preserve their different subjects and relations.
+- The account distinguishes what is being changed from the work that changes it and any plan for that work (§4.1). It shows which work depends on which result, when it has to be done and who can supply or authorize it, wherever these differences affect the answer.
 - Shared resources, timing, capabilities and authority inform joint feasibility.
 - Where a change is under consideration, compare serious alternatives in scope, timing, supply or whether to proceed.
 - Local gains expose displaced work and moved burden.
@@ -178,7 +178,7 @@ Roadmaps can also overemphasize sequential progress. Preserve real precedence wh
 
 **Smaller means feasible.** A reduced plan omits an essential service contribution. Test the complete promised result, not just its total cost.
 
-**Hierarchy by diagram.** Methods, subjects and overlapping work become universal levels. Recover their actual relations and the concrete interference.
+**Hierarchy by diagram.** Methods, subjects and overlapping work become universal levels. For each link, check what its ends stand for. A plan can describe work, and that work can change a product. Where both ends are steps, does one form part of the other, supply an input to it, or compete with it for a resource? Check who can decide and how the actual dependencies affect the commitments (§4.1).
 
 ### STR.14:9 - Consequences
 

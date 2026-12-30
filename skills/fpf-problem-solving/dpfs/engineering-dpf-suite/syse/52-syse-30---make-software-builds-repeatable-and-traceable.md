@@ -6,7 +6,7 @@
 
 ### SYSE.30:1 - Problem frame
 
-Use this pattern when two builds of “the same source” produce unexplained differences, a package cannot be rebuilt after a worker disappears, or nobody can recover which inputs produced a tested artifact. Start with the package the next user needs and one build attempt. Does the user need to recover a particular earlier package or to make future builds agree? Recover the source, resolved dependencies, instructions, toolchain and environment of the attempt.
+Use this pattern when two builds of “the same source” produce unexplained differences, a package cannot be rebuilt after a worker disappears, or nobody can recover which inputs produced a tested artifact. Start with the package the next user needs. Take one build attempt if available. For a first build or a missing history, work back from the required output (§§4.1–4.3, 4.6). Does the user need to recover a particular earlier package or to make future builds agree? For an existing attempt recover its source, resolved dependencies, instructions, toolchain and environment.
 
 Return the procedure for building the package, the account of how one package was made, or a comparison of fresh executions, as the question warrants. Identify any missing input or unexplained difference. To make reconstruction possible, arrange access to the inputs. To supply a retained package, arrange access to that package. Use the identity of the actual package for subsequent tests and checks of origin.
 
@@ -47,7 +47,7 @@ Retain the inputs or a usable authorized acquisition route for the intended reco
 
 #### SYSE.30:4.3 - Construct one controlled execution
 
-When a build procedure is needed, use an adequate existing one or turn the recovered instructions into an executable procedure with explicit inputs and outputs. For a controlled execution, start in a clean workspace and obtain the named inputs. Prevent an undeclared local file or an unbounded “latest” dependency from silently changing the result. Keep secrets outside public logs and use the authorized access mechanism.
+When a build procedure is needed, use an adequate existing one or turn the recovered instructions into an executable procedure with explicit inputs and outputs. To fill a gap, start with the required package format. From the tools’ supported operations choose one that produces it. Work back through its required inputs as in §4.6, then try the operations in dependency order. Keep such a reconstruction distinct from evidence of an earlier run. For a controlled execution, start in a clean workspace and obtain the named inputs. Prevent an undeclared local file or an unbounded “latest” dependency from silently changing the result. Keep secrets outside public logs and use the authorized access mechanism.
 
 Treat caches according to their role. An identified dependency cache can supply a known input; an old final package cannot demonstrate that the present build procedure works. For the reconstruction check, execute the relevant build work rather than copy a previously produced output. If complete isolation is expensive, state which remaining influences are controlled, observed or unresolved.
 
@@ -57,7 +57,7 @@ Link the resulting artifact identities to the execution that produced them and t
 
 When the receiving use needs reproducibility, compare applicable evidence from independent executions. If that evidence is missing, build again from the identified inputs in a fresh execution. Where the claim includes transfer between builders, use the relevant independent builder or environment, not just a second invocation on the same dirty worker.
 
-Compare the specified output bytes, commonly through a suitable cryptographic digest followed by a useful difference inspection when they differ. Change one suspected influence at a time when that can discriminate the cause. Explain the variation before accepting an equivalence claim.
+Compare the specified output bytes, commonly through a suitable cryptographic digest followed by a useful difference inspection when they differ. Trace a differing output back through the operations that produced it (§4.6). Change one suspected influence at a time when that can discriminate the cause. If the effect may depend on a combination, compare those conditions together. Explain the variation before accepting an equivalence claim.
 
 Before removing a timestamp, find out who reads it and what they do with it. If the time only helps diagnose the build, keep it in the build record. If the package needs a date from the source revision, supply that date from the identified source. If the consuming application needs the actual build time in the package, retain it and decide which output can usefully be compared across builds. A tool-specific fixed-date mechanism works only where the tool supports it. Changing a clock globally can affect behavior that depends on elapsed time.
 
@@ -83,7 +83,7 @@ The same account governs caching and parallelism. A reused intermediate result m
 
 When two clean builds disagree, trace the required output difference back to its earliest contributing differences, possibly on several branches. Leave aside differences that disappear before the output. Compare inputs and execution influences, correct the responsible actions and rerun the affected construction. When intermediates match but the final archive differs, examine the packaging action, including member ordering, file attributes and embedded signatures. If signing intentionally introduces fresh values, define a separately reproducible payload and a separately verified signed envelope before using that distinction; it does not make the entire signed file byte-identical.
 
-A practical qualification uses the variations the promise covers: a fresh workspace without final-output cache, another supported worker, and relevant differences such as path, locale or time. Where stale cache reuse could conceal a changed input, use evidence that the build consumes the change, or vary that input in a fresh execution to test it. Keep a periodic reconstruction or an input-retention check only when it protects a real future use. The ordinary delivery path can reuse an already qualified artifact; reconstruction capability and artifact promotion solve different problems.
+A practical qualification uses the variations the promise covers: a fresh workspace without final-output cache, another supported worker, and relevant differences such as path, locale or time. Where stale cache reuse could conceal a changed input, use evidence that the build consumes the change, or vary that input in a fresh execution to test it. Keep an agreed reconstruction or retention check as required. Add recurring checks when they protect a real future use. The ordinary delivery path can reuse an already qualified artifact; reconstruction capability and artifact promotion solve different problems.
 
 ### SYSE.30:5 - Archetypal Grounding
 
@@ -122,7 +122,7 @@ Successful builds on a familiar worker can hide dependence on its local state. A
 
 | Misuse | Repair |
 | --- | --- |
-| A source commit is treated as the complete build input. | Recover resolved dependencies, generated inputs and relevant environment conditions. |
+| A source commit is treated as the complete build input. | Work back from the output through the steps that produce it (§4.6). For an actual build, use evidence from that run to establish which dependencies each step resolved, which generated inputs it used and the environment conditions that could affect the result (§4.2). Identify what you cannot recover. |
 | Two successful exits are called reproducibility. | Compare the specified outputs under an explicit criterion. |
 | A build report names an available version but its bytes cannot be recovered. | Preserve the identified input or state the unavailable reconstruction dependency. |
 | Equal digests are accepted as proof of safe software. | Use the separate behavior and trust questions for the actual artifact. |

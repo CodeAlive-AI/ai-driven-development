@@ -27,7 +27,7 @@ Deleting the claim can hide what people relied on. Leaving it in place without q
 ### A.16.2:4 - Solution
 This pattern defines the retreat, reframing, and retirement side of the `A.16` move family.
 
-Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. State which of those commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
+Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Try making the same inference without any of the disputed premises. Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
 
 #### A.16.2:4.1 - Move family
 | Move | When to use it | What remains stable | What may change |
@@ -120,7 +120,7 @@ Retire the old branch for a specified use when its replacement now carries the r
 Older language often talks about "going backwards" or "regressing". The preferred migration is to name whether the change is reopen, sketch-backoff, respecify, or retire, and which route, endpoint, publication, current-use, or actual relation claim changes.
 
 #### A.16.2:15.2 - Integration reminder
-When a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes, which action claim, question, evaluation, Work target or current use depended on it? If another party needs the correction, send it through the applicable channel. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](26-a-15-10---resume-work.md#a151045---continue-far-enough-to-use-the-recovered-basis)). Keep the earlier act and any new decision distinct.
+Which action claim, question, evaluation, Work target or current use depended on the result you are revising (§20)? Ask this also when a result under `A.6.P`, `A.6.A`, `C.16.Q` or `A.15` changes. When another party needs the correction, find out when they can still act on it. Send the correction through the applicable channel, allowing time to use it where possible. Which choice was still open when it reached them? For a claim about what changed in practice, establish what they did with it ([A.15.10:4.5](26-a-15-10---resume-work.md#a151045---continue-far-enough-to-use-the-recovered-basis)). Keep the earlier act and any new decision distinct.
 
 ### A.16.2:17 - What each retreat preserves and withdraws
 
@@ -145,7 +145,7 @@ For §13.1 keep the witnesses that still support the question. For example, retu
 If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
-For a change of governing pattern within the same inquiry, use A.16.2:13.3.
+To change how you pursue the same inquiry (§13.3), find the step that still needs support. Use the pattern that explains how to establish it. State which earlier approach that replaces and why. In §18.1 the team needs to explain the timeouts. A calculation of how many replicas a given load requires could leave both startup explanations open. Trace a failed request and a successful one through startup and compare where they waited. If the traces end at the client, seek the corresponding server events before attributing the delay to either component.
 
 #### A.16.2:18.4 - Retiring a route branch
 For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.
@@ -163,7 +163,7 @@ A reviewer can test retreat integrity with five questions:
 ### A.16.2:20 - Required Downstream Repairs
 
 #### A.16.2:20.1 - Stale downstream publication/work-target rule
-Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, candidate requirements and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
+When you need to find who relied on the earlier claim, trace it through its distribution and use. Within the scope of the inquiry, also work back from the choices and conclusions of possible recipients to the grounds they used, even where there is no citation. Check each dependence and state what the search could have missed (A.10.1 §§4.1–4.6). Check prompts, claims or questions recovered through `A.6.A`, evaluative notes, proposals about what a system should do or what to accept and Work targets that relied on the old closure, route selection or endpoint use. Identify which publications and Work targets stand, which need revision and which to withdraw.
 
 #### A.16.2:20.2 - Narrow retreat propagation
 If only one framing failed, follow the uses that depended on it. Include choices that the framing kept out. On reopening an alternative, can the next developer actually get it considered? For a proposal subject to successive checks, see what the generator can produce and what later checks would admit ([C.40:4.2.1](../09-part-c---kernel-extension-specifications/122-c-40---develop-branching-search-from-reusable-material.md#c40421---which-part-of-the-search-must-we-be-able-to-change)).

@@ -43,7 +43,7 @@ Start with the local choice and the simultaneous Work it affects. Reuse an accou
 
 #### OPS.19:4.1 - Fix the operating question and exposed local choice
 
-Name the operating System, the useful result or service that must continue, the receiving decision, the current horizon, and the exact local choice that exposed the conflict. State the local measure or reason supporting that choice and the consequence that could defeat it.
+Name the operating System, the useful result or service that must continue, the receiving decision, the current horizon, and the local choice that exposed the conflict. If all you have are competing needs, trace each back to what someone would have to start or keep available. Try serving one and check what that would prevent the others from doing. State the local measure or reason supporting that choice and the consequence that could defeat it.
 
 Examples are: start a third package to keep a rig utilized; release more cases into a diagnostic queue; extend a shift to clear backlog; defer inspection to protect a shipping date; or open a Method trial while incident coverage is reduced.
 
@@ -59,9 +59,9 @@ An admission–processing–inspection–delivery order can be real for one case
 
 #### OPS.19:4.3 - Select the structures on which the choice depends
 
-Select only the subjects, Work, Methods, resources, commitments, accounts, authority relations, and descriptions on which the choice or its conditions depend. Recover the exact obtaining relation or supported claim used from each structure.
+Select only the subjects, Work, Methods, resources, commitments, accounts, authority relations, and descriptions on which the choice or its conditions depend. For each proposed start, follow what the job needs to whoever provides it. Check assignments, availability and actual use over the intervals that matter. Trace the same provision to the other jobs or standby duties it would have to cover. Retain any further supported facts the decision depends on.
 
-Keep every process diagram, board, event log, financial model, and dashboard separate from what it represents. State what the representation preserves, what it omits, and which current decision uses it. Use `C.32.MWA` when the question needs several practice structures with different relations. Use its architecture evidence in the operating decision within the applicable authority.
+Keep every process diagram, board, event log, financial model, and dashboard separate from what it represents. For the current decision, trace how the displayed entries were obtained. Test whether the same display could result with the needed person or resource unavailable. If so, check the assignment or access at the place and time of work, or qualify the decision. Use the same test for any other distinction the decision requires. Use `C.32.MWA` when the question needs several practice structures with different relations. Use its architecture evidence in the operating decision within the applicable authority.
 
 Inspect a capable existing integrated account before assembling another. It may already preserve subjects, participants, production and coordination, resource calendars, promises and evidence. Reuse its supported results and establish any missing relation needed to compare, qualify or justify the choice. Count the cost of keeping that addition current, including specialist returns.
 
@@ -88,7 +88,7 @@ Use `OPS.12` for human-condition evidence, `OPS.14` for operating and financial 
 
 Compare the materially different arrangements already available, including the present arrangement and its limits. If they leave a material need, condition or conflict unresolved, try changing an allocation, sequence, start condition or service boundary to construct a practicable alternative. Check the resources, commitments, authority and protections it needs. Compare continuation, deferment, a hold or stopping where they have different consequences. If no feasible alternative can be found, state what excludes the options or which condition remains open.
 
-For every alternative, expose where it moves delay, burden, evidence risk, cash need, service exposure, quality risk, or recovery cost. Ask which participant or operating scope receives that moved consequence and whether the required condition or authority is current there.
+For every alternative, expose where it moves delay, burden, evidence risk, cash need, service exposure, quality risk, or recovery cost. Follow the displaced job to its next available slot and check whose work would then have to wait or change. Trace each other shift in burden to the affected participants and check the terms and authority there at that time.
 
 Preserve protected conditions before seeking a local gain. An alternative that requires unavailable access, unsupported overtime, missing clinical authority, consumed incident margin, or evidence from the wrong configuration is not yet feasible. Identify whether a condition is known to fail or still lacks evidence. A known incompatibility may rule out the alternative or, when it applies across the full range, the requested combination.
 
@@ -98,7 +98,7 @@ Identify which operating policies can change within current authority and which 
 
 Use `C.11` for the bounded choice when the chooser, option set, rule, evidence, and authority are present. A coordination proposal, model optimum, or majority preference does not supply missing authority. A clinical, safety, legal, financial, employment, or release result remains with its professional owner.
 
-**What can start while you wait?** Name the missing result and the decision that needs it. For each answer still possible, work back from the promised delivery to find what the team would have to start, finish or keep available before it learns the answer (OPS.10.2:4.2–4.4). Try to fit those preparations and reservations into one plan. What work can serve several purposes? Where would two jobs need the same resource at once? Can each participant choose and carry out their part with the information and authority they will have at the time? Can they still keep their promises after each possible reply ([C.32.LCA:4.4](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence))?
+**What can start while you wait?** Name the missing result and the decision that needs it. For each answer still possible, work back from the promised delivery to find what the team would have to start, finish or keep available before it learns the answer (OPS.10.2:4.2–4.4). Try to fit those preparations and reservations into one plan. Count shared preparation once if the same result can serve the jobs together (OPS.11.2). Check their combined demands on each resource over time. At each choice, group the cases the participant cannot yet tell apart. Find a move the participant is both authorised and able to make across that group. Check what would remain possible after each reply or silence, including every choice still owed to others. Can the next participant do the same with what they will know ([C.32.LCA:4.4](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md#c32lca44---derive-a-division-of-decisions-from-the-whole-dependence))?
 
 **Who needs to know, and when?** Distinguish the time by which another party has to act from the time by which the next performer needs to know the outcome. Suppose a partner can take any one of several agreed sets of untouched jobs. Under that promise, exclude from an early start every job in any such set. Starting even one would deprive the partner of a choice. Starting other jobs leaves every set intact if it changes nothing else about the handover. Check how much work must be done before the choice to leave enough time afterwards. Can we do that much on the jobs left to us for certain?
 
@@ -125,7 +125,7 @@ The practitioner should be able to state the conflict, alternatives, decision, a
 
 Recognition is the ability to spot when a local operating choice is exporting harm or consuming another scope's protected condition. Assurance requires supported Work and relation claims, qualified consequences, current authority, and explicit evidence limits.
 
-The operator can assess the combined consequences across cases or horizons, establish whether a permitted arrangement can meet the requirements, and identify any uncertainty that affects the answer. An assessment can be delivered before the authorized party decides what to do.
+The operator can assess the combined consequences across cases or horizons, establish which results a permitted arrangement can achieve together while honouring commitments and preserving the protections in force, and identify any uncertainty that affects the answer. An assessment can be delivered before the authorized party decides what to do.
 
 ### OPS.19:5 - Archetypal Grounding
 
@@ -204,7 +204,7 @@ The earlier list works because the operator can both see and act on the differen
 9. Are downstream Method-trial and cultural questions left to `OPS.16` and `OPS.20` under their own entry conditions?
 10. Can the receiving practitioner use the conclusion for the commissioned assessment or action and identify the conditions under which it applies?
 
-To recognize the situation, identify the material conflict and the operating scopes it connects. Assurance requires the obtaining relations, evidence reach, protection conditions, and authority used by the selected decision.
+To recognize the situation, identify the material conflict and the operating scopes it connects. To justify the choice, show how the jobs depend on one another or on shared resources, how far the evidence for those dependencies extends and which protections and permissions apply.
 
 ### OPS.19:8 - Common Anti-Patterns and How to Avoid Them
 

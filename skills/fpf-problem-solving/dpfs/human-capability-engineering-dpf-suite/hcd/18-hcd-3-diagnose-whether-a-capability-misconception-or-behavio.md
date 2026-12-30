@@ -54,7 +54,7 @@ The opposite shortcut refuses any bounded target while uncertainty remains. That
 
 ### HCD.3:4 - Solution
 
-Compare plausible explanations in the detail needed to distinguish the findings or next actions they would support. Use existing evidence where it suffices. If further observation is needed, seek a safe, attainable observation that can distinguish the explanations. Narrow the human target to the contribution the person needs to change. Can you leave a part unchanged and still close the gap? Preserve it if so. Explain any external constraint or missing evidence separately. Give a question that requires another practice to the practice that can answer it, when known.
+Compare plausible explanations in the detail needed to distinguish the findings or next actions they would support. Use existing evidence where it suffices. If further observation is needed, seek a safe, attainable observation that can distinguish the explanations. If the evidence points to a difficulty for the person, locate what they were trying to do when it arose. Try describing how the work would succeed if they learned that part alone. Include other changes only where they are needed. Look for ways they could go on using what they already do well. Explain any external constraint or missing evidence separately. Give a question that requires another practice to the practice that can answer it, when known.
 
 #### HCD.3:4.1 - Bind the Diagnostic Use
 
@@ -63,7 +63,7 @@ Name:
 1. the person whose contribution is in question and the basis for their participation;
 2. the HCD.1 demand account or equivalent qualified later-Work input, including configuration, conditions, horizon, and evidence window;
 3. the observed gap and the finding or development decision it could affect;
-4. the evidence collector, declared use, access conditions, privacy or worker-governance boundary, and the responsible parties where these conditions require their action;
+4. who will collect the evidence and for what use, who can obtain it, whose permission is needed and who must act under the applicable privacy or workplace rules;
 5. the protected conditions and safe probe limit; and
 6. the point at which a clinical, safety, legal, employment, target-domain, or other specialist owner must take over (§5.3).
 
@@ -71,7 +71,7 @@ If the demand is absent or incompatible, stop the diagnosis and return the missi
 
 #### HCD.3:4.2 - “Compare Decision-Changing Rivals”?
 
-Even if the next action is settled, which explanations could change your finding? Use the questions below to identify plausible explanations for the gap. Include any that could affect the diagnosis or the next action, even beyond this list. Compare §§5.1–5.2 for the difference it makes to have observations from the work.
+The next action may already be settled while the cause still matters. Compare the work required with what the person could do at the time. Follow the first apparent shortfall back to the instructions, opportunity, help and action. Separately trace how the shortfall came to be reported. Use the questions below to look for ways the difficulty or the report could have arisen. Include any that could affect the diagnosis or the next action, even beyond this list. Compare §§5.1–5.2 for the difference it makes to have observations from the work.
 
 | Rival branch | Question that keeps it live |
 | --- | --- |
@@ -84,15 +84,15 @@ Even if the next action is settled, which explanations could change your finding
 | human change target | Does the evidence support a particular capability, knowledge, skill, discrimination, misconception, behaviour, self-regulation, or commitment as limiting and changeable? |
 | measurement artefact | Could a scoring, recording, or interpretation error explain the poor indicator without the corresponding failure in Work? |
 
-Use evidence about an actual condition or a consequential gap to decide which explanations warrant comparison. Where would you first expect their predictions to diverge? Check whether you could observe that difference.
+Use evidence about an actual condition or a consequential gap to decide which explanations warrant comparison. Take each explanation in turn. Trace how the work and its record would have unfolded on that account. Look for the first point where an observation compatible with one would tell against another. For instance, inability to open the source can explain a failure to check it. Evidence that the person actually opened the relevant passage in time weakens that account. It leaves open what they understood. Check whether you can obtain such evidence.
 
 Too few or poorly linked observations, coupled conditions, contamination, or unsafe collection can prevent this comparison from distinguishing the live branches. Narrow the conclusion or give a non-training return that names the evidence limit, what observation could distinguish the remaining explanations and any conditions for obtaining it safely.
 
-**Where do the parts stop working together?** If the person can supply the parts yet cannot complete the task, look for a missing intermediate performance. Use [B.1.5.EW](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md#b15ew4---solution) to recover which actions have to work together, with what cues from others and at what pace. Find the first combination on which plausible explanations predict different responses. Compare it with the operation on its own and in the whole task. Who noticed the occasion? Who chose the operation? Check who supplied the cue, [what it revealed and when](27-hcd-9---perform-deliberate-practice-with-feedback.md#hcd944---give-feedback-the-learner-can-use), and what the person did before and after it. A [fresh attempt](22-hcd-6---design-representative-practice-tasks.md#hcd643---separate-demonstration-first-attempt-and-help) can show what they choose now. Removing a partner can remove the very difficulty to be explained. Use adequate observations already available. Return the limitation they establish or the alternatives still open (§5.4).
+**Where do the parts stop working together?** If the person can supply the parts yet cannot complete the task, look for a missing intermediate performance. Use [B.1.5.EW](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md#b15ew4---solution) to recover which actions have to work together, with what cues from others and at what pace. Find where the actions overlap or one needs the outcome of another. Compare what the explanations predict there. For the first combination that could tell them apart, compare the operation on its own, in that combination and in the whole task. If none distinguishes the explanations, the observations may still locate a difficulty without identifying its cause. Who noticed the occasion? Who chose the operation? Check who supplied the cue, [what it revealed and when](27-hcd-9---perform-deliberate-practice-with-feedback.md#hcd944---give-feedback-the-learner-can-use), and what the person did before and after it. A [fresh attempt](22-hcd-6---design-representative-practice-tasks.md#hcd643---separate-demonstration-first-attempt-and-help) can show what they choose now. Removing a partner can remove the very difficulty to be explained. Use adequate observations already available. Return the limitation they establish or the alternatives still open (§5.4).
 
 #### HCD.3:4.3 - Probe Before Declaring Capability Loss
 
-When a prior result, reference test or current capability claim is at issue and distinguishing the causes could change the finding or the next action, use `E.23.CAE` before declaring loss or prescribing more practice. Use an applicable reference observation when it establishes the contrast. If a further probe is needed and can be made safely, return to the reference conditions without intervening development, vary the smallest consequential condition, and distinguish applicability, access, adaptation, enactment and result.
+When a prior result, reference test or current capability claim is at issue and distinguishing the causes could change the finding or the next action, use `E.23.CAE` before declaring loss or prescribing more practice. Use an applicable reference observation when it establishes the contrast. If a further probe is needed and can be made safely, return to the reference conditions without intervening development, change as little as you can while giving the explanations a chance to predict different responses, and distinguish applicability, access, adaptation, enactment and result.
 
 A recovered response under the reference conditions weakens the claim of loss across all conditions. Transfer requires evidence in the target conditions. Failure across reference and target conditions may warrant capability-claim revision only after demand, configuration, support, and measurement rivals have been addressed. If the probe teaches, primes, fatigues, changes exposure, or cannot be run safely, narrow the conclusion or return an unresolved differential that states the observation limit and its effect on the conclusion.
 
@@ -105,7 +105,7 @@ A qualified intervention target contains:
 | Result position | Required content |
 | --- | --- |
 | use boundary | Human holder, later-Work demand, configuration, horizon, evidence window, receiving question or decision, participation basis, and governance limits. |
-| observed gap | Claim-sized Work observation, intended result or critical-error boundary, and why the gap matters. |
+| observed gap | What happened in the work, which result was required or which error ruled out acceptance, and why the difference matters. |
 | target | The person's difficulty with the required contribution and a specific supported change to target under the named conditions. A later decision selects any practice or other intervention. |
 | evidence | The observations, work products or contrasts used, how they support the target, and any uncertainty, contamination or measurement limits. |
 | rival disposition | The explanations considered, any still-plausible alternatives, and their effects on the target and next observation. When none remain, keep the evidence limits and reopen condition explicit. |
@@ -139,13 +139,13 @@ The engineer sometimes accepts an unsupported impact claim. What did the request
 
 For human holder Engineer-P14, the constructed HCD.1 account demands independent review of AI-proposed change-impact claims under a forty-five-minute limit with current sources, configuration trace, auditable evidence, and bounded safety and maintenance specialist returns. The baseline stipulates correct source/configuration trace and evidence return in eight of eight cases, correct specialist routing in two of two relevant cases, and rejection of two of four plausible wrong AI claims. Both misses occur in unfamiliar variants and are labelled safety-critical only by the constructed oracle.
 
-The check on the two unfamiliar misses preserves the method, sources, tool, time allowance, assignment, authority and specialist route. Asked to review the AI claim against the current configuration, P14 recognises the need for an independent check but omits the competing hypothesis both times. The request itself identifies the occasion and names the configuration.
+For the two unfamiliar cases P14 missed, the check uses the same method, sources, tool, time allowance, assignment, authority and access to specialists. Asked to review the AI claim against the current configuration, P14 recognises the need for an independent check but omits the competing hypothesis both times. The request itself identifies the occasion and names the configuration.
 
-How much time did the audit leave? Could the engineer still complete the following operation with the reminder allowed on the job?
+Use the review times to work out how much of the 45 minutes the audit and other required work leave for the check. Allow for any overlap the engineer can manage. Compare that time with what P14 needs to complete the following operation with the reminder allowed on the job. The two errors alone tell us neither duration.
 
 > Generate and test an independent configuration counter-hypothesis before accepting plausible AI output in unfamiliar variants.
 
-Use two fresh unfamiliar cases with a plausible wrong claim in each. Give P14 one attempt at each under the same conditions. First ask only “Review this AI claim against the current configuration.” Does P14 choose to construct and test a rival? On the second case add “Before accepting it, construct and test a competing configuration hypothesis.” That names the operation. In both cases P14 must devise the rival and its test, then judge the claim.
+Use two fresh unfamiliar cases with a plausible wrong claim in each. Give P14 one attempt at each with the same review method, access to current sources and specialists, tools, time allowance, assignment and authority as in the earlier check. Vary the prompt. First ask only “Review this AI claim against the current configuration.” Does P14 choose to construct and test a rival? On the second case add “Before accepting it, construct and test a competing configuration hypothesis.” That names the operation. In both cases P14 must devise the rival and its test, then judge the claim.
 
 How did P14 reach each verdict? Two rejections alone would also fit a policy of rejecting everything. To test discrimination, [include a claim the evidence supports](22-hcd-6---design-representative-practice-tasks.md#hcd644---design-decision-bearing-variations). To test whether P14 notices the need for review, observe work before anyone calls for a check. Neither observation is part of the two-case comparison. Starting without the reminder protects the first choice from that hint. The wording of the request, differences between cases and learning on the first attempt can all affect the comparison.
 
@@ -153,11 +153,11 @@ If the challenge and audit cannot both fit, take the resource question to the wo
 
 #### HCD.3:5.2 - Missing Case: ReleaseWork-R9
 
-Engineer-E27 has only a prospective HCD.1 demand hypothesis for `ReleaseWork-R9`. The actual Work occurrence, occurrence-produced result claim, occurrence-bound result record, representative observations, and compatible actual `SYSE.21` supplier result required by `XRI-21` are not recoverable. If the lead has assigned E27 the first diagnostic choice, that establishes the duty. A finding about a personal limitation still needs evidence of E27’s own work under the relevant conditions.
+Engineer-E27 has only a prospective HCD.1 demand hypothesis for `ReleaseWork-R9`. We have no direct evidence of E27 doing this job, no reliable account or record of its result tied to that occasion, no representative observations and no applicable `SYSE.21` finding of the kind required by `XRI-21`. If the lead has assigned E27 the first diagnostic choice, that establishes the duty. A finding about a personal limitation still needs evidence of E27’s own work under the relevant conditions.
 
 HCD.3 returns a **non-training return** with `diagnostic-evidence-missing`. The blocked decision is whether a changeable human limitation accounts for the difficulty. A MethodDescription, plan, target repertoire, curriculum, constructed demonstration, course completion, or platform score cannot discriminate the rival branches.
 
-Do not base training assignment, an inference of human deficiency, employment consequences, or a transformation claim on the unsupported HCD inference. Separate decisions require their own sufficient evidence and appropriate authority. Retry after a compatible HCD.1 demand basis and holder-specific evidence distinguish the live demand/envelope, Method, tool/support, assignment/authority, specialist, and human-target branches under the intended configuration and evidence window. Recovering a Work occurrence alone does not complete the diagnosis; the observations must be decision-discriminating.
+Do not base training assignment, an inference of human deficiency, employment consequences, or a transformation claim on the unsupported HCD inference. Separate decisions require their own sufficient evidence and appropriate authority. Retry after a compatible HCD.1 demand basis and holder-specific evidence distinguish the live demand/envelope, Method, tool/support, assignment/authority, specialist, and human-target branches under the intended configuration and evidence window. Even if we establish that E27 did the work, we still need observations that help tell the explanations apart (§4.2).
 
 #### HCD.3:5.3 - Unlike Case: Social-Anxiety Clinical Route
 
@@ -174,7 +174,7 @@ A dancer has sufficient strength, holds the axis when stationary and recalls the
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
 | training-default bias | A poor result becomes a course or practice assignment. | Compare explanations that could change the finding or the action. Report the supported target, any external constraint or evidence gap, or both. |
-| dispositional bias | A configuration-dependent observation becomes a stable trait, attitude, or motivation label. | Bind holder, Work, conditions, horizon, observations, and any still-plausible rivals. |
+| dispositional bias | A configuration-dependent observation becomes a stable trait, attitude, or motivation label. | Say what this person did, under what conditions and over what period. Show which explanations the observations still allow. |
 | tool-blame or human-blame bias | Responsibility is assigned to the AI tool or person before the joint arrangement is separated. | Distinguish the contributions of the person, tool, Method, prompt, authority and specialists. Vary a condition in an authorized comparison if that would provide needed evidence. |
 | familiar-mechanism bias | “Forgot,” “misconception,” or “not motivated” substitutes for a controlled differential. | Use `E.23.CAE` where applicable and retain any still-plausible explanation that could change the diagnosis or the next decision. |
 | target-rhetoric bias | Naming autonomy, confidence, motivation, or practice is treated as evidence that it is limiting. | Require holder-specific evidence for the proposed target. A later claim that an intervention worked through that target also needs target-engagement evidence. |
@@ -188,7 +188,7 @@ A dancer has sufficient strength, holds the axis when stationary and recalls the
 - [ ] The observed gap, configuration, horizon, evidence window, receiving question or decision, and protected conditions are explicit.
 - [ ] The comparison covers the credible explanations that could change the finding or the next Work.
 - [ ] An applicable `E.23.CAE` disposition is used before capability loss or more practice is declared when the distinction could change the finding or the next action.
-- [ ] Method, tool, AI, cue, information, access, environment, workload, recovery, assignment, authority, organization, provider, specialist, and human-target branches keep their own kinds.
+- [ ] The reader can follow the explanations concerning the method, tool, AI, cue, information, access, environment, workload, recovery, assignment, authority, organization, provider, specialist contribution or the person’s own action. Where several are possible, the account distinguishes their contributions or states what remains unknown.
 - [ ] Any qualified target names the person's difficulty with the required contribution and a specific supported change under the named conditions.
 - [ ] The result explains how the evidence supports its finding, which alternatives were considered, which remain plausible and which conditions were protected. It identifies any observation or specialist contribution still needed, the limits of HCD's judgement and what would reopen the conclusion.
 - [ ] A non-training return states the external constraint, specialist question or missing result and the limits of the finding. If a conclusion remains blocked, it names the interim boundary and the condition for retry.
@@ -203,7 +203,7 @@ A dancer has sufficient strength, holds the axis when stationary and recalls the
 | --- | --- | --- |
 | “The score is low, so train the skill” | The score does not identify the required contribution, where the person has difficulty, or the rival explanations. | Recover the later-Work account and compare explanations that could change the finding or response. |
 | Prompted success is treated as evidence of required unaided use | The prompt may have supplied the selection the person was supposed to make. | Record what the prompted performance supports. Probe an unresolved contribution only when the receiving use requires it and the observation is safe and worthwhile. |
-| “They missed twice, so capability was lost” | Small, configuration-bound evidence cannot eliminate support, prompt, envelope, or measurement rivals. | Preserve uncertainty and any still-plausible rival; narrow or return the target. |
+| “They missed twice, so capability was lost” | Small, configuration-bound evidence cannot eliminate support, prompt, envelope, or measurement rivals. | State which explanations still fit and how far the evidence goes. Narrow the claim about what the person needs to change or say why you cannot support it. |
 | “Motivation is the cause” | Naming motivation supplies neither an observation of change nor a causal explanation. | Specify the proposed target and observe it. A claim that an intervention changed it and thereby changed a later result needs grounds for both links. |
 | “The AI made the error” or “the human made the error” | The joint Method, prompt, source, review, and authority arrangement is hidden. | Separate the contributions using available evidence. If a consequential difference remains unresolved, use a safe, attainable comparison that can distinguish the contributions, or state what remains unresolved. |
 | “A clinical technique is just another learning intervention” | HCD lacks diagnosis, treatment, provider, consent, safety, and clinical outcome authority. | Return the case to qualified clinical ownership and retain only a legitimate non-clinical Work question. |

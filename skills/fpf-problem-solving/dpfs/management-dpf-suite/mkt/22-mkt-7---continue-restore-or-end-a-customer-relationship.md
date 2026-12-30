@@ -66,7 +66,7 @@ For a pause, identify what pauses and what continues: access, reserved capacity,
 
 **What would put matters right for this customer?** Identify any failed commitment and the result at risk. Include what it cost the customer to seek help. Check which questions remain open, even if nobody has complained.
 
-- **Outcome.** What can still be restored in time to be useful? Find the last opportunity to protect it. Where authorised, arrange an available correction or alternative while the rest is investigated. Compare what each available remedy gives back with what the customer lost. Identify any loss that would remain and who can decide on redress.
+- **Outcome.** What can still be restored in time to be useful? Work back from when the customer needs the result, allowing time for the correction, delivery and any work the customer must still do. Where authorised, arrange an available correction or alternative while the rest is investigated. Compare what each available remedy gives back with what the customer lost. Identify any loss that would remain and who can decide on redress.
 - **Procedure.** Could the customer reach someone able to act, give their account and correct a mistake before the decision took effect? If a review is due or their evidence could change the decision, find out who can reconsider it and make that route usable. Use information already supplied where permitted.
 - **Treatment.** What was said to the customer and about them? Check the reasons they were given. Acknowledge the consequences and explain the decision on the evidence. If anyone was wrongly blamed, correct the account with those who heard it. Say what is still unknown.
 

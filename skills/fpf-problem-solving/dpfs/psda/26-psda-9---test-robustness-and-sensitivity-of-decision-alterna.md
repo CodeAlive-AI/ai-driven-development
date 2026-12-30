@@ -59,7 +59,7 @@ If a needed variation cannot be bounded, identify the claim that the gap limits.
 
 Use an existing adequate test or begin with a low-cost discriminating check, such as a boundary value, an alternative value judgement, an omitted condition, or a direct challenge to one decisive assumption. If the basis is changed, recompute the comparison for the affected alternatives or use a result that already covers the change.
 
-Use joint or global variation when interactions, nonlinearities, common causes, thresholds, or structural alternatives can change the result. A one-at-a-time test is insufficient for a claim about those combinations. Choose tests, sampling or proofs appropriate to the model and the claim about the combinations.
+Use joint or global variation when interactions, nonlinearities, common causes, thresholds, or structural alternatives can change the result. A one-at-a-time test is insufficient for a claim about those combinations. Take a possible failure and follow each condition for it back to its inputs. Try making those conditions hold together, giving a shared input the same value throughout. Look for a feasible failure or show why the conditions cannot coincide. Choose tests, sampling or proofs appropriate to the remaining claim.
 
 Keep empirical variability, model uncertainty, and value disagreement distinguishable. If a model change alters the meaning or comparability of an output, establish comparability before combining numerical outputs. Otherwise report their different meanings and keep the values separate.
 
@@ -110,7 +110,7 @@ Return the wait and cost limit to [the search for alternatives](22-psda-5---gene
 
 #### PSDA.9:4.5 - Connect the remaining uncertainty to information value
 
-Identify an attainable observation, calculation or interpretation that could change the requested finding, its grounds, eligibility or the action available. Compare its expected contribution with the cost and delay. A large change in a numerical output may leave the relevant conclusion unchanged.
+Compare cases on opposite sides of the boundary in §4.4. Trace the difference back to what someone could observe or calculate before they have to act (PSDA.7 §4.5). Also consider comparisons that stay on the same side. Identify an attainable observation, calculation or interpretation that could change the requested finding, its grounds, eligibility or the action available. Compare its expected contribution with the cost and delay. A large change in a numerical output may leave the relevant conclusion unchanged.
 
 For a known probability and utility account, use MMP.16:4.2–4.5. Let `R` be the record the decision maker would receive and `A(R)` the actions still available. Compare `E_R[max_{a in A(R)} E(U(a) | R)]` with `max_a E(U(a))` for the actions available without observing. Use this comparison when the maxima can be attained and the choices for all records can be carried out together under one admissible plan. If an earlier commitment or a limit on overall risk links the choices, compare expected utilities of feasible whole plans, including preparations before the report (MMP.16 §4.4). Include delay, collection, interventions and lost opportunities once, in the corresponding consequences. Subtract a cost directly only when additive on the utility scale. For constructing utilities see PSDA.6:4.5.6. Under the same actions and conditions, perfect information can bound the benefit. Several observations can overlap.
 
@@ -122,7 +122,7 @@ When selecting a further probe, use `C.11` or the applicable decision procedure 
 
 #### PSDA.9:4.6 - Examine adaptive alternatives without assuming free flexibility
 
-When a staged candidate is live, establish which later actions it keeps feasible. The later observation must arrive early enough, be interpretable, and leave a feasible response within the remaining resources and authority. Include monitoring cost, lead time, temporary exposure, transition burdens, and irreversible loss of options where material. Work back from the first failure under each condition to the last time a change could start. Which observable differences reach the holder by then?
+When a staged candidate is live, establish which later actions it keeps feasible. The later observation must arrive early enough, be interpretable, and leave a feasible response within the remaining resources and authority. Include monitoring cost, lead time, temporary exposure, transition burdens, and irreversible loss of options where material. For each course of events under consideration, trace when the arrangement could first fall short of the objective (PSDA.5 §4.2). Where failure is possible, work back through the time needed to switch to find how early a change would have to start. Which observable differences reach the holder by then?
 
 To guarantee the result, find [one feasible rule for acting](22-psda-5---generate-decision-alternatives.md#psda542---vary-the-decision-changing-contents) across the futures still possible. At each later choice it must again prescribe the same action wherever the person or system acting cannot yet tell the situations apart. If no rule works, seek an earlier warning, a shorter transition or an arrangement less exposed to that failure. An instruction to adapt on failure comes too late when the response has a positive lead time and no interruption is allowed.
 
@@ -190,7 +190,7 @@ Suppose a joint operating model covers two schedules within those bounds. In bot
 
 With either schedule fixed and known before the choice, use the corresponding row. If both remain possible when we must choose, neither arrangement guarantees less loss than the other. To promise 10 hours with overlap and 16 without, we must still be able to choose H or I accordingly (§4.6). If overlap is mandatory, first establish how each proposal will secure it. The second row then describes a failure. To attribute the difference to human learning or model quality would require other evidence.
 
-Would checking the schedule in time justify the cost? If the shifts overlap at only some handoffs, neither row applies. Loss from one missed handoff might persist across several shifts. Establish how the pattern of handoffs affects service or retain the wider bounds if they cover that schedule. A different team or model version also needs grounds for transferring this comparison.
+Would checking the schedule in time justify the cost? With just these two schedules and a timely reliable report, choosing by the report saves four hours on overlap compared with always using I, or four hours without overlap compared with always using H. In the other case it saves nothing over the respective fixed choice. Use §4.5 to value the gain under the supported conditions. If the shifts overlap at only some handoffs, neither row applies. Loss from one missed handoff might persist across several shifts. Establish how the pattern of handoffs affects service or retain the wider bounds if they cover that schedule. A different team or model version also needs grounds for transferring this comparison.
 
 #### PSDA.9:5.3 - Cheap non-use and honest stop
 
@@ -207,7 +207,7 @@ Winner-protection bias selects narrow ranges or convenient criteria. Scenario-co
 - [ ] The claim, criterion, subject, configuration and horizon are stated, including the alternatives where they are compared.
 - [ ] The robustness criterion is explicit and not chosen after seeing the preferred winner.
 - [ ] Variation ranges, scenarios, dependencies, and exclusions have a recoverable basis.
-- [ ] Binding conditions are not silently relaxed as parameters. A disputed requirement's merits return remains separate from its present force and from the robustness result.
+- [ ] Binding conditions are not silently relaxed as parameters. The judgement about whether to change a safeguard is separate from what binds the parties now and from the result of varying the assumptions.
 - [ ] Tests address relevant interactions, structural differences, and omitted alternatives.
 - [ ] Sampled behavior, analytical region claims, and unsupported extrapolation are distinguished.
 - [ ] A paired-response test states its admissible inputs, comparable response scale, construction weights, preferred direction and exact finite result; no midpoint gap or constructed mean is overread as global robustness or an actual expectation.

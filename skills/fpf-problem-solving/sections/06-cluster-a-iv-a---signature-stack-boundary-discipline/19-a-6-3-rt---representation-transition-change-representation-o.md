@@ -24,7 +24,7 @@ Plain starting vocabulary:
 | `use and return` | What the target supports, what it does not support, and when and where to return to source material. |
 | `representation worker` | The person, team or system doing the conversion. A dated Work claim follows A.13 and independent A.15.1 admission; use F.6 only when precise assignment-bound attribution matters. Doing the conversion grants no authority over the represented claims. |
 
-**First useful move.** Pick an operation the user needs. Which distinctions must survive? Use the supplied target or make one. Try the operation when that can settle its usefulness.
+**First useful move.** Work back from the answer or action the user needs to what they must do with the source material (§4.1). Which distinctions must survive? Use the supplied representation or arrange the required inputs in a form the user can read. Where a trial can settle its usefulness, try the operation with those inputs under the intended conditions and check what the user can establish or do.
 
 **What can go wrong.** A neat row or edge can hide uncertainty, shift attention to a different subject or suggest a relation the source never established.
 
@@ -62,11 +62,11 @@ Common failures:
 
 #### A.6.3.RT:4.1 - Ordinary representation move
 
-Start with the supplied target if there is one. Build or repair only what the intended use requires.
+Start with the supplied target if there is one. With only a representation, compare the same mark or connection in other positions or nearby material. Try a reading that fits those uses. Where possible, trace how it was made and what someone does with it. Try changing it in a copy. Apply each plausible reading and look for a difference in what someone would do or observe. Check the intended meaning against the source convention and actual performance against the work or its traces. Without that link, offer the reading as a proposal and identify an observation that could test it. Keep supported alternatives and the question they raise (§5.2.b, A.6.3.RT.OE §4.1.1). Build or repair only what the intended use requires.
 
 1. What does the user need to compare, inspect, traverse, calculate, communicate or replay? Can they read the notation?
 2. Locate the source. Recover the givens and unfinished work, including constraints, claims, commitments, uncertainties and references that matter. Keep unknowns visible.
-3. Which operation could the user perform in a familiar form and medium? Work back from its result. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
+3. For an open question, try arranging the material by time, source or participant and follow a gap or unexpected grouping (A.6.3.RT.OE §4.1.1). For a given question, try an operation the reader already uses for a similar result. Trace it back to its inputs. What would the inputs have to mean for that result to answer the question? Can you obtain them from the source without already knowing the answer?
 4. Choose the form and medium. Arrange the inputs so the user can [recognise and combine them](20-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe43---arrange-the-parts-around-the-needed-relation). Show how to form and read the expression, including any unfamiliar use of position, timing or marks. For a physical arrangement or learned representation, what warrants the reading here?
 5. Compare with the source. What survived? What stands out, moved, disappeared or became harder to recover? Which apparent links did the representation introduce?
 6. Follow the operation through to the conclusion or decision the user needs. For a general claim, show how it follows from the subject rules under the stated conditions. Where a trial can settle a remaining question about use, perform the operation under the conditions that matter. Which part of the arrangement helped or got in the way?
@@ -77,9 +77,11 @@ For a supplied target a grounded judgement can suffice. For a new one provide th
 
 **What should I put together?** Trace a comparison back to where you had to search for its other term. Group the entries by the relation you used to find it. What else must match for the comparison to hold? Keep that condition with the entries. If finding the relation itself takes most of the work, [prepare the part that stays fixed across uses](../09-part-c---kernel-extension-specifications/122-c-40---develop-branching-search-from-reusable-material.md#c4046---develop-a-set-of-challenges-and-ways-of-handling-them). What change would require you to do it again?
 
+**From a practice to a formula and back.** Which part of the work could you do with a formal rule? What did you have to decide to write the rule? To explain it, start with what the practitioner will have before making those decisions. [Recover those decisions and the choices that follow](21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md#a63rtoelr441---how-do-i-formalize-an-argument-and-get-a-usable-method-back). If readers must decide what the rule should specify, follow the work it will guide. Vary a feature the proposed rule ignores. If the same answer now prevents someone from proceeding, trace the difficulty to what they could have noticed before choosing. Showing the finished rule first can make that decision for them.
+
 **Which way should I read the relation?** Suppose you know which outcomes each action could produce under which conditions. Group the entries by outcome, keeping their conditions. You can now look up candidate explanations of an observed result or means to a desired end. To guarantee the end in one step, return to the entries for each candidate action. Can you take it in time in every situation still possible? Must it finish with an acceptable result in each? A missing entry rules out a possibility only where the source is complete. If no single step suffices, [work back from what would let you finish](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv43---where-could-the-two-searches-meet).
 
-If the language cannot express a needed distinction, change languages or design signs and formation rules. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
+If the language cannot express a needed distinction, look for cases that would appear alike but need different answers or share no usable action. Which difference would rule out an otherwise possible answer or action? Try a separate position, a mark or an added condition for it. Say when to use it, how it combines with existing signs and what the reader can infer. Try the cases together and include one where the information is missing if that can happen. Change languages if necessary. Use A.6.0 for reusable terms and laws, A.6.1 to declare operations.
 
 The following questions can guide a compact note; retain only entries needed to interpret or use the target:
 
@@ -228,7 +230,7 @@ What does silence about a condition mean? An extract may leave joint operation t
 
 ##### A.6.3.RT:4.5.c - Decode-mediated entry
 
-For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Vary what it contributes while holding the encoded material fixed. A successful reading alone cannot locate that ability in the encoder.
+For a decoder, recover the source about the same concern, the decoding or access relation and evidence of recovery for this use. Which comparison could the decoder itself have supplied? Trace the answer back through the decoder to its inputs and learned or supplied rules. Could the same decoder obtain it without the feature credited to the encoder? Where a comparison is possible, vary the decoder while holding the encoded material fixed. With the decoder fixed, try changing the relevant input distinction while keeping other clues comparable. Identify what each change actually tests. A successful reading alone cannot locate that ability in the encoder.
 
 A latent region, embedding, probe, rendering or publication may suggest where to look. Bound use by the evidence (§4.1). Some readings remain exploratory, report-only or unavailable. For exact reliance establish C.2.1 identity at both ends and recover `v` and its source dependencies (§4.2).
 
@@ -325,7 +327,7 @@ Its transition-description episteme cites the Work, construction, source relatio
 | --- | --- | --- | --- |
 | Safety | CL-2 | maintains required temperature condition during standard operating demand | CM-12 |
 
-`CM-12` is an additional illustrative correspondence reference, not content recovered from the source quotation. Until its relation kind, endpoints and obtaining basis are supplied, this row does not establish a correspondence-mediated exact construction.
+The row preserves the source’s wording about temperature. To judge compliance, find the applicable rule and identify the object or medium, the measuring point and the criterion it specifies for that operating situation. The quotation alone leaves these open. `CM-12` is an additional illustrative correspondence reference, not content recovered from the source quotation. Until its relation kind, endpoints and obtaining basis are supplied, this row does not establish a correspondence-mediated exact construction.
 
 When the receiving use needs an exact construction, identify `X`, `Y` and `v : X -> Y`, establish the same EntityOfConcern and recover the grounds for each relied-on correspondence. A row or record can state or support such a claim; it is distinct from the correspondence occurrence.
 
@@ -335,7 +337,7 @@ When the receiving use needs an exact construction, identify `X`, `Y` and `v : X
 
 **Target notation.** `dependsOn(CoolingLoop, SensorA)` and `dependsOn(CoolingLoop, ValveB)`
 
-This remains RT when the notation carries the same two source connection claims and adds no dependency theory. If `dependsOn` has stronger semantics than the source arrows, that added claim must be removed or separately established.
+Did the author draw an arrow for a sensor reading, a command or a required connection? Look up the drawing convention and follow how each arrow was entered. For a claim about possible control, find what could issue the valve command. Follow Sensor A’s signal through the control rule. Could a change in the signal alter the command? To explain an actual command, trace the signals, the rule in force and the command on that occasion. If several inputs could have produced it, establish only what the history supports about its cause. The change of notation remains RT when the notation carries the same two source connection claims and adds no dependency theory. If `dependsOn` has stronger semantics than the source arrows, that added claim must be removed or separately established.
 
 #### A.6.3.RT:5.2.c - Functional-description diagram, table, or screen shift
 
@@ -414,7 +416,7 @@ Probe run P-8 is tied to model-state log M-12 and evaluation bundle EV-4. If the
 | --- | --- |
 | Ordinary entry | A service note can become a useful comparison table and loss note without first inventing `X`, `Y`, `v`, Work, publication, or assurance records. |
 | Constructive use | Givens and an intermediate geometric construction can become a diagram used in an argument. RT compares the diagram with those inputs; geometry establishes any new conclusion. |
-| Limit of the chosen notation | If the language cannot express what the user needs to distinguish, select another representation language or design the missing construction or interpretation rule. |
+| Limit of the chosen notation | If the language cannot express what the user needs to distinguish, select another representation language or try a mark for a distinction needed to answer or act, and specify how to form and read the resulting expressions (§4.1). |
 | Preserve vs retarget | Exact RT requires equal EntityOfConcern; a changed concern requires A.6.4 even when labels overlap. |
 | Faithful textual restatement or translation | Use A.6.3.CR when the task is to express the same claims in other words or another language. Use A.6.3.RT if the new representation also enables a distinct operation the receiver needs. |
 | Different scheme | Scheme difference alone establishes neither `v`, correspondence, Work, Bridge, nor the six-participant occurrence. |
@@ -498,14 +500,14 @@ The domain studies support the named comparisons within their stated tasks and e
 
 ### A.6.3.RT:12a - Boundary with quantum-like state-representation shortcuts
 
-Use RT when the primary move is the same-concern shift from one state representation to another: state vector to typed description, fuller model to quantized record, or one notation to another. Start with the ordinary representation note: content to survive, shortcut representation, loss, use, and return.
+Use RT when the primary move is the same-concern shift from one state representation to another: state vector to typed description, fuller model to quantized record, or one notation to another. Start with the ordinary representation note. Name the alternative representation and the work it should support. Work back from that use to what the reader has to recover. Compare the results they could obtain with each account, state what the alternative omits and say when to return to the fuller one.
 
 Add the following only when the shortcut's claim requires it:
 
 1. source and receiving schemes and the same EntityOfConcern;
 2. representation-factor, reasoning-medium, salience, topology, actionability, calibration, or interaction delta that matters;
 3. decoding relation and recovery evidence;
-4. causal- or approximate-causal-abstraction mapping when action, intervention, manipulation, or cross-abstraction structure is claimed; and
+4. for a causal claim across levels of abstraction, the mapping of states and interventions. Identify the acts and effects each model represents. For each intervention covered, express the detailed model’s predicted result in the other representation. Compare it with that model’s prediction under the corresponding intervention. Check agreement or apply the stated approximation criterion. For a structural claim, trace the required connections in both models and check the direction of each inference.
 5. the C.26 cue and bounded use when a quantum-like state-representation claim is current.
 
 | Ordinary shortcut note | Question |

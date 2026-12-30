@@ -21,7 +21,7 @@ Participants can also delay work by returning a delegated decision to the board.
 
 A corporate act must satisfy the conditions imposed by its legal and institutional basis. Participants also need sufficient grounds for their judgement, an opportunity to contribute and a usable account of the outcome. These needs are related but distinct: an eligible quorum does not make a forecast reliable, and sound analysis does not confer decision power.
 
-Time, uncertainty and the cost of further inquiry constrain deliberation. A binding requirement cannot be wished away as expensive, but discretionary investigation should be selected for the decision it can change. A bounded commitment or refusal may be more appropriate than waiting for certainty.
+Time, uncertainty and the cost of further inquiry constrain deliberation. Meet the obligations that apply to this act, including any agreed inquiry. For further discretionary work, weigh what it could add to the decision or its justification against the cost and delay. A bounded commitment or refusal may be more appropriate than waiting for certainty.
 
 ### CGOV.11:4 - Solution
 
@@ -29,7 +29,7 @@ First establish whether the recipient needs to recover an existing act or bring 
 
 #### CGOV.11:4.1 - Establish the act and its decision route
 
-For an earlier decision, identify what the authorized holder actually did under the procedure then in force, the date, the scope and any conditions on the outcome. A current vote can settle a new proposal or make an authorized correction. Its result alone cannot establish the earlier decision. An authenticated decision can settle what was authorized on that date. Recover how it was reached or communicated when the question or the conditions of validity require those facts. For a proposed act, name what the corporation is being asked to do, including the amount, subject, timing and limits that affect authority. Distinguish approval of a proposal, entry into a contract, signing, filing and subsequent performance when they are different acts.
+For an earlier decision, identify what the authorized holder actually did under the procedure then in force, the date, the scope and any conditions on the outcome. If the record leaves the terms open, compare the proposal put to the participants with the recorded votes or written assents, including amendments. Seek an account from those involved where permitted. State which terms the evidence still leaves open. A current vote can settle a new proposal or make an authorized correction. Its result alone cannot establish the earlier decision. An authenticated decision can settle what was authorized on that date. Recover how it was reached or communicated when the question or the conditions of validity require those facts. For a proposed act, name what the corporation is being asked to do, including the amount, subject, timing and limits that affect authority. Distinguish approval of a proposal, entry into a contract, signing, filing and subsequent performance when they are different acts.
 
 Use CGOV.3 when the power or its holder is unclear. Otherwise use the adequate existing answer. Establish the applicable procedure and cumulative conditions: for example, a board decision plus a class consent, rather than treating either as sufficient. A delegation may settle the route for a routine act.
 

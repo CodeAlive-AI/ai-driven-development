@@ -64,7 +64,7 @@ A boundary needs a minimal, stable classification that:
 
 | Force                              | Tension                                                                                        |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **Precision vs readability**       | Predicate‑style constraints reduce ambiguity; narrative helps adoption.                        |
+| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Can the reader do both?                        |
 | **Evolvability vs enforceability** | Stable laws should not embed volatile runtime gates; governance needs enforcement hooks. |
 | **Auditability vs simplicity**     | Evidence makes claims adjudicable; evidence also introduces operational design obligations.    |
 | **Local meaning vs reuse**         | Boundaries must be local; reuse must be explicit via IDs and references, not duplicated prose. |
@@ -117,7 +117,7 @@ Start with the boundary passage, its available sources and the reader's question
 
 When [designing behavior at a boundary](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd), express the intended use as a test. Keep the hypothesis that the test captures that use open to challenge. Classify what is actually asserted. What counts as satisfying the test is a definition (L). If the outcome governs entry, identify the rule for that decision (A). Who, if anyone, owes the performance or the test (D)? What happened under the test conditions, and on what evidence (E)? Changing the proposed test leaves an earlier undertaking in force unless its own terms or an effective change provide otherwise. [Which population does a latency figure describe?](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade)
 
-**3. Select the claims and detail on which the reader's answer depends.** Work backward from that answer. Which facts would the conclusion require and under what interpretation? For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a6411---assurancelane-skeleton-informative). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
+**3. Select the claims and detail on which the reader's answer depends.** For an open question, work through what the reader would do, calculate or have to establish. Use any applicable rule. For a proposed boundary, trace how the recipient would use the result and what could still go wrong even if the proposal worked as described. For an inquiry into past events, start with the available observations (§5.4). For each term in the rule or calculation, trace where its value or meaning would come from. Work back from a proposed answer in the same way. For a reported measurement recover the quantity, population, conditions and interpretation. Compare the observations with the population at issue [before any selection](01-a-6---signature-stack-classify-and-place-boundary-claims.md#a6411---assurancelane-skeleton-informative). Could an omission change the answer? Which rules governed the decision at the time? To judge fulfilment, recover the commitment and the rule for comparing what was done with what was owed. Follow such dependencies until the remaining premises are supplied by the text or by references the intended reader can obtain and understand. Use §6 for their relations. Include a detail when changing it could change the answer, when it explains why a step follows, or when the reader needs it to perform the stated use. A complete four-quadrant account is warranted when the question crosses all four jobs. Keep other valid claims in their canonical sources for their own uses.
 
 **4. Compose the explanation around that reasoning.** State the answer in the reader's working terms, connect its supporting claims, and make the conditions that limit its use recoverable. Place a definition beside the claim that needs it and an observation beside the inference it supports. IDs or canonical locations preserve material dependencies under §6.1; the accompanying explanation supplies their meaning for this reader. Use a Claim Register or separate Tech and Plain forms when the reuse or publication conditions call for them. Selection and recomposition preserve the source claims; a new semantic constraint first needs its own canonical claim.
 
@@ -137,14 +137,14 @@ When [designing behavior at a boundary](../../dpfs/engineering-dpf-suite/syse/23
 |---|---|---|---|
 | **Grant or norm** `A6-AW-NORM-GRANT` | What does the rule require or permit? Who is bound or entitled? | **D** | For a prescription cite the rule. For an individual duty establish the bearer and commitment (A.2.8). For a right use A.2.8.PER. Cite the standing rule and qualifying facts, or the grant and every contribution required to institute it (A.2.9). Check beneficiary, action, scope, time and continued effect. Apply joint terms to the parties acting together. |
 | **Gate predicate or result** `A6-AW-GATE` | What permits entry? What did the gate decide? | **A** for the predicate, **E** for an actual result | For the A.21 `GateDecisionResult` name the action, profile application, scope, time, `decisionValue`, consequence and recheck condition. Account for every required check and its `GateCheckApplicationResult` or absence. Apply the profile. A decisive block may settle the decision despite another missing result. An input permission or conflict remains a separate claim. |
-| **Actual exercise** `A6-AW-EXERCISE` | Did the beneficiary act under the right? | **E** | Identify the dated Work (A.15.1). Match contributions to the terms of the right, including any required assignment or representation. For a grant, `PermissionExerciseRelation@Context` in A.2.8.PER §4.5 connects the Work to that exact grant. A failed match rules out that exercise. |
+| **Actual exercise** `A6-AW-EXERCISE` | Did the beneficiary act under the right? | **E** | Identify the dated Work (A.15.1). Match contributions to the terms of the right, including any required assignment or representation. For a grant, `PermissionExerciseRelation@Context` in A.2.8.PER §4.5 connects the Work to that exact grant. A known mismatch rules out that exercise. If the record is missing, look for evidence of the act and its circumstances in other records or the accounts of participants. If an assignment matters, check which one covered the act and which one the performer acted under. Leave exercise open where both answers still fit. |
 | **Weak evaluation or non-violation** `A6-AW-WEAK` | Did the check establish absence of a prohibition or violation? | **E** | Apply A.2.8.PER §4.3 to the proposed action or actual Work. Name the frame, scope and window. Identify separate evaluation Work if claimed or required for use. A search too narrow for the claim leaves it `unresolved`. |
 | **Conflict** `A6-AW-CONFLICT` | Which norm governs where their effects conflict? | **E** for the finding | State where the rules overlap, what conflicts and which rule or authorized decisions settle the use. For a grant use `PermissionNormConflictFinding@Context` (A.2.8.PER §4.6). Establish all required decisions and authority. An unresolved conflict blocks reliance. A settled one can bar the action. |
 | **Source or display only** `A6-AW-SOURCE` | Does the sentence only say that a permit, badge, registry entry, message, or carrier exists, displays, or evidences something? | **E** for an observed carrier/evidence claim; **L** for its definition | Use §5.4's evidence-use route and the applicable publication or carrier pattern for the relation being claimed. Visibility or publication alone establishes no grant, exercise, finding or resolution. |
 
 For a decision to act, check all necessary rights and every relevant restriction under A.2.8.PER. Use A.21 for any separate admission decision. Determine whether the communication reports a decision or helps institute a right, or does both. In the latter two cases establish what takes effect, for whom and when, under the grant row above. Count only rights effective for the intended action.
 
-**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
+**Does the successor need more than the decision?** Hold fixed the decision as reported and everything else the successor can tell in time. Check that at least one situation fits. If none does, resolve the conflict in the grounds. Vary what the evidence leaves open, including who holds which right and when. If no action has been proposed, start from what the successor must deliver, maintain or prevent. For each occasion when it matters, look for an operation that could meet that need. Work back to its prerequisites and deadlines (A.3.1 §4.1). In each situation keep the actions that meet the need, are available to that successor and satisfy the applicable terms. Where even full information would leave no permitted action, return to the assignment or the grant.
 
 For one immediate choice, take the actions common to all the remaining situations. Any such action works throughout. Every other action fails in at least one situation the successor cannot rule out. If each situation allows action but none works throughout, [work out what the sender can tell the successor](16-a-6-3---episteme-viewing---entityofconcern-preserving-episte.md#a6341---identify-both-epistemes-independently). Check again after any change to the rights themselves. When later decisions depend on the first one, retain a first action only with a way to continue on what each participant can then tell. [What does a refusal still leave open?](03-a-6-b-boundary-norm-square.md#a6b8454---filled-permission-case-each-sentence-classified)
 
@@ -180,7 +180,7 @@ EntityOfConcern need not itself be a description and may be Work.
 
 **Adjudication.** Inspect the declared entry rule and its inputs to establish the A claim. Evaluating that predicate establishes whether the condition holds for the named action or application. To report an entry decision in E, establish the result of the applicable decision rule for that action and window. The predicate evaluation can suffice when the rule makes it the decision.
 
-**Canonical form.** State the predicate in words or symbols.
+**Canonical form.** State the predicate in words or symbols. Check the entry rule in each direction. Could it admit a case without this condition, perhaps by another route? If it excludes every such case, write “admissible only if …”. Could it refuse a case that meets the condition, perhaps because another prerequisite fails? If it admits every case meeting the condition, write “admissible if …”. Use the following forms when both directions hold.
 
 * “A request is admissible iff …”
 * `admissible(x) iff P(x)` (conceptual form; no particular syntax is required)
@@ -301,7 +301,7 @@ plan alone supplies no actual E result.
 
 ##### A.6.B:6.2.3 - (D → E) Prescription-or-duty-to-evidence linkage
 
-For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. Identify the separate `E-*` claim that reports what happened. Does it cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade).
+For a `D-*` claim about evidence production, retention, exposure or measured performance, trace the generic prescription to its policy or the individual duty to its bearer and commitment. For a question about performance, look for a separate `E-*` claim reporting what happened. If none is available, seek the relevant observations under §5.4 or leave performance open. Does the report cover the required subject, criterion, period and exclusions? [Compare the observation with the undertaking](03-a-6-b-boundary-norm-square.md#a6b8432---atomize--classify-lade).
 
 This separates a **generic prescription or individual duty** (D) from its **adjudication** (E).
 
@@ -311,7 +311,7 @@ When a gate predicate or measurement relies on definitions or invariants:
 
 * `A-*` / `E-*` references `L-*` that define terms or metrics.
 
-This prevents “metric drift” and “definition drift” across views.
+Compare how each view gets its values with the cited definition. Could a change of units, population or timing change the outcome even with the same reference? Restore the governing meaning where the two diverge.
 
 ##### A.6.B:6.2.5 - (D → L) Governance-to-definition linkage
 
@@ -319,7 +319,7 @@ When a generic prescription or individual obligation relies on precise term or m
 
 * `D-*` references `L-*` that define the terms or metrics it uses.
 
-This keeps governance text from accidentally redefining semantics in prose.
+Compare what falls under the definition with what the prose covers. Try changing one qualifying fact, including a value at a limit or the condition for an exception. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 
@@ -444,7 +444,7 @@ Use this procedure to express the claims selected through §§4.4–4.5.
 
 * **L** if the claim is **truth‑conditional** and adjudicable *in‑description* (inspection, proof or type validation, or model reasoning **over declared assumptions**): definitions, invariants, typing and well-formedness constraints.
   **Guardrails:** `L-*` MUST NOT (i) use RFC deontic keywords as operators, (ii) encode runtime entry predicates (those are `A-*`), or (iii) assert evidence existence or measurement outcomes (those are `E-*`).
-* **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …”). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
+* **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …” for a full rule as in §5.2). If entry is ruled out whenever the condition fails, write “admissible only if …”. If the condition secures entry in every covered case, write “admissible if …” (§5.2). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
   **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) assign responsibility or enforcement (that is `D-*`).
   *(Do not confuse this with `Signature.Applicability`: applicability scopes intended meaning and intended use; it is not a runtime entry gate.)*
 * **D** for a generic prescription, individual duty, recommendation-as-duty, prohibition, commitment or entitlement under the **Grant or norm** row in §4.5.
@@ -464,7 +464,7 @@ observation or result:
 * **E → A**: the actual observation or result and, when needed, the evidence or
   traces used to adjudicate the predicate.
 
-A requirement to produce or retain evidence stays in D. Preserve an expectation
+A prescription or duty to produce or retain evidence stays in D. A check may need that evidence even when nobody is obliged to produce it. Preserve an expectation
 or plan without inventing an actual E result.
 
 **Permission-word branch.** Use [§4.5](03-a-6-b-boundary-norm-square.md#a6b45---what-does-approved-allow) for the `A6-AW-*` selection. In §8.4.5.4 the grant, its exercise and the gate decision all concern calibration. Ask which of them a later prohibition can change.
@@ -671,7 +671,7 @@ For this broader question the author connects the definition, admissibility, dut
 
 ###### A.6.B:8.4.5.2 - Atomize + Classify
 
-With only the draft, ask which approval is claimed and which subsequent action the reader needs to decide. Here the question is whether the project may start execution. Recover the sponsor-approval definition, entry predicate, four actual check-application results and evidence path from the named sources. These additional premises let the author connect the prerequisite meanings to a current entry decision.
+With only the draft, ask which approval is claimed and whether the reader needs the fact of approval, its grounds or a decision about a subsequent action. For that decision, establish which action is at issue and who would take it. Here the question is whether the project may start execution. Recover the sponsor-approval definition, entry predicate, four actual check-application results and evidence path from the named sources. These additional premises let the author connect the prerequisite meanings to a current entry decision.
 
 The separately obtaining coordinator duty is needed for the broader question of who is bound to maintain this arrangement; it is also supplied in the constructed case below.
 

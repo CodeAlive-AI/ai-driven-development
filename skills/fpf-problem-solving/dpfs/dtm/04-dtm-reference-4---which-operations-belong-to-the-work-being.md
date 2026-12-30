@@ -1,6 +1,6 @@
 ## DTM.Reference:4 - Which operations belong to the work being protected?
 
-Which operations constitute this work, and which results or conditions does it use? Start with what the customer commissioned. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
+Which operations constitute this work, and which results or conditions does it use? Follow the result to where someone uses it. Trace back which operations produce it and what each draws on. Where a customer commissioned the work, check what they asked the team to deliver or do. For example, suppose this order requires the team to deliver a result and perform a fresh check on the procedure used in this delivery. The check, the decision it informs and the observation it needs can then be related within that work. The roles in the table describe this arrangement.
 
 | Work in this arrangement | Contribution that must be available | Condition imposed by the whole |
 | --- | --- | --- |

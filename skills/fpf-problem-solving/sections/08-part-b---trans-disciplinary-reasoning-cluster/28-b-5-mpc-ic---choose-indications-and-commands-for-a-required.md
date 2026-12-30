@@ -1,14 +1,14 @@
 ## B.5.MPC.IC - Choose Indications and Commands for a Required Physical Effect
 
 > **Type:** Method pattern
-> **Status:** Draft
+> **Status:** Stable
 > **Normativity:** Guidance within the stated applicability
 
 ### B.5.MPC.IC:1 - Problem frame
 
 Use this when **what to measure depends on how you can give the order**. You know the physical effect you need, but the same indication may call for different settings. Before asking for a better instrument, find out which orders you could carry out on the information you can already get.
 
-Take two situations that give the operator the same reading. What would each command do in each situation? For a guarantee, check the whole group the operator cannot tell apart in time. A working command for each pair need not give one for all. Keep the commands that work in both situations and check which of them also work in every remaining one. If the operator must still be free to use either form of command, find a working setting for each form.
+Start with a reading. Trace it back to the physical conditions and possible instrument errors. Could a different situation still give the operator that reading? Work out what each command would do in the situations you find. For a guarantee, check the whole group the operator cannot tell apart in time. A working command for each pair need not give one for all. Start with the commands that work in one situation. Strike out each one that fails anywhere else in the group. If the operator must still be free to use either form of command, find a working setting for each form.
 
 The result is a choice of observation, report and rule for acting on it, with the conditions under which they secure the effect. You may instead find which cases the present instrument must distinguish but cannot, or which demand on the equipment to change. The operator can be a person or a controller. You need a physical account of how the equipment works and enough arithmetic to follow the settings back to their effects.
 
@@ -33,9 +33,9 @@ A reading can determine the current position exactly and still leave the require
 
 Identify the original reference, what counts as completion and the range of acceptable results. Which limits also hold on the way? Does the result have to last? Follow any earlier instructions that could still take effect. Two actions can commute in their final effect and pass through different intermediate states ([C.43.CT §4.4](../09-part-c---kernel-extension-specifications/148-c-43-ct---keep-control-through-a-change-of-controller.md#c43ct44---fit-the-last-and-first-interventions-together)). Section 5.2 tests a limit along the way.
 
-Choose a possible arrangement for observing and acting. Establish what the instrument responds to, when it responds and which indications it can give, including errors and a missed reading. Use the [measurement relation](../09-part-c---kernel-extension-specifications/28-c-16-mr---construct-a-measurement-relation.md#c16mr4---solution). Include the effects of the observation itself. Who gets to see the reading, what else do they know and what can they still change by then?
+Try an existing arrangement if you have one. Otherwise start with one permitted situation. Work back from the required effect to a setting the device accepts. Vary the conditions within the job’s limits. If the command works throughout, check what further choices or observations you owe. Where it can fail, try another command or trace the difference to a quantity an instrument could detect in time to act. Establish what the instrument responds to, when it responds and which indications it can give, including errors and a missed reading. Use the [measurement relation](../09-part-c---kernel-extension-specifications/28-c-16-mr---construct-a-measurement-relation.md#c16mr4---solution). Include the effects of the observation itself. Who gets to see the reading, what else do they know and what can they still change by then?
 
-For each situation work back from the required effect through the physical operation to the settings that the device accepts. Include units, range, rounding, timing, reference changes and any restrictions on use. With an uncertain response keep a setting for a guarantee only if **every** response it can produce meets the requirement. If the setting changes the possible responses, use its own continuations. For a limit on risk rather than a guarantee, [compare the chances and consequences](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4344---compare-whole-continuations-from-the-starting-conditions) under each proposed rule.
+For each situation work back from the required effect through the physical operation to the settings that the device accepts. Include units, range, rounding, timing, reference changes and any restrictions on use. With an uncertain response keep a setting for a guarantee only if **every** response it can produce achieves the intended effect within the stated limits. If the setting changes the possible responses, use its own continuations. For a limit on risk rather than a guarantee, [compare the chances and consequences](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4344---compare-whole-continuations-from-the-starting-conditions) under each proposed rule.
 
 #### B.5.MPC.IC:4.2 - Decide when the form of command may change
 
@@ -61,7 +61,7 @@ For each instruction list the readings it serves. Select enough lists to cover e
 
 For a small problem take a reading still uncovered. Try each instruction serving it, dropping all readings that instruction serves. Continue until all are covered or a reading has no instruction. Compare the completed choices. Any cover must have taken at least one of the alternatives at each such step. A set of readings no two of which can share an instruction gives a lower bound. Matching it suffices. Pairwise compatibility alone need not give one instruction common to the whole group.
 
-**How much margin would another signal buy?** Suppose we need to stay within a closed tolerance and prefer more room for error. With a finite nonempty set of readings and instructions, find for each feasible pair the margin we can guarantee. Use the least distance, on a common scale, to a tolerance boundary over all compatible effects, including every choice we owe the operator. Use the greatest lower bound if there is no least distance. Keep the other requirements in force.
+**How much margin would another signal buy?** Suppose we need to stay within a closed tolerance and prefer more room for error. With a finite nonempty set of readings and instructions, find for each feasible pair the margin we can guarantee. Use the least distance, on a common scale, to a tolerance boundary over all compatible effects, including every choice we owe the operator. Use the greatest lower bound if there is no least distance. Compare margins only among instructions that still meet the other terms of the job, including any limits during execution, deadlines or prior commitments about who chooses the form of command.
 
 For a proposed margin keep a reading on an instruction’s list only if the pair guarantees at least that margin. Can we still cover the readings with the available signals? If even zero fails, we cannot promise the tolerance. Otherwise try the distinct margins in decreasing order. The first one we can cover is best: the guarantee of any assignment is the smallest margin among its assigned pairs. Adding a signal helps precisely if it permits a cover at a higher margin. Even with a distinct signal for every reading we cannot exceed the best margin at the most restrictive reading. To preserve the best result **at each reading**, retain only instructions attaining that reading’s own maximum and cover again. Respect any prior commitment to a form throughout (§5.1).
 
@@ -73,7 +73,7 @@ If some signals cannot be given or might arrive alike, follow the proposed assig
 
 #### B.5.MPC.IC:4.4 - Should we set a position or add a movement?
 
-Suppose a device executes one command exactly once and without error: it reaches the absolute position `q` or adds the increment `c`. Use integer counts on one axis without wraparound. Both operations finish in time. The requirement concerns the net movement from a specified start to a specified deadline. With a known distance `h > 0` per count and inclusive limits `L` and `H`, round `L/h` up to `m` and `H/h` down to `n`, leaving integers unchanged. If `m > n`, no whole count will do.
+Suppose a device executes one command exactly once and without error: it reaches the absolute position `q` or adds the increment `c`. Use integer counts on one axis without wraparound. Both operations finish in time. Apply the limits below to the net movement from the specified start to the specified deadline. With a known distance `h > 0` per count and inclusive limits `L` and `H`, round `L/h` up to `m` and `H/h` down to `n`, leaving integers unchanged. If `m > n`, no whole count will do.
 
 For each possible history express the original start as `x` counts from the zero used for execution. Let `u` be the signed movement already made when the new command acts and `v` the further movement after it finishes up to the deadline. Assume no other movement during execution. Neither the possible histories nor their timing depends on the choice of command here.
 
@@ -163,7 +163,7 @@ Suppose the attendant has to stop admitting from the second queue at a **specifi
 
 Instead give the attendant two tickets for the second queue. Admit one person per ticket and collect the ticket. Now the total will be `24 + 4 + 2` however the groups interleave. The [balance](../09-part-c---kernel-extension-specifications/64-c-29-bb---construct-a-balance-across-a-boundary.md#c29bb43---combine-the-local-balances) rests on the commitment of all four to enter and on exclusive use of the tickets. A count of four invitations would not suffice.
 
-Change one requirement. At most 29 people may be inside until the demonstrator takes up a post. Even two valid tickets could let the thirtieth person in too early. Hold back the second ticket until the post is occupied. This works if the demonstrator arrives in time to complete admission and the attendant can tell when to release the ticket. If a different helper brings each ticket, who knows which one to hold? Return to §4.1 before allowing the attendants to act independently.
+Now suppose the gallery adds a rule for admission during setup. At most 29 visitors may be inside until the demonstrator takes up a post. Even two valid tickets could let the thirtieth person in too early. Hold back the second ticket until the post is occupied. This works if the demonstrator arrives in time to complete admission and the attendant can tell when to release the ticket. If a different helper brings each ticket, who knows which one to hold? Return to §4.1 before allowing the attendants to act independently.
 
 ### B.5.MPC.IC:6 - Bias-Annotation
 
