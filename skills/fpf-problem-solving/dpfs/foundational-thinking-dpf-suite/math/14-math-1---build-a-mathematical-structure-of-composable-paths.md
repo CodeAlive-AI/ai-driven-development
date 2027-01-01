@@ -55,7 +55,7 @@ Construct only the paths needed for the immediate question, or describe a family
 
 For paths `p:x→y` and `q:y→z`, write `p;q` for the path obtained by putting the list of `q` after the list of `p`. Here the semicolon is read in execution order: first `p`, then `q`.
 
-Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. To find a connection on a finite graph, mark the end of the first path. Follow the permitted arrows from marked objects, marking new objects and keeping the first arrow that reached each. Stop at the required start of the second path or when no new object can be marked. Retrace the arrows to recover a connection. You can also seek another route to the target.
+Composition is defined when the full intermediate object agrees. Its source is `x` and its target is `z`. If the endpoints disagree, the two paths cannot be joined as given. On a finite graph where you can enumerate the permitted arrows from each object, mark the end of the first path. Follow the permitted arrows from marked objects, marking new objects and keeping the first arrow that reached each. Stop at the required start of the second path or when no new object can be marked. If you marked the required object, retrace those arrows to recover a connection. Otherwise every permitted arrow from a marked object ends at another marked object or the same one. Every path from the end of the first path must therefore stay among the marked objects. You can also seek another route to the target.
 
 Concatenation gives two laws:
 
@@ -70,7 +70,26 @@ These arguments establish identity and associativity for this construction. They
 
 Return the path that answers the immediate composition question, or the formation and composition rules when the receiving work needs a reusable family.
 
-If each generator has a supplied additive cost, obtain a path's cost by adding the costs of its generators; the empty path has cost zero. Keep the path as well when the receiver needs to execute it or inspect why it is available. Two paths with the same cost can contain different generators.
+If each generator has a supplied additive cost, obtain a path's cost by adding the costs of its generators. The empty path has cost zero. Keep the path as well when the receiver needs to execute it or inspect why it is available. Two paths with the same cost can contain different generators.
+
+**Could we compose the costs without keeping the paths?** Take two stages and a finite list of possible intermediate objects. Try changing the first path while keeping its endpoint. Which steps could still follow, and what would they cost? Include in the object anything the rest of the calculation needs to distinguish, such as a permission already used up. Check that every combination through that object is possible and that the costs add. If a path can affect a later choice that the object hides, revisit the object before taking minima.
+
+**How do we obtain the entries?** For one stage, list the allowed starts and finishes. We want a least cost attained by a path for each reachable pair. Mark unreachable pairs separately. Suppose we can use every path in a finite directed graph with nonnegative real costs. To perform the following calculations exactly we must be able to add and compare the costs, including deciding ties. Remove any segment between two visits to the same object. The remainder is still a path and costs no more ([MATH.20 §5.1](23-math-20---bound-a-mathematical-unknown-by-comparable-constru.md#math2051---bound-a-shortest-path-before-completing-a-search)). So if a path exists, a cheapest one can be found among paths with no repeated object. With n objects, such a path uses at most n − 1 arrows. The empty path is available at the start.
+
+For one start, allow no steps at first. Enter zero at that start and mark all other objects unreachable. To allow one more step, keep the previous entries as candidates. From each object reached in the previous round, try every outgoing arrow. Add its cost to the old entry and offer the sum at the arrow's destination. Keep the least value offered or carried forward at each object. Every path now allowed was either already possible or ends with such an arrow. Conversely each candidate comes from a path. Repeat up to the bound and do the same from the other starts.
+
+**What if we need all the ties?** Fix a start. Keep an arrow out of a reachable object when the **least** cost to reach that object plus the cost of the arrow equals the least cost to reach its destination. Every prefix of a cheapest path has to be cheapest, since we could otherwise replace it and keep the rest. Conversely these equalities add along any path from that start, giving exactly the least cost to its end. Thus the retained arrows describe every cheapest path, even when a zero-cost circuit allows infinitely many. Keep the identity of each arrow. Two actions with the same source, destination and cost give the same list of visited objects but different paths (§4.1). If the stage restricts paths or two visits to the same object leave different possibilities, establish the replacement argument for that stage before using this calculation.
+
+**Can we check a proposed row directly?** Choose one start in the original graph. Take an entry for every object, giving a cost or declaring it unreachable. If the table reports only selected destinations, recover the intermediate entries for this check. The start must have cost zero. Which facts would make those entries both lower bounds and attainable?
+
+* From every priced object follow each original arrow. Its destination must have a price no greater than the source price plus the cost of the arrow. Hence no path from the start leaves the priced set. Adding the inequalities along any such path gives the stated price at its end as a lower bound ([MATH.20 §4.2](23-math-20---bound-a-mathematical-unknown-by-comparable-constru.md#math2042---construct-a-comparator-from-available-structure)).
+* Now follow only arrows with equality, marking from the start as in §4.3. Every priced object must be reached. To recover one path to a destination, trace the first marking arrows backwards on paper. The trace reaches the start because each predecessor was marked earlier. Take the arrows in forward order to make the journey. Checking for an incoming equality at every destination separately could accept a closed circle of free steps with no way in.
+
+These checks suffice for the entire row. They are also necessary. Extending a cheapest path by a single arrow gives the first comparison. The prefix argument above gives the second. Use one path of equality for a requested execution. Keep all arrows with equality for all ties from this start. If the graph omitted a commitment governing an actual step, return to §4.1.
+
+**How do we join the tables?** For the whole journey fix its two ends. At each intermediate object with both parts possible, add their two entries. No join there costs less, and joining two attaining paths achieves the sum. Take the smallest sum, or report no path if none remain. For costs `A(i,j)` and `B(j,k)` the new entry is `min_j (A(i,j) + B(j,k))` over those joins. This is min-plus matrix multiplication.
+
+The new table can be used again. For three stages either grouping takes the least sum over the same admissible middle pairs. Every cheapest whole path must use cheapest parts at those joins, since replacing a dearer part would lower the sum while keeping both joins possible. Conversely, any cheapest parts at a minimizing pair give a cheapest path. Concatenation in either grouping preserves the whole list of arrows. Empty paths give the identity table, with zero on the diagonal and no paths elsewhere. Composing with it adds zero at the sole possible join. At the level of paths, use the empty path for this join. A step of cost zero back to the same object gives the same cost entry but adds a generator to the path. To supply one cheapest path, retain one minimizing join and the means to recover both parts. Different groupings can select different ties. For all cheapest paths keep every tied alternative at each stage or a way to recover them. If a new rule distinguishes paths we merged, return to the earlier choices. The minimum alone need not tell us which path can continue.
 
 If a representation hides an intermediate object, test the attempted composition that made the distinction matter. Refine the objects or retain the paths until the subsequent operation is well defined. MATH.2 constructs an identification that preserves selected operations; it can reduce the structure when those distinctions are no longer needed.
 
@@ -122,7 +141,7 @@ Treating each update as one indivisible arrow would lose the second path. Requir
 
 ### MATH.1:6 - Bias-Annotation
 
-A familiar drawing can make location seem like the whole state. Compare routes to the same place. If only one permits the next move, retain the permission too.
+A drawing can hide part of the state. Compare histories that end at the same vertex. If a continuation is available after only one history, or has a different consequence, identify what distinguishes those histories and retain it in the endpoint (§4.1). In §5.1 that distinction is permission.
 
 The construction also favors retaining history. This is useful while the role of the generators is unsettled, but it can be unnecessarily expensive when only a value or an equivalence class is needed. When using a quotient or evaluation, state the operation or question it preserves.
 
@@ -138,7 +157,7 @@ The construction also favors retaining history. This is useful while the role of
 
 ### MATH.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Join by location while losing an enabling condition.** In :5.1, replacing `V0` and `V1` by `V` creates an apparent connection that the permission rule excludes. Restore the condition in the intermediate object and try the composition again.
+**Join at an endpoint that hides an enabling condition.** In :5.1, replacing `V0` and `V1` by `V` creates an apparent connection that the permission rule excludes. Restore the condition in the intermediate object and try the composition again.
 
 **Use a path value as a substitute for a path.** The same length can describe `a;b` and `b;a`. Return the list when order matters; return the value when the question only consumes that value.
 

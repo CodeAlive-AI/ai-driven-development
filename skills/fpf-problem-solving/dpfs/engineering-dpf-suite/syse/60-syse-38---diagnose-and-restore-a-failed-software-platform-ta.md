@@ -8,7 +8,7 @@
 
 Use this pattern when a practitioner cannot obtain a supported result from a software platform, or receives an uncertain result after a failed attempt. Start with the affected attempt. What result did the user expect, what happened and what would still help? Locate the last part of the work you can confirm.
 
-The first result can be the restored user task, a usable result with stated limits after mitigation, or a request to a specialist that identifies the unresolved cause or effect and the specific result needed. Mitigate the impact as soon as the available grounds permit, even while the cause remains uncertain.
+The first result can be an account of what the original attempt changed or what caused the loss, as far as the evidence allows (§§4.1, 4.3), the restored user task, a usable result with stated limits after mitigation, or a request to a specialist that identifies the unresolved cause or effect and the specific result needed. Mitigate the impact as soon as the available grounds permit, even while the cause remains uncertain.
 
 When a qualified repair procedure covers the known failure, use it and verify the result. For a major incident that needs coordinated investigation, repair or communication, use section 4.5 with the local assignments.
 
@@ -45,7 +45,7 @@ Work back from what would still help (§4.1). For a missing contribution try res
 
 Before repeating work, look for a result you can already return. If work is unfinished, identify the last change you can confirm and ask which pending operations could still take effect. For the repair you are considering, what would happen if the earlier operation finished just before it? What if it finished afterwards? Include partial changes and anything another user has done since.
 
-If the permitted repair works in either order and during any possible overlap, proceed and check the result. If the order matters, look for the observation that would let you choose. You may be able to wait for the original job, obtain control of the affected resource or use an operation that checks the current state as it acts. If none is available, hold the conflicting change. Seek help for the specific effect still in doubt and continue any independent mitigation. You can sometimes restore the task while the history of the interruption remains uncertain.
+Proceed and check the result if the permitted repair works in every remaining case. Include either order, any possible overlap and the possibility that the earlier operation never completes. If the order matters, look for the observation that would let you choose. You may be able to wait for the original job, obtain control of the affected resource or use an operation that checks the current state as it acts. If none is available, hold the conflicting change. Seek help for the specific effect still in doubt and continue any independent mitigation. You can sometimes restore the task while the history of the interruption remains uncertain.
 
 Use SYSE.34 for uncertain data effects and SYSE.41 for partial deployment. Before directing users to a fallback, check that it can handle the work, use the current data and serve those users under the applicable permissions.
 
@@ -93,7 +93,7 @@ Choose mitigation by what it can restore, not by the elegance of its diagnosis. 
 
 If losing a reply prevents recovery, [compare ways to resume](47-syse-26---design-a-supported-platform-use-path.md#syse2643---make-progress-result-and-uncertainty-distinguishable). Can the caller retrieve the original outcome, or can the provider ensure that an authorised repeat completes the work without duplicating its effects? Keep the link from the attempt to its effects and result as long as recovery or a required account of the attempt needs it. Test duplicate requests and concurrent callers. An identifier in a log alone neither prevents duplicate execution nor recovers the result.
 
-Build recovery procedures from observed states and allowed transitions. Group partial states by what the responder can establish in time. Try the same first instruction throughout each group (§4.2). Follow its possible effects, update the groups as observations become available and check that a permitted continuation or return can still deliver the result and its evidence. Use applicable exercises of interruption states, including loss of the controller while the target continues, and exercise any consequential state they leave uncovered. Keep access, dependency availability and recovery capacity within the supported operating arrangement. A dormant script with expired credentials cannot provide a return. Use the exercise results to improve the procedure and the observations it needs.
+Build recovery procedures from observed states and allowed transitions. Group partial states by what the responder can establish in time. Try the same first instruction throughout each group (§4.2). Follow its possible effects and regroup the histories using the observations available at the next choice. Continue with one permitted instruction per group. For guaranteed recovery, show why every possible course reaches the required result and evidence in time. One permitted course that misses the deadline or retries forever without progress rules out that guarantee for this procedure. If a diagram suggests a loop, check that the retries can actually continue (§4.6 of SYSE.33). Use applicable records and exercises of interruption states, including loss of the controller while the target continues. Exercise a state when required or when that would settle a remaining question about execution. Keep access, dependency availability and recovery capacity within the supported operating arrangement. A dormant script with expired credentials cannot provide a return. Use the exercise results to improve the procedure and the observations it needs.
 
 Use the rules of the operation itself to establish which effects can still occur and when a repeat would be permissible.
 
@@ -144,7 +144,7 @@ Recent changes and familiar past incidents are tempting explanations. A dramatic
 | --- | --- |
 | Retry after every timeout. | Use a qualified recovery under its current conditions and authority. If a possible earlier effect could make repetition harmful, resolve it before retrying or hold the repeat. |
 | Restart everything and name the last restart as the cause. | Preserve observations and distinguish mitigation from causal evidence. |
-| Wait for complete root cause before any useful mitigation. | Apply a qualified impact-reducing action while preserving enough evidence. |
+| Wait for complete root cause before any useful mitigation. | Apply a qualified action in time to limit the harm. Preserve what evidence you can without delaying needed protection and state what the intervention leaves unexplained (§4.7). |
 | Declare recovery because the controller is green. | Verify the affected user task and retained-state conditions. |
 
 ### SYSE.38:9 - Consequences

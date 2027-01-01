@@ -80,7 +80,7 @@ HolonAggregationClaim@Context:
 
 Keep the qualifications that can change the claim or its use. Start with the evidence for the whole. If it settles the question in the relevant conditions, no further decomposition is needed for that purpose.
 
-**Which details must the model retain?** Hold fixed everything the proposed description tells you. Vary the arrangement in ways the work permits. If two arrangements fit the description and require different answers, find the first omitted relation that could distinguish them. Add it or obtain a bound that settles the choice. To use a simpler account, show why every permitted change it hides preserves the answer. A rule can do this for a whole class at once (§4.4).
+**Which details must the model retain?** Hold fixed everything the proposed description tells you. Vary the arrangement in ways the work permits. If two arrangements fit the description and require different answers, find the first omitted relation that could distinguish them. Add it or obtain a bound that settles the choice. For an exact answer, show why every permitted change hidden by the simpler account preserves that answer. If one suitable course suffices, look for one that works across all arrangements the chooser cannot distinguish in time (§4.4, A.22 §1). A rule can do this for a whole class at once (§4.4).
 
 A description may suffice for one use and omit what another requires (§5.1). When the history of construction matters, identify the prescribed Method and the assembly Work independently. Use a record for the arrangement and time it documents.
 
@@ -139,7 +139,7 @@ Moving the pump on the skid preserves the assembled mass but can change the load
 
 #### B.1:5.2 - Evidence Corpus
 
-A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness and evidential diversity can already describe the collection. To see what integrating claims adds, ask what a reader can establish from their connection. Suppose two studies report 20 and 30 distinct visitors to two exhibitions. Did any of them attend both? By [§4.4](01-b-1---holon-aggregation-and-part-whole-construction.md#b144---use-mathematical-and-other-representations), the number who visited at least one is 50 less the number who visited both. It ranges from 30 to 50 if every overlap is possible. A target of at least 30 is already met. A target of 40 is met exactly when at most 10 attended both. A source establishing no overlap settles the total at 50. Recognition of the synthesis as a holon also requires the other A.1 conditions.
+A corpus can be a collection under its own inclusion rule and a C.13 set account. This alone does not make it a holon. Treat an integrated claim-bearing corpus as a whole only after all six A.1 matters pass, including constructive part relations, assembly, a composition-grounded whole characteristic, and possible participation in a larger assembly. Coverage, source freshness and evidential diversity can already describe the collection. To see what integrating claims adds, ask what a reader can establish from their connection. Suppose two studies report 20 and 30 distinct visitors to two exhibitions. Did any of them attend both? Check how each study identifies a visitor and whether both count distinct people over the period in question. A claim linking the two populations can narrow the joint conclusion without changing either reported count. Here we assume comparable counts. By [§4.4](01-b-1---holon-aggregation-and-part-whole-construction.md#b144---use-mathematical-and-other-representations), the number who visited at least one is 50 less the number who visited both. It ranges from 30 to 50 if every overlap is possible. A target of at least 30 is already met. A target of 40 is met exactly when at most 10 attended both. A source establishing no overlap settles the total at 50. Recognition of the synthesis as a holon also requires the other A.1 conditions.
 
 The corpus does not become an acting system. A review board, running review tool, or research team may instead be admitted as a System. If the current claim says only that it takes part in ordinary review or analysis, state the participation relation and stop there.
 
@@ -147,11 +147,11 @@ If it says that the System performed admitted `U.Work`, recover that performer's
 
 A short B.1 sentence may omit an unused assignment identifier only when every relation it consumes remains recoverable. A local kind and a separate System-classification judgment remain independently optional. The corpus may be an episteme or publication-side object under its subject patterns.
 
-**For example, can the team test the next version?** A supplier chose boundary cases and supplied the expected answers. The team ran the tests. Now suppose the rule changes to include the boundary value it used to exclude. Find out who learns of the revision and who changes the expected answer. To examine how the team revises the tests, supply the revised rule while leaving the team to choose the tests and expected answers. If finding the applicable rule matters too, start before that choice. A run with the updated tests already supplied can show execution while leaving the team's ability to revise them open.
+**For example, can the team test the next version?** A supplier chose boundary cases and supplied the expected answers. The team ran the tests. Now suppose the rule changes to include the boundary value it used to exclude. Find out who learns of the revision and who changes the expected answer. For revision, the changed rule yields the new answer at the boundary. The team's choice of tests is a separate question. Look for an earlier revision with the same scope for independent choice. Only if its evidence leaves that question open and the answer matters now, give the team the revised rule and leave it to choose the tests and expected answers. If finding the applicable rule matters too, start before that choice. A run with the updated tests already supplied can show execution while leaving the team's ability to revise them open.
 
 #### B.1:5.3 - Method With Steps
 
-For the steps a machining method prescribes, use B.1.5. For the operations completed on this workpiece, use the job record and A.15.1. B.1.5.CM develops the step organization from the required result.
+An instruction to inspect the workpiece specifies a check. To include inspection in the Method, trace what its finding contributes to the prescribed result and check the rule for composing the Method (B.1.5, B.1.5.CM). To establish that this workpiece was inspected, check the job record under A.15.1.
 
 ### B.1:6 - Bias-Annotation
 
@@ -187,7 +187,7 @@ For the steps a machining method prescribes, use B.1.5. For the operations compl
 
 ### B.1:9 - Consequences
 
-One notation can serve several grounded claims without confusing parts, roles, Methods and Work. The cost is establishing what each expression means and testing the relations needed for the intended use. Section 4.5 limits when to reconsider the whole itself.
+Trace a proposed change to a part or connection through the contributions that can occur together (§4.4). This can show what the whole would gain or lose, even when a summary of its parts stays the same. One notation can serve several claims about parts, roles, Methods and Work. Establish what each expression means and test the relations needed for the intended use. Use §4.5 to decide whether to reconsider the whole itself.
 
 ### B.1:10 - Rationale
 
@@ -206,7 +206,7 @@ This conceptual comparison settles which account these FPF claims require and st
 ### B.1:12 - Relations
 
 - **Builds on:** `A.1` for holon recognition, `A.14` for relation vocabulary, and `C.13` for constructional grounding. Use `B.3.5` for Working-Model assurance grounding when that profile is prescribed for the claim or someone entitled to choose it has done so.
-- **Coordinates with:** `A.15` and `A.15.1` for method and work, `A.22` and `C.30` for selected structure and architecture, `C.16` for characteristics of the whole, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
+- **Coordinates with:** `B.1.3` for a joint inference from claims and sources, `B.1.5` for deciding which Methods constitute a whole and `B.1.5.CM` for devising it, `A.15`, `A.15.1` and `A.15.2` for enactment, performed work and plans, `A.22` and `C.30` for selected structure and architecture, `C.16` for characteristics of the whole, `C.29` for mathematical lenses, and `B.2` for whole reidentification.
 - **Refined by:** `B.1.1`, `B.1.2`, `B.1.4`, and `B.1.6` for selected dependency, system aggregation, contextual-temporal aggregation, and work-resource aggregation cases.
 
 ### B.1:End

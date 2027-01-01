@@ -11,7 +11,7 @@ Begin with the actual alternatives and the horizon of the decision. Identify the
 
 This pattern governs the operating and financial consequences of a bounded operations choice. Use financial statements, investment appraisals or funding decisions supplied by qualified practitioners when the comparison needs them. If the comparison depends on a missing result, seek it from its responsible provider or state which conclusion remains conditional. An operating throughput calculation cannot settle them by itself.
 
-In PumpWorks, completing a third test package now yields positive eventual net cash. Deferring the same package can yield more net cash over the same horizon, and the immediate option can still lack money for its advance payments. The comparison must make all three statements visible.
+Which feasible use would the proposed work displace? Compare the first calculation in §5.1 with the changed use of the same slot in §5.5.
 
 ### OPS.14:2 - Problem
 
@@ -53,7 +53,7 @@ Keep the accounting basis with the quantity being compared.
 
 Choose the quantities that support the comparison, including any common amount needed to establish whether an alternative can be funded. A throughput-accounting model can be useful for a short-horizon product or service mix when one resource is limiting and its assumptions fit. The common direct-material treatment presumes that other costs remain largely fixed over that horizon. Per-use cloud charges, contracted labor or changed support costs can defeat that presumption.
 
-Start with the orders already accepted. Count each once and honour it in the plan. Use supplied demand limits where they settle the question. If a forecast is needed, use orders or comparable offers to estimate further purchases or use on those terms. For competing offers, use evidence of joint choice or compare plausible combinations without counting the same purchase twice. Distinguish a forecast from a limit on orders. If one resource limits output and the model fits, compare contribution per unit of that resource up to the quantities customers would take. When jobs depend on linked resources, come in indivisible lots, must run in a particular order or affect promises already made, try whole combinations against that demand, commitments and resource windows (OPS.10.2), or obtain a scheduling or optimization result covering those conditions. To claim a best mix, account for the other feasible combinations too. A ranking alone does not determine the feasible mix.
+Start with the orders already accepted. Count each once and honour it in the plan. Use supplied demand limits where they settle the question. If a forecast is needed, use orders or comparable offers to estimate further purchases or use on those terms. For competing offers, use evidence of joint choice or compare plausible combinations without counting the same purchase twice. Distinguish a forecast from a limit on orders. To maximise total contribution from the remaining capacity, consider a finite list of products. Suppose output is freely divisible. Each product uses a fixed positive amount of one limiting resource per unit and earns a constant contribution per unit. Customers can take any quantities up to separate known limits. With no other constraints, use that resource first for the product with the highest positive contribution per hour or other unit of that resource, up to the demand limit. Continue in that order while a positive use remains. Moving an hour or a fraction of an hour from a lower rate to an available higher one increases contribution. Take any feasible mix. Drop loss-making optional output, fill any higher-paying uses first by these exchanges or from spare time, then do the same with what is left. This gives the proposed order without reducing the total. Ties can leave a choice. When jobs depend on linked resources, come in indivisible lots, must run in a particular order or affect promises already made, try whole combinations against that demand, commitments and resource windows (OPS.10.2), or obtain a scheduling or optimization result covering those conditions. To claim a best mix, account for the other feasible combinations too. A ranking alone does not determine the feasible mix.
 
 #### OPS.14:4.3 - Build the incremental financial comparison
 
@@ -129,7 +129,7 @@ With several scarce resources or service obligations, the practitioner uses the 
 
 #### OPS.14:5.4 - Hospital and assisted-service choices retain their purpose
 
-A hospital can compare the payments required for two qualified staffing arrangements after the responsible practitioners establish clinical priority, care requirements and protected conditions. If one arrangement violates a required condition, a lower payment cannot make it feasible. If both satisfy the service, their resource and financial consequences can inform the operating choice. The comparison supports the hospital's stated service purpose.
+Where the service has protected conditions, a lower payment matters to the choice only among feasible arrangements. For the limits on changing hospital coverage, see OPS.12 §5.2.
 
 Consider a separate working day with four accepted outputs due. Both options produce sixty charged drafts for the same demand under unchanged human and acceptance conditions. The salaried team reviews six different drafts from that day’s sixty, once each. All payments use the same currency.
 
@@ -182,7 +182,7 @@ A budget category or unit-cost display can also dominate attention because it is
 | Call reduced allocated cost an avoidable payment. | Recover what payment changes, when it changes and why. |
 | Rank indivisible jobs only by contribution per hour. | Compare feasible whole-job combinations or obtain the needed scheduling result. |
 | Subtract displaced contribution twice. | Trace whether the lost receipts and avoided costs already appear in the comparison. |
-| Use an eventual receipt to justify an unfunded advance payment. | Identify the amount and authority required before work starts. |
+| Use an eventual receipt to justify an unfunded advance payment. | Check what the payer can use and is authorized to pay by the actual payment cutoff, allowing for its other obligations (§4.4). |
 | Treat a receipt outside the horizon as permanently lost. | Show its expected date and test a horizon adequate to the receiving decision. |
 
 ### OPS.14:9 - Consequences

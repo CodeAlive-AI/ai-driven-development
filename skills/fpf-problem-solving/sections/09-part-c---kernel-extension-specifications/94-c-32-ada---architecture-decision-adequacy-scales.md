@@ -20,15 +20,15 @@ Typical entry phrases:
 "Do not average the decision; tell us what must be repaired."
 ```
 
-**To try it.** An OrderFlow decision is to guide developer work, but its ADR says only “use events”. First take only what developers can obtain in time. Follow an order to the point of acceptance. What lets the service accept it? Vary which events have arrived. Then trace the same order under the governing decision. It makes an exception to the general event policy for payments, requiring confirmation of payment authorization before acceptance (C.32.ADR §1). If a developer could follow the published instructions and still accept before confirmation, identify where the writer should restore that restriction or give developers timely access to the provision that settles it. Find when the team could start, what it can decide for itself and how it could prevent acceptance before confirmation. For any prescribed procedure, check where the team can obtain it and its inputs. If the instruction explains only part of what the team needs to start, name the missing prerequisite and its source. Rate `MethodAndWorkDockingAdequacy` on the evidence available (§4). If a missing instruction could change the rating and no sufficient source remains, leave the rating open and request the missing grounds. Evaluate each remaining coordinate. Keep the findings that still hold and use the stated minimum for readiness. Report what the team can use and what needs repair. Approval and a commitment to implement need their own grounds.
+**To try it.** State the use and the stop condition. For implementation, take only what the team can obtain in time. Trace a proposed change and vary when its prerequisites are met. Compare what the instructions let the team do with what the effective decision requires and permits. Could the team follow the instructions and still violate the decision or give up a permitted choice? Locate the missing distinction and its source (§5). Establish when the team could start and what it can decide for itself. For any prescribed procedure, check where the team can obtain it and its inputs. If the instruction explains only part of what the team needs to start, name the missing prerequisite and its source. Rate `MethodAndWorkDockingAdequacy` on the evidence available (§4). If a missing instruction could change the rating and no sufficient source remains, leave the rating open and request the missing grounds. Evaluate each remaining coordinate. Keep the findings that still hold. Apply the stated minimum and check joint usability (§4.3). Report what the team can use and what needs repair. Approval and a commitment to implement need their own grounds.
 
 The primary governed object is `ArchitectureDecisionAdequacyEvaluation@Project`: a C.32.ADA-local evaluation record over one `ArchitectureDecisionRelation@Project`, optional `ArchitectureDecisionRecordProjection@Project`, and declared use. It is not the evaluated decision, evaluation Work, or result episteme.
 
 `ArchitectureDecisionAdequacyEvaluation@Project` is a local record form, not a new `U.*` kind, gate, evidence, assurance, pattern-quality evaluation, or replacement for `C.32.PAD`. Its coordinate table expresses the ADA result content; when that result must be a durable claim, one separately identified C.2.1 episteme states it. The dated evaluation remains separate `U.Work`, and any actual evaluation operation application remains with its subject pattern.
 
-A decision can appear complete because it has a record, rationale, or diagram, while it is unusable for the declared work. Weak candidate basis, hidden trade-offs, unclear limits on implementation choices, absent source-return, and vague supersession conditions remain invisible until implementation or review fails.
+A decision can appear complete because it has a record, rationale, or diagram, while it is unusable for the declared work. To find a gap before implementation, try to justify the selection, the accepted trade-offs, the limits on local changes and which decision still applies from what the team can obtain in time. Where the answer depends on a source, follow the reference to the relevant provision (§4.2).
 
-The project can evaluate architecture decisions by complete coordinate set, keep kinds distinct, and repair the weakest live coordinates without turning adequacy into a single score.
+The project can evaluate architecture decisions by complete coordinate set, keep kinds distinct, and locate what prevents use even when the individual ratings meet the threshold (§4.3) without turning adequacy into a single score.
 
 Ordinary working move: declare the evaluation use, assess every coordinate under :4.2, and give each supported value its rationale. Retain a grounded `notTriggered` disposition or an unestablished dependent value when appropriate. Identify where to recover the missing grounds or make the repair. For a new use apply §4.3. Reuse supported findings and check that versions, permissions and allowed choices can work together.
 
@@ -163,7 +163,13 @@ Declare the use before scoring. Common uses:
 
 Use these as ordinary defaults. A project can declare stricter stop conditions. It must not weaken a triggered coordinate by hiding it under an average, and it must not call a diagnostic result ready for developer work or governance enforcement.
 
-#### C.32.ADA:4.4 - Small complete evaluation slice
+#### C.32.ADA:4.4 - Locate the repair
+
+For each unsupported use, find the first point where the reader lacks a necessary fact, permission or instruction. Compare what the decision settles with what its publication makes available in time. If the decision supplies what is missing, check whether the reader could find and apply it at that point. Restore authorised access or revise how the record leads the reader to the instruction (C.32.ADR §4). Where the decision itself leaves a gap, identify who can supply the missing contribution or settle the open question. If the required provisions cannot be used together, identify which ones conflict and who could reconcile them. Recheck the findings that depended on the change (§§4.2–4.3). See the complete OrderFlow evaluation in §5.
+
+### C.32.ADA:5 - Archetypal Grounding
+
+**Example of a complete evaluation with attribution.**
 
 This slice additionally records a dated evaluation and precise assignment-bound attribution. `ArchitectureReviewService-4` has the A.13 performer basis for decision-adequacy evaluation. A.15.1 independently admits `DecisionAdequacyEvaluationWork-12`, performed from 10:00 to 10:20 on 2026-08-12, enacting `DecisionAdequacyEvaluationMethod-2` within `ArchitectureReviewService-4 : U.System`. The obtaining `ArchitectureReviewerAssignment-6` is of the declared species `ArchitectureReviewerAssignment`, has that recovered performer as holder and covers the Work. The separate F.6 relation uses that same obtaining A.13 assignment. These are the grounds for the Work and attribution fields below; the coordinate result is a separate episteme.
 
@@ -194,7 +200,7 @@ ArchitectureDecisionAdequacyEvaluation@OrderFlow:
   result: repairBeforeUse
 ```
 
-**Example of assessing instructions for implementation.** Consider a variant of the OrderFlow decision from [C.32.PAD §4.3](92-c-32-pad---project-architecture-decision-after-candidate-syn.md#c32pad43---minimum-sufficient-relation-and-slot-change-impact). This variant omits both the joint review rule and the condition for referring a field change back to the architecture decision. The team evaluating `PAD:order-flow-event-integration` has the governing decision and the record for this release. The decision fixes the use of events between specified modules and leaves storage within each module to its developers. The work instructions say nothing about how the teams will handle changes while different versions are running together. The evaluators can recover the grounds for the choice of events by following the comparison reference. For the ratings of `4` below, revision links preserve the answer through likely changes but developers must repeat the indicated matches by hand after revisions.
+**Example of assessing instructions for implementation.** Consider a variant of the OrderFlow decision from [C.32.PAD §5](92-c-32-pad---project-architecture-decision-after-candidate-syn.md#c32pad5---archetypal-grounding). This variant omits both the joint review rule and the condition for referring a field change back to the architecture decision. The team evaluating `PAD:order-flow-event-integration` has the governing decision and the record for this release. The decision fixes the use of events between specified modules and leaves storage within each module to its developers. The work instructions say nothing about how the teams will handle changes while different versions are running together. The evaluators can recover the grounds for the choice of events by following the comparison reference. For the ratings of `4` below, revision links preserve the answer through likely changes but developers must repeat the indicated matches by hand after revisions.
 
 | Coordinate | Value | Label | Short rationale and repair |
 |---|---:|---|---|
@@ -215,7 +221,7 @@ ArchitectureDecisionAdequacyEvaluation@OrderFlow:
 
 **ADR readable, PAD weak.** A Markdown ADR can have clear headings, status, context, decision, and consequences while the project relation lacks candidate basis, affected selected structures, and Method/Work docking. ADA identifies those missing assertions and cites `C.32.PAD`, `C.32`, and `A.15` as their subject-pattern locators; template completeness does not make the architecture decision adequate.
 
-### C.32.ADA:5 - Archetypal Grounding
+**Finding a lost restriction.** Take a different record that tells developers only to use events. Trace acceptance of an order before payment authorization arrives. The instruction alone fails to rule that out. The governing decision in [C.32.PAD §5](92-c-32-pad---project-architecture-decision-after-candidate-syn.md#c32pad5---archetypal-grounding) requires confirmation first. If no other timely source supplies that restriction, restore it where developers decide when the service can accept the order (§4.4).
 
 **How much work does the instruction enable?** If all developers can recover is “teams should use events”, the `MethodAndWorkDockingAdequacy` rating may reach only `1 namedOnly`. Identifying the messages and their consumers lets developers start designing the receiving interface. If they still cannot tell which versions can run together during deployment, this step can justify `2 partiallyExpressedForDeclaredUse` for implementation.
 
@@ -233,9 +239,9 @@ Now suppose the decision identifies the boundary, the range of messages each par
 |---|---|
 | Record completeness as adequacy | ADR projection is one coordinate, not the whole evaluation. |
 | Average-score drift | Coordinate values are not averaged; weak coordinates drive repair. |
-| Generic review prose | Each weak coordinate names a governing repair pattern. |
+| Generic review prose | Identify the first step the reader cannot take or justify. Explain what that step needs and name the applicable repair pattern (§4.4). |
 | Gate confusion | ADA does not approve, certify, assure, or pass a gate. |
-| Hidden method failure | Method and work docking has its own coordinate. |
+| Hidden method failure | Use MethodAndWorkDockingAdequacy to check whether the team can carry out the required procedure or exercise the choice left to it (§4.2). |
 | Evolution blindness | Reopen, supersession, and source-return have explicit coordinates. |
 
 ### C.32.ADA:7 - Conformance Checklist
@@ -247,7 +253,7 @@ Now suppose the decision identifies the boundary, the range of messages each par
 | `CC-ADA-3` | Every coordinate has a supported `0`–`5` value, a grounded `notTriggered` disposition, or an explicitly unestablished dependent value with its missing basis. Keep the complete evaluation draft while a required judgement is unestablished, retaining supported results. |
 | `CC-ADA-4` | Every value has adjacent-value rationale, not only a number. |
 | `CC-ADA-5` | No coordinate values are averaged or converted into one global score. |
-| `CC-ADA-6` | Weak coordinates name repair pattern refs and repair instructions. |
+| `CC-ADA-6` | Weak coordinates identify the relevant patterns and give repair instructions. For each use, apply its stop conditions, including any need to show that the contributions work together (§4.3). If they clash, identify the conflict and where to resolve it. |
 | `CC-ADA-7` | Evidence, assurance, gate, measurement, eval, publication, Method, Work and pattern-quality claims retain their distinct meanings and applicable definitions or tests; exact ClaimGraph identity is cited when the claim or reliance needs it. |
 | `CC-ADA-8` | A project-local ADA record names both `projectWorkOccurrenceRef` and `architectureDecisionEvaluationProjectUseRelationRef`; the evaluated decision's relation, the suffix, or either field alone asserts no locality. |
 | `CC-ADA-9` | A local evaluator kind and a System-classification judgment use separate optional refs and neither requires an assignment. A claim about a particular dated evaluation Work occurrence first recovers the evaluator through A.13 and names independently admitted A.15.1 Work. Ordinary evaluation retains the operation, material conditions and support needed for its result. Assignment species, occurrence, and F.6 refs are optional and appear only when the ADA record or receiving use represents precise assignment-bound attribution; a missing or failed F.6 relation alone leaves independently admitted Work intact, with any questioned admission premise rechecked as above. An operation application and result episteme remain separate. Keep those objects and relations distinct, preserving the admission dependencies stated above; a label or record does not establish the other facts. |
@@ -257,8 +263,8 @@ Now suppose the decision identifies the boundary, the range of messages each par
 
 | Anti-pattern | Symptom | Repair |
 |---|---|---|
-| `DecisionAdequacyAverage` | Strong rationale and readable ADR produce a high average despite absent method docking. | Remove the average; use weakest triggered coordinates to choose repair. |
-| `ADRCompletenessAsDecisionAdequacy` | The record has all headings, so the decision is treated as adequate. | Evaluate PAD relation, method docking, trade-off, source-return, and reopen conditions separately. |
+| `DecisionAdequacyAverage` | Strong rationale and readable ADR produce a high average despite absent method docking. | Drop the average. Apply the stop conditions for the intended use (§4.3). Locate what prevents the team from acting on the decision, including any conflict between otherwise adequate instructions (§4.4). |
+| `ADRCompletenessAsDecisionAdequacy` | The record has all headings, so the decision is treated as adequate. | Check what the reader can recover from the record against the proposal or decision it describes. Assess each coordinate (§4.2), then check what the intended use requires of them together (§4.3). |
 | `ReviewCommentWithoutRepairPattern` | The reviewer says "unclear" or "not enough detail" without a target repair pattern. | Locate the first step the reader cannot carry out or justify, or the extra work they could avoid (§4.1). Say what they would need there and which decision, instruction or publication could supply it. Assign the weak coordinate to `C.32.PAD`, `C.32.ADR`, `A.15`, `C.30.AD`, `C.32.ACS`, or another subject pattern. |
 | `GateByScale` | A value of `4` or `5` is treated as approval or certification. | Keep ADA as evaluation; use `A.21`, `A.10`, `B.3`, or governance patterns for gate, evidence, assurance, and enforcement claims. |
 | `NotTriggeredAsConvenience` | A difficult coordinate is marked not triggered to close the review. | Require a reason grounded in the declared use. If the coordinate is live, score it only when its basis is available; otherwise identify the missing source or judgement and leave the dependent value unestablished. |

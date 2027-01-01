@@ -25,9 +25,9 @@
     - [Cultural transmission and the development of capabilities](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference146---cultural-transmission-and-the-development-of-capabilities)
     - [Continuous engineering and sustaining operation](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference147---continuous-engineering-and-sustaining-operation)
     - [Physical possibility, construction, learning and the evolution of methods](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference148---physical-possibility-construction-learning-and-the-evolution-of-methods)
-    - [Work reduction and economic coordination](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference149---work-reduction-and-economic-coordination) — Will a cheaper process reduce total use? Can we cancel a shift or take more orders?
+    - [Work reduction and economic coordination](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference149---work-reduction-and-economic-coordination) — Will a cheaper process reduce total use? Can we cancel a shift, take more orders or invest in better tools?
     - [Customization and productization](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1410---customization-and-productization) — What can we prepare while the customer is still choosing? Who can make the next change?
-    - [Strategic, organizational and economic coordination of independent aims](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1411---strategic-organizational-and-economic-coordination-of-independent-aims) — Which projects belong together? What may each partner change? Who can assess the proposal independently?
+    - [Strategic, organizational and economic coordination of independent aims](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1411---strategic-organizational-and-economic-coordination-of-independent-aims) — Which projects belong together? What could change if search got cheaper? What may each partner change? Who can assess the proposal independently?
     - [Operational coordination across projects, processes, cases, queues and control](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1412---operational-coordination-across-projects-processes-cases-queues-and-control)
     - [Goals, commitments and the choice of work](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1413---goals-commitments-and-the-choice-of-work)
     - [Who does the work and who can change it?](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1414---who-does-the-work-and-who-can-change-it)
@@ -41,11 +41,12 @@
     - [Decision design](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1422---decision-design)
     - [Physical, mathematical and computational reasoning](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1423---physical-mathematical-and-computational-reasoning)
     - [Cultural evolution](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1424---cultural-evolution)
-    - [Representations and explanations for action](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1425---representations-and-explanations-for-action)
+    - [Representations and explanations for action](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1425---representations-and-explanations-for-action) — How do I put a formula into words or recover the mathematical argument from prose? [Explain a mathematical method in natural language](../../sections/09-part-c---kernel-extension-specifications/155-c-47---explain-a-mathematical-method-in-natural-language.md).
     - [Measurement, inverse inference and repair](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1426---measurement-inverse-inference-and-repair)
     - [Rhythm and movement](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1427---rhythm-and-movement)
     - [Observation, distributed state and viability](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1428---observation-distributed-state-and-viability)
     - [Cooperation between autonomous agents](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1429---cooperation-between-autonomous-agents)
+    - [Attention during work](02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1430---attention-during-work)
 - [What the names refer to](03-library-reference-2---what-the-names-refer-to.md)
 - [Why general Methods belong in Core](04-library-reference-3---why-general-methods-belong-in-core.md)
 - [Why these Suites form useful wholes](05-library-reference-4---why-these-suites-form-useful-wholes.md)
@@ -59,6 +60,7 @@
 - [Several relations, not one hierarchy](07-library-reference-6---several-relations-not-one-hierarchy.md)
   - [Connect structures through the result they must obtain](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference61---connect-structures-through-the-result-they-must-obtain)
     - [What did it contribute?](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference611---what-did-it-contribute)
+    - [Which replacements can we offer independently?](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference612---which-replacements-can-we-offer-independently)
   - [Interpret levels, layers and scales through their relations](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference62---interpret-levels-layers-and-scales-through-their-relations)
     - [Reason about the types used to model a domain](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference621---reason-about-the-types-used-to-model-a-domain)
     - [Unified term sheet for scales, layers and model abstraction](07-library-reference-6---several-relations-not-one-hierarchy.md#libraryreference622---unified-term-sheet-for-scales-layers-and-model-abstraction)
@@ -91,7 +93,7 @@
       - [How can I experiment without losing the chance to try something else?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7332---how-can-i-experiment-without-losing-the-chance-to-try-something-else)
       - [Which way of thinking should I learn?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7333---which-way-of-thinking-should-i-learn)
       - [What can I work out once and still change for myself?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7334---what-can-i-work-out-once-and-still-change-for-myself)
-    - [How will the reader know how to reason here?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference734---how-will-the-reader-know-how-to-reason-here)
+    - [How will the reader know how to reason here?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference734---how-will-the-reader-know-how-to-reason-here) — How can I explain a mathematical method in ordinary language? When should I teach another way to reason? [Short method for the writer](../../sections/09-part-c---kernel-extension-specifications/155-c-47---explain-a-mathematical-method-in-natural-language.md).
       - [A reasoning prerequisite of a presentation](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference7341---a-reasoning-prerequisite-of-a-presentation)
     - [What should I keep from an unsuccessful attempt?](08-library-reference-7---how-the-language-makes-connected-work.md#libraryreference735---what-should-i-keep-from-an-unsuccessful-attempt)
 - [A worked connection across the Library](09-library-reference-8---a-worked-connection-across-the-library.md)
@@ -133,6 +135,7 @@
       - [How to help with today's work and leave the next choice to the learner](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9321---how-to-help-with-todays-work-and-leave-the-next-choice-to-the-learner)
       - [Learning to choose and pass on a way of reasoning](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning)
         - [How can selection suggest a rival explanation?](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference93221---how-can-selection-suggest-a-rival-explanation)
+      - [How should we divide the next job after working with AI?](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9323---how-should-we-divide-the-next-job-after-working-with-ai)
     - [Human acquisition requires the person's learning work](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference933---human-acquisition-requires-the-persons-learning-work)
     - [AI acquisition requires a change in available execution](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference934---ai-acquisition-requires-a-change-in-available-execution)
     - [Common meaning is an achievement of joint work](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference935---common-meaning-is-an-achievement-of-joint-work)
@@ -146,6 +149,7 @@
     - [Choose the transformation by the difference it must make](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference941---choose-the-transformation-by-the-difference-it-must-make)
     - [A complete case beginning with successful delivery](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference942---a-complete-case-beginning-with-successful-delivery)
     - [Make the operation available to a person or a human–AI arrangement](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference943---make-the-operation-available-to-a-person-or-a-humanai-arrangement)
+      - [How to help another author build a synthesis](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9431---how-to-help-another-author-build-a-synthesis)
     - [Join different representations and make inquiry feasible in the company](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference944---join-different-representations-and-make-inquiry-feasible-in-the-company)
     - [Carry the contribution across organizations without inventing one common actor](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference945---carry-the-contribution-across-organizations-without-inventing-one-common-actor)
     - [Use success to construct the next problem and develop the means of development](10-library-reference-9---open-ended-development-belongs-across.md#libraryreference946---use-success-to-construct-the-next-problem-and-develop-the-means-of-development)

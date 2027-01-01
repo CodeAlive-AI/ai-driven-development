@@ -65,7 +65,7 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:6 - The table
 
-Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time. Before dropping several columns, try the reconstruction without all of them together. If you split the display, follow the argument across the split. Using what the reader will see, work out which entries from the separate parts could go together. Could a wrong combination fit the headings and references yet change the conclusion? Keep the identifying detail or the condition that rules it out. If the conclusion holds for every combination still possible, show why.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -143,9 +143,9 @@ Can the service owner use the monitoring report to accept this hour of service? 
 | **AP-2** | Scope label as licence | “Naming-only” or another row label is treated as permission. | The receiving-use claim and its evidence disappear. | Write the use conclusion separately. |
 | **AP-3** | `senseFamily` typing | One broad label is used instead of explaining the comparison. | Hidden kinds and relations remain unnamed. | State the intensional comparison and direct relation. |
 | **AP-4** | Temporal blur | Design descriptions and Work occurrences are treated as interchangeable. | MethodDescription and Work collapse. | Show the distinction and any actual relation through F.11, A.3, and A.15. |
-| **AP-5** | Loss denial | A relation is shown without its material limitation. | Readers over-transfer. | Add the loss and a concrete counterexample. |
+| **AP-5** | Loss denial | A relation is shown without its material limitation. | Readers over-transfer. | Show what the relation fails to preserve and why it matters here. Keep a counterexample that establishes the limit. Add one for illustration only if it helps readers recognise the limit. |
 | **AP-6** | Row CL | A minimum or average CL is computed across heterogeneous relations. | One number collapses unrelated claims. | Use optional CL only for its F.9 relation; assess the receiving use separately. |
-| **AP-7** | Overwide row | Many sources are added “for completeness”. | Differences hide and the entry cost rises. | Retain only answer-changing entries; split the display when needed without losing a required comparison. |
+| **AP-7** | Overwide row | Many sources are added “for completeness”. | Differences hide and the entry cost rises. | Retain the entries needed together for the answer or its grounds. Split the display when needed without losing a required comparison. |
 | **AP-8** | Minted paraphrase | A cell replaces the source expression with a new umbrella term. | Provenance and locality vanish. | Cite the exact local claim; put any selected designation in its own column. |
 | **AP-9** | Duplicate rows by wording | The same argument is repeated under different labels. | Readers infer distinct concepts where none were established. | Keep one comparison and let F.5 manage aliases. |
 | **AP-10** | Automatic transitivity | A–B and B–C are used to assert A–C. | Relation composition may not hold or may add loss. | State only relations whose composition is justified by their direct patterns. |
@@ -174,7 +174,7 @@ Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
+| Does the service meet the limit this hour under the revised agreement? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 
@@ -213,7 +213,7 @@ Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https
 
 ### F.7:14 - Migration notes
 
-1. **Relation changes.** Update the exact relation cell and re-evaluate only the receiving-use conclusions that depended on it.
+1. **Relation changes.** Update the exact relation cell. Reconsider the uses that relied on the old relation and those for which the change could supply or defeat a premise. Include questions left open for lack of that premise (§7).
 2. **New source.** Check its contribution to the comparison, including with other new material.
 3. **Local claim splits.** Replace the old entry with the relevant child claim or split the comparison.
 4. **Use widens.** Re-evaluate the new use directly; a former row label grants no promotion.
@@ -235,7 +235,7 @@ Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https
 
 * **RSCR-F7-E01 (relation drift).** A changed relation triggers re-evaluation of dependent use conclusions, not a global row score.
 * **RSCR-F7-E02 (sense split).** A split local claim leaves no ambiguous cell reference.
-* **RSCR-F7-E03 (use integrity).** No consumer treats a row label as licence outside the stated conclusion.
+* **RSCR-F7-E03 (use integrity).** Check each affected use. Do the row, the directions or a rule that consumes the row treat its label as permission beyond the stated conclusion? Trace what follows under the available conventions and remove any unsupported permission. To establish what a particular consumer did, examine the work in which they used the row.
 * **RSCR-F7-E04 (no stealth growth).** New entries create no silent relation, closure, or widened use.
 
 ### F.7:16 - Didactic distillation

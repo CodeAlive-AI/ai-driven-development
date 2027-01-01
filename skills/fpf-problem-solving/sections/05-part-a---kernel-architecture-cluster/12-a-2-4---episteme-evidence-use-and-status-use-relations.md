@@ -146,7 +146,7 @@ A.2.4 does not fill a missing direct governor with a generic status, evidence, w
 
 #### A.2.4:4.5 - Formal, empirical, causal, and status first uses
 
-Source labels such as `AxiomaticProofRole`, `ObservationEvidenceRole`, `MeasurementEvidenceRole`, `ModelFitEvidenceRole`, `CalibrationEvidenceRole`, and `BenchmarkEvidenceRole` are wording triggers. Recover the first-use classification or relation; the labels are neither local system-role kinds nor result kinds by spelling.
+Source labels such as `AxiomaticProofRole`, `ObservationEvidenceRole`, `MeasurementEvidenceRole`, `ModelFitEvidenceRole`, `CalibrationEvidenceRole`, and `BenchmarkEvidenceRole` are wording triggers. What would the recipient conclude from this source? Find the premise they would use and check which claim the source actually establishes ([A.10 §4.1](../07-cluster-a-v---constitutional-principles-of-the-kernel/07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md#a1041---start-with-the-relied-on-claim)). For a proof, match its assumptions and conclusion to the proposed use. A failed attempt to prove a claim may still settle that the submitted argument has a gap. For a measurement, trace what was observed to the property the decision turns on. Does the rule judge the reported range itself or the value of the property? For the latter, ask which values fit all the observations and conditions together ([C.16.IR §4.4](../09-part-c---kernel-extension-specifications/29-c-16-ir---determine-what-a-measurement-indication-can-resolv.md#c16ir44---test-what-is-resolved-for-the-receiving-question)). State what the source supports, rules out or leaves open for that claim. A label alone identifies neither a system-role kind nor a result kind.
 
 **Formal line.** Classify the proof, derivation, counterexample, theory note, or proof-result episteme against the named theorem and theory-version fence. The formal pattern contains the defining content for entailment, refutation, malformed-proof, timeout, or checker-failure results; C.2.1 is the pattern for the episteme that states the result.
 
@@ -298,7 +298,7 @@ An episteme may be used for several claims or governed statuses. State each evid
 
 ### A.2.4:12 - Lowering, Repair, and Refresh
 
-Lower an attempted A.2.4 use when the episteme is known but the target claim, scope, polarity, status value, time window, or provenance constraints are not recoverable. The lowered result may be source-finding, orientation, an evidence-needed note, a status-source request, or a narrowed reliance use.
+Limit the use when you cannot recover the target claim or governed status, or when a missing distinction in scope, polarity, value, time or provenance could change what the episteme warrants for that use (§§4.1–4.3). The lowered result may be source-finding, orientation, an evidence-needed note, a status-source request, or a narrowed reliance use.
 
 When the intended answer goes beyond evidence-use or status-use classification, obtain that answer through the direct pattern in §4.6–§4.7.
 

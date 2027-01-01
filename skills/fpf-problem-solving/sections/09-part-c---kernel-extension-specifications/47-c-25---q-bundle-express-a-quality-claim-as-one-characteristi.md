@@ -30,7 +30,7 @@
 
 ### C.25:1 - Problem frame
 
-Two providers can meet their targets while the receiving service misses its own. What did each provider establish, and what must hold together for the same recipient?
+Start with the quality claim about the subject as a whole. Which properties must hold together, on what occasion and by what rule? Two providers can each meet a target and still fail to supply the combination a receiving service needs.
 
 ### C.25:2 - Problem
 
@@ -131,10 +131,10 @@ The pattern biases authors toward explicit decomposition. It is better to publis
 
 | Anti-pattern | What it looks like | How FPF prevents it |
 |---|---|---|
-| **One-number `-ility`** | `Resilience = 82` with no declaration of what is being measured and what scope/scenario is intended. | `CC-C.25-2` requires a Q-Bundle when the family is composite. |
+| **One-number `-ility`** | `Resilience = 82` with no declaration of what is being measured and what scope/scenario is intended. | Fix the subject and ask what could still fail at that value (§13). If one Characteristic suffices, give its meaning, Scale and scope. Otherwise state how the necessary contributors combine (`CC-C.25-2`). |
 | **Scope as metric** | The claim treats wider applicability as a higher quality value rather than as a larger USM set. | `CC-C.25-3` keeps scope set-valued and non-CHR. |
 | **Mechanism equals quality** | Presence of a mechanism or certificate is reported as if it were the measurement itself. | `CC-C.25-4` keeps mechanism/status slots distinct from measures. |
-| **Ambiguous guard** | The reader cannot tell which coverage, thresholds, windows or mechanisms make the claim true. | Make those conditions and their kinds recoverable, in ordinary prose or explicit slots. |
+| **Ambiguous guard** | Readings allowed by the claim and its stated conventions differ over coverage, thresholds, windows or mechanisms. | Apply each reading to the same admissible arrangements (§13). State the conditions and their kinds in prose or explicit slots wherever the claim or its required grounds differ. |
 
 ### C.25:9 - Consequences
 
@@ -224,7 +224,7 @@ Ask which contributors can vary independently and what relates them in this use.
 
 #### C.25:14.2 - Mechanism and status are gating slots
 
-Redundancy may be required for resilience and certification for publication. Check those prerequisites separately from measured performance.
+Check the governing rule or promise for any mechanism or status it requires separately from measured performance. A passing reading can leave such a prerequisite open, as with required redundancy for resilience or certification for publication.
 
 #### C.25:14.3 - Declare windows that affect the claim
 
@@ -286,16 +286,16 @@ Keep measures distinct from mechanism and scope claims. A narrow claim carried b
 
 #### C.25:16.1 - For authors
 
-Start with what the recipient expects to achieve. Trace how the proposed or existing system could deliver that result. What would a failure look like under those conditions? If a measure is proposed, could the failure occur even at its target value? For a service, follow one request and vary a step the figure leaves out. Include any failure the reader already needs to distinguish. Identify the bearer, claim and ReferenceScheme (§4.2). Use §13 to choose the smallest sufficient account. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
+Start with what the recipient needs to decide. Identify what is to have the quality, the claim and the ReferenceScheme (§4.2). For the content of a promise, compare the conditions and scope of its clauses. Where must they hold together? For an account, trace what its statements let the reader establish and on what grounds. To judge what a system could deliver, trace how it would produce the required result. For each claim, ask how it could fail under the stated conditions. If a measure is proposed, could the failure occur even at its target value? For a service, follow one request and vary a step the figure leaves out. Include any failure the reader already needs to distinguish. Use §13 to omit contributors while the remaining account still supplies the answer and its required grounds. To claim a minimum size, specify what counts towards size and rule out smaller admissible accounts. Add a gate, evidence relation, proxy, publication or assurance result only for a use that needs it.
 
 #### C.25:16.2 - For assessors
 
-Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. Find out which combination was actually used. Apply §20 to the resulting account.
+Hold the supplied claim true. Can the recipient still fail? Look for different configurations, windows or requests behind the figures. To challenge a guarantee, work out whether any such combination is allowed and can cause the failure. To assess a past result, check what the records establish about the combinations used. Do the bounds in §19.3 already settle it? Trace individual requests when their identity or the remaining uncertainty matters. Apply §20 to the resulting account.
 
 
 #### C.25:16.3 - For gate designers and assurance leads
 
-For *resilience must be high*, trace whose work might fail under a disturbance and what they must still be able to do (§16.1). Use that to propose limits and check which limits govern acceptance here (§19.2). Leave unused slots out.
+Recover what the gate decides and which conditions are already in force (§19.2). To propose a missing limit, trace what the recipient must be able to do and where the proposed quality could fall short (§16.1). For *resilience must be high*, establish what work must continue or resume under which disturbance. Leave unused slots out.
 
 ### C.25:17 - Repair and Boundary Notes
 
@@ -388,7 +388,7 @@ Before losing access, check which changes in use or in the acceptance rule the n
 1. Could one Characteristic settle this use? Could a different case with the same figure change the answer or its required justification?
 2. Have scope, mechanisms, status and measures kept their distinct roles?
 3. Do the needed contributors hold together on the right bearer and occasions? What does the source leave open?
-4. Can the reader apply the gate without the family label or a report-only proxy?
+4. Set the family label and any report-only proxy aside. Apply the governing rule to the supported conditions (§19.2). What follows, and which conditions, if any, still need evidence?
 5. If the comparison needs a semantic correspondence across different interpretation bases, have you tested the F.9 Bridge predicate and checked the proposed use separately (§18.3)?
 
 ### C.25:20a - Viability-envelope, quantum-like, and temporal-claim relation note
@@ -401,7 +401,7 @@ For proposed regulation, identify the intervention and which constraint each pre
 
 Useful outputs:
 
-- one `C.2.1` quality-claim episteme with Q-Bundle-shaped content when the issue is quality decomposition;
+- one `C.2.1` quality-claim episteme stating one Characteristic on its Scale when that suffices, or a Q-Bundle when the recipient must distinguish several contributors (§13);
 - a `C.26.3` supported envelope diagnosis or conditional regulation proposal, with the grounds required by that result;
 - a `C.27` assessment in prose or on a card when an intervention is said to change a rate, recovery or cadence. State the effort, window and resistance where they matter.
 

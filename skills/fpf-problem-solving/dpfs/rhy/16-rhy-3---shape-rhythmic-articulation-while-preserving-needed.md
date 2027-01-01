@@ -44,7 +44,7 @@ Keep the shape of the articulation, including preparation, its most salient chan
 
 #### RHY.3:4.3 - Add one articulation and inspect both results
 
-Choose a manageable passage containing both contributions. Examine a suitable existing performance or, if a trial is needed, add the articulation to the continuing activity. Check whether the required property persists, whether the articulation can be distinguished, and what the combination permits.
+Choose a manageable passage containing both contributions. Work out what the articulation and the carrier require from the same means at the same time (§4.5). If they require incompatible movements of the same part, this arrangement fails. For a question about performance, examine a suitable existing passage or, if a trial is needed, add the articulation to the continuing activity. Check whether the required property persists, whether the articulation can be distinguished, and what the combination permits.
 
 Where continuity fails, locate the interruption. Did the gesture take away a movement needed to sustain the sound, brush or weight transfer? Has another performer taken over? If the two actions compete, try reducing the articulation. If it loses its character before continuity returns, change how it is produced or who supplies it. In a dance, a partner might supply the accent while the dancer completes the transfer.
 
@@ -62,7 +62,7 @@ Report which combinations the evidence supports under the stated conditions, the
 
 For performance or practice, say what must continue, what may vary and what would indicate failure. For example, “Keep the underlying sound through the accent and leave the next sweep available.”
 
-Qualify a successful trial to the conditions in which the passage was performed. When a player needs a technique, practise it and restore it in the whole activity. If two actions work separately and interfere in combination, locate the source of interference before choosing a remedy. Practice can develop the player's coordination. An actuator limit or a conflict over a shared resource can require a change of control, equipment or allocation. For a proposed arrangement, establish whether its means meet the joint demand. For a claim about an actual passage, use evidence of how its required contributions worked together.
+Qualify a successful trial to the conditions in which the passage was performed. When a player needs a technique, practise it and restore it in the whole activity. If two actions work separately and interfere in combination, locate where they first get in each other’s way. What would each explanation require you to change? Keep a correction you can justify under all of them. Find out more where the choice still depends on the cause. Practice can develop the player's coordination. An actuator limit or a conflict over a shared resource can require a change of control, equipment or allocation. For a proposed arrangement, establish whether its means meet the joint demand. For a claim about an actual passage, use evidence of how its required contributions worked together.
 
 When the performance additionally requires a regular pulse with a changing choice of accents, use RHY.11:4.4.1 to construct that coordination. Retaining contact alone leaves the pulse period and accent placement unsettled. RHY.12:4.2.1 derives a player's practice from the joint action the passage requires.
 

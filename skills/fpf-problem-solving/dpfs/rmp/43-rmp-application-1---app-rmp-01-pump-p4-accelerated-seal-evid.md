@@ -25,7 +25,7 @@ For the research branch, state the receiving use, the proposed revision to the m
 
 The RMP.2 case begins with the rival mechanisms and an overall wear index. Two qualified references have the same index but different mechanisms. Matching index values therefore fails to identify a matching mechanism. The test can still measure wear for its ordinary purpose.
 
-The laboratory has a mechanism-sensitive surface or chemical signature with a qualified interpretation. Compare accelerated and field-representative conditions while preserving material identity, assignment and the qualified damage range. Follow the operation on the reference records. State what agreement, discrepancy or an uninterpretable signature would establish. If material correspondence or signature discrimination is missing, identify the affected inference. Select the design when its informative result is attainable and warrants the work.
+If no indicator is supplied, follow the rival mechanisms to a point where they could leave different traces. Establish what a qualified measurement there could tell you under both conditions (RMP.2 §4.4). Here the laboratory has a mechanism-sensitive surface or chemical signature with a qualified interpretation. Compare accelerated and field-representative conditions while preserving material identity, assignment and the qualified damage range. Follow the operation on the reference records. State what agreement, discrepancy or an uninterpretable signature would establish. If material correspondence or signature discrimination is missing, identify the affected inference. Select the design when its informative result is attainable and warrants the work.
 
 
 

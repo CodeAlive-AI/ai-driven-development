@@ -80,7 +80,7 @@ Every persisted, compared, aggregated or published C.16 measurement coordinate m
 
 Each bullet below names one exact Characteristic and Scale family. A DHC use selects only the coordinates needed by its question.
 
-1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To assess the ability to reproduce a body of work, turn the question around. Hold the team fixed across the claims, with the preparation and help its proposed work allows. For each team apply the stated replication test across the claims, then count the teams that pass it for the body of work. If only the success count per claim survives, [C.2.2 §4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
+1. **ReproducibilityRate** — ratio in `[0,1]`, Unit `replicated_claims/tested_claims`, for a nonempty tested population. Identify which claims were actually tested and how they entered the denominator. If several teams tried the same claim, say which results suffice to count it once. Declare the protocol, independent-team condition, source corpus or cohort and time window. A higher ratio means a greater share replicated among the claims tested. An estimate for a wider population also needs grounds for extending the result to the untested claims. To find teams that reproduced a body of work, turn the question around. Hold the team fixed across the claims, recover its preparation and help, and count the teams passing the stated test for that body of work. For a future assignment, trace what each success required. Will the same help, skills and conditions be available? Check that the team could undertake the required replications together within the agreed limits. A team may have used the same allowance on separate occasions. If only the success count per claim survives, [C.2.2 §4.3.1](04-c-2-2---reliability-r-in-the-f-g-r-triad.md#c22431---who-passed-enough-tests) gives the possible and guaranteed numbers meeting a threshold and the further information needed to nominate a team. That calculation requires a common set of teams and tests with binary outcomes. An unattempted replication can leave the outcome open.
 
 2. **FormalRecognitionStatus** — nominal by default. Values such as `none`, `draft`, `approved`, `withdrawn`, or another lifecycle vocabulary belong to one named standards body and exact status scheme. Use an ordinal only when that scheme itself supplies a lawful order. There is no general `de facto < de jure` ladder and no default health polarity.
 
@@ -94,7 +94,7 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 7. **ClaimsPerArtifact** — ratio; Unit `claims/artifact`, with exact claim segmentation and nonempty artifact population. It measures claim breadth or packing, not support density. Declare a target band when the use needs one; no universal monotone health polarity applies.
 
-8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. It has no universal monotone health polarity.
+8. **SupportAnchorsPerClaim** — ratio; Unit `anchors/claim`, with exact anchor admissibility and segmentation into a nonempty set of claims. It measures support-anchor density, not claim size. For coverage of a finite set, count the distinct claims in scope reached by admissible anchors. Every claim has at least one if and only if that count equals the number of claims in scope. Extra anchors on one claim can raise the average while leaving others without any (§6.2). It has no universal monotone health polarity.
 
 9. **TraditionShareEntropy** — How uncertain is the tradition of one randomly selected contribution? For mutually exclusive, exhaustive categories with shares `pᵢ`, average the information `−log₂ pᵢ` over the draw. This gives Shannon entropy `−Σ pᵢ log₂ pᵢ` bits over positive shares. For a fraction of the maximum divide by `log₂ K` for a fixed set of `K > 1` categories. Hold the population definition, categories, log base and normalization fixed. Higher entropy means greater dispersion on that scale.
 
@@ -106,7 +106,7 @@ Each bullet below names one exact Characteristic and Scale family. A DHC use sel
 
 A discipline-health use may add these coordinates when its question needs them. They do not become evidence, assurance, gate, release, Work, or project-authority results.
 
-11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. Start with what the engineer has to establish. Trace the stated justification in the material available to the intended reader. Try the inference. Which premises and steps can the reader recover there or from their professional knowledge? Identify any you had to add. A different argument can justify the same conclusion without recovering the one under review. Cite the direct pattern and rule and say how much of the argument that reader could recover.
+11. **EngineeringClaimJustificationRecoverability** — ordinal, polarity higher-is-more-recoverable. It asks whether the exact construction, source, model, lens, or relation carrying an engineering claim's force can be recovered for the intended use. Start with what the engineer has to establish. Trace the stated justification in the material available to the intended reader. Fix the preparation and conventions the engineer can rely on. Reconstruct each inference from those and the available material. Identify any premise or step you had to supply. If the material admits different readings of the stated justification, report what follows on all of them and what remains unsettled. Failure to find a step alone does not show that it is unavailable. A different argument can justify the same conclusion without recovering the one under review. Cite the direct pattern and rule and say how much of the argument that reader could recover.
 
 12. **SemioSubstitutionPressure** — ordinal or ratio as separately declared, polarity lower-is-less-substitution-pressure. It asks how often a representation, fluent wording, record, dashboard, view or source chain is mistaken for its engineering subject, relation or claim. Choose occasions independently of reported mistakes. For each occasion, compare what the representation establishes with the inference actually drawn. To assess unaided judgement, recover the response before any hint. For ordinary use include the help available then. Check the grounds the practitioner actually used, including independent sources. For a rate, count established substitutions under the declared rule and give the denominator. Keep unclear cases unresolved (§4.1, item 3). Wording alone can show a risk.
 
@@ -163,7 +163,7 @@ For example, count a claim as replicated if at least one independent team reprod
 
 #### C.21:6.2 - Biomedicine: evidence resolution without ratio substitution
 
-An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents. For replication, choose the tested claims, independent cohorts and 36-month window used by `ReproducibilityRate`.
+An editor asks whether the corpus lets a reviewer locate support for each biomedical claim and how much support is cited. Choose the unit and the relation before asking for a count. `EvidenceUnitResolution = claim` under `ClinicalClaimSegmentation-3` says where support can be attached. `SupportAnchorsPerClaim = 2.4 anchors/claim` gives an average across the declared corpus. The same average can occur when some claims have no anchor, so inspect the claim-to-anchor links if coverage of every claim matters. Counting claims per artifact answers a question about documents.
 
 #### C.21:6.3 - Software performance engineering: explicit cross-local use
 
@@ -175,13 +175,13 @@ Count that directed relation once in the numerator of AlignmentDensity and the c
 
 #### C.21:6.4 - Decision-making: entropy and concentration stay separate
 
-For two independent selections of work, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
+For two independent selections of work from the same distribution, the chance of encountering different traditions is `1 − HHI`. For the expected information in the tradition of a single draw, use entropy (§4.1). Here the category set stays fixed at three.
 
 **Both HHI and entropy can increase.** If the shares change from `1/2, 1/2, 0` to `3/4, 1/8, 1/8`, the leading share alone contributes `9/16` to HHI, above the old `1/2`. HHI reaches `19/32`, so the probability of drawing different traditions falls to `13/32`. The third tradition now has a share and entropy rises. Before the common normalization, `3 − (3/4) log₂ 6 > 1` bit because `6³ < 2⁸`.
 
 #### C.21:6.5 - Evolutionary architecture: banded disruption
 
-`DisruptionBalance` is computed over one declared corpus and method edition. The result is interpreted against an explicit target band and distance rule; a higher raw value is not automatically healthier. Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
+`DisruptionBalance` is computed over one declared corpus and method edition. Suppose the receiving policy prefers smaller distance to a target band, measured by the gap to its nearest edge outside the band and zero inside it. A rise that leaves the reading below the band improves its standing. The same rise starting above the band makes it worse. Use the band's actual distance rule (§4.2). Architecture decision records and fitness tests remain inputs or neighboring objects, not evidence that the field itself is healthy.
 
 ### C.21:7 - Making a health claim
 
@@ -224,7 +224,7 @@ C.21 counters dashboard, standard-status, popularity, and pseudo-precision bias.
 * Making a comparison that relies on semantic correspondence between distinct local senses without the obtaining F.9 relation and its use/loss basis.
 * Ordering formal status and adoption on one universal maturity ladder.
 * Calling `claims/artifact` and `anchors/claim` alternative Units of one Characteristic.
-* Writing `<entropy/HHI>` as if either formula produced the same reading.
+* Writing `<entropy/HHI>` as if either formula answered both questions. For uncertainty about one draw use entropy. For the chance that two independent draws from the same distribution belong to the same tradition, use HHI (§4.1, items 9–10).
 * Treating a definition set, method description, Work record, series, dashboard row, or publication carrier as the measurement result.
 * Requiring publication and assurance machinery before one useful health claim exists.
 
@@ -248,7 +248,7 @@ Discipline health has multiple dimensions. Reproducibility, formal recognition, 
 | Fortunato et al. (2018) and Wu, Wang, and Evans (2019) disruption-index work | Citation-based disruption and consolidation distinguish kinds of contribution within a declared corpus and method. Any preferred target band is a separate choice for the receiving use. | Disruption is not quality, truth, safety, or usefulness by itself. |
 | Standards lifecycle and ecosystem-adoption practice | Formal recognition and observed adoption are separate. | Official status, popularity, and convergence do not prove one another or SoTA. |
 | Plural-tradition and relation-mapping practice | AlignmentDensity counts exact obtaining directed relations with visible loss. | A relation count is not universal language, consensus, or authority. |
-| Diversity measurement practice | Entropy and concentration retain their separate constructions and directions. | Similar labels do not make their Scales interchangeable. |
+| Diversity measurement practice | For one draw, average the information in its tradition to obtain entropy. For two independent draws from the same distribution, add the squared shares to obtain the probability of a match in tradition (HHI). Both measures can rise together (§4.1). | Similar labels do not make their Scales interchangeable. |
 
 ### C.21:13 - Relations
 
@@ -263,7 +263,7 @@ Minimal DHC claim
   Discipline: <exact discipline>
   Intended use: <question or action>
   ClaimScope: <where the claim holds>
-  Characteristic(s) and Scale(s): <definitions needed for this question>
+  Characteristic(s) and Scale(s): <definitions and what the readings distinguish for this question (§0)>
   For a joint claim: <what connects the observations for the relevant units and period, or a sufficient bound>
   Comparison or observation basis: <population/corpus/cohort/window>
   Ordinary result: <answer, grounds and limits>

@@ -61,7 +61,7 @@ Search the Keywords & Search Queries column for the performance, teaching, pract
 | :--- | :--- | :--- | :--- | :--- |
 | 1 | [MDPE.8 - Characterize the Music-or-Dance Work, Methods, and Change Question](19-mdpe-8---characterize-the-music-or-dance-work-methods-and-ch.md) |  Stable  | *Keywords:* performance, practice, Method, style, material, medium, performing whole, change question. *Queries:* "What is changing in this music or dance project?" "Does the difficulty concern performed Work, capability, a reproducible practice, or its supporting environment?" Identify the subject and the contributions it requires or that were made together. Use that distinction to frame the engineering question or determine what evidence answers it. | FPF A.15.1, A.3.2, C.32.MWA |
 | 2 | [MDPE.1 - Frame a Music-or-Dance Work, Practice, Style, or Medium Project](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md) |  Stable  | *Keywords:* creation brief, piece, performance project, practice development, style line, festival, school, medium. *Queries:* "What result should this music or dance project produce, for whom and at what scale?" "Are several linked briefs needed for different subjects?" Frame the bounded project, intended use, conditions, and success questions so later creation, realization, and observation concern the same undertaking. | MDPE.8; FPF A.15.6, C.11 |
-| 3 | [MDPE.21 - Design How a Music-or-Dance Style Is Produced and Reproduced](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md) |  Stable  | *Keywords:* style development, production, reproduction, variant, performer, teaching, recognition, selection, cultural architecture. *Queries:* "How will later performers produce and receivers recognize the intended distinctions?" "Which different arrangements could sustain that style across performances and changed conditions?" Examine how the methods, capabilities, retained material and support sustain the style across performances. Assess an existing or proposed arrangement, and compare alternatives when the question calls for it. If a change is needed, identify what to change. Select a test when it is feasible and its expected contribution warrants the work. | MDPE.8, MDPE.1; FPF C.32.MWA, C.36 |
+| 3 | [MDPE.21 - Design How a Music-or-Dance Style Is Produced and Reproduced](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md) |  Stable  | *Keywords:* style development, evolutionary stylistics, eco-evo-devo, production, reproduction, variant, performer, teaching, recognition, selection, cultural architecture. *Queries:* "How can choices made in a scene shape what the next musicians or dancers learn?" "How will later performers produce and receivers recognize the intended distinctions?" "Which different arrangements could sustain that style across performances and changed conditions?" Examine how the methods, capabilities, retained material and support sustain the style across performances. Assess an existing or proposed arrangement, and compare alternatives when the question calls for it. If a change is needed, identify what to change. Select a test when it is feasible and its expected contribution warrants the work. | MDPE.8, MDPE.1; FPF C.32.MWA, C.36 |
 | 4 | [MDPE.24 - Decide Whether a Music-or-Dance Practice Has Formed a New Whole](22-mdpe-24---decide-whether-a-music-or-dance-practice-has-forme.md) |  Stable  | *Keywords:* new practice, style line, new whole, scene, event system, persistence, architecture, reidentification. *Queries:* "Can the producers promise their sessions independently?" "Which organization already supported this practice, and when, if known, did it form?" "Can the existing scene or arrangement still explain the result that matters?" For a known prior whole, test whether it still carries the claim. To identify a whole for the first time or establish a different one, examine its construction and kind. For a project, derive candidate boundaries from the practice to be sustained and compare the arrangements the participants could use. | MDPE.21, MDPE.12; FPF A.1, B.2, C.36 |
 
 **Part II - Performance Possibilities and the Performing Whole**
@@ -108,13 +108,23 @@ Search the Keywords & Search Queries column for the performance, teaching, pract
 | 27 | [MDPE.20 - Forecast How a Music-or-Dance Practice May Develop](45-mdpe-20---forecast-how-a-music-or-dance-practice-may-develop.md) |  Stable  | *Keywords:* practice development, forecast, trajectory, mechanism, cultural change, observation, competing explanation, revision. *Queries:* "How might this practice develop through different mechanisms?" "What preparation or continuation is supported now, and what would justify further observation?" Give the developments supported for the specified population and horizon, or establish what a prior forecast said and what grounds it had. For an empirical update, identify the observation, what it supports or leaves open and its transfer limits. When a response is needed, distinguish advice from a decision made within the relevant authority. Select optional observation only when it can improve the answer enough to justify the work. | MDPE.12, MDPE.16; FPF B.5.2, A.3.3, C.28, C.11, B.3.4 |
 | 28 | [MDPE.7 - Choose the Next Music-or-Dance Development Work](46-mdpe-7---choose-the-next-music-or-dance-development-work.md) |  Stable  | *Keywords:* next development Work, choice, probe, refusal, rehearsal, intervention, opportunity cost, current evidence. *Queries:* "Which action should we recommend or choose for this project, or what was recommended or decided on the earlier occasion?" "Would a trial, a repair, or keeping a branch available help most, or does a different question need an answer?" Use relevant performance, capability, transmission, support or development results to assess the choice. The outcome can select work, reject the options, select a worthwhile probe or identify a different question. Establish who can decide when a decision is required. | MDPE.12, MDPE.15, MDPE.20; FPF C.11, C.24 |
 
+## Links from earlier editions
+
+### “MDPE.21:2.3 - Find what currently reproduces the predecessor”
+
+[MDPE.21:2.3 - Find what sustains or impedes the intended recurrence](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md#mdpe2123---find-what-sustains-or-impedes-the-intended-recurrence).
+
+### “MDPE.17:4.4 - Stop when source material does not yet yield a reusable Method”
+
+[MDPE.17:4.4 - Find out what a project account supplies before planning transmission](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md#mdpe1744---find-out-what-a-project-account-supplies-before-planning-transmission).
+
 # Music and Dance Practice Engineering Principles Framework Readme
 
 ## Practical entries
 
 Use the [Table of Contents](_index.md#table-of-contents) for a direct specialist question. The entries below show how to combine methods and when a local answer suffices.
 
-For the shared language and its music and dance profiles see the [Architectural Reference](01-music-and-dance-practice-engineering-principles-framework-ar.md). To compare a scored entrance with what sounded, use the score and an identifiable recorded entrance. If a collaborator interprets them, ask for the explanation in performers’ terms. Which cue a player actually followed takes evidence of their performance.
+For the shared language and its music and dance profiles see the [Architectural Reference](01-music-and-dance-practice-engineering-principles-framework-ar.md). To compare a scored entrance with what sounded, match the score to evidence of that entrance that preserves the difference you are checking, such as an identifiable recording. If a collaborator interprets them, ask for the explanation in performers’ terms. Which cue a player actually followed takes evidence of their performance.
 
 ### MDPE-CARD-STYLE-DEVELOPMENT — Develop a new style without mistaking one showcase for a maintained practice
 
@@ -123,6 +133,8 @@ For the shared language and its music and dance profiles see the [Architectural 
 - **First useful result or blocker:** A bounded practice-development question and a supported assessment or choice of arrangement for the intended recurrence. Identify any missing participant, capability, decision authority, permission or support. Specify a representative test when its attainable contribution warrants its cost.
 - **Start with:** [MDPE.8](19-mdpe-8---characterize-the-music-or-dance-work-methods-and-ch.md) to distinguish the subjects being changed, [MDPE.1](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md) to frame the project, and [MDPE.21](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md) when different ways to produce and reproduce the intended practice need comparison.
 - **Stop or return:** Finish when the evidence supports the requested assessment, recommendation or local decision, including retention of the current arrangement. Return when an observed performance, changed participant, or support condition defeats the selected arrangement.
+
+Start with what other participants must be able to do again. Trace how the original performers made that possible. Which parts of their preparation, cues or support would be missing next time? Try another way to supply the missing contribution and check what the performers could then do together.
 
 In the [constructed social-dance and live-music case](48-mdpe-application-1---a-constructed-social-dance-and-live-mus.md), a successful showcase by one pair and a live coder leaves open whether new partners can follow each other at a monthly event. MDPE.8 separates the recurring practice from the show and a possible later style. MDPE.1 limits the project to twenty minutes. Through MDPE.21 the team identifies what the showcase lacks for social use — rotating partners, readable timing, suitable sound and floor, a host and a chance to practise again.
 
@@ -134,14 +146,14 @@ With [MDPE.7](46-mdpe-7---choose-the-next-music-or-dance-development-work.md) th
 
 ### Renew a shared practice across participation, teaching and recognition
 
-A school may teach more demanding material while its participants lose time, access or willing partners for the occasion they came to enjoy. [MDPE.25 - Renew a Shared Music or Dance Practice](42-mdpe-25---renew-a-shared-music-or-dance-practice.md) starts from that receiving participation and constructs an attainable arrangement across teaching, recognition and provision.
+A school may teach more demanding material while its participants lose time, access or willing partners for the occasion they came to enjoy. [MDPE.25 - Renew a Shared Music or Dance Practice](42-mdpe-25---renew-a-shared-music-or-dance-practice.md) starts from that receiving participation and constructs an attainable arrangement across teaching, recognition and provision. Trace who loses the chance to participate and where. If admission depends on a skill, try to find a way to take part successfully without it. Check what would happen to those who rely on the existing arrangement.
 
 In its [complete Mara case](42-mdpe-25---renew-a-shared-music-or-dance-practice.md#mdpe2551---a-complete-constructed-case-the-evening-that-became-a-qualification-course), the organizers make 150 minutes of the four-hour event available for social participation, retain a bounded challenge and change an entry criterion that excluded a useful small variation. Closing the side studio displaces the parallel class. Check its commitments before changing the main-floor timetable. Finish with the supported arrangement, or explain what a proposal would still require. Use MDPE.14 alone when a bounded conflict decision is all that is needed.
 
 ### MDPE-PERFORM — Create alternatives and prepare a performing whole
 
-- **Situation:** An attractive arrangement or movement candidate works in a rendering or isolated demonstration, but its live performer and coordination demands remain unsettled.
-- **Question:** Which candidate can serve the intended performance, and does any relation need repair before we rely on it?
+- **Situation:** You need a way to perform a passage. You may already have a promising rendering or demonstration and still need to know what the performers would have to do together.
+- **Question:** What alternatives could you devise, which could serve the intended performance and what might need repair?
 - **First useful result or blocker:** A comparison adequate for the intended use. It can support keeping a candidate, revising it, preserving different versions for different uses or ruling it out, or show what the available evidence cannot settle. For an open question, identify the performer, condition or observation needed to answer it.
 - **Start with:** [MDPE.9](23-mdpe-9---generate-and-compare-music-or-dance-performance-can.md) with the intended use from [MDPE.1](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md). If the candidate is already selected, use its existing capability and interaction assessment where sufficient. For a consequential capability question use [MDPE.10](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md). For a question about the configuration use [MDPE.3](27-mdpe-3---configure-and-coordinate-a-music-or-dance-performin.md).
 - **Stop or return:** Stop when the creation or performance question is answered. A changed venue, instrument, performer, or receiving use reopens the contribution that depends on that condition.
@@ -150,15 +162,17 @@ MDPE.9's constructed music example compares three arrangements for singer, clari
 
 Suppose that rehearsal shows that the dense version masks the answers, the sparse version preserves the desired space, and the generated responses arrive too late for the intended exchange. Those observations give grounds to reject the first candidate for this use, keep an acoustic version and return the generated responses for revision. For a further electronic trial, the musical requirement and failed timing relation guide [MDPE.3:4.7](27-mdpe-3---configure-and-coordinate-a-music-or-dance-performin.md#mdpe347---antiphonal-ensemble-cue-late-response-and-acoustic-recovery). Its constructed continuation realizes a visible readiness cue, a cutoff for the current electronic answer and an acoustic fallback, then follows their joint trial to a bounded rehearsal decision. If a performer cannot make the required response even with an adequate cue and setup, MDPE.10 addresses that capability instead.
 
-[MDPE.11](29-mdpe-11---interpret-or-shape-music-or-dance-material-while-p.md) concerns how musicians realize the prepared material and steer its permitted live variation. In the joint trial in MDPE.3:4.7 the musicians sustain the exchange with an acoustic answer when generation is late. Retain that fallback with the conditions under which they used it. MDPE.5 asks whether production and presentation let the intended recipients encounter the same musical relation. A successful monitor mix for the performers can still leave the audience unable to hear the answers.
+[MDPE.11](29-mdpe-11---interpret-or-shape-music-or-dance-material-while-p.md) concerns how musicians realize the prepared material and steer its permitted live variation. Find the first action you would have to prepare differently. If you cannot yet tell which continuation to take, can you keep the alternatives open or play something that fits all the replies still possible? Check what your partners will be able to tell from that action.
 
-To find another way through the passage, ask what the answer does for the singer and when the players first need to do different things. Work back from the next call. Which endings leave time for breath, which entries can lead to those endings and which choice can the players make with the cues they have? Use [MDPE.9 §2.2](23-mdpe-9---generate-and-compare-music-or-dance-performance-can.md#mdpe922---produce-materially-different-candidates) to build the alternatives.
+In the joint trial in MDPE.3:4.7 the musicians sustain the exchange with an acoustic answer when generation is late. Retain that fallback with the conditions under which they used it. MDPE.5 asks whether production and presentation let the intended recipients encounter the same musical relation. A successful monitor mix for the performers can still leave the audience unable to hear the answers.
+
+To invent an alternative, try leaving out a part. What would the other performers or the audience lose? Try moving that contribution to another part and check what the move frees or displaces. In the antiphonal passage, ask what the answer does for the singer and when the players first need to do different things. Work back from the next call. Which endings leave time for breath, which entries can lead to those endings and which choice can the players make with the cues they have? Use [MDPE.9 §2.2](23-mdpe-9---generate-and-compare-music-or-dance-performance-can.md#mdpe922---produce-materially-different-candidates) to build the alternatives.
 
 If the next venue changes audibility or latency, use [MDPE.6](36-mdpe-6---choose-whether-and-how-to-use-a-music-or-dance-resu.md) to decide whether the existing result can be used, revised, or branched for that venue. If the new conditions defeat the earlier assessment for this venue, identify the affected cue, sound relation or receiving use. Retain the original result at its supported scope and obtain a repair when the intended use requires it. A working acoustic branch can remain available while the electronic branch is revised. A later performance also requires available musicians and equipment.
 
 ### MDPE-TRANSFER — Move a practice to new conditions and keep it reproducible
 
-- **Situation:** Learners can repeat a taught coordination with the teacher but cannot use it with unfamiliar partners, and a school wants to rely on the practice beyond the present class.
+- **Situation:** A school wants to rely on a practice beyond the present class. Learners may have difficulty with unfamiliar partners, or you may still have to find out what they can do there.
 - **Question:** What transferred, what still depends on the teaching situation, and which result is needed for the school's next commitment?
 - **First useful result or blocker:** The relations the receiving version must preserve, what the evidence establishes about that use and any missing capability, source content, partner or support that limits the answer.
 - **Start with:** [MDPE.6](36-mdpe-6---choose-whether-and-how-to-use-a-music-or-dance-resu.md) for the changed conditions and [MDPE.17](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md) for receiving performance. Use [MDPE.23](34-mdpe-23---develop-and-test-music-or-dance-recognition-capabi.md) when the uncertainty concerns recognition rather than the movement that follows.
@@ -166,9 +180,9 @@ If the next venue changes audibility or latency, use [MDPE.6](36-mdpe-6---choose
 
 Suppose the teaching team wants learners to use two already taught partner-coordination variants with unfamiliar partners. MDPE.6 compares the class with that receiving use. The partners must be able to read each other’s timing and contact. Their use of teacher labels and a fixed exercise order can vary. The team can choose a receiving version of the teaching arrangement that varies those conditions while retaining the original class for learners who still need its support.
 
-With MDPE.17, trace what dancers perform to the teaching or demonstration they used. Can they recognise the cue and still fail to respond? In the [constructed recognition case](34-mdpe-23---develop-and-test-music-or-dance-recognition-capabi.md#mdpe2342---a-multidance-recognition-transfer-trial) for MDPE.23 the first block gives ten timely spoken choices in twelve trials with partners and music new at entry. With the same material and a rapid switch before the cue, only seven qualify. At the local threshold of ten, proceed to supported movement in the first condition. Hold back rapid switches. Those counts decide neither fluency nor the cause of the difference. Check what each dancer could hear, see or feel and whether the cue left time to move (MDPE.3). If they chose correctly and still could not act with enough time, use MDPE.10.
+With MDPE.17, start with a choice the dancers will face. What could the lesson or demonstration help them notice and do before that choice? For an account of transfer, establish what they had access to, what they used and what else could explain their performance. Can they recognise the cue and still fail to respond? In the [constructed recognition case](34-mdpe-23---develop-and-test-music-or-dance-recognition-capabi.md#mdpe2342---a-multidance-recognition-transfer-trial) for MDPE.23 the first block gives ten timely spoken choices in twelve trials with partners and music new at entry. With the same material and a rapid switch before the cue, only seven qualify. At the local threshold of ten, proceed to supported movement in the first condition. Hold back rapid switches. Those counts decide neither fluency nor the cause of the difference. Check what each dancer could hear, see or feel and whether the cue left time to move (MDPE.3). If they chose correctly and still could not act with enough time, use MDPE.10.
 
-Use the dancers’ performances to identify the variant they enacted. They may have used the demonstration without owing their success to it. Keep a variation of their own when it preserves the needed relations. To find out whether they can teach the choice, watch what they leave a new partner to discover and how that partner responds when the old answer would fail ([MDPE.10](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md)).
+Use the dancers’ performances to identify the variant they enacted. They may have used the demonstration without owing their success to it. Keep a variation of their own when it preserves the needed relations. To see what choice a lesson leaves open, set aside the cue the dancer is to recognise. Combine the instructions, the known order or balance of the exercises and what the dancer could already tell from earlier turns. Which answers, if any, could they work out in time from those clues together (MDPE.23 §2.2)? To assess the dancers’ ability to teach the choice, look for how they leave it to the partner and how the partner responds when the old answer would fail ([MDPE.10](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md)).
 
 Could another teacher continue the practice? [MDPE.18](38-mdpe-18---build-usable-music-or-dance-cultural-memory-and-li.md) identifies what recordings, descriptions and testimony convey and which bodily relations they omit. [MDPE.19](39-mdpe-19---decide-whether-a-music-or-dance-variant-can-contin.md) compares that material with the performance and support required. The current teacher’s success may leave replacement open. Use available evidence about the substitute. Weigh a further trial against its costs to teachers, performers, support and observers. A preparation proposal leaves actual performance to establish.
 
@@ -194,10 +208,10 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [Music and Dance Practice Engineering Principles Framework Architectural Reference](01-music-and-dance-practice-engineering-principles-framework-ar.md) (17 lines)
 - [MDPE.Reference:1 - A first result and a sufficient combination](02-mdpe-reference-1---a-first-result-and-a-sufficient-combinati.md) (28 lines)
-- [MDPE.Reference:2 - Several structures operate at once](03-mdpe-reference-2---several-structures-operate-at-once.md) (30 lines)
+- [MDPE.Reference:2 - Several structures operate at once](03-mdpe-reference-2---several-structures-operate-at-once.md) (32 lines)
 - [MDPE.Reference:3 - Performance, recognition, selection, and continuation are different results](04-mdpe-reference-3---performance-recognition-selection-and-con.md) (16 lines)
 - [MDPE.Reference:4 - Project Work and cultural change](05-mdpe-reference-4---project-work-and-cultural-change.md) (15 lines)
-- [MDPE.Reference:5 - Conditions on a whole combination](06-mdpe-reference-5---conditions-on-a-whole-combination.md) (34 lines)
+- [MDPE.Reference:5 - Conditions on a whole combination](06-mdpe-reference-5---conditions-on-a-whole-combination.md) (36 lines)
 - [MDPE.Reference:6 - Shared patterns and specialized Music and Dance Methods](07-mdpe-reference-6---shared-patterns-and-specialized-music-and.md) (15 lines)
 - [MDPE.Reference:7 - Music, Dance, and overlapping use profiles](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md) (126 lines)
 - [MDPE.Reference:8 - What this publication foregrounds and leaves outside](09-mdpe-reference-8---what-this-publication-foregrounds-and-lea.md) (17 lines)
@@ -214,16 +228,16 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part I - Engineering Subject and Style-Development Architecture
 
 - [MDPE.8 - Characterize the Music-or-Dance Work, Methods, and Change Question](19-mdpe-8---characterize-the-music-or-dance-work-methods-and-ch.md) (250 lines)
-- [MDPE.1 - Frame a Music-or-Dance Work, Practice, Style, or Medium Project](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md) (264 lines)
-- [MDPE.21 - Design How a Music-or-Dance Style Is Produced and Reproduced](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md) (283 lines)
+- [MDPE.1 - Frame a Music-or-Dance Work, Practice, Style, or Medium Project](20-mdpe-1---frame-a-music-or-dance-work-practice-style-or-mediu.md) (262 lines)
+- [MDPE.21 - Design How a Music-or-Dance Style Is Produced and Reproduced](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md) (287 lines)
 - [MDPE.24 - Decide Whether a Music-or-Dance Practice Has Formed a New Whole](22-mdpe-24---decide-whether-a-music-or-dance-practice-has-forme.md) (324 lines)
 
 ### Part II - Performance Possibilities and the Performing Whole
 
 - [MDPE.9 - Generate and Compare Music-or-Dance Performance Candidates](23-mdpe-9---generate-and-compare-music-or-dance-performance-can.md) (311 lines)
-- [MDPE.29 - Compose Movement from a Physical Relation or Scientific Image](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md) (214 lines)
+- [MDPE.29 - Compose Movement from a Physical Relation or Scientific Image](24-mdpe-29---compose-movement-from-a-physical-relation-or-scien.md) (218 lines)
 - [MDPE.30 - Construct a Rhythmic Part from a Seed, Phase and Action Rule](25-mdpe-30---construct-a-rhythmic-part-from-a-seed-phase-and-ac.md) (185 lines)
-- [MDPE.10 - Develop and Test Music-or-Dance Performing Capability](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md) (402 lines)
+- [MDPE.10 - Develop and Test Music-or-Dance Performing Capability](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md) (399 lines)
 - [MDPE.3 - Configure and Coordinate a Music-or-Dance Performing Whole](27-mdpe-3---configure-and-coordinate-a-music-or-dance-performin.md) (319 lines)
 - [MDPE.26 - Construct and Change a Partnered Movement Organization](28-mdpe-26---construct-and-change-a-partnered-movement-organiza.md) (193 lines)
 
@@ -232,36 +246,36 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MDPE.11 - Interpret or Shape Music-or-Dance Material While Performing](29-mdpe-11---interpret-or-shape-music-or-dance-material-while-p.md) (290 lines)
 - [MDPE.27 - End Voluntary Partnered Performance](30-mdpe-27---end-voluntary-partnered-performance.md) (125 lines)
 - [MDPE.28 - Receive a Declined Invitation and Find an Available Next Action](31-mdpe-28---receive-a-declined-invitation-and-find-an-availabl.md) (145 lines)
-- [MDPE.5 - Integrate Production and Presentation for Performed Music-or-Dance Work](32-mdpe-5---integrate-production-and-presentation-for-performed.md) (304 lines)
+- [MDPE.5 - Integrate Production and Presentation for Performed Music-or-Dance Work](32-mdpe-5---integrate-production-and-presentation-for-performed.md) (299 lines)
 - [MDPE.12 - Observe and Compare Music-or-Dance Performance and Cultural Results](33-mdpe-12---observe-and-compare-music-or-dance-performance-and.md) (395 lines)
-- [MDPE.23 - Develop and Test Music-or-Dance Recognition Capability](34-mdpe-23---develop-and-test-music-or-dance-recognition-capabi.md) (371 lines)
-- [MDPE.13 - Design How Music-or-Dance Variants Are Recognized and Selected](35-mdpe-13---design-how-music-or-dance-variants-are-recognized.md) (266 lines)
+- [MDPE.23 - Develop and Test Music-or-Dance Recognition Capability](34-mdpe-23---develop-and-test-music-or-dance-recognition-capabi.md) (369 lines)
+- [MDPE.13 - Design How Music-or-Dance Variants Are Recognized and Selected](35-mdpe-13---design-how-music-or-dance-variants-are-recognized.md) (252 lines)
 
 ### Part IV - Changed Conditions, Transmission, Memory, and Continuation
 
-- [MDPE.6 - Choose Whether and How to Use a Music-or-Dance Result under New Conditions](36-mdpe-6---choose-whether-and-how-to-use-a-music-or-dance-resu.md) (277 lines)
+- [MDPE.6 - Choose Whether and How to Use a Music-or-Dance Result under New Conditions](36-mdpe-6---choose-whether-and-how-to-use-a-music-or-dance-resu.md) (276 lines)
 - [MDPE.17 - Design and Test Transmission of a Music-or-Dance Method](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md) (340 lines)
-- [MDPE.18 - Build Usable Music-or-Dance Cultural Memory and Lineage Evidence](38-mdpe-18---build-usable-music-or-dance-cultural-memory-and-li.md) (280 lines)
+- [MDPE.18 - Build Usable Music-or-Dance Cultural Memory and Lineage Evidence](38-mdpe-18---build-usable-music-or-dance-cultural-memory-and-li.md) (282 lines)
 - [MDPE.19 - Decide Whether a Music-or-Dance Variant Can Continue and What to Change](39-mdpe-19---decide-whether-a-music-or-dance-variant-can-contin.md) (347 lines)
 
 ### Part V - Supporting Environment, Practice Conflicts, Local Change, Alternatives, Trajectories, and Next Work
 
 - [MDPE.22 - Test a Support-Environment Change for a Music-or-Dance Practice](40-mdpe-22---test-a-support-environment-change-for-a-music-or-d.md) (398 lines)
-- [MDPE.14 - Choose a Response to Conflicting Music-or-Dance Results](41-mdpe-14---choose-a-response-to-conflicting-music-or-dance-re.md) (531 lines)
-- [MDPE.25 - Renew a Shared Music or Dance Practice](42-mdpe-25---renew-a-shared-music-or-dance-practice.md) (257 lines)
+- [MDPE.14 - Choose a Response to Conflicting Music-or-Dance Results](41-mdpe-14---choose-a-response-to-conflicting-music-or-dance-re.md) (527 lines)
+- [MDPE.25 - Renew a Shared Music or Dance Practice](42-mdpe-25---renew-a-shared-music-or-dance-practice.md) (250 lines)
 - [MDPE.15 - Make and Test a Local Music-or-Dance Practice Change](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md) (384 lines)
-- [MDPE.16 - Keep Music-or-Dance Alternatives Available for Later Use](44-mdpe-16---keep-music-or-dance-alternatives-available-for-lat.md) (382 lines)
-- [MDPE.20 - Forecast How a Music-or-Dance Practice May Develop](45-mdpe-20---forecast-how-a-music-or-dance-practice-may-develop.md) (367 lines)
+- [MDPE.16 - Keep Music-or-Dance Alternatives Available for Later Use](44-mdpe-16---keep-music-or-dance-alternatives-available-for-lat.md) (375 lines)
+- [MDPE.20 - Forecast How a Music-or-Dance Practice May Develop](45-mdpe-20---forecast-how-a-music-or-dance-practice-may-develop.md) (377 lines)
 - [MDPE.7 - Choose the Next Music-or-Dance Development Work](46-mdpe-7---choose-the-next-music-or-dance-development-work.md) (358 lines)
 
 ### Cross-Pattern Application
 
 - [Cross-Pattern Application](47-cross-pattern-application.md) (6 lines)
 - [MDPE.Application:1 - A constructed social-dance and live-music development decision](48-mdpe-application-1---a-constructed-social-dance-and-live-mus.md) (83 lines)
-- [MDPE.Application:2 - Investigate movement through physics, bodily experience and composition](49-mdpe-application-2---investigate-movement-through-physics-bo.md) (108 lines)
+- [MDPE.Application:2 - Investigate movement through physics, bodily experience and composition](49-mdpe-application-2---investigate-movement-through-physics-bo.md) (114 lines)
 - [MDPE.Application:3 - Compose movement from a physical relation or a scientific image](50-mdpe-application-3---compose-movement-from-a-physical-relati.md) (20 lines)
 - [MDPE.Application:4 - Construct a rhythmic part from a seed, phase and action rule](51-mdpe-application-4---construct-a-rhythmic-part-from-a-seed-p.md) (24 lines)
-- [MDPE.Application:5 - Participation, learning, recognition and renewal in music and movement practices](52-mdpe-application-5---participation-learning-recognition-and.md) (220 lines)
+- [MDPE.Application:5 - Participation, learning, recognition and renewal in music and movement practices](52-mdpe-application-5---participation-learning-recognition-and.md) (224 lines)
 - [MDPE.Application:End](53-mdpe-application-end.md) (2 lines)
 
 ### Music and Dance Practice Engineering Principles Framework Sources and Edition Notes

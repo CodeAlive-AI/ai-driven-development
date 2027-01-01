@@ -17,7 +17,7 @@ Use an existing comparison when the configuration, horizon and commitments fit. 
 
 A programme's benefit is described at full scale while its cost covers only the first step. A pilot is considered reversible even though it creates customer expectations or removes the staff needed for current service. Costs shifted to another department or to participants disappear from the sponsor's comparison.
 
-A team may let a high aggregate score outweigh a binding safeguard or treat every requested safeguard as binding. Establish what an applicable rule, decision or agreement already protects and apply it to the proposed commitment. To judge whether the protection is proportionate, compare what people could lose without it with the burden it imposes.
+A team may let a high aggregate score outweigh a binding safeguard or treat every requested safeguard as binding. Establish what an applicable rule, decision or agreement already protects and apply it to the proposed commitment. To judge whether the protection is proportionate, compare what those exposed could lose without it with the burden it imposes and who bears it.
 
 ### STR.10:3 - Forces
 
@@ -33,7 +33,7 @@ Describe the commitment in question and any serious alternatives on a common bas
 
 State what the commitment would bind, for whom, for how long, and under which conditions or exclusions. Identify the holder of any required decision, or name the authority still to be established. Follow the terms through events that could put an obligation into effect. Distinguish duties that start immediately, those triggered by a later event such as a customer order and those that require a further decision.
 
-Separate preparation from execution and a bounded trial from continuing provision. If four days obtain an estimate, compare those four days and their result. If a service promise creates ongoing support, include that whole obligation in the relevant larger choice. A possible future benefit does not retroactively enlarge a current authorization.
+Separate preparation from execution and a bounded trial from continuing provision. For each step compare the contribution it can secure with its full burden, including obligations that survive the step. Establish which of those resources and duties are already included when comparing a larger commitment (§5.1). A possible future benefit does not retroactively enlarge a current authorization.
 
 Compare each candidate against the current arrangement and the same question or decision. Include continued provision, a narrower commitment, deferral or withdrawal when it is a serious alternative. State when waiting itself creates a loss or new duty.
 
@@ -45,7 +45,7 @@ When a proposed commitment changes later responses, compare that changed arrange
 
 Trace what the proposed action, failure, recovery or exit could change. Begin with the directly involved people and systems, then examine a plausible route beyond the familiar stakeholder list when it could alter the conclusion or the decision that uses it.
 
-For example, a new support promise may divert staff from existing customers; ending one service may create transition work for a customer's operations. For each pathway, distinguish a possible effect, an observed event and an attributed causal effect according to the evidence.
+Find what other work, if any, would lose the use of the resources claimed and when. Follow a change or withdrawal of provision to the work that depends on it, including any work others would have to take over (§5.1). For each pathway, distinguish a possible effect, an observed event and an attributed causal effect according to the evidence.
 
 Use FPF A.1.CSD when discovering an omitted consequence-bearing system is the missing contribution. Use a qualified domain discovery result when it already covers the question. For a claimed effect on a community or ecosystem, identify what would experience the effect and through which pathway.
 
@@ -57,7 +57,7 @@ For each material commitment, establish what it would contribute, consume or dis
 
 Keep different consequences distinguishable. Time, money, service continuity, participant exposure and permission are not interchangeable because they fit in one table. Use a qualified PSDA.6 value account and PSDA.8 consequence comparison when available for this same question. A qualitative comparison is enough when it distinguishes the consequences on which the answer depends.
 
-Check interactions. Two initiatives may claim the same benefit or compete for the same incident team. Keeping a fallback may require work inside another initiative rather than an additional unallocated allowance. FPF C.11.CRC can establish the contribution of a change to the configuration. Where initiatives compete for the same capacity, STR.14 can help resolve the conflict.
+Check how the commitments interact. Could one remove support another needs, or could both claim the same benefit or capacity? Identify the work that keeps a fallback available. Count it once, checking whether the plan already includes it (§5.1). FPF C.11.CRC can establish the contribution of a change to the configuration. Where initiatives compete for the same capacity, STR.14 can help resolve the conflict.
 
 #### STR.10:4.4 - Keep protected conditions and their merits distinct
 
@@ -75,9 +75,9 @@ For a retained fallback, identify the enabling contribution and the sacrifice ma
 
 A temporary trial also needs responsible closure. Ending inquiry does not cancel an obligation already incurred. Compare a smaller commitment where it could preserve the worthwhile contribution and avoid an exposure the present basis cannot justify.
 
-Test withdrawal on paper. Work back from the deadlines for notice, restoration and outstanding orders to the people and equipment needed. Try dates when other work also claims them. If the withdrawal date will be learnt late, check which preparations have to cover several possible dates together. A different date may leave less notice or coincide with a different peak in demand. For a promise covering any permitted withdrawal, check all such differences, including what happens if a participant can decline at the outset. A smaller offer can leave the full cost of being ready to restore service. Carry the remaining obligations into [the joint comparison](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str1644---build-the-joint-resource-account-and-repair-the-whole).
+Test withdrawal on paper. Work back from the deadlines for notice, restoration and outstanding orders to the performers, services and equipment needed. Try dates when other work also claims them. If the withdrawal date will be learnt late, check which preparations have to cover several possible dates together. A different date may leave less notice or coincide with a different peak in demand. For a promise covering any permitted withdrawal, check all such differences, including what happens if a participant can decline at the outset. A smaller offer can leave the full cost of being ready to restore service. Carry the remaining obligations into [the joint comparison](34-str-16---construct-a-feasible-portfolio-with-shared-or-branc.md#str1644---build-the-joint-resource-account-and-repair-the-whole).
 
-In STR.4:5.3 the provider can still restrict the interface after announcing that it will maintain it. The stipulated prior-transfer arrangement removes restriction for the required window. Compare the work, rights and opportunity costs of the actual arrangement, including any credible alternative that changes the provider's incentives. A favorable calculation establishes neither the transfer nor the other party's agreement. Verify that the interface can be used where the result depends on it.
+If withdrawal depends on another party, compare the work, rights and opportunity costs of arrangements that change what that party can do or has reason to do (STR.4 §5.3). Check that the means of withdrawal will be usable when needed. A favourable calculation cannot establish an actual transfer or the other party’s agreement.
 
 #### STR.10:4.6 - Return the supported commitment comparison
 
@@ -146,7 +146,7 @@ Attention can also overextend into speculative remote harm. Qualify the path and
 
 **Savings outside the sponsor's view.** Work is shifted to customers and called efficiency. Include their contribution, consent and burden where they affect the finding or choice.
 
-**Reserve as idle time.** Protected capacity is allocated before its purpose is examined. Compare an actual authorized change in protection, not a silently emptied reserve.
+**Reserve as idle time.** What loss does the reserve guard against? Compare the protection and burden with and without the proposed change. What would it make possible and what would it put at risk? Count on any released capacity only when an authorised change takes effect (§4.4).
 
 **Reversible because temporary.** A trial ends, but lost access or disclosed information cannot be restored. Name the consequence and closure conditions that remain.
 
@@ -160,7 +160,7 @@ Some comparisons remain partial because a professional result or legitimate valu
 
 A strategic commitment changes what participants may expect and which resources remain available. Its worth depends on the whole configuration, including consequences for others.
 
-Separating requirement merits from present force preserves both responsible criticism and reliable action. The analyst can complete a consequence comparison or recommendation. A commitment requires the decision of its authorized holder.
+Separating the merits of a safeguard from its present force preserves both responsible criticism and reliable action. The analyst can complete a consequence comparison or recommendation. To establish what binds each participant, check the authorized act or the standing terms and what brings them into effect (§4.1).
 
 ### STR.10:11 - SoTA-Echoing
 

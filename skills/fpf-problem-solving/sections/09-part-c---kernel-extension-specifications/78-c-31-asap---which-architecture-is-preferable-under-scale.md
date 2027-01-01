@@ -6,7 +6,7 @@
 
 ### C.31.ASAP:1 - Problem frame
 
-Use this pattern when a practitioner compares architecture alternatives under a declared scale variable or scale window and needs to avoid treating a modularity label, platform label, product-line label, reusable-structure share, or coarse-graining metaphor as an automatic scale-preference claim.
+Use this pattern to compare architectures as demand or the range of uses changes. To find what to vary, follow a change in demand to what each design must supply (§4). A modularity label, platform or product-line name, reuse share or coarse-graining metaphor can suggest a comparison.
 
 **What would make you change your preference as scale changes?** Identify the outcome that matters and compare the alternatives over the required range (§4.3). Buying a platform, producing it and using it can give three different cost questions. State what supports a preference or what could reverse it. An ordinary answer can suffice. To keep a `ScaleClaimTriage` use §4.2.
 
@@ -73,7 +73,7 @@ Compare the same intended service under the proposed arrangements. To find a sca
 
 #### C.31.ASAP:4.1 - Applicability fields
 
-C.31.ASAP applies only when all of the following are present:
+To state the comparison and how far a preference is warranted, establish the following. Use §4 to find the scale variable and §4.3 to examine the grounds:
 
 1. a declared architecture alternative set, described holon, `U.ClaimScope`, and relevant A.2.6 `U.ContextSlice` membership;
 2. a declared scale variable and its window;
@@ -81,7 +81,7 @@ C.31.ASAP applies only when all of the following are present:
 4. the observed scale behavior, a derivation from applicable conditions, evidence from a scale probe, or a reason why the claim remains hypothetical;
 5. the grounds relating the architecture alternatives to that comparison. These may include an applicable quotation for the required service, or differences in structure and local exceptions where those affect the claimed advantage.
 
-If those fields are absent, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
+If the necessary grounds for the comparison remain unavailable, keep the claim in `C.31` as a temporal or scale-sensitive characteristic cue, in `C.31.RSA` as report-only accounting, in `C.29` as a bounded lens-use output, or in ordinary architecture prose.
 
 #### C.31.ASAP:4.2 - `ScaleClaimTriage`
 
@@ -127,7 +127,7 @@ When reuse matters, identify what the team wants to use again, for which deliver
 
 Define the advantage that would change the recommendation and for whom. A supplier’s engineering effort, the purchaser’s price and the installer’s work can change independently. For a combined cost, include the work the arrangement transfers to others within the stated scope and count shared work once. Compare both alternatives for the same deliveries under the conditions that affect that advantage. Separate a one-time investment from work repeated at each installation or each new interface type. When deciding whether to commission a shared design, count the preparation it requires. When deciding whether to keep using one already built, compare future costs and commitments that the choice can still change. The original expense remains part of the investment history. More deployments at an established site may require none of the qualification work that a first deployment in a new jurisdiction requires. Check where the two alternatives tie or change order. When different admissible mixes of sites give different recommendations, state which mix supports each and what is known about the proposed rollout.
 
-Observations can support a comparison for the conditions examined. A binding rate, an engineering bound or a supported construction can also establish an answer for the entire stated range under its assumptions. Record the observations or the applicable derivation and its assumptions. A quotation or bound that orders the alternatives throughout a window can be cited in `comparisonBasisRef` even when neither slope is known. An advantage in price throughout a window establishes which quote is cheaper. To claim its price grows more slowly, compare the changes in price. When an untested premise could reverse the preference, state what depends on it. A reason for skipping a probe supplies no evidence about its outcome. An applicable derivation can already settle the question. Conflicting characteristics need the preference or decision rule for the work in question.
+Observations can support a comparison for the conditions examined. A binding rate, an engineering bound or a supported construction can also establish an answer for the entire stated range under its assumptions. Record the observations or the applicable derivation and its assumptions. A quotation or bound that orders the alternatives throughout a window can be cited in `comparisonBasisRef` even when neither slope is known. An advantage in price throughout a window establishes which quote is cheaper. To claim its price grows more slowly, compare the changes in price. Compare average increments over the same expansion. For a claim about every increment, establish the ordering at each step or bound the increments throughout (§5.1). When an untested premise could reverse the preference, state what depends on it. A reason for skipping a probe supplies no evidence about its outcome. An applicable derivation can already settle the question. Conflicting characteristics need the preference or decision rule for the work in question.
 
 C.31.ASAP defines the scale-preference claim and its boundary. Use `G.9` for a parity claim and `A.21` for a gate claim; the candidate, comparison, set-declaration, and choice uses are distinguished below.
 
@@ -165,7 +165,7 @@ Typical architecture scale variables include:
 | `N_regulatoryInstances` | approval, safety, or certification repeats |
 | `freedomOfAction` | allowed design, search, or control variation |
 
-Name the scale variable, its window and the characteristic whose behavior matters to the comparison. Add a source-return condition when a missing distinction could change the comparison, its grounds or the action. Increasing the number of sites changes a quantity in the model. It need not take us from a part to a larger whole. To compare a site with the enterprise it belongs to, identify which operations each performs and what they share. A service that is cheaper for every site can cost more overall if the enterprise also has to fund a central team. Abstracting the model can leave the jurisdiction of a site open. The same disciplinary model can compare five and forty sites. Use B.5.MR:4.2 when asking which conclusions still follow after leaving a distinction open.
+Name the scale variable, its window and the characteristic whose behavior matters to the comparison. Add a source-return condition when a missing distinction could change the comparison, its grounds or the action. Changing a quantity within a model can preserve both the whole under study and the distinctions the model makes. To move from a part to its whole, recover the interactions, shared contributions and work borne only by the whole. To compare models of the same subject, check which differences each leaves open (§5.1). Use B.5.MR:4.2 when asking which conclusions still follow after leaving a distinction open.
 
 #### C.31.ASAP:4.5 - Scale audit outputs
 
@@ -242,7 +242,7 @@ Name at least one possible repair or stop before using the scale preference to g
 
 A scale preference may use an RG, coarse-graining, epiplexity, graph, multilevel-learning or frustration model. Establish the assumptions and correspondence needed by that inference; an adequate domain treatment can suffice. Use `C.29` when choosing or transferring the representation, or relying on its result, leaves an unresolved question. Keep the architecture scale-preference claim in C.31.ASAP and use C.18.1 for a scale-law claim.
 
-The account retains its scale variable, window and the basis for the comparison, including any variation in exceptions that can change the answer. State where to recover an omitted fact when the answer depends on it. When a C.29 account is needed, it can use `MLU.Description@RGArchitecture`, `MLU.Description@MultilevelLearningFrustration` or another local account to explain what represents each alternative and which comparisons a reader can make or still has to resolve. Vary what the representation leaves open. For example, change the mix of sites while keeping their number fixed (§5.1). If the answer or its grounds change, recover the missing distinction or limit the claim. State the gain and limits. A separately named output is needed only when the receiving use requires it.
+The account retains its scale variable, window and the basis for the comparison, including any variation in exceptions that can change the answer. State where to recover an omitted fact when the answer depends on it. When a C.29 account is needed, it can use `MLU.Description@RGArchitecture`, `MLU.Description@MultilevelLearningFrustration` or another local account to explain what represents each alternative and which comparisons a reader can make or still has to resolve. Vary what the representation leaves open. Hold the aggregate fixed and vary the composition it admits (§5.1). If the answer or its grounds change, recover the missing distinction or limit the claim. State the gain and limits. A separately named output is needed only when the receiving use requires it.
 
 ### C.31.ASAP:5 - Archetypal Grounding
 
@@ -253,7 +253,7 @@ The account retains its scale variable, window and the basis for the comparison,
 | Safety or certification reuse | Reusable evidence package is counted without validation boundary. | Evidence reuse remains tied to source-return. An evidence-validity or safety claim is tested under its applicable domain rule. Establish the relied-on source grounds; use `A.10` for a needed replayable source-to-use account, `G.6` for needed addressable provenance, and `B.3` when a named assurance claim is current. |
 | Cross-scope residual | A frustration or complexity label is treated as scale mathematics. | Name the range being compared. Establish how the remaining loss changes over that range and what justifies any slope you report. Use C.29 if representation choice, transfer or reliance is unresolved. |
 
-#### C.31.ASAP:5.1 - Filled triage slice
+#### C.31.ASAP:5.1 - Comparing growth in exceptions and quoted prices over a rollout
 
 ```text
 ScaleClaimTriage:
@@ -278,6 +278,8 @@ The six deliveries establish the observed counts there. To calculate each averag
 Suppose both suppliers offer the same required service for five to forty sites during the quotation period. The shared platform costs 18 units to prepare the common interface and 2 per ordinary site. The bespoke offer costs 5 per site. At five ordinary sites the quoted totals are 28 and 25. At six they tie. From seven through forty ordinary sites the platform costs less. This follows from the two binding offers for that range. The six installations alone would not establish those prices.
 
 At eight sites the ordinary prices are 34 and 40. Under the same offers one site needing a different connector adds a one-time charge of 12 to the platform total and is included in the bespoke price. The comparison then favors the bespoke offer at 40 against 46. If the eighth site's connector is unknown and the other seven are ordinary, its interface specification settles which offer is less expensive. An assertion about actual expenditure still needs the charges incurred. An architecture choice can also depend on service or assurance conditions beyond price. At twelve sites with at most one such surcharge, the platform quote is either 42 or 54 against 60. Its price advantage then holds with either connector. These binding totals settle the purchaser’s quoted price. If the cheaper offer leaves local rewiring to site technicians, ask whose budget bears that work. Include it when comparing the purchaser’s full rollout cost or total delivery effort. A higher supplier cost that is covered by the fixed price need not change which invoice is lower.
+
+Changing the number of sites varies a quantity in the same model. To compare a site with the enterprise it belongs to, trace which work they share. A service that is cheaper for every site can cost more overall if the enterprise also has to fund a central team. Leaving each site's jurisdiction open changes what the model specifies even at a fixed site count (§4.4).
 
 #### C.31.ASAP:5.2 - Near-miss lowering slice
 
@@ -325,9 +327,9 @@ Report the 82 percent as the team's statement until its basis is established. Pr
 | --- | --- | --- |
 | `ModularThereforeScalable` | The text claims an advantage without saying what changes as use grows. | Identify the alternatives, relevant quantity, range and grounds for the advantage. Retain an untested hypothesis where the comparison is open. |
 | `GenericScaleAudit` | Audit fields appear with no architecture alternative set or preference use. | Recover the architecture question and retain only the content needed to answer it. |
-| `AllExceptionsAreDebt` | Any non-scale-amenable choice becomes debt. | Test waiver reasons and keep justified bounded exceptions out of `ArchitectureHeuristicDebt`. |
+| `AllExceptionsAreDebt` | Any non-scale-amenable choice becomes debt. | First check whether the preference still holds. Revise it if its grounds fail. If it holds, establish who can depart from it and on what terms (§4.6). Keep justified bounded exceptions out of `ArchitectureHeuristicDebt`. |
 | `RGAsScaleProof` | Coarse-graining or RG wording is used as a scale-preference claim. | Establish the mathematical grounds and C.31.ASAP preference conditions. Use C.29 for an unresolved representation or reliance question; retain source return when the inference depends on omitted distinctions. |
-| `ShareAsScalePreferenceEvidence` | `ReusableStructureShare` or `BespokeResidueShare` is used to prefer one alternative. | Keep the share report-only in C.31.RSA until scale variable, window, and admissible comparison are declared. |
+| `ShareAsScalePreferenceEvidence` | `ReusableStructureShare` or `BespokeResidueShare` is used to prefer one alternative. | Keep the qualified C.31.RSA report. Trace how reuse affects the outcome being compared for the intended mix of uses over the range in question (§4.3). Claim a preference only where that comparison warrants it. |
 
 ### C.31.ASAP:9 - Consequences
 

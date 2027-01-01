@@ -43,7 +43,7 @@ To construct a voice, choose the speaking relationship and write a passage that 
 
 What should this reader be able to notice, and what judgement or feeling should the speaker express or leave to the reader? Work back to a position from which someone could notice those details. Then ask who could tell the reader about them, on what occasion and with what knowledge. One character can supply the perceptions while another voice tells the story. Where the material allows, keep the speaker and let the reader follow another observer. Then keep the observations and try a different voice. What can the reader now anticipate, doubt or discover?
 
-An experienced colleague inviting another colleague to inspect a finding, a remote chronicler withholding judgement and a frightened witness addressing a sceptic establish different positions. Choose the distance, shared knowledge and invitation or direction appropriate to the account. A claim about real expertise or authority requires grounds beyond that choice. A later narrator may know the answer to a dispute. To write from a participant’s viewpoint at the time, establish what that person could then see, hear or retrieve. A historian may establish this from later testimony or a delivery record unavailable to the participant. Evidence that a message reached the team’s office may settle a question about delivery. Attribution of a particular member’s judgement needs grounds connecting that member to the message and decision.
+Choose the distance, shared knowledge and invitation or direction appropriate to the account (§§5.5–5.6). A claim about real expertise or authority requires grounds beyond that choice. To write from a participant’s viewpoint, establish what they could then observe or retrieve. Later evidence can establish what was available to them without itself having been available then. For a claim about their judgement, trace what reached that participant and what they made of it.
 
 Distinguish the basis of the requested voice:
 
@@ -63,7 +63,7 @@ Choose properties that can guide the passage, such as address, rhythm, imagery, 
 
 Distinguish what appears in this passage, what recurs across relevant examples and what the editor is choosing now. A single accepted passage can be sufficient as the model for this use. A claim about a broader tendency needs evidence across the occasions it claims to cover. Keep working notes when someone will use them again.
 
-To see how a voice can carry across subjects, consider an author who invites the reader to inspect a discrepancy before drawing a conclusion. In an account of one incident the author can start with what happened and trace its cause. In a chapter about a recurring practice, the same voice can invite the reader to examine which feature of the practice would produce that difficulty again. An incident can introduce that inquiry. Carry the reader back to the relation in the practice and the grounds for expecting the problem to recur. That return preserves what the chapter undertook to explain.
+To carry a voice across subjects, identify the work the speaker invites the reader to do and what would warrant the new conclusion. Explaining one occurrence may require tracing its cause. Explaining why a practice produces a recurring difficulty requires identifying what in that practice would produce it again and under what conditions. If you open with an incident, return to that relation and its grounds before drawing the wider conclusion.
 
 #### NSTD.4:4.3 - Compose a natural fragment without losing its thought
 
@@ -75,6 +75,8 @@ Ground attributed recollections, observations, uncertainty and judgements. Mark 
 
 Identify whose information the voice uses. A retrospective narrator may know what a participant did not know at the time. A close witness may have missed an event. Keep that difference or revise the viewpoint under §4.6. Use NSTD.9 if interpretation remains in question, or NSTD.10 to construct a needed fictional or hypothetical event under the stated premises.
 
+**Whose judgement can the reader hear?** In free indirect discourse the narrator can refer to a character in the third person while the character’s own judgement colours the sentence. What would the character notice now, and how would they judge it? Try phrasing that thought from their position. Carry the detail and the judgement into the narration without quotation marks or a tag such as *she thought*. Let the narrator refer to the character as elsewhere in the story. Try keeping a word or a question that belongs to the character, even if you change the pronoun or tense. What in the surrounding passage lets the reader hear the echo? Try changing how the narrator introduces the incident or what the narrator reveals next. Can the same expression now convey sympathy, distance or irony? Compare the result with telling the incident entirely in the narrator’s own idiom and with quoting the character directly. Which version carries the relationship between the two voices that the scene needs? To work out how a passage already achieves this, use [NSTD.9 §4.3](24-nstd-9---construct-and-compare-narrative-interpretations.md#nstd943---compare-interpretations-at-the-consequential-difference).
+
 #### NSTD.4:4.4 - Carry the voice into a changed subject, genre or language
 
 Ask what the new occasion changes in the relationship and work. A familiar reader may now need an instruction under time pressure; an essay's reflective detour may become inappropriate in a decision note. Choose which properties remain useful and which must change, with their contribution to the new passage as the reason. Continuing a voice can preserve a way of approaching uncertainty while changing address, rhythm or the place of humour.
@@ -82,6 +84,8 @@ Ask what the new occasion changes in the relationship and work. A familiar reade
 Try the treatment on material that exposes the changed demand. For a new subject, establish the domain relations that the passage must convey. A familiar sample can guide expression. For a new genre, compare the passage with both its speaking model and its present neighbors. Ask whether it performs the work this genre requires.
 
 For another language, identify how its address forms, idiom, rhythm and conventions can express the chosen relationship. Compare passages in the receiving language and preserve technical distinctions. Use competent language judgement already available, or seek it if the editor cannot settle a consequential claim about the result. A particular pronoun, level of informality or use of irony belongs to the chosen audience and occasion.
+
+When turning a mathematical argument into a voice that says “we can”, give that speaker a particular job. Are we describing a possibility visible in hindsight, teaching someone how to act or reporting what the participants did? Whose first choice does the argument rely on? Trace it to the facts it uses. Could each participant, including a team or a service acting on its behalf, learn what they need in time? If the proof uses the ending, vary it within the rules of the story. For each participant in turn, keep fixed only what that participant could tell at the choice. Which first moves could they make across those endings? Could the moves chosen on each participant’s own information work together throughout? For advice, show how to choose them and repeat the check with what each participant could learn at the next choice. For an account of possibilities, say when the narrator can see enough to describe each one (C.47 §4).
 
 #### NSTD.4:4.5 - Compare the passage and repair the actual loss
 
@@ -93,7 +97,7 @@ Choose the comparison that supports the conclusion you need.
 | --- | --- | --- |
 | Does the manner realize the selected voice and relationship? | Compare the relevant expression in model and draft, or the new passage with the chosen speaking relationship. Identify what is retained, changed or lost. | An editorial judgement of fit. To report the author’s acceptance or another reader’s recognition, identify evidence of that response. |
 | Does the passage preserve the needed meaning and speaker position? | Compare claims, distinctions, experience, uncertainty and viewpoint with the source or chosen premises. | A finding about correspondence for the material compared. |
-| What can the intended reader do with the passage? | Examine the inference or action made available under the assumed starting knowledge. For a historical claim, examine a response or action that shows the relevant reading and what help was used if it affects the conclusion. | A design judgement or an observed result under its conditions. Use NSTD.6 for a qualified evaluation and NSTD.8 or applicable learning methods for a learning question. |
+| What can the intended reader do with the passage? | From the assumed starting knowledge and what the passage reveals by each choice, derive the next inference or action. Identify any extra premise or skill you used. For a historical claim, examine a response or action that shows the relevant reading and what help was used if it affects the conclusion. | A design judgement or an observed result under its conditions. Use NSTD.6 for a qualified evaluation and NSTD.8 or applicable learning methods for a learning question. |
 
 If revision is requested, change what caused the loss. Correct an unsupported recollection, a condescending form of address, a missing transition or a summary that erased an important distinction. If the example was unsuitable for the new genre, choose a better model.
 
@@ -101,7 +105,7 @@ Read the repaired passage with the joins it affects. Use F.19 for meaning and re
 
 #### NSTD.4:4.6 - Keep viewpoint, agency and attribution grounded
 
-Compare what the viewpoint reveals with what the reader needs to know. Two participants may see the same departure as escape and abandonment. Use NSTD.9 to examine the support for either reading. A historian may piece together what happened from two witnesses who each saw a different part. Tell that conclusion in the historian’s voice. To attribute that conclusion to a participant, establish what they learned and what supports that reading of their judgement at the time. When a spokesperson announces an organization’s decision under its mandate, the announcement may settle the organization’s position while leaving individual members’ opinions open. A single viewpoint is sufficient when it gives the reader the account commissioned.
+Compare what the viewpoint reveals with what the reader needs to know. Use NSTD.9 to examine different readings of the same event. If a conclusion requires combining several accounts, attribute it to whoever made that inference. To credit a participant with it, establish what they learned and what supports that reading of their judgement at the time. Establish a collective position through the act or authorized statement that expresses it. Individual views require their own grounds. A single viewpoint is sufficient when it gives the reader the account commissioned.
 
 If a fictional viewpoint requires a discovery still missing from the story, use NSTD.10 to build that event or select a viewpoint with different access. Add a second view or a short clarification when it supplies information the reader needs. Use a note like the one below if collaborators or a later comparison will need the grounds.
 
@@ -134,7 +138,7 @@ Consider the following questions where the viewpoint could change the reader's u
 | What becomes visible? | Which events or relations does the viewpoint show or allow a reader to infer from specified starting knowledge? | Add the needed fact, a way to recover it or another viewpoint. |
 | What attribution follows? | Does prominence in the account imply an unsupported action, capability or responsibility? | Retain the narrative function and establish or correct the separate attribution. |
 | Would a literal reading mislead here? | Is there a plausible reading that changes reliance or action? | Clarify that relation or participant. Keep an unambiguous metaphor. |
-| Whose consequence is missing? | Can a reader tell whose experience the source supports, whom else the action may affect and who can speak or decide for the group? | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1` to clarify the value at stake, `D.2` to trace effects and `D.3` to explain any conflict that matters to the account or decision. |
+| Whose consequence is missing? | Trace the account to the speaker’s experience, each further effect to those it could reach, and any claim to speak or decide for the group to the authority for it. | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1` to clarify the value at stake, `D.2` to trace effects and `D.3` to explain any conflict that matters to the account or decision. |
 
 One account can suffice for a story about its speaker. To report a decision by the organization, find the act that settled it and the matters it covered. To say how often the experience recurred, use records that cover the population and period claimed. These sources can support different sentences in the same narrative.
 
@@ -148,7 +152,7 @@ The following terms answer different narrative questions. Stronger factual claim
 | Focalization | Selecting the information shown and the position from which it is available. | Completeness, neutrality or the truth of the underlying factual account. |
 | Personification | Teaching or memory aid for abstract structures. | Actual agency, decision authority, or intent. |
 
-Keep ordinary metonymy if the action and participant are clear. “The paper proves the lemma” can refer to the proof it contains. If “the architecture wants fewer dependencies” is used to justify a design decision or assign responsibility, identify the structural criterion, the choice and whoever had the relevant authority.
+Keep ordinary metonymy if the action and participant are clear. If an expression is doing the work of justifying a choice or assigning responsibility, recover the criterion, any relevant exception, the decision and whoever had authority. Try a literal account. Replace the device if it works only by concealing a fact the reader needs (§§5.1, 5.3–5.4).
 
 A viewpoint can be retained while clarifying the relation it obscures. Identify the relevant fact or participant and how a reader can recover it.
 
@@ -208,7 +212,7 @@ NarrativeViewpointRecord@FutureUserScenario:
 
 Keep wording that already makes the relevant action clear. If a viewpoint hides a needed relation, add that relation, change perspective or name the responsible participant. Mark a scenario or metaphor when the reader could otherwise rely on it as an observation. Replace the device if its effect depends on concealing a fact needed for the intended use.
 
-Compare a literal account or another viewpoint when the comparison helps. For the database, can a reader identify the commit condition and determine when it delays a response? For the imagined user, can the reader tell what was proposed and what was observed? An editor can assess the information the passages provide. A relevant response can show how a particular reader interpreted it. Use `NSTD.6` if a qualified quality judgement is required.
+Compare a literal account or another viewpoint when the comparison helps. For the database, recover the commit condition from each passage. Could a longer parallel operation absorb the wait (§5.1)? For the imagined user, trace each claim to the proposal or to a record of actual use. A relevant response can show how a particular reader interpreted it. Use `NSTD.6` if a qualified quality judgement is required.
 
 
 
@@ -227,7 +231,7 @@ Live commentary can follow one player, a coach or a tactical unit while leaving 
 
 Read figurative expressions in their context.
 
-| Risky phrase | Safe if read as | Repair if literal reading would be false |
+| Figurative wording | What the writer may mean | What to clarify if the wording could mislead the reader here |
 | --- | --- | --- |
 | "The architecture wants..." | Shorthand for a selected quality pressure. | State the structural criterion or trade-off; name the decision-maker if the choice or responsibility is at issue. |
 | "The paper proves..." | The paper contains the claimed proof. | If proof status is disputed or conditional, identify the argument and its unresolved step or premise. |
@@ -308,7 +312,7 @@ Try omitting the sentence about the colder room doing the work. The reason to se
 
 Now Mira needs a formal recommendation to a purchasing committee. The intended voice still treats the reader as capable and makes the decisive limitation inspectable, but the committee needs the recommendation immediately. The editor retains that relationship, moves the decision first and drops the reflective joke:
 
-> Defer approval of this sensor until adequate evidence establishes that it meets the 1 °C error limit in the cold store’s operating range. The three reported tests met the limit at 20 °C. This report supplies no results below 5 °C.
+> Defer approval of this sensor until adequate evidence establishes that its absolute error is at most 1 °C throughout the cold store’s operating range, which lies entirely below 5 °C. The three reported tests met the limit at 20 °C. This report supplies no results below 5 °C.
 
 This changed occasion alters order, rhythm and address while retaining the evidence-to-judgement relation. If Mira instead required a deliberately personal public statement, the editor could reconsider the voice using the same temperature readings.
 
@@ -376,7 +380,7 @@ The chosen expression invites inferences about who knows, experiences or acts. O
 
 Schmid’s [Narratology: An Introduction](https://doi.org/10.1515/9783110226324) and Chihaia’s [survey of introductions](https://ejournals.bib.uni-wuppertal.de/diegesis/en/article/view/16) locate voice and focalization in their narratological traditions. Chen and Xu’s [perspective and focalization study](https://www.mdpi.com/2076-328X/16/2/190) (2026, experiment 1, Figure 1 and Table 4) reports higher mean reading times for third-person than for first-person narration in all eight regions of the negatively valenced texts. The authors report statistically significant differences in regions 1 and 7. The study found no significant perspective effect on reading times in the internal-focalization condition. In experiment 2 (§3.2.2, Figure 4), the authors report differences by narrative perspective in one fNIRS channel and by text type in two others. To decide whether a reader identified a particular speaker or understood a shift of viewpoint, look for evidence of that reading (§4.5).
 
-For the database case, the short personification may serve an expressive purpose. For latency diagnosis, add the commit prerequisite and determine whether its wait extends the request’s critical path. A timed trace may already supply that answer for the request investigated.
+Before replacing a figure of speech, try the reader’s next step with it (§4.6). If the reader needs a relation the figure leaves out, supply it. In §5.1 the personification introduces a trade-off. To diagnose a delay the reader also needs to know which operation waits for which other one and whether that wait extends the request’s critical path.
 
 Use narratology for the distinction between voice and focalization, and studies of reading for the responses observed under their conditions. Nguyen-Trung and Nguyen’s [NITA](https://doi.org/10.1080/14780887.2026.2638348) (2026) assigns a particular interpretive role to a human qualitative researcher. For a real attribution of role, action or authority, apply the relevant FPF distinction.
 

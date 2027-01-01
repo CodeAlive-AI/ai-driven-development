@@ -112,7 +112,7 @@ F.15 lets a practitioner check the following objects together. Each keeps its ow
 5. F.18 NameCard epistemes, selected Tech/Plain designations, aliases, and lineage;
 6. F.17 UnifiedTermRow epistemes and exact row editions, including admissible one-cell rows;
 7. actual F.9 Bridge occurrences, with Bridge descriptions or Cards referenced separately when current;
-8. status families, values, targets, scopes, windows, source conditions, and uses recovered through F.10 or another applicable status rule;
+8. status families, values, bearers, targets, scopes, windows, source conditions and uses recovered through F.10 or another applicable status rule;
 9. selected bounded-model-use Structures and their separate descriptions only when structural organization changes the checked use;
 10. exact source, evidence, currentness, and publication relation occurrences needed by the result's receiving use.
 
@@ -134,7 +134,7 @@ FiniteHarnessScope:
   SelectedStructureRefs[]?:
   SelectedStructureDescriptionRefs[]?:
   TriggeredRuleRefs[]:
-  ExcludedClaimsAndNearestNonUses[]?: # only when F.19 admits the grounded boundary
+  ExcludedClaimsAndNearestNonUses[]?: # state required scope limits and apply F.19 to any extra warning
 
 ```
 
@@ -159,7 +159,7 @@ UnificationConformanceRecord:
   PublicationFormRefs[]?:
   PresentationCarrierRefs[]?:
   CurrentnessRelationRefs[]?:
-  NonAdmittedUses[]?: # only when F.19 admits the grounded boundary
+  NonAdmittedUses[]?: # include required negative findings and apply F.19 to any extra warning
   ReopenTrigger:
 ```
 
@@ -181,7 +181,7 @@ Each relied-on local-sense claim names its effective ReferenceScheme and exact e
 Each cell is the exact F.17 value `<ReferenceScheme by value, LocalExpression, LocalSenseClaim>`. No cross-local items, description fields, source labels, or selected Structures are merged into one cell.
 
 **SCR-F15-S4 (Two selected registers).**
-When Tech and Plain designations are current, both are the exact expressions selected by the same current F.18 NameCard for the same governed value and admitted use. Register difference does not create another value or sense.
+When a durable settlement covers both registers, check that the Tech and Plain expressions are the ones the same current F.18 NameCard selects for this governed value and use. Register difference does not create another value or sense.
 
 **SCR-F15-S5 (Minimal gloss).**
 A local gloss states the needed sense and includes a blocked use only when F.19's grounded-contribution test requires it. It does not smuggle behavior, permission, evidence, source authority, publication status, global sameness, or a check result.
@@ -219,7 +219,7 @@ For a use through several Bridges, follow F.9:14.7. State the direction of use a
 Use F.9 only for different `<ReferenceScheme, LocalSenseClaim>` projections and one named current correspondence use. Same-projection expression reuse stays with designation; different projections do not themselves establish a relation; when no current correspondence use exists, add no Bridge or bounded-use claim.
 
 **SCR-F15-S14 (Status basis).**
-A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, target, scope, window, source condition, and intended use. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
+A status-shaped item resolves through F.10 or another applicable status rule to the exact family and value definitions, bearer, target, scope, window, source condition and intended use. Where bearer and target differ, check the grounds connecting them. Adjective, time, scale, phase, confidence, row presence, or display label creates no status family, value, assurance, gate decision, or evidence use.
 
 **SCR-F15-S15 (System-role-kind relation preservation).**
 Keep each admission substitution, incompatibility, monotonic kind order, residual qualification or joint-admission bundle as an independently identified relation occurrence. Preserve any selected `SystemRoleKindRelationStructure` as a structure. Keep the entry rule that calls for an assignment distinct from a rule allowing a substitute (A.2.7 §4.2). A description or convenient fused name creates neither another system-role kind nor an assignment or performed Work.
@@ -238,7 +238,7 @@ Use these checks when the F.18 naming result records both a Tech and a Plain des
 Both expressions resolve through the same current NameCard to the same governed value, effective scheme, local-sense claim, and admitted naming use. The NameCard, expressions, value, and any F.17 cell remain distinct.
 
 **SCR-F15-T2 (Same governed kind).**
-Try the Plain expression with the wording readers will encounter, including any instruction, heading or display and the gloss available there. Check what the reader could now take it to name or establish. It must not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence or permission from the Tech expression’s exact governed object (F.18 §4.3.1).
+Try the Plain expression with the wording readers will encounter, including any instruction, heading or display and the gloss available there. Apply the conventions available there. Compare the subjects and inferences supported by the two wordings in both directions. Look for a case included under one and excluded under the other, or a claim justified under only one. It must not suggest a different kind, relation truth, system-role kind or assignment, status, work, evidence or permission from the Tech expression’s exact governed object (F.18 §4.3.1).
 
 **SCR-F15-T3 (Ambiguous head guarded).**
 At first use in a document or screen, check the Plain twin, its Tech designation and local gloss together (E.10 §6.2.2). Require the explicit head wherever that rule calls for it. The gloss explains the selected name.
@@ -298,7 +298,7 @@ A later equivalence claim requires an exact Equivalence profile, true predicate,
 #### F.15:11.6 - Status and system-role-kind relation structure
 
 **RSCR-F15-E11 (Status-window and status-use stability).**
-Compare the exact status family and value definitions, target, scope, window, source condition, and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
+Compare the exact status family and value definitions, bearer, target, scope, window, source condition and intended use at `@t0` and `@t1`. Changed time, scale, confidence, or edition does not create a new family or preserve an old result automatically.
 
 **RSCR-F15-E12 (System-role-kind relation stability).**
 Preserve, retire, or restate each entry rule and each distinct admission substitution, incompatibility, monotonic kind order, residual qualification, joint-admission bundle or selected `SystemRoleKindRelationStructure` before using it in a naming, assignment, or Work claim. No later description or fused label substitutes for the relation occurrence.
@@ -370,7 +370,7 @@ A service owner can ask what status a service-management scheme assigned for Jul
 
 F.15 result:
 
-* SCR-F15-S14 requires F.10 for the status family/value, target, scope, window, source condition, and intended use, or the exact defining or testing rule for the current status claim.
+* SCR-F15-S14 requires F.10 for the status family/value, bearer, target, scope, window, source condition, and intended use, or the exact defining or testing rule for the current status claim.
 * If the comparison uses a semantic correspondence, check it under SCR-F15-S12 and S13. To use the uptime measurement to judge service fulfilment, check the applicable measurement and acceptance rules. A shared label or row establishes neither claim.
 * Observation evidence and A.10 reliance are not the status value, comparison result, assurance claim, or F.15 result.
 * Use B.3 only when an actual named assurance claim is current. If a direct rule requires that claim for this use, recover it first; materiality or slice membership alone establishes no assurance claim.
@@ -388,14 +388,14 @@ F.15 result:
 
 #### F.15:13.4 - Partial Bridge later claimed as equivalence
 
-An exact `Partial-overlap` Bridge once obtained between an OWL subclass sense and an FCA order-edge sense. A later formal result claims equivalence inside one constrained fragment.
+An exact `Partial-overlap` Bridge once obtained between an OWL subclass sense and the sense of order on formal concepts in a specified context (F.7 §11.4). A later formal result claims equivalence inside one constrained fragment.
 
 F.15 result:
 
 * RSCR-F15-E9 keeps the prior occurrence fixed and identifies the exact later endpoint/profile candidate.
 * RSCR-F15-E10 requires the Equivalence predicate and dependencies to be true for a separately identified occurrence; new witnesses or `CL` do not suffice.
 * The constrained-fragment substitution is a separate bounded-use claim with its own rule, tolerance, polarity, and reliance.
-* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model before treating the inclusion as evidence of a meaningful restriction. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
+* For the C.29 comparison, identify which OWL classes correspond to which formal concepts. In the chosen formal context compare the sets of objects under each concept, or compare their attributes in reverse inclusion order (F.7 §11.4). For OWL entailment, class inclusion must hold in every model of the ontology. Check that the ontology has a model. For a claim that the subclass can have members, also find a model with such a member. A class empty in every model is included in every class. What warrants carrying an inclusion from one account to the other? Test both directions inside the stated fragment. If the proposed correspondence concerns adjacency itself, test that predicate separately. In a finite diagram of immediate neighbours, find how the drawing indicates which concept has the larger extent. Follow paths in that direction to recover strict order, including cases with no direct edge. Account for equality separately. C.29 governs the mathematical-lens claim; F.15 checks that no description, Card, or result label silently strengthens the relation.
 
 #### F.15:13.5 - Peak-hours status proposal
 
@@ -404,7 +404,7 @@ A team proposes `PeakHoursAvailabilityStatus` as a new family because one existi
 F.15 result:
 
 * SCR-F15-S14 fails if F.10 or the applicable status rule shows only a changed window or use.
-* RSCR-F15-E11 compares the exact family/value, target, scope, window, source condition, and use rather than the suffix.
+* RSCR-F15-E11 compares the exact family/value, bearer, target, scope, window, source condition, and use rather than the suffix.
 * Use F.10 or the applicable rule to decide whether a distinct family exists. If only the window changed, keep the family. Establish the applicable value from results for the new window and state that window with it. A proposal to rename that same family needs its own grounds under F.14, F.8 and F.18.
 
 ### F.15:13.6 - Bias-Annotation
@@ -454,7 +454,7 @@ A finite slice is locally admissible for its named receiving use only when:
 4. every failed subject claim needed by the use is repaired and re-evaluated under its defining or testing rule, and the affected F.15 rule then passes before reuse;
 5. witness refs and any relied-on A.10/B.3 path are current for the exact result and use, without becoming the result;
 6. the optional record cites, but does not replace, applications/work, result claims, evidence, Bridge occurrences, descriptions, publication, or currentness;
-7. a non-admitted use is explicit when its rejected reading has an independent local ground and the boundary changes the intended reader's interpretation or action under F.19; and
+7. the conclusion identifies any use the check had to rule out or leave unadmitted. Include a warning against a further reading when that reading has an independent local ground and omitting the boundary would leave a different inference or action open under the conventions the reader can use (F.19); and
 8. the closure statement identifies the exact slice versions, rule set, currentness basis and receiving use. For a conclusion that the checked items work together, show how the established relations support that conclusion within its required range.
 
 Closure is local. A later change reopens only the affected rule results and their dependents after contradiction checks. Existing results can answer the conformance question for their scope. An order to repeat the whole examination remains a separate obligation. A global conformance claim requires grounds for its full extent.
@@ -489,7 +489,7 @@ Check for expiry even with unchanged references. When the defining or testing ru
 * **F.14, F.8, and F.13.** Govern anti-explosion, mint-or-reuse decisions, and lineage before F.15 checks the resulting exact refs.
 * **F.4 and exact system-role patterns.** Define system-role-kind-description epistemes, local system-role kinds, relations among them, assignments, and work claims that the harness cannot absorb.
 * **F.9, C.2.1, A.10, and B.3.** Govern actual Bridge occurrences, separate bounded-use claims, evidence reliance, and assurance. Descriptions, Cards, `CL`, and witnesses are not relation truth or use authority.
-* **F.10 or the applicable status pattern.** Use it for status family, value, target, scope, window, source, and use claims.
+* **F.10 or the applicable status pattern.** Use it for status family, value, bearer, target, scope, window, source, and use claims.
 * **A.1.1 and A.22.** Supply an optional independently selected bounded-model-use Structure only when its organization changes the checked use; description and membership remain separate.
 * **A.13, A.15.1, F.6, and A.6.1.** A.13 identifies the System or Systems credited at the scale of the assessment and A.15.1 admits the dated Work. F.6 links a claimed contribution to its performer's obtaining assignment where necessary. A.6.1 governs the exact rule application.
 

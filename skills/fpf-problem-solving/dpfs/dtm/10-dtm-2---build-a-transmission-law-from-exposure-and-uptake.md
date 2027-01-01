@@ -56,11 +56,11 @@ A brief account such as “the group saw the method but cannot run the required 
 
 #### DTM.2:4.3 - Choose a contact law that matches the mechanism
 
-Track those who have yet to adopt. If, in each of n periods, the conditional probability of first uptake in that whole remaining group is p, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. Independent contacts with the same probability suffice when all n are available. A rate among those who attend can miss absences and exits.
+Track those who have yet to adopt. If, in each of n periods, a recipient’s probability of uptake conditional on no earlier uptake is p, allowing for missed opportunities, the chance of still having no uptake is multiplied by 1−p each time. Uptake by period n has probability 1−(1−p)^n. One sufficient model is n independent opportunities, each of which would lead to uptake with probability p if the recipient had yet to adopt. A rate among those who attend can miss absences and exits.
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
-For a threshold, group the possible histories by whether they reach it. Within each group add the probabilities of mutually exclusive histories, weighting each by the probability of uptake given that history to predict uptake. To predict only whether the threshold is reached, sum the probabilities of the qualifying histories alone. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
+For a threshold, group the possible histories by whether they reach it. To predict uptake, average the conditional chances of uptake over the distribution of histories. For discrete histories, add the probability of each mutually exclusive history multiplied by its conditional chance of uptake. To predict only whether the threshold is reached, use the probability of the qualifying group. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
 
 For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
@@ -72,17 +72,17 @@ new-uptake flow J = S h = N(1−f)βf          [events per unit time]
 flow of population share j = J/N = βf(1−f) [share per unit time].
 ~~~
 
-Here β combines the supported encounter and conditional-uptake rates. The factor 1−f belongs to the eligible population, not again inside its per-recipient hazard. This is one two-state construction, not a universal law. Network, institutional or broadcast exposure may require recipient-specific hazards; sum those over the actual eligible set. New participants, departures and return to eligibility require their own transitions.
+For example, if an eligible recipient encounters others at instantaneous rate c, a fraction f of those encounters are with users and the chance of uptake on such an encounter is q, the resulting uptake hazard is c f q. Here β = c q. The factor 1−f belongs to the eligible population, not again inside its per-recipient hazard. This is one two-state construction, not a universal law. Network, institutional or broadcast exposure may require recipient-specific hazards; sum those over the actual eligible set. New participants, departures and return to eligibility require their own transitions.
 
-If competing variants or mechanisms could explain the same uptake, retain those alternatives and use MMP.16 to find a distinguishing observation. A fitted contact coefficient does not establish the missing mechanism.
+If competing variants or mechanisms could explain the same uptake, compare their predictions under the proposed change. Keep the rivals and any conclusion they support in common. If distinguishing them matters, use MMP.16 to check what existing records settle and which further observation, if any, could resolve the question. A fitted contact coefficient does not establish the missing mechanism.
 
 #### DTM.2:4.4 - Describe what the recipient obtains
 
-After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. To distinguish two procedures in use, try a task on which they call for different moves. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
+After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. For the proposed procedures, derive the moves each allows from the same starting material. A move permitted by only one shows a difference. Where continuation depends on who chooses or teaches a step, follow what reached each participant before that choice. Could the recipient select the step on fresh work with the help that will remain, or only carry out a selection supplied this time? Use that distinction when deciding which variant to count (§4.1). For a claim about actual use, look for evidence of such a choice in the work. A move both allow can leave attribution open. Consider a new task only if it could settle a worthwhile remaining question. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
-With accepted source flows a_j, counting each uptake under one source or combination, the receiving flow is:
+Use the source mix among accepted events. The source population alone need not have that mix (§5.1). Before forecasting a change, check who would now take up each source variant and with what help. If groups reconstruct it differently, divide the accepted events into groups so each event counts once. For each source and group multiply the expected number of accepted events by the chance that such an event gives the receiving variant under the new conditions. Use the chance over accepted events, so occasions with more events count for more. Skip combinations with zero expected count. Add the products. This gives the expected number of receptions of that variant. Retain an old chance only with grounds for its use there. For a group previously absent, try the full range of plausible responses before deciding whether you need a new estimate. Let j identify the source variant or combination and, when needed, the recipient group. With expected accepted flows a_j and each uptake counted once, the expected receiving flow is:
 
 ~~~text
 b_i = Σ_j K(i|j) a_j.
@@ -119,7 +119,7 @@ Tool access may change uptake. Teaching the operation that distinguishes A from 
 
 In a constructed three-neighbour case, each neighbour independently provides a relevant endorsement with probability 0.4. If one endorsement is sufficient, the chance of reaching that threshold is 1−0.6³=0.784. If two are required, it is 3×0.4²×0.6+0.4³=0.352.
 
-Both numbers concern the specified endorsement condition, not actual adoption. A recipient may still lack resources or choose not to proceed. Dependence among neighbours invalidates this binomial calculation; three repetitions from one source are not necessarily three independent endorsements.
+Both numbers concern the specified endorsement condition, not actual adoption. A recipient may still lack resources or choose not to proceed. Without independence the three individual probabilities alone no longer justify the binomial calculation. Use the probabilities of the joint histories (§4.3). Three repetitions from one source need not be independent endorsements.
 
 The useful result is a choice between mechanisms to investigate, rather than adjusting one transmission coefficient until both stories appear to fit.
 
@@ -133,7 +133,7 @@ If learners miss the coordination, more views may leave performance unchanged. U
 
 Suppose N=100, f=0.2 and β=0.5 per week. There are 80 eligible recipients, each with current hazard 0.1 per week. The instantaneous new-uptake flow is therefore 8 events per week, or 0.08 of the population per week.
 
-For a short interval of 0.1 week with hazards approximately unchanged, the expected first-uptake count is approximately 0.8. With constant hazard throughout that interval, it is 80[1−exp(−0.01)], approximately 0.796. Counting the remaining fraction again would incorrectly reduce the instantaneous flow to 6.4 events per week. If uptake materially changes f during the interval, evolve the changing state rather than holding its initial hazard fixed.
+If the total expected flow stays close to 8 first uptakes per week over 0.1 week, expect about 0.8 in that interval. With constant uptake hazard and no other exit during that interval, it is 80[1−exp(−0.01)], approximately 0.796. Counting the remaining fraction again would incorrectly reduce the instantaneous flow to 6.4 events per week. If uptake materially changes f during the interval, evolve the changing state rather than holding its initial hazard fixed.
 
 ### DTM.2:6 - Bias-Annotation
 

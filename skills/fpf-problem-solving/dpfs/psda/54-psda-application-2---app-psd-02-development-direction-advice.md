@@ -16,7 +16,7 @@ For advice, use the engagement and authority already established for the service
 
 An engineering-services unit hears that a new model can handle long records. It treats adoption as a possibility to investigate. The unit has ninety days to explore related uses, technologies and characteristics within its confidentiality, independent-acceptance and service-continuity requirements.
 
-Ask users of long records which claims they must check or which actions they must take. For each use, trace what they would have to find and how the entries would bear on that work. A report drawing on distant entries can show where to start. Check what material the team may use before trying the search. The unit finds two possibilities worth comparing with what people can already do without the model.
+Look in the work assigned to users of long records for claims they must check or actions they must take. Ask the users where the assignment leaves their actual work unclear. For each use, trace what they would have to find and how the entries would bear on that work. A report drawing on distant entries can show where to start. Check what material the team may use before trying the search. The unit finds two possibilities worth comparing with what people can already do without the model.
 
 | Candidate opportunity | Worthwhile receiving question | Dependency and first return |
 | --- | --- | --- |
@@ -59,11 +59,11 @@ An unranked answer suffices only if the committee accepts that scope. For a rank
 
 In a separate hypothetical continuation, qualified arrangement and security results cover the three directions. They exclude the specified provider because it cannot preserve the security boundary. Internal development is feasible. A bounded trial of the mixed arrangement could show whether comparable critical incidents are restored by the agreed deadline without excessive checking or a weaker fallback. The committee chose recovery time as its first question about the mixed arrangement. A shorter queue of routine incidents could leave critical recovery unchanged. To compare total service availability over the ninety days, it would also need the frequency and duration of interruptions.
 
-Assume a feasible, funded trial with limited exposure and an agreed stopping rule. As in [the committee’s trial](49-psda-advising-11---worked-uses-and-stopping-points.md#psdaadvising111---a-ninety-day-service-reliability-question), internal staff can remain available until the committee has the findings. Compared with committing now or learning another way, the expected benefit justifies the trial’s cost and delay.
+Assume a feasible, funded trial with limited exposure and an agreed stopping rule. As in [the committee’s trial](49-psda-advising-11---worked-uses-and-stopping-points.md#psdaadvising111---a-ninety-day-service-reliability-question), the stopping rule leaves the committee time to keep internal development on schedule, even if no finding arrives. The necessary staff stay available through that choice. Compared with committing now or learning another way, the expected benefit justifies the trial’s cost and delay.
 
 The adviser draws on [PSDA.6](23-psda-6---represent-values-and-trade-offs.md) through [PSDA.9](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md) for the comparisons needed here. With [PSDA.14](30-psda-14---prepare-and-return-a-decision-support-recommendati.md), the adviser explains the advantage, the feasible rival, the uncertainty and the protected conditions.
 
-> Consider testing the mixed arrangement first. We can still choose internal development if the trial reveals a slower recovery or a weaker fallback. Preserve continuity, security and the budget. Reconsider when representative evidence arrives or a premise changes. Effects on overall reliability and throughput remain open.
+> Consider testing the mixed arrangement first. You can still choose internal development if the trial reveals a slower recovery or a weaker fallback. Preserve continuity, security and the budget. Reconsider when representative evidence arrives or a premise changes. Effects on overall reliability and throughput remain open.
 
 The separate security result excludes this provider. The internal/mixed comparison covers the two remaining directions for this use. Another provider or a materially different trial needs its own basis. The committee can receive the advice before considering or authorizing a probe. Evidence that the probe ran and produced an effect would concern later work.
 

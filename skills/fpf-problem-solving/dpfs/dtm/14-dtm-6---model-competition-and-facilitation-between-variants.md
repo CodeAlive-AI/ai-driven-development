@@ -9,7 +9,7 @@
 
 Two procedures may draw on the same limited capacity. One practice may teach a notation needed by another. A shared response to both may restrict them unequally. These are different mechanisms; identifying the connection comes before choosing an equation.
 
-The first useful result is a dependence of one variant's execution, continuation or transmission on the other, through a named relation that can be investigated. The result includes the independent-action comparison and an observation that could distinguish the explanations.
+Trace what one variant could change for the other (§§4.2–4.5). Compare how the other variant would be executed, continued or transmitted with and without that connection under otherwise comparable conditions. State what follows under each account. If independent action or a common external cause could also explain the findings, identify evidence that could distinguish the accounts or say why the question remains open.
 
 If the question concerns only two interacting components, with no continuation or transmission of variants, ordinary subject modeling is sufficient.
 
@@ -17,7 +17,7 @@ If the question concerns only two interacting components, with no continuation o
 
 Correlation between variants does not establish competition or facilitation. They may share favorable conditions, reach the same audiences or be counted differently. Conversely, fitting each variant separately can miss a real interaction and recommend a change that releases the other.
 
-A useful model must show what one variant changes for the other. It must also distinguish an immediate effect, a later feedback and the effect of changing the intervention itself.
+For each proposed interaction, show what one variant would change for the other and how. Distinguish any immediate effect, later feedback and effect of changing the intervention itself.
 
 ### DTM.6:3 - Forces
 
@@ -36,7 +36,7 @@ A useful model must show what one variant changes for the other. It must also di
 
 Use DTM.1/.2 to identify what continues and how a transmitted instance is recognized. State whether the current result is successful execution, persistence in a participant, uptake elsewhere or a consequence for an affected party.
 
-Choose the comparison at comparable conditions: what would change if the other variant were absent, held fixed or prevented from changing the suspected intermediary? These are different comparisons. A feasible observation or intervention must support the one used.
+Choose the comparison at comparable conditions: what would change if the other variant were absent, held fixed or prevented from changing the suspected intermediary? These are different comparisons. For a conditional result, specify what stays fixed and derive the consequences under each arrangement. To attribute an actual change, establish what evidence supports that comparison (§4.5).
 
 Do not call one variant a competitor merely because its name occupies a neighboring category. Two differently named methods can draw on different resources; two instances of the same named method can compete for a limited one.
 
@@ -59,15 +59,15 @@ The construction follows the intermediary:
 
 **Who could switch together?** Take the participants’ actual conditions for switching. Which partners could each participant count on? A conversion service might already cover an exchange. A promised switch could come too late. Check what each participant would gain relative to staying with the old method given the same choices by the others.
 
-Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing.
+Suppose each team in a finite group requires a positive gain. Additional adopters can only help, and teams that switch stay available throughout the period. If teams switching together can serve one another from the start and all other conditions are met, [compare the two ways to begin](../../sections/09-part-c---kernel-extension-specifications/157-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). For individual starts add those who can switch with the partners they already have. For a joint change start with everyone who could take part and remove those whose conditions fail even with all remaining partners. Repeat each calculation until the membership stops changing. For individual starts, any team that can start now can still do so after another joins. At a standstill, no team outside the set can be the first to join it on its own. For joint starts the removal argument below applies.
 
 **What would enable a first move?** Work back from the exchanges that would still need conversion. How many of them, or which costly ones, would have to change before the gain becomes positive? Try an adapter, new terms for bearing the cost or a commitment by a partner. Recalculate the gain to everyone affected.
 
-Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
+Check what each commitment can supply in time. Two teams could agree on a common format for their first exchange. A team needing instruction first might have to wait for a partner to qualify. In that case count only earlier partners as teachers when testing a joint start. After a group switches, [try the others again with the new teachers](../../sections/09-part-c---kernel-extension-specifications/157-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available). For limited help, find what is missing for each team to start and which later partners each could enable. Try the feasible allocations, allowing for the time to teach or convert. If you must place the help before learning which partners will be ready, test each placement across all the possibilities it must cover. If you can wait, group the possibilities by what you could tell in time to send the help. Which placement would work throughout each group? Check that the placements fit the same earlier commitments. Follow who becomes able to help others in time and check how far the change can proceed. Where new adopters can also impose costs, compare feasible combinations with those costs included. A participant who would lose in the full group might gain in a smaller one.
 
 **Who could keep going once the help ends?** At the next renewal compare continuing the practice with going back, given the same choices by the others. Ignore past outlays common to both choices. Include refunds and costs that would recur. Which partners could still commit for that period?
 
-Suppose only present users can take part. They can commit together and each finds that acceptable exactly when its own gain is positive. Additional partners can only help. Start with all present users and remove anyone who cannot gain even with everyone left. Repeat until the remaining users could agree to continue. Could we have removed a member of a workable agreement? The first such member would still have had every partner in that agreement and so would have passed the test. If the work needs someone we lost, [who else should have had help to start](../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available)? For a forecast, establish how participants actually decide and [what changes by the following period](12-dtm-4---find-conditions-for-variant-invasion-persistence-and.md#dtm444---distinguish-a-temporary-displacement-from-a-changed-law).
+Suppose only present users can take part. They can commit together and each finds that acceptable exactly when its own gain is positive. Additional partners can only help. Start with all present users and remove anyone who cannot gain even with everyone left. Repeat until the remaining users could agree to continue. Could we have removed a member of a workable agreement? The first such member would still have had every partner in that agreement and so would have passed the test. If the work needs someone we lost, [who else should have had help to start](../../sections/09-part-c---kernel-extension-specifications/157-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp46---keep-the-means-of-renewal-available)? For a forecast, establish how participants actually decide and [what changes by the following period](12-dtm-4---find-conditions-for-variant-invasion-persistence-and.md#dtm444---distinguish-a-temporary-displacement-from-a-changed-law).
 
 MMP supplies the representation and admissible operations for the dependence. Do not infer any of these mechanisms from the word “competition.”
 
@@ -79,9 +79,34 @@ A negative immediate effect can coexist with a positive later effect. For exampl
 
 For establishment of a rare variant, evaluate its continuation in the environment maintained by the resident variants. That invasion calculation belongs to DTM.4 and is needed only when establishment is the question. Coexistence, switching order and transient disruption can require different analyses.
 
+**Will the same two activities continue, however the work was divided at the start?** Bound what each could maintain if the other occupied as much capacity as it could. Then let it face the least competition still possible. Use those two answers to narrow the range of activity its competitor could face in turn. Work out what happens to the uncertainty on each return.
+
+Here is one law for which we can decide this before following any individual trajectory. Let `x` and `y` measure how much work uses each method. Suppose the activities remain bounded and their rates in continuous time are
+
+```text
+x′ = x (g − a x − b y)
+y′ = y (h − c x − d y).
+```
+
+Here `g` and `h` are constant baseline rates of growth per unit of activity. Each unit in use reduces both rates per unit by fixed amounts. Here `a` measures how strongly the first activity limits its own rate and `b` how strongly the second limits it. The coefficients `c` and `d` give the effects of the first and second activities on the second rate. Take all four coefficients positive and constant. Derive these terms from the capacity used and the responses elicited by each activity (§4.3). Begin with both activities present. Neither can reach zero in finite time because its rate per unit remains bounded.
+
+Hold `y` at a value `v`. The level that `x` approaches is `X(v) = max(0, (g − b v)/a)`. Above it the activity falls and below a positive level it grows (DTM.4 §4.3). Similarly `Y(u) = max(0, (h − c u)/d)` gives the level of `y` at fixed `x = u`.
+
+What if `y` varies? For each activity choose a closed interval that eventually contains it if we allow any positive margin on both sides. For every such margin, the activity must stay in that enlarged interval from some time on. Bounds on capacity will do. If the interval for `y` runs from `l` to `u`, then for `x` we can use `[X(u), X(l)]`. To see why, allow an arbitrarily small margin on either side of the bounds on `y`. Eventually it stays within the enlarged interval. Above the upper level for `x` by any fixed amount, its growth rate per unit is strictly negative and bounded away from zero. It must come down and cannot cross that threshold upwards. Below a positive lower level by any sufficiently small fixed amount, growth per unit is bounded away from zero. From a positive start the activity grows at least exponentially there until it reaches that threshold and cannot cross back down. Apply this argument first with the enlarged interval and then let the margins go to zero.
+
+Repeat in the other direction using `Y`. Intersect each new interval with the previous one for that activity. The width passed from `y` to `x` is at most `b/a` times the old width. Cutting a negative level back to zero cannot enlarge the difference. The return multiplies the new width by at most `c/d`. Thus if `bc < ad` the widths shrink to zero. The same bounds cover **every** positive start to which our initial bounds apply. Since they contain the long-run range and shrink to one point, the activity eventually stays within any positive distance of that point. Both activities converge to the same pair of levels, which satisfy `x = X(y)` and `y = Y(x)` by continuity. Any two pairs satisfying those relations would also have their separation reduced by that same factor on each full substitution. The pairs do not move, so they must coincide. Stop as soon as the bounds settle the long-run comparison. For the exact levels, solve the two relations together.
+
+**Which activities persist?** When `bc < ad`, could the first disappear? Set `x = 0`. Then `y = max(0,h/d)`. If `g − b y ≤ 0`, both relations hold and uniqueness gives this limit. Otherwise the first activity must keep a positive amount. Exchange the roles to decide about the second.
+
+**Could checking both methods leave us with more of the very activity we want to reduce?** Take the second activity as the one to reduce and keep `bc < ad`. While both persist, setting both growth rates per unit to zero gives `y = (a h − c g)/(a d − b c)`. If a stronger check lowers `g` by `p` and `h` by `q` with the other coefficients fixed and both still persist, the change in the limiting `y` is `(c p − a q)/(a d − b c)`. To see why, take the equations `a x + b y = g` and `c x + d y = h` for zero growth per unit. Multiply the second by `a` and subtract `c` times the first to eliminate `x`. Each decrease in `g` now contributes to the rise in `y` and each decrease in `h` to its fall. Relief from competition outweighs the direct loss when `c p > a q`. If the activities start using different resources, derive the effects on one another again (§4.3).
+
+One pass through the bounds is a step of reasoning. It tells us nothing by itself about the time needed to get close. If one activity starts at zero it remains absent under this law. Recalculate for the other activity alone. If the width test fails, use other grounds to decide whether the long-run outcome depends on the start. A delay, a new source of either activity or a change of the operating rule also calls for a fresh argument.
+
+**What can we promise by a deadline?** Start afresh with bounds on the other activity that hold throughout the period, including its beginning. With `l ≤ y ≤ u`, the per-unit growth rate of `x` lies between `g − b u − a x` and `g − b l − a x`. To guarantee reaching a higher positive amount `p` starting at `x₀ > 0`, try `m = g − b u − a p`. If `m > 0`, growth per unit is at least `m` as long as we are below `p`. Integrating the rate of change of `log x` gives an arrival time of at most `log(p/x₀)/m`, provided the bounds last that long. While they hold, the activity cannot fall back through `p`. To rule out arrival, even the upper bound `g − b l` on growth per unit may leave `x₀ exp((g − b l)t)` below `p` for the whole period. If the bounds do not decide the question, tighten them or use a [bound on the trajectory](../foundational-thinking-dpf-suite/mmp/26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md#mmp2044---choose-and-use-a-sufficient-realization).
+
 #### DTM.6:4.5 - Choose a distinguishing observation and pass the result on
 
-Use MMP.16 to identify an observation or permissible comparison that differs between the coupled account and its serious alternative. If removing one variant also changes resources, staffing and audience, the result alone does not isolate the proposed mechanism.
+Use MMP.16 to compare what the coupled account and its serious alternative predict for observations available to you. If the difference matters, examine existing evidence first. Seek a further permissible comparison only if it could resolve a consequential question. Where both accounts support the conclusion needed, give the common result and its grounds. If removing one variant also changes resources, staffing and audience, the result alone does not isolate the proposed mechanism.
 
 Return the conditional dependence, comparison and unresolved alternatives. DTM.3 links the effect to transmission between participants; DTM.4 investigates persistence. Use DTM.7 to investigate a suspected diversion of a shared mechanism from its intended result. Ordinary resource competition does not establish diversion or intent.
 
@@ -98,7 +123,7 @@ A' = A(2R − 0.2 − a)
 B' = B(R − 0.3 − 0.2a).
 ~~~
 
-These illustrative coefficients are stipulated, not measured. Two connections are now visible: both use R, and a restricts A more strongly. Holding activity fixed, an increase in a lowers both instantaneous growth rates. Over time, loss of A also releases capacity for B. The sign of B's eventual change cannot be read from its direct response term alone.
+These illustrative coefficients are stipulated, not measured. Two connections are now visible: both use R, and the per-unit effect of a is stronger for A. Holding activity fixed, an increase in a lowers both per-unit rates, by Δa for A and 0.2Δa for B. The changes in A′ and B′ are −AΔa and −0.2BΔa respectively. Over time, loss of A also releases capacity for B. The sign of B’s eventual change cannot be read from its direct response term alone.
 
 DTM.9 completes this example by modeling how a is formed and calculating the later outcome. If a real procedure catalogue does not have the assumed capacity competition or differential checking effect, this model is not its explanation. A distinguishing investigation must recover those relations.
 
@@ -106,7 +131,7 @@ DTM.9 completes this example by modeling how a is formed and calculating the lat
 
 Suppose the proposed method gives a group a benefit of 2 units over a fixed horizon and costs 0.5 to adopt. Exchange with a partner using the old method remains possible through manual conversion. The switching group bears conversion cost 3 per unit share of old-method partners.
 
-If f is the share of its relevant partners already using the proposed method, its gain relative to continuing is:
+Let f be the share of relevant partners with whom the group could use the proposed method without conversion over that period. Include partners in a binding joint start if they will be ready in time. Assume the rest require conversion at the stated cost. The gain relative to continuing is as follows.
 
 ~~~text
 g(f) = 2 − 0.5 − 3(1−f).
@@ -120,7 +145,7 @@ An available adapter costing 0.4 over the same horizon and reducing the conversi
 
 A team switching alone would lose 0.9. Even a pair would give each member only two partners out of five on the new method, a loss of 0.3. All three together give each member three out of five, a gain of 0.3. Thus all three could agree to switch, even though no team or pair meets its condition for going first. If they can commit only one at a time, how many need the adapter? Two. The first team can secure a gain of at least 0.94 with an adapter. The second can count on two partners using the new method. To secure a gain it too needs an adapter. The third can count on three and switch without one. This assumes each adapter serves one team at the stated cost and all three decisions can take effect in time.
 
-**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for it, keep the gains above and let teams ready at the same time make a joint commitment. The adapter stays with its user throughout. An adapter covers conversion only.
+**Who needs the adapter if one team needs teaching first?** Call the teams A, B and C. Now C needs a demonstration from A **after A switches**. Allow time for the demonstration and keep the gains above. Teams may commit together, but only once each is ready to switch. The adapter stays with its user throughout. An adapter covers conversion only.
 
 With no adapter C cannot go in the first round. That leaves A and B, who would both lose. Give A the adapter. It can go first and teach C. Now B and C can count on A and each other, so both gain 0.3. One adapter suffices. Give it to B instead and C still needs a demonstration. A cannot count on C when deciding whether to go next. With two partners out of five, A would lose 0.3. Giving the adapter to C cannot supply the missing demonstration. The effect of the adapter depends on whose change makes the next one possible.
 
@@ -134,7 +159,7 @@ To test whether conversion work explains refusal, look for a change in that work
 
 A group encounters a useful construction but cannot reconstruct its diagrammatic operations. A notation-learning practice may change that capability. The proposed connection is therefore capability → reconstruction of the transmitted method, not contact → uptake alone.
 
-Give learners a new task that changes a dependency shown in the diagram. Let them find the relevant operation, redraw the connection and use it to solve the task before showing the solution. Compare reconstruction with and without notation practice, accounting for prior knowledge, exposure and other help. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
+Take a dependency that changes. From the diagram and the rules the group knows, derive which connections must now be redrawn and what operation follows. Repeat with the rules taught by the notation practice. If a required connection follows only with the added rule, identify what that rule supplies. To assess actual learning, first look for comparable work with and without the practice, allowing for prior knowledge, exposure and other help. If a fresh task would settle an important remaining question, vary the dependency and let learners find the operation, redraw and use the connection before showing the solution. Recognising the original diagram leaves reconstruction open. Use the appropriate human learning or AI training method.
 
 ### DTM.6:6 - Bias-Annotation
 
@@ -149,7 +174,7 @@ A second bias is to treat observed dominance as intrinsic superiority. A variant
 - A connecting relation supports the dependence, or competing explanations remain explicit.
 - Independent action is compared with the coupled account under stated conditions.
 - Immediate effects, later feedback and the relevant horizon remain distinguishable.
-- A selected observation can discriminate a consequential alternative.
+- If the conclusion needs a distinction between explanations, what evidence supports it or leaves it open? A proposed observation should discriminate a consequential alternative.
 - The model does not turn ordinary interaction into evidence of capture, harm or intent.
 
 ### DTM.6:8 - Common Anti-Patterns and How to Avoid Them

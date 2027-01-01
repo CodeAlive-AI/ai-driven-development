@@ -121,7 +121,7 @@ Use options feasible under the stated conditions. If a new arrangement or action
 
 Start from what the new use calls for. Where a choice depends on participants’ aims or undertakings, establish these separately. Check whether a rule or agreement calls for the feature itself. If it does, retain it while that provision applies. If a change is proposed, establish who can authorize it and on what terms. To test whether the new use depends on the feature, trace what would fail without it and try other permitted ways of supplying that contribution (§3.2). Before treating the feature as indispensable, establish why every permitted substitute would fall short. If the evidence leaves a substitute open, say what is still unknown. Compare other gains and losses under the priorities of those entitled to decide. If comparing treatments, apply them as follows.
 
-1. For each intended use, rule out options that would breach a rule or commitment. If consent or permission is needed, check that it covers the proposed action when it is to take place. Keep a plan contingent on any permission still to be obtained. For a performance now, set aside any version lacking the necessary consent or permission. Exclude a version if the performers lack the skill, space or other means to perform it safely. Check whether each performer can receive the necessary cues in time. A missing sound rules out a version that calls for that sound. If the players just need to know when to enter, try a cue they can see in time. Check that the players can respond together and the change preserves what the audience needs to hear.
+1. For each intended use, rule out options that would breach a rule or commitment. If consent or permission is needed, check that it covers the proposed action when it is to take place. Keep a plan contingent on any permission still to be obtained. For a performance now, set aside any version lacking the necessary consent or permission. Exclude a version if the performers lack the skill, space or other means to perform it safely. Check whether each performer can receive the necessary cues in time. A missing sound rules out a version that calls for that sound. If the players just need to know when to enter, try a cue they can see in time. Check that the players can respond together and the change preserves what the audience needs to hear. Where the original let a partner choose a continuation during the passage, follow each promised choice from the same preparation in the revised version. Does the choice still belong to that partner, and can the others tell what to do in time (MDPE.3 §2.6)? A programme of separate fixed versions may preserve every ending while losing the improvisation.
 2. Compare the remaining options on the uses they support, the work required, known losses and uncertainty, how well their origins are established, and any useful version they would displace.
 3. Show ties or conflicting advantages when the available criteria do not settle an ordering.
 4. Consider an optional observation when it could affect feasibility, the choice or a finding you need to support, and its expected contribution warrants the time and cost.
@@ -145,13 +145,14 @@ receiving use and responsible chooser or adviser, where relevant:
 source result and changed conditions:
 available options:
 what the performance depends on, what the parties are bound to do and how to compare the options:
-recommendation or decision: use as obtained | revise | branch | stop or defer | obtain evidence | investigate another question
+recommendation or decision: use as obtained | revise | branch | stop or defer | reject the current options | obtain evidence | take up a different question
+if the question changed: what result is needed, how to obtain it and what can still be used
 what the evidence shows about continuity, change, loss or uncertainty that matters to the recommendation or decision:
 any authority, permission, capability or evidence still needed:
 any material condition for revisiting this decision:
 ```
 
-For a C.11 decision, state which treatment the decision maker selected and what limits apply. Label an advisory conclusion or reconstruction of an earlier decision accordingly.
+For a C.11 decision, state what the decision maker settled and why. If a treatment was selected, identify it and the limits on its use. A decision to seek evidence, reject the options or take up another question can leave the treatment open. Label an advisory conclusion or reconstruction of an earlier decision accordingly.
 
 When implementation of a revision or branch is commissioned, the responsible practitioner carries it out through the relevant music, dance, teaching, production, event, tool or engineering practice. Use available evidence of each property the use requires. Obtain further evidence where needed. A.15.7 can guide a response during ongoing work, and C.11 can help with a further choice among formed options. For the schedule, use the relevant planning method and any authorization already in force. A recommendation, selection and its actual execution can be reported separately.
 
@@ -201,9 +202,7 @@ The movement-translation approach comes from [Stopgap, *Inclusive Choreography �
 
 #### MDPE.6:4.3 - Stop when the direct Method already returns the whole answer
 
-A prosthesis can be designed for Jason Barnes. His playing and his own assessment in a trial can establish particular facts about control, rebound, strokes and synchronization under the tested conditions. DanceAbility offers work on inclusive improvisation for mixed-ability groups. JIZAI ARMS co-design can produce and test an exploratory equipped-body prototype. Use a suitable existing result for the question it already covers.
-
-Use MDPE.6 when a further question concerns how a musical or movement result worked in changed conditions, whether it suits a proposed use, or which treatment to choose. A direct design or trial may already settle the source condition, the receiving question or both.
+Use a suitable design or trial result for the question it covers. If the available result covers the source, check whether it also settles the question about the changed use. Stop there if it does. For an uncovered dependence, return to §3.2.
 
 ### MDPE.6:5 - Recognition and Assurance
 
@@ -226,7 +225,7 @@ Assess the answer against the source result and evidence it uses. A filmed perfo
 
 | Failure | Repair |
 | --- | --- |
-| “It has the same name, so use it unchanged.” | Try the passage with the new instrument, body or setting, in the plan or in rehearsal as appropriate. Check whether the answer can still be heard or the turn still invited, as the task requires (§3.2). |
+| “It has the same name, so use it unchanged.” | Trace what the new participants must do to the support, cues and permissions available there (§§3.2–4). Could they still do it with the result as it stands? A plan can already expose a missing contribution. Check what the revised performance actually permits when that remains in doubt. |
 | “It looks different, so it is a new style.” | Establish the relevant difference in use or derivation. A claim about style identity or population recognition needs evidence about the practice concerned. |
 | “Adapt it somehow.” | Identify what might need revision and the relation it should preserve or restore. If an option is missing, develop one through the relevant practice, `MDPE.9` or `C.40` §4.1. |
 | “The prototype works, so the repertoire transfers.” | Separate the engineered System and capability evidence from the musical or movement result being considered. |
@@ -250,7 +249,7 @@ The direct music, dance, teaching, control, instrument-design and systems-engine
 
 | Source or maintained result | Use here | Boundary |
 | --- | --- | --- |
-| C.11 Decision Theory | Define the decision, identify who can make it, compare available options and decide whether another observation is worthwhile. | Identify the concrete music or dance treatments and their practical comparison criteria from this case. |
+| C.11 Decision Theory | Define the decision, identify who can make it, compare available options and decide whether another observation is worthwhile. | Identify the concrete music or dance treatments and their practical comparison criteria from what performers and recipients need in the changed conditions (§§3.2–4). |
 | C.17 and C.11.CRC | Establish a relevant characteristic or compare contributions of available treatments in the receiving configuration. | Judge whether the treatment lets participants do what the new use calls for and honours what they promised (§3.4). Identify who can decide or authorize implementation when a choice or action is requested. |
 | McCloskey et al., [automatic arrangement for monophonic instruments](https://arxiv.org/abs/2301.12084) | Finds a feasible pitch and part assignment within the specified ranges when one exists, preserving rhythmic values and bar lines. | Sound balance, the players’ capability and actual concert use require evidence from the relevant ensemble and setting. |
 | [Inclusive Choreography](https://www.stopgapdance.com/inclusive-choreography/) | Translate movement across physicalities by attending to effort, spine, focus, direction, rhythm and detail. | Observations or accounts of the translating work can establish how the new phrase derives from the source movement. Claims about a partner’s response, authorization or cultural continuation need their corresponding grounds. |

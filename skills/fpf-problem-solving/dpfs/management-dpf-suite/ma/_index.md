@@ -38,10 +38,14 @@ Management Accounting develops and uses economic knowledge of an organization's 
 | 6 | [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) | Stable | Expected, targeted, requested and authorized; budget bias. How much authority does the buyer need? | MA.5 for the expectation; MA.1–MA.2 for resource conversion. |
 | 7 | [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) | Stable | Variance; intermediate accounts; mix; volume; usage; price; causal explanation | MA.1–MA.4 for comparable meanings; the relevant response method. |
 | 8 | [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) | Stable | Cohort age; calendar time; acquisition; product life; later obligations; future difference | MA.1–MA.5; FDM for missing financial terms; finance for valuation. |
-| 9 | [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) | Stable | Decision information; shared consequences; reporting timing; unit-cost target; incentive | MA.1–MA.8 for consequences; OCE for a wider organizational change. |
+| 9 | [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) | Stable | Decision information; shared consequences; reporting timing; transfer price and the right to refuse; unit-cost target; incentive | MA.1–MA.8 for consequences; OCE for a wider organizational change. |
 | 10 | [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment under changing demand (§4.2.1); whole-life consequence. What can we spend on a redesign or a booking? | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
 
 ## Links from earlier editions
+
+### “MA.5:4.4 - Retain the uncertainty that changes action”
+
+[MA.5:4.4 - Retain uncertainty that matters to the forecast or the response](12-ma-5---construct-and-update-an-operating-forecast.md#ma544---retain-uncertainty-that-matters-to-the-forecast-or-the-response).
 
 ### “MA.10 - Develop an Activity Design from an Economic Requirement”
 
@@ -58,6 +62,8 @@ In this edition, [look for a way to do the work within budget or at an acceptabl
 Begin with the work that needs to become understandable or possible. You may need an explanation of cost, an outlook, an economically supportable product or service arrangement, or information that helps participants coordinate their decisions. These questions lead to different combinations of methods. Management Accounting connects the intended results, work, resource provision, monetary consequences and use of information; the responsible operating, engineering, financial and organizational practices contribute their own constructions and decisions.
 
 **The same work now costs more per job.** Did it consume more, did the supplier change its price, or are fewer jobs carrying the same bill? Reconstruct what drives use in [MA.1 §4.2](08-ma-1---build-the-resource-consumption-and-cost-model.md#ma142---recover-outputs-and-resource-dependencies). Price a unit of capacity and account for the unused part in [MA.2 §4.4](09-ma-2---explain-the-cost-and-use-of-capacity.md#ma244---return-the-capacity-and-monetary-account). If an internal charge makes it cheaper for a department to decline useful work, try another basis in [MA.3 §4.3](10-ma-3---assign-shared-costs-for-the-stated-use.md#ma343---make-a-necessary-convention-explicit) and examine the effect through MA.9.
+
+**Should we buy outside if an internal order would displace other work?** Compare what we could do with the capacity in each plan ([MA.2 §4.3](09-ma-2---explain-the-cost-and-use-of-capacity.md#ma243---connect-a-capacity-change-to-a-supply-action)). Who could turn the order down? [Can we set an internal price](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md#ma940---construct-the-information-use-with-the-decision-arrangement) so each unit has a reason to make the choice that serves the organisation?
 
 These are selected connected examples. Enter where the explanation is missing; reuse an adequate model or account. The [Table of Contents](_index.md#table-of-contents) gives direct access to the methods, and the [Architectural Reference](_index.md#management-accounting-principles-framework-architectural-reference) explains the repertoire. A service with the needed access and capability can reconcile accounts or apply an agreed charging rule. If the question concerns a proposed price or rule, distinguish the contribution of whoever devised it from the decision required to adopt it. Ask for an explanation of the calculation when its grounds are in doubt. In MA.4:5, 4 identifies the pattern and 5 its section.
 
@@ -162,8 +168,8 @@ MA.10:5 contrasts a product and support redesign with a funded service whose acc
 - **Situation:** Participants need to make a joint service commitment, but their existing information does not support the required coordination. The need for this information can arise before any harmful effect of a measure has been observed.
 - **Question:** What account and comparison must reach which participants in time for them to choose and carry out the needed action?
 - **First useful result or blocker:** An information arrangement connecting the decision, participants, actions and timing, or an unresolved condition preventing its use.
-- **Start with:** [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md). Before promising service, identify work that can serve several users together. Count separate performances separately and compare the combined demand with available specialist time.
-- **Stop or return:** Retain an adequate arrangement. To assess a new promise, distinguish expected requests from work the service must provide and identify which requests can become due together. Use observations of whether the participants receive, understand and act on the information to identify a specific repair; return a missing capacity or authority decision to its responsible participants.
+- **Start with:** [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md). Work back from each participant’s choice to the comparison they need and when they need it (§4.0). If the promise depends on shared specialist time, count work that serves several users once, add separate performances and compare the total with time available.
+- **Stop or return:** Retain an adequate arrangement. To assess a new promise, distinguish expected requests from work the service must provide and identify which requests can become due together. Trace what each participant could work out in time from the account. If the same figures leave the proposed promise feasible in one case and infeasible in another, supply what distinguishes those cases in time or find a promise we can honour in both (MA.9 §4.0). For a repair that depends on what participants actually received, understood or did, look first at their work and the records available. Return a missing capacity or authority decision to its responsible participants.
 
 ---
 
@@ -187,12 +193,12 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MA.1 - Build the Resource-Consumption and Cost Model](08-ma-1---build-the-resource-consumption-and-cost-model.md) (227 lines)
 - [MA.2 - Explain the Cost and Use of Capacity](09-ma-2---explain-the-cost-and-use-of-capacity.md) (158 lines)
 - [MA.3 - Assign Shared Costs for the Stated Use](10-ma-3---assign-shared-costs-for-the-stated-use.md) (136 lines)
-- [MA.4 - Reconcile Operating, Reporting and Cash Accounts](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md) (176 lines)
+- [MA.4 - Reconcile Operating, Reporting and Cash Accounts](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md) (178 lines)
 - [MA.5 - Construct and Update an Operating Forecast](12-ma-5---construct-and-update-an-operating-forecast.md) (174 lines)
 - [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) (133 lines)
 - [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) (152 lines)
-- [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) (176 lines)
-- [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) (158 lines)
+- [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) (178 lines)
+- [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) (190 lines)
 - [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) (249 lines)
 
 ### Management Accounting Principles Framework Sources and Edition Notes

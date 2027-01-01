@@ -11,7 +11,7 @@ Use this pattern when one sentence, diagram, card, identifier, file, plan, or ru
 
 **Primary working object.** The sentence or publication position whose nearby objects have been conflated. A.7 restores the distinctions; A.3.1 is the pattern for the Method, C.2.1 is the pattern for episteme identity, A.3.2 is the pattern for same-individual `U.MethodDescription` membership, A.15 is the pattern for plan and Work, and naming/reference patterns contain the defining content for designation and resolution.
 
-**First useful move.** Start from what the recipient needs to establish. Try each reading of the disputed term. Trace any difference in the answer or its grounds to a fact you can check in the source or the work. For a reported action, find what led to the report. For instance, a service log may say “inspection complete” as soon as a supervisor closes a ticket. Find out what closes the ticket and what the technician had to inspect. If a cancellation can close it too, use the inspection findings or ask the technician before reporting that the inspection took place. State each reading still possible and what it lets the recipient conclude or do. For a suspected MethodDescription, first identify one admitted `U.Episteme`, then require one admitted `U.Method` as its `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. For a direct Method use, resolve the identifier or receiving `methodRef` under its effective reference scheme; do not invent a MethodDescription.
+**First useful move.** Start from what the recipient needs to establish. Try each reading of the disputed term. Trace any difference in the answer or its grounds to a fact you can check in the source or the work. For a reported action, find out what produces the report. Could it arise without the action? If so, seek independent grounds for what happened or report only what the source establishes. State each reading still possible and what it lets the recipient conclude or do. For a suspected MethodDescription, first identify one admitted `U.Episteme`, then require one admitted `U.Method` as its `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. For a direct Method use, resolve the identifier or receiving `methodRef` under its effective reference scheme; do not invent a MethodDescription.
 
 **Not this pattern when.** If the current object and direct relation are already clear, use the applicable pattern immediately. A.7 supplies no decision about Method identity, episteme identity, MethodDescription membership, capability adequacy, work readiness, occurrence, evidence, publication, or gate passage; handle each such claim under its applicable pattern.
 
@@ -125,7 +125,7 @@ When “we updated the spec” matters, identify what changed. Did the claims, E
   - **PhaseOf** — a proper temporal restriction of the same continuing individual, admitted under A.14 and its direct identity rule; Work parts use A.15.1.
   - **System-role assignment** — a System is the `HolderSystemSlot` value in one obtaining occurrence of a directly admitted `U.SystemRoleAssignment` species.
 
-To use a list to establish membership, compare the rule for adding or removing an entry with the rule for joining or leaving the group. A roster may list tomorrow’s crew before they take over. To count members, fix the time or period, check whom appointments and handovers include then and establish that the roster covers that group. Count each person once for a count of people. If the rule makes entry itself effective, verify that the roster is the one it designates and that the entry took effect. Formal inclusion alone establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
+To use a list to establish membership, compare the rule for adding or removing an entry with the rule for joining or leaving the group. For a count, fix the instant or period and what counts as one member. Check the starting membership and the events that confer or end it for missing, premature, obsolete and duplicate entries. Count each qualifying member once. If those facts are incomplete, compare the counts in the histories consistent with the evidence and the rules. When at least one fits and the count is the same throughout, it is established even if who belongs remains open (A.6.REL §4.2). If the rule makes entry itself effective, verify that the roster is the one it designates and that the entry took effect. Formal inclusion alone establishes no world-side belonging. Collection belonging establishes neither constructive parthood nor holonhood and does not make either impossible. If a grouping is claimed to act, test it against all six `A.1` matters. Add a local system-role kind, assignment, Method, Work, or constructive part relation only when that separate claim obtains.
 
 #### A.7:5.7 - Match composition to its subject
 
@@ -147,7 +147,7 @@ Select the rule for the composition claim. For domain “process” or “behavi
 
 Different descriptions, views, viewpoints, publication units, or role-method-interest positions may concern the same `EntityOfConcern`, different entities of concern, or an unresolved candidate set. A.7 does not accept sameness by publication title, view label, carrier continuity, shared ordinary name, or common reader interest.
 
-Read what each description claims and how it identifies its subject. Where needed, trace it back to what the author inspected, specified or calculated. Two maintenance reports may name the same position on a machine. If the question concerns the installed pump, check the installation record for a replacement between inspections. If it concerns the position, the reports may still be about the same one. Use the following distinctions:
+Read what each description claims and how it identifies its subject. Where needed, trace it back to what the author inspected, specified or calculated. Could the same designation persist while its referent changes? Apply the identity rule to what each description concerns, including any intervening changes. For example, two maintenance reports may name the same position on a machine. If the question concerns the installed pump, check the installation record for a replacement between inspections. If it concerns the position, the reports may still be about the same one. Use the following distinctions:
 
 | Case | A.7 relation case | Admissible move |
 | --- | --- | --- |
@@ -196,7 +196,7 @@ An `OutcomeSpec` is a specification-use episteme form, not a new U-kind, a Work 
 * `ResultOnly` constrains the nominated referent and its required state under the conditions and at the time specified in the promise; and
 * `Composite` constrains both.
 
-**Example.** `The provider cuts and styles the client's hair within 20 minutes, and the resulting hairstyle meets the stated evening-style condition.` The first clause constrains delivery Work and may name the Method. The second constrains the client's post-work hairstyle state. Affected-referent, actual-change, production, delivery, acceptance, and evidence-use relations are stated only when the receiving claim needs them. No `U.Work.Delta` field or universal delta record is required; an optional mathematical change expression remains a separate lens when a named comparison uses it.
+Read the terms for constraints on the work and on the resulting state. Where the facts can vary separately, change one while holding the other fixed. Would that breach the promise? If the two must vary together, use the terms to establish which facts they constrain. Affected-referent, actual-change, production, delivery, acceptance, and evidence-use relations are stated only when the receiving claim needs them. No `U.Work.Delta` field or universal delta record is required; an optional mathematical change expression remains a separate lens when a named comparison uses it.
 
 Evidence can support a claim about the required state, selected Work or a direct relation. A.2.3:4.1.2 identifies the agreed unit and how it is counted. A count of sites that met a condition can be established without a corresponding count of delivery jobs. Evidence, the facts it supports and the rule for counting accepted units have distinct uses.
 
@@ -206,7 +206,7 @@ Evidence can support a claim about the required state, selected Work or a direct
 
 **Digital twin and asset.** In this example, `Twin-e4` is a C.2.1 description episteme about the asset. `Maintenance system M updated the asset configuration using Twin-e4.` This ordinary sentence keeps the acting System, asset, and episteme visible. If the receiving claim concerns Work, carrier change, evidence, source currentness, or an assignment, add those objects and direct relations separately. Twin-e4 supplies the representation used by M; the updating action belongs to M. A cross-plane use cites only its applicable plane relation and policy.
 
-**Review and manuscript.** `Reviewer Dana reviewed Manuscript-e7 and wrote Review-e2.` This is valid ordinary actor wording when Dana is a recoverable System and no inference uses assignment identity. `PeerReviewGuide-e2` is a MethodDescription only if its EntityOfConcern is the PeerReview Method and its claims say substantively how that Method is performed. For a precise audit, use A.13 to identify the review performer and A.15.1 to admit the review Work independently. Add F.6 only if the audit must also identify the assignment under which that Work was performed. Keep the resulting review episteme, manuscript and review carriers, and evidence or source relations separate.
+**Review and manuscript.** `Reviewer Dana reviewed Manuscript-e7 and wrote Review-e2.` This is valid ordinary actor wording when Dana is a recoverable System and no inference uses assignment identity. `PeerReviewGuide-e2` is a MethodDescription only if its EntityOfConcern is the PeerReview Method and at least one claim concerns the way of doing itself, even if it gives only a condition for using it (§5.3). For a precise audit, use A.13 to identify the review performer and A.15.1 to admit the review Work independently. Add F.6 only if the audit must also identify the assignment under which that Work was performed. Keep the resulting review episteme, manuscript and review carriers, and evidence or source relations separate.
 
 #### A.7:6.2 - Progressive technical examples
 
@@ -214,7 +214,7 @@ Evidence can support a claim about the required state, selected Work or a direct
 
 **Standard used in a design.** `The design team used Safety Standard S-174 when selecting valve V-12.` The standard is an episteme and does not act. Its PDF and printed volume are carriers; name them when the receiving source or evidence claim uses them. `Valve Selection SOP v5` is a MethodDescription only after the A.3.2 membership test; the ordinary sentence does not require an assignment. A reliance-bearing Work account uses A.13 to identify the actual performer and A.15.1 to admit `ValveSelectionWork-47` independently. Keep its :2 admission basis, including the core assignment and Method actually followed, recoverable. Add F.6 only if the account must also say under which assignment the Work was performed. Evidence use and current source edition remain separate.
 
-**Set and team.** `{Alice, Bob, 3.14}` is a set and cannot act. `Cooling maintenance team T repaired pump P-12` is ordinary actor wording when T is already recoverable as a collective System. Add its coordination Method, Work occurrence, local system-role kind, or assignment only when the corresponding stronger claim is current.
+**Set and team.** Listing the members of T establishes no coordination. `Cooling maintenance team T repaired pump P-12` is ordinary actor wording when T is already recoverable as a collective System. Add its coordination Method, Work occurrence, local system-role kind, or assignment only when the corresponding stronger claim is current.
 
 ### A.7:7 - Conformance Checklist (normative)
 
@@ -262,7 +262,7 @@ The middle column stipulates facts for each rewrite. The quotation alone leaves 
    **Fix:** Name the acting System and direct behaviour or Work first. Add the local kind, assignment, Method, or Capability only when that stronger claim is current; none of them acts.
 
 2. **Episteme‑as‑system** — “the model routed traffic” when “model” denotes an episteme rather than the deployed acting System.
-   **Fix:** Name the System that used the episteme; keep recoverable deployed-System shorthand when that is the intended referent. Add Work, carrier, assignment, evidence, or source details only when the receiving claim uses them.
+   **Fix:** Trace the reported action to its possible performers (§5.4). Attribute it only as far as the facts warrant. Keep recoverable deployed-System shorthand when that is the intended referent. Add Work, carrier, assignment, evidence, or source details only when the receiving claim uses them.
 
 3. **Missing performed-occurrence claim** — a receiving decision needs facts about actual Work but receives only Method, description or Capability claims.
    **Fix:** Admit and state that Work under the basis in :2. An ordinary action sentence or design-time distinction diagram needs no invented Work identity.
@@ -291,7 +291,7 @@ The middle column stipulates facts for each rewrite. The quotation alone leaves 
     **Fix:** Identify the Description episteme through C.2.1 and keep specification use and publication separate. State any authoring, measurement, observation, model, source-use, representation or refinement relation needed by the claim. An asserted dated build, render or upload Work uses the basis in :2; the publishing System acts on carriers.
 
 12. **Form-first MethodDescription** — “this is an SOP/algorithm/script, therefore it is a MethodDescription.”
-    **Fix:** Identify the C.2.1 episteme, resolve one admitted Method as its EntityOfConcern, and find at least one substantive way-of-doing claim; otherwise retain only the source cue.
+    **Fix:** Identify the C.2.1 episteme, resolve one admitted Method as its EntityOfConcern, and find at least one substantive way-of-doing claim. If the test fails, keep what is established, such as a direct reference to the Method or a claim about its author (§5.3).
 
 13. **Mandatory description hop** — a Method identifier or receiving `methodRef` is forced through a document or description edition.
     **Fix:** Resolve designation and the receiving reference directly to the Method under their effective ReferenceScheme discipline; cite `methodDescriptionRef` separately only when its claims are used.
@@ -303,7 +303,7 @@ The middle column stipulates facts for each rewrite. The quotation alone leaves 
 
 | Benefit                      | Why it matters                                    | Trade‑off / Mitigation                             |
 | ---------------------------- | ------------------------------------------------- | -------------------------------------------------- |
-| **Category safety at scale** | Makes category slips in claims across holarchies easier to recognize and correct. | Slight explicitness; mitigate by keeping ordinary System-and-action wording and adding assignment, kind, Method, Capability, Work, carrier, or evidence detail only when a receiving inference needs it. |
+| **Category safety at scale** | At each scale, check what the predicate needs of its subject. A description can concern an action even where nothing establishes that anyone acted. | Slight explicitness; mitigate by keeping ordinary System-and-action wording and adding assignment, kind, Method, Capability, Work, carrier, or evidence detail only when a receiving inference needs it. |
 | **Inspectable evidence use** | Claim-relative evidence use and the needed A.10 provenance, carrier and source-currentness relations expose the audit basis. | Recover only the relations and facts needed by that use. |
 | **Composition rule selection** | The subject determines which Γ rule and premises govern an aggregation claim. | Identify the quantity or relation the user needs from the whole and check that the rule gives it for the way the parts work together. For example, try aggregating time for work done in parallel. Two people working together for one hour spend two person-hours. Only one hour elapses. Check that you counted what the question requires and that the rule applies to that arrangement. |
 | **Readable repair examples** | The rewrites show how a recovered distinction changes the sentence. | Establish the teaching case's stipulated facts in a real use before adopting its rewrite. |
@@ -327,7 +327,7 @@ The middle column stipulates facts for each rewrite. The quotation alone leaves 
 
 ### A.7:12 - Rationale (informal)
 
-* **Engineering cognition:** A small, repeatable grammar helps practitioners recognize and correct category slips such as “process vs procedure vs execution”.
+* **Engineering cognition:** In a claim about a “process”, try substituting a prescribed procedure and an actual performance in turn. A prescription can establish what to do even when there is no record that anyone did it.
 * **Didactic primacy:** Practitioners start with a readable sentence naming the System, action, subject, or Description. They add assignment, local system-role kind, Method, Capability, WorkPlan, Work, MethodDescription, carrier, source, or evidence relations only when the current claim uses those distinctions.
 * **Publication boundaries:** A card or table makes claims available; it may also be the subject of a different description. Identify which relation is current before treating it as the EntityOfConcern, a Description, a specification use, or evidence. Keeping those positions separate lets one source support several publication forms without changing its claims merely through presentation.
 
@@ -342,6 +342,8 @@ The middle column stipulates facts for each rewrite. The quotation alone leaves 
 
 **Ordinary repair account**
 
+What do you need to establish? Try the possible readings of the wording in that claim. Where would they give different answers or grounds? Trace the difference to the source or the work (§0). Use what holds across the supported readings (§5.8b). For example, when the action, the description and its carrier are all at issue, you might write the following.
+
 > `Engineer Dana repaired pump P-12. MaintenanceNote-e4 describes the repair. Carrier C bears publication form F.`
 
 Keep the sentence this short when the receiving use needs no stronger distinction. Contribution nouns such as *engineer*, *reviewer*, *pump*, *team*, or *service* are acceptable when the underlying System and contribution are recoverable and no decision, attribution, admission, or reliance depends on a hidden kind or assignment identity.
@@ -352,7 +354,7 @@ Keep the sentence this short when the receiving use needs no stronger distinctio
 
 **Six checks**
 
-1. **Acting subject:** For a reported action, check whether it took place. Establish which System or Systems acted and what each contributed (§5.4). The author of the report may only have observed it. If assignment identity is not used, do not invent it.
+1. **Acting subject:** If the question concerns only what the report says, state its claim. To establish the action, check what produced the report. If it could arise without the action, seek independent grounds. Identify the System or Systems that acted and what each contributed as far as the evidence warrants (§5.4). The author may only have observed the action. Establish assignment identity when the claim depends on it.
 2. **Current distinctions:** Are Method, Capability, Work, assignment, local kind, and MethodDescription named only for claims that use them?
 3. **Description boundary:** Is each Description episteme independently identified by claim content, EntityOfConcern, and effective scheme, with any authoring, measurement, source-use, representation, or refinement relation stated separately?
 4. **Method and Work:** Use B.1.5 to identify the constituent ways of doing. For a performed job use B.1.5.EW and A.15.1 to identify the performances that constituted it. B.1.4 combines their temporal relations where required and B.1.6 accounts for resource use.

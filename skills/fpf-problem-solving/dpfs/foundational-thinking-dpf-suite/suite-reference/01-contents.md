@@ -13,6 +13,7 @@
   - [Foundational.Reference:3.5 - Continue and distribute thinking](04-foundational-reference-3---working-combinations.md#foundationalreference35---continue-and-distribute-thinking)
   - [Foundational.Reference:3.6 - Construct and change an algorithm](04-foundational-reference-3---working-combinations.md#foundationalreference36---construct-and-change-an-algorithm)
   - [Foundational.Reference:3.7 - Carry meaning through different expressions](04-foundational-reference-3---working-combinations.md#foundationalreference37---carry-meaning-through-different-expressions)
+    - [Foundational.Reference:3.7.1 - Preserve physical quantities when calling a numerical solver](04-foundational-reference-3---working-combinations.md#foundationalreference371---preserve-physical-quantities-when-calling-a-numerical-solver)
   - [Foundational.Reference:3.8 - Change an operating flow without hiding its waiting](04-foundational-reference-3---working-combinations.md#foundationalreference38---change-an-operating-flow-without-hiding-its-waiting)
   - [Foundational.Reference:3.9 - Trace each part of the work to the result of the whole](04-foundational-reference-3---working-combinations.md#foundationalreference39---trace-each-part-of-the-work-to-the-result-of-the-whole)
   - [Foundational.Reference:3.10 - Develop a way to act from trials](04-foundational-reference-3---working-combinations.md#foundationalreference310---develop-a-way-to-act-from-trials)

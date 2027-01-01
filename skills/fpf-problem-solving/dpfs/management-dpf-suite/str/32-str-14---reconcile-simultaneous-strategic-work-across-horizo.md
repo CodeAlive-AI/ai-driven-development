@@ -7,7 +7,7 @@
 
 **Use this when** you need to determine whether strategic commitments can coexist across different horizons or scopes, or to resolve a specific conflict among them. Current service, exploration, capability development, enabling work and governance may depend on the same time, resources or authority.
 
-The engineer who handles incidents may also prepare a platform and help trial participants. A purchased tool may still lack the support needed for the organization to use it. A future provider might meet a long-term need while leaving current work without a qualified result. A roadmap must show the relevant overlaps and dependencies if it is to help resolve these conflicts.
+For each period, check what work would coincide and what support would actually be usable by then. A roadmap helps resolve a conflict to the extent that it shows the relevant overlaps and dependencies (§§5.1–5.2).
 
 Use this method when work, resources or decision rights connect the commitments. Relate who performs the work, how they do it, what they change or use and which contributions and decisions make the combined work possible.
 
@@ -38,11 +38,11 @@ Recover the work that may interfere and the relations needed to determine whethe
 
 Use an existing portfolio assessment when it covers the commitments and conditions in question. If independently worthwhile undertakings compete for resources or could share support and you still need to construct their joint arrangement, STR.16 helps identify which contributions can be shared.
 
-A trial may require preparation before use while staff continue to handle incidents. Compare the order of trial operations with the proposed schedule and staff availability. C.32.MWA helps put these different relations together when a single schedule or other account leaves the conflict open. A suitable existing assessment can supply the answer for the intended direction, horizon and commitments.
+Compare the order a method requires with the timing of the proposed work and the availability of its means. C.32.MWA helps put these different relations together when a single schedule or other account leaves the conflict open. A suitable existing assessment can supply the answer for the intended direction, horizon and commitments.
 
 #### STR.14:4.1 - Anchor the conflict in actual or proposed work
 
-Name the strategic subject, question or decision, useful contribution and relevant horizon. To find possible interference, work back from each commitment to the people, support, permissions and time it needs. Look for competing claims on the same means and actions that would remove another’s support. Distinguish an observed conflict in performed work from a prospective conflict in a plan or intended-use case.
+Name the strategic subject, question or decision, useful contribution and relevant horizon. To find possible interference, work back from each commitment to the performers, support, permissions and time it needs. Look for competing claims on the same means and actions that would remove another’s support. Distinguish an observed conflict in performed work from a prospective conflict in a plan or intended-use case.
 
 For work that took place, use evidence of what happened and under which conditions. For a proposed arrangement, state the configuration, assumptions and what would establish that it can work. Use evidence of performance if a later conclusion concerns successful execution.
 
@@ -57,15 +57,15 @@ Follow the relations that could establish the answer or change its grounds. Sele
 | What makes performance possible? | The capability and access the performer needs, and any contribution the work needs from a provider. |
 | Who can change the commitment? | Each decision holder's authority over the scope, timing, resources or permitted use at issue. |
 
-SensorCo needs preparation before customer use and interpretation. Incident response must continue during the trial and requires some of the same engineers. The trial method establishes what must precede use. Compare its staffing demand during that period with the people needed to maintain incident response.
+For each necessary contribution, place the work that supplies it within the time allowed by its prerequisites and the recipient’s need. Identify what must continue during that interval. Include the demands of that continuing work wherever the same means are needed.
 
-Preserve these relations when comparing a narrower trial, changed timing or a qualified substitute. A sequence-only roadmap would hide the continuing incident demand, while a monthly total can hide the critical-day collision examined in section 5.1.
+Repeat this comparison after a change of scope, timing or supplier. A sequence can omit continuing demand, and even a sufficient total for the whole period can hide a conflict within it (§5.1).
 
 #### STR.14:4.2 - Trace the joint contribution and its binding conditions
 
 Identify the result and time each commitment requires, its possible or confirmed supplier and the shared resources or permissions it uses. Include exception handling, support, recovery and closeout where the promised result depends on them.
 
-Compare quantities in compatible units over the same interval. A monthly total can establish overload. If it fits, try scheduling the work when qualified people, access and equipment are available together. Check what has to be ready before a call or incident is known. For uncertain demands, test one preparation across the cases still possible when resources are reserved (STR.16 §4.4.1).
+Compare quantities in compatible units over the same interval. A monthly total can establish overload. For a shorter period, count what each commitment must use there even after moving as much as possible to other dates. If the sum of these unavoidable claims on the same capacity exceeds what can be supplied in that period, no rearrangement of this work on those terms will fit. Count a genuinely shared use once. If these bounds leave room, try scheduling the work when qualified performers, access and equipment are available together. Check what has to be ready before a call or incident is known. For uncertain demands, test one preparation across the cases still possible when resources are reserved (STR.16 §4.4.1).
 
 Distinguish who can set an operating condition, who can provide the means and which capability is needed. A customer may control data access, a service owner may have to protect operating limits, a platform provider may supply a tool, and a learner may need a new ability. Identify which results are already established and what remains to be supplied.
 
@@ -77,9 +77,9 @@ Where a new configuration is needed, consider changes that could affect the resu
 
 Compare each candidate with the current arrangement over the same scope and interval. Include the expected or observed effects on delivered and protected results, resources, timing, authority, uncertainty, displaced work, reversibility and affected interests. Use C.11.CRC when a configuration-relative comparison is missing.
 
-Trace where a burden would move or has moved. Fewer trial staff may create extra work for a provider, training outside working hours may use participants’ personal time, and delaying a platform feature may remove a fallback. Identify the work or contribution forgone in each serious alternative.
+Trace where each burden would move or has moved. For any apparent saving, check which work would disappear, which would move to someone else and what contribution, if any, would be lost. Include the loss of a later choice where its support would disappear (§5.1).
 
-Check whether a smaller configuration can supply the whole promised contribution. A two-customer service promise still needs a permitted delivery route and a way to handle exceptions. A demonstration that omits that support can establish the operations performed and the technical results obtained within its scope. Establish the remaining service conditions before relying on the two-customer promise.
+Check whether a smaller configuration can supply the whole promised contribution. Work back from that contribution to any permissions, delivery arrangements and exception handling it still needs. Carry over what a demonstration establishes about the operations performed and their results. Establish any remaining conditions before relying on the smaller commitment.
 
 #### STR.14:4.4 - Reconcile the bounded commitments with their holders
 
@@ -93,7 +93,7 @@ If no feasible authorized configuration exists, name the conflict and its effect
 
 #### STR.14:4.5 - Close the reconciliation and name its reconsideration condition
 
-State what can coexist, which changes are proposed or already in effect, what they displace and the limits of the comparison. Identify the holder of a further decision when one is needed. Preserve enough detail for participants to recognize the configuration and interval.
+State what can coexist, which changes are proposed or already in effect, what they displace and the limits of the comparison. Identify the holder of a further decision when one is needed. Name the configuration and interval. If the same totals fit plans with different conflicts, identify the assignments and windows that distinguish them (§4.2).
 
 Where continuing reliance depends on an assumption, identify a change that would invalidate it and whether the evidence could arrive in time to act. Use STR.12 if a reconsideration rule is needed. Retain the commitments supported independently of the open branch.
 
@@ -170,7 +170,7 @@ Roadmaps can also overemphasize sequential progress. Preserve real precedence wh
 
 ### STR.14:8 - Common Anti-Patterns and How to Avoid Them
 
-**Separate budgets, shared people.** Every initiative is approved independently. Compare their simultaneous full configuration.
+**Separate budgets, shared people.** Each initiative has funding. Place the work each needs in the time available and check whether the same people can supply all of it alongside continuing work (§§4.1–2).
 
 **Reserve as spare capacity.** A protected contribution is consumed to make a plan fit. Retain its current force and compare permissible alternatives.
 
@@ -196,7 +196,7 @@ Comparing whole configurations exposes shared constraints and displaced contribu
 
 **How can simultaneous work be organized?** C.32.MWA relates structures of different kinds, compares displaced burdens and distinguishes actual work from future design. Sections 4.1–4.3 use it when a sequence alone cannot establish whether contributions fit together. A schedule suffices when the uncertainty concerns timing alone and the relevant demand and availability are known.
 
-Relate each horizon to the means it requires. SensorCo’s platform, service and participants may each develop while the others continue working. Examine the relations that change the strategic conclusion.
+Relate each horizon to the means it requires. Work back from when each result is needed. Which contributions would have to continue while people, products or support arrangements change? Check for a gap or a conflict over the same means during the transition (§4.1).
 
 [Teece's 2025 treatment of dynamic capabilities](https://www.cambridge.org/core/elements/dynamic-capabilities/90101DC1EA1A6AFF9228C3FA4CD31930) offers a conceptual comparison of current efficiency and adaptive capacity. Sections 4.3 and 5.1 put protected service and the cost of future flexibility in the same comparison. The SensorCo numbers and proposed staffing conditions are assumptions of that case. Reopen the affected conclusion if a shared constraint, provider contribution or displaced burden changes its grounds.
 

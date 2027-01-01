@@ -21,13 +21,13 @@ Concentrated attention can improve oversight but also isolate it from the rest o
 
 ### CGOV.5:4 - Solution
 
-*Which judgement must reach whom before they decide? → What arrangement do the rules require? → Who can question the proposal independently? → What information and help can they all call for? → Can we supply it in time? → Who can act on the answer?*
+*What must oversight establish, for whom and by when? → What arrangement do the rules require? → Who can independently question the proposal, the conduct or the evidence? → What information and help can they all call for? → Can we supply it in time? → Who can act on the answer?*
 
 #### CGOV.5:4.1 - Identify the needed contribution and permitted alternatives
 
 State the matter or recurring class of matters, the expected oversight result and its receiver. Recover any requirement concerning the committee's existence, composition or powers. Use the corporation's actual rules, including relevant listing or sector requirements. Establish which of them apply before borrowing an arrangement from another corporation.
 
-Work back from the decision or corrective action the judgement should inform. Try the grounds for the proposal with a key assumption missing or changed (CGOV.7 §4.1). Find who could spot the difference and work back from the decision to allow time for a challenge, an answer and any revision. Identify where the present arrangement would lose the question, the evidence or the time to act.
+Start with the judgement owed. If a decision or correction depends on it, work back from that act. For a proposal, try its grounds with a key assumption missing or changed (CGOV.7 §4.1). For oversight of conduct, use the transactions and the accounts of those entitled to raise concerns to identify what the body should have heard. Compare that with the agenda (§4.4). Find who could spot a discrepancy and allow time to challenge it, obtain an answer and make any revision still possible. Identify where the present arrangement would lose the question, the evidence or the time to act.
 
 Where the rules allow a choice, could earlier access or specialist advice remove the obstacle on the existing board agenda? What could a committee already empowered to hear the matter investigate and bring back? If the examination needs protected access, sustained attention or powers that the participants lack, compare changing an existing remit with establishing a temporary or standing committee. Match the term and capacity to the frequency and duration of the work and any continuing requirement (§§5.1–5.2).
 
@@ -47,7 +47,7 @@ Recover which facts each conclusion assumes about the same activity, terms and d
 
 Choose members for the competence, time and eligibility the contribution requires. Independent of whom and for what matter? Examine the relationships that could affect judgement under the governing criteria. For a particular conflict, use [CGOV.7 §4.2](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov742---choose-reviewers-and-eligible-decision-participants).
 
-Provide access to needed information, specialists and protected ways to raise a concern. If a concern implicates the person setting the agenda, identify an eligible recipient and check that the person raising it can reach them without going through the person implicated. Where independent advice is warranted, arrange a usable way to commission and receive it. A member who is formally eligible but cannot obtain the necessary facts may be unable to perform the task.
+Provide access to needed information, specialists and protected ways to raise a concern. If a concern implicates whoever sets the agenda, identify an eligible recipient. Can the party raising it reach that recipient without going through the implicated party or relying on a route that party controls? Where independent advice is warranted, arrange a usable way to commission and receive it. Would the same matters still come up if asking for advice also exposed the executive to scrutiny? Trace what the board could learn even if the executive no longer brought the question. Compare giving the reviewer a separate source with changing how the board obtains advice, keeping the scrutiny and disclosure the rules require (§11). A member who is formally eligible but cannot obtain the necessary facts may be unable to perform the task.
 
 **Could they serve together?** For each permitted combination of demands, include the members’ other assignments and the specialist work they can call for. Count a shared contribution once only if one performance may serve all the recipients and reaches each in time. Allow for separate delivery, protected hearings and any judgement a member has to make personally. Who can resolve competing calls and when (§5.2)?
 
@@ -61,11 +61,11 @@ Return a design that the authorized participants can adopt. Identify any needed 
 
 To rule out the deadline, establish why every permitted arrangement fails. An upper bound on the number who can qualify and serve together by then suffices if it falls below the required minimum (§5.2). A short list of confirmed names alone leaves open who else could qualify. Report any missing condition and the choices it affects.
 
-**Did the arrangement work?** Establish who may review the board or committee and who can act on a finding about its members. Check the independence and access required for that review. Reconstruct what should have come before the body from the transactions and from people entitled to raise concerns. Compare this with the agenda and recorded responses. If those under review select every case, seek a permitted way to check for omissions or limit the conclusion to the cases examined.
+**Did the arrangement work?** Establish who may review the board or committee and who can act on a finding about its members. Check the independence and access required for that review. Reconstruct what should have come before the body from the transactions and from all those entitled to raise concerns, including any whose submissions could be missing from the agenda. Compare this with the agenda and recorded responses. If those under review select every case, seek a permitted way to check for omissions or limit the conclusion to the cases examined.
 
 For a material objection, who could have found the grounds, raised it and obtained an answer? Compare what those participants could do with what they actually did. Follow the answer or the unresolved objection to the responsible organ while it could still act. A board may consider and reject an objection. Look for the board’s reasons and the action taken, including any follow-up still due.
 
-If ordinary work leaves a consequential doubt, try a permitted exercise in which an objection would change the advice. Check whether it gets through, where it could be lost and what the exercise leaves unexamined in ordinary work. Compare the contribution with the burden, repair the remit or support as needed and retire a temporary arrangement when its work is finished and the rules permit.
+For a proposed arrangement, follow a material objection through the permitted channels and allow time to hear it, investigate and revise the advice. If records of ordinary work leave a consequential doubt about how people would respond, consider a permitted exercise that could resolve it. Check which steps it actually tests and what remains unknown in ordinary work. Compare the contribution with the burden, repair the remit or support as needed and retire a temporary arrangement when its work is finished and the rules permit.
 
 ### CGOV.5:5 - Archetypal Grounding
 

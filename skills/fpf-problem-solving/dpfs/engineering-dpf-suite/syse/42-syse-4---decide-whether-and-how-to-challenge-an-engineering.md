@@ -12,8 +12,8 @@ Start with what the engineer needs to decide and the evidence already available.
 When choosing or describing a challenge, keep five things clear.
 
 1. **Claim:** the named claim episteme and the subject, conditions, configuration, and time for which it is used.
-2. **Decision question:** the current question or contemplated decision whose answer would change if reliance changes.
-3. **Challenge:** the measurement, analysis, simulation, test, inspection or observation that could change reliance. If several contributions are needed, explain which premise each supplies and how the results will be used together.
+2. **Decision question:** the current question or contemplated decision for which the answer, its grounds or a check due under the applicable terms is at issue.
+3. **Challenge:** the measurement, analysis, simulation, test, inspection or observation needed under those terms or capable of changing what the evidence warrants. If several contributions are needed, explain which premise each supplies and how the results will be used together.
 4. **Validity boundary:** the configuration, conditions, scale, uncertainty, and currentness limits that matter
    to this use.
 5. **Affected earlier answers:** identify the project-focus, concept, architecture, realization or specialist answers
@@ -21,7 +21,7 @@ When choosing or describing a challenge, keep five things clear.
 
 The five entries describe the engineering-assurance plan. They organize the proposal without
 prescribing Work order. When a selected future challenge needs a separately identified coordination plan,
-use an `A.15.2` WorkPlan and cite it. Section 4.3 and the pump example give that plan's identity and coordination content.
+use an `A.15.2` WorkPlan and cite it. Use the end of §4.2 to identify what the performer will need. Section 4.3 connects that WorkPlan to the claims the checks will bear on. Section 5.1 illustrates the two plans together.
 
 When results already exist, reuse or update the engineering-assurance account: state the result, why it bears
 on the claim, its limits and any earlier answers it affects (§§4.4–4.5). A supported answer or justified stop can
@@ -49,7 +49,7 @@ certification, acceptance, permission, or release—retain their own criteria, M
 
 At the first consequential use of an assurance cue such as *verification*, *validation*, *test*,
 *acceptance*, *certification*, or *assurance*, ask: **which claim is relied on, for which decision?** Name the claim, the challenge or obtained
-result, its configuration and conditions, and the decision question whose answer can change. Source terminology
+result, its configuration and conditions, and the question the result bears on or the check it fulfils. Source terminology
 remains a retrieval cue until those distinctions are recoverable.
 
 ### SYSE.4:2 - Problem
@@ -68,7 +68,7 @@ acceptance record can establish bounded acceptance without measuring production 
 analysis can be inapplicable to an occupied retrofit configuration.
 
 Determine what the present evidence warrants for the decision and whether a challenge is needed. Recover relevant Work and results,
-or select and perform further Work when its expected contribution warrants it. State the limits on reliance and reassess any affected
+arrange checks still due and undertake additional discretionary Work when its expected contribution warrants it. State the limits on reliance and reassess any affected
 earlier answers. This can be done before realization, during change or integration, and after the System enters use.
 
 ### SYSE.4:3 - Forces
@@ -138,13 +138,13 @@ current basis already supports the bounded answer, give that answer. If no worth
 available, keep the unsupported claim unresolved and identify any continuation whose premises are supplied.
 Neither outcome requires a new WorkPlan.
 
-**What should the system do?** Even if several designs pass every test, they can disagree on a case the [programme](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) leaves open. Compare the designs under the same initial conditions and inputs. Where their responses differ, ask which the receiving operation can use. If a response is required, test for it. If you only learn that one response is unacceptable, other responses may still be possible. For a guarantee, even an occasional forbidden response defeats the design as it stands. Can you rule out that response by restricting a setting or changing the control logic? Check that the resulting [rule still works in all the situations it cannot distinguish](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). For a target fraction, [assess the frequency](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression) instead. Neither an input outside the intended use nor a missing judgement rules out a design on this test. Add what you have established to the programme. If no design fits, revisit the alternatives or the expectation. Otherwise repeat where a remaining difference matters.
+**What should the system do?** Even if several designs pass every test, they can disagree on a case the [programme](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) leaves open. Compare the designs under the same initial conditions and inputs. Where their responses differ, follow each response through the receiving operation. Compare what it permits with what that operation must achieve. If the applicable terms leave a choice to the recipient, obtain their judgement when needed. If a response is required, test for it. If you only learn that one response is unacceptable, other responses may still be possible. For a guarantee, even an occasional forbidden response defeats the design as it stands. Can you rule out that response by restricting a setting or changing the control logic? Check that the resulting [rule still works in all the situations it cannot distinguish](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). For a target fraction, [assess the frequency](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression) instead. Neither an input outside the intended use nor a missing judgement rules out a design on this test. Add what you have established to the programme. If no design fits, revisit the alternatives or the expectation. Otherwise repeat where a remaining difference matters.
 
-Suppose each program returns a single predictable result and exactly one output is correct for each input. For a finite set of candidate programs, try an allowed input on which they might differ. For example, vary a condition that one program tests but another ignores, holding the remaining conditions fixed where possible. Group the programs by the answers they give to the same input. Ask whether one of those outputs is right. A yes rules out programs returning anything else. A no rules out programs returning that output. To minimise the larger group that this question alone could leave, choose an input and output that split the candidates as evenly as possible. Use this rule among equally affordable questions that can be answered reliably. A less even split may uncover the failure that matters most.
+Suppose each program returns a single predictable result and exactly one output is correct for each input. For a finite set of candidate programs, try an allowed input on which they might differ. For example, vary a condition that one program tests but another ignores, holding the remaining conditions fixed where possible. Group the programs by the answers they give to the same input. Select one particular output. Decide from the rules whether it is correct for that input, or obtain a reliable judgement if the rules leave it open. A yes rules out programs returning anything else. A no rules out programs returning that output. The two possible remaining groups are the programs giving the selected output and all the others. Their sizes sum to the number of candidates, so the most even attainable split minimises the larger group for this one question. Use this rule among equally affordable questions that can be answered reliably. A less even split may uncover the failure that matters most. When the question is which designs qualify, examine inputs on which they agree too. Can all the programs give the same wrong answer? Work back from a failure in use to an input that could produce it (§4.1). Even one remaining program needs grounds for the cases still open.
 
 **Choose what to check before choosing a test.** If the decision turns on a possible failure, take the account of how it could occur from §4.1. Where would it first give a different observation or prediction from the engineer's account of satisfactory operation? Could the instruments or records available there distinguish the two in the time available? If the difference is too small, consider another place to observe it, a more informative operating case or an argument from the design and the limits on its use. Checking a part can settle the matter when its connection to the whole makes the result decisive.
 
-For a claim of improvement, establish what the recipient could achieve by continuing as before. What else could change the outcome even if the design stayed the same? Choose a comparison in which you can account for those differences. If the costs of changing matter to the choice, estimate how much improvement would justify them. Can the proposed comparison distinguish a gain that large from a smaller one?
+For a claim of improvement, establish what the recipient could achieve by continuing as before. What else could change the outcome even if the design stayed the same? Choose a comparison in which you can account for those differences. To compare rates for the original population, identify who or what enters the comparison before either method can divert cases. Account for cases each method delays, refuses or drops (§5). If the costs of changing matter to the choice, estimate how much improvement would justify them. Can the proposed comparison distinguish a gain that large from a smaller one?
 
 **What will the check itself change?** Compare how the system will operate during the check with how the recipient will use it. Trace any extra operation introduced to obtain a reading. Could that operation change the behaviour you are trying to assess? If so, try observing without that operation, show how to account for its effect or limit the conclusion to the arrangement you tested.
 
@@ -417,9 +417,9 @@ answers it can change.
 | Model confidence as validity | Familiarity, model history, or a confidence score replaces applicability, uncertainty, extrapolation, and physical evidence. | Recover the model-use claim and its limits; obtain another evidence line when the decision requires it. |
 | Digital twin or pipeline as assurance | Automation and traceability are treated as a complete assurance Method. | Identify which models, checks, observations, direct results or evidence-use relations the arrangement supplies or maintains. Establish any specialist decision required for the intended use on its own grounds. |
 | Evidence pile | Reports, dashboards, tests, and certificates are accumulated without an argument for the decision's claim. | Explain which result supports which premise and why those premises warrant the claim; retain the needed descriptive `A.10` paths and expose missing coverage or dependence. |
-| Stale configuration reuse | A result from another version, calibration, environment, load or observation window is reused unchanged. | Check its applicability and currentness. Retain the uses it still supports or narrow them to the supported conditions. Choose another challenge for the current configuration when its expected contribution warrants it. |
+| Stale configuration reuse | A result from another version, calibration, environment, load or observation window is reused unchanged. | Check its applicability and currentness. Retain the uses it still supports or narrow them to the supported conditions. Identify checks still due for this configuration. Choose further checks by what their results could change and at what cost (§4.2). |
 | Acceptance or release by test | A technical result is treated as acceptance, permission, certification, gate passage, or release. | Apply the result only to the decision and criteria that can use it; record only the engineering claim it supports here. |
-| Terminal assurance stage | Evidence is collected once at the end and cannot revise project focus, concepts, architecture, or realization. | Use SYSE.4 whenever a claim becomes load-bearing, and reassess only the earlier answer changed by each result. |
+| Terminal assurance stage | Evidence is collected once at the end and cannot revise project focus, concepts, architecture, or realization. | Use SYSE.4 whenever a claim becomes load-bearing, and reassess every earlier answer whose grounds or conclusion the result affects (§4.7). |
 
 ### SYSE.4:9 - Consequences
 

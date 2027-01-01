@@ -26,7 +26,7 @@ If the action, alternatives, parties and comparison basis are already adequate, 
 
 
 
-#### FIN.1:4.1 - Turn the request into an answerable choice
+#### FIN.1:4.1 - Identify the financial finding or choice
 
 
 Start with the requested finding or the action someone could take, refuse, change or postpone. If the request is vague, follow the proposed transaction with the recipient from the first commitment to the last payment. If there is no proposal yet, start with what the recipient wants to do or establish. Trace which payments, claims or opportunities it depends on and when. Identify what they must establish along the way and what would rule out the proposal or change the terms they seek. One binding constraint can rule out a proposal on its present terms. Where several limits apply, check that one and the same alternative meets them together. For instance, “Can we afford the acquisition?” may concern value relative to price, payment at closing, subsequent debt service or a better use the purchase would displace. If the buyer can change the terms, check what changes in each answer the buyer needs.
@@ -101,15 +101,15 @@ A shareholder-value question can omit effects on creditors, employees or counter
 
 ### FIN.1:7 - Conformance Checklist
 
-Who needs the result and for what purpose? Which entities would act and whose interests are being assessed? Can another practitioner identify the proposed action, the relevant claims, dates, currency, baseline and binding conditions? A benchmark can serve to measure a difference even if nobody can choose it. For a choice, which alternatives are attainable and by what criterion will the recipient compare them? Is any unresolved institutional question specific enough to obtain a useful answer? Does the conclusion distinguish advice, decision and performance?
+Who needs the result and for what purpose? Which entities would act and whose interests are being assessed? Trace the finding or proposed action through the relevant claims, dates, currency, baseline and binding conditions. If another reading fits, check whether it changes the finding or what the parties can do. Settle that difference or give the conditional answers. A benchmark can serve to measure a difference even if nobody can choose it. For a choice, which alternatives are attainable and by what criterion will the recipient compare them? Is any unresolved institutional question specific enough to obtain a useful answer? Does the conclusion distinguish advice, decision and performance?
 
 ### FIN.1:8 - Common Anti-Patterns and How to Avoid Them
 
-Starting with the most familiar model invites a precise answer to a different question; name the action first. Calling all entities “the business” can make unavailable money appear spendable; recover the paying entity.
+Starting with the most familiar model invites a precise answer to a different question; start with the finding sought or the action still open (§4.1). Calling all entities “the business” can make unavailable money appear spendable; recover the paying entity.
 
 ### FIN.1:9 - Consequences
 
-The practitioner selects the calculation that can change the receiving choice and can explain a bounded limit when a fact is missing. Some initially combined questions become separate, connected analyses.
+The practitioner selects the calculation needed for the finding or choice and can explain a bounded limit when a fact is missing. Some initially combined questions become separate, connected analyses.
 
 ### FIN.1:10 - Architectural Rationale
 

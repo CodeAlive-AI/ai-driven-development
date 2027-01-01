@@ -65,7 +65,7 @@ Name the source and edition, locate the passages that support the meaning, and r
 
 Ask: **“How does this source express the meaning?”**
 
-Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; add a Plain designation when it helps the intended reader recover the same meaning. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into a source rule and its exceptions. Look for a case the short wording would now admit or rule out. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
+Choose the LNF with minimal editing and explain the LocalSenseClaim. When the receiving use needs an additional label, keep the Tech designation in the source's idiom; where the Tech wording presupposes unfamiliar knowledge, use familiar terms for the same action, relation or object in the Plain designation. Preserve meaningful head nouns and modifiers. To test a shorter explanation, put it back into the source rules and exceptions that use it. If it replaces an operation, follow what a reader with the intended preparation can actually work out from its inputs. Which choices, grounds and intermediate results must still be available at the next step? Check both directions. Under the same assumptions, does each version still warrant the other's conclusions throughout the required range? A case admitted by just one defeats that comparison. Restore any lost condition and try again. Include a source-grounded equation, obligation or kind criterion when it is part of that meaning. Establishing a factual instance, performance, obligation or classification remains a separate claim under its direct pattern.
 
 #### F.2:6.3 - Move C — Fence the result
 
@@ -116,7 +116,7 @@ A local reading establishes what the expression denotes in its source. For a pro
 | **A7** | Edition blur | A source name has no edition although usage changed. | The claim cannot be replayed. | Name the exact edition and recover the changed meaning afresh. |
 | **A8** | Dialect elevation | A tool keyword list is treated as the whole domain. | One source use displaces other evidence. | Keep it as one exact source basis. |
 | **A9** | Tail chasing | Hundreds of unused terms are harvested. | Signal and working memory are diluted. | For a glossary, keep to its agreed scope. For a practical question, start with the words for the action or relation. Keep the expressions needed to understand it (§6.1). Test uncertain readings in the source with F.0.1. |
-| **A10** | Fake Plain label | Tech and Plain repeat the same jargon. | The cold reader gains nothing. | Explain the use without widening it. |
+| **A10** | Fake Plain label | Tech and Plain repeat the same jargon. | Both versions still require the same unexplained term. | Explain what the term denotes in words the intended reader can already use. Check the scope in both directions under §6.2. |
 | **A11** | Design-time and run-time blur | A design expression is glossed as an occurrence, or conversely. | MethodDescription and Work collapse. | State the claim supported by the source passage and route the distinction through F.11, A.3, and A.15. |
 | **A12** | Cross-language collapse | Bilingual expressions are merged because a dictionary aligns them. | Normative and idiomatic differences vanish. | Recover each source use. If distinct meanings need to be related, use F.9. |
 | **A13** | Alias inflation | A new technical term is invented “for clarity”. | It competes with the source and hides provenance. | Keep inventions, if needed, only as bounded Plain labels. |
@@ -152,7 +152,7 @@ Classifying an FCA concept as a root kind or identifying a Method from a procedu
 1. **Localise.** Interpret the expression in the exact source use under examination.
 2. **Recover.** Identify the edition, passage, effective scheme, and source-local claim.
 3. **Normalise minimally.** Choose an LNF that preserves the source’s idiom.
-4. **Label when needed.** Keep the source-faithful designation; add a Plain label when the receiving reader needs it.
+4. **Label when needed.** Keep the source-faithful designation; add a Plain label when the intended reader needs help recovering that meaning from the Tech designation. Explain the same meaning in available terms (§6.2).
 5. **Check scope.** Recover missing conditions or covered uses and remove any extensions the passage does not support.
 6. **Signal homonymy.** Flag the same spelling with distinct local meanings. Leave any proposed relation for F.9.
 7. **Stop.** When the local note is clear enough for the receiving question, stop without adding a cell or comparison for the sake of completeness.

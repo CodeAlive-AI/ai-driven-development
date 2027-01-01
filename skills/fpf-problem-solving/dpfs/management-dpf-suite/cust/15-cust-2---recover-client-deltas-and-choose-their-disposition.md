@@ -21,7 +21,7 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 | --- | --- |
 | Enough detail and decision cost | Split differences where they affect the answer, its grounds, a decision, a dependency, the performer or the qualification needed. |
 | Local meaning and familiar vocabulary | Preserve the meaning needed for the customer's decision before translating it into provider terms. |
-| Distinct changes and coupled effects | Keep a report, input repair and support obligation separate while preserving their dependence. |
+| Distinct changes and coupled effects | Separate changes you could decide on independently. Check that you can deliver the chosen combination. |
 | Known work and unknown causes | Keep the observed extra action distinct from its possible explanations. |
 
 ### CUST.2:4 - Solution
@@ -113,14 +113,14 @@ Change the setting to a public literacy service. “Translate the course” can 
 
 ### CUST.2:6 - Bias-Annotation
 
-The method can favor what is easy to record. Ask recipients and performers about invisible preparation, relationship work and assistance. Observations may still be partial; preserve that limit.
+The method can favor what is easy to record. Trace a delivery back through its handovers. Look in the work already recorded for who had to prepare, negotiate or help. If the disposition still depends on work that left no clear trace, ask recipients and performers what they had to do or obtain at that point. Observations may still be partial; preserve that limit.
 
 A provider's standard is only the chosen comparison basis, not a judgement that the customer's difference is defective.
 
 ### CUST.2:7 - Conformance Checklist
 
 - Is the supported or proposed basis explicit?
-- Can a recipient understand each difference's consequence for useful work?
+- From the account and the operating rules available to the recipient, what would change in their work for each difference? Compare the two ways of supplying the result through the step affected.
 - Are observations separated from hypotheses about their cause?
 - Are distinct decisions separated without losing their dependencies?
 - Are local/shared result, realization/provision and promise choices distinguished?
@@ -134,7 +134,7 @@ A provider's standard is only the chosen comparison basis, not a judgement that 
 
 **One route per customer.** Several compatible dispositions may be needed within one case.
 
-**A semantic label settles meaning.** Obtain the interpretation and permitted correspondence needed by the receiving decision.
+**A semantic label settles meaning.** Compare what each plausible reading permits you to deliver and on what grounds. Resolve differences that matter to this order or to a rule you must establish for reuse (§4.3).
 
 ### CUST.2:9 - Consequences
 

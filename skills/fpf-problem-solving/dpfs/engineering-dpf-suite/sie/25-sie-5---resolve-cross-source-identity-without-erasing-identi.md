@@ -33,7 +33,7 @@ If an integration collapses those distinctions, the merged record no longer show
 
 ### SIE.5:4 - Solution
 
-*Whose decision depends on which entries referring to the same thing? → What does each entry identify, on whose authority and for what time? → Which links could hold together? → What can the recipient still establish or do if the match remains open? → Which difference would change that answer?*
+*Start with the finding or action that depends on the match. Follow each entry to the assignment or rule that identifies its subject at the relevant time. Change a doubtful match and follow the changes it forces in other entries. Keep what still holds across the possible accounts (§4.1.1).*
 
 Decide what the source entries designate at the grain required by the receiving use. Establish the interval when the attribution depends on time. Preserve every source identifier and the applicable context or assignment, including its issuer when it was issued. Compare the entity criteria, relation evidence, version/effectivity, and authoritative decisions that matter. Return same, different, part, version, variant, alternate-description, family, or unresolved only at the precision supported. A useful link can hold between different things.
 
@@ -98,7 +98,7 @@ When new evidence excludes a pairing, remove the accounts that need it and check
 
 | Identity question | What to record for the decision |
 | --- | --- |
-| identity question and use | receiver, dependent action, wrong-merge/wrong-split consequence |
+| identity question and use | receiver, the finding or action that depends on the match, wrong-merge/wrong-split consequence |
 | entity boundary | kind and criterion for the same individual or occurrence. Include part–whole relations, version, configuration, effective interval and context where they can change the attribution |
 | source identifiers | each source entry, the supported referent, remaining candidates or unresolved designation, the relevant rules and context or the assignment and its issuer, restrictions, edition and provenance |
 | candidate relations | alternatives that matter here, such as the same entity, a part, version, variant or alternate description, and any distinction the sources still leave open. Retain restrictions on which links can hold together when a conclusion relies on them |
@@ -109,7 +109,7 @@ When new evidence excludes a pairing, remove the accounts that need it and check
 
 #### SIE.5:4.3 - What Changes in Practice
 
-The integration stops minting a common key as proof of identity. Every load-bearing join points to a disposition with grain, interval, source identifiers, evidence, and authority. Unresolved identity becomes an explicit interface and validation branch instead of a row silently dropped or merged.
+The integration stops minting a common key as proof of identity. Every load-bearing join points to a disposition with grain, interval, source identifiers, evidence, and authority. If a match remains open, find an account that fits the evidence and try to overturn its answer by changing the matches (§4.1.1). Give the finding if at least one account fits and all that fit support it. Keep the remaining alternatives explicit in the interface and its tests.
 
 ### SIE.5:5 - Archetypal Grounding - Semiconductor Recall Trace
 
@@ -144,7 +144,7 @@ Even finding a ticket confirming run 3 for B would leave the two answers open. A
 
 Return to the original timing condition. Now the first list names four units scheduled for testing. The four runs tested four different units, only three from the list. Any listed main unit that was tested occupied run 1 or 2. Add one empty place to each list. One listed unit has no run and one run tested an unlisted unit. Use the [extended lists in §4.1.1](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together).
 
-How many listed spares passed in these runs? If a spare was absent, A and B occupied the first two runs, so the other spare passed. If a main unit was absent, both spares ran and at most one failed. At least one spare passed either way. Both could have passed, with A first, the unlisted unit second and the spares last. Knowing that the failed run concerned neither spare would still leave a question. To tell whether both spares were tested, look for the crew’s record of which listed unit went untested, or match the spares to the units actually tested in the run records. A record that names only the failed unit can leave this second question open. The distinction between absence and failure matters just as it does for a [missing receipt](../kcae/20-kcae-compose---connect-contributions-to-a-feasible-whole-res.md#kcaecompose5---archetypal-grounding).
+How many listed spares passed in these runs? If a spare was absent, A and B occupied the first two runs, so the other spare passed. If a main unit was absent, both spares ran and at most one failed. At least one spare passed either way. Both could have passed, with A first, the unlisted unit second and the spares last. Knowing that the failed run concerned neither spare would still leave a question. To tell whether both spares were tested, look for the crew’s record of which listed unit went untested, or match the spares to the units actually tested in the run records. A record that names only the failed unit can leave this second question open. A listed unit can have no run at all. Allow for that when bounding the count (§4.1.1). A gap in reporting raises a further question. Would the event have left a record we could see? Compare the [missing receipt](../kcae/20-kcae-compose---connect-contributions-to-a-feasible-whole-res.md#kcaecompose5---archetypal-grounding).
 
 ### SIE.5:6 - Bias-Annotation
 
@@ -158,7 +158,7 @@ How many listed spares passed in these runs? If a spare was absent, A and B occu
 
 ### SIE.5:7 - Conformance Checklist
 
-- [ ] The receiving action and wrong-merge/wrong-split consequence are named.
+- [ ] Which finding or action depends on the attribution? What could a wrong merge or split change?
 - [ ] The referent kind and identity criterion are clear. The conclusion retains the distinctions in composition, version, context or interval on which that criterion depends.
 - [ ] Each entry can be traced to its source and edition. The rule and context or the assignment and its issuer, the restrictions and the available evidence support the stated result, including an unresolved result.
 - [ ] Useful non-identity relations are not compressed into a boolean same/different field.
@@ -213,7 +213,7 @@ Reopen the affected dispositions when an issuer reassigns one code, or when a ch
 
 ### SIE.5:12 - Relations
 
-- `SIE.1` supplies the receiving action, identity-sensitive answer claims, loss boundary, tests, and stop.
+- `SIE.1` supplies the receiving use, any action it calls for, identity-sensitive answer claims, loss boundary, tests, and stop.
 - `SIE.2` supplies the source entries with the contexts for their rules or the issuers of their assignments, restrictions, source claims, editions, provenance and authority gaps.
 - `SIE.4` may expose an identity question but does not answer it merely by accepting a semantic correspondence.
 - `SIE.6` consumes identity dispositions when composing claims about the same bounded entity; it preserves contradictory claims separately.

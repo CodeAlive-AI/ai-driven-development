@@ -37,7 +37,7 @@ Treating these uses as one `Context` participant, `ContextId`, or two-part `Sens
 Start with the sentence and the practical use that makes it matter.
 
 1. Mark the phrase containing *context*. State which answer, explanation or action depends on its interpretation.
-2. Use the smallest branch in `E.10.D1:4.1` that settles the receiving question. If a phrase combines different conditions, recover the ones needed together. For example, restarting a pump may require both the authorized procedure for this site and the operating conditions that procedure permits.
+2. Use the smallest branch in `E.10.D1:4.1` that settles the receiving question. If a phrase combines different conditions, recover the ones needed together. Trace each to its source. What has to match across the sources for the conditions to apply together? If a rule applies only under certain operating conditions, establish which rule governs here and whether the conditions it specifies hold for this use.
 3. Apply the named subject pattern and recover its value, relation, claim, or situation. For source-local meaning, reuse an adequate current `F.0.1` result or apply `F.0.1` only when that meaning remains unclear. Do not create a generic Context participant as an intermediate step.
 4. Rewrite the sentence with the recovered content and state the next action or stop.
 5. If the same defect recurs across framework contributions, use the shared method in `E.10.ARCH`. Keep this pattern as the word-specific branch and keep the recovered content in its subject pattern or DPF.
@@ -68,13 +68,13 @@ An F.1 Source-Cut Card is a memory aid for one retained source edition and its a
 
 #### E.10.D1:4.3 - Short working script
 
-Name the meaning, the grounds for this use and what they allow the reader to do. When several conditions must hold together, show how they apply to the same case.
+Start with the answer or action that depends on the word (§4.1). Name the meaning, its grounds and what the reader can conclude or do. If several conditions matter together, trace each to its source. Show which facts must concern the same subject or occasion and which may concern different ones.
 
 ```text
 This phrase uses “context” to mean [identified value, relation, scope, scheme, situation, or use].
-[PatternID] [defines, constrains, tests, or supplies a method for] that content.
+[Where a reference helps, name the pattern and what it defines, constrains, tests or helps establish.]
 [These facts satisfy or defeat the conditions. This question remains open if the missing facts could change the answer.]
-Therefore the reader [takes this action or stops].
+Therefore the reader [can draw this conclusion, take this action or stop here].
 ```
 
 The bracketed words are prompts, not a public schema. Delete them in the final prose.
@@ -89,7 +89,7 @@ If the source-local meaning were still unclear, the author would apply `F.0.1` f
 
 If release review depends jointly on model applicability, actual assigned-Work use, fixed-content coherence, applied constraints, and one selection-use frame, the engineer selects their A.1.1 `BoundedModelUseStructure`. The word *context* does not decide between those branches.
 
-**Claim boundary.** A review says, “The comparison is valid in this context.” Name the compared bearers, comparison basis, applicability conditions, evidence basis, and intended use. When those conditions and the calculation settle the question, stop. If the receiving rule requires A.2.6 scope membership, identify the required scope and slice and apply its guard; retain any qualification window required by that use.
+**Claim boundary.** A review says, “The comparison is valid in this context.” Name the compared bearers, comparison basis, applicability conditions, evidence basis, and intended use. When those conditions and the calculation settle the question, stop. If the receiving rule requires A.2.6 scope membership, identify the required scope and slice and apply its guard; retain any qualification window required by that use. Suppose the model above applies to the proposed controller change in the design for Press-3. What warrants using it for the same comparison on the installed press? Trace the settings on which it depends to the actual configuration for the period in question. An unchanged design alone leaves that use open.
 
 **Ordinary non-use.** A source quotation says, “Context mapping is collaborative.” If the current claim is only that the source uses this phrase, keep the quotation and cite the source. Open A.1.1, F.9, or another branch only when the receiving text relies on a model-use structure, semantic relation, or other recovered content.
 

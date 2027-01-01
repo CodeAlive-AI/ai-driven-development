@@ -8,7 +8,7 @@
 
 Use this pattern when you have a candidate allocation, shape, history or other mathematical construction under constraints, and need to find an improving change or a condition that an optimum or stationary construction must satisfy.
 
-For example, two allocations obey the same resource limit, but it is unclear how moving some resource between them changes the criterion. Or a proposed physical history has fixed endpoints, and you need to find what its action principle requires of the motion between them. In both cases, construct changes that preserve the relevant constraints, calculate their effect and determine the strength of the resulting conclusion.
+Start with one candidate. Change a part that affects the quantity you are comparing. Work out what else must change with it and how far the constraints let you go (§4.2). Compare the resulting values of the quantity. Which conclusions extend beyond the changes you tried (§§4.3–4.5)?
 
 The subject of the Method is a family of admissible mathematical candidates and the change of a stated scalar quantity over that family. A *variation* is a specified change within the family; *admissible* means that the changed candidate satisfies the conditions retained for this question.
 
@@ -84,7 +84,7 @@ For minimization, an admissible h with `DeltaJ(h)<0` supplies an improvement. Fo
 
 At a local minimum, a differentiable family allowing sufficiently small changes of both signs must have `a=0`: a positive or negative a would give a decrease in one of those directions. If only small nonnegative h are allowed, the necessary condition is `a>=0`. For other parameter domains, test the available directions.
 
-When a is zero, inspect the remaining change. The differences `h^2`, `-h^2` and `h^3` all have zero derivative at zero but respectively give a minimum, a maximum and neither on a two-sided neighborhood. This distinction changes whether the candidate is selected, rejected or needs a stronger argument.
+When a is zero, inspect the remaining change. The differences `h^2`, `-h^2` and `h^3` all have zero derivative at zero but respectively give a minimum, a maximum and neither on a two-sided neighborhood. This distinction changes whether the candidate is selected, rejected or needs a stronger argument. When terms in the remaining change have opposite signs, look for an admissible family in which their relative sizes vary. Try to make each term dominate in turn. Check the sign of the whole difference and, for a local claim, that changes of the required sign occur arbitrarily close to the candidate (§5.2).
 
 For a vector of variation parameters, keep their joint constraints. Checking one coordinate at a time can miss an improving combination.
 
@@ -94,7 +94,7 @@ Say which candidates the family reaches and which conclusion the calculation pro
 
 If every admissible candidate can be represented by a member of the family, and `DeltaJ(h)>=0` throughout its allowed domain, the base candidate is a global minimizer. If equality occurs only for the base candidate, it is the unique minimizer. An argument restricted to a neighborhood establishes the corresponding local result.
 
-A narrower family can still supply an improving candidate or a necessary condition. Extending that condition to a stronger conclusion requires coverage of the relevant variations or an applicable sufficiency theorem. A convexity argument can sometimes supply the latter; recover its hypotheses before using it. Repeated failure of a chosen local move supplies no general global-optimality guarantee.
+A narrower family can still supply an improving candidate or a necessary condition. Extending that condition to a stronger conclusion requires coverage of the relevant variations or an applicable sufficiency theorem. For example, can you move from x any fraction t of the way to every feasible y, staying feasible? If the cost is convex on each such segment, `J(x+t(y−x))−J(x) ≤ t(J(y)−J(x))` for `0<t≤1`. Divide by t and let it decrease to zero. Where the right derivative exists it is at most `J(y)−J(x)`. So a nonnegative starting derivative toward every feasible y proves a global minimum, and a negative one gives a direction to try (§4.3). If only the endpoints of a segment are allowed, the argument along it is unavailable. Repeated failure of a chosen local move supplies no general global-optimality guarantee.
 
 For a physical action, derive the stationarity condition required by the physical model. Establish a minimum only if the functional and allowed histories support that stronger conclusion. The free-history example below does so by a nonnegative finite difference.
 

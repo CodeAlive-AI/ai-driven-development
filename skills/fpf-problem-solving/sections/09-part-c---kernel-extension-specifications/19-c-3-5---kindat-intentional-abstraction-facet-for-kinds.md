@@ -20,7 +20,7 @@
 
 Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction. If a structural match must survive further edits, check what the recipient can still choose (§3.4).
 
-**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr43---read-the-levels-of-model-abstraction-and-refinement)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models. For example, a team may still use a roster to identify its approved devices (K0) after replacing a handwritten list by an executable membership test. Check the test against the same list, including names it must exclude. A complete and accurate test can speed up the lookup without changing which devices qualify. Keeping the roster but limiting issue to devices available on site can exclude a device previously available for issue without changing the notation. To claim strict refinement for the question of which device we may issue, show that the restriction rules out an earlier answer, that some device can still be issued and that every issue the revised rule allows satisfies all the earlier restrictions under the same facts. Use C.2.3 to assess what the notation lets the user express or compute.
+**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr43---read-the-levels-of-model-abstraction-and-refinement)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models. When the test changes, check which answers it admits and excludes in both directions. To establish strict refinement, show that the revised model has a completion, that every completion under the shared interpretation satisfies the earlier constraints and that at least one earlier answer is now excluded (§9, K0). Use C.2.3 to assess what the notation lets the user express or compute.
 
 ### C.3.5:2 - Orthogonality and rationale
 
@@ -50,7 +50,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** If the planned work depends on explicit conditions that every member must meet and on the relation to narrower or broader kinds, consult K2 as well. An executable test of behaviour alone can still serve K1.
 
-**Planning.** Invest in making the signature criterion evaluable and in testing behavioral diversity. For a bridge that compares behavioral distinctions, its assertion states the demonstrated preservation and loss.
+**Planning.** Make the signature criterion evaluable. Identify what must still hold under the admitted variations in behaviour and check it across those variations. When action depends on incomplete information, vary what could already have happened by the time the performer has to act while keeping the available information the same (§9, K1). For a bridge that compares behavioral distinctions, its assertion states the demonstrated preservation and loss.
 
 #### C.3.5:3.3 - K2 — Formal kind/class
 
@@ -60,7 +60,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** An informal cohort or role cue does not become K2 merely because it is stored in a schema.
 
-**Planning.** Develop the expression properties the receiving use needs under C.2.3; plan assurance across relevant subkinds and boundary cases. KindBridge assertions may support medium or high `CL^k` only from demonstrated signature/order preservation.
+**Planning.** Develop the expression properties the receiving use needs under C.2.3; plan assurance across relevant subkinds and boundary cases. For each added invariant, ask whether it could fail even when the broader criterion holds. If it concerns intermediate states, check the allowed sequences, including those with the same final result (§9, K2). KindBridge assertions may support medium or high `CL^k` only from demonstrated signature/order preservation.
 
 #### C.3.5:3.4 - K3 — Up-to-Iso
 
@@ -79,7 +79,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 | Decision area | K0 | K1 | K2 | K3 |
 | --- | --- | --- | --- | --- |
 | declaration work | identity/cohort criterion when reuse needs it | behavioral acceptance criterion | explicit invariant-bearing signature | equivalence-invariant signature |
-| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence witnesses |
+| assurance work | candidates and slices | behavioral diversity | subkind and boundary coverage | equivalence for the intended use, including any freedom to make further changes (§3.4) |
 | bridge expectation | instance correspondence | pattern correspondence | kind/order correspondence | equivalence-preserving correspondence |
 | refactoring cue | identify a stable kind only when a reusable criterion appears | crystallize a stable criterion when warranted | maintain order and signature continuity explicitly | keep the equivalence notion explicit |
 
@@ -110,7 +110,7 @@ These are planning cues, not default F values, R values, classification results,
 
 #### C.3.5:7.1 - Fast rubric
 
-- Concrete exemplars or a bounded cohort suggest K0.
+- K0 fits when the planned work depends on the identities of named instances or on a curated roster (§3.1). A few examples can also illustrate a kind defined by an invariant.
 - Behavioral obligations with few stable global invariants suggest K1.
 - Explicit invariant-bearing criteria and a reviewed local order suggest K2.
 - An explicit, load-bearing equivalence notion suggests K3.
@@ -133,7 +133,7 @@ These are planning cues, not default F values, R values, classification results,
 
 ### C.3.5:9 - Worked mini-examples (informative)
 
-- **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
+- **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question. An executable test can speed up this lookup. Check both inclusions against the roster, including accounts the test must exclude. Now ask which cohort accounts may be used. Suppose all were eligible and a new rule restricts use to some but not all of them. The permitted choices have narrowed while the cohort remains the same (§1).
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
 - **K2.** `Account`: suppose a local rule requires the closing balance to equal the opening balance plus the signed entries for the period. For an account that must also stay nonnegative after every entry, test both rules. Start with 20. Withdraw 30 and deposit 40. The account closes at 30 but dips to −10. Reversing those entries gives the same closing balance and the account stays nonnegative. Use the signature edition and period that apply to each account. Check other relevant subkinds under their own rules.
 - **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. The isolated vertex would need a partner with no neighbours, and every vertex of the path has one or more. A distinct-kind correspondence still needs its own grounds under C.3.3.

@@ -4,7 +4,7 @@ Recognition guides entry. An unanswered case suggests CB.2 or CB.5; recurring or
 
 Follow one proposed activity from the invitation to what participants could obtain. For an account of what happened, compare the offer with the participants’ experience and work. Use these questions to check the combination:
 
-- Who should obtain what, and do those people recognise the proposed benefit and participation terms?
+- What can someone with the intended participants’ knowledge infer from the invitation about the benefit, what is promised and what participation involves? For a claim about what people actually understood, use their accounts or actions (CB.1 §4.5).
 - Which contributions, permissions and resources are available to make that result possible, including preparation and follow-up?
 - Can those contributions coexist at the required occasion, and who can change the promise when they cannot?
 - What reached the intended recipient or activity? What remains an offer, a possible later benefit, a failed use or an unresolved question?

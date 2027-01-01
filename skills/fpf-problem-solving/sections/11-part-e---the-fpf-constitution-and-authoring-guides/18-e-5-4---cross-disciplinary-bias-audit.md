@@ -13,7 +13,7 @@ Bias in wording, examples, unit choices or principle weighting can make a rule a
 
 | Force | Tension |
 |-------|---------|
-| **Shared meaning** | How can an example be familiar to readers in its domain while keeping the pattern’s meaning clear to readers in other domains? |
+| **Shared meaning** | Which assumptions can practitioners establish in each discipline, and where would a familiar illustration hide a difference that matters? |
 | **Conciseness** | Audit guidance must be brief and must cover several types of bias. |
 | **Longevity** | Guidance must remain usable as new domains emerge. |
 

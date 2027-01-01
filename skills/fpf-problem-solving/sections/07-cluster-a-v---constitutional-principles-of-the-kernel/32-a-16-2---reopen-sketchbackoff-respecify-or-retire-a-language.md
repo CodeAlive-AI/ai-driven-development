@@ -11,10 +11,10 @@
 **First useful result.** Make the source, reason, surviving content and changed use recoverable in the existing publication or an accompanying note. Apply A.16:4.3 to any episteme-identity change. Use A.16.0 only when the receiving question needs a separate account of the history.
 
 ### A.16.2:1 - Problem frame
-A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions can people still rely on? They may have acted on the explanation or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
+A team has published an explanation and ruled out other possibilities. New evidence contradicts one assumption. Which conclusions are still warranted for the intended uses? Who has relied on them or on conclusions now in doubt? Those relying on the explanation may have acted on it or set alternatives aside because of it. Identify the uses that depend on the assumption, including any that require a correction before a decision.
 
 ### A.16.2:2 - Problem
-Deleting the claim can hide what people relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
+Deleting the claim can hide what the recipients relied on. Leaving it in place without qualification can prolong the error. How can the team reopen the question, return to an early observation, revise the account or end a particular use while preserving what still holds?
 
 ### A.16.2:3 - Forces
 | Force | Tension |
@@ -27,7 +27,7 @@ Deleting the claim can hide what people relied on. Leaving it in place without q
 ### A.16.2:4 - Solution
 This pattern defines the retreat, reframing, and retirement side of the `A.16` move family.
 
-Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Try making the same inference without any of the disputed premises. Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
+Identify the claim or question being reconsidered, its subject, the intended next use, the alternatives and the current grounds for closure. Set aside the disputed premises together. From what remains and any new evidence, what could still support the conclusion? What could now rule it out? Check alternative grounds even when the original inference fails (B.5.RR §4.3.1). Check whether the new evidence also undermines an earlier inference. Which alternatives now lack sufficient grounds for exclusion? If you have none yet, compare what could produce the outcome with what could produce the report of it. A missing reply, for instance, could come from a failure in delivery even after successful execution. State which commitments remain supported. Choose a move by what must change: closure, the publication form, the framing or route specification, or current use. Apply A.16:4.3 to any resulting episteme-identity change.
 
 #### A.16.2:4.1 - Move family
 | Move | When to use it | What remains stable | What may change |
@@ -37,7 +37,7 @@ Identify the claim or question being reconsidered, its subject, the intended nex
 | `respecify` | the inquiry or intended use remains appropriate, but the framing, route specification, or facet-profile reading is wrong | the supported inquiry or intended use and relevant witnesses | framing, route specification, facet-profile reading |
 | `retire` | a named use of the cue, publication, episteme or branch has ended, been superseded or lost its grounds | recorded history and any cited witnesses that still matter | current-use or retirement status, successor information, and any separately established relation change |
 
-One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions.
+One revision can both restore alternatives and replace a framing or route specification. State both `reopen` and `respecify`, with the grounds for each change. These names describe what changed; they prescribe no fixed order. Reopening alternatives alone leaves the framing in place, while replacing a framing does not establish its conclusions. To replace a route, find the step the previous approach could not support. Trace what would establish it to an available source or method. Check that the new route could supply that contribution to the same inquiry (§18.3).
 
 `respecify` is narrower than epistemic precision repair. Slot-explicit epistemic precision restoration, bearer repair, or endpoint-local lexical precision remains with governing patterns such as `A.6.P`, `C.16.Q`, and `A.6.A`.
 
@@ -61,7 +61,7 @@ Follow affected uses under §20. Keep the unaffected claims.
 ### A.16.2:5 - Archetypal Grounding
 Backoff is admissible when the current publication form over-commits. Retirement is not erasure; it says that the cue, episteme, publication, or branch is no longer current for the named use while preserving its history.
 
-**System case.** On a rollback cue, a practitioner may reopen a prior decision path instead of pretending the original operationalization still holds, or retire one branch once a better-supported successor line has taken over.
+**System case.** Revising a recommendation about a system leaves open what happened to the system. If a rival explanation remains possible, reopen the inquiry. Trace the correction to those who relied on the recommendation. What could they still change when they received it? Establish the action and its effect separately (§§15.2, 18.1). For a branch superseded in this use, see §13.4.
 
 **Episteme case.** Keep a warranted refutation. Can the inquiry continue with a rival hypothesis? Reframe it if the question itself relied on the rejected premise. If only the cue remains grounded, return to the cue pack (§18.2). For a separate precision repair see §4.1.
 
@@ -145,7 +145,7 @@ For §13.1 keep the witnesses that still support the question. For example, retu
 If an abductive prompt committed too soon to a question, reconsider prompt readiness and current use. Where only the cue remains grounded, use `sketchBackoff` to a `PreArticulationCuePack`. Preserve any supported routes separately and keep any warranted refutation.
 
 #### A.16.2:18.3 - Respecifying a route specification
-To change how you pursue the same inquiry (§13.3), find the step that still needs support. Use the pattern that explains how to establish it. State which earlier approach that replaces and why. In §18.1 the team needs to explain the timeouts. A calculation of how many replicas a given load requires could leave both startup explanations open. Trace a failed request and a successful one through startup and compare where they waited. If the traces end at the client, seek the corresponding server events before attributing the delay to either component.
+For the change of route in §13.3, see §4. In §18.1 the team needs to explain the timeouts. A calculation of how many replicas a given load requires could leave both startup explanations open. Trace a failed request and a successful one through startup and compare where they waited. If the traces end at the client, seek the corresponding server events before attributing the delay to either component.
 
 #### A.16.2:18.4 - Retiring a route branch
 For grounds to retire a superseded branch see §13.4. Retirement dates a change in current-use status. To date the last actual use, trace the work that relied on it. Report only the last known use unless you can exclude later ones.

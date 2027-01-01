@@ -48,7 +48,7 @@ For a proposed plot, the author might proceed as follows.
 1. With NSTD.1, identify the premises and constraints the continuation must retain. An excerpt or existing note may suffice. Maintain a larger source collection where repeated work benefits from it.
 2. With NSTD.2, distinguish event order from reveal order. For a consequential action, establish the means or motive it needs in the story. The narrative can disclose that condition later or leave clues from which it can be inferred.
 3. Use NSTD.3 to examine the conditions, conflict, actions, consequences and unresolved tension that link the proposed events. Sketch their connections where a sketch helps expose a missing link. Use NSTD.10 if an event itself still needs inventing.
-4. With NSTD.4, choose the viewpoint and establish what the protagonist contributes. Clarify an attribution or an omitted perspective where it affects the intended account.
+4. With NSTD.4, choose the viewpoint and establish what the protagonist contributes. If a necessary attribution is unclear, restore the clue or state who acted or judged. Where two voices should sound in the same words, keep the signs of both (NSTD.4 §4.3). Restore a missing perspective when the scene needs it.
 5. With NSTD.5, consider stakes, curiosity, identification or an allusion for the intended reader experience. Keep the device where it serves the aim at acceptable cost and preserves the story constraints.
 6. If a generator supplies a candidate, use NSTD.7 to compare it with the selected premise and continuity. Keep, revise or reject the passage for the intended use.
 7. Use NSTD.6 to assess continuity, the characters’ actions and knowledge, the events’ causal support, and the viewpoint. To assess what readers can reconstruct (NarrativeRenderingEpiplexity), try placing the transfer relative to the unlocking using only what they have at the passage in question. Check whether the story supports that order or only the need for earlier access. Repair a failed connection when the brief requires a usable continuation.
@@ -80,7 +80,7 @@ A teacher developing this explanation can make the following choices.
 3. With NSTD.3, identify the relations the learner needs at each step. A task may ask them to state a definition, distinguish examples, apply a construction or locate its proof.
 4. Use NSTD.5 for an analogy, question or image that helps the learner follow the construction. Give needed conditions before the next inference. Mark which parts the image illustrates and where formal justification begins.
 5. When the explanation spans several lessons, use NSTD.8 to place reconstruction tasks and their support where each dependency will be used.
-6. Use NSTD.6 to assess recoverability of the definitions, dependencies, limits of examples and proof status. For a claim about the learners, use their responses under the specified conditions. If a needed relation was lost, identify what the selection, ordering or expression omitted.
+6. Use NSTD.6 to assess recoverability of the definitions, dependencies, limits of examples and proof status. Here substitution at s = 0 and s = 1 recovers the two paths. At t = 0 and t = 1 the endpoints stay fixed for every s. Continuity follows because both coordinates are polynomials in the two variables. For a claim about what learners did, use their responses under the specified conditions. If a needed relation was lost, identify what the selection, ordering or expression omitted.
 
 Defer proof details, additional lemmas, history or advanced generalizations only where the selected learning use permits it. Retain a path to any omitted formal result on which the explanation relies.
 
@@ -109,7 +109,7 @@ The commentator can apply the methods to the following parts of the work.
 3. With NSTD.3, connect changes of score, possession or player action with the events that support them. Leave a disputed state clear as disputed.
 4. With NSTD.4, state whose viewpoint the account presents and what the evidence supports about action, intent, ability or responsibility.
 5. Use NSTD.5 to convey excitement or uncertainty. A forecast, a disputed ruling and an emotional interpretation should remain recognizable as such.
-6. With NSTD.6, assess whether the account lets a listener distinguish the observed event, interpretation, uncertainty and later correction. Use a listener’s response to establish what they actually distinguished.
+6. With NSTD.6, assess whether the account lets a listener distinguish the observed event, interpretation, uncertainty and later correction. Start where the listener joined. Trace each claim to a cue available then or when the commentary updates it. Could the same words report a forecast and an official ruling? Use evidence of the listener’s response to establish what they actually distinguished.
 
 The live account can omit off-camera events, full statistics, later disciplinary or medical findings and extended tactical analysis. For a later claim about one of these, use a source that actually establishes it.
 

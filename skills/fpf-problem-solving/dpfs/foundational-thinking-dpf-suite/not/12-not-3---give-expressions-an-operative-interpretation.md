@@ -64,7 +64,7 @@ Before omitting the rest, check what reading it would do. An acquisition, notifi
 
 If several arguments fit, give what each would warrant. To attribute a route to a participant, look for a record that distinguishes the routes at the point of choice. Which alternatives were still live then? For an earlier proposal, check whether it had been set aside and whether anything brought it back before the choice. Ask what the participant then had to find and what the notation or someone else had supplied. [A.6.3.RT.OE.LR §4.1](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/21-a-6-3-rt-oe-lr---express-and-reconstruct-a-line-of-reasoning.md#a63rtoelr41---what-would-count-as-getting-the-line-back) develops the reconstruction. B.5.RC and B.5.RA help with unfamiliar constructions and arguments. A trained reader may use a rule fluently. To change it, establish what it preserves (NOT.4).
 
-If a mathematical interpretation leaves the required obtaining procedure unavailable, name that remaining problem. CMP.12 constructs effective evaluation when the expression's operations admit it; other CMP methods can help construct the needed algorithm. Denotation alone does not establish computability or affordability. For a human reading or a trained perceptual operation, establish that the intended reader has the necessary capability and access.
+If a mathematical interpretation leaves the required obtaining procedure unavailable, name that remaining problem. CMP.12 constructs effective evaluation when the expression's operations admit it; other CMP methods can help construct the needed algorithm. Denotation alone does not establish computability or affordability. For a human reading, identify the cues the reading rule uses and the skill it presupposes. Derive the result for someone who can use those cues and that skill (§4.3). For reliance on a particular person, check the evidence of their preparation and access.
 
 #### NOT.3:4.4 - Perform the reading and locate where it depends on additional knowledge
 
@@ -90,7 +90,7 @@ Stop when the required consequence can be obtained at the declared scope, or whe
 
 #### NOT.3:5.1 - Turn a condition diagram into a reading procedure
 
-A team designs a notation for combinations of conditions. Labels `P`, `Q` and `R` refer to conditions with supplied truth values. An `ALL` enclosure holds only when every enclosed condition holds. An `ANY` enclosure holds when at least one enclosed condition holds. The conditions are stable while the expression is read, and reading them does not change their values.
+A team designs a notation for combinations of conditions. Labels `P`, `Q` and `R` refer to conditions with supplied truth values. An `ALL` enclosure holds exactly when every enclosed condition holds. An `ANY` enclosure holds exactly when at least one enclosed condition holds. The conditions are stable while the expression is read, and reading them has no side effects.
 
 Consider:
 
@@ -111,7 +111,7 @@ Now change the inner operator from `ANY` to `ALL` while keeping the original inp
 
 The two reading routes expose a choice about obtaining the answer. They agree on these Boolean results; one shows every intermediate value, while the other can avoid work. A user who also needs all intermediate values should retain the first route or extend the second to produce them.
 
-With P false and the values of Q and R not supplied, the whole expression is still false. A request for every intermediate value still needs those missing inputs.
+With P false and the values of Q and R not supplied, the whole expression is still false. The value of `ANY { Q R }` is still open. One true input would settle it. To conclude it is false from the individual values, we need both to be false. A request for the input values themselves needs both.
 
 Now let P, Q and R all be true. Either inner operator gives a true result. Withdraw the evidence for Q. With inner `ANY`, P and R still justify the conclusion. With inner `ALL`, we need grounds for Q too. Even a record of the first expression and its true result would leave open whether the reader inspected R. A trace of the tests actually made could settle that question.
 
@@ -147,9 +147,9 @@ When the interpretation needs checking, ask the following questions at the scope
 
 | Failure | Repair |
 | --- | --- |
-| A legend names signs but leaves composition unused | Read a compound expression through to its result. Give the reader a rule for evaluating nested enclosures. |
+| A legend names signs but leaves composition unused | Work back from the consequence to the operations the reader can perform on the parts and their connections. Supply the missing rule for combining them and follow the reading to its result (§§4.2–4.3). |
 | Treating a denotation as an available computation | Identify the operation that obtains the denoted answer and its conditions, or return the missing algorithmic problem. |
-| Hiding a learned reading skill | Explain the operation or name the preparation needed to perform it. Test access and capability where uncertainty changes the next move. |
+| Hiding a learned reading skill | Explain the operation or name the preparation needed to perform it. Trace what follows with that skill and access. For a consequential doubt about a particular reader, check available evidence of their work before seeking a new observation. |
 | Reusing a shortened reading after its premise changes | Recheck which observations it preserves. Short-circuit reading in the first case presupposes stable conditions without reading effects. |
 | Reading a plan as a report of events | Obtain the observations needed for the event claim; the signal schedule alone states what is planned. |
 

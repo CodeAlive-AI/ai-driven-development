@@ -168,7 +168,7 @@ If the three basic facts are missing, complete them or replace the field with th
 
 ### A.19.SPR:5 - Worked examples
 
-Each example starts with wording for the stated use; §4 determines which further details are needed.
+Each example starts with wording for the stated use; §4 determines which further details are needed. The opening words alone do not supply the facts in the revised sentences. Assume here that the writer has recovered them from the applicable criteria and records (§4.1).
 
 #### A.19.SPR:5.1 - Physical-system state
 
@@ -190,7 +190,7 @@ For replay, make the plan, item, intended performance, criterion, input facts, r
 
 **Before:** “The source posture is good.”
 
-**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” A.10.1:5.1 shows which units already have that evidence.
+**After:** “We need to qualify a TS-2 cold start at −15 °C. Edition E2 supported a sensor error bound of 0.8 °C at that temperature. Under E3 the range for that bound starts at −10 °C. For this release, check whether the particular unit has evidence from the new calibration method at −15 °C.” When a source changes, trace the altered claim to the uses that relied on it and check their present grounds (A.10.1 §4.1). In §5.1 of that pattern, even a unit with the same numerical bound can now depend on different evidence.
 
 When the decision relies on the earlier claim from E2, assess that claim’s currentness under B.3.4 using the premises and time limits that matter to this use. Preserve source and result identities when the receiving operation depends on them.
 
@@ -214,7 +214,7 @@ When the decision relies on the earlier claim from E2, assess that claim’s cur
 | `CC-A19SPR-6` | Source, evidence, assurance, publication, assignment state, work entry, gates, decisions, release or admission, and project records use the patterns or records that define or test those claims. |
 | `CC-A19SPR-7` | Source and publication patterns are not used as a general home for evidence, assurance, gate, Work, temporal, mathematical-lens, or project status. |
 | `CC-A19SPR-8` | A retained technical field names its item, possible values, and rule; it adds use, time, evidence, and blocked-inference fields only under their triggers. |
-| `CC-A19SPR-9` | A cold reader can say what the sentence is about, what it claims, and what to do or check next. Type-correct but opaque wording fails. |
+| `CC-A19SPR-9` | From the sentence and its context, using only the intended reader’s starting knowledge and accessible rules, recover the subject, the claim and what, if anything, follows for the next step. If another reading fits, compare its consequences (§4.1). Type-correct but opaque wording fails. |
 | `CC-A19SPR-10` | Corpus repair classifies each use; it never performs a blind global replacement of `posture`, `state`, `status`, or `readiness`. |
 
 ### A.19.SPR:7 - Common mistakes

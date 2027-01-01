@@ -101,7 +101,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 | Pillar coordinate | Evaluation question | Good state |
 |---|---|---|
 | `P1CognitiveEleganceAdequacy` | Does the object expose decisive structure without ornamental formalism? | The reader can see the essential facts and connections without having to sort through inessential detail. Try leaving out a proposed detail. What could the reader then miss, assume or have to work out again? Try proposed omissions together. |
-| `P2DidacticPrimacyAdequacy` | Does human comprehension stay ahead of formal, tooling, or review purity? | The working situation, reason for acting, first move and payoff are intelligible to the intended human reader. A claim about what readers can do draws on their work with the support available in that use. |
+| `P2DidacticPrimacyAdequacy` | Does human comprehension stay ahead of formal, tooling, or review purity? | The working situation, reason for acting, first move and payoff are intelligible to the intended human reader. Derive the first move from what the entry supplies and what the reader is expected to know (§4.5). For a claim about how people actually understand or apply it, use evidence of their work with the support available in that use. |
 | `P3ScalableFormalityAdequacy` | Can formality strengthen as the use requires while preserving meaning and grounds, with an explicit rewrite or branch when meaning changes? | At each rewrite, identify what the rules for reading or using the expression now settle. Try both accounts on the same question or job. Can the practitioner still recover and justify the same conclusions, recognise when to act, obtain the inputs and make the same choices? Where the answer changes, identify which rule or assertion changed the meaning and reconsider the affected uses (C.2.3, B.5.MR). |
 | `P4OpenEndedKernelAdequacy` | Do kernel concepts stay meta-level while domain knowledge stays in patterns? | New content extends FPF without smuggling domain doctrine into the kernel. |
 | `P5FPFLayeringAdequacy` | Do modular pattern layering and neighbour authority stay intact? | Patterns can be added, replaced, or removed without shadow authority. |
@@ -114,7 +114,7 @@ The values are ordinal content evaluations. They are not an aggregate scalar sco
 
 #### E.2.DA:4.5 - Evidence and coordinate separation
 
-Follow the practitioner’s work from its ordinary entry to the result requested. Which expression told the practitioner what to inspect or do? What did you have to supply from experience? If another reading fits, try it and check the grounds for choosing between them. Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
+Follow the practitioner’s work from its ordinary entry to the result requested. Using the stated preparation, trace each needed inference to the wording, a source available then or an operation the practitioner already knows. Exclude the very move the passage undertakes to teach from that preparation. Where did you have to supply it from experience? If another reading fits, try it and check the grounds for choosing between them. When the use involves developing or adapting a method, start before the writer chose the model or the procedure. Can the practitioner find the relations to model and devise a way of getting the promised result? Try changing one of the grounds for that choice. Where a formula still checks a proposal, could the practitioner also work out how to make one (§4.4, P2, P3 and P7, C.47 §4.3)? Follow the result into any further decision or explanation the task calls for. Establish what each contribution supplies and whether the receiving work can use it directly or with a warranted transfer to its own conditions. One argument can cover the declared range. If a permitted difference could change the conclusion, examine it or bound its effect. A single source can support several coordinates when the grounds for each value are clear. The following distinctions carry most repairs:
 
 | Distinction | Use |
 |---|---|
@@ -122,7 +122,7 @@ Follow the practitioner’s work from its ordinary entry to the result requested
 | `P2` vs `P6` | usable recognition text vs recoverable register mapping. |
 | `P5` vs `P7` | placement of the content that defines, constrains, or tests the claim vs useful change in action. |
 | `P7` vs `P11` | practical payoff vs current source contribution. |
-| `P8` vs `P9` | cross-scale invariant vs state, transition, edition, and currentness. |
+| `P8` vs `P9` | what composition preserves or loses for the kinds concerned vs state, transition, edition, and currentness. |
 | `P10` vs `E.23` | evolvability of the FPF object vs repeated improvement method. |
 
 When a distinction is missing, identify what readers lose and the first repair. Reassess the affected coordinates against their anchors. Record the loss even if it falls within one band.
@@ -159,7 +159,7 @@ Common calibration points:
 | `holdForArchitectureDecision` | The defect requires pattern split, object-under-improvement, source-use, projection-use, or naming architecture decision. |
 | `refreshNeeded` | Changed grounds invalidate an earlier evaluation. Mark it for refresh. A new result still needs eleven justified values. |
 
-The stop condition states the declared floor, values, smallest reopen locus, and first repair when the declared use is not yet admissible. Add a non-use boundary only when an independently grounded reading by a plausible intended reader changes a named use.
+The stop condition states the declared floor, values, smallest reopen locus, and first repair when the declared use is not yet admissible. Add a non-use boundary only when a reading supported by the wording and the intended reader’s background changes a named use. Show which inference or action would change.
 
 #### E.2.DA:4.7 - Compact result form
 
@@ -187,7 +187,7 @@ Suppose a maintenance pattern used to say that today's repair record is evidence
 
 **Ontic architecture repair.** A campaign adds `E.24.CD`, `E.24.PUB`, or a new ontic host. Follow what the change enables in each evaluated use. A new distinction can let readers settle a previously unresolved question even when no competing definition existed. Removing duplicate definitions can ease maintenance while leaving an already well-supported practitioner decision intact. Assess each Pillar on the effect that its coordinate measures. For extra terminology or publication apparatus, follow the resulting change to the affected uses before assigning values to `P1`, `P2`, `P5`, `P6`, and `P7`.
 
-**Cleanup that removes useful content.** A corpus pass removes repeated guards, instructions, references or architecture-placement prose, but leaves several patterns with less positive ontology, method, norm or worked action than before. Trace the missing contribution to the recognition, use or later revision that depended on it. Reassess the affected coordinates on those grounds.
+**Deleting a repeated distinction.** Suppose the full instructions and a short entry both distinguish the record from the repair. Keep the time shown and omit that distinction from the short entry. Can someone starting there still tell whether the time refers to the end of the repair or to completion of the entry? Check what that reader can learn before using the time. Try removing both occurrences together (§4.4, P1). Trace a loss to the recognition, use or later revision that depended on the distinction. Reassess the affected coordinates on those grounds.
 
 **Projection repair.** README scenarios, ToC rows, `E.11` entry-distribution loci and worked comparisons improve search but can become separately maintained sources of pattern rules. A second source of authority can lower `P5`. Reassess `P9` where it also makes the governing state, edition, change or effective window harder to establish. The repair places each authored definition, constraint, or test in the pattern body that supplies it and preserves the public aid's E.11 function. A locator remains a locator; an ordinary entry or Practical-Use Card retains its source-linked first-use guidance, including the first useful result or blocker and stop or wrong-turn return.
 
@@ -209,7 +209,7 @@ The bias is bounded by the object-under-improvement declaration. `E.2.DA` does n
 | `CC-E2DA-4` | Justify values from FPF content, not review praise, landing, monolith placement, or absence of visible defects. |
 | `CC-E2DA-5` | State declared use, status, stop or first repair, and reopen condition; add a non-use boundary only when an independently grounded reading changes that use. |
 | `CC-E2DA-6` | Keep the pattern-derived rules in projections, packets, companions, and entry rows traceable to the supplying pattern bodies. Each authored definition, constraint, test, method instruction, or publication rule stays in its pattern body. Preserve E.11's distinct locator, ordinary-entry, and Practical-Use Card functions, including the first-use guidance admitted for that form. |
-| `CC-E2DA-7` | Treat `E.21` and `E.9.DA` as evidence loci only where they change Pillar realization. |
+| `CC-E2DA-7` | Treat `E.21` and `E.9.DA` as evidence loci only where their findings show how the FPF object realizes a Pillar for the declared use, including what it preserves. |
 | `CC-E2DA-8` | State what became worse when visible coordinates improved. |
 | `CC-E2DA-9` | State the `FPFPillarAdequacyEvidenceBasis`. For every value, check the host, publication, projection, entry, source, relation or evaluation evidence it needs. Keep an unsubstantiated value and its evidence gap in draft material; do not assign an E.2.DA status until all eleven values are justified. |
 | `CC-E2DA-10` | Use the value-appropriate adjacent comparison in E.2.DA:4.5a for every assigned value, including its endpoint rule for `0` or `5`. |
@@ -244,7 +244,7 @@ The bias is bounded by the object-under-improvement declaration. `E.2.DA` does n
 | `E.23` | Describes repeated improvement after values or proposal rows exist. |
 | `E.13` | Governs pragmatic utility and proxy-to-value alignment when Pillar values, corpus indicators, review result, or projection evidence become substitutes for realized FPF value. |
 | `E.10`, `A.6.P`, `C.2.P`, `C.16.Q`, `F.18` | Govern local precision and naming repair. |
-| `F.19` | Supplies the connected precise-language reading, repair, and local revalidation; E.2.DA evaluates its FPF-level Pillar effect. |
+| `F.19` | Supplies the connected reading, repair and verification of the meaning and uses affected by the change; E.2.DA evaluates its FPF-level Pillar effect. |
 | `E.11`, `E.17` | Govern entry, projection, publication, description, and expanded entry-disambiguation uses that may affect Pillar adequacy. |
 | `C.18`, `C.19`, `G.5`, `G.9`, `G.11` | Govern OEE, NQD, pool, selected-set, parity, and refresh semantics when those semantics are claimed. |
 | `C.29`, `C.16`, `A.17`, `A.18`, `A.19` | Govern mathematical-lens, characteristic, scale, measurement, and characteristic-space admissibility when those claims are being made. |
@@ -262,7 +262,7 @@ The result uses short rationales and evidence loci named by value. Obtaining the
 | Pillar meanings stay constitutional, while evaluation checks realized adequacy. | `E.2` constitutional source plus `A.19.ECS` evaluation-characteristic construction. | `E.2.DA` evaluates one scoped FPF object without redefining the Pillars locally. |
 | Whole-language adequacy needs aim, evidence, change, and learning. | Model for Improvement, PDSA, and PDCA lineage carried through `E.22` and `E.23`. | The evaluation names declared FPF use, evidence basis, first repair or stop, and reopen condition rather than treating release result as improvement. |
 | Feedback needs current state, desired state, next action, and tactics. | Sadler and Hattie and Timperley feedback traditions carried through `E.22` and `E.23`. | Values, short rationales, evidence loci, proposal rows, and checked no-proposal dispositions stay distinct. |
-| Local pattern quality is not whole-FPF adequacy. | Pattern-language entry and projection discipline from `README`, ToC, `E.11`, plus current `E.21` and `E.9.DA` source lines. | `E.21` and `E.9.DA` are evidence loci only when they change Pillar realization; they are not averaged into corpus adequacy. |
+| Local pattern quality is not whole-FPF adequacy. | Pattern-language entry and projection discipline from `README`, ToC, `E.11`, plus current `E.21` and `E.9.DA` source lines. | `E.21` and `E.9.DA` are evidence loci only when they show how the evaluated object realizes a Pillar for this use; they are not averaged into corpus adequacy. |
 | Precision repair can improve wording while damaging use. | `E.10`, `A.6.P`, `C.2.P`, `C.16.Q`, `F.18`, and `F.19` precision-restoration lines. | Broad cleanup must show pre-repair and post-repair kind, relation, admissible use, and FPF-level Pillar effect; lexical disappearance is not closure. |
 | Multi-coordinate improvement needs trade-offs and non-dominated alternatives. | MCDA, Pareto, ATAM, and QD, OEE, and NQD lines carried through `E.22` and `E.23`. | `E.2.DA` asks what became worse and uses evaluation and selection terms under their governing meanings. |
 | Pillar-adequacy measures can become targets. | Goodhart and Campbell, management-accounting surrogation, specification-gaming, and reward-hacking lines. | `E.2.DA` forbids all-`5` or `5-defensible` repair targeting; values rise only when the scoped FPF object better realizes Pillars for declared use, and `E.13` governs any proxy-to-value claim about those values. |

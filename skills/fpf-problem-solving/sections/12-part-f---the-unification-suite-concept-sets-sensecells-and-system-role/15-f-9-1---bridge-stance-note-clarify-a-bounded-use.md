@@ -8,11 +8,11 @@
 
 **One-line summary.** A bridge stance note is a separate claim-bearing episteme about one exact F.9 bounded-use claim. It may say that the use is best read as a local rename, operationalization, partial analogy, projection, or warning against equivalence. It changes neither the Bridge nor the claim it explains.
 
-**Use this when.** Use F.9.1 after an F.9 Bridge has been shown to obtain and a separate bounded-use claim says what someone proposes to do with that Bridge, in which direction, under which rule, and with what tolerated loss. Add a stance note only when one short interpretive cue will help a reader without replacing those facts.
+**Use this when.** Use F.9.1 after an F.9 Bridge has been shown to obtain and a separate claim affirms or denies that the Bridge suits the proposed action in that direction under the stated rule and tolerated loss (F.9 §4.2). Add a stance note only when one short interpretive cue will help a reader without replacing those facts.
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 
-**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and say in ordinary words what that claim supports or rules out for the reader. Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
+**First useful move.** Start with what the reader needs to infer or do. Check what the phrase conveys with the knowledge they can use there (§4.1). If a gloss would supply a missing connection or avert a mistaken inference, point to the exact bounded-use claim and say in ordinary words what that claim supports or rules out for the reader. Add a rejected overread only when it has an independent local ground and would change what the reader concludes or does, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
 
 **What goes wrong if missed.** An interpretive gloss is treated as proof of equivalence, permission to substitute, or evidence that a use happened. Authors can also build a second bridge taxonomy where one warranted use needs a gloss.
 
@@ -22,7 +22,7 @@
 
 ### F.9.1:1 - Problem
 
-People often need one short gloss after they have established a cross-local semantic relation and judged one bounded use of it. “Operationalizes”, “partial analogy”, and “projection” can be helpful, but each can also sound stronger than the underlying claim. The task is to make the intended reading explicit without making the gloss a Bridge kind, a use licence, or a substitute for evidence.
+Once a cross-local semantic relation is established and one bounded use has been assessed, a reader may need a short gloss for that use. “Operationalizes”, “partial analogy”, and “projection” can be helpful, but each can also sound stronger than the underlying claim. The task is to make the intended reading explicit without making the gloss a Bridge kind, a use licence, or a substitute for evidence.
 
 ### F.9.1:2 - Object and identity
 
@@ -55,7 +55,7 @@ Start with the reader’s difficulty. Read the phrase where the reader would use
 
 1. the two exact F.17 local senses are known;
 2. an F.9 Bridge between them obtains;
-3. one separate bounded-use claim identifies the proposed use, direction, rule, tolerated loss, and polarity; and
+3. one separate bounded-use claim affirms or denies that the Bridge suits the proposed use in a specified direction under the stated rule and tolerated loss; and
 4. the stance note has a named reader benefit that the claim does not already express plainly enough.
 
 If an endpoint or the Bridge is missing, use F.9 when the original question needs that correspondence. If the question needs a judgement about its use, establish the bounded-use claim before writing a gloss for it.
@@ -65,7 +65,7 @@ If an endpoint or the Bridge is missing, use F.9 when the original question need
 Write the note in this order:
 
 - cite the bounded-use claim it explains;
-- state one plain reading of that claim;
+- state in the reader’s terms which step the correspondence supports or fails to support. Trace the step to what the two accounts preserve. If the shorter expression leaves something out, try varying it while keeping what the reader still has fixed. What can the reader still work out, and what remains open?
 - name one primary stance when a reusable label helps;
 - state the nearest overread only when F.19's grounded-contribution test requires the correction; and
 - emphasize a material loss only when that emphasis changes how the reader should understand the claim.
@@ -79,8 +79,8 @@ The stance note may cite evidence or a current A.10 or B.3 reliance result, but 
 | `localRename` | For this use, read the receiving expression as a near-renaming within the stated local boundary. | Cross-local identity or unrestricted replacement. |
 | `operationalizes` | Name the expression that gives a procedural, observable or measurable reading of the other, and the aspect it makes observable in this use. | Enactment, implementation, work authority, permission, or type-structure equivalence. |
 | `partialAnalogy` | For this use, the two senses share one stated explanatory pattern and differ elsewhere. | Admissible substitution or equivalence. |
-| `projection` | For this use, the receiving expression keeps one stated aspect and drops others. | Completeness, reversibility, recoverability, or permission to ignore the dropped distinctions. |
-| `nonEquivalent` | For this use, read the comparison as an explicit warning against equivalence. | A claim of disjointness, a negative Bridge claim, or a general ban beyond the stated use. |
+| `projection` | Say which aspect is shown directly and which others are omitted. Check what can still be recovered from it under the stated conditions. | Completeness, reversibility, recoverability, or permission to ignore the dropped distinctions. |
+| `nonEquivalent` | Say which substitution fails for this use and why. If the comparison merely leaves equivalence open, say so without this label. If the meanings are equivalent and only the proposed use fails, name that limit directly and omit this label. | A claim of disjointness, a negative Bridge claim, or a general ban beyond the stated use. |
 
 These labels are optional local designations inside the stance episteme. They are not Bridge kinds, levels, scores, permissions, or a second taxonomy. If a plain sentence is clearer, use the sentence without minting a label.
 
@@ -118,7 +118,7 @@ In the training exercise consider signals received by one operator. In the signa
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, log it.” The stance `operationalizes` concerns this trigger only.
+A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, the exercise instructions call only for a log entry.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 
@@ -132,7 +132,7 @@ A teacher wants a reader to recognize a recurrence. In this constructed comparis
 
 #### F.9.1:5.5 - The `nonEquivalent` warning
 
-An affirmative bounded-use claim says that the Bridge is suitable for placing two senses in the same comparison table. A separate negative claim rejects the proposed substitution use. A `nonEquivalent` note on the negative substitution claim can explain why the comparison heading gives no basis for replacement. The label does not make the Bridge `Disjoint`, set `CL=0`, negate another use, or prohibit a future use with different direction, rule, and tolerance.
+An affirmative bounded-use claim says that the Bridge is suitable for placing two senses in the same comparison table. A separate claim rejects substituting one term for the other because the first applies in a case the second excludes and the substitution must preserve applicability. A `nonEquivalent` note can point to that difference and explain why the comparison heading gives no basis for replacement. The label does not make the Bridge `Disjoint`, set `CL=0`, negate another use, or prohibit a future use with different direction, rule, and tolerance.
 
 #### F.9.1:5.6 - Anti-case: the gloss comes first
 
@@ -176,13 +176,13 @@ An affirmative bounded-use claim says that the Bridge is suitable for placing tw
 
 The stance vocabulary is useful because practitioners already write short interpretive glosses. The ontology stays small by treating each gloss as ordinary claim-bearing content rather than a new relation kind or universal classification. Making the bounded-use claim the EntityOfConcern also keeps a Card as optional publication packaging rather than the subject or source of the relation and use claims.
 
-One primary stance per claim is a readability default, not a new cardinality law. The criterion is whether the note makes the claim easier to understand without hiding a materially different reading; when one ordinary sentence does that better, use the sentence.
+One primary stance per claim is a readability default, not a new cardinality law. Read the passage with and without the note. Compare what each reading suggests with what the claim supports (§4.1). Prefer a plain sentence when it resolves the same difficulty more directly and preserves the warranted readings. To judge actual ease of use, start with evidence from comparable reading or work.
 
 ### F.9.1:10 - Bias-Annotation
 
 **Favored reading.** Prefer disciplined, claim-local comparative reading to sweeping synonym claims.
 
-If the comparison is already clear, stop. Use §4.1 when an interpretive note would change what the reader understands or does.
+Stop if the comparison already makes clear what the reader can infer or do. Use §4.1 if a needed connection is missing or another plausible reading could change that conclusion or action.
 
 ### F.9.1:11 - SoTA-Echoing
 

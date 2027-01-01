@@ -15,8 +15,7 @@ Its common layer does not replace the specialist procedure that determines a mat
 result. The [shared source account](16-syse-reference-15---shared-engineering-sources-and-architect.md) explains the
 different roles of process scope, engineering practice and professional procedures.
 
-SYSE.21–SYSE.24 address different questions in continuing engineering. SYSE.21 connects a proposed practice
-change to the configured results, assurance, support and receiving enactment that it must preserve. When
+SYSE.21–SYSE.24 address different questions in continuing engineering. SYSE.21 traces which practices engineers could use and which they continued, changed or dropped. For a proposed change, check what the receiving team must still be able to do, with what support, assurance and results for the configurations concerned. When
 changed use or a new means makes the old problem–solution pair doubtful, SYSE.22 develops the problem and
 feasible System-family options together. It identifies which options address each problem, what remains unresolved and what the comparison lets the project decide. When investing to make later changes easier, follow the work for one of those changes.
 Who could supply each result, by what method, and who would use it? SYSE.23 examines what would still limit

@@ -87,7 +87,7 @@ Check who can recommend a pause, who can bring it into effect and who can change
 
 Stop when the bounded receiving question has a supported disposition or a limitation. Follow another dependency if the changed premise could affect what is supported, under which conditions, or what can be done. A mention alone does not establish reliance.
 
-What observation could reopen the choice? Name the conclusion it could affect, how to obtain it and the last time it could still matter.
+What observation could reopen the choice? Name the conclusion it could affect, how to obtain the observation and when it could still arrive in time for the decision and response. Include any rule requiring action strictly before an event.
 
 ### STR.2:5 - Archetypal Grounding
 
@@ -148,9 +148,9 @@ For reliance on an impact judgment, check:
 
 ### STR.2:8 - Common Anti-Patterns and How to Avoid Them
 
-**Headline to pivot.** A new technology announcement is treated as an instruction to abandon the current business. Recover the assumption and compare its consequence before selecting a response.
+**Headline to pivot.** A new technology announcement is treated as an instruction to abandon the current business. Trace the current direction to the work and responses it depends on (§4.2). What would the technology change there? Check also what it could make possible for the first time before selecting a response.
 
-**Every reference is affected.** The team follows all links from a revised source. Confirm reliance in the receiving use. Stop where the change leaves the conclusion, its qualification and dependent work or choices adequately supported.
+**Every reference is affected.** The team follows all links from a revised source. For each use in scope, establish what it relies on. Include work that may depend on the changed claim without citing it (§4.2). Stop where the change leaves the conclusion, its qualification and dependent work or choices adequately supported.
 
 **No impact because the number is unchanged.** A report retains its estimate but changes the population, uncertainty or permitted use. Compare the claim, including the population and conditions for its use.
 

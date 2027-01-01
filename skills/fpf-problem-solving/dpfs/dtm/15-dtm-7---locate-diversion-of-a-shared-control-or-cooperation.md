@@ -9,7 +9,7 @@
 
 A procedure catalogue can recommend a method because its description resembles a trusted entry, while the method does not produce the required result. A coordination arrangement can keep rewarding a measured output after the connection between that output and the intended work has broken.
 
-Start by tracing one grant of support from its recognition signal to its actual consequence. The first useful result is the possible diversion point, a supported alternative explanation and a check that could distinguish them.
+Start by tracing one grant of support from its recognition signal to its actual consequence. The first useful result is the possible diversion point, a supported alternative explanation and what would distinguish them or why the issue remains open.
 
 If two variants simply compete for a resource under the arrangement's intended rules, use DTM.5/.6. Difference of interests, dependence or local failure alone does not establish diversion.
 
@@ -53,7 +53,7 @@ observed signal → recognition or decision
 
 The signal may be a description, measured output, recommendation or observed behavior. The grant may be admission to a catalogue, execution by an agent, access to a shared resource or repeated recommendation.
 
-Take one case of support being granted. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Distinguish an automatic controller from a person's judgement and from a standing allocation rule. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
+Take one case of support being granted. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Who decided on the grant? A controller may apply a standing rule. A person or a service could exercise a choice within it or simply carry out a decision made elsewhere. Trace which signal or instruction guided the grant and who could revise it. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
 
 #### DTM.7:4.3 - Locate the mismatch and the continuation feedback
 
@@ -73,21 +73,21 @@ Only the first warrants the diversion account as stated. The others can still re
 
 #### DTM.7:4.4 - Compare a causal change with a serious alternative
 
-Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
+Trace the rule from signal to grant and onward (§4.2). Could it reward a result that fails the intended work and thereby sustain the procedure? Show how, or identify what prevents that continuation. For an unresolved causal claim, look for a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
 
-Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
+For a comparison on the same occasions, define eligibility before the support or selection you are comparing can change inclusion. For the effect on the service as a whole, also identify whom the change would bring in or deter. Start with those the service is meant to reach and the work it should support. Under each rule follow which requests would arise, which could be served and what that would leave for other work. Distinguish a change in demand from a change in resolution on comparable work. Follow all eligible occasions in each comparison over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
 
-Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
+For a claim about actual behaviour, use records of activity where the signal actually governs support, and check the work result independently. Seek fresh observations if they can settle a material question still open. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 
 The comparison must not assume the distinction it is meant to establish. If the only reason a method is labeled unreliable is that it is unfamiliar, filtering that label cannot validate the diagnosis.
 
 Consider an alternative such as unequal resources, unsuitable tasks, changed operating conditions or a conflict over the intended objective. Use MMP.16 and the subject research method to distinguish it. A single sequence of events can locate a hypothesis without confirming its cause.
 
-#### DTM.7:4.5 - Design the smallest consequential correction
+#### DTM.7:4.5 - Find where a correction would change the result
 
 Once the relation is supported, consider changing the signal, its interpretation, the grant rule, the available operation or feedback from the actual result. Recover the required authority and practical means separately.
 
-DTM.8 compares these actions with reducing consequences or restoring the function. DTM.9 examines their costs, false restrictions and feedback on other variants. Test whether the correction still admits legitimate use and whether another route would reproduce the same mismatch.
+DTM.8 compares these actions with reducing consequences or restoring the function. DTM.9 examines their costs, false restrictions and feedback on other variants. Trace the legitimate uses through the proposed rule. Can each still obtain the support it needs? Trace where the same mismatch could still secure support or recur under the changed arrangement. Distinguish what the rule permits from the grants that could occur in practice. Use evidence of actual responses where the answer depends on how participants adapt.
 
 Return the mechanism and conditions, not a permanent classification of an agent as a parasite. Evidence of deliberate manipulation may matter to the receiving practice, but is not needed to model an unintentional diversion and cannot be inferred from benefit alone.
 
@@ -106,7 +106,7 @@ description similarity → recommendation → trial use
 
 The intended contribution—helping users obtain the advertised work result—is absent from the loop. This is a diversion hypothesis, not yet a finding about a real catalogue.
 
-A discriminating comparison examines the recommendation relation and tests the methods on suitable tasks with the necessary prerequisites. If descriptions do not affect access, the proposed first link is false. If B succeeds under its stated conditions, poor outcomes may instead reflect unsuitable use. If result failure is established but recommendations do not feed continuation, the recurrence mechanism needs another explanation.
+Check what the recommendation rule uses. From the material and preparation promised for B, derive how a user could perform the necessary operation. If a prerequisite is absent from every available route, the description leaves a gap. A user who supplies it independently could still succeed. For claims about actual use, compare recommendations and outcomes on suitable tasks with the stated prerequisites (§4.4). If descriptions do not affect access, the proposed first link is false. If B succeeds under its stated conditions, poor outcomes may instead reflect unsuitable use. If result failure is established but recommendations do not feed continuation, the recurrence mechanism needs another explanation.
 
 One possible correction is to connect recommendation to demonstrated result under recoverable conditions. Its cost, errors and effect on new useful methods remain questions for DTM.8/.9. It is not enough to replace one unexplained reputation score with another.
 
@@ -116,7 +116,7 @@ Suppose a team receives support for the number of completed cases, while downstr
 
 Check whether support depends on the count and whether extra support keeps the early-closing procedure in use. Check resolution and the cost to downstream users separately. Rewarding closure can sustain an ineffective procedure even when everyone follows the stated rules.
 
-Follow a comparable sample of incoming cases for the same length of time. Find when users could resume their work and which cases remained unresolved, including cases never closed. Compare resolution over that period with administrative closure. Faster closure alone leaves the effect on resolution open.
+For an estimate of actual resolution, use existing records of comparable incoming cases over the same length of time, allowing for missing outcomes (§4.4). Follow a further sample only if it could resolve a consequential uncertainty. Find when users could resume their work and which cases remained unresolved, including cases never closed. Compare resolution over that period with administrative closure. Faster closure alone leaves the effect on resolution open.
 
 #### DTM.7:5.3 - Resource competition is not necessarily diversion
 
@@ -136,7 +136,7 @@ Another bias is to presume that a local beneficiary designed the failure. The ca
 - The signal, decision, granted support and actual consequence remain distinct.
 - A specific mismatch and its role in continuation are supported or labeled as hypotheses.
 - Contested objectives, ordinary competition and implementation error have not been silently reclassified as diversion.
-- A feasible comparison can distinguish a consequential alternative.
+- What comparison distinguishes the explanations, or what remains unresolved under the available evidence?
 - Proposed corrections retain legitimate use, costs, authority and possible feedback.
 - The conclusion concerns a mechanism rather than a permanent kind of person or group.
 

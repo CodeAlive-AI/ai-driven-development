@@ -8,7 +8,7 @@
 
 **Plain designations.** Say “this assignment to a system role satisfies this state condition” for the relation and “state condition for an assignment to a system role” for the predicate.
 
-**Can an assignment remain in force while readiness lapses?** Establish what keeps the assignment in force and what makes the holder ready for this operation. A change in one can leave the other intact. Identify each uninterrupted period in which the condition holds for that assignment. The terms may permit reserving work before its holder is named.
+**Can an assignment remain in force while readiness lapses?** Establish what keeps the assignment in force and what makes the holder ready for this operation. A change in one can leave the other intact. For distinct episodes, trace uninterrupted periods of readiness under that assignment (§4.3). For a minimum share, a bound on coverage across compatible histories can suffice (§4.5). The terms may permit reserving work before its holder is named.
 
 **When must the condition hold, and what decision is due now?** For a prospective arrangement, trace the receiving work to the action that depends on the assignment. Identify who could perform it and what state the assignment would have to be in at that time. State what can be arranged now and when the outstanding conditions must be secured or checked (§4.5). For a claim about an actual assignment, identify it and establish whether the specified `SystemRoleAssignmentStateRelation` obtains in the relevant window. An unresolved determination can identify the evidence still needed. Add an assertion and evidence-use relation when a later decision must rely on that result.
 
@@ -86,7 +86,7 @@ Without a direct assignment-state relation ontology, six recurring failures appe
 
 ### A.2.5:4 - Solution
 
-What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2545---work-admission-use). For an actual assignment, establish which condition held and when ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration)).
+What contribution is needed, under which assignment and when? For a reservation before the holder is named, start at [§4.5](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2545---work-admission-use). To devise a condition, trace what could prevent the contribution and compare ways of meeting the same terms (§4.2). For an actual assignment, test the required instants, interval or share under §4.5. Use §4.3 for gaps in the record or a question about distinct episodes. A recalibration can reveal the difference between duration and continuous readiness ([§6.1](13-a-2-5---systemroleassignmentstaterelation---assignment-state.md#a2561---robot-inspection-after-recalibration)).
 
 When a receiving use needs reusable participant typing, use the declared `RelationSignature`. When it needs occurrence identity, apply the world-side identity rule in section 4.3.
 
@@ -127,7 +127,7 @@ Do not replace the identity rule with a tuple key. One `SystemRoleAssignmentStat
 
 An affirmative assertion or occurrence description may state the currently known `systemRoleAssignmentStateExtent`. Recording an end boundary for a previously open extent refines the description of the same occurrence when assignment obtaining and predicate truth were uninterrupted. A demonstrated predicate gap separates occurrences. Thus `true → false → true` produces two state occurrences inside one continuing assignment.
 
-Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, seek an observation that distinguishes them. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
+Check for at least one history consistent with the rules and observations. Resolve or report a conflict if none fits. Allow for gaps within the record and, for future claims, possible continuations. Does the condition hold in all the remaining histories, in none, or can you find both outcomes? In the last case, check what follows across those histories for the question at hand (§4.5). If it still matters which outcome holds, trace the disagreement to a time and condition where the histories differ. Look for records or other grounds that settle it before seeking a further observation. Silence rules out a violation only if it would have been detected and reported by then. A corrected assertion need not change the occurrence. A gap in evidence supplies no third assertion polarity.
 
 #### A.2.5:4.4 - Assertion and Evidence Use
 
@@ -196,7 +196,7 @@ When a `KindSignature`, reference scheme, bridge, or `BoundedModelUseStructure` 
 ### A.2.5:5 - Working Guidance
 
 1. For future work establish what may be reserved now, by whom and when the holder and state must be confirmed (§4.5). For actual work name the assignment and state condition. Specify the window if the receiving check uses one.
-2. Recover the predicate by value: system-role kind, normalized truth-condition clauses, temporal reading, applicability, and only meaning-bearing semantic-basis editions.
+2. If you have to propose the predicate, use §4.2 to compare what could prevent the contribution with what the rule independently requires. Recover the predicate by value including its system-role kind, normalized truth-condition clauses, temporal reading, applicability, and only meaning-bearing semantic-basis editions.
 3. Which conditions must hold together, for which assignment or permitted succession, and when? Test the required instants, interval or share. Respect any requirement for a single holder or episode (§4.5). Establish actual coverage or give the grounds and outstanding conditions for a prospective decision. For occurrence identity use §4.3.
 4. Ask whether the receiving use needs occurrence identity and whether it relies on the state claim. If both answers are no, keep the readable assertion and stop.
 5. For relied-on use, make the assertion episteme, polarity, direct claim-family reference, and required evidence-use relation explicit. Record supported, refuted, or unresolved reliance separately; absent evidence is neither negative polarity nor world-side non-obtaining.
@@ -248,7 +248,7 @@ A calibration report can support this assertion through A.2.4. It cannot supply 
 
 #### A.2.5:6.2 - Drive Motor in a Pump Assembly
 
-`Motor-M1` is the holder of a pump-maintenance assignment whose assigned local kind is `DriveMotorSystemRole`. The current Work claim needs `DriveReady`, whose predicate names the exact supply relation, torque capability-fit relation, thermal band, and installed-connection relation.
+Take the equipment assignment in A.2.1 §5.3. `Motor-M1` is assigned as the drive for `PumpAssembly-A` under `DriveMotorSystemRole`. The current Work claim needs `DriveReady`, whose predicate names the exact supply relation, torque capability-fit relation, thermal band, and installed-connection relation.
 
 The pump assembly grounds those direct claims; it is not a mandatory context slot. No scheme or `BoundedModelUseStructure` is required because the direct predicate clauses determine the state. Torque capability can remain while a missing supply relation makes `DriveReady` false. An affirmative `DriveReady` assertion states the assignment's condition; use A.15.1 for any claim that pumping Work occurred.
 
@@ -278,7 +278,7 @@ For an approved standard, use [the status-use relation](12-a-2-4---episteme-evid
 
 **Episteme boundary.** A representation or evidence episteme can describe or support a state claim.
 
-A familiar state label can obscure which condition the receiving work needs. For a planned operation, recover the predicate and when it must hold. To judge an actual assignment, recover its holder, predicate and actual state extent. Add the assertion and evidence-use relation needed for the receiving decision.
+A familiar state label can obscure which condition the receiving work needs. For a planned operation, recover the predicate and when it must hold. To judge an actual assignment, identify its holder and predicate and check the times or share the decision requires (§4.5). Trace the extent of a particular episode when that is the question (§4.3). Add the assertion and evidence-use relation needed for the receiving decision.
 
 ### A.2.5:8 - Conformance Checklist
 
@@ -336,7 +336,7 @@ The pattern starts from the world-side relation because state truth can matter b
 
 Using uninterrupted predicate truth as the identity boundary distinguishes repeated episodes even when assignment and predicate stay the same. A description may refine an open interval's end without creating another occurrence; a gap in predicate truth creates a boundary.
 
-Assignment state is neither capability nor Work. Capability says what operations a system can perform in an envelope. `SystemRoleAssignmentStateRelation` says whether one current assignment satisfies one predicate over an interval. A Work claim states what was performed. A Method, gate, or Work pattern may depend on all three, but none proves the others.
+Assignment state is neither capability nor Work. Capability says what operations a system can perform in an envelope. `SystemRoleAssignmentStateRelation` says whether one current assignment satisfies one predicate over an interval. A Work claim states what was performed. A Method, gate, or Work pattern may depend on all three. Infer one from another only where the governing conditions entail it, as when readiness includes a particular capability fit (§6.2).
 
 ### A.2.5:12 - SoTA-Echoing
 

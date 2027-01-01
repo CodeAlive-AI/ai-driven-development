@@ -63,7 +63,7 @@ Follow only the couplings that can affect the current decision or the conditions
 
 #### OPS.11:4.4 - Compare coordinated alternatives
 
-Trace the finite change through the selected couplings. Compare the current arrangement with feasible alternatives, preserving the operating-result unit, horizon, acceptance conditions and protected consequences.
+When a local proposal fails at a handover, work back from what the next operation would need. Could a different contribution or a change in timing supply it? For each answer, find which provider could make the change and what other work or permission it would take (OPS.11.1 §4.2a). Trace the proposed changes together through the selected couplings. Compare the current arrangement with feasible alternatives, preserving the operating-result unit, horizon, acceptance conditions and protected consequences.
 
 Include resource demand, service effects, financial timing, recovery, human burden and other consequences when they can affect the choice or its justification. Use applicable financial results or obtain the particular quantity and assumptions needed; a generic “value” label cannot stand in for cash, cost, obligation or benefit. Do not add unlike quantities into one score without an applicable comparison rule.
 
@@ -120,9 +120,7 @@ The first coordination result names that shared-resource and shipment-prerequisi
 
 #### OPS.11:5.3 - AI-assisted operation: generation, acceptance and deployment
 
-An AI-assisted software operation can generate candidate changes faster while human acceptance, test environments or deployment permissions remain unchanged. Candidate changes, tool calls, episodes, evidence and accepted releases have different identities and resource demands.
-
-The practitioner follows only the relevant couplings: which configuration a test supports, who can accept the change, which provider/tool access is available, and what deployment conditions apply. A useful result might reduce admissions to the acceptance capacity, reserve a compatible test environment and return an unresolved release decision. Agent capability and software assurance require evidence about the work performed and the configuration assessed.
+Count which proposed changes still need acceptance. Several calls can contribute to one change. If a later call revises it, establish which test findings still apply to the proposed deployment (§4.3). Compare the work left for the reviewers and test environments with the access they have. Faster generation can leave both the acceptance limit and the need for deployment permission in place. Establish who can accept each change and which provider and tool access remains available. Claims about agent capability or software assurance still need evidence about the work performed and the configuration assessed.
 
 ### OPS.11:6 - Bias-Annotation
 
@@ -144,15 +142,15 @@ The practitioner follows only the relevant couplings: which configuration a test
 6. Does the result distinguish agreed change, proposed change, missing return and implementation evidence?
 7. Is it clear when a decision or its qualification needs reconsideration?
 
-Recognition means spotting a coupling that can change the next action. Assurance requires the obtaining relations, qualified consequences and authority on which the chosen action relies; a complete map supplies none of them by itself.
+Recognition means spotting a coupling that can change the next action or what would justify it. Assurance requires the obtaining relations, qualified consequences and authority on which the chosen action relies; a complete map supplies none of them by itself.
 
 ### OPS.11:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
 | Call every connected diagram a flow network. | Different structures and descriptions are collapsed. | Trace what changes along each route. Distinguish branches and views of one flow from separate flows with a link you can establish (§4.2, A.22/E.18/E.18.NET). |
-| Optimize material production while ignoring transaction prerequisites. | Product can accumulate without an admissible shipment. | Find which documents must accompany release and what other orders need the same staff to prepare them (§5.2). |
-| Use evidence from the wrong configuration. | A completed test does not support the current release claim. | Bind the result to the exact subject and conditions. |
+| Optimize material production while ignoring transaction prerequisites. | Product can accumulate without an admissible shipment. | Trace shipment to the transactions it depends on. When must they take effect and what else needs the same resources then? Check document preparation where it is a prerequisite (§5.2). |
+| Use evidence from the wrong configuration. | A test on one configuration may leave the current release claim open. | Identify the property tested and what changed. Establish what carries over to the current configuration under the applicable rule, and meet any independent obligation to test again (§5.1). |
 | Turn missing information into a negative world claim. | Lack of evidence is mistaken for evidence of absence. | Return the exact unresolved basis and its consequence for use. |
 | Treat a coordinated diagram as permission. | The relevant decision-maker may not have authorized the action. | Establish whether a valid decision already covers the action. If permission is still needed, obtain it from the holder or report the gap. |
 | Build an exhaustive enterprise map when a smaller account already settles the question. | Unneeded modeling work delays the useful result. | Select only relations that can affect the choice or the grounds for relying on it. |

@@ -4,7 +4,7 @@
 
 **One-line summary.** A result about one entity can guide a decision about another. Which property must carry over, what may be lost and what do the facts establish here?
 
-**Retargeting in plain terms.** For example, a cabinet’s test results agree with a routing specification on two inputs. Can I use the specification to prepare those checks? Can I certify every route? Each question needs its own grounds (§5).
+**Retargeting in plain terms.** What can I infer about a different subject from the result I have? Start with the use I have in mind. What difference between the subjects could make that inference fail? Agreement on selected tests may suffice to prepare those checks while leaving certification of the whole open (§5).
 
 **Use this when** C.2.1 identifies two epistemes about different entities. A change of model kind, ontology frame, predicates, coordinates or notation gives a reason to check which entity each concerns.
 
@@ -18,7 +18,7 @@
 
 ### A.6.4:1 - Problem frame
 
-**What does the receiving claim concern?** Check the subject of each claim.
+**What does the receiving claim concern?** For each claim, trace its terms to what it describes (C.2.1). Could the property, question or notation change while that subject stayed the same? Compare the following cases.
 
 * **Cabinet and routing structure.** Tests of a physical cabinet can support a claim about using a particular functional structure without establishing that the cabinet realizes it (§5). To rely on `Realises(Cab-7, Route-A)`, establish that relation under its own conditions.
 * **Signal and spectrum.** A technician may examine one signal in two representations or compare two spectra as objects in their own right. The same Fourier calculation can serve either purpose (§5).
@@ -63,7 +63,7 @@ Keep four things distinct:
 3. **Current-case judgement.** Do the current facts support the proposition as stated? Report `satisfies`, `fails` or `cannot decide`. A reference in q can locate the facts. The judgement neither changes q’s polarity nor reidentifies q or r.
 4. **Application.** If a system actually uses a declared operation, identify the A.6.1 application, argument and result bindings, performing system and any Work separately (ER-6). The arrow alone names no occurrence.
 
-**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. For a routing check, for instance, match each input the technician must test to the output it should reach. The two accounts might agree on those pairs yet tell you different things about other inputs. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
+**What can the recipient use the result for?** Take a step in which the recipient would rely on it. Establish what they need to know or be able to do at that step. Trace the required facts or choices to each account. In this pattern an *invariant* says exactly what should agree when you move between them. To propose an invariant, work back from a way the recipient could go wrong. Try altering what they need in one account while keeping everything the other tells them fixed. Check the direction the job requires.
 
 | If you propose to… | Try to find… |
 | --- | --- |
@@ -205,13 +205,13 @@ A familiar label can hide a change of entity. A familiar verdict can hide a chan
 
 **CC-A.6.4-4 - Conservative receiving claim.** Every assertion in Y satisfies A.6.2 P2. For an affirmative q, `satisfies` additionally requires enough case basis for q's invariant, loss condition and stated use. For either polarity, facts contrary to q yield `fails`; a missing deciding fact yields `cannot decide` and names that fact and the reopen condition. Neither result changes q's polarity.
 
-**CC-A.6.4-5 - Triggered additions only.** For a Description or specification-use episteme, name every material change to claim content, effective scheme, grounding, scope, operating condition, or selected viewpoint under A.7 and E.10.D2. Add those values, evidence, currentness, a route-equivalence test, or a reopen condition only when they change q or the reader's action.
+**CC-A.6.4-5 - Triggered additions only.** For a Description or specification-use episteme, name every material change to claim content, effective scheme, grounding, scope, operating condition, or selected viewpoint under A.7 and E.10.D2. Add those values, evidence, currentness, a route-equivalence test, or a reopen condition only when they affect q, the grounds or verdict for the current case, or what the reader can do.
 
 **CC-A.6.4-6 - Separate semantic correspondence.** Test an F.9 Bridge only when the case also claims a relation between two local senses. The Bridge, its bounded-use claim, optional `CL`, evidence, and reliance remain separate from r and q.
 
 **CC-A.6.4-7 - Separate application and Work.** For an actual use of a declared A.6.1 operation, identify its application and its actual argument and result bindings. Establish performed Work separately. For attribution, distinguish supplying the correspondence, applying it and acting on the result. The arrow alone establishes none of these.
 
-**CC-A.6.4-8 - Fourier boundary.** A time/frequency change for one signal uses A.6.3.RT, with C.29 for a separate mathematical question. To use A.6.4 identify a different entity independently.
+**CC-A.6.4-8 - Change of representation.** Identify which operation the new representation enables on the same subject (A.6.3.RT). For the mathematical correspondence use C.29. Compare the two uses of a Fourier transform in §5. To use A.6.4 identify a different entity independently.
 
 **CC-A.6.4-9 - StructuralReinterpretation boundary.** E.18 governs structure position, path, crossing, and gate relations. A.20 tests q's proposition only when an internal constraint is current, and A.21 governs any gate decision. None identifies r or supplies a `satisfies` judgement merely by reference or placement.
 
@@ -224,7 +224,7 @@ A familiar label can hide a change of entity. A familiar verdict can hide a chan
 | Retargeting as viewing | A changed EntityOfConcern is treated as the same object under another viewpoint. | Resolve `EntityOfConcernRef` to the entity: same-entity arrows remain in A.6.2 preserve mode and qualify for A.6.3 only under its viewing laws; use A.6.4 when the independently identified entities differ and its retargeting laws hold. |
 | Retargeting as publication rendering | A diagram, export, or face is treated as the arrow or as support for its use. | Keep publication forms in E.17 and E.24.PUB; state r and the separate use claim q only when each is current. |
 | Universal Bridge as admission | A `KindBridge`, F.9 Bridge, `CL`, mapping, or optic is required or used to inherit every downstream claim. | Use the A.6.4 minimum basis; add F.9 only for a separate local-sense relation and state every neighboring claim under its own rule. |
-| Mathematical notation decides retargeting | A Fourier, graph, path, or category representation is treated as proof that the EntityOfConcern changed. | Use C.29 for the mathematical lens and repeat the C.2.1 identity test. Use A.6.3.RT when the entity is preserved; use A.6.4 only for independently different entities. |
+| Mathematical notation decides retargeting | A Fourier, graph, path, or category representation is treated as proof that the EntityOfConcern changed. | Use C.29 for the mathematical lens and repeat the C.2.1 identity test. Use A.6.3.RT for an operation enabled by a representation change on the same subject (§4.4). Use A.6.4 only for independently different entities. |
 
 ### A.6.4:9 - Consequences
 

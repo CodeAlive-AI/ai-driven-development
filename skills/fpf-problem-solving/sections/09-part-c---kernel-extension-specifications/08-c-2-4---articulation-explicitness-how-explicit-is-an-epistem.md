@@ -38,15 +38,15 @@ A.18 distinguishes the Characteristic from its Scale and values. A chart slot bi
 
 What does the recipient need to find out, explain, decide or do? Recover the subject, semantic branch, participants, conditions and bounds. **Which direction does the wording support?** If a plan allows an action only after an event, it excludes an earlier start. Once the event has occurred, could an instruction to wait still fit the text? If so, recover what else determines the decision and who can take it. Turning a prerequisite into a command changes the plan. Check separately whether the condition was met for the very subject and occasion at issue (§13.2).
 
-Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
+Use an adequate direct condition as it stands. For a comparison, chart or threshold on AE, match the content to §4.2 and explain the reading. Reuse it while the edition, scope, branch and conditions still apply. When judging the whole from an excerpt, ask what omitted material could settle or qualify the reading. Trace a supplied interpretation back to the expression to distinguish what a reader could recover from what a helper added (§13.4). Keep supported possibilities or a consequential unknown where needed. The receiving rule determines what depends on this reading.
 
 #### C.2.4:4.6 - Develop and revise the content in writing
 
-Writing can help obtain the meaning that will later be assessed. If all you have is a feeling that something is off, return to what you were doing when you noticed it. Try a few words for what caught your attention. Read them back against the experience. What did each miss? Use that to try a first sentence. For an existing note, try stating what the recipient might understand or do on reading it. Put the cue or earlier wording beside the proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
+Writing can help obtain the meaning that will later be assessed. If all you have is a feeling that something is off, return to what you were doing when you noticed it. Try a few words for what caught your attention. Read them back against the experience. What did each miss? Use that to try a first sentence. For an existing note, write out what follows from its words and the conventions the recipient knows. Try a different reading that fits them. Where would it change what the recipient could justifiably do? Put the cue or earlier wording beside the proposed statement, question or plan. Try to make the missing participant, distinction or condition explicit, then compare the expressions with the observations and reasons that motivated them. Retain what supports the next use and expose a gap that still prevents it. Use the relevant subject pattern when developing the missing content requires its method.
 
 Assess closure separately under C.2.5 when the use depends on which alternatives remain live or which route is fixed. Making a claim explicit can raise `AE` while leaving its warrant weak; restoring a lost alternative can improve the articulation while reducing closure. Preserve the observations, qualifications and rivals needed to reconsider the conclusion. A.16.0:14 shows this comparison across three written accounts; give a separate history when asked for it or when the next use depends on it.
 
-When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. Try the next operation with what the unchanged account makes explicit. The recipient may now need to identify who can act where it was enough to know when an action becomes possible. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
+To see whether an account will also serve for review at `AE5`, identify the changes the reviewer must be able to assess. Set the original source aside. From what the reviewer will have, trace each change to the claims and decisions that used the earlier meaning. Could two originals fit that same account and call for different revisions? If so, keep the distinction the reviewer would need. Otherwise show how to carry out the review on those materials. When the content, scope, branch or receiving use changes, reconsider the affected assessment and any decision that relied on it. Try the next operation with what the unchanged account makes explicit. The recipient may now need to identify who can act where it was enough to know when an action becomes possible. C.2.1 governs any claim-content or episteme-identity change; A.16 and A.16.2 govern a selected publication move or retreat.
 
 #### C.2.4:4.1 - Characteristic specification
 - **Assessed subject:** the identified episteme edition, with assessment scope and receiving use stated.
@@ -130,7 +130,7 @@ Suppose the planner needs the team, asset, start time, work sequence and one pre
 A row `Maintenance Team 2 | Pump P-17 | isolate | 14:00` looks slot-shaped. If it records intended action, however, it is a compact plan row rather than proof of a durable relation. Its layout does not raise `AE` until the planning meaning and conditions are recoverable, and it does not select `A.6.P`.
 
 #### C.2.4:13.4 - Threshold edge case
-A cue that names a stable trigger and two candidate interpretations, but leaves which one is intended open, can support `AE2` for that question. If the assessor has only an excerpt and the missing passage could settle the branch, the assessor cannot yet establish whether the complete expression reaches the `AE3` threshold. The excerpt alone supplies no upper bound on the complete expression’s articulation. Seek the missing passage if the assessment or decision depends on it. If an assistant supplied the interpretation, identify what the original expression allowed the reader to recover and what the assistant added. Use the receiving branch’s own conditions for entry.
+A cue that names a stable trigger and two candidate interpretations, but leaves which one is intended open, can support `AE2` for that question. If the assessor has only an excerpt and the missing passage could settle the branch, the assessor cannot yet establish whether the complete expression reaches the `AE3` threshold. Here the unresolved reading of the excerpt does not put the complete expression below `AE3`. Seek the missing passage if the assessment or decision depends on it. If an assistant supplied the interpretation, identify what the original expression allowed the reader to recover and what the assistant added. Use the receiving branch’s own conditions for entry.
 
 #### C.2.4:13.5 - Recovering what a clearer summary lost
 
@@ -141,12 +141,12 @@ In the revised note the investigator can identify the observations, the rivals a
 ### C.2.4:14 - Authoring and Review Guidance
 
 #### C.2.4:14.1 - Author prompt
-To assign `AE`, ask:
+To assign `AE`, start with the use. What must the recipient be able to tell from this edition? Set aside any interpretation the author or a helper has to add (§4.5). Use the following questions to place what remains on the Scale in §4.2.
 
 - is a stable cue, question, or contrast nameable;
 - which anchors, participants, actions, fields, or meanings are visible;
 - is the direct semantic branch recoverable;
-- is a complete form for that branch publishable;
+- does the expression already give the participants, conditions and bounds needed for a complete form in that branch and use?
 - does the complete form keep its meaning through the named use and support review of a later change without reconstructing it from the source?
 
 #### C.2.4:14.2 - Review prompt

@@ -64,7 +64,7 @@ If meaning changes, first apply that subject rule and use F.8 to decide what nam
 
 ### F.13:6 - Solution — Continuity
 
-For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, try what each would let the reader infer or do then. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
+For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, check which can go together across the passages the reader needs. Where an earlier definition settled a use throughout a chapter, carry that same reading into the later steps. Allow a change of sense where the source supports it. Try what the reader could infer or do then under each surviving interpretation. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 
@@ -106,9 +106,9 @@ A needed relation between different semantic projections is a separate F.9 quest
 
 * **Same-sense test.** Do the effective scheme, local-sense claim, intended use and any governed value stay the same? Then a rename or alias may be justified, with distinct cells when `LocalExpression` values differ. A display label alone can change without changing the cell. If meaning or the target changes, first recover that change under its subject rule.
 * **Context test.** Are the semantic projections different, and is a current correspondence needed? If both hold, open F.9. Different context names alone establish no relation.
-* **Reader test.** Which legacy strings will readers encounter, and under which meanings and editions? Preserve the read-paths they need while keeping the preferred current designation clear.
+* **Reader test.** Start from the editions, instructions and references still needed for the work. Follow each legacy expression to its meaning there and preserve the path to any current designation for that use.
 * **History test.** Does your “continuity” require editing old claims? If yes, you’re attempting a **retroactive rewrite**—stop.
-* **Didactic test.** Can the intended reader recover what changed and how to interpret the old label? If not, clarify that account or name the unresolved subject decision; sentence length alone diagnoses neither sameness nor change.
+* **Didactic test.** Interpret the old passage by its own rules, then follow the explanation from the old label to the later wording. If the two routes disagree about the earlier meaning, restore the missing distinction or show what remains unresolved (§6).
 
 ### F.13:9 - Micro‑examples (illustrative)
 
@@ -158,7 +158,7 @@ Temptation: “Let’s rename *process* to *activity*.”
 | **A7**  | **Grandfather everything** | Never deprecate confusing legacy labels.                              | Drags ambiguity forward; blocks sharper distinctions.          | Record a justified split when distinct successors have been chosen for the old uses. For withdrawal without a successor, record `retires` and point to the relevant meanings or rows.              |
 | **A8**  | **Row drift via rename**   | Concept‑Set row is relabeled while its membership silently changes.   | Hides that the set changed; breaks Cross‑context alignment.       | Recover the changed F.7 comparison content and its earlier/later displays. Rename only when the displayed comparison and receiving use are unchanged; split or merge only when warranted.                             |
 | **A9**  | **Bridge‑by‑alias**        | Using an alias to hint two Contexts are “the same.”                      | Asserts correspondence without testing the meanings or proposed use.                          | **No Cross‑context aliasing.** If similarity matters, test the proposed **Bridge** under F.9 and state the result. Keep the labels separate.                         |
-| **A10** | **Acronym absolutism**     | Treating acronyms as preferred labels everywhere (“SLO” in any Context). | Obscures Context‑specific senses; hurts didactics.                | Choose the preferred designation for this naming use under F.5. Use the expansion when it helps readers recognize the meaning, and retain the acronym as a local alias when readers need it.            |
+| **A10** | **Acronym absolutism**     | Treating acronyms as preferred labels everywhere (“SLO” in any Context). | Obscures Context‑specific senses; hurts didactics.                | Choose the preferred designation for this naming use under F.5. Expand the acronym where the full words identify the intended sense under local usage. If they still admit competing senses, give the distinguishing criterion. Keep the acronym as a local alias for references that use it.            |
 | **A11** | **Temporal fudge**         | Rename used to imply design↔run shift (“execution ≈ process”).        | Conflates time stances; erases important dualities.            | State the design/run meaning in labels or glosses. Use F.9 only for a needed semantic correspondence; direct design-to-run relations keep their subject patterns.                                       |
 | **A12** | **Over‑canonicalisation**  | Forcing a single “perfect” label across all rows/Contexts.               | Centralises language; breaks heterogeneity guard.              | Let each Context/row keep its **own preferred label**; put unification pressure only into **rows** and **Bridges**.                 |
 
@@ -166,11 +166,10 @@ Temptation: “Let’s rename *process* to *activity*.”
 
 #### F.13:11.1 - KD‑CAL × Services — *metric target* labels over time
 
-* **Contexts:** *ITIL 4 (services, design)*; *SOSA/SSN (sensing, run)*.
-* **Before:** An illustrative local service-objective description used **“SLO”** (plain “target”), and older texts also used **“service target”** for the same locally recovered meaning.
-* **Move:** `renames("SLO" → "service‑level objective")` (Context: ITIL). Keep `aliases("service target" ↔ "service‑level objective")`.
-* **Why:** The example assumes the same scheme, local-sense claim and use. Retain each expression's exact cell and the later naming settlement; SOSA/SSN labels are unchanged.
-* **Pay‑off:** Compare the results of the runtime **Observations** (SOSA) with what the **service‑level objective** clauses (ITIL) require, after matching the measure, population and period (F.12). Each term keeps its local meaning.
+* **Contexts.** The local service vocabulary in §9.1 and the SOSA/SSN observation vocabulary.
+* **Move.** Suppose the authorized maintainer adopts the rename proposed in §9.1. From its effective date prefer **“service-level objective”** to **“SLO”**. If older manuals use **“service target”** in exactly that sense, propose retaining it as a local alias where readers need it.
+* **Why.** Keep each expression’s exact cell and the later naming settlement. The change leaves the observation vocabulary alone.
+* **Pay-off.** Compare the result of an Observation with the service objective after matching the measure, population and period (F.12).
 
 #### F.13:11.2 - Sys‑CAL × LCA‑CAL — separating *execution* vs *actuation*
 
@@ -191,8 +190,8 @@ Temptation: “Let’s rename *process* to *activity*.”
 #### F.13:11.4 - Enactment × KD‑CAL — replacing a misleading metaphor
 
 * **Context:** *BPMN 2.0 (design)*.
-* **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. Newcomers confuse it with **sensor heartbeats** (KD‑CAL).
-* **Move:** `renames("heartbeat" → "timer event")` for the team’s unchanged BPMN timer-event meaning. Check what an old instruction tells the reader to wait for. A timer can expire even when the sensor sends no report. Keep the historical link to the timer meaning where that reading holds. A sensor-liveness report has its own meaning.
+* **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. A new reader could take this as an instruction to wait for a sensor report.
+* **Move:** If the team adopts ‘timer event’ for the unchanged BPMN meaning, record `renames("heartbeat" → "timer event")`. Check what an old instruction tells the reader to wait for. A timer can expire even when the sensor sends no report. Keep the historical link to the timer meaning where that reading holds. A sensor-liveness report has its own meaning.
 * **Pay-off.** In the revised vocabulary the reader can tell a timer event from a sensor-liveness report. Whether teams have adopted the designation is a question about their actual usage.
 
 #### F.13:11.5 - Concept‑Set row refactor after duplicate comparison is established
@@ -220,7 +219,7 @@ Under the same conditions, a legacy expression may remain a read-path to `pref(t
 
 #### F.13:12.3 - Split detection
 
-When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. Report any readings still possible and what follows under all of them. Check whether the reader can justify the proposed action and give any further explanation required.
+When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. Report any readings still possible and what follows under all of them. If an action is proposed, check its grounds under each remaining reading. If the grounds differ, show what warrants the action in each case or what would settle which reading applies in time. Check any further explanation the reader must give, even when the action is the same.
 
 #### F.13:12.4 - Merge admission
 
@@ -270,7 +269,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 
 1. **First check whether meaning and use stayed the same.** Distinguish the expression from its exact cell and governed value. Use `renames` only for unchanged meaning and use; recover any subject change before settling the later name.
 2. **Keep aliases local.** Different semantic projections open F.9 only for a needed correspondence; the difference itself establishes no Bridge.
-3. **Choose for the audience.** When proposing a new name under F.5, explain which actual reading difficulty it would resolve. An observed improvement in recognition requires a comparison with the previous form under relevant reading conditions.
+3. **Choose for the audience.** When proposing a new name under F.5, show what the change would gain in use (§10, A6). For clarity, show how the new name helps the intended reader recover the meaning. Where readings compete, show how it distinguishes them. An observed improvement in recognition requires a comparison with the previous form under relevant reading conditions.
 4. **Keep useful read-paths.** Preserve the legacy expressions readers need to interpret historical or continuing uses; keep unused synonyms out of the main presentation.
 5. **Keep historical reading clear.** For a rename, point from the legacy label to its preferred successor. For retirement without a single successor, point to the relevant meanings or rows.
 6. **Rows before names.** If a rename request coincides with a shift in what the row covers, **refactor rows** (F.7) first, then choose labels.
@@ -293,7 +292,7 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 * **RSCR-F13-E01 (Edition drift audit).** Compare affected earlier/later definitions and naming uses. Stable meaning can support a rename with distinct expression-bearing cells; changed meaning requires the subject-governed revision, replacement, split, merge or retirement before fresh naming settlement.
 * **RSCR‑F13‑E02 (Alias change).** After changing aliases, verify that needed historical read-paths remain usable and the preferred current designation remains clear.
 * **RSCR-F13-E03 (Bridge leak check).** A claimed correspondence between different semantic projections is tested under F.9 only when a current use needs it. Retain exact meanings and an unresolved result when obtaining is unestablished; do not create a Bridge by rewriting a note.
-* **RSCR‑F13‑E04 (Didactic continuity).** On the earlier passages examined, can readers recover the supported historical meaning or outstanding alternatives and any justified link to later usage? Judge a wider reading claim on passages and reader conditions that support its reach.
+* **RSCR‑F13‑E04 (Didactic continuity).** For the passages in scope, compare the readings supported by the original edition with those recoverable through the explanation, both in each passage and when used together (§§6, 8). Keep all and only the supported readings, including unresolved alternatives, and justify any link to later usage. For a claim about actual recognition use evidence from the readers and conditions it covers.
 
 ### F.13:16 - Didactic distillation (60‑second script)
 

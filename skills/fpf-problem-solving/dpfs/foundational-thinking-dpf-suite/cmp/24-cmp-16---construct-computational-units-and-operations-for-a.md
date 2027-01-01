@@ -67,7 +67,7 @@ Decide which distinctions can be hidden. If two lower-level states represent the
 
 For pure composition, state the operations and the laws the intended assembly uses. Associativity permits regrouping in order. An identity supplies an empty case. If you must undo a contribution, derive how to recover the remainder. An inverse is one way. CMP.10 §4.3 checks when the available summaries suffice without one. For stateful behavior, state admissible transitions and observations instead of forcing it into a pure algebra. For a language of descriptions, specify constructors and meanings. CMP.12 develops the corresponding interpreter or translation.
 
-This is an abstraction boundary only when clients can use the stated operations without depending on hidden detail. If a client bypasses it by editing internal state or inspecting an undocumented encoding, either include that behavior in the agreement or remove the bypass.
+This is an abstraction boundary only when clients can use the stated operations without depending on hidden detail. If a client bypasses it by editing internal state or inspecting an undocumented encoding, trace which operation depends on that access. Give the client a supported way to perform any required operation before removing the bypass. Alternatively, agree on the access and account for its effects in the implementation argument.
 
 #### CMP.16:4.4 - Obtain the operations and establish usable composition
 
@@ -89,7 +89,7 @@ For a pure summary `h` and a source composition `*`, a useful obligation is:
 
 `h(x * y) = combine(h(x), h(y))`.
 
-Derive `combine` from what each summary means. If your rule fails, try to find two permitted joins with the same input summaries and different required output summaries. No rule on just those inputs can work for both. Retain the missing distinction or restrict the use. Otherwise the error may lie in the rule alone. For nondeterminism or multiple acceptable implementations the corresponding obligation can be relational. CMP.12 develops behavior preservation and CMP.14 supplies the interaction conditions.
+Derive `combine` from what each summary means. If your rule fails, try to find two permitted joins with the same input summaries and different required output summaries. No rule on just those inputs can work for both. Retain the missing distinction or restrict the use. Otherwise the error may lie in the rule alone. If the join may return any acceptable result, group the permitted joins by everything available to the implementation at that step. Which results will work throughout each group, including in the next permitted use? Compare the entire group even if every pair shares a result (CMP.11 §4.2). Show how to obtain such a result. If clients must be able to select what happens next, check that they retain those choices (§4.1). CMP.12 develops behavior preservation and CMP.14 supplies the interaction conditions.
 
 Also connect progress and resource claims. A lower-level operation can preserve every completed observation while looping forever before producing one. A correct response can miss the required deadline. A finite sequence of abstract operations can expand into unaffordable work. Do not transfer termination, responsiveness or unit cost merely because a value correspondence holds.
 
@@ -101,7 +101,7 @@ Count constructing and converting units, performing their operations, maintainin
 
 Choose a sufficient implementation without unnecessarily exposing it above the boundary. This permits a later replacement when it preserves the operations and observations on which clients rely. A change from a list to a tree can preserve a sequence interface while changing costs. Unordered delivery can reverse messages whose order a client relies on.
 
-When no arrangement satisfies all demands, return the precise conflict: a missing observation, an unsupported operation, an unaffordable construction or an unavailable realization. CMP.1 and CMP.11 can establish relevant impossibility or lower-bound claims; a failed design alone does not establish them. A qualified weaker result is useful only when its receiver accepts the difference.
+When no arrangement satisfies all demands, return the precise conflict: a missing observation, an unsupported operation, an unaffordable construction or an unavailable realization. CMP.1 and CMP.11 can establish relevant impossibility or lower-bound claims; a failed design alone does not establish them. Identify what a weaker result would still let the client do (§4.1). Report any unmet obligation and obtain agreement from those entitled to change it before narrowing the promise.
 
 #### CMP.16:4.7 - Change a condition and reconstruct the affected whole
 
@@ -204,9 +204,9 @@ Use evidence suited to the conclusion. A trace can refute a claim; a general pre
 | Failure | Repair |
 | --- | --- |
 | Divide the task and assume the parts reconstruct it | Attempt the join and supply its missing information or operation. |
-| Preserve an invariant by excluding required inputs | Check coverage separately and revise the unit or the receiving promise. |
+| Preserve an invariant by excluding required inputs | Check which required inputs or behaviours the construction leaves out (§4.4). Revise the unit or assembly, or report the limitation. Narrow the promise only with the agreement of those entitled to change it (§§4.1, 4.6). |
 | Call a complex operation primitive and count it as free | Obtain its implementation and include its relevant cost and progress conditions. |
-| Hide a state distinction that a later continuation observes | Strengthen the abstraction or explicitly restrict that continuation. |
+| Hide a state distinction that a later continuation observes | Retain or recover what the later operation needs. Identify which uses still work without it. To restrict a continuation, check that the agreement allows it or obtain consent from those entitled to change it (§§4.1, 4.6). |
 | Treat separate correctness as a joint guarantee | Establish the permitted composition and interference for the components operating together. |
 | Treat a new encoding as a new physical arrangement | Obtain the preparation and realization that the proposed operation requires. |
 
@@ -218,7 +218,7 @@ The burden is designing and maintaining the boundary, its operations and their g
 
 ### CMP.16:10 - Architectural Rationale
 
-To choose a unit, derive what its neighbours must know or be able to do. At a fragment join, the caller needs the balance change and the worst prefix deficit. In the grant service, making the check and grant act as one step prevents competing callers from claiming the last place twice. Other designs could divide the available places in advance. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
+To choose a unit, derive what its neighbours must know or be able to do. Try the next operation with what the units supply and any other information it can use in time. If the units alone must suffice, try it without that help. If the assemblies that still look alike admit no common result that would let the work continue, find which extra distinctions would suffice (§4.5). If an intervening step can invalidate a choice, change which actions can occur separately. In §5.1 a balance change and a worst prefix deficit suffice for the balance test. In §5.2 an indivisible check and grant prevents two callers from taking the last place. Another design could divide the places in advance. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
 
 Choosing a data structure is a serious alternative when the operations are already adequate; CMP.10 supplies it. Recursive decomposition is useful when subproblems and sufficient returns yield a finite answer; CMP.2 supplies that construction. Direct validation of a complete candidate can be cheaper than restricting every intermediate state. The present method is needed when units and operations must change together to make the whole obtainable or its repeated use tractable. CMP.13's approximate analysis can help establish a property, but it has a different result from the computational interface being designed.
 

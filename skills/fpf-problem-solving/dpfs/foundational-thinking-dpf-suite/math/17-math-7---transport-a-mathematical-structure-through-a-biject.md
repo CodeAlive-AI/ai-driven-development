@@ -10,7 +10,7 @@ Use this pattern when another representation makes a mathematical construction e
 
 A *bijection* pairs every element of one set with one element of another and has an inverse that recovers each starting element in either round trip. It can be used to define operations and relations on the receiving set. With those definitions, the map becomes an *isomorphism* of the chosen structures: it preserves their operations and reflects their relations.
 
-Start with one needed operation and one input. Recover the input in the source, perform the source operation, and map its result back. Return the resulting operation and its domain, or the part of the proposed correspondence that cannot be reversed.
+Start with one needed operation and an arbitrary tuple of receiving inputs. Decode each input. Where the source operation is defined, perform it and encode the result with the map for its output. This gives the transported operation and its domain (§4.3). Check it against any operation already required there (§4.5). Report a failed inverse or preservation condition.
 
 The reader needs functions, composition, inverse functions and elementary algebra. The main construction covers operations with finitely many inputs, constants and relations on sets. The worked coordinate example also uses squared Euclidean length. If the map and the needed preservation result are already available, use them. A one-way representation or a summary that deliberately forgets distinctions can instead use MATH.2, MATH.5 and FPF C.29.1 for the result it preserves.
 
@@ -81,7 +81,7 @@ For each operation, substituting `h(x_i)` into its definition and cancelling `r(
 
 `op_Y(h(x1),...,h(xn))=h(op_X(x1,...,xn))`.
 
-Any other receiving operation with this equality must coincide with the constructed one: every receiving input has the form `h(x_i)`. Thus the source operation and h determine the transported operation uniquely on Y.
+Every receiving input has the form `h(x_i)`, so this equality determines the receiving operation uniquely on its transported domain. For a partial operation the equality on defined inputs alone would still allow extra inputs. The domain rule in §4.3 excludes them.
 
 To carry an equation built from these operations, follow its expressions from the variables and constants through each operation. Variables are mapped by h, constants by their specified images, and the displayed equality carries each composite expression. This is an induction on the expression's construction; MATH.4 supplies that form of argument.
 
@@ -169,11 +169,11 @@ For a claimed transport, check the conditions below. To demonstrate an obstructi
 
 **Change the labels and retain an incompatible operation.** In :5.1 ordinary addition on the new labels solves a different equation. Construct the receiving operation and compare any required incumbent.
 
-**Recover source elements and assume every target element is covered.** Establish the second inverse equation or restrict the target to the image, as :4.2 requires.
+**Recover source elements and assume every target element is covered.** Establish the second inverse equation on the required target. If a target element has no preimage, report the obstruction. Restrict the target to the image only when it suffices for the question (§4.2).
 
-**Transfer every property after checking one operation.** The coordinate example preserves addition while squared length needs another formula. Include the quantity or relation used by the requested result.
+**Transfer every property after checking one operation.** For each further quantity or relation the conclusion uses, translate its arguments and check what, if anything, changes in its result (§§4.3–4.4). A change of coordinates can leave addition unchanged while changing the formula for length (§5.3).
 
-**Choose a familiar operation for a new question.** The bit-vector example needs OR for union and XOR for symmetric difference. Translate the operation the question asks for.
+**Choose a familiar operation for a new question.** Decode arbitrary inputs, apply the newly requested operation and encode its result (§4.3). Compare that rule with the one you hoped to reuse (§5.2).
 
 ### MATH.7:9 - Consequences
 

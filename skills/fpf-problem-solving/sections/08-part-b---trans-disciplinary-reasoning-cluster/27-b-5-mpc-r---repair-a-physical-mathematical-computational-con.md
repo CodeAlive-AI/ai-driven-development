@@ -202,8 +202,8 @@ A visible software failure can attract attention even when the computation is co
 | Failure | Consequence | Repair |
 | --- | --- | --- |
 | Solve for the former unknown | A correct formula answers the old question. | Retain the relation and select the givens and unknowns again. |
-| Refine the computation of ambiguous data | The physical alternatives remain indistinguishable. | Change acquisition or return the supported ambiguity. |
-| Treat debugger time as physical time | A retained actuator command can continue to act during the pause. | Recover the timer and actuator behavior. |
+| Refine the computation of ambiguous data | The physical alternatives remain indistinguishable. | First check whether one answer or action already suffices. If the distinction matters, work back from the conflicting answers to an observation and report that would separate them. State what the old data leave open (§4.3). |
+| Equate time counted by a program with time under a physical command | An actuator can keep moving during a debugger pause. | Trace what keeps acting, which clock advances and what can stop the action in time. Recalculate the effect over the interval it actually lasts (§4.2, §5.1). |
 | Treat a probe as passive despite its coupling | The observed system differs from the modelled unobserved arrangement. | Include the probe interaction or change the measurement. |
 | Switch algorithms while retaining the disputed physical premise | The alternative preserves the same failure. | Trace the disputed premise through the new calculation. Establish it for the apparatus or use a method whose conclusion holds without it. |
 

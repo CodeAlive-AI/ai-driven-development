@@ -4,7 +4,9 @@
 
 ### MKT.Application:1.1 - Recover the customer's result and the provider's constraint
 
-A training provider has agreed to support a practical exercise in a booked room. The customer now requests an immediate move to another room. MKT.6 clarifies the intended benefit: participants need a quieter setting for their exercise. MKT.1 distinguishes the affected participants and their authority: the learner needs workable conditions, the organiser can agree the schedule, and the venue controls room access.
+When no variant fits, trace the requested change to the result it should protect (MKT.6) and find whose agreement, work and access it would take (MKT.1, MKT.9). At the first conflict with work already due, try another way to secure that result, a change of timing or a different provider. Have the designer check each proposal with that other work still in place (§1.2).
+
+For example, a training provider has agreed to support a practical exercise in a booked room. The customer now requests an immediate move to another room. MKT.6 clarifies the intended benefit: participants need a quieter setting for their exercise. MKT.1 distinguishes the affected participants and their authority: the learner needs workable conditions, the organiser can agree the schedule, and the venue controls room access.
 
 MKT.9 compares available variants against that result. The only worker prepared to move and check the equipment is performing a check that cannot safely be interrupted. The requested move and continuing the check are separately possible, but cannot both rely on that worker at the same time. A catalogue entry saying “room change available” does not resolve this conflict.
 

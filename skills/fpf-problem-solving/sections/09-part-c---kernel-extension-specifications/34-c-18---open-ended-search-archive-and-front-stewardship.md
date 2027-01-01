@@ -9,7 +9,7 @@
 
 ### C.18:0 - Use This When
 
-Use this pattern to recover what a search produced (§4.3), test what became possible (§4.3a), identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before reducing an archive, [which rejections will stand as new candidates arrive?](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18446---what-can-i-set-aside-before-more-candidates-arrive)
+Use this pattern to recover what a search produced (§4.3), test what became possible (§4.3a), identify the current front, decide which variants to keep for further search and revisit those decisions after a change. Before discarding a dominated candidate, ask what you could build with it (§4.4.3). Before keeping only today’s selection, check [what a rejection can still change](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18446---what-can-i-set-aside-before-more-candidates-arrive). Could a later arrival bring a rejected candidate back into the selection? Could its absence change which others you select?
 
 **What does the recipient need?** One authenticated entry can establish presence at a given time. A complete inventory needs evidence of coverage. For the reason behind a choice, see §4.1. For a front, establish eligibility, comparisons and what to return. Do you need all nondominated candidates, the distinct values they attain or one candidate per value (§4.4)? Report settled memberships and any still open.
 
@@ -209,9 +209,11 @@ An established exploratory result can suffice. Revisit the claim when its condit
 - Check which candidates and comparisons the records cover. Do they show a trade-off or leave the comparison open?
 - Justify every inclusion and exclusion in each account. Tied candidates can all qualify. For distinct objective values give each nondominated vector once. For one realization per vector add one eligible candidate attaining each. For all efficient candidates give or make recoverable every qualifying identity ([§6](34-c-18---open-ended-search-archive-and-front-stewardship.md#c186---archetypal-grounding)). A bound may settle only the vectors.
 - Which candidates did you keep for coverage, diversity, later use or further search? Occupied cells count retained niches under the specified descriptors. Two runs can fill the same cells after testing different regions. Use evidence of visits or tests, including discarded candidates when they count.
+- **What is novel, and relative to what?** Fix the behaviour and quality of one candidate. If you measure novelty by distance to the nearest behaviour in a collection, adding a closer neighbour reduces that score. To judge diversity, compare the collections. What distinctions or regions does each cover (C.17)? Before discarding a candidate, work out what the rest could still supply together. Which distinctions would disappear?
+- A collection of research traditions can preserve different questions or ways to tell explanations apart. A tradition may supply a useful distinction even when none of its methods leads on today's job. Keep the original collection recoverable (G.2 §4.6). Decide separately which line warrants the next search effort (C.19).
 - State tie-breakers explicitly. A popular variant or a diverse collection may rank poorly on the declared objectives.
 - Before using telemetry such as popularity in comparison, dominance or selection, ask which uses or values could suffer or become less reliable as the signal improves. Name affected archive or front uses and values, or where you checked if none suffer. Cite the policy or authority admitting the change and any trade-off. Without those grounds and authority keep the signal as telemetry. A bounded tie-break needs its own permission.
-- For a variant retained for future use, state what it could help people build or teach. If the aim is to reach a new frontier, qualify its archive membership with `RetentionIntent=steppingStone` (A.0).
+- For a variant retained for future use, state who could use it and what it could help them build or teach. If the aim is to reach a new frontier, qualify its archive membership with `RetentionIntent=steppingStone` (A.0).
 - When reporting both, identify the present front and what the archive preserves for exploration.
 
 ##### C.18:4.4.1 - Which exclusions survive a change of candidates?
@@ -281,7 +283,7 @@ Can extra inputs interfere with execution? Can removing unused inputs make a pac
 
 For all inclusion-minimal packages use complete lists of sufficient sets. Their lengths multiply to give the number of combinations before pruning. For a manageable search, start with the empty set. For each request extend each union so far by one sufficient set, trying alternatives. Keep distinct unions, dropping strict supersets. Any package containing the larger union with later additions also contains the smaller one with those additions. Retain only feasible packages in the result. For a quick exclusion, take requests with disjoint pools of possible inputs. Add lower bounds on how many inputs each needs. If that exceeds the number of available places, no package fits. Otherwise, to claim impossibility account for all the alternatives.
 
-**When must execution start?** If you must act before the request is known, group requests by what you can then distinguish. For each group try one feasible first action in common. Work out what that action could leave ready and what the performer would learn in time, including a possible delay in notice. At the next choice, group the resulting situations by what the person making that choice will know then, even if this brings together situations distinguished earlier. Repeat until each request is met. A branch with no qualifying continuation rules out that start. Try the other starts before ruling out the package (C.43 §4.2). A stock that allows every plan separately can fail this test.
+**When must execution start?** If you must act before the request is known, group requests by what you can then distinguish. For each group try one feasible first action in common. Work out what that action could leave ready and what the performer would learn in time, including a possible delay in notice. Who makes the next choice? Group all the resulting situations by what the chooser can tell then, even if this brings together situations distinguished earlier. Repeat until each request is met. If no continuation works on all branches, rule out that combination of starts. Changing the start for one group can let you serve another group too. Try the other combinations before ruling out the package (C.43 §4.2). A stock that allows every plan separately can fail this test.
 
 **If notice comes after ordering but before execution**, minimize the worst extra time due to that delay. For each request q find the best time t(q) with advance notice and the same limits. Assume these times are finite. If no package can serve every request, seek earlier notice or more access. Among packages X that can, minimize `max_q [T(X,q) − t(q)]` where T(X,q) is the best time with X when q is known before execution choices.
 
@@ -395,7 +397,7 @@ Compare the work of holding material ready, looking out for arrivals and fetchin
 
 For architecture-candidate generation, C.18 records generation, archive, front, descriptor, telemetry, and retained exploration value. C.30 governs the architecture claim: `ArchitectureOf@Context`, selected structure or structure kind, affected characteristic, and next architecture move.
 
-For cultural variants, C.18 records the generated or retained variant set and its descriptors, lineage, telemetry, and archive or front relation. Use C.36 for a cultural-evolution case concerning collective-holon or discipline-facing Method, Work, system-role kind or assignment, canon, memory, recognition, selection, mediation, style, tradition, or intervention relations. Use F.17 to identify local senses when needed, F.18 when a durable new name is required, and F.9 when a use depends on semantic correspondence between different local senses. Source-local labels such as style, tradition or genre can retain their cited meanings.
+For cultural variants, C.18 records the generated or retained variant set and its descriptors, lineage, telemetry, and archive or front relation. To explain change in a practice, use C.36. Which variants could practitioners encounter? What did they recognise, use, alter or pass on? Trace how assignments, a canon, shared memory, a mediator, selection or an intervention could affect the work. An archive can grow without any borrowing. Practitioners can also learn from one another through it without forming an organisation. Use F.17 to identify local senses when needed, F.18 when a durable new name is required, and F.9 when a use depends on semantic correspondence between different local senses. Source-local labels such as style, tradition or genre can retain their cited meanings.
 
 ### C.18:5 - Conformance Checklist
 
@@ -562,8 +564,8 @@ Lexical and semiotic bias are controlled by keeping archive, front, telemetry, s
 
 Positive consequences:
 
-- archives keep exploration value while local choice remains separately governed;
-- fronts preserve partial-order and comparator semantics;
+- you can check whether the proposed archive still lets you build the results you may need, given when you learn the request (§4.4.3). The choice of what to use remains separate.
+- you can recover which candidates are undominated, which values they attain and when the choice of representatives matters (§4.4). A change of eligibility can leave the values intact while changing the candidates.
 - architecture and cultural-variant generation become usable without creating parallel root kinds;
 - refresh and source-currentness have clear loci.
 

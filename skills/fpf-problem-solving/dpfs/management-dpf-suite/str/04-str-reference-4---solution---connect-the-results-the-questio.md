@@ -25,6 +25,6 @@ STR.17 compares dated observations when a technological change, possible contrib
 
 ### STR.Reference:4.1 - The strategizing mantra
 
-The strategizing mantra in [STR.18](18-str-18---connect-strategic-reasoning-the-strategizing-mantra.md) helps practitioners recall the questions that connect a worthwhile contribution, a way to obtain it, feasible commitments and observations from use. STR.18 explains how to use their answers to form and revise a strategic judgement. A new means or a changed condition can direct attention to any of those questions.
+The strategizing mantra in [STR.18](18-str-18---connect-strategic-reasoning-the-strategizing-mantra.md) is a reminder of the questions that connect a worthwhile contribution, a way to obtain it, feasible commitments and observations from use. STR.18 explains how to use their answers to form and revise a strategic judgement. Start where a changed condition removes a premise, or with work a new means could make possible (§4.1 of STR.18).
 
 STR.18 uses the separately applicable Methods described above. STR.14 retains its specific conflict-reconciliation question, and STR.13 the choice of methods for strategic practice. Use STR.18 to assemble or revise a strategic judgement when the separate answers need to be connected.

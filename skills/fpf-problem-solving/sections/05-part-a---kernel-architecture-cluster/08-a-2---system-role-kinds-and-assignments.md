@@ -27,9 +27,9 @@ Typical moments:
 
 **Working reader.** A practitioner who must tell which system qualifies for a role and which one holds the assignment, even if the same system changes jobs.
 
-**First useful move.** A system can qualify for a role before anyone assigns it the job. Start with the ordinary claim to be tested, such as “Alice counts as a reviewer for this submission” or “PumpUnit-3 is assigned as cooling circulator for this operating episode.” For classification, name the local system-role kind and evaluate the candidate with one `KindSignature` under C.3.2. Add a `U.SystemRoleAssignment` occurrence only when holding or assignment identity is claimed.
+**First useful move.** What contribution does the work call for? To find who qualifies, compare the candidate's features with the criterion for that local system-role kind in the applicable `KindSignature` (C.3.2). If the criterion is still to be devised, vary a feature and trace the difference it makes to the contribution (§4). To find which `U.SystemRoleAssignment` holds, establish what put the selection into effect and whether it still held at the time in question (§4.5). A system can qualify before selection.
 
-**What goes wrong if missed.** One label absorbs kind identity, classification, holder, assignment, capability, responsibility, and Work. Or every contribution is forced into a system role even when the real claim concerns evidence use, a relation participant, a declaration slot, or ordinary wording. In both cases readers cannot tell what exists, what merely describes it, and what actually happened.
+**What goes wrong if missed.** One label absorbs kind identity, classification, holder, assignment, capability, responsibility, and Work. Or every contribution is forced into a system role even when the real claim concerns evidence use, a relation participant, a declaration slot, or ordinary wording. The same label can fit a qualifying candidate, an appointed holder and a report about one of them. To establish what happened, trace the appointment or the work itself (§§4.5–4.7).
 
 **What this buys.** Systems retain their identities while work-facing classifications and assignments change. Membership is testable from the system features named by the membership rule rather than labels or circular hierarchy edges. Practices and sources may reuse one kind or define different kinds; comparing their distinctions decides which. Ordinary contribution wording can stay readable without manufacturing an ontology.
 
@@ -114,7 +114,7 @@ J(candidateSystem, systemRoleKind, kindSignatureEdition, contextSlice)
 
 An assignment may be one feature only when the local `KindSignature` explicitly uses that independently obtaining assignment predicate. There is no family-wide rule that assignment means membership. The judgment being computed, a broader-kind judgment, an extension row, or the proposed `U.SubkindOf` occurrence cannot be a premise of the same judgment.
 
-First check applicability (C.3.2). Outside it return `not-applicable` without forming `J`. Otherwise evaluate the membership condition. A failed requirement settles a conjunction as `false` even if another requirement is untested. Return `unknown` only where the available facts leave membership open. Evidence can support a claim about a feature. Whether the evidence itself is required depends on the signature.
+First check applicability (C.3.2). Outside it return `not-applicable` without forming `J`. If applicability remains open, withhold `J` (C.3.2 §4). Evaluate membership only after establishing applicability. A failed requirement settles a conjunction as `false` even if another requirement is untested. Return `unknown` only where the available facts leave membership open. Evidence can support a claim about a feature. Whether the evidence itself is required depends on the signature.
 
 For a `U.SubkindOf` proposal, recover the two aligned membership criteria independently. Establish under C.3.1 that satisfying the narrower criterion entails satisfying the broader one. For a claim restricted to a closed finite domain, sufficient evidence covering that domain can establish inclusion there. The edge records an already established implication; it never produces either classification judgment.
 
@@ -130,7 +130,7 @@ Use `A.1.1` before citing that structure. Select `BoundedModelUseStructure` only
 
 #### A.2:4.4 - Admit Only Exact System-Role-Kind Domains
 
-`U.Kind` is too broad as the assigned-kind participant domain of an assignment species. Each bounded system-role vocabulary declares one local domain whose candidates are local kinds satisfying the recognition conditions above. For example:
+`U.Kind` is too broad as the assigned-kind participant domain of an assignment species. Each bounded system-role vocabulary declares one local domain whose candidates are local kinds satisfying the recognition conditions above. Use the assignments the practice allows to identify the range of contributions. Try a kind that meets the system-role conditions but supplies a different contribution. Check whether the practice admits it here. A journal might restrict appointments as follows.
 
 ```text
 JournalReviewSystemRoleKindDomain : U.Kind
@@ -157,7 +157,7 @@ A simple species can declare only the holder and assigned-kind participant meani
 
 Use the rule for that appointment, commission or installation to establish when it took effect. Count one assignment for the full time it remains in force without a break for the same participants. The occurrence ends when a participant changes or the rule no longer applies that assignment to those participants. Reinstatement after a break begins another, even with the same participants (A.2.1 §4.3). A taxonomy episteme, reference scheme, `KindSignature`, assertion, or interval description can interpret or describe the claim without becoming another world-side participant.
 
-Assignment does not prove classification unless the kind's signature uses that independently obtaining relation as a feature. Classification does not create an assignment. Neither one proves capability, agency, responsibility, authority, commitment, permission, functioning, method enactment, or performed Work.
+Classification does not create an assignment. Count an independently established assignment toward membership only as the local `KindSignature` specifies. Check whether it suffices. For any inference about capability, agency, responsibility, authority, commitment, permission, functioning, method enactment or performed Work, use what the assignment rule or membership criterion entails for this case and establish any further conditions under the relevant pattern.
 
 #### A.2:4.6 - Relations around the Kind and Assignment
 
@@ -328,18 +328,18 @@ An external notation may call one relation position `role`. Apply E.10.ROLE and 
 | Global-label bias | Matching names are treated as matching kinds or sufficient permission for cross-local use. | Keep local identities separate and establish only the C.3.3 kind relation, any F.9 local-sense relation, and the bounded-use claim that actually obtain. |
 | Assignment-membership circularity | Assignment proves classification or classification creates assignment. | Evaluate direct features first; use assignment only when the signature explicitly cites an independently obtaining assignment predicate. |
 | Slot-role drift | A relation participant becomes a system-held role because a source labels the position `role`. | Recover the exact participant meaning, SlotKind, and ValueKind under A.6.RSIR. |
-| Capability-role drift | Assignment or kind membership is treated as proof of ability. | Use A.2.2 and a separate capability-fit predicate. |
+| Capability-role drift | Ability is inferred from appointment or membership without checking what the rule entails. | Compare the ability and fit needed here with any already established under the rule. Use A.2.2 for the remaining question. |
 | Method-role drift | A system-role kind is treated as the Method or MethodDescription used for Work. | Keep Method, MethodDescription, admission condition, assignment, and Work occurrence under A.3 and A.15. |
 | Responsibility-role drift | A system-role kind or assignment is treated as the responsibility result. | Cite the applicable rule and identify who bears the responsibility under it. Distinguish missing facts under that rule from a missing rule (`missing-governor`). |
 | Role mereology | State, capability, responsibility, or Work is modeled as a part of a role. | Recover another kind, relation among kinds, or the direct neighboring object and relation. |
 
 ### A.2:7 - Working Guidance
 
-1. Identify the candidate and confirm its independent A.1 admission as `U.System`.
+1. What must you establish about the contribution? For a claim about eligibility or assignment, identify the candidate and confirm its independent A.1 admission as `U.System`. For another use of *role*, see step 9.
 2. Recover the local kind by saying which systems can count, which work-facing condition separates members from relevant non-members, and what changes preserve that distinction. Record practice or source provenance only when it helps find or compare the definition.
-3. Declare or select the exact `KindSignature` edition and its direct governed feature criteria.
-4. Check candidate and slice applicability before forming the judgment. For an admissible pair evaluate the exact signature and return `true`, `false` or, if still unsettled, `unknown`.
-5. Add an assignment only when an occurrence of a declared assignment species actually obtains.
+3. For a membership judgment, declare or select the exact `KindSignature` edition and its direct governed feature criteria.
+4. For that judgment, check candidate and slice applicability before forming the judgment. For an admissible pair evaluate the exact signature and return `true`, `false` or, if still unsettled, `unknown`.
+5. For assignment, establish what put that selection into effect under the rule for the declared species. Check its participants and continuity over the time in question (§4.5).
 6. State each claim about state, capability, Method, Work, responsibility, commitment, permission, authority, evidence, or reliance through the pattern that defines or constrains it.
 7. Establish subkind inclusion from the aligned criteria or by exhaustive comparison on a declared common finite domain (C.3.1). Keep both classifications independent of the proposed edge.
 8. For cross-local use, compare the C.3 definitions first. Reuse the same kind when its distinction continues; when two kinds are present, keep both kinds distinct and establish only the exact C.3.3 kind relation, any needed F.9 local-sense relation, and bounded-use claim actually consumed. In either branch, establish assignments independently; reusing the kind neither creates assignments nor licenses their substitution or merger.
@@ -372,7 +372,7 @@ An external notation may call one relation position `role`. Apply E.10.ROLE and 
 | `PumpAsCoolingCirculator` as a new system subtype | One contribution is mistaken for system identity. | Keep the pump kind stable; use a local `CoolingCirculatorSystemRole` classification and a separate assignment when it obtains. |
 | `PumpUnit-3#CoolingCirculatorSystemRole:Plant-A@Window` | The compact token hides the kind declaration, assignment species and occurrence, and the kind of Plant A while suggesting a mandatory context participant. | State the local kind and judgment; when assignment matters, name the A.2.1 occurrence and its declared species, and keep Plant A as the plant System or Work locus. |
 | `ReviewerSystemRole` means “assigned reviewer” | Kind membership and assignment occurrence are collapsed. | Evaluate the signature; state the assignment independently. |
-| Membership means “an assignment to this kind obtains” | Broader classification would require a broader assignment and subkind order would create world-side facts. | Use direct governed system features; assignment can be one explicitly declared feature. |
+| Membership means “an assignment to this kind obtains” | If both definitions require appointment to their own kind, a narrower appointment alone leaves the broader one open. A proposed subkind edge cannot supply it. | Use direct governed system features; assignment can be one explicitly declared feature. |
 | One generic assignment signature accepts `U.Kind` | Arbitrary kinds enter the assigned-kind slot and stronger appointments lose their participant law. | Declare a direct species with an exact local system-role-kind domain. |
 | Taxonomy and scheme are assignment participants | Interpretation editions become world-side identity changes. | Keep them in declarations, assertions, or evidence about the predicate. |
 | `AssistantReviewerSystemRole partOf ReviewerSystemRole` | No constructive whole or part relation is established. | Test a qualification, substitution, incompatibility, bundle, or another local kind and direct relation. |

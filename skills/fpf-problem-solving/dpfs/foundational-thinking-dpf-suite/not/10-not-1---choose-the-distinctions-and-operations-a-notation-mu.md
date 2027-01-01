@@ -12,7 +12,7 @@ Start from the user's work. If the operation is unclear, compare how two similar
 
 The reader needs enough knowledge of the practice to explain why the cases differ and what a useful result would be. The designer can supply that knowledge or obtain the needed distinctions and inferences from a collaborator or an established source.
 
-The result is a choice of distinctions and operations to support, with grounds showing how the proposed notation makes them available. Those grounds may come from a decoding rule that covers the required expressions, a constructed expression or an observation of use. The work may also justify keeping an existing notation, preserving an unresolved choice or obtaining a missing subject account before adding symbols.
+The result is a choice of distinctions and operations to support, with grounds showing how the proposed notation makes them available. For a class of expressions, show how to recover the distinction and carry out the operation under the stated conventions (§§4.2–4.4). A single construction can settle a question about one expression. An observation can establish what someone did on that occasion. The work may also justify keeping an existing notation, preserving an unresolved choice or obtaining a missing subject account before adding symbols.
 
 If a suitable notation already exists and only one expression needs repair, construct that expression under its rules using A.6.3.RT.OE. Return here when the rules themselves lack a needed distinction or make the required operation impractical.
 
@@ -82,7 +82,7 @@ Where modification matters, change an input, component or relation and follow th
 
 Separate the notation's contribution from supplied subject knowledge. In a diagram for composing functions, arrows can expose the order of application; the functions and the ability to apply them supply the numerical result. If the result cannot be obtained because an algorithm or physical law is missing, return that question to the corresponding practice.
 
-An expert walkthrough can establish an explicit loss or a useful candidate change. When it remains uncertain which structure the intended reader can recover, use C.2.8 to assess recovery with the intended preparation and access. If two cases with the same available signs require incompatible actions before further information arrives, the notation alone cannot guarantee correct performance in both. Where actual performance matters, examine an attempt or other evidence of what the user did under the working conditions. For a claim about what the user can do, establish that the necessary information, skills and support will be available under those conditions. Obtain any evidence the assignment requires. For an optional inquiry, weigh what it could add to the finding, the design or the grounds for use against its cost, the delay and the work it would displace (C.11.DUA §4.2).
+Trace each step of the proposed reading back to a sign, a convention or a skill the user can draw on at that point. Show how to perform the steps together in the time available. If a skill must be assumed, give the conclusion for users with that skill. If two cases with the same available signs require incompatible actions before further information arrives, the notation alone cannot guarantee correct performance in both. For a claim about a particular user’s skill or performance, start with evidence from comparable work or from the occasion in question (C.2.8 §§4.3–4.5). Obtain any evidence the assignment requires. For an optional inquiry, weigh what it could add to the finding, the design or the grounds for use against its cost, the delay and the work it would displace (C.11.DUA §4.2).
 
 #### NOT.1:4.5 - Compare the work enabled and the work displaced
 
@@ -159,7 +159,7 @@ Use these questions to examine the design decision when its adequacy matters.
 | --- | --- |
 | Choosing symbols from a concept inventory | Add the relation or operation that distinguishes cases. The pipeline inventory names both functions but loses their order. |
 | Validating recognition while relying on manipulation | Try the required change. A reader's ability to name a diagram's boxes leaves the effect of moving or reconnecting them unresolved. |
-| Requiring every difference to be written | Keep the simpler expression when the omitted distinction cannot change the selected result; the onset list suffices for starting times. |
+| Requiring every difference to be written | Try the operation with the difference omitted (§4.2). Keep the simpler expression if the available context and signs still support the required answer or action and leave the user every promised choice. |
 | Completing an unknown to fit the notation | Express the unresolved choice or narrow the answerable question. A supplied duration would change the partly designed signal sequence. |
 | Treating a familiar layout as shared context | Check which parts of the layout reach the reader. Text export can remove grouping used in the displayed diagram. |
 
@@ -199,7 +199,7 @@ Here we use these comparisons to decide what a notation must support. In §5 the
 | A.6.3.RT and A.6.3.RT.OE | Choose a representation and a medium that support the intended operation. If using an existing notation, construct the expression under its formation and interpretation conventions. Develop a missing convention here when it prevents the required construction or reading. |
 | C.2.8 | Characterizes recoverable structure for a prepared reader with stated access and effort; use it when extraction difficulty changes the notation choice. |
 | C.40.CD | Develops a problem and candidate ways of dealing with it together when a notation trial changes the useful question. |
-| C.11.DUA | Helps decide whether another comparison or reader probe can change the choice enough to justify its cost. |
+| C.11.DUA | Weigh another comparison against its cost. Seek a further reading for an open question about actual use when existing work leaves a consequential difference unresolved, or when the reading is required. |
 | A.19.CPM and A.19.SelectorMechanism | Govern reusable comparison and set selection under declared conditions; preserve trade-offs instead of forcing one winner. |
 | MATH.17/.18 and CMP.12 | Supply mathematical constructions and interpretations, or an effective interpreter and translation. They develop consequences and operations whose needed expression can be selected here. |
 | NOT.2-.4 | Develop the chosen expression-formation, interpretation and transformation rules. |

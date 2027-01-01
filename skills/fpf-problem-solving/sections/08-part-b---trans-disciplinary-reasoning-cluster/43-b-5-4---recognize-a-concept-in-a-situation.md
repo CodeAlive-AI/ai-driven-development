@@ -30,7 +30,7 @@ The missing contribution is the passage from the encountered situation to a usab
 ### B.5.4:4 - Solution
 
 1. **Name the question.** Say what the interpretation should enable: reducing glare, explaining a changed reading, arranging compatible activities or choosing an observation. This determines which distinctions matter.
-2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. If your description leaves an interaction unexplained, try another boundary or viewpoint. When choosing a concept, trace what reaches the place where you observed the effect or what must come together to do the work. Try varying a condition you encounter, keeping the others fixed where possible. Which difference could change the answer? Look in the domain account for a relation that could explain that difference. For example, to decide which tests can run together, ask what prevents simultaneous operation before choosing a representation of conflict. If a concept is given, start from the relation it proposes.
+2. **Describe the situation at a useful scale.** Indicate the relevant region, objects, time and conditions. Separate available observations from your proposed explanation. If your description leaves an interaction unexplained, try another boundary or viewpoint. When choosing a concept, trace what reaches the place where you observed the effect or what must come together to do the work. Try varying a condition you encounter, keeping the others fixed where possible. Which difference could change the answer? Look in the domain account for a relation that could explain that difference. For the choice between pairwise and joint restrictions see §5.2. If a concept is given, start from the relation it proposes.
 3. **Recover the candidate concept through its relations.** Consult its explanation, examples and conditions. Identify its participants, how they are related, and the consequences relevant to the question. When a live alternative would change the answer, identify a consequence that distinguishes them. Use the domain account to supply knowledge omitted by a short definition.
 4. **Construct the correspondence.** For each place in the relation ask what could fill it. Trace the interaction that would make the relation hold here. What could you observe at either end? What does the proposed representation permit? Try to construct a permitted arrangement that violates an actual condition and a feasible arrangement it would exclude. Use the distinction to revise the correspondence. A sketch, gesture or annotated observation can help. Connect each mathematical object to its interpretation.
 
@@ -40,7 +40,7 @@ The missing contribution is the passage from the encountered situation to a usab
 
 If the interpretation settles the question, you can stop there. For later revision, find different grounds for the same relation. Which permitted change would remove it under one account and leave it under another? Retain what distinguishes those grounds. If the relation holds exactly while at least one of its causes remains and up to `k` named causes can be removed together with no other effects, keep the set of causes up to size `k`. Above that size the relation survives every allowed removal. For two distinct sets of size at most `k`, removing the smaller set, or either in a tie, distinguishes them ([C.29.1 §4.4.2](../09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c291442---how-far-should-i-count-if-results-can-be-withdrawn)). This assumes all those removals are available.
 
-Which choice did the reader make? Given the concept, they may still have identified the participants and derived a consequence. To assess selection, examine an attempt under the permitted assistance (§6). For transfer, look for the choice under the changed conditions.
+Which choices are left to the reader? Trace what the task and the help already supply. Naming the concept can leave the reader to find the participants and derive a consequence. To establish what the reader actually selected, look for their work under the permitted assistance before the decisive cue (§6). For a claim of transfer, look for the choice under the changed conditions. If the evidence is missing and present ability matters, another attempt can show what they do now.
 
 ### B.5.4:5 - Archetypal Grounding
 
@@ -85,7 +85,7 @@ When a teacher, colleague or AI supplies the decisive interpretation, retain tha
 
 **Definition recitation.** Return to what supplies the definition's participants and relations in this case, then derive a consequence.
 
-**Representation chosen before the constraint.** Compare what the representation preserves with what the use needs. In the laboratory case, pairwise compatibility leaves aggregate current to be handled separately.
+**Representation chosen before the constraint.** Try to build an arrangement the representation admits that the work forbids, then one it excludes that would work (§4, step 4). A group can fail even when every pair is compatible (§5.2).
 
 **A demonstrated answer credited as independent recognition.** Use the demonstration for learning. For assessment, recover the choice the reader made under the conditions of the claimed work.
 
@@ -99,7 +99,7 @@ Following a consequence connects interpretation to action. Reversing that passag
 
 ### B.5.4:11 - SoTA-Echoing
 
-In [B.5:4.1.1][fpf-b5-4-1-1-ref] the engineer decides which tests and resources must remain distinguishable and proposes their connection. That route can solve §5.2. A sketch of exclusive conflicts gives {A,C} and \{B\}. Checking for omitted interactions can expose the shared current limit.
+[B.5:4.1.1][fpf-b5-4-1-1-ref] starts from the work a model must support. Follow an operation to what it uses, propose a relation that would explain or limit the result and check what an omitted interaction could change. Applied to §5.2 here, that route can expose both competition for an exclusive resource and a limit on shared capacity.
 
 Here the reader understands a concept but cannot yet use it. Steps 3–4 start from the places in its relation. Fill them with participants from the situation, recover what makes the relation hold and check what is lost by keeping only that relation. In §5.2 this exposes both the causes of the edges and the joint restriction an empty graph would miss.
 

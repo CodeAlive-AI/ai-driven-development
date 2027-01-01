@@ -33,7 +33,7 @@ Time detail also has a cost. Dates, time zones and interval boundaries matter on
 
 #### ADM.3:4.1 - Fix the relation and the time of the intended use
 
-State the condition the administrative action depends on. If the relation or participants are unclear, use ADM.2. Name the time being asked about: eligibility for a request on 25 September, a grant during a session, or an outstanding obligation after a particular payment.
+State the condition the administrative action depends on. If the relation or participants are unclear, use ADM.2. Identify when the condition must hold. For a deadline test the result by that time. For continued access check the whole required interval (§§5.1–5.3).
 
 Keep the time of the intended action separate from the time at which the case is examined. Later evidence may improve a historical account. It does not by itself change which rule or relation applied at the earlier moment.
 
@@ -43,7 +43,7 @@ Use the applicable rule to identify the relevant act or event and its conditions
 
 Recover the actual case facts needed by that rule. An appointment document may be adequate evidence of its stated decision and effective date. A future plan supplies an intended change, not a completed change. An unconfirmed event remains unresolved for any conclusion that depends on it.
 
-A.6.REL supplies the distinction between relation change and assertion or description change. Identify the event that puts the appointment or other condition into effect and check what can suspend, end or renew it. To claim continuous coverage, account for the intervals between events as well as the two ends of the period. The record’s location or revision date cannot settle this on its own.
+A.6.REL supplies the distinction between relation change and assertion or description change. Identify the event that puts the appointment or other condition into effect and check what can suspend, end or renew it. For continuous coverage, check the intervals between changes and who is covered at each boundary. Do the terms require one appointment or grant throughout? If several can serve in succession, put the covered intervals together and look for a gap. Where switching requires a handover, another decision or notice, check that this too can happen in time. To claim that service actually continued, establish what happened at those changes. The record’s location or revision date cannot settle this on its own.
 
 #### ADM.3:4.3 - Separate the relevant times
 
@@ -144,7 +144,7 @@ The same result can be reused while the relation, time, governing conditions and
 
 **Treating a future appointment as already effective.** A directory shows next month's appointment. Apply the effective date to the intended action.
 
-**Assuming that every record merely reports.** A reservation rule expressly requires entry in a designated registry before the reservation is effective. Inspect that constitutive condition rather than copying an appointment example's different rule.
+**Assuming that every record merely reports.** Check what the applicable rule makes effective (§4.2). A record may report an earlier change. If registration is necessary for the change, establish whether and when it occurred (§5.2).
 
 **Repairing history by overwriting the latest row.** A corrected report makes an earlier decision appear authorized without identifying any valid earlier basis. Preserve the difference between correcting the account and establishing what actually applied.
 

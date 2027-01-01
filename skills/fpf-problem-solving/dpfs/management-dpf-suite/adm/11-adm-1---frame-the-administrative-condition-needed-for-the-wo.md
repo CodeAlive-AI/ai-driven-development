@@ -33,15 +33,13 @@ These pressures favour a small explicit question. Expand it only where a missing
 
 #### ADM.1:4.1 - Recover the needed condition from the request
 
-Read the request or existing account for the work the participant intends to do. If it names only a means, locate the step that would use it. Try that step without the means or with a permitted substitute to find out which result the participant needs. Check any separate order for the means itself. Resolve unclear points from the available evidence or ask the participant when their contribution is needed. Find out who may choose the means. If the researcher needs to read the archive and the terms leave the route open, an authorized reading room can suffice. A grant may require the researcher to use a named account. Establish who must supply it. If the service accepted an order to create it, that provision is due even when the reading room is available.
+Use the request or an existing account of the work, together with any agreed terms. What does the participant intend to do, and what has the service been asked to provide? Check for a separate order for the means itself. If only a means is named, look in the service instructions and the participant’s plan for a step that could use it. From that step’s prerequisites, work out what would be lost without it and what a permitted substitute would supply. If different possible uses call for different provision, use the available evidence or ask the participant for the distinction still needed. Find out who may choose the means.
 
-Identify what would complete each commissioned contribution. For archive work this may be permitted read access for the named researcher during the necessary interval. For a journey it may be authorized travel with usable transport and accommodation. Include conditions that determine whether or how the recipient can use the service.
-
-Distinguish the condition from its usual evidence. A booking confirmation supports a claim about accommodation; establish that the accommodation is usable for the traveller when the claim concerns provision. Approval by the authorized decision maker establishes that the decision was made. The traveller may rely on it when it takes effect under the travel rule. If provision was also commissioned, the providers still owe usable transport and accommodation.
+Identify what would complete each contribution and what the recipient could then use. Establish what each notice actually confirms. A decision can have been made without yet being in effect. Where provision is due, check whether the participant can use it on the agreed terms (§§5.1, 5.3).
 
 #### ADM.1:4.2 - Separate the subjects hidden by the label
 
-For each report of completion or failure, trace who did what to which subject and what would count as completion for that work. Try varying one outcome while keeping another fixed. A traveller can complete the journey and still fail to reach a deal. “The trip succeeded” could concern the journey, the negotiating work, the administrative case or the records supporting expense settlement. State the relevant subject and its result before combining the statements.
+If you are arranging the service, imagine one participant has finished while another still has work to do. What did the first supply? Which part of the second participant’s job still remains? For reports of completion or failure, trace who did what to which subject and what would count as completion for that work. Try varying one outcome while keeping another fixed. That can separate tests of success. To establish what they are tests of, trace each back to the actual work, event or obligation, its participants and its boundaries. One performance can pass one test and fail another. If one job supplied a condition for another, which step used it? Who undertook to supply it? Did that service also perform part of the work entrusted to the recipient? If so, which part? See §5.1. State the relevant subject and its result before combining the statements.
 
 Use a short comparison when several meanings are active. Different subjects may have an enabling relation, a contribution relation or some other connection. Determine that connection from the actual work. If the statements instead concern one event from different participants' positions, use ADM.4 to preserve their correct correspondence.
 
@@ -51,17 +49,13 @@ When an operations account is genuinely unclear about cases, work, resources or 
 
 Name the participant, what they need to do and by when. Identify what would enable that use, which providers could supply it and what, if anything, each already owes under the applicable terms. Recover the applicable authority or eligibility through ADM.2 only when it is unresolved. Use ADM.3 when timing or change affects the answer.
 
-Write a first result in ordinary language, for example:
-
-> To prepare experiment E, Mara needs to be able and permitted to read collection R by 25 September. She has asked the archive service for access. The archive owner decides eligibility. The access provider supplies the technical means. The experiment's outcome remains with the research team.
-
-That statement is sufficient to locate the next service or eligibility question. It need not become a new form. If the provider is unknown, identify the missing responsibility and, when known, the service owner able to establish it.
+Use an ordinary statement that identifies the next service or eligibility question (§5.3). It need not become a new form. If the provider is unknown, identify the missing responsibility and, when known, the service owner able to establish it.
 
 #### ADM.1:4.4 - Choose the next action and stop
 
 When the requested condition, recipient, provider and needed time are identified, and the applicable service instruction's prerequisites for the next handling action are established, the handler uses that instruction to obtain or verify provision. Reuse adequate supplied facts and decisions. If a required fact or decision is unresolved, identify the missing contribution. Use available evidence to settle a factual question or direct it to the appropriate source. Obtain decisions from the holder of the relevant authority.
 
-For a missing administrative condition, state what the participant still cannot use and why the local “done” evidence is insufficient. For a failed business result after the administrative condition was supplied, identify which decision about that work, if any, is now needed and who has authority to make it. An administrative provider can still examine its own contribution if new evidence connects it to that failure.
+For a missing administrative condition, state what is still due. What, if anything, is blocked? If a substitute let the participant proceed, check who provided it, what it cost them and whether the terms allow it to settle the original request. Explain what the local “done” evidence covers. For a failed business result after the administrative condition was supplied, identify which decision about that work, if any, is now needed and who has authority to make it. An administrative provider can still examine its own contribution if new evidence connects it to that failure.
 
 Framing finishes when its recipient can use the statement of the needed condition or the identified gap. Completion of the enabled work is a separate question.
 
@@ -87,6 +81,12 @@ Report the completed travel service and the failed negotiation separately. The s
 
 A requester identifies the eligible traveller, destination, permitted dates and existing booking instruction. The provider and completion condition are clear. The handler uses that instruction. Asking for another description of the organizational architecture would add effort without changing the next action.
 
+#### ADM.1:5.3 - When a substitute serves the work
+
+> To prepare experiment E, Mara needs to be able and permitted to read collection R by 25 September. She has asked the archive service for access. The archive owner decides eligibility. The access provider supplies the technical means. The experiment's outcome remains with the research team.
+
+If Mara can use the authorized reading room, that may suffice for reading. A grant can still prescribe a named account. Establish who must supply it. If the provider has undertaken to create the account, that work remains due even when a substitute serves the research.
+
 ### ADM.1:6 - Bias-Annotation
 
 An internal service view can privilege the provider's queue over the participant's actual work. Use evidence from the receiving work, including the participant’s account when needed. Include a supported failed or abandoned request when it changes the service account. The business owner can also misattribute every failed outcome to administration; keep the claimed causal contribution separate from the observed service failure.
@@ -107,7 +107,7 @@ These questions assess the framing. Whether the service was actually supplied re
 
 ### ADM.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Closing the form while the condition is absent.** An account-creation ticket says “done”, but the person cannot read the authorized material. If usable access is owed, the ticket alone cannot settle it. Return the access question to the provider with the actual failed use and applicable grant.
+**Closing the form while the condition is absent.** Check what the notice establishes against what the provider owes. Identify any use still blocked and who can remedy it. For example, an account-creation ticket says “done”, but the person cannot read the authorized material. If usable access is owed, the ticket alone cannot settle it. Return the access question to the provider with the actual failed use and applicable grant.
 
 **Treating one label as one subject.** A report counts “completed trips” without distinguishing journeys, business results and administrative cases. State which result is counted and retain any correspondence needed for the decision.
 

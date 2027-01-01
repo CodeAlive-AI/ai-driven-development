@@ -109,7 +109,7 @@ For a stationary scalar process A(t) with covariance C(tau)=Cov(A(t),A(t+tau)), 
 
 `Var(A_bar_T) = (2/T²) integral from 0 to T of (T-tau) C(tau) d tau`.
 
-This relation assumes finite second moments and a well-defined time integral. Use it, or a suitable finite-sample counterpart, when the accuracy of time averaging matters. Use the signs and weights in the integral. Persistent positive correlation can limit the gain. Oscillating contributions may cancel.
+To see which average this covers, start with the instrument. For fixed reading times and weights summing to one, multiply the covariance of each ordered pair of readings by both weights and sum (§4.3), including each reading paired with itself. For the continuous uniform average, integrate the covariance over both times and divide by `T²`. This uses finite second moments and a well-defined time integral with the expectation and time integrations interchangeable. Stationarity lets us group the pairs by their lag. For a positive lag tau, the earlier time can range over a length `T−tau`, and either time can be earlier. This gives the factor `2(T−tau)`. For discrete samples keep the diagonal terms. A sampler triggered by the signal can also change which times you observe. Use the joint law of the signal and the selection in that case (MMP.7). Use the signs and weights in the integral. Persistent positive correlation can limit the gain. Oscillating contributions may cancel.
 
 If an eliminated variable leaves memory in the retained evolution, keep that memory or restore a sufficient state through PHY.5 and MMP.9. Decide which description serves the time-dependent question. A stationary histogram alone does not establish the transition law, response time or heat dissipation.
 
@@ -121,7 +121,7 @@ A Monte Carlo sampler can deliberately use artificial transitions to obtain a di
 
 Make the comparison needed for the finding or decision, including any comparison the assignment requires. A small case can reveal a lost correlation. An available observation can distinguish two preparations. A changed observation interval can expose an invalid equilibrium approximation. Retain a sufficient conditional answer when further evidence would not justify its cost; C.11.DUA governs that choice.
 
-Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. To choose a more informative measurement, work back through the calculation of the observed probabilities. Vary a feature of the preparation and check how that could change the answer to the physical question. Look for two preparations that call for different answers yet are difficult to distinguish in the available trials. They may even give identical probabilities for every recorded outcome. Trace how the readout hides or weakens the difference. Try changing the interaction or readout where this happens (PHY.9 §§4.1–4.2). Compare the resulting probabilities for the two preparations. If these differ, work out what repeated trials can establish with the available detectors (§5.2, PHY.9 §4.2). The next task can also be to control fluctuations or to prepare the system differently.
+Return to the implicated premise: the prepared state, weighting, interaction, measurement response or time-scale assumption. Preserve unaffected balances and mathematical consequences. To choose a more informative measurement, work back through the calculation of the observed probabilities. Vary a feature of the preparation and check how that could change the answer to the physical question. Look for two preparations that call for different answers yet are difficult to distinguish in the available trials. They may even give identical probabilities for every recorded outcome. Trace how the readout hides or weakens the difference. Try changing the interaction or readout where this happens (PHY.9 §§4.1–4.3). Compare the predicted readouts for the two preparations (PHY.9 §4.2). A difference in ideal probabilities (§5.2) can guide the choice of measurement. To judge what the available trials can establish, include detector errors and dependence between trials in the predicted law of the whole record for each preparation. Compare the resulting uncertainty with what the inference needs (PHY.9 §§4.5–4.6). The next task can also be to control fluctuations or to prepare the system differently.
 
 ### PHY.8:5 - Archetypal Grounding
 
@@ -137,7 +137,7 @@ using the first-order entropy change and `dS_R/dE=1/T`. This approximation needs
 
 Choose `Delta=k_B T ln(3)`. The excited-to-ground weight ratio is 1/3, so the excited probability is p=1/4, not 1/2. Two possible energy values do not receive equal weights under this preparation.
 
-Under the stated independence approximation, the count K is binomial:
+Assume there is no further constraint coupling the units. With additive energies and the same reservoir temperature over the full exchange, the approximate weight of a joint state is a product of the individual weights (§4.2). Summing over every combination also factors, so the normalized probabilities multiply. The units are independent in this approximation. The count K is binomial.
 
 `P(K=k) = choose(400,k) (1/4)^k (3/4)^(400-k)`.
 

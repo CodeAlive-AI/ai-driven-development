@@ -67,7 +67,7 @@ When several approximations are composed, carry their bounds through the downstr
 
 #### CMP.8:4.4 - Include finite arithmetic and the sensitivity of the question
 
-An algorithm implemented with finite representations performs approximations beyond those in its ideal construction. Identify consequential rounding, overflow, underflow, cancellation and approximate comparisons. Use integer or rational operations, higher precision, a stable reformulation or directed bounds where they improve the required answer affordably.
+An implementation with finite representations can introduce further approximations. Identify consequential rounding, overflow, underflow, cancellation and approximate comparisons. Trace a discrepancy back to where a change that matters to the answer first disappears in the computed values. If later subtraction needs that difference, try an equivalent expression that carries the small term separately (§5.2). Check the new expression on the intended domain and in the arithmetic you will use. Use integer or rational operations, higher precision, a stable reformulation or directed bounds where they improve the required answer affordably.
 
 **Conditioning** describes how the mathematical answer responds to changes in the problem data. **Forward error** compares the returned value with the requested answer. **Backward error** asks how much the data would need to change to make the returned value an answer to the changed problem. Fix the permitted data changes and the measure of their size; those choices determine the claim.
 
@@ -147,7 +147,7 @@ Numerical language can conceal discrete approximation. The subset construction k
 | Stop because adjacent refinements agree | Both can omit the same contribution. | Bound the unresolved tail or use a justified enclosure. |
 | Increase precision for every failure | Input uncertainty or subject-model error can dominate. | Suppose the arithmetic were exact. Would one answer meet the requirement in every case consistent with the data (§4.5)? |
 | Use a relative error at a zero target | The ratio is undefined or unstable. | Select an absolute or otherwise meaningful comparison. |
-| Transfer an approximation guarantee to a changed output | Near-optimal value need not identify all optima or preserve derivatives. | Reconstruct the comparison for the new requested result. |
+| Transfer an approximation guarantee to a changed output | Two results within the old tolerance can require different answers to the new question. | Vary what the computation discarded. Trace the change through the new operation and check whether one answer still satisfies the new exactness or error requirement for every remaining possibility (§§4.1, 4.3, 4.5). |
 
 ### CMP.8:9 - Consequences
 

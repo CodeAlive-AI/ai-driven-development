@@ -1,5 +1,7 @@
 ## FIN.Reference:7 - Conformance Checklist
 
-Can the practitioner identify the receiving action, corporation and claim perspective? Does each method supply its promised financial result on stated grounds? Do combined results preserve the joint conditions in FIN.Reference:4, including payment timing and shared resources? Are institutional facts sufficient for the claimed action, and are unresolved ones specific? Can another practitioner replay the decisive case and identify a condition that changes it? Are recommendation, decision and execution distinguished where the result crosses those boundaries?
+What result is sought? Which corporation and whose claims matter? Check that each method supplies its promised result on stated grounds. For combined results check the joint conditions in FIN.Reference:4, including payment dates and shared resources. For a proposed action, check the institutional facts and identify any gaps. Distinguish recommendation, decision and execution where relevant.
+
+Reconstruct the decisive step with the sources available to the next practitioner and the preparation assumed in §1 and the method. Vary a premise. Explain what changes in the answer, grounds or available choices, or why they hold.
 
 Use each pattern's checklist to examine its narrower claim. A completed direct use does not require evidence for every other pattern.

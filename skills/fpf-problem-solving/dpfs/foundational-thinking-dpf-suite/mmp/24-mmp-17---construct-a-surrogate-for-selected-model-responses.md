@@ -47,7 +47,7 @@ $$
 
 where $x$ contains the inputs and $D$ is the intended region of use. The input may be a number, a vector, a history, a function or a discrete configuration. State enough of its meaning to distinguish materially different conditions. If an omitted regime gives different responses for the same listed input, check which difference can affect the requested answer. An envelope valid across the regimes can suffice for a threshold or tolerance. To reproduce distinct exact responses, supply the distinguishing input or an equivalent way to recover it.
 
-Choose $Q$ from the receiving operation. A mean, a tail probability and an entire probability law are different targets. So are a field value, its spatial derivative and a quantity integrated over that field. For a random source output $Y_x$, a mean surrogate targets $\mathbb E[Y_x]$; reproducing individual draws or their distribution requires another construction.
+Choose $Q$ from the receiving operation. A mean, a tail probability and an entire probability law are different targets. So are a field value, its spatial derivative and a quantity integrated over that field. For a random source output $Y_x$, a mean surrogate targets $\mathbb E[Y_x]$. Before fitting again, check whether the retained source relations and the existing surrogate already determine the requested response to the accuracy needed (§5.3). Recovering a particular draw may also require the random input used for it.
 
 Determine how response error affects the receiving result. For a comparison with a limit, the distance to the limit matters. For a ranking, the gap between alternatives matters. If the receiver will differentiate the response, compare derivatives over the region used. For iteration, propagate the deviations over the steps the receiver will take. For inversion, find how far apart inputs could be while their responses still agree within the error. A low average value error can coexist with a wrong derivative or threshold decision.
 
@@ -111,7 +111,7 @@ For a scalar test $r(x)\leq b$, a justified bound $e(x)$ gives an immediate rule
 
 - if $\widehat r(x)+e(x)\leq b$, the bound supports the test;
 - if $\widehat r(x)-e(x)>b$, the bound rules it out;
-- otherwise this bound alone leaves the test open. Check whether all the cases and constraints together rule out one side (§5.1).
+- otherwise this bound alone leaves the test open. Try constructing two responses consistent with all the case data and constraints, one meeting the limit and one exceeding it. Two such responses show that the premises leave the comparison open. To rule one side out, trace what a response on that side would imply at the known inputs. When an exact value attains a bound, check what equality forces in its derivation. Under the second derivative bound in §4.3 with exact endpoints, compare the response with the chord plus or minus the pointwise allowance. The distance below the upper curve and the distance above the lower one are both concave and nonnegative. If either vanishes at one interior point, it vanishes throughout the interval. If the gap were positive at another interior point, join that height to zero at the far endpoint on the other side of the contact. At the contact the joining line would still be positive, yet concavity puts the gap on or above that line (§5.1).
 
 An observed maximum error at finitely many cases is not automatically a bound over $D$. A statistical coverage result retains its sampling and calibration conditions and its pointwise, marginal or simultaneous meaning. A fitted uncertainty indicator can guide the next query without supplying such a result.
 
@@ -135,7 +135,7 @@ Make the evaluation rule, input meanings and region, selected responses, and con
 
 When the surrogate enters an inverse problem or an uncertainty calculation, propagate its approximation in the observation metric and into the requested conclusion. A small forward-response error can matter greatly along a poorly resolved direction. Use an existing bound if it settles the requested conclusion throughout the intended range. If an inverse problem remains open, MMP.12 helps determine what ambiguity survives and what regularization changes. Use MMP.13 where the conclusion still needs an inference or uncertainty analysis under the supported assumptions. Treating the replacement as an exact likelihood or forward relation can give a tighter answer than its construction supports.
 
-Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Trace the step the reader needs to explain. If the fit is your only ground for a proposed relation, try changing that relation while keeping the fitted responses fixed. For routing, two rules could match the fitted deliveries yet split demand differently when a channel fails. Check what the reader can infer from the replacement itself (C.2.8) and supply any missing grounds from the source and the operating practice (EXD).
+Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Trace the step the reader needs to explain. If the fit is your only ground for a proposed relation, try changing that relation while keeping the fitted responses fixed. For routing, two rules could match the fitted deliveries yet split demand differently when a channel fails. Derive the step from the replacement and what the reader already knows (C.2.8). Where the same fit permits a different conclusion, supply the missing grounds from the source and the operating practice (EXD) or leave the explanation open.
 
 ### MMP.17:5 - Archetypal Grounding
 
@@ -239,7 +239,7 @@ Use these questions when relying on or passing on the replacement. The answers c
 
 Selected responses can become cheap enough for repeated comparison, simulation or inference. Known constraints can remain usable even when most of the source calculation is replaced, and a local source return can resolve the few queries that remain difficult.
 
-The saving comes with a narrower promise and construction cost. Different responses may need different replacements. A changed question can reuse the cases while changing the response construction, as in the tail-probability example, or require a changed source account, as in the unavailable-channel example.
+The saving comes with a narrower promise and construction cost. Different responses may need different replacements. A changed question can reuse a fitted response through a known relation, as in the tail-probability calculation in §5.3, or require a changed source account, as in the unavailable-channel example.
 
 ### MMP.17:10 - Architectural Rationale
 

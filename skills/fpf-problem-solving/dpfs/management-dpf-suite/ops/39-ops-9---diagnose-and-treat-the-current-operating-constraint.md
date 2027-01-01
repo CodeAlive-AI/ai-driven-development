@@ -5,9 +5,9 @@
 
 ### OPS.9:0 - Use This When
 
-Use this Method when an operation is not producing its accepted result as required and someone proposes to remove a bottleneck, increase capacity, automate a step or accelerate a team. The question is which relation currently limits completion, and what, if any, treatment the evidence supports.
+Use this Method when an operation is not producing its accepted result as required and you need to find what limits it or judge a proposed change. The question is which relation currently limits completion, and what, if any, treatment the evidence supports.
 
-The first useful result is a bounded constraint account: the lost result and observation window, relevant observations, the supported limiting relation or still-live explanations, and a treatment, hold or precise inquiry. Compare a serious rival if it fits the observations and distinguishing it could affect the treatment or the grounds for the required diagnosis. The result can conclude that a proposed resource addition is unsupported while specifying a useful readiness or measurement action.
+The first useful result is a bounded constraint account: the lost result and observation window, relevant observations, the supported limiting relation or still-live explanations, and, where needed, a treatment, hold or precise inquiry. Compare a serious rival if it fits the observations and distinguishing it could affect the treatment or the grounds for the required diagnosis. The result can conclude that a proposed resource addition is unsupported while specifying a useful readiness or measurement action.
 
 Use OPS.8 when a queue policy can be repaired without settling a wider constraint claim. Use OPS.10 when the immediate question is a load/capacity/service comparison with an already adequate causal basis. A safety, clinical, engineering or financial diagnosis remains with the qualified practice that supplies it.
 
@@ -97,7 +97,7 @@ Account for implementation effort, transition loss, displaced work, downstream c
 
 A treatment is supported only to the scope of the evidence. A deterministic scenario can show feasibility; it does not establish actual field effectiveness. A probe can support a bounded effect without showing that the same treatment remains useful under another demand regime.
 
-#### OPS.9:4.6 - Return the decision and remeasure
+#### OPS.9:4.6 - Return the diagnosis and check what changes after treatment
 
 Return the result definition and window, observations, supported explanation or unresolved rival, basis and limits, any selected treatment, probe or hold, the authority for that decision, the affected uses and any observation that would reopen the conclusion.
 
@@ -189,7 +189,7 @@ The analyst needs two hours to qualify and align the existing events, three to i
 3. Where rival explanations matter to the required conclusion or treatment, are they resolved or is the remaining question identifiable?
 4. Does the selected bound, replay, probe or specialist analysis support the claim actually made?
 5. For a selected treatment, does it act on that mechanism and include consequential interactions and transition costs?
-6. Can participants act on the treatment, hold or exact probe request and recognize when it must reopen?
+6. If a treatment, hold or probe is called for, can participants act on it and recognize when to reconsider it?
 
 These questions help readers interpret the diagnosis and any decision based on it. For reliance, check the quality of the observations, the validity of any comparison, the professional premises and the relevant authority.
 
@@ -200,7 +200,7 @@ These questions help readers interpret the diagnosis and any decision based on i
 | Every operation has one permanently named bottleneck. | Distributed delay and changing regimes are excluded before observation. | State the result-relative limiting relation and allow unresolved or multiple mechanisms. |
 | A fast local step proves whole-operation improvement. | Acceptance, joins and rework may dominate the result. | Preserve the accepted unit and inspect the whole relevant path. |
 | A capacity ratio is a feasible schedule. | Precedence, access and simultaneous-resource conditions can defeat it. | Establish a workable order under those conditions or give a sufficient argument for its existence. Return a timed schedule when one is commissioned. |
-| A generic causal checklist replaces the field probe. | No actual admissible change or observation is specified. | Name the professional Method, changed action, comparison and stop. |
+| When a field probe is needed, a generic causal checklist replaces it. | No actual admissible change or observation is specified. | Name the professional Method, changed action, comparison and stop. |
 | A successful treatment remains the answer forever. | The arrangement and limiting relation have changed. | Reopen the account after the material change. |
 
 ### OPS.9:9 - Consequences

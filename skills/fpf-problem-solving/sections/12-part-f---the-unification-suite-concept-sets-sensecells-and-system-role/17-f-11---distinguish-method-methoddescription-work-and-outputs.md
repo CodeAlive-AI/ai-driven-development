@@ -76,7 +76,7 @@ A claim that a System or Work used, followed, deviated from, conformed to, or re
 
 #### F.11:6.1 - Which way of doing?
 
-Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
+Work back from the intended result or the condition the method should maintain. If you have only a trace of what happened, pick an action and recover what the performer could tell before acting. Use A.3.1.MR §4.2 to propose and test a possible rule. To consider replacing a submethod, follow what it supplies to the operations that need it. Vary that contribution and trace the consequences for the whole, including any required way of obtaining it. Retain the conditions a replacement must meet. Try the proposed replacement with what each performer will actually have when called on to choose. For a promised guarantee, follow every permitted outcome into the remaining work, including what happened to the time, materials and options available there. If a later choice is due, start before the replacement commits any of those resources. Does that preparation still leave every promised option open until the chooser can act, even if the same performer decides again? An external supplier can provide a result that the method uses. Identify the supplier’s own method as a constituent only when the construction of the whole includes it. Use B.1.5.CM when the boundary is in question. Do not identify it merely by a file name, notation, or local expression. If a stable method kind or composition is claimed, use A.3, B.1.5, and any required kind pattern.
 
 #### F.11:6.2 - Which description?
 
@@ -84,7 +84,7 @@ Name the episteme, the one admitted Method that is its exact `EntityOfConcern` a
 
 Several epistemes may each concern the same Method. One episteme may concern one admitted composite Method, while a document or publication may present several separately identified epistemes; one MethodDescription episteme never has several Methods as its `EntityOfConcern`.
 
-Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval remains a separate claim and is not evidence that Work occurred or succeeded.
+Saying that the episteme *describes* the Method is A.3.2's plain shorthand for this membership judgement. Approval is a separate claim. To use it as evidence of performance or success, establish what had to be shown for approval and whether those grounds held for the Work in question (F.10 §4.7).
 
 #### F.11:6.3 - Which Work occurred?
 
@@ -94,7 +94,7 @@ For a claim about how several performances made up a job, identify the contribut
 
 #### F.11:6.4 - Which output matters, if any?
 
-Start at the result the question concerns. Trace what the performer supplied and, if relevant, whether it reached the recipient. For a command, check the point of issue. To check the response, trace the command to the affected system and inspect what happened there (§12, step 8). To attribute the change to this command, check what else could have produced it and what would distinguish the explanations (C.28). Name the signal, command, setpoint, transformation output or resulting value that the evidence links to this Work. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
+Start at the result the question concerns. For each operation trace what it receives and what it supplies. The same value may be the output of one operation and an input to another (§11.2). Trace what the performer supplied and, if relevant, whether it reached the recipient. For a command, check the point of issue. To check the response, trace the command to the affected system and inspect what happened there (§12, step 8). To attribute the change to this command, check what else could have produced it and what would distinguish the explanations (C.28). Name the signal, command, setpoint, transformation output or resulting value that the evidence links to this Work. State how it relates to the Work under the direct control or transformation pattern. Some Work has no control output; the fourth question does not require a universal output kind.
 
 #### F.11:6.5 - Which evidence and status claim?
 
@@ -128,7 +128,7 @@ Use F.17 only when these local meanings need stable addresses. Use F.9 only if a
 For each dated Work named here and in §11, take independent A.13/A.15.1 admission as a case premise. Its actual performers and obtaining assignments are recovered through that basis. Add F.6 only when a case also needs precise assignment-bound attribution.
 
 1. **Data pipeline deployment.** Method: delta-load transformation. MethodDescription: the account of this transformation expressed by `etl_delta.py@v3` and its documented rules. Work: the nightly run on 2025-07-14. No control output is material. Approval of the description and measured rows processed are separate claims.
-2. **Valve control.** To judge settling time, look for temperature observations. To establish tuning, look for the work of choosing the gains (§11.2).
+2. **Valve control.** To judge settling time, match the temperature history to the change, allowed band and persistence criterion. To establish tuning, look for the work of choosing the gains (§11.2).
 3. **Clinical assay.** Robot commands are outputs. The batch verdict needs assay observations (§11.3).
 
 ### F.11:10 - Anti-patterns & remedies
@@ -164,7 +164,7 @@ Tuesday's effective plan selects CanaryGuide-v3. The guide requires restoring th
 #### F.11:11.2 - Industrial furnace control
 
 * **Method:** PID with feed-forward.
-* **MethodDescription:** controller tuning sheet and program description.
+* **MethodDescription:** the account of this control method in the program description. Check separately whether the tuning sheet describes this method, explains how to tune it or just records settings.
 * **Work:** the PLC cycles from 18:00 to 18:30, using the recorded gains, setpoint and measured temperature.
 * **Outputs:** PWM valve-duty commands from this loop. Its input setpoint can be an output of an identified higher loop. Attribute a tuning result to the work that selected the gains.
 * **Evidence:** temperature observations and their scale and unit basis.
@@ -203,7 +203,7 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 **Constrains:**
 
 - **F.4 and F.6:** a local system-role kind, its description, an assignment, and performed-Work attribution remain distinct from Method, MethodDescription, Work, and output.
-- **F.5:** use distinct designations when one source expression hides different subjects. Add a Plain counterpart only when it helps the intended reader and retains the same subject.
+- **F.5:** use distinct designations when one source expression hides different subjects. Add a Plain counterpart when the intended readers need it to recognise the same subject in terms they already know. Check which cases each name includes and excludes (F.5).
 - **F.7 and F.9:** compare exact local claims or F.17 cells and cite F.9 only when a semantic relation obtains. A shared heading creates no identity, relation, or use licence.
 
 **Used by.** Part C examples and the A.3, A.15, and B.1.5 method-and-work stack. Every MethodDescription membership judgement, enactment, performed-Work attribution, description use, observation, output, evidence use, or publication claim still uses the pattern that defines or tests it.
@@ -230,13 +230,13 @@ The Method is triage-first incident handling; the MethodDescription is the playb
 
 #### F.11:15.2 - Regression
 
-* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Can the reader still tell what grounds any claim about the edition actually used?
+* **RSCR-F11-E01 (description update).** A later edition leaves past Work unchanged. Trace each claim of actual use to the instructions that reached the performer and guided that Work (§6.5). Agreement alone with an instruction shared by both editions cannot distinguish them. Evidence of which text was available and used may still settle the question.
 * **RSCR-F11-E02 (source drift).** When wording changes, recheck the affected citations, F.9 relations and conclusions that relied on the earlier meaning.
 * **RSCR-F11-E03 (status drift).** New statuses do not migrate between description and Work outcome without a new direct claim.
 * **RSCR-F11-E04 (output growth).** Added output detail does not erase or replace Work.
 
 ### F.11:16 - Didactic distillation
 
-> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. A personal or joint contribution under a particular assignment needs its corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
+> “Start with what the reader needs to establish. To recover the **Method**, follow how the result is to be obtained or the condition maintained. If you have only a record of actions, start at §6.1. A **MethodDescription** concerns that one Method as its exact `EntityOfConcern` and makes a substantive claim about it. A precondition can suffice. To establish what happened, trace dated **Work** to any control or transformation output the question concerns. For a claim about the edition used, check which instructions reached the performer and guided the work (§6.5). These are not four universal boxes. Work is the occurrence, not its record. MethodDescription membership adds no binary relation. Every admitted Work enacts at least one Method. Identify the Method or Methods supported by the performance history. Establish the A.13 performer at the scale claimed and independently admit the occurrence under A.15.1. For each contribution attributed to a particular assignment, establish the corresponding F.6 link. For an outcome, check what the governing rule and evidence establish. Use F.9 for a question about correspondence between distinct local meanings.”
 
 ### F.11:End

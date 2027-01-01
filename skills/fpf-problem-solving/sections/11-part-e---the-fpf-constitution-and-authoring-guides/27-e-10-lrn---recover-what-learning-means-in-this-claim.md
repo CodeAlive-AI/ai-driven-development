@@ -22,9 +22,9 @@ Use this pattern when claim-bearing wording says *learn*, *learning*, *learned*,
 
 The same word family is used for different situations:
 
-- a person inquires, notices, remembers, or reorganizes an episteme;
+- an agent investigates a claim or revises an episteme, or a person notices or remembers something;
 - another System performs teaching, coaching, demonstration, or feedback Work;
-- a person acquires a capability for later Work;
+- a person, team or other System acquires a capability for later Work;
 - a computing System performs parameter-estimation or optimization Work using an algorithm and returns a fitted model;
 - an inference Method returns a posterior or approximate distribution;
 - a query policy acquires data or reduces uncertainty;
@@ -56,12 +56,12 @@ The repair must preserve familiar language while preventing those transfers. The
 
 Recover the current claim from its participants, subject, operation, result, and use rather than from the word *learning*.
 
-1. **Bound the wording use.** Locate the expression and read as far as the question or decision that gives it its meaning. An example of what one person did can supply evidence in a question about the team or its practice. Keep the requested subject and reach in view.
+1. **Bound the wording use.** Locate the expression and read as far as the question or decision that gives it its meaning. What one member did can supply evidence about the team. Which other contributions and arrangements does the claimed result require? Check how the members could supply those contributions together before attributing the capability to the team.
 2. **Recover the grammatical commitment.** Identify who or what is said to have taught, trained, learned, changed, produced, inferred, or acquired something. Grammar foregrounds a claim but does not fill missing causal participants or evidence.
 3. **Name the changed subject.** State whether the current claim concerns a named holder's capability, an episteme, a model and parameters, a probability distribution, a representation relation, an organization or population, a product, a Work occurrence, or another exact subject.
 4. **Separate Work, Method, and result.** Name inquiry, teaching, practice, training, optimization, inference, experiment, data acquisition, assessment, publication, or cultural-continuation Work only when it is current. Keep its performer, Method, inputs, and dated occurrence separate from the result attributed to another subject.
 5. **State the evidence and any material transfer boundary.** Name what was observed or assessed and the task, population, configuration, window, support arrangement and use conditions required to interpret that evidence or rely on the claim. Identify a stronger reading as unsupported only when independent local grounds make it plausible and the distinction changes use.
-6. **Select the direct branch for each claim.** When the decision requires several claims together, explain the connection that matters. A lesson was delivered and a team subsequently performed better. To attribute the improvement to the lesson, establish how the taught practice could change that team’s work and what supports the attribution.
+6. **Select the direct branch for each claim.** When the decision requires several claims together, explain the connection that matters. For a causal attribution identify how one change could produce the other and what distinguishes that account from competing explanations (C.28).
 7. **Stop after recovery.** Return the repaired claim and direct pattern, or an exact missing-information, missing-governor, quote-only, ordinary-use, or blocker result. Do not create a generic learning record, role kind, process, progress scale, or causal relation.
 
 #### E.10.LRN:4.1 - Direct branches
@@ -71,7 +71,7 @@ Recover the current claim from its participants, subject, operation, result, and
 | A person or other System acquired or changed a capability for later Work | Use `A.2.2` and the direct capability-development/evaluation patterns. Name holder, target Work, conditions, support arrangement, performance evidence, transfer horizon, and uncertainty. One observed performance can settle a bounded current-capability question when the work, conditions and support match. To establish acquisition or change, also identify what that performer could do before. Extend the conclusion to other work only on grounds for that transfer. |
 | A teacher, coach, peer, tool-using System or other admitted System performed teaching, demonstration, feedback, or practice-support Work | Use A.13 and A.15.1 for the independently admitted performer and dated Work, A.3.1 for the enacted Method, and direct responsibility/authority relations when current. Environmental conditions keep their own causal or support relations unless an actual performer is independently established. The occurrence and intended result do not entail capability acquisition by the recipient. |
 | An agent investigated a claim or revised an episteme, or a person reports noticing, remembering or understanding something | Recover the episteme or claim change and the representation, source use or inquiry Work asserted or required for the receiving use, using `C.2.1` and the direct subject pattern. Use `A.6.3.RT` for a representation transition and A.10 when the source-to-use account is implicit or must be replayable. A claim that the holder acquired the ability to understand, explain, or reason in later Work uses the capability branch above, with its conditions and evidence. |
-| A statistical or machine-learning system was trained or fitted | Identify target function, distribution, or policy; data and data-generating assumptions; model family; objective or estimator; training/optimization Work; and resulting model edition. Recover the evaluation and deployment conditions required by the claim being made. Parameter change, a low training loss, a generated sample, and deployed-system capability remain different claims. |
+| A statistical or machine-learning system was trained or fitted | Identify target function, distribution, or policy; data and data-generating assumptions; model family; objective or estimator; training/optimization Work; and resulting model edition. Recover the evaluation and deployment conditions required by the claim being made. When a score depends on the evaluator too, check whether it could change with the fitted model held fixed. For a comparison use a common evaluation or establish what makes the results comparable. Parameter change, a low training loss, a generated sample, and deployed-system capability remain different claims. |
 | A probabilistic inference Method returned a posterior or approximation | Identify the target model/distribution, observations, selected inference Method, computation and returned distribution, with the approximation family, objective/divergence/bound and diagnostics required by that Method or receiving claim. Variational inference is an inference/optimization branch. |
 | Active learning, curiosity, exploration, question asking, or data mining selected or acquired information | Identify the query, observation, experiment, or data-acquisition option; current belief/model state; expected or observed information result; cost and any decision it informs. A request for the observation itself can end with the qualified finding. Information acquisition or uncertainty reduction does not by itself establish capability, transfer, useful action, or an evidence-qualified next choice. |
 | A probe found a “learned representation” | Name the property under study. Identify the part of the system examined, the probe, its inputs, what it decoded and how that reading was checked. If the probe was trained, find out how. Trace the input back to how the cases were prepared. Could a cue introduced there predict the feature? Look for cases in which the cue varies while the feature stays fixed and conversely. State the representation relation the results support. Identify training history or probe-training Work when relevant, `A.6.3.RT` when a representation transition is at issue, `C.29` when a mathematical representation or transfer question remains, and any episteme whose admission is claimed. Decodability or a readable label does not establish causal use, internal semantic identity, or general capability. |
@@ -95,13 +95,13 @@ Passive and active grammar can also shift attention without changing ontology. �
 
 Constructivism and constructionism remain source-local theories and Method families. Constructionism shares the learner-side construction emphasis and adds a design commitment to making something public or shareable. This commitment guides FPF Method and evidence design. A model, program, explanation, dance, diagram, or other external construction can expose distinctions and Methods for inspection.
 
-The construction does not prove capability, authorship, independent use, transfer, or retention. Examine what the participant chose and performed in the construction, with the help then available. It can supply the needed evidence if it already exercises the claimed work under the relevant conditions. Use an adequate earlier performance or a further task for the capability, transfer or retention question still open. Reciting a poem or reproducing a pattern may establish a narrow remembered performance; it is not automatically action-guiding capability in a new situation.
+The construction does not prove capability, authorship, independent use, transfer, or retention. First reconstruct what the task left the participant to discover. Could someone meet the stated criterion by following the supplied material without making that discovery? If so, success alone leaves their part in it open. Examine what the participant chose and performed in the construction, including what they did before the relevant help arrived. It can supply the needed evidence if it already exercises the claimed work under the relevant conditions. Use an adequate earlier performance or a further task for the capability, transfer or retention question still open. Reciting a poem or reproducing a pattern may establish a narrow remembered performance; it is not automatically action-guiding capability in a new situation.
 
 An FPF pattern is an action-guiding episteme. In a named cultural case it can also be a retained, transmitted, selected, or reconstructed cultural variant under `C.36`. It is not the universal atomic unit of knowledge, a “meme” kind, the holder's internal state, or the holder's capability merely because it was copied or published.
 
 #### E.10.LRN:4.4 - Lightweight local result
 
-Suppose a training record records optimization of both networks and links that minimax run to its resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. This supports the following clarification.
+To clarify a result, follow the evidence back to the work or change it establishes. State separately what would still have to be shown for the claim as worded. For instance, a GAN training record links a minimax run that optimized both networks to the resulting generator G-17 and identifies G-17 as the source of the samples evaluated in T1–T3. The objective tells us what the run sought to achieve. Which results does the record establish?
 
 ```text
 source wording: the GAN learned the target distribution
@@ -126,7 +126,7 @@ To credit a particular teaching Method with the change, examine the alternatives
 
 #### E.10.LRN:5.2 - GAN training
 
-A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. Compare the fraction of letters read correctly under the same viewing protocol. Record which edition produced each print. This settles the comparison on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
+A print studio retrains its image generator and discriminator on its poster set. The loss of an unchanged generator can vary with the discriminator. To compare small lettering, identify each saved generator by architecture, weights and preprocessing. Compare prints from the old and new editions on the same held-out lettering task under the same print settings. For a claim about what was printed, compare the output with the required lettering. For a claim about correct reading, use comparable readings already available or obtain the missing observations under the same viewing protocol. Score the same intended positions, counting omissions, and keep reader preparation and prior exposure comparable. Record which edition produced each print. This compares the observed scores on that benchmark. For a live order, inspect a proof of the actual lettering with the artwork and renderer to be used, or establish why the result carries over.
 
 #### E.10.LRN:5.3 - Variational inference
 
@@ -134,7 +134,7 @@ A variational-inference procedure selects an approximate distribution from a dec
 
 #### E.10.LRN:5.4 - Active learning
 
-An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, cost, returned observation, update, and next decision separately. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
+An active-learning policy chooses a query or observation because its expected result may improve a model or decision. Recover the current model state, acquisition option, expected information or decision value, and cost. Distinguish these from any observation obtained, any update made and any decision that used the result. A request for the observation can stop there. The data-acquisition choice is closer to inquiry or mining in this branch than to a claim that a holder acquired a capability.
 
 #### E.10.LRN:5.5 - Public construction
 
@@ -146,7 +146,7 @@ Independent diagnosis of a changed pump configuration is a different representat
 
 An organization publishes a “lessons learned” report. This establishes an available episteme. A supported claim that a new variant entered an institutional memory may finish at that narrower result.
 
-To establish that people changed their practice, compare what they actually did under the relevant conditions. Establish an assignment when the claim concerns a duty to use the changed Method. A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
+To establish that the organization changed its practice, compare how it actually carried out comparable work under the relevant conditions. For a claim about particular members, establish what changed in their own work. For a duty to use the changed Method, identify whom the rule binds and how it took effect. Establish an assignment if the duty depends on it (A.2.8). A team can also change how it works on its own initiative. Recover selection, retention or operating consequences only for the cultural claim that uses them. Publication alone does not establish changed enacted practice.
 
 ### E.10.LRN:6 - Bias Annotation
 
@@ -187,11 +187,11 @@ To establish that people changed their practice, compare what they actually did 
 
 **Costs.** A load-bearing umbrella use needs one bounded recovery, and some sentences must be split. Domain methods and evidence still need their direct products.
 
-Reopen this pattern when a recurring claim-bearing use cannot reach one direct subject pattern, ordinary non-use, or exact blocker with the recovery fields above; when cold readers still transfer evidence among branches after the repair; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
+Reopen this pattern when a recurring claim-bearing use cannot reach one direct subject pattern, ordinary non-use, or exact blocker with the recovery fields above; when the revised wording and stated preparation still allow evidence for one claim to stand for another without grounds, or evidence from first uses shows that confusion persisting; or when a direct pattern absorbs the same entry, action, first result, and stop without losing discoverability.
 
 ### E.10.LRN:10 - Rationale
 
-The recurring transdisciplinary problem is lexical recovery, not a common learning substance. The same bounded action applies across these cases: recover who or what changed, separate Work and Method from result, state evidence and any action-changing transfer boundary, split unlike claims, and route each claim to its owner. That action changes practice while leaving every substantive ontology and Method with its direct pattern.
+The recurring transdisciplinary problem is lexical recovery, not a common learning substance. The same bounded action applies across these cases: recover who or what changed, separate Work and Method from result, state evidence and any limits on what the evidence establishes here or elsewhere, split unlike claims, and route each claim to its owner. That action changes practice while leaving every substantive ontology and Method with its direct pattern.
 
 Familiar spelling is insufficient for one `UnifiedTermRow`. A durable public row is considered only for an independently governed value after its own naming and use tests. The umbrella word creates neither that value nor a Bridge among the branches.
 

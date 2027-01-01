@@ -112,7 +112,7 @@ For a finite state and action problem with nonempty allowed action sets, whose o
     Q_t(z,a) = r_t(z,a) + sum_z' P_t(z' | z,a) V_(t+1)(z')
     V_t(z) = max over a in A_t(z) of Q_t(z,a).
 
-An attaining action at each reached state defines an optimal policy for this model and criterion. Finite sets make these maxima attainable. For more general spaces, determine the relevant existence, measurability and integrability conditions. When a maximum is not attained, distinguish the supremum from any obtained approximate policy.
+Why can the chooser dispense with the rest of the history? Start at the end, where §4.3 gives the same expected terminal contribution for every history with the same retained state. Suppose that at the next step one rule using the retained state already attains the best remaining value even against rules using the full history. For each current action, the average of those next values bounds what any continuation can add. That same next rule attains it. Add the current expected gain. Both terms agree across histories with the same current state, and the same actions are available. Choose a maximizing action there and keep the next rule. A draw among these actions cannot improve on the largest value. Working backwards supplies one policy for the entire finite horizon. Finite nonempty action sets and finite expected values make these maxima attainable. For more general spaces, determine the relevant existence, measurability and integrability conditions. When a maximum is not attained, distinguish the supremum from any obtained approximate policy.
 
 The order of choice and averaging matters. When a later observation is available before the next action, its branch can use its own continuation. A fixed action sequence cannot use that observation. At a common decision node, selecting a different action for each still hidden state would add unavailable information.
 
@@ -128,7 +128,7 @@ When the available information is a set of possible circumstances, evaluate a po
 
 A stage-by-stage worst-case calculation is justified only if the retained description preserves which continuations remain possible. In particular, one unknown parameter fixed throughout a run cannot silently take a different worst value at each stage. Retain the possible parameters coupled to the costs already incurred under each, even when those costs were unobserved. Keep whole trajectories if needed. :5.4 shows a choice reversed by losing this dependence.
 
-**Who can act on the next observation?** A technician can change the next test after seeing a reading. A colleague who gets only the final report may have to use the same rule after several different readings. Plans made separately after each reading can rely on the colleague interpreting the same report in two incompatible ways. For a guarantee, [keep track of which rules for the colleague still work](22-mmp-16---design-observations-to-separate-mathematical-model.md#mmp16451---which-tests-and-what-report-will-let-someone-else-decide).
+**Who can act on the next observation?** Separate the choices that can depend on a reading from those that must still agree across branches. An observer who sees a reading can use it to choose the next test. Someone acting on the final report must use one rule wherever the same report and local information arrive. For one final decision on a reliably delivered report, suppose the possibilities are finite, the tests bounded in number and the observer remembers the history. To guarantee success, [keep track of which rules for the recipient still work](22-mmp-16---design-observations-to-separate-mathematical-model.md#mmp16451---which-tests-and-what-report-will-let-someone-else-decide). For a proposed test, keep rules that work after every possible reading. If the observer can forget, check the observer’s choices across indistinguishable histories too.
 
 Likewise, a terminal threshold depends on the accumulated amount. Retain that amount if it is observed; otherwise retain the uncertainty about it together with the other relevant state. In :5.3, current expected gain is enough to compare one objective but insufficient for another.
 
@@ -247,11 +247,11 @@ A model with one decision maker can also conceal information held separately by 
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Latest reading called the state | Histories with different resources or beliefs become indistinguishable. | Compare the histories' allowed actions and continuation, then retain the missing distinction. |
+| Latest reading called the state | Histories with different resources or beliefs become indistinguishable. | Compare the available actions and continuations on histories sharing that reading. Restore what matters to the requested choice, value or explanation. A common action can suffice despite different forecasts (§4.3). |
 | Future knowledge used now | A policy selects a branch before its observation arrives. | Place observations and commitments on the same decision timeline. |
 | Immediate score treated as total value | Resource use or information acquisition changes the future comparison. | Include the continuation under each current action. |
 | Every objective written as a sum of immediate rewards | A terminal target or policy constraint changes meaning. | Preserve the criterion and augment the state or formulation where it needs history. |
-| Independent worst values substituted for one fixed unknown | The calculation creates a trajectory excluded by the model. | Preserve coupling across stages or explicitly adopt the enlarged uncertainty set. |
+| Independent worst values substituted for one fixed unknown | The calculation creates a trajectory excluded by the model. | Keep the same unknown throughout each admitted trajectory (§4.5). A larger set can yield a conservative bound. Before using its exact worst case as the answer, justify that case for the original task or agree a changed task. |
 | Convergence treated as decision sufficiency | A solver can converge for a representation that loses relevant history. | Identify the solved problem and evaluate the returned policy under the intended model. |
 
 ### MMP.8.SD:9 - Consequences
@@ -268,7 +268,7 @@ The construction begins with available histories because they expose which infor
 
 Prediction contributes the distribution or set needed to describe a continuation. Decision modeling additionally specifies allowable actions and how consequences are accumulated and compared. In :5.3, identical transition knowledge supports different policies after a change of goal. In :5.2, identical diagnostic accuracy has different value after a change of timing.
 
-A full history tree is a serious alternative to state compression. For a small problem it is often the clearest and cheapest model. A fixed plan is adequate if it remains feasible throughout and future information cannot improve on it under the chosen criterion. Check when the diagnostic arrives. For larger problems, a justified compact state makes repeated questions reusable by computational methods.
+A full history tree is a serious alternative to state compression. For a small problem it is often the clearest and cheapest model. For a feasibility question a fixed plan can suffice if it works throughout. To claim it is optimal, rule out a better admissible plan, including another fixed plan as well as any policy using later information (§§4.4–4.5). For a proposed observation, check which choices could still use it when its result arrives (§5.2). For larger problems, a justified compact state makes repeated questions reusable by computational methods.
 
 The continuation relation describes the mathematical problem consumed by those methods. It does not prescribe a solver or the worth criterion. This keeps model construction usable in physical operations, investigation, computational work and method design without replacing their subject methods.
 

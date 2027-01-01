@@ -41,7 +41,7 @@ Hold the observation fixed. Could two continuations consistent with it still cal
 
 What must we already have promised to obtain the observation? Work forward from those promises to the point when the answer can reach the decision maker. If the choice has already been made, what could the answer still establish or help someone decide, and by when? Compare the value of that use with the cost of the test and of meeting the promises it requires (§5.3).
 
-Use a sufficient PSDA.7 uncertainty account directly. If every plausible result leaves the present choice and warranted use unchanged, identify another useful question or stop. Additional precision is useful when it materially improves the receiving use.
+Use a sufficient PSDA.7 uncertainty account directly. If the findings would add nothing useful to the choice or its grounds, check what the trial itself could enable, prevent or commit you to (§§4.1–2). Keep any test still due. Otherwise seek a worthwhile purpose or stop. Additional precision is useful when it materially improves the receiving use.
 
 #### STR.7:4.2 - Compare the attainable inquiry with other feasible continuations
 
@@ -51,9 +51,11 @@ Include the work and consequences added by the inquiry, including design, execut
 
 Use qualitative comparison when it is enough. A numerical value-of-information model needs defensible inputs. Leave unsupported probabilities open. If a plausible burden or benefit difference reverses the recommendation, establish that difference if feasible and worthwhile, or qualify the recommendation before commissioning the inquiry.
 
-**Can we already exclude an option?** For each permitted way to obtain the result, ask what it must achieve and what even favourable conditions would allow. For cost recovery, compare a lower bound on what that way would cost with an upper bound on receipts on the same terms. If costs must exceed receipts for each way, none can pay for itself on those terms. Check which costs the governing decision or agreement says receipts must cover and over what period. Rule them all out on that ground if each would breach those terms. Where a shortfall is permitted and funding is available, compare the gain with the full burden (§5.1). Where the bounds meet, can receipts reach their upper limit while costs are at their lower limit? If the upper limit on receipts is higher, check what earning more would entail. For instance, compare the most we could charge at each volume with the least it could cost to supply that volume. A shortfall at every volume can settle the issue even when the overall ranges overlap. Use any unresolved difference to choose what to investigate (§5.1).
+**Can we already exclude an option?** For each permitted way to obtain the result, ask what it must achieve and what even favourable conditions would allow. For cost recovery, compare a lower bound on what that way would cost with an upper bound on receipts on the same terms. If costs must exceed receipts for each way, none can pay for itself on those terms. Check which costs the governing decision or agreement says receipts must cover and over what period. Rule them all out on that ground if each would breach those terms. Where a shortfall is permitted and funding is available, compare the gain with the full burden (§5.1). Where the bounds meet, can receipts reach their upper limit while costs are at their lower limit? If the upper limit on receipts is higher, check what earning more would entail. Find what constrains costs and receipts together. Hold it fixed while comparing the bounds, then check every permitted value. If the same volume governs both, compare an upper bound on receipts with a lower bound on costs at each permitted volume. Where the bounds meet, check whether one plan can attain both. A shortfall throughout settles the issue even when the overall ranges overlap. Use any unresolved difference to choose what to investigate (§5.1).
 
-If the sole gain sought is a better decision, compare choosing now with being able to choose after each possible finding. Give the latter course only the information that will actually reach the chooser and only the options then exercisable. If the same available action is best in every case and waiting changes nothing else, more information cannot improve that choice. Where the work changes the options, compare the resulting courses as well as what the findings teach.
+If the sole gain sought is a better decision, compare choosing now with being able to choose after each possible finding. Give the latter course only the information that will actually reach the chooser and only the options then exercisable. Suppose the same action is available now and best in every case, and waiting changes nothing else. Under a rule that requires an improvement in at least one case for an overall gain, the information cannot help. No response to the news can improve on that action in any case.
+
+For a finite set of choices and situations with probabilities independent of the choice, we can bound the gain in expected value. Include induced responses in the benefit of each choice in each situation. Check what the trial could reveal within one such situation. If that news could change the benefit we expect from any choice, distinguish those possibilities too before using this bound. Give the chooser perfect information for free. Take the greatest attainable benefit in each situation and average those benefits using the probabilities of the situations. Subtract the best expected benefit available without the trial. Any plan using a less informative report does at most as well as the chooser who knows the situation, provided the trial changes only information. Compare that ceiling with the extra cost of the trial when it can be deducted in the same units (§11). Where the work changes the options, compare the resulting courses as well as what the findings teach.
 
 A binding evidence or protection condition remains in force. Its merits may warrant reconsideration by the responsible authority, but an attractive experiment does not remove it.
 
@@ -67,7 +69,7 @@ If the question requires an explicit policy for a still-live collection of explo
 
 #### STR.7:4.4 - Design a sufficient experiment at justified effort
 
-Start from the needed observation and work backwards to what must actually be offered, used or performed. Compare designs that keep those conditions. Count the whole burden, including setup and closure. A test may use different means from the final product. The following examples show how different questions can call for different tests.
+Start from the needed observation and work backwards to what must actually be offered, used or performed. Compare designs that keep those conditions. Count the whole burden, including setup and closure. A test may use different means from the final product. Choose what has to function by the claim the observation must support. The table distinguishes three such claims (§5.3).
 
 | Question the result must answer | A possible test construction | What its result can support |
 | --- | --- | --- |
@@ -121,7 +123,7 @@ Could the service be delivered on the terms offered for the trial (§4.1)? Compa
 | Continuing service remains a possibility and a feasible trial could inform the next commitment enough to justify its full cost | Return the trial design, full burden and missing authorizations for separate choice |
 | A decision still turns on an unknown cost, attainable price or right of use | Report what remains open and what would settle it |
 
-If the customers later agree to the offer, a trial could test their use and payment under those terms and the specified delivery arrangement. It cannot establish general market demand or substitute for a required data-use determination. The four preparation days also do not approve the later eighteen-person-day development configuration.
+If the customers later agree to the offer, a trial could test their use and payment under those terms and the specified delivery arrangement. It cannot establish general market demand or substitute for a required data-use determination. The four preparation days count toward the proposed eighteen person-days of development. Authorizing those four leaves fourteen still to be authorized.
 
 #### STR.7:5.2 - A small experiment design with a bounded claim
 
@@ -160,20 +162,20 @@ A low sponsor cost can conceal unpaid participant labour or exposure. Ask who be
 ### STR.7:7 - Conformance Checklist
 
 - The inquiry has an attainable finding, explanatory gain or option-creating contribution at a named horizon. When the finding reaches its recipient, what can they still change and what will they already owe?
-- Materially different results change the choice or warranted use.
+- Compare what the possible results would establish or change. Include any effect of undertaking the trial itself, even if the choice would stay the same (§4.1).
 - Existing evidence and other feasible continuations have been compared.
 - Full burden, displaced work and the serious rival remain visible.
 - Retention of a possibility is distinct from testing or selecting it.
 - A proposed design states exposure, authority, resource and time limits, interpretation and responsible closure.
 - The proposed test can supply the needed observation. Interpret any obtained result under the actual components and support used.
 - Results apply only within their supported conditions.
-- A sufficient current answer or negative result can finish without another experiment.
+- A sufficient current answer or negative result can end discretionary testing. Account for any test still due (§1).
 
 ### STR.7:8 - Common Anti-Patterns and How to Avoid Them
 
 **The pilot that cannot fail.** Every observation leads to expansion or another pilot. Before proceeding, ask what the team would have to deliver or pay for if it expanded. Suppose it fell short. What could the pilot show in time to rule out or limit expansion? If nothing, ask what else the pilot could establish and whether that warrants the work (§4.1).
 
-**Preparation presented as commitment.** Four days of costing become approval for service delivery. Preserve the separate decision and conditions for execution.
+**Preparation presented as commitment.** Check what the authorization actually covers. Which parts of the proposal can we prepare, try or put into use? Obtain any further authority or safeguards before the work that needs them.
 
 **Cheap because others pay.** Customers supply extensive data preparation and support. Include their burden and agreement in the comparison.
 

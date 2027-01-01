@@ -85,9 +85,9 @@ If the result will generate data or a program, trace what the new principle supp
 
 #### MATH.22:4.5 - State what the model or proof establishes
 
-In a sound interpretation of a deductive system, a proof preserves truth in every model of its premises. Therefore a model of T where A fails rules out a proof of A from T. If another model of T satisfies A, it likewise rules out a proof of not-A. Together these establish that A is independent of T, relative to the logic and semantics being used.
+In a sound interpretation of a deductive system, a proof preserves truth in every model of its premises. Therefore a model of T where A fails rules out a proof of A from T. To rule out a proof of not-A, find a model of T in which not-A fails. In classical logic a model of T satisfying A does this. Together the two exclusions establish that neither A nor not-A can be proved from T in the chosen logic.
 
-A model also supports consistency: a sound derivation of a contradiction from its axioms would have to make a contradiction true in that model. The construction of the model relies on background mathematics. Keep that dependence when reporting a consistency result, especially when comparing foundations. An unsuccessful search for a contradiction does not establish that a model exists.
+To establish consistency by the same argument, exhibit a model of the axioms in which the contradiction whose derivability would count as inconsistency cannot hold. If inconsistency means deriving both a sentence and its negation, check that the model cannot satisfy both for any sentence. The construction of the model relies on background mathematics. Keep that dependence when reporting a consistency result, especially when comparing foundations. An unsuccessful search for a contradiction does not establish that a model exists.
 
 For a definitional extension, expand the new symbols in the affected claims and arguments. When all new operations are definable in the old theory and the definitions can be eliminated, conclusions stated wholly in the old language retain their old justification. If an existence principle or inference rule has been added, examine its consequences separately.
 

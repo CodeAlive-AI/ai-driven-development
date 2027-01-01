@@ -64,7 +64,7 @@ e^+=Fe+Hz+Gv+w,
 F=A+BK,\quad H=AP+BQ-PA_p,\quad G=BR-PB_p.
 $$
 
-This calculation makes three design choices visible. K changes error correction; P and Q determine whether the nominal state evolution can match; R determines input matching. Solving $H=0$, when possible, removes the nominal state residual. If a mismatch remains, retain $Hz$ in the error equation and bound it, or redesign the interface. A stable F does not remove forced error from H, G or w.
+$K$ changes the error correction. To cancel $Hz$ for every $z$, solve $BQ=PA_p-AP$. To cancel $Gv$ for every $v$, solve $BR=PB_p$ with the same reconstruction $P$. If $P$ is still open, keep its output conditions from §4.1. A column of either right-hand side outside the range of $B$ rules out that match for this $P$. If the plan restricts the pairs $(z,v)$, check $Hz+Gv$ on those pairs. The terms can cancel there even when neither matrix vanishes. Bound any remaining mismatch or redesign the interface. A stable F does not remove forced error from H, G or w.
 
 Use MMP.9 to construct and qualify a reduced model before relying on it here. A fitted upper model with unexamined hidden-state memory is not made adequate by a convenient matrix dimension.
 
@@ -92,7 +92,7 @@ A reset is an error input even for a stable tracker. For a planning state propag
 
 The error just before the jump lies in `[l + c − rt, u + c + rt]`. The shifts covering that interval therefore satisfy `u + c + rt − E ≤ d ≤ l + c − rt + E`.
 
-A known change `c` moves both limits equally. Check the required shift against both. For **some** real shift to cover the interval, the lower limit must not exceed the upper. This gives `(u − l) + 2rt ≤ 2E`. If `u − l > 2E`, even a fresh report gives too wide a bound. Otherwise this test allows an age up to `(2E − (u − l))/(2r)` for positive `r` and imposes no age limit for zero `r`.
+A known change `c` moves both limits equally. Check the required shift against both. To keep **every** shift in `[a,b]` available, require the lower limit to be at most `a` and the upper at least `b`. Thus `rt` may not exceed the smaller of `a + E − u − c` and `l + c + E − b`. Use the change `c` for the age being tested. For **some** real shift to cover the interval, the lower limit must not exceed the upper. This gives `(u − l) + 2rt ≤ 2E`. If `u − l > 2E`, even a fresh report gives too wide a bound. Otherwise this test allows an age up to `(2E − (u − l))/(2r)` for positive `r` and imposes no age limit for zero `r`.
 
 For a shift command, intersect the intervals for the update phases still possible at the decision. Taking only the longest delay can miss a different `c`. An empty intersection may reflect loose bounds. Two possible errors more than `2E` apart at the jump, indistinguishable to the planner, rule out every common shift. No interval of radius `E` can contain both.
 
@@ -115,7 +115,7 @@ Give CAD.3 the combined evolution, initial-error condition, admissible command c
 
 A failed error bound has several possible repairs: change the reconstruction, retain an omitted mode, alter feedforward, reduce command jumps, supply an interpolated segment, shorten latency or choose another split. The error equation identifies which change addresses the failure. Do not reflexively raise every update rate.
 
-For a design, determine the effect of boundary events admitted by the interface contract, such as a simultaneous update, delay, reset or missing command. For a claim about an implementation, establish how it handles the events relevant to the duty. Exercise an event when its effect is unresolved and the test can distinguish the alternatives, or when the test itself is required. To design the test, propagate the competing event orders or command rules from the same allowed initial conditions. Select a permitted command change that gives observably different responses after allowing for measurement error. If outputs coincide, try observing the internal update or its time. Such a test can expose a discrepancy with the interface model.
+For a design, determine the effect of boundary events admitted by the interface contract, such as a simultaneous update, delay, reset or missing command. For a claim about an implementation, establish how it handles the events relevant to the duty. Exercise an event when its effect is unresolved and the test can distinguish the alternatives, or when the test itself is required. To design the test, propagate the competing event orders or command rules from the same allowed initial conditions. Try a permitted command change. For a test that must tell the rules apart, collect what could be observed under each, allowing for measurement error and all starts and disturbances still possible on what the tester knows. Do the two sets overlap? A difference for each fixed start can disappear when the start is unknown. A shared observation leaves the rules open on that outcome. If outputs coincide, try observing the internal update or its time. Such a test can expose a discrepancy with the interface model.
 
 ### CAD.2:5 - Archetypal Grounding
 

@@ -16,7 +16,7 @@ $$
 e^+=Fe+Hz+Gv+w-BK\eta.
 $$
 
-CAD.3 therefore receives the effective forcing $W\oplus(-BK)V_\eta$. For every admitted nominal state and command, its state and input tests become
+Use the request limits $U$ and disturbance set $W$ of CAD.5 §§4.6–4.7. If the actuator can deviate from the request, allow for this both in the plant update and when finding which requests respect the applied-input limits. CAD.3 therefore receives the effective forcing $W\oplus(-BK)V_\eta$. For every admitted nominal state and command, its state and input tests become
 
 $$
 \lbrace Pz\rbrace\oplus E\subseteq X,\qquad

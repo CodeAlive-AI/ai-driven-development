@@ -76,7 +76,7 @@ For a proposed action, identify who can decide and perform it, the required auth
 
 #### OPS.6:4.4 - Use the least elaborate adequate steering branch
 
-Apply the direct mandatory branch when a current rule and facts determine the next permissible Work. Use recognition when one current situation clearly matches a governed action. Adapt within the applicable domain Method when a bounded variation is authorized. Use `C.11` only when several admissible live actions genuinely require comparison. Carry out a required check or report what prevents it. Choose an optional probe when its likely contribution to the decision or its grounds warrants the cost, risk, delay and work it would displace. When no permissible action is available, report the stop and its basis. Seek another candidate or a missing contribution through the relevant practice if it can give the recipient a useful continuation.
+Apply the direct mandatory branch when a current rule and facts determine the next permissible Work. Use recognition when one current situation clearly matches a governed action. To devise a variation within the limits the applicable domain Method and your authority allow, find the first step that the changed facts defeat. What would the next step need from it? Look for a usable earlier result or a permitted way to supply that contribution under the new conditions. Check any duty to perform that step afresh. Try the continuation against every state still possible when you have to choose (§4.6, OPS.23 §4). Use `C.11` only when several admissible live actions genuinely require comparison. Carry out a required check or report what prevents it. Choose an optional probe when its likely contribution to the decision or its grounds warrants the cost, risk, delay and work it would displace. When no permissible action is available, report the stop and its basis. Seek another candidate or a missing contribution through the relevant practice if it can give the recipient a useful continuation.
 
 #### OPS.6:4.5 - Specify the executable continuation contract
 
@@ -113,13 +113,13 @@ The next participant receives the bounded diagnostic result, the live-verificati
 
 #### OPS.6:5.2 - Public-hospital clinical case
 
-One admitted clinical case continues from the exact patient and clinical-case subjects, current observations, applicable clinical and operating Methods, authorized practitioners, bed and resource relations, service obligations, and current consent, privacy, safety, and statutory conditions. A qualified clinical System retains medical decisions.
+Suppose the authorised allocation has taken effect. The receiving unit confirms the place is reserved. Has the transfer occurred? Check the unit’s evidence of receipt for this patient before reporting arrival. The clinical service retains clinical decisions.
 
 Use the authorized clinical result and applicable operating criteria to identify the next permitted Work, its responsible performer, stop or fallback, and the evidence needed to update the case-state claim. Missing consent, clinical evidence, bed relation, competence, medical-safety return, or statutory permission remains an unmet condition, not an Operations workaround. A record closure, bed-board move, or elapsed wait does not establish treatment, patient change, or clinical resolution.
 
 #### OPS.6:5.3 - AI-assisted user issue
 
-An admitted user issue encounters a changed trace, tool result, provider condition, model input, candidate change, or harness state. The operation refreshes evidence and applies the software domain Method and current established authority. It distinguishes the human or other deciding System, the responsible performer, agent episode, tool invocation, candidate change, test evidence, issue record, and release decision.
+The check ran, but the candidate has since changed. Match the tested revision and configuration to the claim. Preserve what the earlier run established and find which conclusions still apply. Identify who may authorise the next step and who will perform it.
 
 The continuation contract may authorize one bounded diagnostic, test, or repair Work with context and tool limits, stop, fallback, expected evidence and the responsible recipient, including a human reviewer when the case requires one. Use current evidence about the issue or candidate to report its state. To credit the selected work with a change, establish its execution and contribution. A successful episode, green local test, visible trace, automated loop, or generated patch does not by itself establish issue progression, an integrated change, software assurance, a security result, or release permission.
 
@@ -158,7 +158,7 @@ The continuation contract may authorize one bounded diagnostic, test, or repair 
 | generic exception handler | One fallback overrides domain Methods and specialist returns. | Recover the applicable Method and exact unmet condition. |
 | chooser-performer collapse | Decision authority, assignment, capability, and performance become one relation. | Name and support each relation independently. |
 | stale authorization carryover | Permission survives changed conditions by default. | Revalidate exact matter, configuration, horizon, and effective conditions. |
-| endless analysis | No responsible performer, stop, evidence expectation, or return is stated. | Produce the executable continuation contract or a blocker return. |
+| endless analysis | No responsible performer, stop, evidence expectation, or return is stated. | Return the finding if it settles the question. For further work give the executable continuation contract or state what blocks it (§4.7). |
 
 ### OPS.6:9 - Consequences
 
@@ -176,20 +176,20 @@ Identifying the authorized and capable performer can settle who may act. To reco
 
 The decision is how to continue a case after new facts while reporting a defensible result. A strong incumbent combines authorized case planning with outcome-aware execution. [CMMN 1.1, §4.1 and §5.4.9](https://www.omg.org/spec/CMMN/1.1/PDF) supplies runtime discretion, procedural subwork and planning authorization. Current [DCR robot documentation](https://documentation.dcr.design/documentation/dcr-robots/) distinguishes effect success, failure and timeout and the associated continuation. OPS adopts these mechanisms.
 
-In I73, such an arrangement can authorize log inspection, execute a diagnostic activity and route a failed or unavailable live verification. If its case contract already states the capture identity, evidence interval, external subject claim and receiving authority, it produces the same adequate continuation as OPS.6. A second contract would only add synchronization work. The residual arises when an engine's successful diagnostic activity is used as evidence that the physical installation is now restored. Sections 4.5–4.7 bind the operation's observation to its warranted subject-state claim: the capture shows a discrepancy; present field condition remains unresolved. Loss of contact stops the dependent action without invalidating independent laboratory work.
+After the procedure reports an outcome, trace what it establishes about the case subject and at what time. Can the recipient tell what else could have changed that state and which work is still permitted (§§4.5–4.7)? In I73 (§5.1), such an arrangement can authorize log inspection, execute a diagnostic activity and route a failed or unavailable live verification. If its case contract already states the capture identity, evidence interval, external subject claim and receiving authority, it produces the same adequate continuation as OPS.6. A second contract would only add synchronization work. The residual arises when an engine's successful diagnostic activity is used as evidence that the physical installation is now restored. Sections 4.5–4.7 bind the operation's observation to its warranted subject-state claim: the capture shows a discrepancy; present field condition remains unresolved. Loss of contact stops the dependent action without invalidating independent laboratory work.
 
 That addition costs the domain mapping from execution outcome to observation and subject claim, a check of current permission, and a return the next participant can use. Use a sufficient direct procedure and its existing evidence. Keep required records. For additional logging, weigh what it could contribute to the finding or decision against the work and delay.
 
-FPF `A.15.7` supplies situation-responsive steering and `C.11` the conditional comparison branch. DEMO helps distinguish production and coordination; software-runtime sources inform bounded automation and stopping. Their execution semantics, source-local roles and software evidence do not grant external domain authority. Reopen when the incumbent already preserves the same physical-subject and permission distinctions more cheaply, or changed evidence, permission or execution semantics defeats the current continuation.
+FPF `A.15.7` supplies situation-responsive steering and `C.11` the conditional comparison branch. DEMO helps distinguish production and coordination; software-runtime sources inform bounded automation and stopping. Their execution semantics, source-local roles and software evidence do not grant external domain authority. Reopen when the incumbent already preserves the same distinctions between the state of the subject, the work performed and permission to act more cheaply, or changed evidence, permission or execution semantics defeats the current continuation.
 
 ### OPS.6:12 - Relations
 
 - `OPS.5` supplies admission and may carry independently grounded start permission for the same matter and effective conditions.
-- `A.15.7` governs the general situation-responsive steering Method. `A.3.1.MR` separately governs candidate reusable Method recovery from several performances or other direct evidence.
+- `A.15.7` governs the general situation-responsive steering Method. `A.3.1.MR` separately governs candidate reusable Method recovery from evidence of one or more performances.
 - `C.11` governs comparison only where several admissible live actions require choice. `A.10` governs evidence reliance; `A.15.8` governs the performance configuration or recovery dependency when that is current.
 - For an `OPS.7` decision, use the evidenced progression or unmet condition when it bears on a priority, commitment or the grounds for retaining either. Establish who can revise priority and who can revise the commitment when those decisions arise.
 - `OPS.8`–`OPS.13` retain wider queue, capacity, interacting-structure, and commitment-account questions.
 - Clinical, medical-safety, privacy, legal, software assurance, security, release, provider and capability questions retain their specialist grounds. Establish who is entitled to make any decision the work requires, including the person or representative entitled to give consent under the applicable terms.
-- Practitioners may enter OPS.6 directly with matching valid permission for an admitted case, repeat it as facts change, stop at a blocker, or return to another current pattern.
+- Practitioners may enter OPS.6 directly for an admitted case. Establish matching permission before proceeding with the work. A supported finding about the case can suffice while permission is pending (§4.1). Reconsider what changed, stop at a blocker or take the remaining question to the relevant method.
 
 ### OPS.6:End

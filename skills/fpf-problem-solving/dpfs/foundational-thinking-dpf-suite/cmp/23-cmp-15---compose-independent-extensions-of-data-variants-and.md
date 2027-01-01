@@ -41,9 +41,9 @@ Name the data variants and the operations separately. For an expression language
 
 Choose the receiving application before requiring every conceivable combination. An evaluator may accept `Let` while an exporter intentionally accepts only arithmetic expressions. That restriction can be adequate if inputs are checked before export and the unsupported case is reported. If the exporter promises the full language, the missing `Let` case is an unfulfilled obligation.
 
-For finite sets of variants `V` and operations `O`, let `R` be the required pairs drawn from `O × V`. Obtain `R` from admitted inputs and reachable calls, not just the constructors seen at the roots of sample expressions. An old `Add` can contain a new `Let`. An operation can invoke another operation, so its dependencies may enlarge the required set. For mutually recursive operations, continue following these dependencies until no new required pair appears. This establishes which implementations you need. To obtain a result, show why the calls terminate or solve their joint recurrence (CMP.3). Mutual calls on the same input can loop even with both implementations present.
+For finite sets of variants `V` and operations `O`, let `R` be the required pairs drawn from `O × V`. Obtain `R` from admitted inputs and reachable calls, not just the constructors seen at the roots of sample expressions. An old `Add` can contain a new `Let`. An operation can invoke another operation, so its dependencies may enlarge the required set. For each included pair, cover the calls its body can make on all admitted arguments and in every context in which the pair can be reached. If a new argument or binding can make the same body call another operation, revisit it for that possibility. To get a finite upper bound, you can include every pair the body could call in any context, then do the same for each newly included pair. When the starting calls are covered and every included pair calls only included pairs, induction on the sequence of calls gives coverage. This can include more implementations than actual executions need. To obtain a result, show why the calls terminate or solve their joint recurrence (CMP.3). Mutual calls on the same input can loop even with both implementations present.
 
-A conservative complete set is often cheaper than proving that a difficult pair is unreachable. When reachability depends on arbitrary program behavior, a small collection of successful runs does not settle it. Restrict the admitted input language, require an explicit capability before the call, or retain a checked failure before consequential effects. State which choice bounds the use.
+A conservative complete set is often cheaper than proving that a difficult pair is unreachable. When reachability depends on arbitrary program behavior, a small collection of successful runs does not settle it. Where the application permits it, restrict the input language, require an explicit capability before the call or report a checked failure before consequential effects. State what remains supported. If an excluded input still requires a result, supply that case or seek an agreed change in scope.
 
 Reuse adequate constructor meanings and operation rules. If these remain unclear, use CMP.12:4.1–4.2 to construct the interpretation; NOT.2 and NOT.3 supply expression structure and meaning when the notation itself is being designed. Return the resulting rules to this composition rather than inferring them from a dispatch key.
 
@@ -51,9 +51,9 @@ Reuse adequate constructor meanings and operation rules. If these remain unclear
 
 A data-extension author supplies the new variant and the operations that the extension promises. An operation-extension author supplies that operation for the variants it promises. For a required intersection unknown to both authors, obtain a body whose behaviour satisfies both agreements. Either author or an integrator can supply it. Several contributors can also produce it together when the meanings of the variant and the operation reach the implementation and its check. Establish how the application obtains the body and why its behaviour follows from those meanings.
 
-The joining contribution contains an implementation and the grounds for using it: the accepted variant, operation meaning, required context, dependent operations and a case that distinguishes it from a plausible wrong implementation. To find such a case, take a rule for an older variant and try it unchanged on the new one. Vary a field whose meaning the old rule ignores, as in the binding cases in §4.3. Place the joining contribution in a module that can depend on both additions without making either old module depend on its future users. The original contributions remain independently usable on their established cases.
+Supply the implementation and show why its behaviour follows from the variant and operation meanings in the required context, including the operations it calls. To distinguish it from a plausible alternative, look for a permitted input on which the two differ. Try an old rule on the new variant, varying a field whose meaning that rule ignores (§4.3). If the old rule still gives the required behaviour throughout, it may already supply the implementation. Place the joining contribution in a module that can depend on both additions without making either old module depend on its future users. The original contributions remain independently usable on their established cases.
 
-Shared construction can replace many individually written bodies when its law applies. A structural fold, for example, combines results already obtained for children. It is useful when that summary suffices for the operation. Binding, control, object identity or effects can require additional information or a different recursion. Establish what the generic rule preserves before deriving a new intersection from it.
+Shared construction can replace many individually written bodies when its law applies. A structural fold, for example, combines results already obtained for children. It is useful when that summary suffices for the operation. Binding, control, object identity or effects can require additional information or a different recursion. If a child needs context that its parent will determine later, try returning a function of that context. Check when the parent supplies it and whether delaying the work preserves the required effects (§5.3). Establish what the generic rule preserves before deriving a new intersection from it.
 
 Check whether the implementation environment permits the intended contribution. Some languages restrict implementation of an externally defined interface for an externally defined type. A local wrapper, an explicit object containing the operations, or a contribution maintained by one interface owner can then provide the join. These choices change representation, calling conventions or maintenance; they do not remove the semantic obligation.
 
@@ -61,7 +61,7 @@ When the contributions will be supplied as independently maintained extensions, 
 
 #### CMP.15:4.3 - Derive the new operation from the variant's meaning
 
-Start with the result the operation must return for the whole expression. From the meaning of the constructor, determine what each field contributes. Which fields are used, in what order and with which bindings or state? Pass the applicable context into each field. Before combining the results, apply the changes that concern only particular fields. Moving a transformation past the combination requires that the combined information still determine the required answer.
+Start with what the operation must return or do on the new variant. From the variant’s meaning, determine how its parts contribute to that result or effect. For structured data, identify the fields used, their order and the bindings or state each needs. Pass that context to the operations on those fields. Before combining the results, apply the changes that concern only particular fields. Moving a transformation past the combination requires that the combined information still determine the required answer.
 
 To find missing information, hold the proposed summaries and other inputs to the combination fixed. Can the required result still differ? If so, any rule on these inputs would have to give the same answer to both. Retain the relevant distinction in the field results or supply it as context. If no such difference is possible, still give an effective way to obtain the answer from those results.
 
@@ -126,7 +126,7 @@ Keep three failures distinct:
 
 | Failure | Diagnosis and useful repair |
 | --- | --- |
-| No applicable implementation | Supply the missing body, make an existing body available, or narrow the admitted use explicitly. |
+| No applicable implementation | Supply the missing body, make an existing body available, or state the narrower use you can support. If that leaves a required case out, seek agreement to revise the scope (§4.1). |
 | No unique selected implementation | Resolve the conflict or ambiguity by a stated selection, applicability or intersection rule. |
 | One selected implementation returns the wrong meaning | Repair its semantic rule and dependent uses; availability and ordinary types have not established correctness. |
 
@@ -383,11 +383,7 @@ This representation suits operations expressible through the supplied constructo
 
 #### CMP.15:5.4 - Stop when independent extension has no useful payoff
 
-Suppose a private calculator has the same four constructors and two operations, and one maintainer changes them together. A closed tagged data type with an exhaustive evaluation function and an exhaustive free-variable function makes every required case visible. Adding `Let` means editing those two functions, deriving exactly the same binding rule and checking the new cases.
-
-That arrangement loses independent addition without edits, but the application does not require it. A registry, separate contribution interfaces and loading rules would add work without removing an obstacle for this maintainer. Keep the closed design.
-
-If a separately maintained analyzer must later add an operation while another team extends the expression language, repeat the comparison. The new independent change requirement can justify interfaces and an external joining module. It still leaves that module's semantic body to be supplied.
+Start with the three original forms of §5.1 and two exhaustive functions for evaluation and free-variable analysis. A maintainer allowed to change the closed type and both functions can add `Let` to the type, implement its case in each function and check both cases against the binding rule. Keep this closed design if it suffices. If independent authors must now add variants and operations without changing each other’s modules, those edits cease to be available. Reconsider the interfaces and who can supply each new intersection (§4.7).
 
 ### CMP.15:6 - Bias-Annotation
 
@@ -434,7 +430,7 @@ The receiving composition bounds the promise. Requiring every possible pair woul
 
 Exact-key dispatch is the simplest realization in the executable example because it makes absence, conflict and preservation easy to inspect. Subtyping and algebraic interfaces can remove other burdens but require their own resolution or typing conditions. The method therefore selects guarantees independently of binding time.
 
-The semantic rule remains necessary under every realization. The Python assembly accepts the wrong body, which returns a set. In the typed version even the wrong union has the required type. Trace which names the binder covers to decide which variables remain free. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
+The semantic rule remains necessary under every realization. Derive what the operation must do on the new variant before relying on a successful lookup or a type check (§4.3). In §5 the scope of the binding determines which names remain free. The wrong union still returns a set in Python and has the required type in the typed version. CMP.12 remains the source of interpretation construction; this method organizes independently supplied extensions of that construction. CMP.14 becomes necessary when effects or changing visible methods alter the composed observations.
 
 ### CMP.15:11 - SoTA-Echoing
 

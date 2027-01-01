@@ -6,7 +6,7 @@
 
 **Plain name.** Find other Systems that may change.
 
-**Governed branch.** The broad head is `U.System` recognition under A.1. This narrower branch examines concrete change-producing possibilities for one current focus, discovers actual Systems or intended System referents that may change under those possibilities, and returns qualified claims for one named receiver. The focus governs the account's aboutness; it is not thereby the world-side changer. Any obtaining change-producing occurrence and any causal claim remain separately governed. The pattern does not recognize every candidate, establish causality, evaluate the changes, or make the receiving decision.
+**What this pattern establishes.** Starting from a proposed or observed focus, find actual Systems or intended System referents that could undergo a relevant change. Trace what could reach them and how you could learn of it. Justify how far the answer reaches for the receiving decision or investigation. The focus identifies what the account concerns. Establish separately what produced any actual change. Use A.1 for a needed judgement of systemhood. Causal explanation, evaluation of the consequences and the receiving decision each need their own grounds.
 
 **Primary EntityOfConcern.** One exact proposed or observed focus entity whose possible or observed consequences are being investigated. The receiving decision or investigation is a neighboring use of the result. Candidate bearers remain participants in its claims.
 
@@ -160,9 +160,9 @@ A thin account may contain one qualified consequence claim plus one unresolved b
 
 #### A.1.CSD:4.4 - Recognition and Assurance Split
 
-**Recognition.** A reader can identify the focus, receiving work, criterion and scope of the finding. For a possible bearer, the reader can trace its path and distinguish a relation established by the available grounds from a proposed one. For a complete register, including an empty one, the reader can recover why it includes exactly the qualifying Systems. For a result about several Systems together, the reader can identify what connects their effects. The text states which decision follows and what is still open.
+**Recognition.** From the account recover the focus, receiving work, criterion and scope. For a possible bearer, follow the path and identify which links the stated grounds establish and which are proposed. For a complete register, test its rule both ways (§4.1, step 7). Does every entry qualify and would every qualifying System appear, even if the register is empty? For a joint result, trace how the effects combine under the shared conditions. State what follows for the receiving decision or investigation and what remains open.
 
-**Assurance.** Verify the grounds each conclusion actually uses. System identity, an observed relation, measurement, causation, comparison, a statistical estimate and authority to act each have a governing method. Recognition of a clear account establishes that the reader can follow it. The evidence must also support its claimed reach.
+**Assurance.** Verify the grounds each conclusion actually uses. System identity, an observed relation, measurement, causation, comparison, a statistical estimate and authority to act each have a governing method. Compare the reach of the finding with what that evidence supports. An explicit argument can still rely on a false premise.
 
 ### A.1.CSD:5 - Four First-Screen Situations
 
@@ -175,9 +175,9 @@ A thin account may contain one qualified consequence claim plus one unresolved b
 
 The same discovery action changes all four situations. Their domain Methods, quantities, evidence rules, and decisions remain different.
 
-**What could the on-call team miss?** In the second case the platform records failures and sends the night calls. A loss of power can silence both. Even with an empty log, the platform could be down. The coordinator arranges a check from a different site. The site can see the interruption on its own power, but its message still has to pass through the affected platform. The team adds a radio link on independent power. Try the outage during the on-site job and follow the call all the way to someone who can act (§4.1, steps 4, 7 and 8).
+**What could the on-call team miss?** In the second case the platform records failures and sends the night calls. A loss of power can silence both. Even with an empty log, the platform could be down. The coordinator arranges a check from a different site. The site can see the interruption on its own power, but its message still has to pass through the affected platform. The team adds a radio link on independent power. Suppose the outage coincides with the on-site job. Trace the call through the remaining connections to someone who could act in time. Check the duty roster and communication records for the availability you rely on (§4.1, steps 4, 7 and 8).
 
-**Who could be missing when the office reports no waiting?** In the third case the office measures waiting from the moment an applicant takes a ticket. After a change of hours it stops issuing tickets before the first bus arrives. Interviews at the desk can miss everyone who depends on that bus, including people who stopped applying. Residents ask whether everyone entitled to the service can still get confirmation. Try the trip with those who stopped applying. Compare both windows with the same bus timetable and allow for the walk to the desk. Check for other ways to confirm. Anyone entitled to confirm who cannot do so now counts against a promise of access for all. To show a loss for that person, also establish that the old arrangement would have allowed confirmation under the same travel conditions. Who can still change the hours? See §4.1, steps 4, 7 and 9.
+**Who could be missing when the office reports no waiting?** In the third case the office measures waiting from the moment an applicant takes a ticket. After a change of hours it stops issuing tickets before the first bus arrives. Interviews at the desk can miss everyone who depends on that bus, including people who stopped applying. Residents ask whether everyone entitled to the service can still get confirmation. Include those who stopped applying. Compare both windows with the same bus timetable, allowing for the walk and the time to complete confirmation. Check for other ways to confirm. If actual access still turns on an unknown part of the trip, look first for existing accounts from those affected. Seek further evidence with them if it could settle that question. Anyone entitled to confirm who cannot do so now counts against a promise of access for all. To show a loss for that person, also establish that the old arrangement would have allowed confirmation under the same travel conditions. Who can still change the hours? See §4.1, steps 4, 7 and 9.
 
 **Who could lose a choice?** The location review service still recommends the same office. Its replacement drops the reason for excluding a second office. Can the planner tell whether a change in bus times calls for reconsidering that office? Exactly one obstacle ruled it out, either a late bus or lack of space. A new early bus removes only the former. The planner can no longer tell which reason applied unless another source still supplies the distinction. See §4.1, step 4.
 
@@ -252,7 +252,7 @@ The domain practice governs whether any trial or subsequent feed change is admis
 | Collection-to-System jump | A population, fleet, community, or aggregate is treated as one acting whole. | Apply A.1/C.13 to the exact candidate whole or retain the collection. |
 | Scale trump card | One constituent or larger whole receives automatic priority. | Preserve each consequence coordinate; route any comparison or priority claim to its owner. |
 | Universal assessment form | Every case must fill a domain-sized template. | Return the thin account that supports the receiving use and name the residual. |
-| Silence taken as evidence of no change | A search or register returns no entry and the decision assumes nobody was affected. | Establish who or what would have been detected and where. Give the supported exclusion, bound or unresolved question. |
+| Silence taken as evidence of no change | A search or register returns no entry and the decision assumes nobody was affected. | For each possible change in scope, would a recognisable signal necessarily have reached the investigator in time, and do the records rule out its arrival (§4.1, step 7)? Give the supported exclusion, bound or unresolved question. |
 
 ### A.1.CSD:9 - Consequences and Reopen Condition
 
@@ -279,9 +279,9 @@ One possible value frame in D.1 is **multiscale holonic consequentialism**. Exam
 
 ### A.1.CSD:11 - Rationale
 
-A.1.SCR answers whether one proposed entity is a System. A.1.CSD begins after a focus is current and asks which other Systems may undergo relevant changes. Merging the two would burden every systemhood check with an open-ended consequence search and would confuse candidate generation with recognition.
+A.1.SCR helps decide whether the claim depends on systemhood and, if so, whether the proposed entity qualifies. A.1.CSD asks which Systems could undergo relevant changes and how far the finding reaches. You may need to discover a candidate before you can test it. A systemhood check alone gives no reason to undertake an open-ended consequence search.
 
-A.1.STM locates an unsupported answer across a long dependency; C.28 qualifies a causal-use claim; C.11.CRC constructs a finite comparison. A.1.CSD constructs the bounded bearer/path/change account for these receiving uses, leaving their stronger claims to the respective patterns.
+A.1.STM connects product use to construction and provision across a project. It can also locate a missing dependency. C.28 qualifies a causal-use claim; C.11.CRC constructs a finite comparison. A.1.CSD constructs the bounded bearer/path/change account for these receiving uses, leaving their stronger claims to the respective patterns.
 
 The result remains an ordinary C.2.1 episteme because the recurring need is a reusable set of qualified claims, not a new world-side kind or relation. One focus fixes the account's EntityOfConcern within its C.2.1 identity triple; claims about several bearers give it content.
 

@@ -18,7 +18,7 @@ This protocol tells authors how to assign each change to its governing definitio
 
 **Use this when.** Use E.20 when a proposed FPF change introduces or revises mechanism meaning, suite denotation, suite closure, suite conditions, suite pins, suite protocol semantics, planned-baseline pins, wiring semantics, governing-definition assignment, public or canonical naming or the denotation of a citeable token.
 
-**First useful move.** Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
+**First useful move.** Start with what a user must be able to obtain. Trace the required use back to the operation, rule, binding or reference that needs to change (§4.1). Check whether the same rules and names would still cover it. Classify the edit with MIP trigger triage: `MIP not triggered`, `local wording or alias-docking only`, or `MIP-run manifest required`. If a manifest is required, name a single governing definition for each changed item before writing the pattern text.
 
 **When the change also involves a transformation flow.** Use `E.18` for transformation-flow structure, paths, valuations and crossings, `A.20` for internal step validity, `A.21` for a gate profile application and decision, and `E.20` to assign mechanism meaning to its definition. Open each of the other three only when its own claim is present.
 
@@ -56,7 +56,7 @@ Without an explicit authoring protocol, introducing a mechanism or mechanism fam
 |---|---|
 | **Extensibility and kernel stability** | Authors need to add mechanisms while keeping kernel reference points minimal and citeable. |
 | **One governing definition vs cross-locus reach** | Each mechanism meaning, suite change, WorkPlan planned-baseline change, wiring module, or token migration needs one governing definition while a mechanism introduction often spans suites, plans, wiring, and lexicon. |
-| **Didactic usability vs inspectability** | Humans need clear recognition text and examples, while declarations, obligations, and pins must remain checkable at their governing loci. |
+| **Didactic usability vs inspectability** | Authors need to see which rule to change. Where the distinction is easy to miss, an example can show how to locate that rule. Declarations, obligations and pins must remain checkable where they are defined. |
 | **SoTA evolution and semantic integrity** | Methods evolve quickly. Mechanism meaning SHALL NOT change silently through a wiring update. |
 | **Local naming freedom and global reference continuity** | Contexts need local labels. References must remain stable across editions and refactors. |
 
@@ -91,7 +91,7 @@ First establish what a user of the declaration or suite must be able to obtain a
 
 Classify each change by its governing definition:
 
-1. **New declared operation family or archetypal grounding.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus.
+1. **New declared operation family.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus. When adding a worked application, compare the operations it needs with the declaration. If the declaration already covers them, the illustration alone changes no mechanism. For a change to the declaration, see item 2.
 2. **New mechanism declaration or semantic edition.** Identify the resulting A.6.1 declaration from its content, subject and effective reference scheme. For a revision, use the new-declaration criterion below.
 3. **Neighboring mechanism-relation change.** A realization, refinement, conservative extension, equivalence, bridge, evaluation, evidence-use, or publication relation changes while the mechanism content does not.
 4. **Suite change** (membership, conditions, spec pins, or suite protocols).
@@ -112,7 +112,7 @@ One MIP-run MAY span several classes. The author SHALL assign each changed item 
 
 #### E.20:4.2 - Step 2: Declare the governing-definition assignment map (mandatory)
 
-For every new or modified change item, the author SHALL name **exactly one governing definition** and make the change there. In FPF, that governing definition is a citeable, patchable `PatternId`, `PatternId:SectionPath`, `PatternScopeId = G.x:Ext.*`, or `DRRId` (E.9). The core MIP-run manifest in a citeable change record is limited to:
+Use §4.1 to separate changes that can take effect under different rules. Follow each affected use back to the statement that would have to change to permit or exclude it. If one proposal alters both an operation and how a suite uses it, assign the two changes separately and check them together under §4.6. For every new or modified change item, the author SHALL name **exactly one governing definition** and make the change there. In FPF, that governing definition is a citeable, patchable `PatternId`, `PatternId:SectionPath`, `PatternScopeId = G.x:Ext.*`, or `DRRId` (E.9). The core MIP-run manifest in a citeable change record is limited to:
 
 * each changed item,
 * its governing definition,
@@ -252,7 +252,7 @@ If the change class includes deprecation, supersession, or retirement (E.20:4.1 
 The author SHALL emit typed RSCR triggers through the RSCR subject pattern when a MIP-run changes any of the following:
 
 
-* mechanism signatures,
+* mechanism signatures, laws or other conditions that change which uses or results the declaration admits,
 * suite membership/protocols,
 * planned baseline pins,
 * shared operation-member vocabulary or declaration-local operation, argument, or result designators,
@@ -262,11 +262,11 @@ The author SHALL emit typed RSCR triggers through the RSCR subject pattern when 
 The author SHALL extend the regression envelope over the affected uses:
 
 * reference resolution for changed citeable references;
-* membership set semantics and protocol closure when a suite changes, with compatible conditions and usable handovers for any promised joint use;
+* membership set semantics and protocol closure when a suite changes, including when the declaration a member refers to changes for that use. Trace any newly possible output into the receiving operation under §4.6. Check also whether any result on which the suite relies can no longer be obtained. Recheck compatible conditions and usable handovers for any promised joint use;
 * guard/gate separation when that boundary changes; and
 * the P2W planning-to-work boundary when planned-baseline content changes.
 
-**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
+**Trigger identifiers.** Trigger kind identifiers (e.g., `RSCRTriggerKindId`) SHALL be selected from the RSCR trigger catalogue governed by `G.Core`. Check what actually changed against the definitions in G.Core §4.3.4. A changed law can require revisiting a comparison even while a plan still names the earlier edition. Report a changed edition pin only if the pin changed. If no kind covers a required cause, refer it to G.Core (§4.3) before issuing that trigger. Authors SHALL NOT create ad hoc trigger kinds (“reason kinds”) in individual patterns or modules.
 
 **Recommended manifest contents.** The MIP-run manifest SHOULD list emitted trigger types and changes to the regression envelope as checkable items.
 
@@ -301,10 +301,10 @@ A reviewed MIP-run SHALL be closed as one of:
 
 |  | Working rule | Add a mechanism to an existing suite *variant* | Introduce a new mechanism family + suite |
 |---|---|---|---|
-| **Scene** | Mechanisms evolve: new stages appear, methods mature, and planning records need to remain citeable. | A team wants an additional “stage” in a characterization pipeline, but does not want to mutate the kernel suite. | A new domain needs a mechanism family or species not yet present in any existing mechanism-profile cluster (for characterization: `A.19.*`), plus a suite that composes several distinct mechanisms with a P2W hook. |
-| **Definition-locus assignment** | Each changed item has one governing definition. Make the change there. | 1) Add the introduced `U.Mechanism` episteme under the mechanism-subject pattern. 2) Add a suite variant under the suite-subject pattern. 3) Pin the variant in one WorkPlan. 4) Wire the variant through a `GPatternExtension`. | 1) Add the new operation-family declaration and archetypal grounding under the subject pattern. 2) Add `A.6.7.<FamilyKey>` describing the suite. 3) State suite-specific planned values inside one WorkPlan. 4) Add SoTA packs and wiring modules. |
-| **Resolvable target first** | No suite treats a dangling designator or reservation stub as an introduced mechanism. | Create the reservation stub or introduced mechanism target first; add only an introduced mechanism to admitted suite membership. | Create each mechanism target first; then publish suite membership by `MechanismDeclarationRef` with resolvable editions. |
-| **Suite discipline** | Suites are descriptive: membership, conditions, pins, protocols; not mechanisms and not gates. | The variant’s `suite_protocols` names the new stage; check that the stage can take the preceding outputs under the selected conditions. Publication and telemetry remain outside the suite. | The new suite defines shared conditions and allowed pipelines and tests the transfers under §4.6 without duplicating mechanism semantics. |
+| **Scene** | Mechanisms evolve: new stages appear, methods mature, and planning records need to remain citeable. | A team needs a further stage in an existing suite variant without changing the kernel suite. A declared mechanism outside the variant already supplies the operation. The team also wants the choice fixed in a plan and bound for execution. | A new domain needs a mechanism family or species not yet present in any existing mechanism-profile cluster (for characterization: `A.19.*`), plus a suite that composes several distinct mechanisms with a P2W hook. |
+| **Definition-locus assignment** | Each changed item has one governing definition. Make the change there. | 1) The target in the next row already exists. Resolve the declaration and its edition. 2) Add that member and its step to the variant at the suite definition. 3) Pin the variant in one WorkPlan. 4) Bind the chosen method through a `GPatternExtension`. | 1) Add the new operation-family declaration and archetypal grounding under the subject pattern. 2) Add `A.6.7.<FamilyKey>` describing the suite. 3) State suite-specific planned values inside one WorkPlan. 4) Here the team also publishes a synthesis and binds it for use, so add the corresponding SoTA packs and wiring modules. |
+| **Resolvable target first** | No suite treats a dangling designator or reservation stub as an introduced mechanism. | Resolve the existing declaration in the required edition. Admit the mechanism only if it has been introduced. A reservation alone leaves membership open. | Create each mechanism target first; then publish suite membership by `MechanismDeclarationRef` with resolvable editions. |
+| **Suite discipline** | Suites are descriptive: membership, conditions, pins, protocols; not mechanisms and not gates. | Add the stage to the variant’s `suite_protocols`. Here the protocol must provide a receiver for every admissible output of the preceding stage. Can the new stage take them all? If it cannot, who may choose a receiver, and can that person or system choose one in time that accepts every output still possible on the information available (§4.6)? Publication and telemetry remain outside the suite. | The new suite defines shared conditions and allowed pipelines and tests the transfers under §4.6 without duplicating mechanism semantics. |
 | **P2W planning-to-work boundary** | One exact WorkPlan is the planning record; §4.7 governs its declaration-local rows, while the execution evidence may establish some or all of the values actually used. | The WorkPlan pins the chosen suite variant and any method or specification references; use declaration-local rows only for existing members under A.15.3. No row carries launch values or decision logs. | Declaration-local rows for existing members under A.15.3 state planned fillers and pins that downstream flows cite through the exact WorkPlan edition. |
 | **SoTA updates** | A new method need not change the kernel. Who chose it and what remains to be bound? | Here the requester chooses. The plan fixes the scoring method by an edition-pinned reference. The `GPatternExtension` binds that method for execution. The kernel definition still applies. A method change calls for checking both plan and wiring. | The family ships method packs and wiring modules; the identity-bearing content of each introduced `U.Mechanism` remains at its mechanism-subject pattern. |
 
@@ -372,7 +372,7 @@ Authors can follow the protocol without tooling. The stable mapping from each ch
 | Source-informed method evolution needs recoverable grounds and a stable owner for mechanism meaning. | Use G.2, G.10 and G.11 when synthesis, release or refresh is current. A source reference can suffice for a bounded choice; a selected pack retains its own requirements. For example, SLSA v1.2 illustrates provenance and attestation, RO-Crate 1.2 illustrates research-package publication, and the 2024 QDax paper illustrates QD-library practice. A domain claim may need a different source, such as a survey of that domain. Use the source and edition on which the claim depends. | Retain the source or pack contribution and apply the affected refresh or shipping rule. Edit the mechanism-subject definition when its meaning changes. | Hiding a semantic change in wiring or requiring unused packs and plans for a sufficient definition repair. |
 | Open-ended and set-valued method evolution may return candidate sets, archives, or selector outputs. | C.18, C.19, and G.5 preserve set-return and selection boundaries; MIP must not force one approved mechanism too early. | Keep candidate mechanisms, selected sets, abstain/reject states, and archive semantics in their receiving loci until a mechanism-governing definition is selected for introduction. | Collapsing open-ended exploration or selector output into one prematurely approved mechanism. |
 | Mechanism-related refresh uses explicit pins and trigger kinds rather than restating method semantics. | G.11-style refresh uses edition pins, policy pins, `PathSliceId`, and RSCR trigger kinds; refresh wiring enables comparable reruns but does not redefine the method. | When a mechanism change affects refresh, name the pins and RSCR trigger kinds and keep method semantics in the mechanism or SoTA-pack locus. | Letting refresh wiring become a second method definition. |
-| Stable identifiers and modular vocabularies preserve reference continuity. | Names, aliases, lexicons, and stable identifiers preserve citeability; they do not establish mechanism law, admissibility, evidence, or gate fit. Mechanism meaning and admissibility belong in definitions, signature, law, and admissibility patterns, suite boundaries, SoTA packs, and wiring modules according to their exact use named by value. | Use alias docking and lexicon updates to preserve references, then return mechanism meaning to the definition that supplies it. | Treating ontology or vocabulary modularity as sufficient mechanism introduction. |
+| Stable identifiers and modular vocabularies preserve reference continuity. | Names, aliases, lexicons, and stable identifiers preserve citeability; they do not establish mechanism law, admissibility, evidence, or gate fit. Trace each operation and its admissibility conditions to the A.6.1 declaration. A suite can constrain their joint use. A pack can justify a choice and a wiring module can bind it (§§4.6–4.8). | Use alias docking and lexicon updates to preserve references, then return mechanism meaning to the definition that supplies it. | Treating ontology or vocabulary modularity as sufficient mechanism introduction. |
 
 ### E.20:12 - Relations
 

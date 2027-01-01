@@ -7,7 +7,7 @@
 
 **Use this when** an observation may affect a strategic premise, comparison, rule or commitment, or a commitment needs an observation in time for a possible response. The immediate task may be to establish what happened or what the evidence still supports. Use the applicable rule and authority when a response is required.
 
-A service trial may approach a shared-capacity limit before its next review. A cost estimate may invalidate the reason for further inquiry. A new opportunity may matter even though every existing indicator is green. Conversely, an alarming news item may concern a market the chosen direction does not serve. Establish what the information supports and which premise or decision, if any, it affects.
+When choosing what to monitor, look beyond the indicators already being tracked. What change could upset the comparison or reveal an alternative? Trace what would differ to a source that could show it in time (§4.2). Establish what that information supports and which premise or decision, if any, it affects (§5.1, §5.3).
 
 Within strategy, this method connects a signal to the premise, comparison or commitment it could affect. Return the supported finding or, where a response is required, identify or apply the authorized continuation. Routine process control, source maintenance, emergency response and implementing an organization change use their own methods.
 
@@ -56,9 +56,9 @@ Distinguish three uses a signal can have in a response.
 - A **reconsideration condition** requires a named judgement to be reopened.
 - An **authorized response rule** permits or requires a specified action when its established conditions hold.
 
-Establish the basis for the threshold and the authority of any rule that makes crossing it actionable.
+To propose a warning threshold, start with a commitment at risk or a choice that could close. What could we detect while there was still time to act? Try a level of that signal. Include the delay before the next reading and the time needed to interpret it and respond. Which changes could go unnoticed until too late? Which warnings would cost us an opportunity unnecessarily? Check both sides of the threshold and equality if possible. Establish the basis for the threshold and the authority of any rule that makes reaching or crossing it actionable.
 
-Allow for observation, interpretation and response delay. If an allocation is fixed on Monday morning, a report arriving that Friday is too late to inform it. For prospective action, obtain an observation or qualified proxy in time, seek any required change to the commitment, or explain why timely follow-up is infeasible. A later report may still establish what occurred.
+When action may be needed, work back from the time allowed for it. Check whether acting at the deadline counts. Allow time to observe, interpret and respond (§5.1). For prospective action, obtain an observation or qualified proxy in time, seek any required change to the commitment, or explain why timely follow-up is infeasible. A later report may still establish what occurred.
 
 Establish the necessary access, assignments and resources. State the effect of a missing observation and the arrangement's end or review condition. Before relying on an observation service, check that it can provide the result under those conditions.
 
@@ -73,9 +73,9 @@ Meet any requirement to obtain or verify the evidence. Use an adequate existing 
 If the question is to compare the proportion of customers or participants who took a defined step, derive the population and period from the requested comparison or the decision it will support. Use the permitted evidence as follows.
 
 1. Name the event and counted unit. A visit, account, person and paying organization can give different answers. State what counts as the event, such as a first paid order, rather than treating every recorded interaction as success.
-2. Establish who is eligible and when each unit can contribute to the measure. A contract may cover all active accounts in a calendar month. For conversion within twenty-eight days of registration, group entrants by a relevant common entry rule and allow each its defined follow-up. People grouped by that entry rule form a cohort. Preserve differences in offer, eligibility, channel and exposure that matter to the conclusion.
+2. Establish who is eligible and when each unit can contribute to the measure. For a common calendar period, use the eligibility rule for that period. For an interval measured from entry, group entrants by a common entry rule and allow each its defined follow-up. Units grouped by that entry rule form a cohort. Check the period actually observed for each. For a shorter comparison, use the records to determine which eligible units met the event criterion within their own shorter intervals. Identify any outcomes the records still leave open (§5.4). Preserve differences in offer, eligibility, channel and exposure that matter to the conclusion.
 3. Determine what the evidence establishes about the numerator and denominator together. If the unit is a customer, count each eligible customer once in the denominator, including customers who did not take the defined step. Count those who did take it once in the numerator. Preserve what is genuinely unknown about outcomes or eligibility. Reconcile the counts with source events where the requested account or decision requires it.
-4. Give the counts, fraction and observation period when an exact rate is due. With no eligible cases the rate is undefined. For a threshold decision, bounds on the possible rates may already establish the answer. If eligibility or outcomes are uncertain, start from the cases that could qualify, including any missing from the event log. For each account consistent with the evidence, count eligible units and successes together (OCE.13 §4.2). A possible empty group limits any claim about its rate. Compare readings under compatible definitions and state the effect of any material gaps. Totals still matter for work, cash and authorized limits.
+4. Give the counts, fraction and observation period when an exact rate is due. With no eligible cases the rate is undefined. For a threshold decision, bounds on the possible rates may already establish the answer. If eligibility or outcomes are uncertain, start from the cases that could qualify, including any missing from the event log. For each account consistent with the evidence, count eligible units and successes together (OCE.13 §4.2). If no account fits, check the evidence and definitions again. A possible empty group limits any claim about its rate. If every remaining account has a positive eligible count, check a minimum required fraction as follows. In each account subtract the required fraction times its eligible count from the number of successes. A nonnegative result in every possible account establishes that the rate reaches the threshold. A negative result in every account rules it out. When comparing groups, count both within each account, respecting any links between their missing records. Compare readings under compatible definitions and state the effect of any material gaps. Totals still matter for work, cash and authorized limits.
 
 The groups provide a descriptive comparison. Selection, conditions and other differences between groups can affect the observations. Use C.16 for measurement interpretation and comparability. To attribute an effect to the changed product, use a qualified causal result under C.28, or consider a bounded comparison through STR.7 if the stronger answer warrants it. To claim practically equivalent outcomes, check that the supported differences, allowing for uncertainty, lie within the agreed tolerance.
 
@@ -176,7 +176,7 @@ Sunk effort can favour continuation, while fear of being late can favour prematu
 
 ### STR.12:9 - Consequences
 
-Follow-up can establish what the observation means, which premise or conclusion it affects and the conditions under which existing work can continue. When a response is due, state what is paused or needs a new decision and who may act.
+Follow-up can establish what the observation means, which premise or conclusion it affects and the conditions under which existing work can continue. When a response is due, state what the finding calls for, who can act and on what authority. Identify any decision still needed (§4.4).
 
 Budget for interpretation and for any response the question or rule requires. If the promised observation cannot be obtained in time, identify the resulting limit on the commitment.
 
@@ -200,7 +200,7 @@ A revisable strategy need not be constantly revised. Preserving a qualified deci
 - **STR.9–STR.11** supply relevant comparisons and commitments. Reconsider only the part affected by the signal.
 - **PSDA.15** supplies an applicable follow-up arrangement and qualified decision-support return.
 - **C.16 and C.28** distinguish measurement construction and comparability from support for a causal use; **STR.7** supplies a bounded experiment design when further evidence is worthwhile.
-- **C.11.DUA** bounds any proposed further evidence demand by its attainable contribution to the requested result and its full burden.
+- **C.11.DUA** helps compare the attainable contribution of further evidence with its full burden. Obtain any evidence still due (§4.3).
 - **A.10 and A.10.1** govern actual source reliance and, when needed, discovery of multiple affected uses; they do not choose the strategic response.
 - **STR.13** receives a material question about choosing or maintaining methods for strategic work, while direct operating, emergency and organization-change Methods retain their work.
 

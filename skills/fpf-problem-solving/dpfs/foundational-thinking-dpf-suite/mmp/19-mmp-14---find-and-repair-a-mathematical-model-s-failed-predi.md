@@ -37,7 +37,7 @@ The working problem is to construct a comparison that can expose the relevant mi
 
 ### MMP.14:4 - Solution
 
-**Choose a consequential discrepancy → construct comparable predictions → locate the mismatch → change the implicated assumption → recalculate and compare the consequence → return the warranted use.**
+**Choose a discrepancy that could affect the use → compare like predictions and records → trace any mismatch → if a repair is justified, recalculate and compare its consequences → return the supported use or the remaining uncertainty.**
 
 #### MMP.14:4.1 - Choose the prediction and the discrepancy together
 
@@ -99,7 +99,7 @@ Then formulate a small number of plausible revisions. Show the changed mathemati
 
 | Located feature | Possible construction to examine |
 | --- | --- |
-| Residual means vary with an omitted input | Replace $m_0(x)$ by $m_0(x)+b\thinspace h(x)$, with a subject-admissible function $h$; estimate $b$ and recalculate the relevant conditional response. |
+| Residual means vary with an omitted input | For an omitted input $z$, try $m_0(x)+b\thinspace h(x,z)$ with a subject-admissible $h$. Estimate $b$ where the records support it and recalculate the conditional response. If $z$ will be missing at prediction time, average over its law given the information then available or qualify the forecast (§4.2). |
 | Dispersion varies by input while the mean remains adequate | Replace constant error scale by a positive function $s(x)$; compare conditional spread and the receiving tail probability. |
 | Residual sequences have dependence absent from the model | Model joint errors. A covariance can suffice for the variance of a sum. For tail risk, derive the block or horizon law, for instance from a recurrence $e_t=\rho e_{t-1}+\eta_t$ with specified initial and innovation laws. |
 | Available records exclude outcomes the prediction includes | Change the recording or selection component using the established inclusion rule; predict the retained records, keeping the latent law separately visible. |
@@ -247,9 +247,9 @@ Comparable predictions cost work. Adaptive repair consumes assessment informatio
 
 ### MMP.14:10 - Architectural Rationale
 
-B.5.TC aligns competing accounts; B.5.RR carries a changed premise into its consequences. Here the practitioner constructs a conditional discrepancy distribution, a predictive replication or a withholding scheme as the prediction requires.
+B.5.TC aligns competing accounts; B.5.RR carries a changed premise into its consequences. Here the practitioner constructs a comparison sensitive to a failure of the prediction in use. A direct comparison of bounds can suffice. For statistical predictions, §4.2 gives ways to condition, replicate or withhold records.
 
-MMP.13 determines inference under a model. This method examines where that model fails a needed prediction and changes a component before inference is repeated. MMP.7 prevents a change in recording from being mistaken for a change in the subject. MMP.11 supplies admissible replacement relations, while the subject method determines what those relations purport to represent.
+MMP.13 determines inference under a model. This method examines where that model fails a needed prediction and whether a component needs changing. A narrower use can remain sound without refitting. MMP.7 prevents a change in recording from being mistaken for a change in the subject. MMP.11 supplies admissible replacement relations, while the subject method determines what those relations purport to represent.
 
 A discrepancy alone leaves its cause open. Compare the conditional predictions, reproduce the selection rule or bound the numerical error to locate the failure.
 

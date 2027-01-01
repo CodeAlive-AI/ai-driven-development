@@ -56,7 +56,7 @@ Use CB.10's current account or a bounded inquiry to identify what is worth conti
 
 Follow one consequential use through the contributions it depends on. Check the others for different dependencies and demands they can place on the same contributors at once. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
 
-Use [C.36.RP (FPF C.36.RP:4)](../../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
+Use [C.36.RP (FPF C.36.RP:4)](../../../sections/09-part-c---kernel-extension-specifications/157-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
 
 Include relationships whose continuation requires willing participation. Ask who wants to remain in contact and through what arrangement. Preserve an available way to reconnect where people agree; do not treat a copied membership list as a renewed relationship.
 
@@ -77,7 +77,7 @@ For a new aim, start with what participants would like to do, compare it with wh
 
 Compare benefit, burden, timing and transition loss with the parties affected. Include retaining the arrangement when its difficulty can be repaired. Include ending when no worthwhile and feasible continuation is available. Growth, retention of every participant and a larger institution are not universal completion conditions.
 
-Separate a promising alternative from a provided one. A person interested in taking over may still lack time, capability or resource permission. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed support ends, revise what you can offer and tell people relying on it. For an existing commitment, establish what the parties can still deliver and use the terms of the agreement to settle any change.
+Separate a promising alternative from a provided one. A prospective successor may still lack time, capability or permission to use the resources. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed support ends, revise what you can offer and notify those relying on it. Where possible, give them time to adjust. For an existing commitment, establish what the parties can still deliver and use the terms of the agreement to settle any change.
 
 [ECO.9 (ECO.9:4)](../../eco/20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md#eco94---solution) develops a change to economic rules through the practices people can actually perform, including entry, exit, transition burdens and wider dependencies. Use it when those rules are the obstacle. [OCE.14 (OCE.14:4)](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce144---solution) supplies a needed organisational revision.
 
@@ -95,9 +95,9 @@ Recover rights and permissions for the material that will move. Public instructi
 
 If a common resource remains after separation, agree its access, upkeep, decision and dispute arrangements through ECO.7 and the applicable mandate. If those terms cannot be made workable, choose a different resource or narrow what the groups share.
 
-#### CB.11:4.5 - Transfer through receiving use
+#### CB.11:4.5 - Establish what transfers and check the uses promised
 
-Provide the chosen receiver with the contributions their work requires. This can include explanations, tools, access, contact with a qualified practitioner and a way to obtain corrections. Preserve the conditions under which a method or resource can be used; the recipient needs to recognise when it is unsuitable.
+Provide the chosen receiver with the contributions their work requires. This can include explanations, tools, access, contact with a qualified practitioner and a way to obtain corrections. For each use to be retained, start with what that user can still find and do once the old route closes. Follow the remaining instructions, permissions and help through the work, including how to recognise when a method is unsuitable. Could the same handover keep all the promised options open until their users can choose? Compare the demands that can arise together (§4.2). Check also whether someone following the new instructions could act outside the conditions that justified the advice. Restore the needed distinction or step, find another way to do the work or return the unresolved issue for a decision (§4.3).
 
 For a transfer that takes effect on an agreed act, establish that act and its scope. When the order includes a demonstration of capability or continuing service, follow the receiver’s work under the new conditions. An organiser may run a meeting and respond to an access problem. An independent user may find the guide, apply the instruction and obtain a needed correction.
 
@@ -123,7 +123,7 @@ Close the promised work at the scope achieved. An activity can end successfully 
 
 After a transition, use returns sufficient for the decision through CB.10. Can the next host obtain the necessary help? Can independent users still find and use the practice? Did separation remove the conflict or merely move an unresolved shared-resource burden?
 
-Compare the result and cost with the choice. Revise the activity, provide a missing contribution or end the trial when its grounds fail. Preserve the distinction between a successful first use and continuation across later people or time; C.36 supplies the broader cultural question and its evidence requirements.
+Compare the result and cost with the choice. Revise the activity, provide a missing contribution or end the trial when its grounds fail. Preserve the distinction between a successful first use and continuation across later participants or over time; C.36 supplies the broader cultural question and its evidence requirements.
 
 Revisit the arrangement when purpose, support or context changes again. The Guidebook's context-oriented development can reveal a new external constraint, partner or way to contribute. It can justify collaboration, challenge to an external condition or a different local agenda. It does not require the community to approximate a universal ideal of maturity.
 
@@ -180,11 +180,11 @@ For the intended transition or ending, establish that:
 - The chosen continuation, pause, transfer, separation or ending has feasible provision and stated accepted losses.
 - Successors and other contributors have accepted their work and its limits.
 - Material, access and shared resources move only through applicable permissions and arrangements.
-- The agreed condition of transfer has taken effect for the claimed rights or work. Where the question concerns continuing use, it is supported by the receiver’s performance.
+- The agreed condition of transfer has taken effect for the claimed rights or work. For continued availability, establish how users can still obtain and use the contribution (§4.5). For actual continued use, establish what receivers did over the period claimed.
 - Current obligations and the old arrangement's remaining resources have an effective disposition.
 - People can discover what remains available, and later observation is bounded to a live question.
 
-A first use can establish a particular performance. For a transfer of responsibility, establish the allocation in force when it occurred. For a change in a population’s practice, identify the people and uses covered and the grounds for that conclusion.
+A first use can establish a particular performance. For a transfer of responsibility, establish the allocation in force when it occurred. For a change in a population’s practice, identify the practitioners and uses covered and the grounds for that conclusion.
 
 ### CB.11:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -224,7 +224,7 @@ The comparison concerns the work needed to carry a useful contribution through c
 
 Guidebook source: [second-edition text](https://www.wenger-trayner.com/wp-content/uploads/2024/03/24-02-21-CoP-guidebook-second-edition-final-2.pdf), published at the 2024 URL, under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). This method adapts the guidebook’s distinctions. The worked cases were constructed for this publication.
 
-The useful answer is a choice tied to present work and viable transition, supported by observation of what receivers can obtain. Historical programme stories can suggest alternatives; the current permissions, provider conditions and willing contributions determine whether a particular continuation is available.
+Base the choice on what users still need and which continuation or ending the parties can provide. Establish when and how rights, resources and duties pass to others or commitments end. For a claim about delivery, trace what recipients actually obtained. Historical accounts can suggest alternatives. Current permissions, provider conditions and willing contributions determine what is feasible.
 
 ### CB.11:12 - Relations
 

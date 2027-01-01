@@ -14,7 +14,7 @@
 
 **What this buys.** A short identity-first repair from overloaded prose to one or more direct claims with participants and, when needed, PatternID locators for their definitions or tests—or to an explicit blocker when a needed predicate is absent.
 
-**What changes in practice.** Name the entity, the relation and its participants, and the rule that defines or tests the claim. Include what the reader needs to answer the question or make the decision. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
+**What changes in practice.** For a claim about the whole, start from the contribution at issue and find what the rules count together as one thing (§4.2). For a claim of completeness, work back from what the recipient must obtain to what would have to be covered (§4.5). Name the relevant participants, relation and rule. Add a blocked-inference guard only when its rejected reading has an independent local ground, is plausible for the intended reader, and changes truth, understanding or use; use the smallest clear correction under F.19.
 
 ### A.6.H:1 - Problem frame
 
@@ -47,7 +47,7 @@ Without identifying the objects, the following failures recur:
 8. **Integrity collapse.** A measured characteristic, security or data-integrity term, evidence report, assurance claim, and structural-whole claim are all forced through mereology.
 9. **Change-by-vocabulary.** Generic verbs such as *recompose*, *rephase*, or *recomplete* replace the changed object and direct changed relation.
 
-The practical failure is non-decidability: another reader cannot tell which object is at issue, what relation is claimed, what evidence would bear on it, or which stronger use is blocked.
+Trace the statement through the use in question. If different objects or relations fit the wording and the available conventions, compare what would count as evidence and what each reading warrants (§§4.2–4.5). A conclusion that changes with the reading needs further grounds.
 
 ### A.6.H:3 - Forces
 
@@ -77,7 +77,7 @@ Return the applicable results together. A missing rule for one claim can leave a
 2. the next action for each remaining measurement, evidence-use, episteme, publication, Method, plan, Work, production, or completion question: apply the named rule when its entry holds, or stop when no such question remains;
 3. an A.6.RCD `missing-governor[...]` result naming the participants, proposed predicate, affected use, and absent definition, applicability, or occurrence-identity rule. Name a future pattern or declaration need only when one is identifiable.
 
-When evidence cannot yet select among several readings, keep the candidate objects, discriminating questions, and affected receiving use explicit in ordinary prose. Under an already known rule, missing case facts leave the claim unknown; contrary facts can support a negative result. Neither is a missing-governor result. An ordinary shared note may hold the alternatives, keeping each separately recoverable. Its contents may supply claims or grounds, but its presence alone establishes no whole, relation occurrence, identity, coverage, assurance result, or new kind.
+When evidence cannot yet select among several readings, keep the candidate objects, discriminating questions, and affected receiving use explicit in ordinary prose. With a known rule, check what the available facts still allow. If at least one arrangement fits, apply the rule across the possible arrangements. They may all establish coverage, all rule it out, or leave it open (§4.5). The same test applies to a claim about the whole or its parts. If none fits, revisit the rule and the facts. A gap in the facts differs from a missing rule. An ordinary shared note may hold the alternatives, keeping each separately recoverable. Its contents may supply claims or grounds, but its presence alone establishes no whole, relation occurrence, identity, coverage, assurance result, or new kind.
 
 #### A.6.H:4.2 - Recover objects and relations
 
@@ -111,7 +111,7 @@ If several readings remain possible, compare what each supports for the question
 | Intended claim | Required test and subject pattern | Typical non-inference |
 | --- | --- | --- |
 | Physical or structural component | Identify both entities, the direct `ComponentOf` predicate, boundary relevance, and obtaining facts under `A.14`/the structural pattern. | Diagram containment or removal from a list does not establish component parthood. |
-| Conceptual or content constituent | Identify the episteme or publication-unit whole and the constituent under `A.14`. Keep the described referent separate. | A section in a file is not therefore a component of the described system. |
+| Conceptual or content constituent | Identify the episteme or publication-unit whole and the constituent under `A.14`. For a claimed contribution to an argument, trace a conclusion back through the inference to the content used. Establishing that the content occurs in a publication answers a different question. Test indispensability only if claimed, considering other admissible derivations. Keep the described referent separate. | A section in a file is not therefore a component of the described system. |
 | Measured portion | Name the whole, portion, extensive measure μ, compatible unit, additivity/non-overlap rule, and boundary under `A.14`. | A percentage, share, or smaller numeral does not make a structural component. |
 | Collection belonging | Name the collection, its identity rule, the entity said to belong, and the collection's own rule for when belonging begins and ends. | Belonging alone is not transitive parthood and does not make an acting collective system; neither does it prohibit a separately grounded part relation. |
 | Proper temporal restriction of an enduring individual | Check that A.14 §5.2 admits the subject and apply its identity rule. Then use `PhaseOf(x,y)` only when `x` is the same `y` restricted to a proper interval. Ordinary restrictions may nest or overlap. Coverage and non-overlap apply only to a separately selected exhaustive partition under A.14. | A timestamp, state label, or changed property alone does not create a phase object. |
@@ -274,14 +274,14 @@ Apply B.3 only when a named assurance claim and assurance use are current. Evide
 
 | Benefits | Costs and mitigations |
 | --- | --- |
-| Decidable disagreements | The practitioner must name the subject and receiving use before arguing about the word. |
+| Identifying what could settle a disagreement | The practitioner must name the subject and receiving use before arguing about the word. |
 | Local repair | One sentence may become several direct claims; stop after the claims the receiving use needs. |
 | Separate rule sources | Mereology, episteme identity, Work, measurement, evidence, publication, and assurance retain their distinct rules. |
 | Honest uncertainty | Retain open readings and the conclusions each supports. A decision can proceed on a common sufficient ground. Return to the distinguishing question where the result or required explanation depends on it. |
 | Reusable evidence-use claims | Recognition facts and evidence-use claims can be checked independently; B.3 assurance applies only for a named assurance claim and use. |
 | Less ontology by wording | Familiar trigger words no longer mint kinds, relations, structures, or lifecycle objects. |
 
-The practical test: **if “whole” matters, name the thing, the relation, and what the reader may do with the claim.**
+**If “whole” matters, try changing a part or obtaining its contribution elsewhere. Would it still be the same whole (§4.2)? If the question is whether the result is complete, check the coverage and the connections needed for that use (§4.5).**
 
 ### A.6.H:10 - Rationale
 

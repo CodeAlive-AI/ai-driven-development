@@ -13,7 +13,7 @@ Use C.2.P when an unresolved distinction keeps the reader from selecting or safe
 **First useful move.**
 
 1. Say what the sentence is doing: defining, claiming, instructing, comparing, locating a source, describing a publication, or supporting a project use.
-2. Try the sentence in the work it guides. Compare what the wording and its source establish with what that work requires. A technician can confirm that an entry matches the report even when the planner still lacks enough information about the pressure rise to decide whether to schedule an inspection (§4.1.3). Resolve dependent ambiguities together.
+2. Try the sentence in the work it guides. Compare what the wording and its source establish with what that work requires. A match can settle transcription while leaving the inference open (§4.1.3). Resolve dependent ambiguities together.
 3. Rewrite directly or take the remaining claim to the pattern that governs it. Check completion under §4.6.
 
 **Not this pattern when.** If the receiving pattern and its field at issue are already recoverable, apply that pattern directly. A clear ordinary phrase needs no C.2.P record. Use A.6.P for a relation problem whose publication or source-expression side is already clear, F.18 for a stable reusable name, A.7 for EntityOfConcern-description-carrier separation, E.17 for reader-facing publication of an accepted account, and E.24.PUB for publication-occurrence, form, or carrier distinctions.
@@ -42,7 +42,7 @@ The immediate cost is that engineers and FPF authors start making action, eviden
 
 An author, reviewer or engineer-manager can repair one expression in a pattern or project text while keeping its meaning and the work the reader needs to do. Recover the kind and relations before choosing the words. A statement about applying an FPF pattern may leave the project's facts to be established.
 
-**When is the repair enough?** Read the passage with the sources its recipient can use. Can the reader recognize the working situation, see why it matters and make the first useful move? Can they use this premise in the argument and tell which other grounds they need? Judge an example by the step it helps the reader follow (`E.7 §4.1`).
+**When is the repair enough?** Start with the work as the practitioner knows it before seeing the answer. Trace the clues in the passage and accessible sources to the situation, the reason to act and the first move. Use only the knowledge and operations the practitioner can count on. Show how the stated premise enters the argument and which other grounds are still needed. Judge an example by the step it helps the reader follow (`E.7 §4.1`).
 
 Where both registers apply, recover the Tech interpretation of each claim in the Plain account (`E.10:6.2`). Ordinary metaphors can stay light. Recover every consequential claim through the named kind, relation, pattern, project reference or use decision (§4).
 
@@ -179,9 +179,9 @@ Recover the source expression and the selected episteme. Add the publication occ
 
 **What did “checked against the original” establish?** Start with the premise the recipient needs. What could still be wrong if the reported check succeeded? Recover the actual comparison (A.10 §§4.2–4.3). Whose choices determined the inputs and rule? Who implemented the rule and who ran the comparison (A.15 §4)? From the inputs and operations, did the check cover signs, interpreted quantities or claims? To credit a decision, find what the decision maker used (A.10 §4.6). State just the check you can establish.
 
-**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, trace the difference to a condition in the rule and request the missing fact or comparison from the source. For a report, check what the source actually says about the requested fact. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
+**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, try the same action under every remaining reading. One action warranted throughout can settle a request for any acceptable action. If a choice is to remain open, can the chooser still recognise and take each promised option when the time comes, after the same preparation? For a report, check what the source actually says about the requested fact. Where readings differ in a way that still matters, trace the difference to the condition in the rule. For a threshold on a difference, hold a known term fixed and solve the inequality for the missing term. If both vary, try moving them together as their source permits. A shared error may cancel. To settle that threshold alone, ask which side the difference falls on if both sides remain possible. Count equality on the side the rule specifies. Reporting the original value or explaining a past choice may still require a return to the source.
 
-For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
+For the inspection decision, see §5.3. There the heading determines whether a second reading matters. Even then a bound can suffice.
 
 Follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, seek another observation, derivation or bound applying to the same conditions, or limit the conclusion ([C.2.1 §4.0.4](02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c21404---connect-the-claims-with-their-subject-and-grounds)). When the task was only to check the transcription, the match can finish it.
 
@@ -267,7 +267,7 @@ Apply the direct pattern as soon as its contribution is clear. Resolve any remai
 When this pattern is applicable, do not restart from word taste. Keep any `E.10` cue or routing result as input and recover source-expression clarification, FPF-governed use, current episteme-publication relation set, use disposition, and remaining reader use.
 
 #### C.2.P:4.3 - Current Preferred Vocabulary
-Use `PublicationUnit` when the reader inspects a bounded unit inside a publication. A person or an AI agent can perform that inspection.
+Use `PublicationUnit` when the reader inspects a bounded unit inside a publication. For example, a person, an AI agent or a review team can perform that inspection.
 Do not use it for UI behavior, carrier behavior, front-end behavior, file identity, dashboard behavior, or export behavior; use `A.7`, specific carrier or front-end wording, or the applicable named FPF pattern instead.
 
 Use the current cluster names directly: `PublicationUnit Stability Discipline`, `Local Head Restoration`, and `PublicationUnit Primary-Subject Discipline`.
@@ -279,7 +279,7 @@ For `describedEntity`, `DescribedEntityRef`, `primary described entity`, `Entity
 
 Use `EntityOfConcernSlot` only while inspecting the exact reusable C.2.1 constitution `RelationSignature`; it is not an episteme field. If no claim-bearing episteme or same-individual `U.View` is current, use a non-claim-bearing kind named by value or plain `topic` or `subject` instead of inventing an `EntityOfConcernRef`.
 
-**What is the section about?** In the example in §4.1.3 a section on scheduling may quote a report about the pump. Its subject is the schedule. A section about that pump presenting the report’s claims meets both conditions in §4.2.1. An index entry for that pump may carry none of those claims. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
+**What is the section about?** Find the question the section addresses for its reader and trace what the section explains or establishes. Compare its main subject with that of the account it presents (§4.2.1). A section explaining when to schedule an inspection can use a claim about a pump (§5.3). A section explaining the pump’s behaviour can present that very claim about its main subject. An index entry may carry no such claim. Use `publicationUnitPrimarySubject` for the separate reading question in E.17.AUD.OOTD. It can designate the same entity under that pattern's conditions.
 
 Use ordinary `topic`, `subject`, or `local referent` when those words preserve the distinction needed by the receiving use; use the defined technical designation when episteme constitution or another direct subject rule depends on it. Preserve the applicable register requirements of E.10.
 
@@ -303,7 +303,7 @@ Keep any E.10 cue or routing result as input. Apply C.2.P only while a source-ex
 
 Use this mode for the ordinary case. Rewrite the sentence; add a reason or non-use boundary only when it changes interpretation or action. No row or note is required.
 
-When the intended function is navigation, “The note helps the reader find section 4.2” is a sufficient result. Stop.
+For navigation, name the destination the note helps the reader find (§5.0.1). Stop when that settles the request.
 
 ##### C.2.P:4.5.2 - Compact row
 
@@ -374,7 +374,11 @@ The wording alone leaves the kind of help open. Here the note appears beside a c
 - project-side publication: dashboards, explanations, cards, documents, front-ends, rendered files, and generated summaries used around evidence, work, gates, decisions, assurance, or methods;
 - external source-expression clarification: seminar fragments, papers, reviews, standards, and tool outputs being clarified before possible FPF use.
 
-For a project reader deciding whether a screen authorizes launch, use the display-and-decision case above. For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
+For a project decision, trace the reported result to what produced it. Check what the applicable rule lets this participant do on that result (§5.0.2). For pattern guidance, try the step the reader must take and check which grounds the cited pattern supplies and which the project must supply (§4.6). For an author drawing on a paper, identify the claim taken from it and the use the paper’s evidence supports. The reader’s question determines which distinction to recover.
+
+#### C.2.P:5.3 - Which fact would settle the inspection decision?
+
+For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
 
 ### C.2.P:6 - Bias-Annotation
 
@@ -398,7 +402,7 @@ For a project reader deciding whether a screen authorizes launch, use the displa
 | `CC-C2P-7` | Relation precision goes to A.6.P, stable naming to F.18, episteme identity to C.2.1, view conformance to E.17.0, reader-facing publication of an accepted account to E.17, and publication-occurrence, form, or carrier claims to E.24.PUB once that direct branch is known. |
 | `CC-C2P-8` | The wording names a `contributingPattern` only for the concrete definition, constraint, or test it supplies. |
 | `CC-C2P-9` | Slash compounds and lists do not hide an unnamed kind or relation. Examples are marked as examples rather than treated as a complete extension. |
-| `CC-C2P-10` | The final wording remains precise plain language: a cold reader can recognize the situation, take the next action, and see the stop or non-use boundary. |
+| `CC-C2P-10` | Use plain, precise wording. From what the intended practitioner has on first encounter, show how to identify the situation, take the next action and tell when to stop or decline that use (§0.2). |
 | `CC-C2P-11` | Source wording is not forced into FPF vocabulary when no FPF-governed use is recoverable. |
 | `CC-C2P-12` | Source expression, source episteme, publication availability, source-to-use relation, any reverse source-return edge, work-side relation, and physical raw material remain separate. `A.6.P.WMR` or `A.15.4` opens only while its relation or reliance question remains unresolved. |
 
@@ -495,13 +499,13 @@ These internal FPF patterns remain primary:
 | Claim need | Relevant FPF pattern(s) | Alignment with C.2.P | Adoption result |
 | --- | --- | --- | --- |
 | Head-kind discipline | `E.10` | Use head-kind recovery before accepting a phrase. | Adopt. |
-| Stable naming | `F.18` | Run a name card when a reusable head is being minted. | Adopt. |
+| Stable naming | `F.18` | For a durable name, try the candidates in the reader’s own reasoning (F.18 §4.3). Keep the choice and its grounds in the `NameCard`. | Adopt. |
 | Relation precision | `A.6.P` | Recover the predicate, participants, and defining pattern. Add typed declaration, occurrence identity, qualifications, or representation only when the receiving use needs them. | Adopt. |
 | Carrier and EntityOfConcern-description humility | `A.7` | Keep EntityOfConcern, Description episteme, and carrier apart before treating a publication as evidence, work, gate, or authority. | Adopt. |
 | Episteme and publication ontology | `C.2.1`, `E.17.0`, `E.17`, MVPK, `E.24.PUB` | Separate episteme, publication, view, generic publication face, MVPK face under E.17 constraints, publication unit, carrier, and rendering. | Adopt. |
 | Project-side downstream use | `A.6.A`, `A.10`, `A.15`, `A.15.4`, `B.3`, `A.20`, `A.21`, `C.11` | When a publication, display, cue, or explanation is treated as evidence, gate, decision, work permission, method, assurance, or engineering justification, name the applicable FPF pattern and the project-side FPF kind and reference. | Adopt. |
 
-Use the internal patterns above for the particular claim left unresolved. Under :4.6, a repair closes when the intended kind, relation and relevant use condition are recoverable; an ordinary sentence can supply that result. A remaining unrecovered distinction keeps the affected use unresolved under its direct rule, while an understood claim outside the existing FPF account can require a separate framework decision.
+Use the internal patterns above for the particular claim left unresolved. Under §4.6, recover the intended kind, relation and relevant conditions of use. Try the wording in the reader’s work. Can they take the intended step or tell why the grounds fall short? An ordinary sentence can suffice. A remaining unrecovered distinction keeps the affected use unresolved under its direct rule, while an understood claim outside the existing FPF account can require a separate framework decision.
 
 #### C.2.P:11.2 - E.19 Review Profile Carry-Through
 

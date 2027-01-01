@@ -38,7 +38,7 @@ Locate the relevant action or change and identify the body, instrument or materi
 
 Select suitable units for the question. They may be bounded actions, portions of a continuous trajectory, identifiable positions on that trajectory, or relations among several such contributions. Define a start, completion or threshold only when it serves the question. If more than one boundary is plausible, preserve the alternatives or use an interval.
 
-A peak detector reports a peak under its detection rule. To count actions from peaks, use an established correspondence for this passage or check one by aligning the trace with independent evidence of the actions. Look for several peaks during one gesture, gestures without peaks and peaks with no corresponding gesture. Until the match is established, count the peaks as such.
+A peak detector reports a peak under its detection rule. To count actions from peaks, use an established correspondence for this passage or check one by aligning the trace with independent evidence of the actions. Look for several peaks during one gesture, a single peak shared by several gestures, gestures without peaks and peaks with no corresponding gesture. If the correspondence is uncertain, keep the peak count. Can you still count the actions? Consider all ways the peaks and actions could correspond under the timing and technique, including shared peaks, missed actions and extra peaks. If at least one account fits and every one gives the same total, you can report it even when the order of particular actions remains open. Otherwise give the count or bounds the evidence does support (RHY.14 §4.2).
 
 #### RHY.2:4.3 - Preserve the relations that affect the result
 
@@ -50,11 +50,11 @@ Identify whether a relation is observed or proposed. An instruction to align sou
 
 #### RHY.2:4.4 - Try the selection against the question
 
-Use the selected information to answer the question or reconstruct the relevant part of the activity. Build another permitted passage by varying what you left out while keeping the selected information fixed. Check whether it calls for a different reading or action. For a list of attacks try stopping each sound early or holding it to the next attack, where permitted. Check the resulting entrance, rest or other action that the account must guide. Vary omitted features together where they interact. A contrasting example, an existing observation or a trial can make the difference visible.
+Use the selected information to answer the question or reconstruct the relevant part of the activity. Build another permitted passage by varying what you left out while keeping the selected information fixed. Check whether it calls for a different reading or action. For a list of attacks try stopping each sound early or holding it to the next attack, where permitted. Check the resulting entrance, rest or other action that the account must guide. Vary omitted features together where they interact. A permitted change that forces a different answer establishes the loss even without a performance. For a question about what happened, look first for an existing observation. Use a trial for a remaining question it could answer under the trial conditions.
 
-Keep the question and its interpretation fixed while comparing models. One score permits a note attacked at beat 2 to end at beat 3 or 4. A proposed refinement keeps all its requirements and prescribes release at 3. A playable version remains and the formerly permitted release at 4 is excluded. Writing the same release in seconds on a known beat reference can leave precisely the same performances possible. Changing the question from permitted release to how a partner responded calls for another decision about what to observe.
+Keep the question and its interpretation fixed while comparing models. Compare the performances each account allows. A stricter prescription keeps at least one feasible performance, allows none the original excluded and excludes at least one the original allowed. One score permits a note attacked at beat 2 to end at beat 3 or 4. A proposed refinement keeps all its requirements and prescribes release at 3. A playable version remains and the formerly permitted release at 4 is excluded. Writing the same release in seconds on a known beat reference can leave precisely the same performances possible. Changing the question from permitted release to how a partner responded calls for another decision about what to observe.
 
-If the answer could change, recover enough information to settle it or report what remains open. Otherwise the simpler account suffices for this use.
+For a definite answer about a performance or a usable action, establish that at least one passage fits the conditions. For a factual answer, derive what holds throughout the passages still possible. For an action, find one that works throughout. With a finite list, discard an action as soon as a permitted passage rules it out. What remains can be used without learning which passage it is. Where the performer may respond to later cues, keep the same preparation up to the cue and check the permitted continuations with the information then available. Agreement in one contrast suffices only if it covers the alternatives that matter. If the selection leaves a necessary distinction open, recover it or report the limit. Otherwise the simpler account suffices for this use.
 
 For a numerical analysis, keep the rule that produced the numbers. An onset detector's threshold, the treatment of a cycle boundary, or the choice of a perceived rather than physical event can alter the result.
 
@@ -101,7 +101,7 @@ A grid draws attention to discrete positions, an amplitude plot to peaks. A moti
 - Each retained relation has a usable reference and an adequate basis for the claim being made.
 - The treatment of continuity, boundary and order preserves the required discrimination.
 - Proposed variants and observed occurrences remain distinguishable.
-- Anyone who needs this account can recover its meaning and the limits that matter to their use.
+- For each intended use, do the account and the conventions available to that user determine the needed relation or show what is still open (§§4.4–5)?
 
 ### RHY.2:8 - Common Anti-Patterns and How to Avoid Them
 

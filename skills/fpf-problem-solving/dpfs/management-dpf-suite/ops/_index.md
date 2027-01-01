@@ -56,7 +56,7 @@ Use the Readme for worked connections across several operating questions. Use th
 | [OPS.Reference:25](26-ops-reference-25---publication-boundary.md) | Publication boundary |
 | [OPS.Sources:1](62-ops-sources-1---bibliographic-returns-for-shared-sources.md) | Bibliographic returns for shared sources |
 | [OPS.Sources:2](63-ops-sources-2---citation.md) | Citation |
-| [OPS.Application - Cross-Pattern Application](_index.md#cross-pattern-application) | Follow PumpWorks, public-hospital and AI-assisted cases through local coordination, human conditions, service commitments, operating consequences, accounts, Method improvement, quality responses, simultaneous Work and cultural continuation. |
+| [OPS.Application - Cross-Pattern Application](_index.md#cross-pattern-application) | Check which starts and promises can hold together. Trace how a change in readiness, resources, working conditions or evidence affects delivery and what to revise. Follow the test service, hospital and AI-assisted operations for applications. |
 | [Operations Management Principles Framework Sources and Edition Notes](_index.md#operations-management-principles-framework-sources-and-edition-notes) | Find the consulted editions of shared sources and the citation for this publication. |
 
 ## Part I — Bound the Operation and Select Coordination Views
@@ -72,7 +72,7 @@ Use the Readme for worked connections across several operating questions. Use th
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 4 | [OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records](31-ops-3---distinguish-operating-subjects-cases-queues-resource.md) |  Stable  | Which subjects and relations do you need to distinguish in the cases, Work items, queues, resources, events, and records? | OPS.1, OPS.2; FPF A.6.REL, C.2.1; conditional B.2.5 |
-| 5 | [OPS.4 - Keep Current Operating State Recoverable Across Participants](32-ops-4---keep-current-operating-state-recoverable-across-part.md) |  Stable  | Which qualified current claims let named participants decide, resume, and coordinate? | OPS.2, OPS.3; FPF C.2.1, A.10, A.15.8; conditional C.30.LCA |
+| 5 | [OPS.4 - Keep Current Operating State Recoverable Across Participants](32-ops-4---keep-current-operating-state-recoverable-across-part.md) |  Stable  | What can each participant establish in time from current records and other sources? Where doubt remains, how can they decide, resume or coordinate work on the facts and authority they have? | OPS.2, OPS.3; FPF C.2.1, A.10, A.15.8; conditional C.30.LCA |
 
 ## Part III — Admit Demand and Continue Cases
 
@@ -100,7 +100,7 @@ Use the Readme for worked connections across several operating questions. Use th
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 13 | [OPS.10 - Qualify Operating Capacity Under Variability](40-ops-10---qualify-operating-capacity-under-variability.md) |  Stable  | What fits usable resource windows, and what service claim does the variability basis support? | OPS.3, OPS.4; conditional OPS.8, OPS.9, OPS.11; FPF C.16, C.27.TA, C.11.CRC |
+| 13 | [OPS.10 - Qualify Operating Capacity Under Variability](40-ops-10---qualify-operating-capacity-under-variability.md) |  Stable  | What work fits the times when each resource is available for the operations that need it? As arrivals, service times and outages vary, what can we guarantee, forecast or establish for a particular disruption? | OPS.3, OPS.4; conditional OPS.8, OPS.9, OPS.11; FPF C.16, C.27.TA, C.11.CRC |
 | 14 | [OPS.10.1 - Construct and Compare Operating Capacity Models](41-ops-10-1---construct-and-compare-operating-capacity-models.md) | Stable | Which service model answers the capacity question, and how do variation, dependence and the completion criterion change the comparison? | OPS.10, OPS.11.1, OPS.15.1; conditional OPS.10.2, MMP.7 and MMP.13, CMP.9; FPF C.29, C.11.CRC |
 | 15 | [OPS.10.2 - Construct and Revise a Feasible Deadline Schedule](42-ops-10-2---construct-and-revise-a-feasible-deadline-schedule.md) | Stable | Which schedule can meet the deadline under the dependencies, resource sharing and calendar gaps? Which starts can wait, and what must change after a disruption? | OPS.10, OPS.11.1, OPS.15.1; conditional OPS.10.1, OPS.7 and OPS.8, MMP.10, CMP.4 and CMP.5; FPF C.29 |
 | 16 | [OPS.11 - Coordinate Interacting Operating Structures](43-ops-11---coordinate-interacting-operating-structures.md) |  Stable  | Which dependencies among operations can defeat a local plan, and which decisions must be coordinated? | OPS.3, OPS.4; conditional OPS.8–OPS.10; FPF A.22, E.18.NET, C.11.CRC |
@@ -138,6 +138,24 @@ Use the Readme for worked connections across several operating questions. Use th
 | :--- | :--- | :--- | :--- | :--- |
 | 29 | [OPS.21 - Choose Operating Aims, Targets and Comparisons](56-ops-21---choose-operating-aims-targets-and-comparisons.md) | Stable | What improvement is worthwhile, or what adequate condition should the team monitor? Which comparison fits the need? | conditional OPS.1, OPS.10, OPS.13, OPS.15, OPS.19, STR.5 and STR.8, MA.1, MA.2, MA.5 and MA.6, OCE.10 |
 | 30 | [OPS.22 - Interpret Operating Performance and Decide the Response](57-ops-22---interpret-operating-performance-and-decide-the-resp.md) | Stable | What does this result mean given target difficulty, changed conditions and joint work? What response, if requested, do the findings support? | conditional OPS.13, OPS.15, OPS.19, OPS.21, MA.7 and MA.9, OCE.10; HCD.11 and CGOV.13 for distinct receiving questions |
+
+## Links from earlier editions
+
+### “OPS.23:4.1 - Assemble the decision and select its next useful question”
+
+[OPS.23:4.1 - What does the finding or decision still depend on?](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2341---what-does-the-finding-or-decision-still-depend-on).
+
+### “OPS.9:4.6 - Return the decision and remeasure”
+
+[OPS.9:4.6 - Return the diagnosis and check what changes after treatment](39-ops-9---diagnose-and-treat-the-current-operating-constraint.md#ops946---return-the-diagnosis-and-check-what-changes-after-treatment).
+
+### “OPS.10:4.6 - Return the operating decision and refresh basis”
+
+[OPS.10:4.6 - Return the capacity result and when to revisit it](40-ops-10---qualify-operating-capacity-under-variability.md#ops1046---return-the-capacity-result-and-when-to-revisit-it).
+
+### “OPS.11.1:4.1 - Fix the receiving result and the proposed change”
+
+[OPS.11.1:4.1 - Fix the receiving result and identify any proposed change](44-ops-11-1---construct-and-reconcile-operating-models-across-s.md#ops11141---fix-the-receiving-result-and-identify-any-proposed-change).
 
 # Operations Management Principles Framework Readme
 
@@ -229,7 +247,7 @@ When recovery, review and testing compete for the same people or environment, OP
 
 1. **Find out what needs to change.** Compare what the team did with what the method called for, the result it was meant to deliver and the forecast for that work. Compare the proposal with current practice and a simpler correction. For example, a readiness check can keep unready packages out of a queue. If ready packages already need more test time than is available, check which packages could use an extension in time to meet their deadlines. Use OPS.9 when rival explanations of the shortage could change the choice or the explanation you owe.
 2. **Establish that the trial can coexist with service.** For example, OPS.19 can keep a trial closed when two package completions and a possible repeat already occupy all six rig-hours. OPS.16 uses an actual coexistence result, including incident coverage, support, permission, fallback and the return to continuing service, before relying on a later trial window. A plan to obtain those conditions is not their availability.
-3. **Decide where each method fits.** In the PumpWorks example, some permissions can expire between booking and admission. The earlier method checks them at booking. OPS.16 retains it for the family whose arrangements keep all admission conditions in force through dispatch. The lead selects `PW-TestAdmission-v2` with a fresh check for the control-service family under the trial conditions. The two trial decisions show the check at work, once to admit and once to hold. If provider support is absent, hold the package. Check how coordinators handle that situation before extending use.
+3. **Decide where each method fits.** In the PumpWorks example, some permissions can expire between booking and admission. The earlier method checks them at booking. OPS.16 retains it for the family whose arrangements keep all admission conditions in force through dispatch. The lead selects `PW-TestAdmission-v2` with a fresh check for the control-service family under the trial conditions. The two trial decisions show the check at work, once to admit and once to hold. If provider support is absent, hold the package. The hold in this trial followed an expired permission. Before relying on independent decisions about missing support, check how coordinators could confirm support before dispatch and hold the package if it remains uncertain. Look for earlier decisions they made when support was missing (OPS.20).
 4. **Ask a different question when another group must use it.** [OPS.20 - Deliberately Continue and Change Operations Culture](55-ops-20---deliberately-continue-and-change-operations-culture.md) bounds the practitioners, practice and interval. In the six-week example, two coordinators use the method correctly in familiar eligible cases; a third starts a case without required provider support. Contain the breach under the applicable procedure. Keep the evidence from familiar cases. Continue there only with a reliable check of provider support before dispatch and a hold when support is uncertain. Investigate the missed hold before choosing a remedy. The other named shift and longer retention remain unknown. The current conclusion can finish without a new experiment; a later receiving use may justify a feasible protected replay of the unresolved branch.
 
 ### OPS-RELEASE-AND-WAIT - Change admission without losing the customer's wait
@@ -284,8 +302,8 @@ The [Foundational Thinking Suite Reference (Foundational.Reference:3.8)](../../f
 - **Stop or return:** Stop when the intended use is supported. Publishing a correct text, understanding it with help and applying it independently later are different results; pursue the one the service promises.
 
 1. **Follow the recipient's question.** In [the admission example](_index.md#ops-release-and-wait---change-admission-without-losing-the-customers-wait), mean internal time is four hours while mean customer waiting remains six. Suppose a reader asks why. EXD.4 uses that question to explain the two starting events: the two-hour average before admission remains part of the customer's wait. The useful result is a correctly bounded comparison, from which the reader can reject an apparent delivery improvement caused only by moving the counting boundary.
-2. **Repair the claim or the explanation where it fails.** If a second team's advice equates arrival-to-delivery time with processing time in this same queued operation, A.3.1.CC locates the contradicted claim and its dependent calculation. If the teams simply measure different intervals, retain their definitions and relate them through OPS.15.1 instead. If the account is correct but the reader cannot recover the omitted waiting interval, EXD.4 supplies the missing relation. HCD.19 distinguishes what the published material supplied from what a teacher later explained, so a successful helped response does not hide a missing explanation in the material.
-3. **Test the intended further use.** Recover what the recipient must decide in the next operation and which decisions the explanation or a colleague has already made. For independent adaptation, give the recipient the new operating commission before identifying the obstruction. Let them choose which work and dependencies to model, explain what must change or can be kept, and use the result to decide how to proceed. Include the records and help available at work. An assessor can then identify the operating decisions the recipient made. For example, once a shared resource and its occupations have been specified, reconstructing the schedule with OPS.10.2 can demonstrate the rescheduling itself. A commission to identify the material dependency also calls for evidence of who identified it. HCD.12 helps design that test.
+2. **Repair the claim or the explanation where it fails.** If a second team's advice equates arrival-to-delivery time with processing time in this same queued operation, A.3.1.CC locates the contradicted claim and its dependent calculation. If the teams simply measure different intervals, retain their definitions and relate them through OPS.15.1 instead. Check what the account allows a reader to recover. For each order, add time from receipt to admission to time from admission to delivery. This also works for means over the same orders on the same clock. If the account gives only the second interval, could receipt have been earlier with admission and delivery unchanged? Where it could, the customer could wait longer with no change in the reported time. Restore the missing evidence or use EXD.4 to explain the addition if the evidence is already there. HCD.19 distinguishes what the published material supplied from what a teacher later explained, so a successful helped response does not hide a missing explanation in the material.
+3. **Test the intended further use.** Recover what the recipient must decide in the next operation and which decisions the explanation or a colleague has already made. To assess the advice, trace how a practitioner with the stated preparation could find the relevant dependency, revise the model and use it. For instance, follow each operation to the person or machine it occupies. If each operation needs the same person’s undivided attention, add the times and compare them with that person’s available hours (§§1.1–1.2 of the Architectural Reference). To assess independent adaptation by a particular practitioner, look first at their own choices and reasons on later work. If a new assessment is needed, supply the new commission, records and usual help without identifying the obstruction. Leave the choices of dependencies, changes and next action to the practitioner. For example, once a shared resource and its occupations have been specified, reconstructing the schedule with OPS.10.2 can demonstrate the rescheduling itself. A commission to identify the material dependency also calls for evidence of who identified it. HCD.12 helps design that test.
 4. **Coordinate production and receiving support.** Count publication when the agreed publication result is delivered. If the service also includes explanation, practice or later application, OPS.11.1 includes their work, resources and completion conditions; OPS.10.1 compares the support demand with available capacity. A growing queue of requests for clarification may call for one material repair under HCD.19 rather than more publications. OPS.14 compares the consequential costs. Preserve a useful completed publication without claiming that it has already changed anyone's capability.
 
 The long applications add case-specific conditions and returns. Use the common Operations methods whose results the current decision needs, together with the qualified contributions of the relevant professional practice.
@@ -339,13 +357,13 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part I — Bound the Operation and Select Coordination Views
 
-- [OPS.23 - Connect Operational Reasoning — The Operational Mantra](28-ops-23---connect-operational-reasoning-the-operational-mantr.md) (160 lines)
-- [OPS.1 - Identify the Operating System, Commitments, and Flow Units](29-ops-1---identify-the-operating-system-commitments-and-flow-u.md) (186 lines)
-- [OPS.2 - Select Work-Management Views and Coordination Methods](30-ops-2---select-work-management-views-and-coordination-method.md) (192 lines)
+- [OPS.23 - Connect Operational Reasoning — The Operational Mantra](28-ops-23---connect-operational-reasoning-the-operational-mantr.md) (168 lines)
+- [OPS.1 - Identify the Operating System, Commitments, and Flow Units](29-ops-1---identify-the-operating-system-commitments-and-flow-u.md) (188 lines)
+- [OPS.2 - Select Work-Management Views and Coordination Methods](30-ops-2---select-work-management-views-and-coordination-method.md) (190 lines)
 
 ### Part II — Recover Operating Subjects and Maintain Current State
 
-- [OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records](31-ops-3---distinguish-operating-subjects-cases-queues-resource.md) (186 lines)
+- [OPS.3 - Distinguish Operating Subjects, Cases, Queues, Resources, and Records](31-ops-3---distinguish-operating-subjects-cases-queues-resource.md) (184 lines)
 - [OPS.4 - Keep Current Operating State Recoverable Across Participants](32-ops-4---keep-current-operating-state-recoverable-across-part.md) (187 lines)
 
 ### Part III — Admit Demand and Continue Cases
@@ -368,15 +386,15 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [OPS.10 - Qualify Operating Capacity Under Variability](40-ops-10---qualify-operating-capacity-under-variability.md) (197 lines)
 - [OPS.10.1 - Construct and Compare Operating Capacity Models](41-ops-10-1---construct-and-compare-operating-capacity-models.md) (239 lines)
-- [OPS.10.2 - Construct and Revise a Feasible Deadline Schedule](42-ops-10-2---construct-and-revise-a-feasible-deadline-schedule.md) (293 lines)
-- [OPS.11 - Coordinate Interacting Operating Structures](43-ops-11---coordinate-interacting-operating-structures.md) (189 lines)
+- [OPS.10.2 - Construct and Revise a Feasible Deadline Schedule](42-ops-10-2---construct-and-revise-a-feasible-deadline-schedule.md) (320 lines)
+- [OPS.11 - Coordinate Interacting Operating Structures](43-ops-11---coordinate-interacting-operating-structures.md) (187 lines)
 - [OPS.11.1 - Construct and Reconcile Operating Models Across Scales](44-ops-11-1---construct-and-reconcile-operating-models-across-s.md) (361 lines)
 - [OPS.11.2 - Decide Which Requests Can Share a Job](45-ops-11-2---decide-which-requests-can-share-a-job.md) (161 lines)
 
 ### Part VII — Protect Human Conditions and Establish Service Commitments
 
 - [OPS.12 - Protect Human Conditions in Operating Decisions](46-ops-12---protect-human-conditions-in-operating-decisions.md) (230 lines)
-- [OPS.13 - Align Commitments, Resources, and Service Outcomes](47-ops-13---align-commitments-resources-and-service-outcomes.md) (275 lines)
+- [OPS.13 - Align Commitments, Resources, and Service Outcomes](47-ops-13---align-commitments-resources-and-service-outcomes.md) (264 lines)
 
 ### Part VIII — Compare Operating Consequences and Build Useful Accounts
 
@@ -387,7 +405,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part IX — Improve Methods, Control Quality, Reconcile Work, and Continue Practice
 
 - [OPS.16 - Decide Whether and How to Change an Operating Method](51-ops-16---decide-whether-and-how-to-change-an-operating-metho.md) (302 lines)
-- [OPS.17 - Compare and Refresh Operations Methods](52-ops-17---compare-and-refresh-operations-methods.md) (267 lines)
+- [OPS.17 - Compare and Refresh Operations Methods](52-ops-17---compare-and-refresh-operations-methods.md) (263 lines)
 - [OPS.18 - Control Operating Quality and Reliability](53-ops-18---control-operating-quality-and-reliability.md) (244 lines)
 - [OPS.19 - Reconcile Simultaneous Operating Work Across Cases and Scales](54-ops-19---reconcile-simultaneous-operating-work-across-cases.md) (257 lines)
 - [OPS.20 - Deliberately Continue and Change Operations Culture](55-ops-20---deliberately-continue-and-change-operations-culture.md) (301 lines)

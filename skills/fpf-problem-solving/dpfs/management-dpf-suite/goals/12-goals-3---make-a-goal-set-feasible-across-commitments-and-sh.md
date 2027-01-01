@@ -21,13 +21,13 @@ Focus requires declining or delaying some useful opportunities. Commitments cons
 
 #### GOALS.3:4.1 - Recover the competing work and reliance
 
-Start with what people already do and rely on, including continuing service, recovery and work outside the OKR list. Add the worthwhile changes under consideration. What would recipients lose if a new priority absorbed the means on which they rely? Look far enough ahead to see when a deferred contribution would next be needed.
+Start with what the participants already do and rely on, including continuing service, recovery and work outside the OKR list. Add the worthwhile changes under consideration. What would recipients lose if a new priority absorbed the means on which they rely? Look far enough ahead to see when a deferred contribution would next be needed.
 
 For each material goal, use GOALS.1 to distinguish its desired result, forecast, ambition and commitment. Identify who can change the aim, allocate the means or alter an obligation. These authorities may differ. A change in priority leaves existing agreements in force unless their terms provide otherwise or an authorized change takes effect.
 
 #### GOALS.3:4.2 - Recover the actual dependencies
 
-Use an existing plan or sketch one by working back from each use. Take the last step the recipient needs and trace its inputs to people or services able to supply them. Confirm what they could provide, when and on what terms. Include what it takes to demonstrate success and to intervene while a correction can help ([GOALS.12 §4.2](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1242---choose-a-way-that-can-deliver-substantiate-and-correct-the-result)). Now ask each provider who else depends on that work or needs the same means at the same time. This can reveal a commitment outside the group setting the goals.
+Use an existing plan or sketch one by working back from each use. Take the last step the recipient needs and trace its inputs to people or services able to supply them. Confirm what they could provide, when and on what terms. Include what it takes to demonstrate success and to intervene while a correction can help ([GOALS.12 §4.2](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1242---choose-a-way-that-can-deliver-substantiate-and-correct-the-result)). Follow each provider’s assignments and reservations to other work relying on that contribution or the same means at the same time. Where the records could miss a competing claim, check its effect on the plan. If all the possible claims together fit, that capacity question can be closed. Otherwise use the terms to establish which can coincide and ask the provider about any remaining demands that could change the choice or the agreement. This can reveal a commitment outside the group setting the goals.
 
 Would another way still meet the need? What has to be ready before work starts? What must be available alongside it? A shared theme alone creates no such dependence. Compare substitutes on their own terms. In some circumstances it is access to an alternative that must be secured now ([GOALS.12 §4.3](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1243---must-we-do-it-or-keep-the-option-open)). Recheck the combined plan when a substitution changes what anyone can still use.
 
@@ -79,7 +79,7 @@ The comparison can favor visible billable work over maintenance, care, recovery 
 - Do the dependencies identify the contributions and conditions the proposed work requires? For a claim about past execution, what establishes the contributions actually made?
 - For the agreed requests, can the participants start and fit the necessary uses, observations and reservations into the time available? For a promise covering later choices, who can allocate the work using the information available then, and does their arrangement meet the terms of the promise, including every guaranteed combination?
 - For advice, are the feasibility and remaining decisions clear? For an effective undertaking, do the operative terms and actual decisions supply the required authority and reliance?
-- Are displaced, deferred and unresolved contributions still intelligible to their recipients?
+- From the changes and terms conveyed to each recipient, which contributions have been displaced or deferred, which remain open and what can that recipient still rely on?
 
 ### GOALS.3:8 - Common Anti-Patterns and How to Avoid Them
 

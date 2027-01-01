@@ -6,7 +6,7 @@
 
 ### B.5.QD:1 - Problem frame
 
-**Use this when** a result opens an inquiry but you cannot yet say what to ask. If a claim fails, could the failed step help you find either a construction or an obstruction ([§5.1](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd51---from-a-false-graph-claim-to-a-construction-or-obstruction))?
+**Use this when** a result opens an inquiry but you cannot yet say what to ask. On failure, locate the step that breaks. What would make it work? If you need a construction, could that step reveal an obstacle every solution would have to overcome (§§4.1–4.3, [worked argument in §5.1](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd51---from-a-false-graph-claim-to-a-construction-or-obstruction))?
 
 **On success**, what can you do now? Even before you know what to look for, combine an operation with a question you can already answer ([§4.2.2](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd422---what-can-i-ask-when-everything-works)).
 
@@ -59,7 +59,11 @@ If an inference lacks a step, ask for it. If an operation succeeds, where else w
 
 **Can a hidden change reveal a missing operation?** Suppose the reports give totals for specified groups of quantities. For each quantity introduce one unknown change. Set the sum of changes within each reported group to zero. To investigate a particular missing total over unrestricted real quantities, set the sum over its group to one. Solve these simultaneous linear equations. Any change affecting that total could be scaled to give one, so inconsistency rules out all such changes under these assumptions. With restrictions on values, seek a nonzero difference allowed by the restrictions. Two possible arrangements with identical reports and different required totals establish that the reports cannot settle the question.
 
-Now suppose each permitted operation adds the same amount to every member of one such group and leaves the rest alone. Use the hidden changes as weights on the quantities. Every operation changes the weighted total by the amount added times the sum of the weights in its group, hence by zero. A desired operation that changes this total requires another means. Look for a group whose weights do not sum to zero. Measuring it distinguishes the two arrangements. Allowing a nonzero uniform change on it breaks this particular restriction. Either result can leave other obstacles. The two lists of groups can differ. Check the cancellation for the list that governs each inference (§5.3).
+Now suppose each permitted operation adds the same amount to every member of one such group and leaves the rest alone. Use the hidden changes as weights on the quantities. Every operation changes the weighted total by the amount added times the sum of the weights in its group, hence by zero. A desired operation that changes this total requires another means. Look for a group whose weights do not sum to zero. Measuring it distinguishes the two arrangements. Allowing a nonzero uniform change on it breaks this particular restriction. Either result can leave other obstacles.
+
+**Can the reason no hidden change exists give us the operation?** For finitely many quantities and groups over the unrestricted reals, eliminate the unknown changes one at a time. Keep track of which multiples of the original equations you add or subtract. If elimination gives zero equal to a nonzero number, the equation for the wanted group must have entered with a nonzero multiplier. It alone had a nonzero right side. Scale the multipliers together until the wanted group has multiplier −1. On the left all terms cancel. So the remaining groups with their multipliers give exactly the wanted sum. Use the same combination on the reports. If the same groups can instead be changed by arbitrary signed amounts, add the corresponding multiplier throughout each group. The changes at each position add to one inside the wanted group and zero elsewhere, since those are its coefficients in the sum. If no contradiction arises, set free changes to zero and solve back for the others to obtain the hidden change.
+
+The two lists of groups can differ. Work with the list governing each inference. Check whether the arithmetic and intermediate changes are allowed (§5.3).
 
 Use variations that have a reason in the work. The following are common ways to construct them.
 
@@ -71,7 +75,7 @@ Use variations that have a reason in the work. The following are common ways to 
 | An argument needs an unavailable intermediate result. | Ask for a lemma, witness or construction that supplies that step; state how it would be used. |
 | A familiar operation becomes available in another setting. | Ask whether its required relations hold there and what receiving task it can serve. |
 
-What does the variation preserve? A counterexample on a tree can refute a claim about all graphs. A theorem for trees needs a valid route back to *every* graph at issue to settle that claim. Otherwise leave it open. Pursue trees for their own interest if free to choose. If the broader answer was requested, say what remains due or agree on a different result.
+**What does the variation preserve?** When you restrict the question, a counterexample within the restriction can still refute the original universal claim. To infer that the claim holds, show how the argument covers every case left out. A result for trees alone may leave the question for all graphs open. If free to choose, you can pursue the restricted question for its own interest. If the broader answer was requested, say what remains due or agree on a different result.
 
 Combine or repeat variations that expose a useful answer.
 
@@ -84,7 +88,7 @@ Take two methods, each known to serve its own task. The first cannot do the seco
 * **Matching.** If eligibility means that method and task carry the same label, the answer must be no. Each successful pair shares a label. The two pairs must carry different labels since the first method cannot do the second job.
 * **Ranking.** If eligibility means reaching a minimum rating for each task on one common scale, the answer must be yes. The second method reaches a minimum the first misses, so it also clears the minimum for the first task.
 
-Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. Compare [three tasks](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd5---archetypal-grounding). At review, screen out some impossible candidates while retaining every feasible one, or decide every case correctly. Suppose there are impossible candidates and the complete procedure finishes in time for review. It can do both jobs. Now require the screen earlier. If only the quick test can perform that screen correctly by the earlier deadline and only the complete procedure can decide every case, the two tasks require opposite rankings. If combining the tests, allow for the time spent on both when the first excludes nothing.
+Look for the missing answer in the work. A failure to find a method tells us little if the selection rule itself excluded it. A change of deadline can change eligibility. To refute a single ranking, find two tasks that require opposite strict rankings of the same methods. To refute matching, find a shared task and a task on which those methods differ. Either result can leave other rules in contention. Compare [three tasks](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd5---archetypal-grounding). Keep the deadline for doing a job separate from the time available to find out who can do it. If a preliminary test can leave every candidate in play, allow for its cost as well as the complete procedure in that branch.
 
 ##### B.5.QD:4.2.1 - Which substitution should we investigate?
 
@@ -107,19 +111,7 @@ If a rule fails, the record already refutes it. Check any surviving rule against
 
 If one test cannot guarantee a distinction, could several do it together? Try a first test in thought. For each possible answer that leaves both rules in play, add that answer to the table and try the tests you could still complete. Continue until a rule fails or you run out of tests or time. You can choose a different second test for each answer. For a guarantee, keep a plan that rules out at least one proposal in time on every branch (C.39:4.3.4.1).
 
-For example, suppose you can settle only whether P can do X. Starting at either no in the table leads you to ask about Q on Z or R on Y. Both checks would take too long.
-
-| Method | Task X | Task Y | Task Z |
-| --- | --- | --- | --- |
-| P | ? | No | Yes |
-| Q | No | Yes | ? |
-| R | Yes | ? | Yes |
-
-Matching predicts **yes**. Follow the links from P through Z to R and on to X. Ranking predicts **no**. Task Y puts P below Q, and even Q falls short of X.
-
-Now suppose the service merely withheld Q for X and you have no other grounds for that no. Change it to a question mark. Rank P below Q below R. Set the minimum for Z at P’s rating and for Y at Q’s. You could set the minimum for X at R’s rating or lower it to P’s. Both choices fit the remaining evidence, yet they disagree about P on X. A no for P on X still rules out matching. A yes now leaves both rules possible.
-
-To see what two tests together could establish, allow time to check both P and Q on X. Matching still requires P to qualify and Q to fail, since Q shares Y’s label and P cannot do Y. Ranking allows either answer for each method separately. But Q ranks above P. If P qualifies, ranking requires Q to qualify too. Start with P. After a no you can stop. After a yes, check Q. Either answer rules out one rule.
+See §5 for a choice between one test and a second test chosen after the first reply.
 
 **Back to the choice of question.** Why was a method excluded? Its record might save a test. Who could settle a consequential doubt in time? Pass on which answers exclude which rules and why. Less time to test can change the best question. Less time to do the job can change which methods qualify. Recheck those premises.
 
@@ -131,7 +123,7 @@ To see what two tests together could establish, allow time to check both P and Q
 
 **Find the distinction without guessing its name.** Where do you drop information? Try changing an input the answer omits. If the answer changes, trace which other contribution might offset that change (§4.2). With two ways to reach the same outcome, look for an available operation whose inputs differ between them. If only one start permits it, ask about feasibility. If both permit it, try it on both in thought, on a model or in the work. Where would a difference show before a correction hides it? In §5.2, letting time pass lets us investigate motion by reading position again.
 
-**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Try a permitted assignment to the first job on paper. Cross off the units it takes from the other jobs’ lists. Check whether the rest can still be assigned together. Compare reserving every eligible unit for the first job with reserving just what it needs, where both are allowed. If a needed unit has gone to the first job, try assigning that job a different unit. To rule out a joint assignment, show why every permitted selection for the first job leaves the rest unable to finish together. [Which two jobs should I try first](../09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c2914413---what-can-a-selection-rule-tell-me-about-a-collection) if all I know are the counts?
+**What if everything works separately?** Which jobs might draw on the same resource? If each unit can serve only once, vary the overlap while keeping the numbers available to each job fixed. Try a permitted assignment to the first job on paper. Cross off the units it takes from the other jobs’ lists. Check whether the rest can still be assigned together. Compare reserving every eligible unit for the first job with reserving just what it needs, where both are allowed. If a needed unit has gone to the first job, try assigning that job a different unit. To rule out a joint assignment, show why every permitted selection for the first job leaves the rest unable to finish together. If each place needs a distinct unit with one specified feature and several places may require the same feature, [which two features could you combine in one request](../09-part-c---kernel-extension-specifications/61-c-29-1---mathematical-result-transfer.md#c2914413---what-can-a-selection-rule-tell-me-about-a-collection) to see whether separate counts suffice?
 
 If the answers must differ, the old account cannot predict both. If several responses are possible, first compare which responses each start allows under the same action. With probability models, choose an observable event, such as a reading above a threshold, and compare its probabilities. Try a limit used in the work, or vary the threshold and compare the probabilities of exceeding it. If the order of several responses matters, compare the chances of those sequences too. Two different readings alone could be chance variation. What could explain the divergence? Vary that while protecting the old answer. Where would a rival explanation predict otherwise (B.5.2)?
 
@@ -176,6 +168,22 @@ Reuse a question while its purpose and conditions hold. Revisit it when the resu
 ### B.5.QD:5 - Archetypal Grounding
 
 **Can a quick check and a complete decision trade places?** Apply [§4.2](36-b-5-qd---develop-a-question-from-a-result-or-construction.md#b5qd42---find-the-relation-that-can-change-the-question) to a portable instrument built by adding modules of nonnegative mass. Some selections already exceed the mass limit. Rejecting those leaves every completable selection. Of two selections of equal mass, one is complete and within all limits. The other still needs a module heavier than the remaining allowance. A mass check cannot decide both. Suppose checking every possible completion in a finite kit fits the design review but only weighing fits the earlier screening deadline. The complete procedure can screen at the review. The early screen and the exact decision require opposite rankings. Does screening first save more work on discarded designs than it costs to weigh them all?
+
+**What can we learn before the deadline for testing?** For example, suppose you can settle only whether P can do X. Starting at either no in the table leads you to ask about Q on Z or R on Y. Both checks would take too long.
+
+| Method | Task X | Task Y | Task Z |
+| --- | --- | --- | --- |
+| P | ? | No | Yes |
+| Q | No | Yes | ? |
+| R | Yes | ? | Yes |
+
+Matching predicts **yes**. Follow the links from P through Z to R and on to X. Ranking predicts **no**. Task Y puts P below Q, and even Q falls short of X.
+
+Now suppose the service merely withheld Q for X and you have no other grounds for that no. Change it to a question mark. Rank P below Q below R. Set the minimum for Z at P’s rating and for Y at Q’s. You could set the minimum for X at R’s rating or lower it to P’s. Both choices fit the remaining evidence, yet they disagree about P on X. A no for P on X still rules out matching. A yes now leaves both rules possible.
+
+To see what two tests together could establish, allow time to check both P and Q on X. Matching still requires P to qualify and Q to fail, since Q shares Y’s label and P cannot do Y. Ranking allows either answer for each method separately. But Q ranks above P. If P qualifies, ranking requires Q to qualify too. Start with P. After a no you can stop. After a yes, check Q. Either answer rules out one rule.
+
+Use §4.2.1 again if the evidence for a refusal or the time available changes.
 
 #### B.5.QD:5.1 - From a false graph claim to a construction or obstruction
 
@@ -256,7 +264,7 @@ Mathematical search often favors statements that can be proved. Question develop
 | Treating a failed lemma as a refutation of the main conjecture. | Recover which argument used the lemma and what remains undecided; investigate an alternative step where useful. |
 | Generating many syntactic variants and counting them as progress. | Work a variation that changes an available construction, an answer or a useful distinction. |
 | Asking for a unique prediction from information shared by physically different continuations. | Exhibit the differing cases; obtain sufficient state information or return a useful bound. |
-| Discarding a successful operation after it gives the requested number. | Recover its relation to inputs and outputs when another use could benefit, as with cumulative totals. |
+| Discarding a useful operation once it has given the requested answer. | Inspect the intermediate results. What else could you obtain by combining them or applying the operation after a change (§§4.2.2, 5.3)? |
 | Making proof of eventual usefulness a prerequisite for exploration. | Identify the nearer inquiry or construction the question can enable and compare that contribution with its cost. |
 
 ### B.5.QD:9 - Consequences

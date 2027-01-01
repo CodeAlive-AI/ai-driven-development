@@ -51,7 +51,9 @@ If the observation already calls for protective action, act within your authorit
 
 Use the branches that bear on the requested finding, the response or the grounds for either. A monitoring signal, lot acceptance and authorization to restart each need evidence for that particular conclusion.
 
-For recurring variation, check that the observations are comparable, the baseline is appropriate and the model fits the data. Changing sample size, seasonality, clustering, rare events or dependence can change the required monitor. When a simple chart is inadequate, use an applicable qualified design, develop one within your competence or obtain specialist help. Establish the defect or result definition, sampling, grouping, time order, baseline, plausible dependence or drift, costs of false and missed signals, and the latest useful response. A usable design identifies its population and model, detection and false-signal performance at specified changes, observation burden, and the rule the operator can execute.
+For recurring variation, check that the observations are comparable, the baseline is appropriate and the model fits the data. Changing sample size, seasonality, clustering, rare events or dependence can change the required monitor. When a simple chart is inadequate, use an applicable qualified design, develop one within your competence or obtain specialist help. Establish the defect or result definition, sampling, grouping, time order, baseline, plausible dependence or drift, costs of false and missed signals, and when each response could still help. Allow for the time to act and establish whether finishing at the limit would suffice. A usable design identifies its population and model, detection and false-signal performance at specified changes, observation burden, and the rule the operator can execute.
+
+If one signal starts an investigation, compare the chances of at least one signal in time to act under each rule. Do this at the baseline and for the change of interest. For a fixed set of independent checks under the model in question, multiply the probabilities of no timely signal and subtract that product from one. For a nonempty list, even if the checks are dependent, the chance of at least one timely signal is at least the largest of their individual chances and at most their sum or one, whichever is less. Every such signal counts for the event, but a sum can count the same run several times. For a fixed list the sum is the expected number of checks that signal in time. For an exact chance or a tighter comparison when needed, account for how the checks depend on one another. If the schedule adapts, include whether each check occurs at all. For staffing, also count false, late and repeated alerts that need a response.
 
 For an event-based service, define the good and eligible events at the service boundary that matters to the recipient. Check omitted events, important subgroups and observation delay. A fast failure can require a timely alert before an end-of-window aggregate is available.
 
@@ -59,7 +61,7 @@ For acceptance, identify the item or result, the governing criterion and the evi
 
 #### OPS.18:4.3 - Interpret the observation within its evidence limits
 
-Calculate the measure or establish a bound for the relevant population. Use OPS.15 when event identity, coverage, timing or missing observations affect the answer. Check what the policy accepts as grounds to act and whether the remaining uncertainty could change the response.
+Apply the criterion for the finding in question (§4.2). Where it calls for a quantity, calculate the measure or establish a bound for the relevant population. Use OPS.15 when event identity, coverage, timing or missing observations affect the answer. Check what the policy accepts as grounds to act and whether the remaining uncertainty could change the response.
 
 A process signal can warrant investigation or containment under the monitoring policy. A causal claim calls for evidence from that investigation. For conformity, compare the output with its specification even when the chart shows ordinary variation. To assess process capability, establish the stability of the process and relate its variation to the specification limits.
 
@@ -151,9 +153,7 @@ If the lot had passed, the result would support its disposition under the plan's
 
 #### OPS.18:5.4 - Human service and AI assistance need their actual result
 
-For example, consider which cases need a response. In a hospital operation, the due-request account can show missed service times while clinical priority changes the permissible response. The operating coordinator uses qualified clinical decisions and the current service authority to choose additional cover, rescheduling or another permitted intervention. Check each outstanding case against the service and care decisions that apply to it.
-
-After an intervention, the coordinator observes the affected service and support work under the selected continuation conditions. A clinical outcome or health-effect claim requires its own evidence. OPS.12 helps preserve human conditions when recovery work adds demand.
+A missed service deadline can remain in the account even when a new clinical priority changes which response is permissible. Check each outstanding case against its clinical decision and the current service authority. Choose only among changes the coordinator may make under those conditions. After intervention, check the actual service and support work, including the burden of recovery (OPS.12). A health outcome needs its own evidence.
 
 Another example concerns a change in who gets counted. An assisted production service detects fewer defects after a model change, but the current sample excludes difficult requests. Establish which requests the comparison covers and bound the effect of the missing group. If it could erase or reverse the result, recover the missing evidence before claiming service-wide improvement. Apply the acceptance criteria for the outputs and the policy for continuing or containing the affected use.
 

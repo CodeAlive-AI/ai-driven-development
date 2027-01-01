@@ -33,7 +33,7 @@ The task is to construct the connection, establish its answer relation and effec
 
 ### CMP.1:4 - Solution
 
-**Local mantra:** specify both answers; construct the queries; recover every relevant answer; establish direction and cost; use the consequence; revise the changed condition.
+**Local mantra:** specify both answers; construct the queries; show how the replies yield the original answer under the required guarantee; establish direction and cost; use the consequence; revise the changed condition.
 
 #### CMP.1:4.1 - Specify the two problems and the intended conclusion
 
@@ -71,7 +71,7 @@ Then the B-answer is the A-answer. If recovery reverses or otherwise changes the
 
 When several queries are needed, construct the calling algorithm. State how a returned answer determines the next query and retained state, why every query is admitted, and why correct target answers lead to termination with the required A-answer. An adaptive reduction is a procedure using the solver, rather than one fixed input map.
 
-**Recover a witness from existence answers.** Can you ask the same question after restricting the possible answers? Establish existence, then cover the remaining candidates by a finite list of permitted restrictions. Ask which restriction still admits a solution. Keep the first positive one. Coverage ensures some query succeeds, so the retained set always contains a solution. Choose restrictions that strictly decrease a nonnegative integer measure of what remains to specify until you can read off a witness. Include the cost of constructing and answering the restricted queries. An existence answer on the original input alone need not support this construction.
+**Recover a witness from existence answers.** Can you ask the same question after restricting the possible answers? After establishing existence, cover the remaining candidates by a finite list of permitted restrictions. To build such a list, try taking one undecided part of the witness and grouping its possible values into finitely many alternatives. Check that you can express each restriction as an admitted query and that it returns yes exactly when that group contains a witness extending the choices already made. Query the groups in turn and keep the first with a positive answer. Coverage ensures some query succeeds, so the retained set always contains a solution. Choose restrictions that strictly decrease a nonnegative integer measure of what remains to specify until you can read off a witness. Include the cost of constructing and answering the restricted queries. An existence answer on the original input alone need not support this construction.
 
 Compose reductions by composing their conversions and recovery procedures. Intermediate answers must satisfy the next procedure's conditions. MATH.17 and MATH.18 support the mathematical composition and interpretation questions; the present work additionally establishes effective execution under the selected computational model.
 
@@ -182,7 +182,7 @@ For the reduction being used:
 
 - Both problems have stated admitted inputs and required answers.
 - The conversion is effective from the supplied input and produces admitted queries.
-- Every solver outcome relied on by the construction has an effective recovery with the required guarantee.
+- For each reachable query, account for every reply the solver may give under its specification. Show how the procedure recovers the required result with the claimed guarantee (§4.3).
 - The correctness argument covers the needed directions and termination conditions.
 - The consequence follows the direction of the constructed solver reuse.
 - A resource claim includes conversion, calls, recovery and relevant representation sizes.
@@ -190,13 +190,13 @@ For the reduction being used:
 
 ### CMP.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**Assuming an unavailable answer to construct the query.** A wrapper program can be constructed without running the program it contains, as in :5.2. Identify that effective construction. If choosing the wrapper requires an answer that the available operations cannot obtain, the conversion remains unresolved.
+**Assuming an unavailable answer to construct the query.** Trace each part of the query to the input, earlier replies and available operations (§4.2). Show how to build it without assuming the missing answer. If you can compute that answer already, include the cost. In §5.2 the conversion writes a program without running it.
 
-**Using only the successful branch.** Finding an emitted event confirms a positive case. The universal decision request also requires a terminating negative answer, which simulation alone leaves unresolved.
+**Using only the successful branch.** Take each permitted reply, including a negative one where admitted. Show what the original procedure will return or ask next and why it finishes when required. Recognising a positive case alone can leave a decision procedure waiting forever (§§5.2, 5.4).
 
 **Reversing the reduction.** Write the A-procedure using the B-solver before transferring an impossibility or an algorithm. Its calls determine the direction.
 
-**Hiding conversion cost behind the solver's bound.** Explicit expansion of b bits into `2^b` states dominates the use in :5.3. Include the created instance and its storage in the resource argument.
+**Hiding conversion cost behind the solver's bound.** Bound the size of each query in terms of the original input. Include construction, calls and recovery, and check peak storage separately (§4.5). Explicitly listing `2^b` states from b bits can already cost exponential time (§5.3).
 
 ### CMP.1:9 - Consequences
 

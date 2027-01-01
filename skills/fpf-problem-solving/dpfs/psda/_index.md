@@ -72,7 +72,13 @@ What could you do differently, even if the present arrangement works? [Find a qu
 | 17 | [PSDA.18 - Deliberately Continue and Change Problem-Structuring and Decision-Support Culture](34-psda-18---deliberately-continue-and-change-problem-structuri.md) | Stable | cultural continuation, interpretation, retention, mediation. How did the practice continue or change across practitioners, and what supports that conclusion? | PSDA.16 and PSDA.17 when current; FPF C.36 for cultural change, C.20 if the practice is claimed to form a discipline. |
 | 18 | [PSDA.19 - Bound the Development-Direction Advising Engagement](35-psda-19---bound-the-development-direction-advising-engagemen.md) | Stable | development advice, recipient, service scope, holder premises, refusal. What development-advice service can be offered to this recipient under the professional and disclosure conditions? | PSDA.11, PSDA.14; qualified PSDA results; actual subject practice and professional service conditions. |
 | 19 | [PSDA.20 - Explore a Situation through Goals and Dependencies](36-psda-20---explore-a-situation-through-goals-and-dependencies.md) | Stable | goals, dependencies, provision, model inquiry. What did this work depend on, or what would the proposal require and which question does that reveal? What does an objection change in the proposal or the comparison (§§4.4–4.5)? | Relevant participant accounts and domain knowledge; PSDA.8:4.2.1 for qualitative analysis; PSDA.3, PSDA.5 and PSDA.12 when their contributions are needed. |
-| 20 | [PSDA.21 - Plan Whom to Consult Before Giving Advice](37-psda-21---plan-whom-to-consult-before-giving-advice.md) | Stable | consultation, participation, advice. Whom must we invite before we know which recommendation we can make? What could we settle by asking one person first (§§4.4–4.5)? | Terms of the engagement, possible advice, participation and access. PSDA.11–14 and PSDA.17 where needed. |
+| 20 | [PSDA.21 - Plan Whom to Consult Before Giving Advice](37-psda-21---plan-whom-to-consult-before-giving-advice.md) | Stable | consultation, participation, advice. Whom must we invite before we know which recommendation we can make? What could we settle by consulting one party first (§§4.4–4.5)? | Terms of the engagement, possible advice, participation and access. PSDA.11–14 and PSDA.17 where needed. |
+
+## Links from earlier editions
+
+### “PSDA.12:4.5 - Return the smallest explicit account”
+
+[PSDA.12:4.5 - Return a concise account that supports the inquiry](28-psda-12---recover-participants-concerns-and-affected-systems.md#psda1245---return-a-concise-account-that-supports-the-inquiry).
 
 # Readme
 
@@ -90,7 +96,7 @@ When the value of a familiar intervention is disputed, PSDA.6 distinguishes attr
 
 If a discussion leaves the inference from reports and opinions unresolved, B.5.SD can help construct it with the contributing expertise the question needs. PSDA.13 can help arrange participation and challenge. A facilitator can also integrate the subject results when competent to do that work. Use a sufficient direct explanation where available.
 
-**Can we give advice in time?** If the proposal changes, whose opportunity to comment could we lose? [Plan whom to consult](37-psda-21---plan-whom-to-consult-before-giving-advice.md) while the people affected can still influence the proposal.
+**Can we give advice in time?** If the proposal changes, whose opportunity to comment could we lose? [Plan whom to consult](37-psda-21---plan-whom-to-consult-before-giving-advice.md) while those affected can still influence the proposal.
 
 Start with who needs to do what with the answer and which choices belong to them. To see whether a component calculation settles a question about a service, trace what the component supplies to the point of use. Does what arrives there, or a bound on it, settle the question under the conditions of use? If the same calculation fits two arrangements that need different action or different explanations, trace the difference to the parts, work or conditions that could account for it. Use an adequate fact or bound directly. If a needed premise is missing, identify who can supply it and whether obtaining it in time would help. Where designing the inquiry is the practitioner's task, the selections made in the worked cases are examples of choices the practitioner still has to make.
 
@@ -100,7 +106,7 @@ What would still be undecided if we knew the answer? Check whether the alternati
 
 ## Practical entries
 
-The following entries illustrate advice and inquiry with different stopping points. Use the index or search for another question. The [Architectural Reference](01-decision-design-principles-framework-architectural-reference.md) and its [Architectural Rationale](06-psda-reference-5---why-retain-this-connected-language.md) explain how the contributions fit together. If you ask an agent for help with a passage, ask for an explanation of what it lets you do in ordinary language.
+The following entries illustrate advice and inquiry with different stopping points. Use the index or search for another question. The [Architectural Reference](01-decision-design-principles-framework-architectural-reference.md) and its [Architectural Rationale](06-psda-reference-5---why-retain-this-connected-language.md) explain how the contributions fit together. To explain a passage in ordinary language, start with what you have before the choice. Follow the steps the passage and your existing methods supply to see what you can conclude or do. If an agent helps, check where each step came from. Keep a useful step the agent added as a proposal.
 
 If the useful future contribution is unsettled, the [C.40.OCN opportunity construction (FPF C.40.OCN:1)](../../sections/09-part-c---kernel-extension-specifications/125-c-40-ocn---construct-a-bounded-opportunity.md#c40ocn1---problem-frame) can help construct a possibility and identify its next question. The performer can finish that inquiry for its own use. Where a distinct performer is to recommend a direction to a recipient, use the [advising profile](38-development-direction-advising.md) or the second example below.
 
@@ -109,7 +115,7 @@ If the useful future contribution is unsettled, the [C.40.OCN opportunity constr
 - **Situation:** A municipal committee needs advice on a pre-season pumping arrangement. Operations staff emphasize capacity, residents raise unequal protection, and responders question safe access and deployment.
 - **Question:** What can the inquiry recommend while preserving those differences and the committee's investment authority?
 - **First useful result or blocker:** Attributed formulations and a boundary the team can use. For a recommendation, identify what the conditional comparison supports and what its omissions leave open.
-- **Start with:** [PSDA.11](27-psda-11---bound-the-decision-support-engagement-and-authorit.md) if the receiving question or authority boundary needs clarification. Otherwise start with the missing participation, formulation, model or comparison result.
+- **Start with:** [PSDA.11](27-psda-11---bound-the-decision-support-engagement-and-authorit.md) if the receiving question or authority boundary needs clarification. Try each account of the difficulty in turn (`PSDA.1` §4). Even if the proposed change works, whose problem might remain? Follow the difference into the evidence, alternatives or comparison you need.
 - **Stop or return:** Return the supported advice or its limit through `PSDA.14`. Reopen the model, alternative, scope or recommendation that a material change actually affects. The committee retains the investment choice.
 
 In the constructed [flood-pump application](53-psda-application-1---app-psd-01-a-flood-pump-calculation-is.md), an independent team prepares advice for a committee. Using `PSDA.12`, the team identifies people whose concerns matter, including those unable to attend. `PSDA.1` distinguishes insufficient capacity, unequal protection, fragile maintenance and unsafe deployment. The team uses their consequences to bound the `PSDA.2` inquiry. It will compare pre-season arrangements, including downstream effects and mobility constraints. The committee can leave the relocation decision for later but needs to know whether buying now would foreclose it.
@@ -123,7 +129,7 @@ The team uses `PSDA.3` to distinguish nominal capacity from access to assistance
 | Fixed pumps | 2 | 3 | 8 |
 | Mobile pumps | 1 | 9 | 5 |
 
-Suppose the committee minimises expected service loss plus `λ` times cost. If a road fails, fixed pumps save 6 units of service loss over mobile ones. If it stays open, they incur 1 more unit. At road-loss probability `p` the expected saving is `6p − (1 − p) = 7p − 1`. Fixed pumps lead when this exceeds their extra weighted cost `3λ`. At `λ = 0.5`, mobile pumps lead at `p = 0.2` and fixed pumps at `p = 0.6`. Both inputs are assumed. [The worked application](53-psda-application-1---app-psd-01-a-flood-pump-calculation-is.md#psdaapplication14---use-a-numerical-slice-at-its-actual-scope) separates the trade-off from the protections each option must provide.
+Suppose the committee minimises expected service loss plus `λ` times cost. If a road fails, fixed pumps save 6 units of service loss over mobile ones. If it stays open, they incur 1 more unit. With the same assumed road-loss probability `p` for either arrangement, the expected saving is `6p − (1 − p) = 7p − 1`. Fixed pumps lead when this exceeds their extra weighted cost `3λ`. At `λ = 0.5`, mobile pumps lead at `p = 0.2` and fixed pumps at `p = 0.6`. Both inputs are assumed. [The worked application](53-psda-application-1---app-psd-01-a-flood-pump-calculation-is.md#psdaapplication14---use-a-numerical-slice-at-its-actual-scope) separates the trade-off from the protections each option must provide.
 
 The adviser can report this conditional order (`PSDA.14`). Access, assistance and protection remain unresolved, and the two-row calculation leaves the current and staged options unevaluated. These gaps prevent a whole-investment ranking. Request an additional result through `A.15.9` if its attainable contribution warrants the full burden. Establishing road access would still leave the value trade-off to be settled.
 
@@ -134,7 +140,7 @@ Suppose the committee authorizes a study and a qualified source then establishes
 - **Situation:** A separate advisory team must recommend a ninety-day reliability direction for a service organization: internal development, an external provider or a mixed human–AI arrangement.
 - **Question:** Which direction or information-gaining step do the available premises support, and which claims remain conditional?
 - **First useful result or blocker:** The alternatives still in consideration and the limit on their comparison. Suitable further premises may support a direction or a recommendation to conduct a bounded probe.
-- **Start with:** `PSDA.19` for the conditions of development-direction advice, `PSDA.11` for defining a general decision-support engagement, or the first missing result among `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9` and `PSDA.14`. The [profile](38-development-direction-advising.md) and the [development-direction application](54-psda-application-2---app-psd-02-development-direction-advice.md) explain their connections and cases with different developing subjects.
+- **Start with:** `PSDA.19` for the conditions of development-direction advice, `PSDA.11` for defining a general decision-support engagement, or the first missing result. For each proposed direction trace how the subject could gain the ability that matters by the time it is needed. Try a different way of supplying a missing contribution (`PSDA.5` §4.2). Compare consequences under the priorities and uncertainties that apply (`PSDA.6`–`PSDA.9`). State how far that comparison supports advice (`PSDA.14` §4.2). The [profile](38-development-direction-advising.md) and the [development-direction application](54-psda-application-2---app-psd-02-development-direction-advice.md) explain their connections and cases with different developing subjects.
 - **Stop or return:** Give the supported advice with its material limits. Use `PSDA.15` for a real changed-premise or follow-up question, preserving independent claims. The authorized chooser decides whether to commit or probe.
 
 In this constructed case the committee has a mandate, and the advisory service meets the competence, confidentiality and conflict conditions. Reliability takes priority over throughput. Security, critical-service continuity and the probe budget are protected. The operating account describes the needed recovery contribution, the interface account describes the arrangement, and the priority statement gives the value at issue. These support construction of the `PSDA.5` alternatives. A comparison of the three whole arrangements is still missing.
@@ -152,7 +158,7 @@ A human development case needs different evidence. An engineer considering evide
 - **Situation:** Weekly reports arrive on time, yet the planner must telephone colleagues to recover identifiers before using them.
 - **Question:** Is the difficulty incomplete information, incompatible identifiers, an unsuitable deadline, or a misleading record?
 - **First useful result or blocker:** Materially different formulations and what distinguishes them on existing evidence or could distinguish them on an attainable observation, or the missing fact that leaves the discrepancy unresolved.
-- **Start with:** [PSDA.1](18-psda-1---generate-plural-problem-formulations.md) to compare the formulations. If the discrepancy is already understood and only a recording correction is needed, make that correction through the responsible practice.
+- **Start with:** [PSDA.1](18-psda-1---generate-plural-problem-formulations.md) §§4.1–4.2. Follow the reported result into the recipient’s work. Compare what they still have to supply with what the report was supposed to make possible. Trace each explanation to something you could check. If the discrepancy is already understood and only a recording correction is needed, make that correction through the responsible practice.
 - **Stop or return:** Stop when the formulations and available facts answer the question. Examine competing causes when the recipient needs a causal answer or a distinction could change the response. Revisit the formulation if evidence changes what the discrepancy was.
 
 The [report-handoff application](55-psda-application-3---app-psd-03-an-on-time-report-that-canno.md) shows how a recipient’s correction or a later observation can change the diagnosis. It separates a qualified causal account, temporary operating support and research. The three kinds of work can proceed concurrently when each is needed.
@@ -191,10 +197,10 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [PSDA.3 - Construct Complementary Situation and Option Models](20-psda-3---construct-complementary-situation-and-option-models.md) (210 lines)
 - [PSDA.4 - Select Problem-Structuring Methods and Combine Them When Needed](21-psda-4---select-problem-structuring-methods-and-combine-them.md) (200 lines)
 - [PSDA.5 - Generate Decision Alternatives](22-psda-5---generate-decision-alternatives.md) (199 lines)
-- [PSDA.6 - Represent Values and Trade-Offs](23-psda-6---represent-values-and-trade-offs.md) (351 lines)
+- [PSDA.6 - Represent Values and Trade-Offs](23-psda-6---represent-values-and-trade-offs.md) (353 lines)
 - [PSDA.7 - Represent Decision-Relevant Uncertainty and Evidence Limits](24-psda-7---represent-decision-relevant-uncertainty-and-evidenc.md) (197 lines)
 - [PSDA.8 - Compare Consequences of Decision Alternatives](25-psda-8---compare-consequences-of-decision-alternatives.md) (277 lines)
-- [PSDA.9 - Test Robustness and Sensitivity of Decision Alternatives and Their Comparison](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md) (258 lines)
+- [PSDA.9 - Test Robustness and Sensitivity of Decision Alternatives and Their Comparison](26-psda-9---test-robustness-and-sensitivity-of-decision-alterna.md) (262 lines)
 - [PSDA.11 - Bound the Decision-Support Engagement and Authority Boundary](27-psda-11---bound-the-decision-support-engagement-and-authorit.md) (236 lines)
 - [PSDA.12 - Recover Participants, Concerns, and Affected Systems for a Decision-Support Inquiry](28-psda-12---recover-participants-concerns-and-affected-systems.md) (198 lines)
 - [PSDA.13 - Facilitate Decision-Support Inquiry and Preserve Material Dissent](29-psda-13---facilitate-decision-support-inquiry-and-preserve-m.md) (192 lines)
@@ -217,7 +223,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [PSDA.Advising:5 - Use the direct result-acquisition Method](43-psda-advising-5---use-the-direct-result-acquisition-method.md) (13 lines)
 - [PSDA.Advising:6 - Keep a qualified live candidate set](44-psda-advising-6---keep-a-qualified-live-candidate-set.md) (15 lines)
 - [PSDA.Advising:7 - Compare for this receiving use](45-psda-advising-7---compare-for-this-receiving-use.md) (15 lines)
-- [PSDA.Advising:8 - Compose the bounded recommendation](46-psda-advising-8---compose-the-bounded-recommendation.md) (34 lines)
+- [PSDA.Advising:8 - Compose the bounded recommendation](46-psda-advising-8---compose-the-bounded-recommendation.md) (36 lines)
 - [PSDA.Advising:9 - Return it for the agreed use](47-psda-advising-9---return-it-for-the-agreed-use.md) (13 lines)
 - [PSDA.Advising:10 - Reconsider only affected advice](48-psda-advising-10---reconsider-only-affected-advice.md) (22 lines)
 - [PSDA.Advising:11 - Worked uses and stopping points](49-psda-advising-11---worked-uses-and-stopping-points.md) (65 lines)
@@ -229,7 +235,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [Cross-pattern applications](52-cross-pattern-applications.md) (6 lines)
 - [PSDA.Application:1 - APP-PSD-01 — A flood-pump calculation is not the whole investment answer](53-psda-application-1---app-psd-01-a-flood-pump-calculation-is.md) (102 lines)
 - [PSDA.Application:2 - APP-PSD-02 — Development-direction advice with unlike holder premises](54-psda-application-2---app-psd-02-development-direction-advice.md) (108 lines)
-- [PSDA.Application:3 - APP-PSD-03 — An on-time report that cannot yet be used](55-psda-application-3---app-psd-03-an-on-time-report-that-canno.md) (147 lines)
+- [PSDA.Application:3 - APP-PSD-03 — An on-time report that cannot yet be used](55-psda-application-3---app-psd-03-an-on-time-report-that-canno.md) (151 lines)
 - [PSDA.Application:4 - APP-PSD-04 — Mira's development direction, programme comparison, and Guide](56-psda-application-4---app-psd-04-mira-s-development-direction.md) (96 lines)
 - [PSDA.Application:5 - APP-PSD-05 — An engineering company's next development opportunities](57-psda-application-5---app-psd-05-an-engineering-company-s-nex.md) (34 lines)
 - [PSDA.Application:6 - APP-PSD-06 — Unlike subjects, exact recipients, and an anti-case](58-psda-application-6---app-psd-06-unlike-subjects-exact-recipi.md) (43 lines)

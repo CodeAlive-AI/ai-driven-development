@@ -61,13 +61,13 @@ Identify the decision or work that can use the result, the subject, horizon, par
 
 #### PSDA.11:4.1 - Name the receiving use before the problem statement
 
-If the request gives only a topic, take the next occasion on which someone could use the answer. Try giving them a fact, a comparison or a proposal. Find what each would still leave them to do. Confirm the needed contribution and work back from that occasion to the latest useful delivery. Specify what the adviser will deliver, for whom, about what and by when. If the advice informs a later choice, name the person or body responsible for it.
+If the request gives only a topic, take the next occasion on which someone could use the answer. Try giving them a fact, a comparison or a proposal. Find what each would still leave them to do. Confirm what the recipient needs. Work back through what they must do with the answer. When can it still reach them in time? Check whether arrival at the limit would count. Specify what the adviser will deliver, for whom, about what and by when. If the advice informs a later choice, identify who is responsible and who or what will make that choice.
 
-> Make **[kind of decision-support return]** available to **[recipient]** about **[holder or subject]** for **[receiving decision or Work]** by **[time needed]**, considering consequences over **[horizon]**. **[choice owner]** retains the later choice.
+> Make **[kind of decision-support return]** available to **[recipient]** about **[holder or subject]** for **[receiving decision or Work]** by **[time needed]**, considering consequences over **[horizon]**. **[If a later choice is involved, identify who retains it.]**
 
 Establish what the recipient needs to be able to do with this return. Have they asked for the assessment of a supplied proposal, for a workable design, or for help making their own choice? Decide who will choose the means and what remains theirs to decide. If several recipients rely on the result, establish what each is entitled to receive, when they can use it and which parts must work together. A narrower finding can finish the engagement if it settles the agreed use. Changing an outstanding commitment requires the agreement or authority governing it. An exploratory, research, learning or communication task can have a sufficient direct result.
 
-If the request has two plausible readings, construct a sufficient answer under one reading, leaving out anything you can remove without losing that use. There may be several such answers. What would the recipient still have to obtain or decide under the other? Reverse the comparison. Take the consequential difference to whoever can settle the scope. One answer that falls short shows a difference. To treat the requests as interchangeable, check that any permitted delivery under either meets the other, including its timing and authority conditions. Keep the shared work where it serves both readings (§5.1).
+If the request has two plausible readings, construct a sufficient answer under one reading, leaving out anything you can remove without losing that use. There may be several such answers. What would the recipient still have to obtain or decide under the other? Reverse the comparison. Use the terms of the engagement to settle any difference that matters to the work due. Take an unresolved difference to whoever can settle the scope. One answer that falls short shows a difference. To treat the requests as interchangeable, check that any permitted delivery under either meets the other, including its timing and authority conditions. Keep the shared work where it serves both readings (§5.1).
 
 The requested return can initially be a bounded question, participant-and-concern account, plural formulation set, model or Method-selection result, alternative gap, comparison, recommendation, blocker, or abstention. Return the result that meets the present use.
 
@@ -86,7 +86,7 @@ Recover assignment, capability, permission, responsibility, conflict, commitment
 
 #### PSDA.11:4.3 - Bound the subject, horizon, receiving Work, and consequence
 
-State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval where they distinguish what you were asked to assess, the grounds you need or the answers you owe. State the receiving decision or Work and the horizon over which the return is expected to remain useful.
+State the holder or subject at the grain where the requested conclusions about alternatives or consequences apply. Add the relevant configuration, place, population, operating condition, and interval where they distinguish what you were asked to assess, the grounds you need or the answers you owe. State the receiving decision or Work and how far ahead the consequences matter. If someone may rely on the answer later, find out when and for how long they expect to use it. Check whether its grounds cover those uses and what would call for reassessment (§4.6).
 
 If competing boundaries could change the advice or the service delivered, identify what would be missed or wrongly included. An agreed order can already settle which party and work belong in a one-time engagement. When affected Systems, missing participants, duties, interests, or representation can change the engagement, continue with `PSDA.12`. When several formulations would change the findings, their grounds or the indicated actions, continue with `PSDA.1`. When included and excluded concerns need a deliberate scope decision, continue with `PSDA.2`.
 
@@ -155,7 +155,7 @@ The boundary is useful but incomplete. `PSDA.12` is next because affected reside
 
 An engineering executive asks an advisory team, “What should we develop next for AI-assisted incident response?” The phrase does not yet say whether the holder is a person, team, organization capability, model, agent arrangement, or operating platform; whether the recipient or an investment committee owns the choice; or whether the horizon is the next release or the next two quarters.
 
-After one clarification, the holder is the organization's AI-assisted incident-response arrangement, the executive is the recipient, the investment committee owns the later portfolio choice, the horizon is two quarters, and the requested return is a source-qualified development-direction recommendation. The first result is:
+The team checks what the executive will submit, which work it should improve, how far ahead the proposal must look and who can approve it. Suppose the brief and the committee’s remit establish the following. The holder is the organization's AI-assisted incident-response arrangement, the executive is the recipient, the investment committee owns the later portfolio choice, the horizon is two quarters, and the requested return is a source-qualified development-direction recommendation. The first result is:
 
 > For the executive's two-quarter investment proposal, prepare a bounded recommendation about development directions for the AI-assisted incident-response arrangement; the investment committee retains the later choice. Use relevant existing evidence about capability, organization, operations, the model, safety or authority. Identify any premise still missing and the conclusion it limits.
 
@@ -184,7 +184,7 @@ A procurement board is the authorized chooser, has three qualified pump options,
 - [ ] Identify who prepares the result, who receives it and the subject it concerns. Identify the decision holder when a decision is involved.
 - [ ] Any coincidence among those positions is explicit and does not transfer authority by wording alone.
 - [ ] The holder or subject, horizon and relevant configuration are clear enough for the current use. Where alternative boundaries could change the result, the account explains how.
-- [ ] The scope is clear. If later work depends on a condition that can change it, participants can recognize when to reconsider it.
+- [ ] The scope is clear. If later work depends on a condition that can change it, the account identifies what would call for reconsideration and how those relying on it could tell in time.
 - [ ] Contestation opens `PSDA.12`, `PSDA.1`, `PSDA.2` only when participants, formulations, or scope can change the return; it is not a membership requirement for PSDA.11.
 - [ ] A bounded direct-advice case can use any needed `PSDA.5`, `PSDA.6`, `PSDA.7`, `PSDA.8`, `PSDA.9`, `PSDA.14` or external-result branch without a compulsory problem-structuring sequence.
 - [ ] For a missing authority, subject, horizon, source or intended use, the account states which result the gap limits.

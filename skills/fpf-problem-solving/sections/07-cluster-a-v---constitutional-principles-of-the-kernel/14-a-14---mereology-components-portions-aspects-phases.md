@@ -14,11 +14,11 @@
 
 ### A.14:1 - Problem frame
 
-Start with the use of the word in the sentence. To count spares, trace how the inventory includes or drops an item. To replace a failed part, locate it in the assembly and inspect its connections. These inquiries may lead to the same item and different wholes or collections. Identify each candidate part and whole, or entity and collection, before choosing a relation. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
+Start with the use of the word in the sentence. What inference or action needs that relation? Work back to what would make it hold, such as incorporation in a whole or admission to a collection (§4). To count listed spares, trace how the inventory includes or drops an item. To replace a failed part, locate it in the assembly and inspect its connections. These inquiries may lead to the same item and different wholes or collections. Identify each candidate part and whole, or entity and collection, before choosing a relation. Use their normal identity rules. A local system-role kind, Method, Work occurrence, view, or trace does not become a structural part merely because the text calls it one; use its own pattern unless a separate part claim is established.
 
 Four recurring questions then matter:
 
-1. **Quantities vs. parts.** Engineers routinely need “some of the fuel”, “the first 10 pages”, or “a 30% subset of data”. These claims concern measured stuff or extent: use **PortionOf** when its measure and boundary conditions hold, and account for conservation. State any separately obtaining structural relation independently.
+1. **Quantities vs. parts.** Engineers routinely need “some of the fuel”, “the first 10 pages”, or “a 30% subset of data”. A question about extent can concern just the selected expression or data. For **PortionOf**, establish both holons and their parthood as well as the measure and boundary conditions (§5.1). Apply any relevant conservation law. State any separately obtaining structural relation independently.
 
 2. **Selected concern vs. structural aspect.** Engineers also say “the thermal aspect”, “the safety view”, or “the inspection slice”. A Characteristic, viewpoint, representation, selected partition, or time window does not become a world-side part by that wording. `AspectOf` is used only for a bearer-dependent structural part distinguished under a named facet rule.
 
@@ -88,7 +88,7 @@ Several expressions of one episteme can have different text lengths, pagination 
 * **POR‑4 (Kind integrity).** x and y must share the same **measure kind** and **unit** (or a declared conversion).
 * **POR‑5 (Boundary compatibility).** For physical wholes, the whole’s boundary encloses the union of its portions; cross‑boundary “leaks” are interactions, not portions.
 
-Check POR-2 separately for the chosen measure: additivity alone supplies only non-strict monotonicity. One sufficient case is an admitted disjoint decomposition `y = x ⊔ r` with finite `μ(y)` and positive `μ(x)` and `μ(r)`; additivity then gives strict dominance.
+Check POR-2 separately for the chosen measure. To test a proposed portion, delimit x and the remainder r independently of the amount sought. Establish that they cover y without overlap and that the measure adds over this division (C.13 §4.1.1). This gives `μ(y) = μ(x) + μ(r)` even before deciding which measured parts qualify as portions. A nonnegative remainder gives `μ(x) ≤ μ(y)`. If `μ(y)` is finite and both terms are positive, this proves `0 < μ(x) < μ(y)`. Where the decomposition is unavailable, justify the comparison separately.
 
 If a proposed proper part has zero measure or the same measure as the whole, use a measure that distinguishes the portion and remainder, or retain the separately justified part relation under its own pattern.
 
@@ -96,7 +96,7 @@ If a proposed proper part has zero measure or the same measure as the whole, use
 
 - ✔ A 5 kg region of a 20 kg billet — PortionOf while the region and billet are admitted holons within that boundary.
 - ✔ Take two such disjoint regions of the same billet. If their union is also admitted as a holon and part of the billet, its mass is 10 kg. It meets POR‑2.
-- ✔ “The report text rendered on pages 1–10” — measure the span within the selected expression under fixed pagination or a separately established token count. Use PortionOf when the span and whole text are independently admitted holons and satisfy the same-content, measure and boundary rules.
+- ✔ “The report text rendered on pages 1–10” — measure the span within the selected expression under fixed pagination. For a count in tokens, segment the whole once and assign each token to one span under a common boundary rule. Use PortionOf when the span and whole text are independently admitted holons and satisfy the same-content, measure and boundary rules.
 - ✘ “The pump module of the plant” as an integrated structural part — use **ComponentOf** for that claim, not PortionOf.
 - ✘ “The Methods section of the paper” as a conceptual part of its argument — use **ConstituentOf** for that claim, not PortionOf.
 
@@ -167,7 +167,7 @@ Two identity tests apply before relying on a trace. The same listed constituents
 
 | You want to say... | Use | Why |
 | --- | --- | --- |
-| “This is a piece of the same stuff or extent.” | **PortionOf** | One extensive measure and conservation rule govern the claim. |
+| “This is a piece of the same stuff or extent.” | **PortionOf** | Establish both holons and parthood of the same stuff or content within one boundary. Use one extensive measure and compatible units. For a proper portion check `0 < μ(x) < μ(y)` separately (§5.1). Apply any relevant conservation rule. |
 | “This is a discrete structural part inside the whole.” | **ComponentOf** | The part is structurally integrated; amount and facet selection do not decide it. |
 | “This is a logical or content part of a conceptual whole.” | **ConstituentOf** | The claim concerns conceptual or epistemic assembly. |
 | “This dependent structural part is one aspect of this bearer under this facet rule.” | **AspectOf** | Name the aspect, bearer, facet rule, occurrence, and identity rule; a Characteristic, view, projection, partition, or time window is not enough. |
@@ -175,16 +175,16 @@ Two identity tests apply before relying on a trace. The same listed constituents
 | “This item belongs to that collection.” | **The belongs-to rule defined for that collection** | Name the entity and collection, state what makes belonging begin and end, and distinguish recurrence. Belonging establishes neither parthood nor its impossibility. |
 | “This System is classified by a local work-facing kind, has an assignment to that kind, or participates in a direct relation.” | The corresponding local system-role-kind classification, `U.SystemRoleAssignment`, or direct relation participation; use A.6.5 when the relation needs reusable participant typing. | Kind classification, assignment occurrence, and relation participation are not parts. |
 
-> If the sentence is about system-role-kind classification or assignment, how action is done, or what happened when, use `A.2`/`A.2.1`, `A.3.1`, or `A.15.1` as appropriate. For an episteme, use A.14 for content parthood or a proper interval of one unchanged C.2.1 identity; changed claims, EntityOfConcern, or effective reference scheme identify another episteme, and any historical continuation uses C.2.1 `EpistemeEditionRelation` only when its predicate obtains.
+> If the sentence is about system-role-kind classification or assignment, how action is done, or what happened when, use `A.2`/`A.2.1`, `A.3.1`, or `A.15.1` as appropriate. For an episteme, use A.14 for content parthood, for a measured portion when §5.1 applies to the epistemes themselves, or for a proper interval of one unchanged C.2.1 identity; changed claims, EntityOfConcern, or effective reference scheme identify another episteme, and any historical continuation uses C.2.1 `EpistemeEditionRelation` only when its predicate obtains.
 
 ### A.14:7 - Archetypal Grounding
 
 | Relation | Physical or engineering-design example | Text, publication, or episteme example or boundary |
 | --- | --- | --- |
 | **PortionOf** | 50 L within the 200 L fuel stock in Tank-A. Both holons and their part relation are established under one volume measure and boundary. | Text on pages 1–10 of one 120-page expression under fixed pagination, with the text span and whole independently established as holons. Token count is a separate measure. |
-| **ComponentOf** | Impeller I37 is a component of Pump #37 because it is coupled to the shaft inside the casing and moves water through the assembled pump. A matching impeller on the shelf is a spare for this pump. | The printed region occupied by Figure 2, independently identified as a physical part of the poster. |
+| **ComponentOf** | Impeller I37 is a component of Pump #37 because it is coupled to the shaft inside the casing and moves water through the assembled pump. A matching impeller on the shelf is a spare for this pump. | Locating Figure 2 on the poster identifies a region. For a component claim, establish which physical item is integrated into the poster and how. Trace the figure’s contribution to the argument separately. |
 | **ConstituentOf** | In this controller’s design model, the specified speed-correction law maps measured speed error to the drive command. The law is a constituent of the model because its command derivation incorporates that mapping. To establish what the installed controller calculated, identify the implementation and inputs it actually used. | In this proof that `n(n+1)` is even for every integer `n`, the first step establishes the local lemma that one of two consecutive integers is even. The final step uses that lemma to show that their product is even. The lemma as established here is a constituent of this proof. |
-| **AspectOf** | ThermalEnvelope-7 AspectOf Reactor-7 under the thermal-boundary rule; `A.14:5.3` shows the bearer, enclosure, occurrence, identity, preservation, and ending conditions. | A selected view, concern, heading, or projection of an episteme is not AspectOf. Use this relation only if a bearer-dependent structural aspect, facet rule, occurrence, and aspect identity are independently established. |
+| **AspectOf** | ThermalEnvelope-7 AspectOf Reactor-7 under the thermal-boundary rule; `A.14:5.3` shows the bearer, enclosure, occurrence, identity, preservation, and ending conditions. | A selected view, concern, heading, or projection of an episteme is not AspectOf. For a describing episteme, first apply CC-A14-0a (§9.1). Use this relation only if a bearer-dependent structural aspect, facet rule, occurrence, and aspect identity are independently established. |
 | **PhaseOf** | PumpUnit-3 restricted to a proper interval before calibration, with the same holon identity. | One unchanged theorem episteme restricted to a proper interval while its C.2.1 identity remains fixed. |
 | **Collection belonging** | “Vehicle 12 belongs to Fleet North under its registration rule.” The rule supplies beginning, ending, recurrence and history; the claim establishes neither holonhood nor parthood. | The same discipline applies to collections of epistemes. A listing can evidence existing membership. It creates membership only under a constitutive rule whose conditions hold. |
 
@@ -248,7 +248,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
-| **CC-MEM-1** | State collection belonging with the predicate defined for that subject. Name the entity, collection, collection identity rule, what makes belonging begin and end, whether it can recur, and how past belonging is said. | Keeps unlike fleets, corpora, communities, populations, products, and Suites under their own rules. |
+| **CC-MEM-1** | State collection belonging with the predicate defined for that subject. Name the entity, collection, collection identity rule, what makes belonging begin and end, whether it can recur, and how past belonging is said. | Keeps unlike fleets, corpora, communities, populations, collections of products and collections of publication series under their own rules. |
 | **CC-MEM-2** | From collection belonging alone infer neither a constructive part relation nor holonhood. Also do not infer that either is impossible. | Separates non-implication from universal prohibition. |
 | **CC-MEM-3** | If the same collection independently passes all six `A.1` matters and a constructive part relation obtains, publish that second claim under its direct pattern. A direct belonging sentence needs no B.3.5 fields. When B.3.5 assurance is elected for it, use `validationMode=axiomatic` and one current `C.13 set` trace; the trace reports the collection, entities, relation occurrences, rule, and identity conditions. | Keeps collection belonging, constructive parthood, assurance, and collective action separate. |
 
@@ -269,7 +269,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 **Step 3 — Does §5.2 admit this holon during a proper sub-interval?** If yes, use **PhaseOf** after the holon-identity and interval tests. Another episteme or Work occurrence uses its own identity and relation patterns.
 
-**Step 4 — Is it a bearer-dependent structural aspect?** Use **AspectOf** only after naming the aspect, bearer, facet rule, relation occurrence, and aspect-identity rule. If the source names only a Characteristic, viewpoint, view, projection, selected partition, concern, or time window, return that claim instead.
+**Step 4 — Is it a bearer-dependent structural aspect?** Trace the property in question to how the bearer is put together. Which changes would preserve the proposed part and which would end it (§5.3)? Use **AspectOf** only after naming the aspect, bearer, facet rule, relation occurrence, and aspect-identity rule. If the source names only a Characteristic, viewpoint, view, projection, selected partition, concern, or time window, return that claim instead.
 
 **Step 5 — Does the entity belong to a collection?** Use the belongs-to rule defined for that collection after naming the entity, collection, beginning, ending, recurrence, and history conditions. Infer neither part nor holonhood and do not infer that separately grounded parthood is impossible. If collective action is current, apply all six A.1 matters separately.
 
@@ -282,7 +282,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 | “Safety is an aspect of the design.” | Characteristic, concern, viewpoint, or structural aspect remains unresolved. | Recover the claim. Use AspectOf only with an identified aspect, bearer, facet rule, occurrence, and identity condition. |
 | “The dashboard slice is an aspect of the reactor.” | A view or projection is made into a world-side part. | Use the view, publication, or representation pattern; add AspectOf only for an independently established reactor aspect. |
 | “Spec v2 overlaps v1.” | A version label is asked to decide identity and phase. | Compare C.2.1 identities and test edition continuity; use PhaseOf only for one unchanged episteme over a proper interval. |
-| “Team is part of the project.” | Collection belonging is confused with constructive parthood. | State the affiliation rule. If an integrated whole is also claimed, apply all six A.1 matters and state the part relation separately. |
+| “Team is part of the project.” | The sentence leaves the relation open. | Find out whether the team is listed, undertook work, performed it or is integrated into a whole (§4). Use the affiliation rule for membership. For a claimed whole apply all six A.1 matters and establish the part relation separately. |
 
 #### A.14:9.9 - Mereology in composition and aggregation
 
@@ -292,7 +292,7 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 | **Γ\_epist (B.1.3)** | ConstituentOf composes claim-bearing parts such as arguments or sections. Measure text or data extent on its selected expression or carrier; a separate PortionOf claim requires :5.1. For an AspectOf proposal, first apply CC-A14-0a. A describing episteme there can enter this composition through its content. Where AspectOf is admissible it requires an independently admitted episteme-dependent structural aspect under a declared facet rule. A viewpoint, view, heading, or projection remains with E.17 or C.29. PhaseOf may restrict one unchanged episteme to a proper interval. | Preserves provenance and prevents description choices from creating episteme parts. |
 | **Γ\_ctx / Γ\_time (B.1.4)** | **PhaseOf** supplies proper temporal restrictions, including nested or overlapping windows. A separately selected partition supplies non-overlap and coverage only for its own cells. Order/dependencies live in **Γ\_ctx** and method graphs (A.15/B.1.5). **PortionOf** is orthogonal (quantities inside steps/runs). | Ensures chronological consistency without turning every temporal restriction into one partition. |
 | **Γ\_method (B.1.5)** | Γ\_method composes Methods rather than A.14 structural parts. A recipe-labelled claim-bearing episteme is a **MethodDescription** only when its `EntityOfConcern` is one admitted `U.Method` and it makes at least one substantive claim about that Method as a way of doing under A.3.2. A graph may represent those claims; use C.29 when a separate mathematical-representation choice, transfer, or reliance question remains. A recipe can specify a quantity without identifying any actual resource portion. Apply §5.1 to a claimed portion. | Separates recipe composition from structure. |
-| **Γ\_work (B.1.6)** | For a Work consumption claim such as “consumed 5 kg from Tank A”, test `PortionOf` while the fuel is still part of the stock. Establish both holons, parthood, mass measure and boundary. The quantity consumed alone does not identify the portion. | Connects the portion identity to the consumption delta; B.1.6 supplies the resource-balance account. |
+| **Γ\_work (B.1.6)** | Account for consumption under the resource-balance rule. To identify a particular portion as well, test `PortionOf` for the time it belonged to the stock (§5.1). Establish both holons and parthood within the boundary under one extensive measure. For “consumed 5 kg from Tank A”, the mass alone cannot identify which fuel was withdrawn. | Connects the portion identity to the consumption delta. B.1.6 supplies the resource-balance account. |
 
 ### A.14:10 - Common Anti-Patterns and How to Avoid Them
 
@@ -308,12 +308,12 @@ It also corrects analysis and representation bias. A Characteristic, viewpoint, 
 
 **Practitioner checklist**
 
-1. What is the sentence about? What could a reader infer from it? Follow any step that uses it. To check a parts list, compare the rule for listing an item with what connects it to the assembly (§4). Which relation does the sentence claim?
-2. Does every PortionOf have a declared extensive measure, unit, boundary, and additivity condition?
+1. What is the sentence about? Follow the sentence to the step that uses it. Derive what that step needs from the stated facts and the rule for the claimed relation. Where this fails, identify the missing premise. To check a parts list, compare the rule for listing an item with what connects it to the assembly (§4). Which relation does the sentence claim?
+2. Does every PortionOf have a declared extensive measure, unit, boundary, and additivity condition? For a proper portion, have you checked `0 < μ(x) < μ(y)` separately (§5.1)?
 3. For AspectOf, identify the bearer and the part that depends on it. Which changes would preserve that part, and which would end it (§5.3)? State the facet rule, occurrence and identity rule. A Characteristic, view, projection, partition or time window alone identifies no such part.
-4. Is every PhaseOf a proper interval of one continuing holon rather than another episteme or Work occurrence?
+4. Does each `PhaseOf` identify a restriction of one continuing holon to a proper sub-interval (§5.2)? Use C.2.1 for distinct epistemes and A.15.1 for Work.
 5. Does every collection claim use its own belongs-to rule without inferring or prohibiting a separate part relation?
-6. Which entity and part relation does this tree represent? For a vehicle component, identify its physical assembly. For a submethod or a part of performed Work, establish its contribution under the appropriate Method- or Work-composition rule. For a role, assignment, view or trace, establish any claimed parthood independently.
+6. Which entity and part relation does this tree represent? Trace how a component is integrated into the structure or a constituent is incorporated in the content (§4). For a submethod or a part of performed Work, establish its contribution under the appropriate Method- or Work-composition rule. For a role, assignment, view or trace, establish any claimed parthood independently.
 
 ### A.14:12 - Consequences
 
@@ -344,7 +344,7 @@ The collection-belonging rule uses a constructional question: what is the collec
 | Partridge et al., [the constructional turn](https://www.utwente.nl/en/eemcs/fois2024/resources/papers/partridge-et-al-taking-a-constructional-turn-to-radically-enrich-a-top-ontologys-foundation.pdf), and [BORO C-FORS 2025](https://research.borosolutions.net/boro-ontology/) | Set, sum, tuple, and assembly constructors have different outputs, dependence, and identity conditions. | BORO's extensional, 4D, and unrestricted-composition commitments are not FPF defaults. | **Adapt.** The collection rule in §4 and `CC-MEM-1` distinguish a collection's own belongs-to rule from a `C.13 sum`; `CC-MEM-2/3` require a separate constructive-part claim rather than deriving or prohibiting it from belonging. |
 | Florio and Linnebo, [constructional ontology](https://www.utwente.nl/en/eemcs/fois2024/resources/papers/florio-linnebo-introduction-to-constructional-ontology.pdf), and Borgo and Righetti, [applied constructional ontology](https://doi.org/10.3233/FAIA250480) | Givens, constructors, inputs, and construction processes must be distinguished; set, sum, and ordered-pair constructions are not interchangeable. | The applied work is exploratory and does not supply FPF's domain-facing identity, admission, use, or history rules. Its plural membership is not a world-side belongs-to predicate. | **Adopt the explicit-choice obligation; reject predicate import.** The decision table and Step 5 ask for the entity, collection, and its own beginning, ending, recurrence, and history conditions. |
 | Kit Fine, [*Towards a Theory of Part*](https://doi.org/10.5840/jphil20101071139) | Composition comes before derived part claims, and different operations have different application, identity, presence, and character principles. | Fine's broad use of *part* can also cover set elements or sequence places; that umbrella is too broad for a practitioner-facing FPF relation. | **Adopt operational priority; narrow the public result.** `CC-MEM-2` blocks both the inference from belonging to parthood and the inference that parthood is impossible; `CC-MEM-3` admits the second claim only after all six `A.1` matters pass. |
-| Kit Fine, [*The Identity of Social Groups*](https://doi.org/10.5334/met.45) | Structured groups can persist through changing manifestations, and the same participants need not identify the same group. | An identity-through-change rule does not make a register, corpus, product series, or Suite a structured whole. | **Adopt the identity questions, not automatic embodiment.** `CC-MEM-1` requires the collection's identity and belonging history; the A.1 gate remains separate. |
+| Kit Fine, [*The Identity of Social Groups*](https://doi.org/10.5334/met.45) | Structured groups can persist through changing manifestations, and the same participants need not identify the same group. | An identity-through-change rule does not make a register, corpus, product series or collection of series a structured whole. | **Adopt the identity questions, not automatic embodiment.** `CC-MEM-1` requires the collection's identity and belonging history; the A.1 gate remains separate. |
 
 
 

@@ -6,7 +6,7 @@
 
 ### FIN.8:0 - Use this when
 
-The corporation can wait, expand, switch or abandon after new information arrives, and this flexibility may change an investment or financing comparison. Identify the actual right or operational ability before valuing it. An uncertain future alone does not establish an exercisable option.
+Use this method to value a right or an operational choice the corporation already has or could secure. What could the holder still decide later? For a proposed purchase or investment, establish which choices or information it would add to what the holder could otherwise obtain, at what cost and in time for which decision (§§4.1, 4.5). Uncertainty alone does not establish an exercisable option.
 
 ### FIN.8:1 - Problem frame
 
@@ -47,9 +47,9 @@ Place observations and decisions in the order in which observations become avail
 
 Use operating forecasts and FIN.6's incremental cash construction to specify the consequence of each available action. FIN.7 can supply an asset value at the decision date; keep its uncertainty and claim definition. The value of an expansion must exclude the exercise outlay if that outlay is subtracted separately. A payoff belongs to the holder and to one date and currency, with its tax and remaining liabilities treated consistently.
 
-Select a valuation basis before averaging those consequences. Where probabilities and risk treatment support a conditional expected value, compare the available actions using that basis. Where a supported price or value range suffices, use it. If overlapping ranges prevent a unique choice, retain the condition under which each action is preferable rather than inventing a probability or risk rate.
+Select a valuation basis before averaging those consequences. Where probabilities and risk treatment support a conditional expected value, compare the available actions using that basis. Where a supported price or value range suffices, use it. Where ranges overlap, compare the actions under the same assumptions about the market and the business. Could their values ever occur together in the order that would reverse the choice? A common change may cancel from the difference. If the ranking still turns on an unresolved condition, state which action it favours and whether the holder will know it in time.
 
-For several stages, work backward. At the last decision, compare the values of the actions still feasible with the information available there. Require one feasible instruction for all situations that the holder cannot yet distinguish. At the preceding observation, value the resulting conditional choices using the supported pricing or probability/risk model. Include cash paid or received between those points. At the earlier decision, compare that continuation with immediate exercise, another mode, abandonment or lapse as applicable. Repeat to the present. Work forward with the resulting rule. Can the same earlier commitments support every continuation it can call for? If different actions depend on conflicting preparations, fix one feasible preparation at a time. Rebuild the choices and the information available after each, include its cost and compare the complete policies (§5).
+Which opportunities to exercise the right are available? A right exercisable at any time strictly before expiry may have no final opportunity. In that case compare feasible exercise plans, keeping any limiting value separate from what a plan can attain. For a finite sequence of decisions, work backward. At the last decision, compare the values of the actions still feasible with the information available there. Require one feasible instruction for all situations that the holder cannot yet distinguish. Before dropping any continuation, check that replacing it with the one preferred here would preserve the earlier commitments and could not reduce value by the criterion used at the outset. With fixed probabilities and an expectation of discounted payments, express the gain at the original date and weight it by the probability of reaching this decision. Where a limit or the treatment of risk links different outcomes, keep the alternatives needed to compare complete policies. At the preceding observation, value the resulting conditional choices using the supported pricing or probability/risk model. Include cash paid or received between those points. At the earlier decision, compare that continuation with immediate exercise, another mode, abandonment or lapse as applicable. Repeat to the present. Work forward with the resulting rule. Can the same earlier commitments support every continuation it can call for? If different actions depend on conflicting preparations, fix one feasible preparation at a time. Rebuild the choices and the information available after each, include its cost and compare the complete policies (§5).
 
 
 
@@ -101,7 +101,7 @@ Waiting can preserve the ability to avoid an unfavorable commitment and can post
 
 Which choices are open? Compare immediate investment, waiting under a specified information and access process, and declining where permitted. At a later decision, compare immediate exercise with continued waiting only where continued waiting remains feasible. A positive immediate exercise value need not make immediate exercise best; conversely, more uncertainty does not universally make waiting more valuable once costs, competition, obligations and risk-bearing conditions change.
 
-The exercise threshold is a result of that comparison. It can differ from zero NPV for immediate investment because exercising can surrender a valuable remaining choice. Rebuild the threshold if exercise cost, foregone cash, the arrival of information or risk grounds change. Do not transfer the numerical threshold from a financial call to an operating project whose holder cannot trade or wait on the same terms.
+For each observation available in time, compare the value of exercising with that of the best feasible alternative, including continued waiting if available. Vary the observation over its supported range. Locate where the preferred action changes or a tie is possible, including where the terms change. There may be several such boundaries or none. A single exercise threshold, when justified, can differ from zero NPV for immediate investment because exercising can surrender a valuable remaining choice. Repeat the comparison if exercise cost, foregone cash, the arrival of information or risk grounds change. Do not transfer the numerical threshold from a financial call to an operating project whose holder cannot trade or wait on the same terms.
 
 
 
@@ -172,7 +172,7 @@ Model convenience can conceal nonmarket risk, illiquidity or a loss of operation
 
 ### FIN.8:7 - Conformance Checklist
 
-Can the named party actually take each exercise action at the modeled time? Are preservation and exercise costs included? Are pricing weights distinguished from factual probabilities? Does the comparison count flexibility once and identify the grounds for any reported price?
+Can the named party actually take each exercise action at the modeled time? With one set of earlier commitments, can the holder choose among the actions using only what will be known by then (§4.2)? Are preservation and exercise costs included? Are pricing weights distinguished from factual probabilities? Does the comparison count flexibility once and identify the grounds for any reported price?
 
 ### FIN.8:8 - Common Anti-Patterns and How to Avoid Them
 

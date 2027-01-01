@@ -9,7 +9,7 @@
 
 ### A.6.CO.AL:2 - Problem
 
-What needs to be observable or communicated for people and machines working from different records to honour an undertaking? The terms can stay unchanged while events change what each party can expect.
+What must each party be able to observe or find out in time to honour an undertaking when the parties work from different records? The terms can stay unchanged while events change what each party can expect.
 
 ### A.6.CO.AL:3 - Forces
 
@@ -36,7 +36,7 @@ For other terms repeat the reasoning. A change can end one duty and start anothe
 
 #### A.6.CO.AL:4.2 - What is missing from the local account?
 
-Take each needed conclusion or action back to the last occasion when it would help. Include any earlier occasion on which notice or an answer is due. For that participant list the facts then available. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
+When would each conclusion or action still help? Work back from the effect to the time needed for a decision, including any preparation and communication. Check whether the limit itself counts. Include any separate duty to give notice or answer, even after the opportunity to act has passed. At each decision list the facts available to that participant. Can it identify the parties, the version of the terms, the particular request and the order and time of the events? Try a repeated request, a late notice of an earlier change and no notice.
 
 [Group the possible courses](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro42---what-could-look-the-same) that the participant could not tell apart. If no course fits, revisit the records and the terms.
 
@@ -46,7 +46,7 @@ Take each needed conclusion or action back to the last occasion when it would he
 
 #### A.6.CO.AL:4.3 - Construct the exchange
 
-Work back from a group still needing different responses. Take a possible response. Compare a history in which it would fail with one in which it could work. Set it aside if it can never work. Trace the events that make the difference to the first point where someone might observe them. Repeat for the other responses. Who has those observations independently of knowing the answer? Could the recipient inspect the effect directly? Could another party supply a finding, an attestation or just a timely warning? Trace the grounds for each proposed report back to its source. Avoid requiring the conclusion from the very party waiting for the report.
+Start with what §4.2 left unresolved. For a finding, compare courses the recipient still cannot tell apart that give different answers. For an action, work back from a group with no common response. Take a possible answer or action. Compare a history in which it would fail with one in which it could work. Set it aside if it can never work. Trace the events that make the difference to the first point where someone might observe them. Repeat for the other answers or actions. Who has those observations independently of knowing the answer? Could the recipient inspect the effect directly? Could another party supply a finding, an attestation or just a timely warning? Trace the grounds for each proposed report back to its source. Avoid requiring the conclusion from the very party waiting for the report.
 
 Choose [what the sources need to convey together](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro43---which-source-must-preserve-each-distinction). Agree on what lets the recipient match the information to this undertaking rather than a similar one. Check authority, credibility and [what else the exchange would disclose](../../dpfs/conf/06-conf-1---arrange-the-work-without-giving-away-the-protected.md#conf14---solution). Include the work of obtaining, sending, recognising and correcting the report. For each possible course, can the needed grounds reach the decision in time? Combine a late event with an early deadline only if they can occur together. Allow for uncertain clocks, late corrections and lost messages. [What can silence exclude](../09-part-c---kernel-extension-specifications/52-c-26-3-or---choose-observations-and-responses-within-a-share.md#c263or46---can-the-observer-afford-to-call-and-act)? If evidence cannot arrive in time, preserve the choice earlier, change how the event can be observed or seek different terms.
 

@@ -38,7 +38,7 @@ Search by the working question or required result. Use the MKT identifier to cit
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [MKT.1 - Qualify a Market Problem and Differences between Customers](16-mkt-1---qualify-a-market-problem-and-differences-between-cus.md) | Stable | customer problem, roles, circumstances, segmentation; Which differences change the offer? Would a different offer reach the same people? | MKT.12; C.40.PC; ECO.3 where relevant |
+| 1 | [MKT.1 - Qualify a Market Problem and Differences between Customers](16-mkt-1---qualify-a-market-problem-and-differences-between-cus.md) | Stable | customer problem, roles, circumstances, segmentation; Which differences change the offer? Would a different offer reach the same customers and users? | MKT.12; C.40.PC; ECO.3 where relevant |
 | 2 | [MKT.2 - Construct and Test an Offer and Its Positioning](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md) | Stable | offer, positioning, alternatives, useful contribution; What would the customer expect from the name? What can we promise and how is it different? | MKT.1/6/9/11/12; engineering when needed |
 | 3 | [MKT.3 - Reach a Suitable Audience and Obtain a Meaningful Response](18-mkt-3---reach-a-suitable-audience-and-obtain-a-meaningful-re.md) | Stable | audience, communication, invitation, response; Who can use this and what response matters? | MKT.1/2/4/12; HCD.6.1 when a learner cannot yet discern a needed distinction |
 | 4 | [MKT.4 - Make Choice and Acquisition Meaningful and Feasible](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md) | Stable | choice, purchase, refusal, terms, transition; Can the customer understand and carry out the next action? | MKT.2/6/9/11 |
@@ -53,6 +53,28 @@ Search by the working question or required result. Use the MKT identifier to cit
 | 13 | [MKT.13 - Test Commercial Model Repeatability and Deployment Limits](28-mkt-13---test-commercial-model-repeatability-and-deployment.md) | Stable | repeatability, search, deployment, capacity, cash. Where will the next orders come from? Can we serve them at the proposed scale? | MKT.1/2/10/12; STR.8; MA.8; OCE.11 |
 | 14 | [MKT.14 - Develop and Change a Programme for Selected Customer Organisations](29-mkt-14---develop-and-change-a-programme-for-selected-custome.md) | Stable | B2B, accounts, opportunities, programme, common preparation; Which whole customer programme can we support? | MKT.1/2/3/4/6/7/9/10/11/12/13 as needed; STR.8; MA.8 |
 
+## Links from earlier editions
+
+### “MKT.3:4.1 - ‘Choose whose response could change the next action’?”
+
+[MKT.3:4.1 - Whose response could answer the question or change the next action?](18-mkt-3---reach-a-suitable-audience-and-obtain-a-meaningful-re.md#mkt341---whose-response-could-answer-the-question-or-change-the-next-action).
+
+### “MKT.7:4.2 - Recover current usefulness and the action-changing cause”
+
+[MKT.7:4.2 - What still helps the customer and what needs explaining?](22-mkt-7---continue-restore-or-end-a-customer-relationship.md#mkt742---what-still-helps-the-customer-and-what-needs-explaining).
+
+### “MKT.8:4.1 - ‘Begin with the decision the map should change’?”
+
+[MKT.8:4.1 - Which decision must the map help someone make or explain?](23-mkt-8---construct-a-journey-map-for-a-specific-decision.md#mkt841---which-decision-must-the-map-help-someone-make-or-explain).
+
+### “MKT.12:4.7 - Return an answer that changes the work”
+
+[MKT.12:4.7 - What can the recipient now decide or substantiate?](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md#mkt1247---what-can-the-recipient-now-decide-or-substantiate).
+
+### “MKT.13:4.2 - ‘Select the uncertainty that can change the next commitment’?”
+
+[MKT.13:4.2 - Which uncertainty matters to repeatability or the next commitment?](28-mkt-13---test-commercial-model-repeatability-and-deployment.md#mkt1342---which-uncertainty-matters-to-repeatability-or-the-next-commitment).
+
 # Marketing Principles Framework Readme
 
 ## Practical entries
@@ -64,7 +86,7 @@ Bring your working question. If none of these examples fits, search the Table of
 - **Situation:** A team disagrees about why customers decline an offer, and another round of interviews has been proposed.
 - **Question:** What do customers’ attempts reveal, which alternatives are worth comparing, and what answer could change our choice or what we can tell customers about the result?
 - **First useful result or blocker:** An observed or reported difficulty and alternatives worth comparing, a focused inquiry into a decision or claim, or an existing answer that settles the question.
-- **Start with:** [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md). Use MKT.1 when relevant customer differences remain unclear. To learn what the offer suggests, [ask customers what they expect and what they would compare it with](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt245---test-the-uncertain-connection) before naming a rival or explaining a feature. If the inquiry might change what people do, [choose what to observe first](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md#mkt1245---match-the-observation-window-to-the-experience-question).
+- **Start with:** [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md). Use MKT.1 when relevant customer differences remain unclear. To check what the offer suggests, take the wording customers would see by the time they choose. With the terms they know, what could they reasonably count on getting and what would they owe? Compare each reading with the offer we can honour. For what customers actually expected, look first for their accounts or choices and the reasons they gave at the time. If a new first encounter could answer the remaining question, [choose what to observe first](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md#mkt1245---match-the-observation-window-to-the-experience-question) and [ask what they expect and what they would compare it with](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt245---test-the-uncertain-connection) before naming a rival or explaining a feature.
 - **Stop or return:** Stop optional collection when the answer suffices for the decision or claim. Complete any agreed check or report what prevents it. Return a missing permission, unavailable service or disputed objective to its owner.
 
 ### MKT-ENTRY-CHOICE - Make one customer's next choice workable
@@ -72,7 +94,7 @@ Bring your working question. If none of these examples fits, search the Table of
 - **Situation:** A customer wants help choosing between variants or understands a suitable offer but cannot tell what accepting it requires.
 - **Question:** Can this customer make an informed choice and carry out the agreed next action?
 - **First useful result or blocker:** An understandable, feasible choice with its terms, preparation, help and next step, or the condition preventing it.
-- **Start with:** [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md). Use [MKT.9](24-mkt-9---select-an-offer-or-help-for-a-particular-customer.md#mkt943---compare-the-actually-available-variants) to find a suitable variant or help the customer choose between several that fit. If buying now preserves a later choice, [find out who can make it and until when](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt243---construct-the-complete-proposal). For work spanning several people and encounters, follow [the account application](34-mkt-application-4---app-mkt-account---carry-a-customer-s-cha.md).
+- **Start with:** [MKT.4](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md). Use [MKT.9](24-mkt-9---select-an-offer-or-help-for-a-particular-customer.md#mkt943---compare-the-actually-available-variants) to find a suitable variant or help the customer choose between several that fit. If buying now preserves a later choice, [find out who can make it and until when](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md#mkt243---construct-the-complete-proposal). For work spanning several participants and encounters, follow [the account application](34-mkt-application-4---app-mkt-account---carry-a-customer-s-cha.md).
 - **Stop or return:** A justified refusal or deferral can finish the choice. Return an unavailable contribution to MKT.11 before inviting reliance on it.
 
 ### MKT-ENTRY-MEDIA - Keep the promise intact when an intermediary changes it
@@ -85,7 +107,7 @@ Bring your working question. If none of these examples fits, search the Table of
 
 ### MKT-ENTRY-DISTRIBUTION - Make the offering obtainable through workable exchanges
 
-- **Situation:** People can discover a suitable offering but cannot obtain it where, when or on the conditions they need; an intermediary is proposed or its contribution has changed.
+- **Situation:** Customers can discover a suitable offering but cannot obtain it where, when or on the conditions they need; an intermediary is proposed or its contribution has changed.
 - **Question:** How can customers obtain and use the offering and get help where and when they need it? Does the brief call for a route design, a comparison or a service ready to offer?
 - **First useful result or blocker:** A design showing how a customer could acquire and use the offering and obtain help under stated conditions. For an offer ready to make, establish which contributions are in force. Identify any condition that prevents the requested conclusion.
 - **Start with:** [MKT.11:4.2.1](26-mkt-11---align-promises-partners-and-execution.md#mkt11421---construct-a-distribution-arrangement-when-the-route-is-unsettled), using SYSE.8 and ECO.3/5; return its conditions to MKT.2/3/4 and use MKT.13 for ordinary repetition.
@@ -141,26 +163,26 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Marketing pattern language
 
 - [MKT.1 - Qualify a Market Problem and Differences between Customers](16-mkt-1---qualify-a-market-problem-and-differences-between-cus.md) (160 lines)
-- [MKT.2 - Construct and Test an Offer and Its Positioning](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md) (188 lines)
+- [MKT.2 - Construct and Test an Offer and Its Positioning](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md) (192 lines)
 - [MKT.3 - Reach a Suitable Audience and Obtain a Meaningful Response](18-mkt-3---reach-a-suitable-audience-and-obtain-a-meaningful-re.md) (165 lines)
 - [MKT.4 - Make Choice and Acquisition Meaningful and Feasible](19-mkt-4---make-choice-and-acquisition-meaningful-and-feasible.md) (232 lines)
 - [MKT.5 - Develop and Align a Customer Experience Concept](20-mkt-5---develop-and-align-a-customer-experience-concept.md) (158 lines)
 - [MKT.6 - Jointly Shape a Useful Result and Help Achieve It](21-mkt-6---jointly-shape-a-useful-result-and-help-achieve-it.md) (178 lines)
 - [MKT.7 - Continue, Restore or End a Customer Relationship](22-mkt-7---continue-restore-or-end-a-customer-relationship.md) (176 lines)
-- [MKT.8 - Construct a Journey Map for a Specific Decision](23-mkt-8---construct-a-journey-map-for-a-specific-decision.md) (167 lines)
+- [MKT.8 - Construct a Journey Map for a Specific Decision](23-mkt-8---construct-a-journey-map-for-a-specific-decision.md) (169 lines)
 - [MKT.9 - Select an Offer or Help for a Particular Customer](24-mkt-9---select-an-offer-or-help-for-a-particular-customer.md) (188 lines)
 - [MKT.10 - Evaluate the Contribution and Cost of a Marketing Intervention](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md) (186 lines)
 - [MKT.11 - Align Promises, Partners and Execution](26-mkt-11---align-promises-partners-and-execution.md) (227 lines)
-- [MKT.12 - Investigate a Customer or Market Question for a Decision](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) (210 lines)
+- [MKT.12 - Investigate a Customer or Market Question for a Decision](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) (212 lines)
 - [MKT.13 - Test Commercial Model Repeatability and Deployment Limits](28-mkt-13---test-commercial-model-repeatability-and-deployment.md) (190 lines)
 - [MKT.14 - Develop and Change a Programme for Selected Customer Organisations](29-mkt-14---develop-and-change-a-programme-for-selected-custome.md) (186 lines)
 
 ### Cross-pattern applications
 
 - [Cross-pattern applications](30-cross-pattern-applications.md) (6 lines)
-- [MKT.Application:1 - APP-MKT-SERVICE - Construct a service when a suitable variant is missing](31-mkt-application-1---app-mkt-service---construct-a-service-wh.md) (38 lines)
+- [MKT.Application:1 - APP-MKT-SERVICE - Construct a service when a suitable variant is missing](31-mkt-application-1---app-mkt-service---construct-a-service-wh.md) (40 lines)
 - [MKT.Application:2 - APP-MKT-MEDIA - Keep a supportable offer through a changing intermediary](32-mkt-application-2---app-mkt-media---keep-a-supportable-offer.md) (86 lines)
-- [MKT.Application:3 - APP-MKT-ORGANISATIONS - Turn a programme comparison into actual customer work](33-mkt-application-3---app-mkt-organisations---turn-a-programme.md) (38 lines)
+- [MKT.Application:3 - APP-MKT-ORGANISATIONS - Turn a programme comparison into actual customer work](33-mkt-application-3---app-mkt-organisations---turn-a-programme.md) (40 lines)
 - [MKT.Application:4 - APP-MKT-ACCOUNT - Carry a customer's changing question from first contact into useful work](34-mkt-application-4---app-mkt-account---carry-a-customer-s-cha.md) (96 lines)
 - [MKT.Application:5 - APP-MKT-LEARNING - Connect a learning offer with personal development and voluntary exchange](35-mkt-application-5---app-mkt-learning---connect-a-learning-of.md) (62 lines)
 - [MKT.Application:End](36-mkt-application-end.md) (3 lines)

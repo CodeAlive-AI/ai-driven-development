@@ -9,7 +9,7 @@ Use this method when a particular instance could help a recipient see how a prin
 
 Name the relation the instance must show. Establish what the inputs mean independently of the answer under examination. When a competing rule matters, find out whether the rules could lead to different conclusions and under what conditions. Return the worked correspondence and its conditions, or identify what the available example leaves undetermined.
 
-Stop at a direct explanation when the recipient can already follow it. Even a complete derivation may leave a reader unsure how to recognise a step in their own work. Illustrate that step. Establish separately what a calculation, observation or counterexample in the passage warrants ([E.7 §4.1](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)).
+From what the recipient can start with, follow the direct explanation through the step they need. If they must recognise when to take it, show what in their work calls for it. Stop there if this suffices. Use a contrast when it helps locate that point. Establish separately what a calculation, observation or counterexample in the passage warrants ([E.7 §4.1](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)).
 
 ### EXD.2:2 - Problem
 
@@ -32,7 +32,7 @@ Show how the instance relates to the claim and, where a plausible alternative wo
 
 Use [EXD.1](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) if the current question needs clarification. For a definition, derivation, causal account or recommendation premise, see the [supplied-account entry](03-exd-reference-3---obtain-and-carry-the-subject-explanation.md). Use the available subject basis directly when sufficient.
 
-Start with the inference your reader finds hard to follow. If another reading could matter, stop just before that step. Try using the most readily available grouping, comparison or operation the reader already knows. Which shortcut might seem to work here? Look for a rule that could give the same answer for a different reason. To say which reading the recipient actually used, look for evidence in their work.
+Start with a difficulty evident in the reader’s work or trace the argument to a step that calls for a comparison or operation the reader has yet to learn. If another reading could matter, stop just before that step. Try using the most readily available grouping, comparison or operation in the reader’s stated preparation. Which shortcut might seem to work here? Look for a rule that could give the same answer for a different reason. To say which reading the recipient actually used, look for evidence in their work.
 
 Put both rules on the same inputs. Establish what each input stands for from the work, its records or the assumptions of a constructed case. If you can justify an interpretation only by the answer you expect, keep the alternatives open and find what else could settle it.
 
@@ -56,7 +56,7 @@ Take the result of the step and work back to what produced it. In the case, find
 
 **How could the reader find that connection?** Show what would prompt the search before the connection was known. Take a condition the conclusion relies on. Try to explain the available observations with that condition missing. Trace the difference to something the reader could inspect or ask about. Follow it through the operations of the field. For corroboration, [trace each apparent confirmation to its source](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule). Could one error have reached both? What would still be warranted? To check the disputed claim, seek evidence independent of that step (§5.1).
 
-To observe recognition, offer an unfamiliar decision before naming the relation. Check what the reader noticed, traced and used, including the possibility of error even if the grounds are independent (§5.1).
+To establish what a task leaves for the learner to recognise, follow its clues up to the decision. Could the learner succeed by repeating a supplied move? For evidence of actual recognition use earlier work under suitable conditions or offer an unfamiliar decision before naming the relation. To design a probe of when to check, include work that can be settled without that check. Avoid signalling the occasion by the wording or sequence of tasks. Check what the reader noticed, traced and used, including the possibility of error even if the grounds are independent (§5.1).
 
 **Whose result can I use?** Establish which object a rule covers, which object the evidence identifies and what would justify carrying the result between them. Put the object and its role together in the inference. When the evidence concerns a different object and the rule permits no substitution, seek evidence about the required one. If the question only asks which object the record identifies, that identification can suffice (§5.1).
 
@@ -110,7 +110,7 @@ For more groups, divide the sum of the reconstructed sums by the total count, pr
 
 In the first contrast we varied the inputs to make two rules disagree. In the second we varied the question until the remaining uncertainty mattered (§4.1). Which choice did the learner make? Look at their work and the help they received.
 
-If you need to show how fidelity to a source and the ability to use a guide on its own can come apart, start with one correct entry. A manual gives a batch price of 30 for twelve parts, and the guide shows `30/12 = 2.50` per part. In one version remove the count and give only the documented batch price. The reader who has no manual can no longer calculate the unit price. In another, keep the count but replace the documented price with 36. The reader can follow `36/12 = 3`, using a false premise. The first guide needs the missing count, the second the documented price. These variations let the explainer show which correction serves which purpose.
+If you need to show how fidelity to a source and the ability to use a guide on its own can come apart, start with one correct entry. A manual gives a batch price of 30 for twelve parts, and the guide shows `30/12 = 2.50` per part. In one version remove the count and give only the documented batch price. From that price alone, a batch of ten and a batch of twelve are both possible. Dividing 30 by the two counts gives different prices per part. In another, keep the count but replace the documented price with 36. The reader can follow `36/12 = 3`, using a false premise. The first guide needs the missing count, the second the documented price. These variations let the explainer show which correction serves which purpose.
 
 #### EXD.2:5.1 - Keep the explanatory Method visible across different subject grounds
 
@@ -118,7 +118,7 @@ In the averaging example, the explainer chooses conditions that distinguish two 
 
 **Where did the agreement come from (§4.2)?** Two transcriptions give the same spelling of a surname. Which spelling appears in the letter? An archivist traces the second transcription to the first. An error there could reach both. The archivist can report their agreement. To establish the spelling in the letter, inspect the original or seek independent evidence of its wording.
 
-Can the analyst recognise that dependence elsewhere? Give just the decision. Two visitor guides agree on a museum’s afternoon hours. What would the analyst check before directing a visitor there? Look for the entrance and date each listing covers and how the guide obtained its information. One guide might copy the other. Each might have checked separately. Even independent checks can be mistaken.
+Can the analyst recognise that dependence elsewhere? For transfer after the transcription example, give the analyst just the task below. To assess independent recognition, offer the task before the example or any cue about dependence. Check whether earlier tasks already suggested that comparison (§4.2). “Two visitor guides agree on a museum’s afternoon hours. What would you check before directing a visitor there?” In the answer, look for the entrance and date each listing covers and how the guide obtained its information. One guide might copy the other. Each might have checked separately. Even independent checks can be mistaken.
 
 **Which object passed (§4.2)?** “The signed sheet records that valve V17 passed the seat-leak test. The *valve tested* field makes V17 the **subject of that result**. We installed V28, and our release rule requires the installed valve to have passed. I therefore need an applicable result for V28.” For a question confined to the serial number, give the number.
 
@@ -140,7 +140,7 @@ Recognition asks whether a particular instance or comparison can make the needed
 
 For any explanation, check what warrants the claim and under which conditions. In each demonstration check the subject grounds, the correspondence and the result. What does the example make easier to follow? A proof, observation or counterexample in the same passage may also supply grounds. What does each establish?
 
-For a method the reader must use elsewhere, set aside the illustrations, including their questions, hints and worked answers. Can the reader derive the choice and its limits from the general account and the stated prerequisites? Make the grounds and the assumptions they need available in that account. An argument for an arbitrary member can cover a class even when introduced through a particular case.
+For a method the reader must use elsewhere, set aside the illustrations, including their questions, hints and worked answers. Derive the choice and its limits from the general account and the stated prerequisites. If one way stalls, check the other available ways. A fact all of them need and none supplies can settle the issue (§5, batch price). Make the grounds and the assumptions they need available in that account. An argument for an arbitrary member can cover a class even when introduced through a particular case.
 
 When interpreting a response, identify which choices the author supplied and which the recipient made. Account for other help. A correct number reached by an inapplicable rule can reveal a gap in the explanation or the recipient's inference.
 
@@ -148,9 +148,9 @@ When interpreting a response, identify which choices the author supplied and whi
 
 | Failure | Repair |
 | --- | --- |
-| Using only equal-sized groups to teach why counts matter | Give the argument relating counts to weights. If the learner also needs to see the answers diverge, partition the population into two nonempty groups with unequal counts and unequal means (§5). |
+| Using only instances where a plausible shortcut gives the right answer | Explain why the intended rule applies. To show a difference, find what makes the answers coincide and try an allowed change that would make them differ (§4.1). For the two groups in §5, both their sizes and their means must differ. If the answers always agree, compare the grounds or the choices the reader had to make. |
 | Treating one correct number as evidence of the correct relation | Look for the mapping in the answer or its working. If the available work leaves the rule uncertain, report that limit. If the distinction matters, try a familiar shortcut on the same inputs. When it fits, look for a permitted change that makes the two rules disagree (§4.1). Use it if a further comparison can help. |
-| Asking for an independent explanation when the task omits a required input | Identify the missing input and what the existing answer can establish. For a task that requires the missing component, supply it or a worked correspondence when feasible. If the recipient then uses it, interpret the response with that help. |
+| Asking for an independent explanation when the task omits a required input | Check what follows from all the material the recipient may use. If a missing fact is essential, supply it or show where to find it, leaving the inference to the recipient. Give a worked correspondence when teaching it. If the recipient then uses it, interpret the response with that help. |
 | Extending an analogy through surface resemblance | State the supported relation and the consequential non-correspondence. |
 
 ### EXD.2:9 - Consequences

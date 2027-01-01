@@ -50,7 +50,7 @@ For each account, recover the objects and relations used, what is supplied or as
 
 Identify what each source lets you tell apart and why the distinction matters there. If two accounts use *state* differently, recover what information each state retains and which continuations it allows. Try assigning a permitted situation to a state in each account. Where a feature is omitted, vary it within the allowed combinations and compare what can happen under the same action. For an observed case, trace the observations into each account. To infer the actual state, check that some history could have produced the record and give what follows across all such histories. If a symbol has no counterpart, say what the account does with it before proposing a correspondence. Translate the required objects and operations; a word-to-word substitution alone cannot settle their relation.
 
-An account may need information the work lacks. Separate a supplied premise, a proposed premise and a derived result in the explanation. Continue conditionally when that is useful: “Under this independence assumption the minimum is 3; if continuations depend on the incoming route, we must retain that dependency.”
+An account may need information the work lacks. Separate a supplied premise, a proposed premise and a derived result in the explanation. Continue conditionally when that is useful. If the contributions may depend on one another, distinguish a result that requires a particular combination from a bound that holds without it (§4.3).
 
 If you use a collaborator’s proof or a tool’s calculation, recover the interpretation and conditions needed here. Learn or request the decisive operation if it remains unclear.
 
@@ -58,7 +58,7 @@ If you use a collaborator’s proof or a tool’s calculation, recover the inter
 
 Give competing accounts corresponding inputs and interpret their results in the terms of the question. When both use the same inputs, compare the rules step by step. At a difference, derive what each rule gives and follow both results forward. If you can vary a common input that affects this step, try that too, respecting any constraints on combinations. To test for missing information, hold fixed everything one account uses and vary the inputs used only by the other, together where necessary, within the possible combinations. If the required answer changes, the first account alone cannot determine it. If an input is unavailable, identify what it prevents you from deriving and what the other account already supplies.
 
-**Can we combine the contributions?** Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
+**Can we combine the contributions?** Follow one account to the first step for which it lacks a premise or a means of proceeding. Read the other forward from what it can use. Does one of its consequences, even an intermediate one, supply the missing contribution? To construct the connection, leave what the first step needs unknown. Express the conditions on it in both accounts for the same occasion, including any shared choices. Find what satisfies them together and check how the recipient can obtain or rely on it. If there is no such value, look for another connection before ruling out the use. Derive the answer for the whole before discarding distinctions within the parts. Which combinations and their premises are jointly possible? How does each combination give a result? Which choice among them does the question require? If we replace each part by its answer first, can we recover that result?
 
 Suppose each of two successive parts has a finite nonempty choice of ways to proceed and costs add. The sum of the two separate minima bounds every combined cost from below. Each excess above a part’s minimum is nonnegative. Their sum vanishes exactly when a permitted combination attains all the minima together. If none does, retain the dependence between choices. Group earlier choices by which later options and costs they leave available. Skip groups with no continuation. If none remain, no complete route is possible. Within each remaining group combine the least earlier cost with the least later cost. These choices fit by construction. The least such total is the minimum since the groups cover every allowed combination. To give instructions as well, recover choices attaining them (§5.1).
 
@@ -180,7 +180,7 @@ The cases use small formal constructions so their decisive steps can be inspecte
 
 ### B.5.TC:9 - Consequences
 
-Contributors can now work on the missing mathematical operation, physical premise or computational approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
+Contributors can choose a sufficient account, combine results whose premises hold together or locate the step at which a disagreement matters. That step can direct work on a missing operation, a disputed premise or the accuracy of an approximation. Reuse the comparison while its grounds hold. A changed use can make a previously irrelevant distinction decisive.
 
 ### B.5.TC:10 - Architectural Rationale
 
@@ -200,7 +200,7 @@ For prediction, an alternative to choosing a single account is combining predict
 
 **Adapt** that question-relative choice into :4.5's permission to retain combinations. **Reject** using such predictive weights as a verdict about causal mechanism or mathematical equivalence; those are different comparison questions. The statistical method remains with its domain, including its scoring and validation conditions. Reopen when prediction under another distribution or a different use is required. [Authors' paper](https://sites.stat.columbia.edu/gelman/research/published/stacking.pdf).
 
-What could a comparison of final numbers miss? A lower bound can lack a route that attains it. Equal energy can conceal a phase error. Accurate predictions in ordinary use can leave the effect of intervention open (§§4.3–4.5).
+**What could a comparison of final numbers miss?** Hold the reported result fixed. Vary what the calculation leaves open and trace the effect on the proposed use (§§4.3–4.5). Can the bound be attained? Could an approximation preserve one quantity while another drifts? Would agreement on observations survive the intended intervention?
 
 ### B.5.TC:12 - Relations
 

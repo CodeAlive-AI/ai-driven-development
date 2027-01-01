@@ -62,7 +62,7 @@ The third object is a C.2.1 declaration episteme. Its effective scheme makes sou
 
 ### C.3.4:5 - Solution — Declaration, Correspondence, and Judgment
 
-A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. To assess a proposed restriction, look for a case where a member of the base kind lacks the extra property. If the case is possible, trace what the recipient could still do and where the use would fail, if at all. Where a rule already restricts use, recover its exact test and scope. Assessing a proposed revision does not enact it. The declaration’s claim content states:
+A `KindUseAdaptationDeclaration` is a named, versioned C.2.1 declaration episteme about one local use. The base kind is its `EntityOfConcern`; its effective scheme gives meaning to declaration names and predicates. If you need to devise a restriction, try the intended use with members of the base kind. Where could it fail? Trace that failure to a property the procedure can check in time (C.3 §5). See whether requiring it would prevent the failure and which suitable candidates it could exclude. To assess a proposed restriction, look for a case where a member of the base kind lacks the extra property. If the case is possible, trace what the recipient could still do and where the use would fail, if at all. Where a rule already restricts use, recover its exact test and scope. Assessing a proposed revision does not enact it. The declaration’s claim content states:
 
 1. the exact base kind and pinned base `KindSignature` edition;
 2. the receiving use and adaptation type: constraint, vocabulary, or composite;
@@ -95,7 +95,7 @@ For a single query scan the rows once. For repeated use, compare the short rows 
 
 When exactly `r` conditions fail and **any** set of that size is possible, fewer than `r` waivers leave a failure in every case. With at least `r`, a pass is possible. If `r > 0` and even one condition remains, it could fail. Only dropping all the additional conditions guarantees a pass then. With `r = 0` the candidate already passes.
 
-**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. Find out what the examiner can obtain and what can reach the decision maker in time. If the check can change the outcome, trace each possible starting case through the check to what could be reported. For each report, including silence when a reply may be late, keep every compatible case. Apply the test to the original or the resulting conditions as the question requires. To settle the answer in every case, no possible report can leave both a pass and a failure. Include reports that other checks would have to resolve together.
+**What could a skipped check settle?** For a proposed revision still giving `unknown`, find a possible pass and a possible failure. Which condition differs? Look for evidence that could distinguish them at the relevant time. Find out what the examiner can obtain and what can reach the decision maker in time. If the check can change the outcome, trace each possible starting case through the check to what could be reported. For each possible combination of the report and the other information the decision maker could use in time, keep every compatible case. Include silence when a reply may be late. Apply the test to the original or the resulting conditions as the question requires. To settle the answer in every case, no such combination can leave both a pass and a failure. If several checks are available, test what the recipient could learn from them together in time.
 
 The two summaries above suffice for changing waivers **on the same evidence**. When further evidence rules out a row, a discarded larger failure set may become minimal. Keep access to the underlying possibilities or a way to reconstruct them if this matters. If the supplier never sent the candidate, revisit the earlier selection (C.3.3 §7.2). A check now may establish present membership while leaving earlier membership open.
 
@@ -195,13 +195,13 @@ For a change of jurisdiction compare the patient kinds first. If the same kind c
 
 ### C.3.4:11 - Authoring and Review Guidance
 
-A card can express either declaration or point to its accessible content. Changing the presentation under C.2.P leaves KUA-01 through KUA-10 in force. Keep the candidate conditions as small as the use allows.
+A card can express either declaration or point to its accessible content. Changing the presentation under C.2.P leaves KUA-01 through KUA-10 in force. Where you can choose the conditions (§5), keep only those needed for the use. Try dropping one at a time. What else would now qualify? Could the recipient use every such candidate? After each proposed removal, check the remaining conditions together and preserve any distinctions needed for later revisions (§9). Continue until no further condition can be dropped. If you need the fewest conditions, consider other permitted sets too. Use a smaller one if it suffices. Claim a minimum only when you can rule out every smaller set.
 
 Reviewer questions:
 
-1. Can a recipient recover both editions, tell a constraint from a vocabulary binding and distinguish their applicability from ClaimScope?
+1. Follow the references available to the recipient to both editions. Work out which clauses test the candidate, which bind names, where each declaration applies and what limits the claim’s scope (§§5–6).
 2. Could an earlier refusal stand for a failed condition, insufficient information or an inapplicable request? After dropping one condition, which cases need another inquiry (§5)?
-3. Does the change warrant a new kind? If relying on a distinct-kind correspondence, can the recipient recover the bridge, any adaptation correspondence, the receiving classification and the justified R consequence separately?
+3. Does the change warrant a new kind? If relying on a distinct-kind correspondence, derive the receiving classification from the available grounds or state why it remains open. Trace the bridge, any adaptation correspondence and any justified effect on `R` separately through the references the recipient can use (KUA-08–10).
 
 ### C.3.4:12 - Conformance Checklist
 
@@ -215,7 +215,7 @@ Reviewer questions:
 | **KUA-06** | A guard designates exact editions and checks applicability; for a candidate-bearing use, it evaluates the exact candidate. It makes a separate use decision. |
 | **KUA-07** | Stable refinement is independently identified and checked; declaration reuse does not promote it. |
 | **KUA-08** | Guard-addressable adaptation and correspondence declarations resolve to their exact editions and all interpretation, dependency, definedness, direction, and loss values required by section 6.3; a catalog remains representation and does not merge kind identities. |
-| **KUA-09** | Compare kind identities. For a candidate, identify its receiving classification and the grounds that settle it, or keep it open. Distinct-kind correspondence requires an obtaining C.3.3 relation before the proposed bridge use. |
+| **KUA-09** | Compare kind identities. For a candidate, identify its receiving classification and the grounds that settle it, or keep it open. Check any differences in constraints or bindings even for the same kind. Distinct-kind correspondence requires an obtaining C.3.3 relation before the proposed bridge use. Carry out any independent examination required by the receiving rule or commission (§6.4). |
 | **KUA-10** | Non-applicability forms no judgment. For an admissible request, unavailable dependencies yield `unknown` only when KUA-04 leaves the conjunction unsettled. Correspondence failure blocks that use without rewriting the independent receiving result. |
 
 ### C.3.4:End

@@ -5,7 +5,7 @@
 
 ### HLP.1:1 - Problem frame
 
-**Use this when** something important is getting harder, may soon become impossible, or has never been within reach. Start with the life the person wants to lead. A change in the surroundings may achieve the purpose; ask whether a change in the person is also wanted.
+Use this when a person wants to keep, regain or develop an ability, or values a change in its own right (§4.3). Start with what they want to experience or be able to do. For an activity, a change in the surroundings may achieve the purpose. Ask whether a change in the person is also wanted.
 
 ### HLP.1:2 - Problem
 
@@ -21,7 +21,7 @@ An aid may increase freedom while making some unaided performances harder to obs
 
 Ask what the person wants to be able to do, rather than how often they must do it. Find when, where, how often and with what assistance it must be possible, and what must still be possible afterwards. Include a choice to abstain. Ask what they would miss if the occasion went away. That can uncover a purpose achievable another way. Ask which properties of the experience, the body or the manner of doing it matter in their own right. Keep them when comparing alternatives. Seek the person's account in a form they can use. Establish the scope of any representation; distinguish the person's wishes from a helper's aims.
 
-For past activity, ask the person about the last relevant occasions where possible. Use available evidence such as schedules and offers to help distinguish opportunities they took, declined or cut short from those they never had. For a first visit, trace a possible date through the available arrangements, including the return trip. A proposed route can still leave actual participation unknown. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
+For past activity, ask the person about the last relevant occasions where possible. Use available evidence such as schedules and offers to help distinguish opportunities they took, declined or cut short from those they never had. For a new activity, follow a possible occasion through the available arrangements from preparation to recovery. What would let the person take part and still do what matters afterwards? A proposed arrangement can still leave actual participation unknown. Compare what was possible before, now and under expected changes without a new measure. Check whether opportunity or performance was actually observed. Loss of the chance to try can leave ability unknown. Distinguish maintaining what is available, restoring what was lost and developing what has yet to be achieved. One pursuit can call for all three at different points.
 
 #### HLP.1:4.2 - Find what makes the activity possible
 
@@ -43,7 +43,7 @@ If protection or clinical need requires timely action, follow the applicable rou
 
 #### HLP.1:4.4 - Decide what should be possible next time
 
-Compare feasible arrangements on the outcomes the person values, health effects and burdens over the same horizon. Keep an option open where the deciding evidence is missing; name what can be used meanwhile. Identify what change in assistance, exposure, health or preference would reverse the choice. Agree how to discover it while an alternative remains. If success would itself end the contact through which you learn the result, arrange another acceptable way to find out before that contact ends, or limit the claim ([HLP.3 §4.2](08-hlp-3---choose-prevention-that-preserves-participation.md#hlp342---keep-the-outcome-observable-when-contact-changes)).
+Compare feasible arrangements on the outcomes the person values, health effects and burdens over the same horizon. When does the person want to decide whether to take part? Work back from going ahead and from declining. Which arrangements would each choice need by then? Could the same booking, access and help keep both choices open without committing the person to either? Where evidence is missing, find out which options can still be kept open and name what can be used meanwhile. Identify what change in assistance, exposure, health or preference would reverse the choice. Agree how to discover it while an alternative remains. If success itself could end contact, what would we still need to establish? If other evidence cannot settle it, arrange an acceptable way to find out before that contact ends, or limit the claim ([HLP.3 §4.2](08-hlp-3---choose-prevention-that-preserves-participation.md#hlp342---keep-the-outcome-observable-when-contact-changes)).
 
 ### HLP.1:5 - Archetypal Grounding
 
@@ -85,6 +85,6 @@ WHO's [ICF](https://www.who.int/classifications/international-classification-of-
 
 ### HLP.1:12 - Relations
 
-[Preserving a function](../../sections/09-part-c---kernel-extension-specifications/51-c-26-3---viability-envelope-boundary-regulation.md#c2634---solution) requires a choice of function. To change assistance use [C.46](../../sections/09-part-c---kernel-extension-specifications/152-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c464---solution); to develop performance while protecting health use [HLP.2](07-hlp-2---develop-performance-while-protecting-the-next-attemp.md#hlp24---solution).
+[Preserving a function](../../sections/09-part-c---kernel-extension-specifications/51-c-26-3---viability-envelope-boundary-regulation.md#c2634---solution) requires a choice of function. To change assistance use [C.46](../../sections/09-part-c---kernel-extension-specifications/154-c-46---choose-and-revise-help-by-what-it-makes-possible.md#c464---solution); to develop performance while protecting health use [HLP.2](07-hlp-2---develop-performance-while-protecting-the-next-attemp.md#hlp24---solution).
 
 ### HLP.1:End

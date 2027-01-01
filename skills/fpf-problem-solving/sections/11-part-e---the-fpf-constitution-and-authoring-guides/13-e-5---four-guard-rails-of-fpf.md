@@ -5,10 +5,10 @@
 ### E.5:1 - Problem frame
 Use this pattern when authoring or revising Core concepts or their Tooling and Pedagogy forms. Four recurring risks require different checks:
 
-1. **Implementation language** — concept prose acquires tool-specific terms.
-2. **Notation lock-in** — one diagram style becomes the only way to express a concept.
-3. **Reverse dependencies** — a local convenience makes Core depend on an outer layer.
-4. **Disciplinary bias** — domain-specific assumptions enter rules intended for several domains.
+1. **Implementation dependence** — changing the tool would change how readers identify or use the concept. Look for assumptions supplied by the tool, even when it goes unnamed.
+2. **Notation lock-in** — after a change of expression, can the reader still recover the claim and perform the operation it supports?
+3. **Dependencies** — for the stated use, identify what each instruction needs from another. Is that direction allowed, and could the imports together form a cycle?
+4. **Disciplinary bias** — does each practice supply the assumptions needed to draw the proposed conclusion or act on it?
 
 These risks undermine Pillars **P-1 Cognitive Elegance**, **P-4 Open-Ended Kernel** and **P-5 FPF Layering**. Use E.5.1–E.5.4 for the corresponding detailed rules.
 
@@ -45,11 +45,13 @@ For the detailed rule behind each guard-rail, see **E.5.1 – E.5.4**.
 
 ### E.5:5 - Archetypal Grounding (System / Episteme)
 
+The columns name what the practitioner is judging. In GR‑3 follow the dependence of one instruction on another in doing that work.
+
 | Guard‑Rail | `U.System` example | `U.Episteme` example |
 |------------|-------------------|----------------------|
 | GR‑1 | Test whether a description format belongs in the definition of a system. If the pump drawing is exported from CAD to PDF while the same assembled pump moves the water, the export has changed its representation. The working pump still meets the same physical recognition criteria. | Test whether a proof checker belongs in the definition of an episteme. A proof text can still state its claim when the checker is unavailable. Whether that proof was successfully checked by the named program is a further question about a particular check. |
 | GR‑2 | The assembly record for pump P17 lists impeller I4 as an installed component. Spare I5 is still in stores. For the installed-parts count, a diagram of P17 preserves the table's boundary if it gives the same membership for every item: I4 counts, I5 does not. | An inspection claim states that the gauge error on this block is at most 0.1 mm at 20 °C. In the formula and in the graph, find the error bound, the temperature condition and the cited calibration. If the graph drops the temperature, restore ‘at 20 °C’ from the calibration before using the graph to report the bound. For preservation of the whole F–G–R assessment, check its formality and warrant as well as its scope in each expression. |
-| GR‑3 | A sizing helper imports Core invariants. Core supplies their meaning independently of the helper. | A learning guide uses the Core definition of R‑score. A Core reader may follow a return link for an illustration and can interpret the definition without it. |
+| GR‑3 | A sizing guide uses Core’s rule for identifying the parts of an assembled system. Take away the guide. Can a Core reader still tell what would establish membership? If only the guide gives the criterion the Core rule needs, restore it in Core. The assembly facts come from the job. | A learning guide uses the Core definition of R‑score. A Core reader may follow a return link for an illustration and can interpret the definition without it. |
 | GR‑4 | The author limits “the earlier check settles acceptance” to the diameter criterion and the shaft state the measurement covers. A bound on one side can be combined with a check on the other. | The author establishes what the register’s date field records and limits the conclusion to that date until there are grounds for using it as the date of the event. |
 
 ### E.5:6 - Conformance Checklist
@@ -69,7 +71,7 @@ For the detailed rule behind each guard-rail, see **E.5.1 – E.5.4**.
 | Benefits | Trade‑offs / Mitigations |
 |----------|-------------------------|
 | **Long‑term integrity** – stops slow drift of the Core toward jargon, notation lock‑in, and hidden cycles. | Authors must check the applicable guard-rails before submission. |
-| **Stable yet evolvable ecosystem** – Core meanings can remain stable while Tooling and Pedagogy change independently. | Contributors may find the guard-rails restrictive in the early stages of a contribution. Examples in the Pedagogical Companion show how to work within them. |
+| **Stable yet evolvable ecosystem** – Core meanings can remain stable while Tooling and Pedagogy change independently. | Contributors may find the guard-rails restrictive in the early stages of a contribution. Try changing one tool, expression, supplier or assumption. Follow what that changes in the claim or in the reader’s ability to use it (E.5.1–E.5.4). |
 | **Trust & auditability** – readers can inspect the declared meaning, dependency and bias boundaries. | Review adds work. The four rules identify what the review covers. |
 
 ### E.5:8 - Rationale

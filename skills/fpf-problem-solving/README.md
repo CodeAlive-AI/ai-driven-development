@@ -82,10 +82,10 @@ scripts/            split_spec.py (regenerate), find_pattern.py (resolve), check
 | 06 | A.IV.A — Signature Stack & Boundary | 37 |
 | 07 | A.V — Constitutional Principles | 52 |
 | 08 | Part B — Trans-disciplinary Reasoning | 45 |
-| 09 | Part C — Kernel Extensions | 155 |
+| 09 | Part C — Kernel Extensions | 158 |
 | 10 | Part D — Ethics & Conflict | 7 |
 | 11 | Part E — Constitution & Authoring | 71 |
-| 12 | Part F — Unification Suite | 24 |
+| 12 | Part F — Unification Suite | 25 |
 | 13 | Part G — SoTA Patterns Kit | 15 |
 | 14 | Part H — Reserved | 0 |
 
@@ -127,7 +127,7 @@ change: unresolved IDs, unmapped frameworks, counts, the upstream commit. See
 
 Skill packaging and scripts: MIT. Adapted from the *FPF Library* by Anatoly Levenchuk — *First
 Principles Framework (FPF)* Core, its domain frameworks and Library documents —
-[ailev/FPF](https://github.com/ailev/FPF), upstream commit `6a375bdab676e8d89d906c3377cf0b31203b27ba`.
+[ailev/FPF](https://github.com/ailev/FPF), upstream commit `9524ab2d1c42fb2b6c297191a2ceb2d44d37b96b`.
 The Library text is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the
 [upstream licensing scope](https://github.com/ailev/FPF/blob/main/LICENSING.md). Changes: the
 publications were split into section files with generated navigation indexes, their links were rewritten

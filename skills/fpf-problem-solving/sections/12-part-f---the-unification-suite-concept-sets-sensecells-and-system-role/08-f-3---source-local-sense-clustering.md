@@ -67,11 +67,11 @@ If spelling variants, abbreviations, or explicit synonyms are interchangeable in
 
 Find what the source asserts about the item and what it relates to. This can include what someone can do with it or what it can do. Identify the part each participant plays and try a participant from one passage in that place in the other. Check what kind of participant the source requires there (§9). Split when the required roles, kinds or uses in the source’s propositions differ materially. Changing only the participant need not change the meaning.
 
-In one manual, ‘event’ can denote a node in a process diagram and an occurrence in the account of an outage. The diagram editor moves the node. The outage can interrupt service.
+For the difference between what a symbol depicts and what a practitioner can do to the symbol, see §12.1. For two names of one class, see §12.2.
 
 #### F.3:6.3 - Split divergent entailments
 
-If one use entails occurrence in time and another entails a design structure or capability, the uses support different claims.
+Hold the facts and other premises fixed. Split if the expression itself requires an occurrence in one passage and a design or capability in another. If the difference follows from the surrounding predicates, check whether the same meaning works in both (§6.4).
 
 *Example:* a PROV *activity* is a time-bounded occurrence; that claim does not describe a static algorithmic capability.
 
@@ -79,7 +79,7 @@ If one use entails occurrence in time and another entails a design structure or 
 
 Merge candidates when the recovered source uses establish that they are interchangeable for the receiving question and preserve every relevant conclusion. A failed attempt to find a distinction is insufficient when the source basis is too weak to decide. State which comparison remains unresolved. Test the proposed grouping across all the uses it would cover. If it admits a counterexample, narrow the claim or split the uses where the source supports distinct meanings.
 
-Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. A work order fixes the target at 20, and the observed value happens to be 20. A different observation changes the comparison while the order keeps the same target. One decision can use that comparison while keeping the two meanings distinct.
+Two distinct meanings can support the same action today. Ask whether, under the source’s own rules, one expression could correctly occupy the other’s place in the claim. Keep the participants, occasion and other arguments the same on both readings. Vary the facts as the source allows. Can the answers come apart? Try changing one quantity while keeping the other fixed (§12.3). If they have to change together, use the rule that connects them. It may preserve equality only at particular values. A difference due solely to applying the same expression to different arguments leaves its meaning intact.
 
 #### F.3:6.5 - Keep labels honest
 
@@ -106,7 +106,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 1. **Basis explicit.** Every LocalSenseClaim names the source and edition and the effective reference scheme needed to interpret it.
 2. **Parsimony.** Prefer the coarsest partition that preserves source-grounded differences relevant to use.
 3. **Idiomatic Tech.** A Tech designation, when used, remains source-faithful.
-4. **Didactic Plain.** A Plain designation, when used, aids comprehension without adding scope.
+4. **Didactic Plain.** A Plain designation, when used, expresses the same claim, scope and conditions in terms available to the intended reader.
 5. **Usage first.** Claims follow source passages, not imported taxonomies.
 6. **Counterexample rule.** A source-grounded counterexample that matters to the receiving question forces a split or tighter claim.
 7. **Category boundary.** A local-sense claim does not establish behaviour, obligation, measurement, kindhood, assignment, or Work.
@@ -117,7 +117,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 * **Same-conclusion test.** Do the source uses establish the same relevant meaning and preserve the conclusions needed here? If so, merge. If the available passages cannot settle the comparison, retain the unresolved difference and identify the missing basis.
 * **Argument probe.** Match roles and try a participant of the required kind from one use in the other. Split when this exposes incompatible source-required participant kinds or semantic roles. A false instance alone does not establish another sense: “Alice is licensed” and “Bob is licensed” can differ in truth while using `licensed` with the same meaning.
 * **Entailment probe.** Keep the facts fixed. Split when the expression itself requires an occurrence in one use and a description, kind or status in the other (§13).
-* **Label inversion.** When a Plain label is used, read it alone. Check for lost as well as added conditions and uses.
+* **Label inversion.** When a Plain label is used, take only the definitions and conventions available where it occurs. Substitute it for the Tech expression and back again in the source rule and its exceptions. Show which conditions and uses survive each direction.
 * **Test a counterexample.** Use a source-grounded excluded use when it matters to the receiving question. If that use falls inside the claim, refine the boundary.
 * **Memory rule.** Poor recall is a cue to inspect the partition for needless splits. Retain every source-grounded distinction that changes the receiving use.
 
@@ -130,7 +130,7 @@ Use these claims as reference points for reasoning. They can be stated in ordina
 | **A3** | Over-granulation | *SLO* and its full form become separate claims without a difference in use. | Friction rises without gain. | Consolidate aliases whose source uses support the same claim. |
 | **A4** | Under-granulation | Diagram node and real occurrence share one claim. | Later inferences contradict each other. | Split on argument or entailment conflict and add a counterexample. |
 | **A5** | Imported definition | A dictionary replaces the selected source passages. | The result is no longer source-local. | Ground the claim in the passages from the selected source. |
-| **A6** | Label drift | Plain adds scope not present in Tech or the claim. | The cold reader learns the wrong concept. | Keep both labels within the same claim. |
+| **A6** | Label drift | Plain adds scope not present in Tech or the claim. | The gloss licenses an application the source excludes. | Keep both labels within the same claim. |
 | **A7** | Meaning used as factual warrant | A sense claim is used to establish that a policy, equation or kind criterion holds for an instance. | Interpreting a substantive condition and establishing its application are different questions. | Keep defining content needed to explain the source meaning; test the separate substantive claim under its direct pattern. |
 | **A8** | Edition blend | Two editions with changed usage share one unqualified claim. | Replay and comparison become unreliable. | Keep the editions identifiable. Reuse a reading only where the scheme and claim still hold. |
 | **A9** | Cue worship | Similar collocations are treated as proof. | Correlation replaces source meaning. | Use cues to locate passages, then test propositions. |
@@ -174,7 +174,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.3 - ITIL 4
 
-**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. Counterexample: an observed availability value is evidence, not the target.
+**Service-level objective and SLO.** One claim may consolidate the full form and abbreviation when the cited edition uses them interchangeably: a target value or range for a service characteristic. An observed availability value may meet the target today. It could fall tomorrow while the same target remains in force. The observation supplies evidence for the comparison.
 
 **Incident.** Claim: an unplanned interruption or reduction in service quality. Counterexample: a plant sensor fault that causes no service interruption or reduction in service quality.
 
@@ -184,7 +184,7 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 #### F.3:12.5 - OWL 2
 
-**SubClassOf.** Claim: every instance of one class is an instance of another. Counterexample: `rdf:type` relates an individual to a class.
+**SubClassOf.** Claim: every instance of the first class expression is an instance of the second under the same interpretation. Counterexample: `rdf:type` relates an individual to a class.
 
 **EquivalentClasses.** Claim: two class expressions have the same instances under the OWL semantics. Counterexample: `owl:sameAs` is individual identity.
 
@@ -253,6 +253,6 @@ The namespace expansion supports the alias consolidation; the temporal-occurrenc
 
 ### F.3:17 - Didactic close
 
-> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Split uses when their required argument roles or kinds, entailments, or time stance differ. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings with different schemes or claims, use F.9.”
+> “Start with one explicit source and interpretation basis. Merge aliases only when the source uses them interchangeably and no relevant conclusion changes. Keep the other premises fixed. Split when the meaning itself changes the required roles or kinds, entailments or time stance. Add labels when a naming or didactic use needs them, preserving the same claim, and a short counterexample when a boundary test is needed. Use an F.17 cell only when the receiving work needs the address. To test a proposed relation between meanings with different schemes or claims, use F.9.”
 
 ### F.3:End

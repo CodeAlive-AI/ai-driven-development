@@ -1,7 +1,7 @@
 ## STR.Reference:11 - Architectural Rationale - Why a connected repertoire?
 
 
-One linear strategic-planning cycle would simplify teaching but would force unnecessary stages on direct questions and hide simultaneous work. Independent checklists would improve retrieval but lose the dependence among contribution, capability, whole cost and commitment. The methods can be used separately. Their stated connections show how a change in contribution or capability can alter total cost or a commitment.
+A single cycle gives an instructor one order of presentation. Requiring every stage even for a direct question adds work after the answer is available. The order of presentation alone will not show which jobs compete for the same hours. A separate checklist can take you straight to one question. If it omits the connections, two commitments can each pass while counting on the same specialist at the same time. The methods can be used separately. Their stated connections show how a change in contribution or capability can alter total cost or a commitment.
 
 FPF supplies common reasoning about evidence, choice, alternatives, configuration-relative contribution, practice architecture and culture. Those Methods do not alone explain the domain connection among strategic direction, business model, capability and cross-horizon commitments. Use Strategy to connect these questions. Professional advisers, decision holders and providers remain responsible for the contributions assigned to them.
 

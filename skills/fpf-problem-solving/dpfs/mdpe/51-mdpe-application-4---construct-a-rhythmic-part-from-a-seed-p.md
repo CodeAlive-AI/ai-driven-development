@@ -16,7 +16,7 @@ Use [MDPE.30](25-mdpe-30---construct-a-rhythmic-part-from-a-seed-phase-and-ac.md
 
 ### MDPE.Application:4.4 - Extend the phrase while preserving a chosen action relation
 
-[MDPE.30:5.4](25-mdpe-30---construct-a-rhythmic-part-from-a-seed-phase-and-ac.md#mdpe3054---extend-the-phrase-while-preserving-a-chosen-action-relation) inserts a copy of the four-pulse transition into the eight-pulse part. The resulting twelve-pulse phrase keeps the two three-pulse gaps between right- and left-hand attack blocks. To assess its use, check it against the receiving accompaniment and the performer’s available actions.
+First identify what must recur. Check how a proposed stretch, rest or splice would affect that relation, including at the joins and across the return (MDPE.30 §4.3). [MDPE.30:5.4](25-mdpe-30---construct-a-rhythmic-part-from-a-seed-phase-and-ac.md#mdpe3054---extend-the-phrase-while-preserving-a-chosen-action-relation) inserts a copy of the four-pulse transition into the eight-pulse part. The resulting twelve-pulse phrase keeps the two three-pulse gaps between right- and left-hand attack blocks. To assess its use, check it against the receiving accompaniment and the performer’s available actions.
 
 ### MDPE.Application:4.5 - Return the useful part and its limits
 

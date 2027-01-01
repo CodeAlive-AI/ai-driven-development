@@ -84,7 +84,7 @@ PatternUseApplicabilityFinding@Context <: U.Episteme:
 
 Judge one candidate in the work it must serve. For addressable grounds use PUA §4.4. Contradicting a premise differs from lacking evidence for it.
 
-Compare the problem with the work at hand. Which pressures (*forces*) could defeat this use? Can the Solution’s conditions be met when needed? Distinguish a prerequisite you can obtain from one you cannot. Would the ordinary boundary direct you elsewhere? Finally, can the result do its part in the receiving work? A contribution can fit through its use with another even when it would accomplish little alone.
+Compare the problem with the work at hand. Which pressures (*forces*) could defeat this use? Can the Solution’s conditions be met when needed? Distinguish a prerequisite you can obtain from one you cannot. Would the ordinary boundary direct you elsewhere? Finally, can the result do its part in the receiving work? A contribution can fit through its use with another even when it would accomplish little alone. Keep the same proposed use throughout the five judgements. If each judgement assumes a different way of meeting the conditions, can you meet them together? Include that question under `solutionConditions` (§4.3).
 
 `PatternUseApplicabilityFinding@Context` is the reliance-bearing support episteme: when it exists, its five findings cover each criterion exactly once.
 
@@ -153,7 +153,7 @@ Use `A.10` when a named claim or bounded action relies on that result and the so
 
 A matching result can complete a commission for the answer. If the commission also specifies a fresh application, a particular performer or an independent judgement, establish whether that performance has taken place on those terms. The earlier result can still supply an input.
 
-Reopen the affected question when a condition changes. If the grounds for comparison are missing, say `insufficient result-comparison basis`. Consider repeating the work if the gap warrants it and repetition is feasible. Account for a separately required performance.
+Reopen the affected question when a condition changes. [What does the earlier evidence still establish under the new rule?](../09-part-c---kernel-extension-specifications/112-c-39-qr---return-results-to-the-original-question.md#c39qr45---perform-the-useful-continuation-and-settle-its-reach) Consider the different findings that could have led to the same report. Would they now support different answers? Look for the deciding distinction in the original grounds. If those grounds are missing and the comparison remains open, say `insufficient result-comparison basis`. Before repeating optional work, ask what a new result could settle and whether it would be worth the cost. A new assessment can settle the present question while leaving open what the first assessor noticed. Account for a separately required performance.
 
 The candidate pattern use, the earlier result episteme, a later reliance relation, a currentness assertion, and later Work remain separate. This branch introduces no generic result-reuse relation.
 
@@ -198,7 +198,7 @@ A cycle or unresolved required pair blocks that ordering claim; preserve the kno
 A pairwise precedence relation is an applicable directed constraint between two exact candidate uses for the governed coordination question. It can obtain before either is performed. Establish its branch predicate:
 
 * **prerequisiteResult:** the dependent use's direct rule requires exact content, and the coordination has a stated basis for selecting this prerequisite use to supply it. Cite that rule, content and selection basis together with the prerequisite candidate's exact expectation. Matching output kinds alone is insufficient. The result need not yet exist for the dependency to obtain.
-* **methodPrecondition:** reversing the proposed order would invalidate a condition needed by the first use. Identify that condition and check that the proposed order preserves both uses’ required conditions. Fitting each separately cannot establish the order.
+* **methodPrecondition:** identify what one use must establish for the other or what condition it must leave intact until the other has used it. Which steps have to come in that order? Show why any other order allowed for consideration would leave a condition unmet when needed. If overlap is possible, check it too. Two steps may have to occur in order while the rest of the work can overlap. State which uses or which steps must be ordered (§5.4, E.18.NET §4). Where only steps must be ordered, keep that constraint in the coordination rationale. Enter an ordering between candidate uses only if it holds for those uses at the scope claimed (§4.3). Check also that the proposed order preserves the conditions both uses require. Fitting each separately cannot establish the order.
 * **sharedConstraintResolution:** an applicable schedule or priority rule selects this direction to resolve the actual shared constraint. Shared-resource exclusion alone establishes conflict, not A-before-B. A rule selecting B-before-A defeats the proposed A-before-B claim.
 
 ```text
@@ -248,7 +248,7 @@ A changed closure can change readiness without changing the prospective dependen
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
 5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the required finding or decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
 6. Check whether each contribution is available or still to be obtained.
-7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
+7. Establish the ordering the receiving work needs under §4.4. For a combined result, check that the contributions can be obtained and used together (§4.3). Explain how they fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
@@ -321,7 +321,7 @@ If new information makes that check capable of preventing a consequential loss, 
 
 A clinical team needs both terminology repair and evidence review before revising a protocol. Would changing a term alter which studies count? If so, revisit the search or align the scopes before combining results. Here both wordings select the same studies and observations and support the same use of the findings. Neither task needs the other’s result. Both retain their conditions of use in either order.
 
-State an unordered coordination with respect to the two results. Neither is a prerequisite for the other. Available working hours may still determine which pattern can be used first. With a flexible calendar one practitioner can choose either sequence. To schedule the uses concurrently, check that the people, permissions and resources for both are available in the same interval. The local judgement needs no coordination episteme or ordering relation.
+State an unordered coordination with respect to the two results. Neither is a prerequisite for the other. Available working hours may still determine which pattern can be used first. With a flexible calendar one practitioner can choose either sequence. To schedule the uses concurrently, check that the assignments, permissions and resources allow both tasks to proceed together in the available time. Would either occupy a performer or resource the other needs at the same time? The local judgement needs no coordination episteme or ordering relation.
 
 If the later protocol revision becomes a named reliance that needs the coordination replayable, materialize one `PatternUseCoordination@Context` with `orderingMode=unordered` and no ordering relations. Coordinating these two uses establishes neither a lifecycle nor a WorkPlan.
 
@@ -408,7 +408,7 @@ The score rose while the time to a useful result worsened. Keep the historical s
 
 ### E.11.PUR:10 - Rationale
 
-Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate's conditions hold. Recommendation asks which applicable use best serves the current concern. Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
+Applicability, recommendation, and coordination answer different questions. Applicability asks whether a candidate can do its part under the conditions of the work (§4.1). Recommendation compares the gains and burdens of applying one pattern, combining uses or continuing without a new use (§4.2). Coordination asks how several candidate uses belong together. Keeping the questions separate prevents a familiar label or score from becoming an unexamined decision.
 
 A set of candidate pattern uses can be unordered, partially ordered, or totally ordered. Only an applicable directed constraint justifies an edge.
 

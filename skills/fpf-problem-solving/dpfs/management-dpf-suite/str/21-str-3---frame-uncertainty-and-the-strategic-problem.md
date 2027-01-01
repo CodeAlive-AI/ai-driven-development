@@ -55,9 +55,9 @@ For each issue, establish what the available evidence permits the recipient to s
 | A required right or permission | Whether a rule, agreement or authorized determination establishes that the right is in force for this use | A known absence excludes an action that requires the right under present conditions. A new grant requires an act by the party empowered to grant it. |
 | A needed contribution or resource | What is required, what is available on the relevant terms and what the evidence leaves unknown | A confirmed shortfall limits the present option. Identify any feasible supplier or narrower option. For a plan, establish what the supplier has committed and under which conditions. For a claim about a past or present delivery, establish what was actually provided. |
 
-A contract may settle whether SensorCo may reuse inspection data. An inaccessible agreement leaves that question open unless another sufficient source establishes its terms. Where an option needs a new permission, identify the required grant. Report it as granted only when the authorized party has made it. Apply the same distinction to time and equipment. An estimate of the time or equipment needed, an authorized allocation and the contribution actually supplied answer different questions.
+When the usual source of a right cannot be consulted, look for another sufficient basis. If none is available, keep the status open (§5.1). Distinguish establishing an existing right from obtaining a new grant. For a resource, distinguish the estimate of what is needed, an authorized allocation and the contribution actually supplied.
 
-**Could this option still be available in time?** Start with the last opportunity to obtain the contribution. Work back through the steps needed to secure it. At which step must someone hold a right, and when must they show that they hold it? Check the time needed to establish an existing right or obtain a new one. Could another agreement, a different way of working or a change of date still serve the purpose? If a timely route remains open, compare it on its conditions. Include the work of securing the right and any choice lost while waiting. Keep the restriction on the dependent action until the required permission is established. To rule out a direction for the whole period on these grounds, show why every relevant way would be too late (§5.1).
+**Could this option still be available in time?** Find when the contribution can still serve its purpose. Work back through the steps needed to secure it. Check which dates can be used together and whether delivery exactly at a limit counts. At which step must someone hold a right, and when must they show that they hold it? Check the time needed to establish an existing right or obtain a new one. Could another agreement, a different way of working or a change of date still serve the purpose? If a timely route remains open, compare it on its conditions. Include the work of securing the right and any choice lost while waiting. Keep the restriction on the dependent action until the required permission is established. To rule out a direction for the whole period on these grounds, show why every relevant way would be too late (§5.1).
 
 PSDA.7, *Represent Decision-Relevant Uncertainty and Evidence Limits*, supplies the bounded uncertainty account when a relied-on estimate, model or source limit needs further work. Retain the range or scenario conditions the evidence supports. Assign likelihoods only with a basis for them.
 
@@ -67,7 +67,7 @@ When uncertainty matters, identify what a different finding could change about t
 
 Start with what the proposed course is meant to achieve. Trace the work it would take to deliver that result, including what the parties have already promised. Find what could establish or defeat the disputed claim. For a question about resources, look for work that even the most favourable arrangement could not avoid. Compare a lower bound on its demands with an upper bound on usable supply in the same period. To test whether the course can pay for itself, compare a lower bound on cost with an upper bound on receipts on the same terms (§5.1). A shortfall excludes only the ways of proceeding covered by both bounds. Where feasibility remains open, look for an attainable arrangement that meets the relevant terms. Check that the evidence concerns the same contribution on the terms and scale in question. Say what an adverse finding would call into question, what it would rule out and what remains open (§5.1).
 
-**Does the question discriminate between courses we could actually take?** Try the different answers we could obtain. Hold each answer fixed and vary the conditions it leaves open. If different actions seem necessary, try each on all the cases still possible. Look also for another action they permit in common (STR.4 §4.5). If none will do, find the missing distinction, narrow the decision or keep the alternatives open. If the finding would settle only which proposals to drop, a choice among the survivors needs its own grounds.
+**Does the question discriminate between courses we could actually take?** Try the different answers we could obtain. Who makes each decision? Group the possible results by what that decision maker can actually learn in time, including the possibility that no reply has arrived by then. For a joint decision, check how the participants’ responses combine. Within each group vary the conditions still open. If different actions seem necessary, try each on all the cases still possible. Look also for another action they permit in common (STR.4 §4.5). If none will do, find the missing distinction, narrow the decision or keep the alternatives open. If the finding would settle only which proposals to drop, a choice among the survivors needs its own grounds.
 
 Check whether existing evidence already answers it. When new inquiry would be useful, name the smallest relevant contribution and its time or access limit. Use STR.7 to compare a proposed experiment with using current evidence or stopping. Design it when its attainable contribution warrants the burden.
 
@@ -119,19 +119,19 @@ Plurality can also favour articulate participants. Recover a material affected c
 
 ### STR.3:8 - Common Anti-Patterns and How to Avoid Them
 
-**The solution in the question.** “How should we implement service strategy?” turns one proposal into the premise. Recover the contribution sought and include device continuation among the serious alternatives where it can contribute.
+**The solution in the question.** “How should we implement service strategy?” turns one proposal into the premise. Trace what the intended recipients could gain or lose (§4.1). If the direction is open, compare what the present provision could secure with what would require a different contribution (§4.2).
 
 **The infinite uncertainty list.** An inventory grows without a clear use for its answers. Identify what a finding could establish, narrow or rule out, and which action, if any, needs separate authority or provision. Set aside unrelated unknowns.
 
 **Consensus as evidence.** A workshop agrees that customers want a new service. Preserve what participants actually reported and distinguish it from demonstrated demand.
 
-**A resource limit treated as research.** The plan needs twelve hours where eight are available. Compare scope or substitution before buying a better forecast.
+**A resource limit treated as research.** Compare the least work the proposal could require with what could be supplied in time (§4.4). Where even that work will not fit, look for a substitute, a change in timing or a smaller undertaking before seeking another forecast.
 
 ### STR.3:9 - Consequences
 
 The recipient can explain whose situation warrants attention, what improvement would mean, where the formulation is disputed and what that changes for possible directions. A supported fact may settle the immediate inquiry. A later decision or commitment uses its own criteria and authority.
 
-A formulation may keep disagreement open. That is useful when its alternatives change action, but it can delay choice. Limit the present return by the real decision window and state what cannot responsibly be settled within it.
+A formulation may keep disagreement open. That is useful when the alternatives change the evidence needed, the grounds for the conclusion or the action, but it can delay choice. Limit the present return by the real decision window and state what cannot responsibly be settled within it.
 
 ### STR.3:10 - Rationale
 

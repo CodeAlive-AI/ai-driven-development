@@ -33,11 +33,11 @@ Retain the limits on that allocation. Where a power cannot be delegated, design 
 
 #### CGOV.4:4.2 - Connect the contributions
 
-For each necessary contribution, identify its performer, result, receiver and use. Specify when the result is needed and how an unusable or disputed return is handled. For example, management may provide an investment proposal with alternatives and consequences; the board may request a changed proposal or make the reserved decision; management may then implement within its terms.
+For each necessary contribution, identify its performer, result, receiver and use. Specify when the result is needed and how an unusable or disputed return is handled. If the recipient must still be free to choose, check what could foreclose an alternative, including an earlier commitment or the expiry of an offer. Allow time to examine and use the contribution while the choice remains open. If a commitment has already been made, establish its effect and what the recipient can still decide (§5.1).
 
 Keep the different operations visible. Preparing a proposal, challenging its assumptions, making a decision, carrying out that decision and assessing what happened need not belong to the same participant. They are related through their results; writing them in one column headed “responsibility” can hide the required exchange.
 
-Design enough access for the recipient to do the work. If participants must examine a technical assumption, trace it back to the work that supplied it and arrange for someone able to explain and defend or correct it to hear the challenge in time. For an exception that cannot wait for the next meeting, check the delegations (CGOV.3) and how soon a person with the necessary power can act. Use existing information and specialist contributions where they suffice.
+Design enough access for the recipient to do the work. If participants must examine a technical assumption, trace it back to the work that supplied it and arrange for someone able to explain and defend or correct it to hear the challenge in time. For an exception that cannot wait for the next meeting, check the delegations (CGOV.3) and how soon the authorised holder can act, including how to convene a body or obtain the required assents in time. Use existing information and specialist contributions where they suffice.
 
 #### CGOV.4:4.3 - Compare feasible arrangements
 
@@ -45,13 +45,13 @@ Compare ways to obtain the missing contribution under the governing rules. A rev
 
 Consider the effect on judgement, response time, information access, capability and burden. Check the whole arrangement: assigning the same scarce practitioner to prepare, review and decide can make an attractive diagram unworkable or defeat the intended challenge.
 
-Show how the participants will obtain the necessary contributions by the time they must act. One finding can serve several recipients if its terms, access and timing meet each need. Separate confidential deliberations can compete for one specialist even though either would be feasible alone. For a continuing arrangement, account for the combinations the participants may require and the permitted means of handling them. Use known commitments and resources directly where they settle feasibility. Ask participants about their work, agreement or interpretation when the answer depends on it.
+Show how the participants will obtain the necessary contributions by the time they must act. One finding can serve several recipients if its terms, access and timing meet each need. Separate confidential deliberations can compete for one specialist even though either would be feasible alone. For a continuing arrangement, account for the combinations the participants may require and the permitted means of handling them. If a booking or disclosure must precede the requests, show how to prepare on what is known then and still serve every permitted combination as it becomes known. Use known commitments and resources directly where they settle feasibility. Ask participants about their work, agreement or interpretation when the answer depends on it.
 
 #### CGOV.4:4.4 - Return the design and the changes needed to use it
 
 Return the selected allocation with its reasons, unresolved conditions and required corporate acts. An existing arrangement may be retained with one repaired information path. A changed power may require an amendment or delegation by the authorized organ.
 
-Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure shows that a participant lacked a contribution they needed or that the arrangement left a duty unfulfilled. If the arrangement is supposed to work on every occasion in a stated class, one failure on such an occasion refutes that claim.
+Distinguish design, adoption and use. Check appointment, access, resources and competence where the work is performed. Reopen the affected design when its basis changes or a failure shows that a participant lacked a contribution they needed or that the arrangement left a duty unfulfilled. One failure in scope refutes a claim of success on every occasion. To disprove that the design allows the work, show where the required contribution cannot be obtained under the permitted arrangements, including any available fallback.
 
 ### CGOV.4:5 - Archetypal Grounding
 

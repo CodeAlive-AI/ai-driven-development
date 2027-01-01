@@ -12,7 +12,7 @@ Start with the intended use, the observations about the case or population, and 
 
 The mathematical prerequisites are function evaluation and the probability operations used in the chosen construction. A qualified contributor can supply them. The meaning of the variables, observations and interventions still needs subject knowledge. Small finite cases can be calculated by hand.
 
-For a population intervention effect, use MMP.15 and C.28.MR directly. A choice maximizing expected realized outcome under each action can also need only those intervention distributions, conditional on the information available before acting. Constructing a joint counterfactual law is useful when the receiving question depends on it.
+For a population question settled by the separate intervention laws, use MMP.15 and C.28.MR directly. A choice maximizing expected realized outcome under each action can also need only those intervention distributions, conditional on the information available before acting. Constructing a joint counterfactual law is useful when the receiving question depends on it.
 
 ### MMP.19:2 - Problem
 
@@ -181,7 +181,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 
 | Recognizable failure | Repair |
 | --- | --- |
-| Use the population input law after receiving information about the case. | Condition under the factual account before evaluating its alternative response. |
+| Use the population law for a comparison that depends on what was known about the case. | For an explanation now, use the relevant case evidence. To assess a choice as it stood, use only what reached the chooser in time. Condition under the factual account before changing the mechanisms (§4.3). |
 | Independently simulate two marginals and interpret the pairs as the same units. | If the question depends on pairing, use the same underlying input for both actions in the model. Account for any evidence about the case (§§4.2–4.4). Given only the marginals, vary the pairing within those laws and any further restrictions to bound the requested comparison (§4.5). |
 | Replace a nested intermediate value by its population mean. | Compute the intermediate response for each common input before evaluating the outer mechanism. |
 | Report a uniquely identified answer because one chosen model yields a number. | Examine the target across the admissible models, or report the result as conditional on that model. |

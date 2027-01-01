@@ -6,7 +6,7 @@
 
 ### C.32.HCS:1 - Problem frame
 
-Use this pattern when a catalogue offers many possible qualities and you need to choose the first questions to ask about a particular architecture. Begin with what is being organized and for whose use. Changing the structure of a review method, changing the people available for reviews and investigating one completed review can each call for different characteristics.
+Use this pattern to choose the first characteristics to investigate in an architecture. You may be narrowing a long catalogue or looking for a property that no one has named yet. Begin with what is being organized and for whose use. Changing the structure of a review method, changing who can take part in reviews and investigating one completed review can each call for different characteristics.
 
 Primary working reader: an architect or architecture-responsible practitioner choosing a small first set of architecture-characteristic heads for an admitted holon family or another recovered architecture-bearing family, after naming the described holon or source-bearing episteme or publication context and any recovery patterns used.
 
@@ -18,7 +18,7 @@ Typical entry phrases:
 "A system-role assignment, organization, built asset, or evidence workflow has reliability-like pressure, but the bearer and scale are unclear."
 ```
 
-**First-minute use slice.** A review lead must choose qualities for a reusable review method. Recovering the source word "practice" through A.3.1 identifies the Method itself as the described non-agentive holon. The lead inspects how its parts connect evidence, judgement and repair, then asks which of repeatability, transferability, evidence reuse and exception growth matters for the receiving work. A particular completed review is a separate A.15.1 Work occurrence; its actual coverage, elapsed time and rework require their own observations. The organization that performs reviews is another possible System, with different coordination and staffing questions. Teachability is a likely C.25 Q-Bundle. HCS returns these distinct starter questions to `C.32.ACS`; it does not replace the Method with the performing organization.
+**First question.** Which change in the arrangement could affect the work? Try varying one connection or shared limit and follow the effect to the recipient. Use §4.1 to propose a characteristic of what made the difference. Section 5 shows how to distinguish the order of a review, staffing and what happened on one occasion.
 
 The primary `EntityOfConcern` is one architecture-bearing family starter pack for beginning to turn broad architecture-characteristic names into project criteria rows. A starter head is only a possible characteristic head before project bearer, scale, use class, proxy risk, and protected counter-characteristics are bound. Carry admitted starter heads to ACS. Keep Q-Bundles, measurements, eval programs, candidate palettes, comparison rules, G.5 result declarations, actual publications, and architecture decisions as separate objects handled by their applicable patterns.
 
@@ -117,7 +117,7 @@ A commissioning team may need a single archived reading before releasing an inst
 
 When a starter head is reused at another bearer kind, composition scale, domain, or concrete use, rebind it. Identify the target bearer, relevant relations and receiving result. State what is known about the conditions, quality meaning and attainable observation; carry unanswered binding questions to ACS. If the source gives a way to judge the property, try it on the new subject. With just a name, use §4.1 to find a question about the new work. Trace what you would have to observe and what you could infer. Reuse the steps their grounds still support and propose replacements where those grounds fail. The reusable item is a candidate head, not an already valid project row.
 
-Example: `availability` for an engineered service may use time-window and service-scope measures. A method-side case may ask whether a particular System can access a Method description and evidence relation in the working situation. A kind case may ask whether A.2.7 admits substitution; an assignment case may ask whether holder replacement or assignment continuity obtains; a responsibility case needs its own relation. These are different bearers, predicates, and scales.
+For a claim about the Method, check what the Method requires and what its alternatives allow (§5). For access to its description, identify which participant needs which account, under what conditions and by when. The participant could obtain the description yet lack the means to perform the Method. For service availability, establish the service scope and time window. Test substitution of kinds under A.2.7. A change of holder calls for a separate check of whether the assignment and responsibility continue.
 
 Refresh the starter pack when a change in the family, source, bearer or use changes which heads help a project establish its criteria. One project can expose a missing head or refute a claim that every eligible project needs a particular one. Several projects in one domain can justify narrowing the guidance for that domain. To move a question from the usual starting set to guidance for specialist projects, establish where asking it first helps and where it can wait. Keep the question available wherever it still matters. A claim that no eligible project needs the characteristic requires grounds covering the whole family. Retain project-specific criteria in C.32.ACS, measurements in C.16 and evaluation programs in C.32.ACE.
 
@@ -152,7 +152,7 @@ For example, a correct architecture diagram may reproduce the solution included 
 
 ### C.32.HCS:6 - Receiving-Claim Boundary
 
-Use C.32.HCS only to build architecture-bearing family starter packs. For work beyond starter-pack construction, use the exits in §1. C.32.HCS neither establishes a source-labelled object as `U.Method`, nor turns a local system-role kind into a holon, nor admits practice, culture, tradition, or style as holon kinds.
+Use C.32.HCS to build or use a starter pack for an architecture-bearing family. For work beyond proposing characteristics and first project questions, use the exits in §1. C.32.HCS neither establishes a source-labelled object as `U.Method`, nor turns a local system-role kind into a holon, nor admits practice, culture, tradition, or style as holon kinds.
 
 ### C.32.HCS:7 - Conformance checklist
 
@@ -185,7 +185,7 @@ Use C.32.HCS only to build architecture-bearing family starter packs. For work b
 
 ### C.32.HCS:10 - Rationale
 
-The 300-to-3 problem needs a middle step. A project cannot optimize from a catalogue, but it also should not invent criteria from scratch. Architecture-bearing starter packs give a small, recognizable entry.
+A familiar quality name can suggest where to look. What makes a characteristic worth examining is how the arrangement could affect the work or what the project must establish. Use that connection to narrow a long list or to propose a question the list omits (§4.1).
 
 ### C.32.HCS:11 - SoTA-Echoing
 

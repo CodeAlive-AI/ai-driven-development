@@ -6,7 +6,7 @@
 
 ### MA.6:0 - Use this when
 
-Use this pattern when you need to distinguish what people expect, what they aim for, what they request or what they may commit. One number may be doing several of these jobs. Negotiation can then make the expected outlook hard to see.
+Use this pattern when you need to distinguish who expects what, who sets a target, who requests resources and who can commit them. One number may be doing several of these jobs. Negotiation can then make the expected outlook hard to see.
 
 The pattern governs the connected meanings and uses of forecasts, targets and requested or authorized resources. It returns distinguishable accounts and the gap or decision they expose.
 
@@ -14,9 +14,9 @@ Keep an adequate existing separation.
 
 ### MA.6:1 - Problem frame
 
-A team may expect demand of 100, aspire to serve 120 and seek resources adequate for 130 under a higher-demand scenario. Its approved provision may support only 110. Each number can be legitimate under its own assumptions.
+Follow the figure to each decision that uses it. What does it let the participant making that decision do? Evidence supports an expectation, an aim directs the work, a request seeks provision and a grant lets someone commit resources within its terms. The same figure can serve several purposes if each has its own grounds.
 
-Their differences help participants decide whether to change an action, ambition or resource arrangement. Requiring the values to agree before showing them can erase that useful information.
+When the amounts differ, compare them on the same basis to see whether to reconsider an action, an ambition or the provision. Forcing agreement can hide that choice.
 
 ### MA.6:2 - Problem
 
@@ -44,7 +44,7 @@ Construct the forecast from adequate evidence and assumptions through MA.5. Use 
 
 **What should the request buy?** Start with what must be covered, including when the organization will know which work is due. Compare the provision already secured with the additional rights needed on each plan. Use MA.2 to cost an advance reservation, a purchase after a signal or a right to choose later on agreed terms. Show the commitment due now, any later amount the buyer may have to incur and the dates of payment. How much authority is being sought, who could grant it and what has already been approved? A supported forecast of average spending can be smaller than the authority needed for a purchase that must go through in full.
 
-Check what the authorization actually limits. If it caps commitments, subtract commitments already charged to it, restoring amounts only as the rule permits. If it caps payments in a period, charge each payment against that period. An unused balance can still be restricted to a different purpose. Trace the grant to the person who can order or amend the supply and find what the supplier has agreed to provide. A revised forecast by itself grants no authority. If an existing decision allows the buyer to order when a forecast reaches a threshold, check its trigger and limits. Otherwise take the proposed change to the person entitled to decide.
+Check what the authorization actually limits. If it caps commitments, subtract commitments already charged to it, restoring amounts only as the rule permits. If it caps payments in a period, charge each payment against that period. An unused balance can still be restricted to a different purpose. Whom does the grant authorise to order the supply, and who may change the order? If one party approves and another places it, find what must reach the second in time. Check what the supplier has agreed to provide. A revised forecast by itself grants no authority. If an existing decision allows the buyer to order when a forecast reaches a threshold, check its trigger and limits. Otherwise take the proposed change to those entitled to decide it.
 
 A small table can hold the separate figures. When a proposed arrangement fails, is the missing step a change in the grant, a timely order, or the supply itself?
 
@@ -54,7 +54,7 @@ Put comparable quantities on an adequate common basis. Use MA.1–MA.2 when a wo
 
 Ask which difference the recipient needs. A comparison of expected demand with usable provision can end with their difference in the requested units.
 
-To forecast unserved requests, establish which requests fall due in each relevant situation and how many will be fulfilled in their windows under the specified or reasonably expected operating response. Subtract that number from the requests due. Physical capacity places an upper bound on service and a lower bound on the number left. If the response remains open, return conditional counts or justified bounds. For an expected count, weight the shortfalls by the supported probabilities of the joint demand, supply and response conditions.
+To forecast unserved requests, establish which requests fall due in each relevant situation and how many will be fulfilled in their windows under the specified or reasonably expected operating response. Subtract that number from the requests due. Physical capacity places an upper bound on service and a lower bound on the number left. If the response remains open, return conditional counts or justified bounds. For an expected count, weight the shortfalls by the supported probabilities of the joint demand, supply and response conditions. If the expected numbers due and fulfilled from that same demand are already supported, subtract the second from the first. Each case contributes the same difference either way. Expected capacity may include time that nobody uses.
 
 Keep the expectation on its evidential basis. If a change of action or provision is being considered, forecast what follows under that change and leave the current forecast available. When the required result has no supported activity arrangement, MA.10 develops alternatives across the offer, work and provision. An economic allowance can direct that search; it does not create attainable cost reductions or usable capacity.
 
@@ -62,7 +62,7 @@ Keep the expectation on its evidential basis. If a change of action or provision
 
 Return the comparison or forecast the recipient commissioned. If the difference calls for a choice within that commission, show the available actions and who can choose. If an existing arrangement supplies the response, use its actual terms. Preserve the original assumptions when a subsequent choice changes the outlook.
 
-When the use of these accounts remains in question, observe whether participants can report an unwelcome expectation and whether decisions about resources take that expectation into account. MA.9 constructs a missing information-use arrangement and examines persistent behavioral effects; the responsible organizational practice supplies a wider change in management arrangements.
+Trace an adverse estimate through the reporting rules, fields and deadlines to the resource decision. Can it reach the decision maker without being replaced by a target or a ceiling? To establish what each participant actually reported and used, compare earlier estimates, submissions and decisions. Seek further evidence where their use remains in question. MA.9 constructs a missing information-use arrangement and examines persistent behavioral effects; the responsible organizational practice supplies a wider change in management arrangements.
 
 ### MA.6:5 - Archetypal Grounding
 
@@ -85,7 +85,7 @@ For a forecast of unserved requests, suppose each request requires one unit and 
 
 Now suppose the supplier guarantees the same block at the same price after the orders arrive, with no fee for waiting. The buyer would order only at 130. If this response is authorized and carried out, expected additional payment falls to 90. The buyer still needs authority for 180 in the high case. If that approval must be sought then and may arrive too late, the guarantee remains open. Retain the demand forecast while exploring conditional approval or earlier booking.
 
-The response can matter even with fixed demand and enough capacity. Suppose all 100 requests could be served on time. Under the operating rule the team will serve 100 by the deadline in one condition and 90 in another. If the conditions are equally likely, the unserved counts of zero and ten give an expectation of five. If all 100 are served in both conditions, the expectation is zero.
+The response can matter even with fixed demand and enough capacity. Suppose all 100 requests could be served on time. In one operating condition the team releases only full batches of 30 before the deadline. In the other condition it also releases the last ten in time. If each condition occurs with probability one half and the team follows this rule, the unserved counts of zero and ten give an expectation of five. If all 100 are served in both conditions, the expectation is zero.
 
 ### MA.6:6 - Bias-Annotation
 

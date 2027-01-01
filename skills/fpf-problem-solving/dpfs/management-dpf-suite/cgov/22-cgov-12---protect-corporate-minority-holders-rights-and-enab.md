@@ -7,7 +7,7 @@
 
 Use this pattern when a corporate transaction or governance action may bypass a minority holder's information, participation, consent or other protected right; when a holder must decide how to contest an act; or when an available exit route needs to be exercised.
 
-Identify the affected right, its holder and the act that can preserve or exercise it in time. Provide the protection owed, or pursue the selected contest or exit procedure through the competent participant. State the result obtained and any conditions that remain relevant. A timely usable choice can be the first result even while a dispute remains unresolved.
+Identify the affected right, its holder and the act that can preserve or exercise it in time. For advice, establish which choices remain open to the holder and compare them where requested (§4.3). Provide any protection you owe. If authorized and asked to act, pursue the selected contest or exit procedure through the competent participant. State the result obtained and any conditions that remain relevant. A timely usable choice can be the first result even while a dispute remains unresolved.
 
 This is corporate minority protection under applicable law and instruments. Commercial disappointment alone does not establish a veto, compensation or a right to sell. Valuation, financing and litigation have their own specialist methods when needed.
 
@@ -39,7 +39,7 @@ Where the basis is uncertain, state which question about the right or its exerci
 
 Recover notice, information, participation and exercise deadlines for this right. Work back from the event the rule requires. Allow time for delivery and any necessary consent to determine which actions remain available. The company may need to provide corrected information or reopen a choice under the applicable rule; the holder may need to submit an exercise notice or seek a competent interim response.
 
-Do not assume that a complaint pauses the transaction or extends a deadline. Determine the effect of the selected action under the procedure that governs it. Preserve the relevant existing communications and facts where they will be needed.
+Do not assume that a complaint pauses the transaction or extends a deadline. Before relying on a protective step, check what it would settle or foreclose under the applicable procedure. Which decisions must stay with the holder until later? Work back from each to see whether, after that same step and its cost, the holder could still exercise it on time. Where preserving one choice would surrender another, take the conflict to the holder while both are still open. Preserve the relevant existing communications and facts where they will be needed.
 
 Use CGOV.8 when missing information prevents an informed choice. Provide what the right requires while retaining applicable confidentiality conditions.
 
@@ -77,7 +77,7 @@ The proposed allocation gives all 30 new shares to the controller. Nira received
 
 Provide the required offer and exercise period under the supplied rule before allocating her portion elsewhere. If she elects, pays and receives the 3 shares while all 30 are issued, she holds 13 of 130, retaining 10%. If she does not take up the offer and the 30 shares are validly issued to others, her 10 of 130 represent about 7.69%. The latter arithmetic alone does not establish a rights violation.
 
-Suppose Nira submits a valid election but has not yet paid. The result is the election, with payment and issuance still outstanding. Reporting her as already owning 13 shares would erase the unperformed conditions. If she cannot fund 12, the restored opportunity remains real but does not supply the money; she must compare her available choices.
+Suppose Nira submits a valid election but has not yet paid. The result is the election, with payment and issuance still outstanding. Reporting her as already owning 13 shares would erase the unperformed conditions. If she cannot raise 12 in time, the company can still have made the offer it owes her. She cannot then count on completing the purchase. Compare the courses still open to her if she needs to choose among them.
 
 #### CGOV.12:5.2 - An exit right names a different obligated buyer
 
@@ -85,7 +85,7 @@ A supplied shareholder agreement gives Ivo a right, after a specified change of 
 
 Ivo identifies the controller as the obligated buyer. A receipt establishes that the controller obtained the required notice on day 29, so Ivo has exercised the demand under this agreement. Payment and registration still lie ahead. A notice delivered only to the company would address a different participant.
 
-If the controller disputes the trigger or price, use the agreement's dispute route and the needed specialist contribution. Preserve the exercised right and identify what still has to be resolved before payment and transfer.
+If the controller disputes the trigger or price, establish which procedure is available under the agreement and applicable rules, what it can settle and what must still be done in time to preserve the claim. Obtain specialist help as needed. Distinguish timely receipt of the demand from the disputed obligation and the steps still due before payment and transfer.
 
 ### CGOV.12:6 - Bias-Annotation
 
@@ -98,7 +98,7 @@ Public-company protections, private shareholder agreements and family-company ar
 - The affected holder, act, right, obligated participant and applicable basis are identified.
 - The relevant deadline and the effect of the protective action are recoverable.
 - When a choice or recommendation was commissioned, has the holder received the necessary comparison of routes, resources and attainable results?
-- When advice was requested, the holder can tell whether the right can still be exercised, what terms apply or what prevents its exercise. When exercise of the right was commissioned, the result establishes the event the rule requires or what prevents it.
+- When advice was requested, use the advice and what the holder already knows to work back from the required event to what the holder could still do under the terms and by the deadline. Identify any obstacle or missing fact (§§4.2–4.3). When exercise of the right was commissioned, the result establishes the event the rule requires or what prevents it.
 - Exercise, dispute, remedy and completed transfer are not conflated.
 - The resulting conditions reach the corporate decision or implementation they affect.
 

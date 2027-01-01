@@ -34,7 +34,7 @@ Identify the result to be recovered. Reproducing attack positions is one task. R
 
 #### RHY.5:4.2 - Match the convention to the rhythmic content
 
-Consider the conventions that might preserve the relation the user needs. The table gives examples for several rhythmic operations.
+To find a convention worth trying, start just before the player must do something. Follow what they could already hear, see, feel or remember up to then. Which passages could they still mistake for one another? If no preparation leaves them able to finish them all, which passages rule out each possible start (§4.4)? Look for a change the player could pick up in time that separates some of those passages, such as a movement already used to mark a return. Check the choices left after each signal. Could the player use that change for this distinction while keeping the rest of the phrase going? Try marking the difference where the existing support first falls short (§4.4). The table gives examples for several rhythmic operations.
 
 | Needed rhythmic operation | Candidate representation and what to retain |
 | --- | --- |
@@ -48,23 +48,23 @@ Give the convention and the instruction a user needs to interpret this material.
 
 #### RHY.5:4.3 - Supply the reference and the meaning of an omission
 
-Make the cycle recoverable when the operation uses it, and retain its origin when the operation depends on phase. For a spoken phrase, give its relation to the maintained reference. A repeated gesture may mark a particular place in the cycle while leaving the accent to another instruction or to the performer.
+Make the cycle recoverable when the operation uses it, and retain its origin when the operation depends on phase. If either direction is possible, retain the direction when reversing it would change the required reading. For a spoken phrase, give its relation to the maintained reference. A repeated gesture may mark a particular place in the cycle while leaving the accent to another instruction or to the performer.
 
 When an empty position matters, establish what it means in this convention. A position with no new attack can contain a continuing sound or silence. It can also leave ornamentation open, omit another layer or mark an unobserved interval. Look back for a duration or release and check which part the silence or gap belongs to. If several readings remain, mark what is open before asking a player to reproduce a particular one.
 
 For a beat-based task that needs unarticulated beats, locate them and give the user a way to keep their time. A sustained syllable with a continuing gesture, an explicit duration or rest, or a label for an unarticulated beat can supply different parts of the instruction. Make the endpoint recoverable when the final duration matters. A beat can be maintained or inferred between attacks.
 
-Use the information the receiver will have during the task. A syllable phrase spoken with a beat gesture can carry timing that the same words in an unspaced line omit. For dictation, preserve what the listener needs to reconstruct the timing. For sight reading, use the score and its reference. Test whether the required distinctions can be recovered from those inputs.
+Use the information the receiver will have during the task. A syllable phrase spoken with a beat gesture can carry timing that the same words in an unspaced line omit. For dictation, preserve what the listener needs to reconstruct the timing. For sight reading, use the score and its reference. Apply the reading conventions to just what will be available then, including any learned phrase (§4.4).
 
 If the expression depends on a demonstration, recording or learned phrase, make the required contribution accessible. Prepared performers may use written syllables as cues for pronunciation, articulation and coordination they already know. A person new to the practice may need those contributions supplied.
 
 #### RHY.5:4.4 - Use the representation and challenge its omission
 
-Assess the representation by the intended operation. Use an existing reading or performance when it supplies the evidence. Otherwise carry out the operation, or use a bounded expert reconstruction when that can answer the question. For example, locate an entrance, compare two variants or identify the choices the notation leaves open.
+Start with the operation and the conventions the user can rely on. For an entrance, follow the marks or gestures from the given reference to the intended position. For a choice, work out which alternatives the instructions permit. Show how to recover a specified result, including a complete list if required, for every expression in question. Two readings of the same available material that require different results expose a loss. If one playable move will do, [find one that leaves a way to finish under every reading still possible when the player must act](19-rhy-6---translate-a-rhythm-without-erasing-needed-distinctio.md#rhy643---expose-collapsed-distinctions) or show why each move could fail. An expert can reconstruct the steps. Check which of them depend on knowledge the user would have. For actual use, look first for an existing reading or performance.
 
 When adequacy remains in doubt, vary omitted features together where they interact (RHY.2). A known reading rule can already show that every permitted expression gives its user the needed answer. For example, move the articulation to another subdivision, change the spoken grouping within the same hand cycle, or keep the attack positions while varying sound classes. Establish whether the representation can distinguish the cases the user needs to distinguish.
 
-A correct reading by a prepared reader can establish that the reader recovered the indicated positions. To establish instrumental technique, balanced rotation or sustained partner coordination, use evidence of the corresponding performance.
+A correct response shows which positions the reader gave under those conditions. To credit the notation, establish what the reader obtained from it and what a cue, memory or another source supplied. To establish instrumental technique, balanced rotation or sustained partner coordination, use evidence of the corresponding performance.
 
 #### RHY.5:4.5 - Retain one representation or a useful combination
 
@@ -80,7 +80,7 @@ Report what the user can recover and any missing convention, perception or perfo
 
 In Nelson’s introductory account of solkaṭṭu, the spoken phrase and the hand gestures maintaining tāḷa have different jobs. In the three-beat example, the clap and finger gestures mark successive places. Any strong–weak–weak accent pattern would need another basis.
 
-Suppose the learner must keep that cycle while changing the grouping of the phrase. Supply both the spoken phrase and the gesture convention. Three undifferentiated pulses give the number of beats but omit the identifiable cycle places. Emphasizing every clap would add an accent the convention itself does not prescribe.
+Suppose the learner must keep that cycle while changing the grouping of the phrase. Supply both the spoken phrase and the gesture convention. With three beats to a cycle and a known start, the learner can count the places even from identical pulses. Joining a stream of identical pulses without a starting mark or another phase reference leaves the three places indistinguishable. Emphasizing every clap would add an accent the convention itself does not prescribe.
 
 This gives the learner an interpretable practice instruction. An observation of the learner coordinating the phrase and gestures can support a further finding about fluency.
 
@@ -88,7 +88,7 @@ This gives the learner an interpretable practice instruction. An observation of 
 
 Suppose the onsets in an eight-unit cycle fall at 0, 3 and 5. For a question about relative placement, a shape comparison can treat rotations as equivalent.
 
-For an entrance marked by another performer, the unmarked shape leaves the origin open. Give the start and direction of traversal so the player can recover the ordered positions. The rotation-invariant view still supports comparison by shape.
+For an entrance marked by another performer, the unmarked shape leaves the origin open. Mark the start. With the origin at 0, reversing this figure exchanges 3 and 5 but leaves the set of attack positions unchanged. If the two attacks bear different sound marks, specify the direction too so the player can recover their order. The rotation-invariant view still supports comparison by shape.
 
 #### RHY.5:5.3 - A timing grid beside a sound
 

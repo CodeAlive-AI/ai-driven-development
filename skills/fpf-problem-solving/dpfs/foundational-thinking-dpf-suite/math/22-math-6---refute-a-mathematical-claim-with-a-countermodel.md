@@ -64,7 +64,7 @@ For a finite relation, a table can make the critical choices visible. For a func
 
 Use the assumptions to reduce the choices. Symmetry determines the reversed relation entry; an identity law determines part of an operation table. After a forced assignment, return to any assumption that uses the changed entry. A conflict means this attempted construction needs revision.
 
-Try a larger carrier or another kind of structure when the failure condition needs it. Smallness is useful for discovery and explanation; a smallest countermodel is required only when its minimality answers the question. A symbolic construction can cover an infinite carrier without listing its elements.
+To see how much room the witnesses need, try identifying two of them. If the assumptions would then force the conclusion for that configuration, keep those witnesses distinct (§5.1). If a whole class of carriers resists the construction, try proving the claim there. Which step would fail outside that class (§5.2)? Try a larger carrier or another permitted structure where that step can fail. Smallness is useful for discovery and explanation; a smallest countermodel is required only when its minimality answers the question. A symbolic construction can cover an infinite carrier without listing its elements.
 
 A model finder can supply assignments when the interacting constraints make manual construction expensive. Give it the assumptions together with the negated conclusion and the chosen search scope. Retain the meaning of its types, arithmetic and undefined values when interpreting the returned assignment.
 

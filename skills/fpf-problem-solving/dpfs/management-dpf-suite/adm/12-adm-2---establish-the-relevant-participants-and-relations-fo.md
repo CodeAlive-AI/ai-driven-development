@@ -41,7 +41,7 @@ If a name, identifier or account may identify a different participant, resolve t
 
 #### ADM.2:4.2 - Recover the relation needed for this use
 
-State the relation in ordinary language with its participants: “Mara holds the appointment covered by the archive eligibility rule”, “the archive custodian may grant read access to collection R”, or “Lee may configure the access that the custodian has granted”.
+State the relation in ordinary language with its participants (§5.1).
 
 Work back from the proposed action to the service terms. Locate the clause or decision that assigns it or sets the eligibility or permission conditions. Match its participants, covered action and resource to this request. Check when it takes effect, what restricts or ends it and whether those conditions apply at the time in question. A supplied current assignment can answer this inquiry directly. OCE.6 provides assignment results for an organizational-change question; reuse one only for the participants and responsibilities it actually establishes.
 
@@ -49,7 +49,7 @@ A.6.REL governs the underlying distinction between a relation obtaining and some
 
 #### ADM.2:4.3 - Keep eligibility, decision authority and performance distinct
 
-For the intended action, ask which relation supplies each necessary condition. An effective appointment can make a person eligible to request access. A valid grant can permit a particular read action. A separate assignment and permission can allow a technical operator to configure the resource.
+For the intended action, identify what establishes eligibility, who may decide and what permits the provider to act. Compare §§5.1 and 5.3.
 
 These facts can be supplied together in a well-designed service instruction. Keep them separately recoverable when a failure, restriction or later use depends on the difference. A.2.8.PER supplies the distinctions between granted permission, actual exercise and a finding of non-prohibition. A finding that no prohibition was located cannot fill a missing grant where the applicable rule requires one.
 
@@ -99,7 +99,7 @@ In the second branch, the same grant, restriction, intended action and decision 
 
 ### ADM.2:6 - Bias-Annotation
 
-Organizational charts and provider tools tend to foreground staff and ignore claimants, contractors, external counterparties or people represented by someone else. Include a participant when the requested action depends on their relation, even if the convenient tool has no field for it.
+Organizational charts and provider tools tend to foreground staff and ignore claimants, contractors, external counterparties or parties acting through a representative. Include a participant when the requested action depends on their relation, even if the convenient tool has no field for it.
 
 Visible seniority can also bias a handler toward assuming authority. Recover the action-specific basis when it matters; expertise, employment, ownership and permission can have different implications under the supplied rule.
 
@@ -120,7 +120,7 @@ The participant account supports the receiving action only within those conditio
 
 **Using the organizational chart as a universal permission table.** A person's department is known, but the requested expenditure exceeds the supplied delegation. Recover the delegation for that action and return the uncovered decision to its competent holder.
 
-**Asking the technical operator to decide entitlement.** A provisioning team receives “please make it work” although eligibility is unresolved. Obtain that decision first, then give the operator the resulting action and scope.
+**Asking the technical operator to decide entitlement.** A provisioning team receives “please make it work” although eligibility is unresolved. Apply the eligibility rule to the relevant facts. If a decision is still needed, obtain it from its authorized holder. Give the operator the resulting action and scope.
 
 **Repeating the wrong check.** Another identity check is requested when the actual missing fact is whether an appointment is effective. Reuse adequate identity evidence and resolve the relation or time question.
 

@@ -1,4 +1,4 @@
-## CUST.5 - Run Field Learning and Return a Productization Candidate
+## CUST.5 - Investigate a Delivery for the Customer and the Offering Family
 
 > **Type:** Method pattern
 > **Status:** Stable
@@ -33,7 +33,7 @@ Establish what each receiver is asking. Their questions can coincide, or each ma
 
 For a choice, follow each option through the work it depends on. Vary an uncertain part of that account, such as the help available, within the possibilities the evidence allows. Check whether the choice or its grounds change. For an explanation, follow the work from the inputs to the observation, including how it was made. At each handover try accounting for the observation by what was supplied, what the recipient did or what was recorded. Compare the accounts with evidence from the delivery (§4.2).
 
-When different courses of work could produce the same result, find where they would first leave distinguishable evidence. For an explanation of a past delivery, look for evidence from that delivery before testing a new one. Carry a later finding back only if the relevant conditions and the connection to that earlier work warrant it ([§5](18-cust-5---run-field-learning-and-return-a-productization-cand.md#cust55---archetypal-grounding)). The two recipients can need this explanation even when neither has an immediate choice to make.
+When different courses of work could produce the same result, look for the first difference a permitted observation could still reveal. If none can, retain what follows on all the remaining accounts and leave the rest open. For an explanation of a past delivery, look for evidence from that delivery before testing a new one. Carry a later finding back only if the relevant conditions and the connection to that earlier work warrant it ([§5](18-cust-5---investigate-a-delivery-for-the-customer-and-the-off.md#cust55---archetypal-grounding)). The two recipients can need this explanation even when neither has an immediate choice to make.
 
 Protect the operating baseline: current service, support commitments, access conditions and participants whose work the attempt could disrupt. For field work still needed, agree on resources, an observation window and when to stop. The answer may already be established, the permitted work may be exhausted or continuing may endanger current service. Revisit the bounds if the commission changes.
 
@@ -47,7 +47,7 @@ Use [MKT.12 — Investigate a Customer or Market Question for a Decision](../mkt
 
 Preserve the conditions needed to interpret the result: relevant configuration, input meaning, performed actions, observed outcome, help supplied and significant deviations. Record enough to distinguish a product limitation from exceptional rescue. Do not accumulate personal or sensitive information merely because the setting makes it accessible.
 
-Use [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../../engineering-dpf-suite/suite-reference/24-engineering-reference-22---how-can-a-team-organise-search-wh.md) to allocate people, equipment and time between developing a new integration and maintaining current service. Decide below which results can be shared.
+If the inquiry competes with current service, set aside what the service must retain and check which observations or trials can still finish in time. [Engineering.Reference:22 — How can a team organise search while keeping current service workable?](../../engineering-dpf-suite/suite-reference/24-engineering-reference-22---how-can-a-team-organise-search-wh.md) shows how to make that allocation for an integration trial. Decide below which results can be shared.
 
 #### CUST.5:4.3 - Arrange people, decisions and permitted information use
 
@@ -67,7 +67,7 @@ If successive improvisations change the object of the trial, re-establish the qu
 
 #### CUST.5:4.5 - Produce two qualified answers
 
-For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty.
+For the local receiver, return the answer about the observed delivery or its continuation. Where feasibility is in question, explain whether the intended result is obtainable and what help or conditions it requires. State any consequential uncertainty. If one way of serving the customer fails, trace the obstacle through the other ways the order permits. Rule out the result only if none can deliver it (§5).
 
 If the family owner requested an explanation, state what this delivery establishes about the shared profile on the permitted evidence. For a proposed transferable contribution, recover the consequential deltas, the proposed transferable function or method, the supporting conditions, the local residue and what establishes the proposed range. A contrary case can expose a false boundary. When the argument already covers the permitted combinations, give its conditions. Include hidden work and permission limits. When both recipients asked only for an explanation, an account that answers both questions can complete the work. Identify the next construction or inquiry if the commission calls for it. CUST.3 receives a family candidate; CUST.6 receives a delivery-method candidate.
 
@@ -97,7 +97,7 @@ CUST.3 receives the access and input constraints; CUST.6 receives the observed i
 
 Now suppose the customer cannot grant the access specified by this private profile. That excludes this profile in this environment and the team stops before live deployment. For an answer about the customer’s order, consider any other permitted way to meet its requirements. A hosted alternative is available only where the customer’s terms allow it. If a necessary condition fails for every permitted route, the provider can give a definitive negative answer.
 
-**What if neither party is considering a change?** Apply [§4.1](18-cust-5---run-field-learning-and-return-a-productization-cand.md#cust541---establish-the-live-question-and-protected-work) to another delivery. A customer and the family owner ask why a row is missing from the first delivery report. Both will keep the installed profile through Friday. The selection record from that delivery may show that the applicable policy excluded the row before conversion. That gives the customer a reason for the omission and the family owner an instance of the policy operating as intended. Alternatively, the converter may have received the eligible row and omitted it from its output despite the mapping that required it. That locates a loss in this conversion. The final report alone looks the same in both cases. A later trial can show what happens under its test conditions. Using it to explain the first delivery also requires grounds that connect the finding to that delivery.
+**What if neither party is considering a change?** Apply [§4.1](18-cust-5---investigate-a-delivery-for-the-customer-and-the-off.md#cust541---establish-the-live-question-and-protected-work) to another delivery. A customer and the family owner ask why a row is missing from the first delivery report. Both will keep the installed profile through Friday. The selection record from that delivery may show that the applicable policy excluded the row before conversion. That gives the customer a reason for the omission and the family owner an instance of the policy operating as intended. Alternatively, the converter may have received the eligible row and omitted it from its output despite the mapping that required it. That locates a loss in this conversion. The final report alone looks the same in both cases. A later trial can show what happens under its test conditions. Using it to explain the first delivery also requires grounds that connect the finding to that delivery.
 
 For a public service, field inquiry might compare whether a difficulty comes from translated instructions, device access or missing facilitator help. Arrange participation with the required permission and give the local recipients a useful answer. Evidence from one session may leave open which of the three difficulties caused the outcome.
 
@@ -141,7 +141,7 @@ Local delivery and shared development can use the same field finding for differe
 
 Official FDE descriptions from Palantir and OpenAI describe work spanning customer implementation and feedback to product teams. The full-text practitioner account by akshayk emphasizes continuing field/product learning rather than a temporary deployment squad. These sources establish described practice, not comparative effectiveness.
 
-CUST adopts the continuing feedback connection and qualifies it with bounded questions, permissions, protection of current service, and local and shared answers that may be positive, negative, inconclusive or limited to one use. Use the Implementation Facilitation methods and Engineering.Reference:22 for the relevant inquiry and support work.
+CUST adopts the continuing feedback connection and qualifies it with bounded questions, permissions, protection of current service, and local and shared answers that may be positive, negative, inconclusive or limited to one use. Use the Implementation Facilitation methods for inquiry and support. Engineering.Reference:22 illustrates how to protect a running service during an investigation.
 
 Compared with a success-only pilot or a feature-request pipeline, the selected line changes what returns: conditions, hidden assistance, exclusions and the next receiving action. Reopen it when field inquiry repeatedly fails to produce a usable or permitted contribution.
 

@@ -42,7 +42,9 @@ Use OPS.15 for an unresolved event or observation definition. Use the responsibl
 
 Recover the opening balances and the events that change them during the period. Match the entities, goods or services, dates and currency to each view. The closing balance of the previous period normally supplies the next opening balance on that same basis. If a policy, boundary or opening amount changed, explain that change before comparing period results.
 
-A sufficient source account can supply aggregate movements. Reconstruct individual events where aggregation hides the disputed term. For an ordinary purchase, production and credit-sale account, begin with these relationships:
+A sufficient source account can supply aggregate movements. Reconstruct individual events where aggregation hides the disputed term. When comparing books, identify whose position each entry describes, even if another party keeps the books. Trace the entries through the recognition rules to what each party gave, received, came to owe or became entitled to. A purchase and a sale can describe one exchange. One order can cover several deliveries. Match the parties, subject, quantities and timing across the accounts, allowing for partial performance and different dates of recognition. If several matches fit, check whether the reconciliation changes with the match (ADM.4, FDM.4). Resolve the identity where it matters or is itself in question.
+
+For an ordinary purchase, production and credit-sale account, begin with these relationships:
 
 | Balance | Movement through the period |
 | --- | --- |
@@ -58,7 +60,7 @@ Extend the movement account when other events occur. A write-down changes invent
 
 Construct the result under each view from the common events and that view's rules. Then explain how its opening and closing balances connect the recognized flows to settlements.
 
-In a bounded account containing only the ordinary inventory, credit-sale and supplier-payment events above, collections equal revenue less the increase in receivables. Resource costs acquired during the period equal costs recognized in the result plus the increase in inventory. Payments for those acquisitions equal their amount less the increase in payables. Combining these relationships gives:
+Suppose we have only the ordinary inventory, sale and supplier events above. Each settlement is in cash. Collections equal revenue less the increase in receivables. Resource costs acquired during the period equal costs recognized in the result plus the increase in inventory. Total payments to suppliers in the period equal the cost of resources acquired in the period less the increase in payables. This includes settlements of opening payables. Combining these relationships gives:
 
 **Cash movement = period result − increase in inventory − increase in receivables + increase in payables.**
 

@@ -53,13 +53,13 @@ For a finite list of rational probabilities, take a common denominator m. Assign
 
 For a proposal law q different from p, first identify the output. For an expectation, can you establish the same mean and required accuracy directly? If necessary weight contributions. For samples from p establish the output law, for instance by an acceptance rule.
 
-**Preserve a target law by pairing flows.** For finite states with positive target weights `π(x)` and proposal probabilities `q(y|x)`, the proposed flow from x to y under the target is `π(x)*q(y|x)`. For each distinct pair keep the smaller of the two opposing flows in both directions. Divide by the proposed flow to find the acceptance probability for a proposed move. On rejection stay put. For each state the accepted inflow now equals its outflow, so the target law is stationary. A move with no reverse proposal is always rejected. Check connectivity after this change. Stationarity alone gives neither convergence from the chosen start nor independent samples (§5.3).
+**Preserve a target law by pairing flows.** For finite states with positive target weights `π(x)` and proposal probabilities `q(y|x)`, the proposed flow from x to y under the target is `π(x)*q(y|x)`. For each distinct pair keep the smaller of the two opposing flows in both directions. Divide by the proposed flow to find the acceptance probability for a proposed move. On rejection stay put. For each state the accepted inflow now equals its outflow, so the target law is stationary. A move with no reverse proposal is always rejected. Check connectivity after this change. Stationarity alone gives neither convergence from the chosen start nor independent samples (§5.3). For one draw within a fixed number of steps, compute the distribution at each step from that start under the chosen transition rule. To get the next distribution, send the mass of each state to its successors in the transition proportions and add what each successor receives. Could you choose the readout time independently of the walk? Give each allowed time a nonnegative weight, with total weight one. Require the weighted sum of the probabilities of each state to equal its target probability. Sample a time with those weights if you can solve these equations and realise the draw with the available means. If no weights satisfy the equations, no independent choice among these times can give the target law. Other ways to sample remain open.
 
 #### CMP.9:4.3 - Derive the estimator and its error sources
 
 For independent draws from p, the mean of `f(X_i)` estimates `E_p[f(X)]`. Its expectation equals the target when the expectation exists. With finite variance σ², the mean's variance is `σ²/n`.
 
-For independent draws from q, use contributions `Y_i=f(X_i)*p(X_i)/q(X_i)` when the ratio is computable and q is positive wherever `f*p` contributes. Then `E_q[Y_i]=E_p[f]`. Inspect the second moment under q: a poor proposal can greatly increase variance. If an unknown normalizing constant leads to a self-normalized ratio of sums, its finite-sample bias and uncertainty require their own account.
+For independent draws from q, use contributions `Y_i=f(X_i)*p(X_i)/q(X_i)` when the ratio is computable and q is positive wherever `f*p` contributes. Then `E_q[Y_i]=E_p[f]`. To propose q, look for contributions that are large but rarely drawn. If you can sample p and an alternative that visits them more often, try a mixture with a positive share of p. Use the mixture probabilities in the correction and compare cost at the accuracy you need (§5.2). Inspect the second moment under q: a poor proposal can greatly increase variance. If an unknown normalizing constant leads to a self-normalized ratio of sums, its finite-sample bias and uncertainty require their own account.
 
 For dependent draws, the variance of a mean includes covariance terms:
 
@@ -83,7 +83,7 @@ Generating more draws is one possible improvement. A better proposal, stratifica
 
 #### CMP.9:4.5 - Return the useful result and identify what a change invalidates
 
-Return the sample or estimate with the target and qualification its recipient needs. Distinguish samples without replacement, independent repeated draws, correlated states and weighted observations. A retained seed can support replay; uncertainty across repetitions needs distinct random streams under the assumed generator model.
+Return the sample or estimate with the target and qualification its recipient needs. Distinguish samples without replacement, independent repeated draws, correlated states and weighted observations. A retained seed can support replay; for uncertainty across repetitions, use the joint law of the draws (§4.3). To count repetitions as independent, justify that independence under the generator model.
 
 Check a finite case by deriving or enumerating its output probabilities. A frequency experiment can expose an implementation error, but agreement on a small run does not establish a claimed law for every input.
 
@@ -133,7 +133,7 @@ For this three-state problem there is also an exact readout from the stated star
 
 ### CMP.9:6 - Bias-Annotation
 
-A large sample count is an easy proxy for quality. What did you sample, how did you correct for the choice and which law does the transition preserve? In §5 you can follow the derivations directly. A large state space may require stronger analysis or a narrower conclusion.
+A large sample count is an easy proxy for quality. Derive what the available draws give you (§§4.1–4.3). For a sample, compare its law with the target, including any effect of the starting state. For an estimate, check what the contributions average to and how dependence and stopping affect the error (§4.4). In §5 you can follow the derivations for a stream, a weighted estimate and a local walk. A large state space may require stronger analysis or a narrower conclusion.
 
 Randomness here is an algorithmic resource. Whether a physical source or pseudorandom generator adequately supplies it depends on the claim and environment, including adversarial use.
 
@@ -154,7 +154,7 @@ Randomness here is an algorithmic resource. Whether a physical source or pseudor
 | Call repeated rows independent draws | Shared randomness or chain state can preserve dependence. | Model their joint generation and its error consequence. |
 | Assume stationary means already equilibrated | The initial transient can remain large. | Establish sufficient mixing or qualify the finite result. |
 | Inspect a fixed-n interval until it looks decisive | Its original coverage need not survive optional stopping. | Fix the sample size or use a compatible sequential bound. |
-| Replace uniform records by uniform entities silently | Multiplicity changes inclusion probabilities. | Change the sampling unit and its obtaining algorithm. |
+| Treat a uniform draw of records as a uniform draw of entities | On one uniform draw, each entity’s chance is proportional to its record count. | Check that each eligible record identifies one target entity. Keep the draw if every target entity has the same positive count. With unequal positive counts, draw uniformly over groups by entity or divide each entity’s probability among its records. If some entities are missing, obtain coverage or narrow the claim (§4.1). |
 
 ### CMP.9:9 - Consequences
 

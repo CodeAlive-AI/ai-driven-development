@@ -43,7 +43,7 @@ Support both uses with a shared working text and access to its assurance:
 * A **Working-Model layer**: curated kinds and relations expressed in plain terms, with rules a human reader can readily apply.
 * An **Assurance stack** beneath it — **Mapping**, **Logical**, **Constructive**, and **Empirical** when needed — that keeps arguments and accounts recoverable without crowding the Working-Model narrative.
 
-This arrangement supports the framework's unification principle: keep the Working-Model small and its foundations rigorous. Constructional mereology uses `sum`, `set`, and `slice` to make independently grounded assembly, collection, and aspect facts inspectable. Those forms do not create a relation occurrence or decide whole identity. The Kernel stays minimal and meta-only.
+This arrangement supports the framework's unification principle: keep the Working-Model small and its foundations rigorous. Constructional mereology uses `sum`, `set`, and `slice` to make independently grounded facts about assemblies, collections, aspects and measured portions inspectable. Those forms do not create a relation occurrence or decide whole identity. The Kernel stays minimal and meta-only.
 
 ### E.14:2.1 - Problem
 
@@ -98,7 +98,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. Keep that reasoning in reach even if the formal proof belongs in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
+Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. When readers use a formula to reason or construct something, give them the formula or an equally usable way to perform that step (§5.3). Read any paraphrase back into the argument. What does it let the reader choose, on which information, and what conclusion follows? Restore any premise, operation or alternative lost in the change of expression. If the reader needs a way to find or adapt the solution and the proof supplies it, bring that operation and its grounds into the working explanation. Trace it from what the practitioner has before seeing the answer (C.47 §4.3). The full proof may belong in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 
@@ -156,7 +156,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 #### E.14:5.1 - Working‑Model (what humans see)
 
-**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind and label each link with the relation it shows. Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
+**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind. Label the links. For each relation, show which participants go together and in what capacity, even if several are of one kind. Try exchanging two eligible participants or regrouping them while keeping the same links between kinds. If the answer changes, show the combinations the claim concerns in the drawing or in a sentence alongside it (A.6.5 §§4.2, 4.5). Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
 
 **Elements.**
 
@@ -199,11 +199,11 @@ When a calculus or other expression carries a reasoning or construction step, ex
 
 **Purpose.** Make the construction basis of a published structural claim inspectable without turning the assurance account into the relation or the whole.
 
-**Guarantee.** When Constructive assurance is selected, one truthful construction trace names the exact whole, collection, or aspect; its participants; the direct relation occurrences that obtain; the applicable assembly, collection, or facet rule; and the direct identity or reidentification conditions.
+**Guarantee.** When Constructive assurance is selected, one truthful construction trace names the exact whole, collection, aspect or measured portion, its participants, the direct relation occurrences that obtain, the applicable construction rule and the direct identity or reidentification conditions. Choose the account by the relation asserted (C.13 §4.1). For an aspect establish its bearer and facet rule. For a measured portion establish the whole and the portion, their common stuff or content, the boundary, the extensive measure and its unit (C.13 §4.1.1). An amount alone cannot tell the reader which portion.
 
 The same inputs under another assembly may form another whole, while a permitted constituent replacement may preserve the same whole. The trace decides neither case.
 
-**Deliverable.** For a structural parthood or collection-belonging assertion covered by an elected `B.3.5` profile, keep the readable claim first, link it through `tv:groundedBy` to one current C.2.1 construction-trace episteme in the applicable C.13 form — `sum` or `slice` for structural parthood, or `set` for collection belonging — and declare `validationMode=axiomatic`.
+**Deliverable.** For a structural parthood or collection-belonging assertion covered by an elected `B.3.5` profile, keep the readable claim first, link it through `tv:groundedBy` to one current C.2.1 construction-trace episteme in the applicable C.13 form — `sum` for integrated assembly, the appropriate `slice` for an aspect or measured portion, or `set` for collection belonging — and declare `validationMode=axiomatic`.
 
 If another named current assurance requirement calls for a construction account, follow that requirement and use C.13 for the trace content.
 
@@ -335,7 +335,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 
 
-**E — Worked examples**
+**E — Applying the distinction to structural claims**
 
 1. **Exact skid assembly -> “Component Of”**
    For PumpSkid 7, recover the pump, frame, reservoir, valve set, and other constituents; the direct fastening, coupling, enclosure, terminal, flange, and seal occurrences that obtain; the applicable skid assembly rule; and the skid reidentification rule.
@@ -362,7 +362,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 > • Keep the ordinary working statement first: **Component Of** or **Aspect Of** where that direct relation is admitted, and a subject-specific sentence such as “this cartridge belongs to this bank under the bank's rule” for collection belonging. When an assurance profile calls for a construction account, the linked trace makes that basis inspectable.
 > • Structural assertions covered by an elected `B.3.5` profile use Constructive assurance. Direct structural claims outside the profile can stand without E.14 assurance fields; epistemic assertions such as “Representation Of” or “Usage Of” use the direct logical or evidence relation appropriate to the claim.
 
-**F — Resulting Context (after you apply the pattern)**
+**F — What readers can establish about structure in these applications**
 
 **What improves**
 
@@ -377,7 +377,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 **Invariants you must preserve**
 
-* **Parsimony of construction accounts.** Use `sum` to report integrated assembly, `set` to report a collection, and `slice` to report an aspect. Do not treat them as generative acts or add forms for parallelism or time-slicing; order and time remain with their own patterns.
+* **Parsimony of construction accounts.** Use `sum` to report integrated assembly, `set` to report a collection, and `slice` to report an aspect under its facet rule or a measured portion under its boundary and measure rules (§5.4). Do not treat them as generative acts or add forms for parallelism or time-slicing; order and time remain with their own patterns.
 * **Relation-kind-specific justification.** A direct structural claim needs grounded relation occurrences and its applicable identity test. It needs an inspectable construction account only when an elected profile or named current requirement calls for one. Epistemic claims use the logical or evidence relations they need. No assurance route changes the relation kind being claimed.
 
 **Known consequences**
@@ -393,7 +393,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 | Assurance leakage upward | Mapping, proof, or empirical records rename the public working vocabulary. | Preserve downward grounding: Working-Model terms are not back-defined by assurance publications. |
 | Slash-label compromise | Several source labels are displayed because no model value was chosen. | Establish which labels share a meaning. Keep separate names for consequential differences. |
 | Structure-time collapse | Sequence, phase labels, or temporal coverage are treated as sufficient grounds for parthood. | Recover the Work-part or proper-phase relation under A.15.1 or A.14 respectively, and keep order and temporal claims separate. |
-| Forever-light prose | The reader cannot tell which problem the working model resolves or what further evidence its use requires. | Restore what the reader needs to draw the conclusion and recognize its grounds. The statement of a reading in E.14:6.3 can carry this distinction directly. A worked case can help the reader recognize the relation and use it. |
+| Forever-light prose | The reader cannot tell which problem the working model resolves or what further evidence its use requires. | Trace the required answer or choice back to what the reader can inspect or derive (§4.1.1). Restore any distinction whose omission could change the conclusion or its grounds (§5.1). For a reading that suffices for one question but leaves another open, see §6.3. |
 
 ### E.14:10 - Consequences
 
@@ -401,7 +401,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 | ------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Human-first clarity.** Readers see the readable **Working-Model claims** first. Direct claims carry no assurance fields by default; selected assurance remains purpose-driven and below the claims. | **Extra author discipline only when assurance is current.** Declaring the required posture and writing a short grounding account takes effort; the authoring template and style guide keep that addition bounded. |
 | **Progressive assurance.** Teams can start with the direct claim and add Mapping, Logical, Constructive, or Empirical support as needed without changing the visible relation. | **Risk of “forever-light.”** Some models may remain weakly assured; formal maturity checks and assurance prompts show where risk warrants more support. |
-| **Layer hygiene.** Order and temporal claims remain distinct from parthood, while independently grounded Work parts and proper phases remain admissible. | **Split attention.** Authors must learn to keep relation families distinct; the grounding chosen under E.7 shows how to tell those relations apart here. |
+| **Layer hygiene.** Order and temporal claims remain distinct from parthood, while independently grounded Work parts and proper phases remain admissible. | **Split attention.** Authors must learn to keep relation families distinct; to test a claim that one activity is part of another, establish how it contributes to that work under A.15.1. For a phase, check A.14. The dates alone can settle a question of timing. |
 | **Spec cohesion.** The same section order and safety subsections (Bias‑Annotation, Conformance Checklist) keep patterns comparable and auditable.             | **Tighter prose.** Patterns grow by a few concise checks; mitigated by the canonical template.                                                                               |
 
 ### E.14:11 - Rationale
@@ -412,7 +412,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 Authors select the contribution that addresses the current assurance question: meaning correspondence for **Concept-Bridge Assurance (CBA)**, a reasoned consequence or constructive argument for **Verification Assurance (VA)**, or empirical support for **Validation Assurance (LA)** under B.3.3. Each contributes only what its actual argument establishes for the receiving use.
 
-**Why patterns teach before they tighten.** This pattern places its rule beside System and Episteme cases because the contrast helps readers recognize different conditions of use. E.7 selects the subject, scale and model for each grounding from the rule the reader must apply. The cases make application conditions and the recognition-to-assurance return inspectable. They do not by themselves establish reduced cognitive load, practical effectiveness, or universal applicability.
+**Why patterns teach before they tighten.** Begin with what the reader must establish. A claim about a part in an assembly needs grounds for its relation to that whole. A claim about what a chart represents can turn on how its values were obtained and interpreted. The two claims can concern the same equipment yet require different checks (§6). E.7 selects the subject, scale and model for each grounding from the rule the reader must apply. The cases make application conditions and the recognition-to-assurance return inspectable. They do not by themselves establish reduced cognitive load, practical effectiveness, or universal applicability.
 
 **Why interpretation and operative use remain explicit.** E.5.2 keeps conceptual meaning portable while allowing an expression to carry reasoning or construction. An illustrative rendering stays informative; an operative expression retains its explained meaning, operation and prerequisites. A proposed substitution must preserve the claims and conditions needed by the use, and must disclose any relevant loss. Readable presentation does not remove the operation or establish equal effort across notations.
 

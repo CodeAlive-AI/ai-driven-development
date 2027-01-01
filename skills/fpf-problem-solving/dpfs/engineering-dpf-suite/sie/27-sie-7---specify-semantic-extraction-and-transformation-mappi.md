@@ -4,7 +4,7 @@
 > **Status:** Stable
 > **Normativity:** Normative method guidance within SIE; examples are constructed and non-normative.
 >
-> **Primary working result:** an `ExecutableSemanticMappingSpecification@Use` that states source and target schemes, accepted correspondence premises and any relied-on identity or claim-composition premises, extraction and transformation rules, selection and cardinality, units and codes, conditions, defaults, errors, information loss, trace, examples, and tests.
+> **Primary working result:** an `ExecutableSemanticMappingSpecification@Use` that states source and target schemes, accepted correspondence premises and any relied-on identity or claim-composition premises, extraction and transformation rules, selection and cardinality, units and codes, conditions, defaults, errors, information loss, trace, tests and any examples needed to distinguish expected responses.
 
 ### SIE.7:1 - Problem Frame
 
@@ -33,7 +33,7 @@ When these objects collapse, semantic review happens after implementation and ca
 
 ### SIE.7:4 - Solution
 
-*What must one result mean? Which records may support it together? What should count once? What meaning could the transformation lose? How can the receiver tell what happened and trace the result back?*
+*Start with what the receiver counts as one result. Follow the records that could support it through each join or split. Compare the results, their multiplicity and the evidence that survives with what the receiver needs (§4.1, steps 5–9).*
 
 Specify semantic mapping rules separately from their implementation. Bind every rule to a receiving-use contract, the source and target schemes, accepted correspondence premises, and any identity or claim-composition premise on which that rule depends. Make selection, cardinality, conversions, defaults, errors, loss, trace, and tests explicit. Require implementations to preserve these behaviors or return a named discrepancy.
 
@@ -48,7 +48,7 @@ Specify semantic mapping rules separately from their implementation. Bind every 
 
    **What counts once?** Start with what counts as one result for the receiver. For an admissible input, form the combinations allowed by identity, role and time together. Where the links remain uncertain, derive the result separately for each way the records can fit. Pooling possible joins can count mutually exclusive links together. Several combinations may justify one result, describe separate results or leave the match open. Vary allowed omissions, repeats and overlaps. Which required result would be lost or counted twice? If several paths supply evidence for one occurrence, preserve each required source link even when the occurrence counts once. To obtain the exact count by counting the returned occurrences, establish that each occurrence in scope contributes once and only those in scope contribute. If some identities remain open, can you [establish the same total across all admissible correspondences](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together)? That can settle a request for a number while leaving a request to name the occurrences open. [What would joining every matching row count?](27-sie-7---specify-semantic-extraction-and-transformation-mappi.md#sie75---archetypal-grounding---ap242qif-mapping-rules)
 7. **Specify defaults and errors.** Distinguish absent, unknown, not applicable, inaccessible, stale, incompatible, unresolved, source failure, and actual zero or empty value. When several failures coincide, preserve every distinction needed to act, repair or establish the result. If one failure prevents a check, leave that check open. Permit a default only when the contract and semantic warrant state its meaning and loss.
-8. **State information loss and forbidden reuse.** Try making two allowed inputs produce the same output. Vary a value within the rounding interval, change its provenance or add a conflicting entry. If the receiving answer or its required grounds could change, supply the missing distinction or limit the use. State what was dropped or coarsened and where that loss is accepted.
+8. **State information loss and forbidden reuse.** Try making two allowed inputs produce the same output. Vary a value within the rounding interval, change its provenance or add a conflicting entry. Hold fixed what else the recipient can use in time. If the common output leaves the recipient unable to establish the required answer or its grounds, restore the distinction by a permitted route or limit the use (SIE.1 §4.1). If one workable action will do, try one instruction across all cases that still look alike. For a promised choice, can the recipient still take any of the offered options when the choice is due, starting from the same preparation? If the reply falls short, [test a different reply](29-sie-9---connect-a-receiving-use-through-a-semantic-interface.md#sie941---pattern-use-unfolding) or limit the use. A reply may have to supply a document even if it tells the recipient nothing new. What did the parties agree to supply, in what form and by when? State what was dropped or coarsened and where that loss is accepted.
 9. **Specify trace and expected behaviour.** Identify each rule and how to trace its input to its output. State the expected response where different inputs or source conditions could change a promised use. Use a discriminating example, boundary or error case when it makes the required behaviour testable.
 10. **Define implementation conformance and reopen.** State observable behavior an implementation must match and source, premise, contract, or target changes that invalidate the rule.
 
@@ -94,7 +94,7 @@ Positive examples cover one known configuration/feature/characteristic/result ch
 | Architecture | A tool's expressiveness defines the semantic rule. | State implementation-independent behavior and return an implementation gap when the tool cannot preserve it. |
 | Ontology/Epistemology | Correspondence truth, transformation rule, performed transformation, and output claim collapse. | Keep the rule and its evidence separate from execution occurrences and resulting claims. |
 | Pragmatics | The specification reproduces every implementation detail. | Include only behavior needed to preserve semantics, errors, trace, and conformance. |
-| Didactics | Examples are copied as the complete rule. | State the general condition and use examples as tests, including counterexamples. |
+| Didactics | Examples are copied as the complete rule. | State the rule for the allowed inputs. Derive the expected response independently of the implementation. Use an example as a test only for the behaviour it distinguishes. |
 
 ### SIE.7:7 - Conformance Checklist
 
@@ -115,7 +115,7 @@ Positive examples cover one known configuration/feature/characteristic/result ch
 | Anti-pattern | Repair |
 | --- | --- |
 | SQL execution treated as semantic justification | Recover the semantic rule, premises, loss, errors, and tests; check the SQL implementation against them. |
-| Crosswalk equals transformation | Add selection, direction, cardinality, conversions, defaults, errors, trace, and examples. |
+| Crosswalk equals transformation | Add selection, direction, cardinality, conversions, defaults, errors, trace and observable results over the allowed inputs. |
 | Null for every failure | Define distinct semantic and operational states and their receiver behavior. |
 | Latest record wins | Use the direct configuration/effectivity or justified interval rule. |
 | Replace the source entries with a normalized identifier and lose their meaning | Keep the original entries and how they were resolved. Preserve the context for a rule and the issuer for an assignment. Reference the identity disposition. |
@@ -123,9 +123,9 @@ Positive examples cover one known configuration/feature/characteristic/result ch
 
 ### SIE.7:9 - Consequences
 
-Implementers receive a bounded contract that can survive technology change, and reviewers can distinguish a semantic defect from an implementation defect. Before adopting a faster implementation, check that over the required inputs it still yields the promised answers, distinguishes missing or conflicting evidence as agreed and lets the reader trace the claims. In §5, joining faster but counting four observations instead of two fails that test.
+Implementers receive a bounded contract that can survive technology change, and reviewers can distinguish a semantic defect from an implementation defect. Before adopting a faster implementation, check that over the required inputs it still yields the promised answers, distinguishes missing or conflicting evidence as agreed and preserves the links from each claim to the rules and inputs the recipient is entitled to inspect (§4.1, steps 6–9). In §5, joining faster but counting four observations instead of two fails that test.
 
-The cost is explicit rule and example work before or alongside coding. Some tools cannot represent the required branches or trace and must be wrapped, changed, or rejected for this use.
+The cost is specifying the rules and any cases needed to test them before or alongside coding. Some tools cannot represent the required branches or trace and must be wrapped, changed, or rejected for this use.
 
 ### SIE.7:10 - Rationale
 
@@ -133,9 +133,9 @@ A semantic correspondence states a relation; an executable mapping states how so
 
 ### SIE.7:11 - SoTA-Echoing
 
-The best-known line combines declarative mapping languages, model transformation, traceability, and representation-preservation checks. The serious default is code-first ETL that leaves semantic premises and loss implicit. SIE.7 makes the receiving-use mapping contract independently recoverable, including its negative states. Code and its documentation can carry that contract. A reader must still be able to derive the expected results and permitted losses from the source meanings and the agreed use, independently of what the code returns. Include missing and conflicting inputs.
+The best-known line combines declarative mapping languages, model transformation, traceability, and representation-preservation checks. The serious default is code-first ETL that leaves semantic premises and loss implicit. SIE.7 makes the receiving-use mapping contract independently recoverable, including its negative states. Code and its documentation can carry that contract. Derive the acceptable results and losses from the source meanings and agreed use (§4.1, steps 5–9). Compare the code’s behaviour with that derivation. Include missing and conflicting inputs.
 
-**Where should we remove duplicates?** If an occurrence has a reliable key, grouping by that key before a join can reduce repeated work. Keep the evidence the receiver may need from each row. If one key covers assertions with different effects, apply the source rules for those assertions first ([EPCIS error declarations](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1354---which-receipt-can-we-cite)). Reopen the grouping rule when the source changes what the key identifies.
+**Where should we remove duplicates?** If an occurrence has a reliable key, grouping by that key before a join can reduce repeated work. Before replacing the rows by one, check what the join will need from each row. Try changing which values occur together while keeping the proposed summary fixed. If the join would select a different required result or lose evidence the receiver needs, keep those combinations or compute the affected part of the join first. Keep the evidence the receiver may need from each row. If one key covers assertions with different effects, apply the source rules for those assertions first ([EPCIS error declarations](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1354---which-receipt-can-we-cite)). Reopen the grouping rule when the source changes what the key identifies.
 
 | Source line | Adopt, adapt, or reject | Role and limit |
 | --- | --- | --- |

@@ -51,7 +51,7 @@ If the base fails, inspect the specification or its parameter conditions. Do not
 
 Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Substitute the new constructor into the required property. Which parts do the smaller outputs already satisfy? For what remains, try extending or combining those outputs at the places the constructor changes or joins. If different cases need different changes, find what in the input or the smaller outputs tells them apart. Use those tests and changes to give a rule for the whole input.
 
-Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, try transforming it while preserving its property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If information seems to be missing, hold the smaller results fixed and vary the inputs. If the step needs different answers, look first for a distinction already supplied to that step. If none is available, trace the conflicting requirements back to the information the smaller calls must provide and strengthen what they return. Revisit the base cases and affected steps after changing the inputs or results.
+Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, find what must change where it joins the others. Try changing that part and follow the relations it must still satisfy to see which other parts must change with it. Check the resulting output against the whole property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If information seems to be missing, hold the smaller results fixed and vary the inputs. If the step needs different answers, look first for a distinction already supplied to that step. If none is available, trace the conflicting requirements back to the information the smaller calls must provide and strengthen what they return. Revisit the base cases and affected steps after changing the inputs or results.
 
 For tree colouring, inverting both colours throughout a subtree changes its root colour and preserves every edge contrast. A root colour parameter can save this extra traversal.
 
@@ -140,7 +140,7 @@ Simple recursion can also look like a recommended implementation. The division c
 - When an auxiliary value or parameter is needed, do the strengthened specification, base and step agree?
 - Are all case distinctions and witness-producing operations available for the claimed executable use?
 - Do recursive calls descend through finite constituents, or is another termination argument supplied?
-- Can the receiver obtain the witness and recover the property it uses?
+- Starting from the inputs and operations available to the receiver, can you derive how to obtain the witness and justify the property the receiver needs (§§4.3–4.5)?
 - After a changed requirement, is the affected clause or missing construction identified?
 
 
@@ -150,11 +150,11 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Reuse smaller solutions without checking the new edges.** Where a child has the same colour as the new root, invert all colours in that child’s subtree or construct it with the opposite root colour.
+**Reuse smaller solutions without checking the new connections.** Test what the constructor adds against the results it joins (§4.3). In the two-colour tree of §5.2, if a child has the new root’s colour, swap the two colours throughout that subtree or construct it with the opposite root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 
-**Transfer the proof after changing the input's formation.** The extra edge in the triangle is absent from the tree constructors. Reopen that new case before claiming the property for the larger family.
+**Transfer the proof after changing the input's formation.** Compare the new formation rules with the clauses and property arguments they need. Cover new cases and recheck affected uses of old ones. If previously distinct inputs now represent the same object, apply §4.4. In §5.2 an added edge can defeat the property itself.
 
 ### MATH.4:9 - Consequences
 

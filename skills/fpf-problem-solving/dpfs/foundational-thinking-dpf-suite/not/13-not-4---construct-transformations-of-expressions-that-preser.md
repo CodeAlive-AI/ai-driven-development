@@ -88,9 +88,9 @@ If the new form loses information needed to continue, restore that information o
 
 If reuse is intended, vary a binding, assumption, input class or observation that might affect the result. Derive what the rule still preserves and where its grounds cease to apply (§§5.1, 5.3). A derivation that covers the promised range can settle the question directly.
 
-**How much must I keep between steps?** Suppose the records and possible instructions form finite sets, each available step has a definite successor, and the record must suffice on its own for any finite continuation. Group records by the corrected result due if we stop now. For each instruction split a group if its members give different required verdicts, differ in availability or lead on success to different groups. Repeat with the finer groups until none splits. Only finitely many splits are possible.
+**How much must I keep between steps?** Suppose the records and possible instructions form finite sets. The record and instruction determine availability, any required verdict and output, and the successor for each available step. The record must suffice on its own for any finite continuation. Group records by the corrected result due if we stop now. For each instruction split a group if its members give different required verdicts, differ in availability or lead on success to different groups. Split also when a step must return different outputs, even if the successor records belong to the same group. Repeat with the finer groups until none splits. Only finitely many splits are possible. To apply this test to a finite part of a larger record, check that the part, the instruction and any other inputs you retain determine the required responses, the next value of the part and any updates the rest of the record needs (§5.5).
 
-Each separation has a witness. Stop now, try one instruction, or follow that instruction by the test that already distinguished the successor groups. Thus no two surviving groups can share a mark for this task. Conversely, a group determines the report, the required verdicts and the next group for each available step. Keep one mark per group if the user can assign and update it in time. With other evidence or a narrower choice of continuations fewer marks may do (§5.5, NOT.5 §§4.4–4.5).
+Each separation has a witness. Stop now, try one instruction, or follow that instruction by the test that already distinguished the successor groups. Thus no two surviving groups can share a mark for this task. Conversely, a group determines the report, the required verdicts and outputs and the next group for each available step. Keep one mark per group if the user can assign and update it in time. With other evidence or a narrower choice of continuations fewer marks may do (§5.5, NOT.5 §§4.4–4.5).
 
 If a transformation is to run automatically, give CMP.12 the admitted expression structures, matching and replacement rules, and observations to preserve. An algorithm for repeatedly applying rules also needs a search strategy and a stopping condition. The availability of several valid rewrites does not imply that applying them in arbitrary order terminates or finds the most useful form.
 
@@ -183,7 +183,7 @@ When the proposed transformation needs checking, examine the questions that bear
 
 | Failure | Repair |
 | --- | --- |
-| Choosing a fresh-looking spelling without checking its scope | Check the existing references. The u-to-v repair in :5.1 preserves the external input. |
+| Choosing a fresh-looking spelling without checking its scope | Trace each occurrence to its binding before and after the change. Rename the declaration and only what it binds. Keep outside references free of capture (§4.2, §5.1). |
 | Sharing repeated signs that denote distinct actions | Retain the distinct executions or observations unless their consolidation preserves the needed behavior. |
 | Keeping counts while changing order | Expand the sequence rule and inspect the ordered result; :5.2 separates these observations. |
 | Promoting a branch-local equality to a global rule | Carry the assumption to each permitted use, as in guarded cancellation. |

@@ -79,19 +79,29 @@ The financial relations of corporate activity and methods for valuing investment
 | 22 | [FIN.19 - Reconcile Simultaneous Corporate-Finance Work Across Claims and Horizons](35-fin-19---reconcile-simultaneous-corporate-finance-work-acros.md) | Stable | concurrent finance work; shared cash; multiple horizons | C.32.MWA; direct FIN methods when needed |
 | 23 | [FIN.20 - Deliberately Continue and Change Corporate-Finance Culture](36-fin-20---deliberately-continue-and-change-corporate-finance.md) | Stable | finance culture; forecast use; practice retention | C.36; MA.9 and C.11.DUA when needed |
 
+## Links from earlier editions
+
+### “FIN.1:4.1 - Turn the request into an answerable choice”
+
+[FIN.1:4.1 - Identify the financial finding or choice](14-fin-1---frame-the-corporate-finance-decision-corporation-jur.md#fin141---identify-the-financial-finding-or-choice).
+
+### “FIN.13:4.1 - ‘Start with the consequence that can change a decision’?”
+
+[FIN.13:4.1 - Which consequence are you measuring, and against what baseline?](29-fin-13---identify-and-measure-financial-exposures.md#fin1341---which-consequence-are-you-measuring-and-against-what-baseline).
+
 # Corporate Finance Readme
 
 ## Practical entries
 
 Start with the result you need. The entries below follow a cash shortage through funding and payment, a purchase price through the buyer's decision, competing proposals through a common fund and a changed receipt through a treasury response. Reuse adequate accounts. The short project example at the end shows where a direct calculation can finish.
 
-The numerical cases are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When entrusting work to a colleague or service, describe the payment, investment or exposure and what you need to decide. An authorized service may calculate a draw or carry out a payment. A valuation engagement may require the appointed valuer’s own judgement. Use the terms and actual capabilities to decide which work can be supplied by someone else.
+The numerical cases are constructed examples. Use the Table of Contents for a known PatternID or another financial question. When entrusting work to a colleague or service, describe the financial matter and specify the calculation, judgement, decision or action you need. An authorized service may calculate a draw or carry out a payment. A valuation engagement may require the appointed valuer’s own judgement. Use the terms and actual capabilities to decide which work can be supplied by someone else.
 
 ### FIN-E1 - A profitable order leaves a day-7 cash gap
 
 - **Situation:** An operating account establishes that an order is feasible and brings 1,200 on day 28 against incremental payments of 440 on day 0 and 100 on day 7. The whole-business baseline, after all other flows, has cash of 500 at each relevant date.
 - **Question:** Which available arrangement funds the order while preserving the required cash?
-- **First useful result or blocker:** The liquidity calculation finds a day-7 gap of 40 before any positive reserve. A response is usable only if its money arrives in time and its later payments remain fundable.
+- **First useful result or blocker:** Compare what the payer can use at each cutoff with the payments and reserve due then. Here that reveals a day-7 gap of 40 before any positive reserve. A response is usable only if its money arrives in time and its later payments remain fundable.
 - **Start with:** [FIN.2](15-fin-2---assess-liquidity-and-funding-needs-by-date.md) for the dated cash account, then [FIN.3](16-fin-3---manage-working-capital-and-cash-conversion.md) for the customer-advance alternative or [FIN.10](23-fin-10---design-financing-instruments-and-terms.md) for financing terms. Use [FIN.15](31-fin-15---execute-treasury-and-liquidity-decisions.md) for the selected permitted action.
 - **Stop or return:** Complete the comparison with a supported choice of an arrangement whose receipts are available in time and whose repayments are fundable, or explain which missing condition affects the choice. An upper bound on available funds below the amount due can settle infeasibility for the stated terms. If other arrangements are within the commission, assess what they can provide. Return when collection, reserve, fees, draw access or repayment changes.
 
@@ -131,7 +141,7 @@ Compare [what we can fund together](22-fin-9---compare-capital-investments-and-a
 
 - **Situation:** A customer owes 100 foreign units on day 30. A physical forward requires delivery of 100 foreign units for 90 home units that day, but the customer pays only 60.
 - **Question:** What does the hedge protect, and what must treasury now fund?
-- **First useful result or blocker:** At spot 0.95 home per foreign unit, buying the missing 40 costs 38 home units. If funded and settled, current net home cash is 52 and the unpaid customer claim of 40 foreign units remains.
+- **First useful result or blocker:** Compare what must be delivered with what has arrived by settlement. Price any shortfall and check that treasury can fund the purchase in time. Here, at spot 0.95 home per foreign unit, buying the missing 40 costs 38 home units. If funded and settled, current net home cash is 52 and the unpaid customer claim of 40 foreign units remains.
 - **Start with:** [FIN.14](30-fin-14---decide-whether-and-how-to-hedge-or-transfer-financi.md) for the combined receipt and hedge; [FIN.13](29-fin-13---identify-and-measure-financial-exposures.md) if the underlying exposure or remaining claim is unclear.
 - **Stop or return:** Settle through [FIN.15](31-fin-15---execute-treasury-and-liquidity-decisions.md) only with the required funding and authority. Reassess the remaining claim and future protection after the customer payment and forward settlement.
 
@@ -150,7 +160,7 @@ Before entering a new hedge, FIN.14's [comparison of fixed and optional protecti
 - **Situation:** A worthwhile activity needs money before it generates receipts, and the currently offered finance does not fit its amount, dates or risk.
 - **Question:** Can a different combination of contributions and financial terms make the activity worth financing for the required participants?
 - **First useful result:** A connected financing proposal with each participant's contribution, financial consequence and unresolved commitment; or a reason to change the activity or stop.
-- **Start with:** [FIN.10:4.1.1](23-fin-10---design-financing-instruments-and-terms.md#fin10411---recover-the-participants-from-what-the-financing-must-accomplish). In §5.4 the gap after the largest bank loan is exactly the most the customer can advance. The customer sets a minimum discount for advancing that amount. The cash the manufacturer insists on keeping after repayment limits the discount it can give. Together those two limits give a range of prices to negotiate. Section 5.5 separates the equity for a trial from two prospects for deployment. An investor might only consider funding it later or might commit now to fund it on stated terms.
+- **Start with:** [FIN.10:4.1.1](23-fin-10---design-financing-instruments-and-terms.md#fin10411---recover-the-participants-from-what-the-financing-must-accomplish). Find the payment or risk still uncovered. Who could cover it, on what dates and for what benefit compared with their other options? Look for terms that could work for all the necessary parties. In §5.4 the gap after the largest bank loan is exactly the most the customer can advance. The customer sets a minimum discount for advancing that amount. The cash the manufacturer insists on keeping after repayment limits the discount it can give. Together those two limits give a range of prices to negotiate. Section 5.5 separates the equity for a trial from two prospects for deployment. An investor might only consider funding it later or might commit now to fund it on stated terms.
 - **Stop or return:** A sufficiently explained negotiating proposal can finish the analysis. Return when a participant's alternative, available amount, risk condition or closing time changes. Count funds as available only when their amount, timing and access conditions support that use.
 
 ### FIN-GROUP - Build the financial connections between companies
@@ -158,14 +168,14 @@ Before entering a new hedge, FIN.14's [comparison of fixed and optional protecti
 - **Situation:** One subsidiary has surplus money and another needs capital, or a new funding arrangement would move claims between the parent, subsidiaries and external providers.
 - **Question:** Which arrangement supplies the needed funds while preserving the participants' own obligations and an acceptable distribution of benefit and risk?
 - **First useful result:** A financing design with entity cash paths, internal and external terms, loss consequences and a feasible transition.
-- **Start with:** [FIN.23](28-fin-23---construct-financing-arrangements-across-group-entit.md). Its internal-loan case constructs the transaction and then revises it when the lender's own cash horizon changes.
+- **Start with:** [FIN.23](28-fin-23---construct-financing-arrangements-across-group-entit.md). Trace each entity’s payments and available funds by date. Compare where borrowing or support could sit, who would bear a loss and what transfers the terms permit. Its internal-loan case constructs the transaction and then revises it when the lender's own cash horizon changes.
 - **Stop or return:** Use an adequate existing transfer directly. Return when ownership, service capacity, restrictions or support changes; use FIN.19 for any resulting change to the organization of finance work.
 
 ### FIN-E2 - Value a project before arranging its funding
 
 - **Situation:** A project pays 1,000 now and returns 600 at the end of each of two years. These are complete incremental after-tax operating cash flows, with no terminal value.
 - **Question:** Does the project add financial value at a matching annual required return of 10%?
-- **First useful result or blocker:** FIN.6 gives NPV 41.32 on these grounds. This completes the stated value calculation; it does not provide the initial 1,000.
+- **First useful result or blocker:** Discount the incremental cash flows to one date at the matching rate and sum the signed amounts. Here FIN.6 gives NPV 41.32 on these grounds. This completes the stated value calculation; it does not provide the initial 1,000.
 - **Start with:** FIN.6. Use FIN.5 if the required return is unresolved and FIN.2 if the next question is payment capacity.
 - **Stop or return:** Return when cash, timing, risk basis or a competing capital use changes the answer.
 
@@ -184,7 +194,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [FIN.Reference:4 - Solution](04-fin-reference-4---solution.md) (29 lines)
 - [FIN.Reference:5 - Archetypal Grounding](05-fin-reference-5---archetypal-grounding.md) (10 lines)
 - [FIN.Reference:6 - Bias-Annotation](06-fin-reference-6---bias-annotation.md) (6 lines)
-- [FIN.Reference:7 - Conformance Checklist](07-fin-reference-7---conformance-checklist.md) (6 lines)
+- [FIN.Reference:7 - Conformance Checklist](07-fin-reference-7---conformance-checklist.md) (8 lines)
 - [FIN.Reference:8 - Common Anti-Patterns and How to Avoid Them](08-fin-reference-8---common-anti-patterns-and-how-to-avoid-them.md) (6 lines)
 - [FIN.Reference:9 - Consequences](09-fin-reference-9---consequences.md) (6 lines)
 - [FIN.Reference:10 - Architectural Rationale](10-fin-reference-10---architectural-rationale.md) (6 lines)
@@ -197,7 +207,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [FIN.1 - Frame the Corporate Finance Decision, Corporation, Jurisdiction, and Time](14-fin-1---frame-the-corporate-finance-decision-corporation-jur.md) (131 lines)
 - [FIN.2 - Assess Liquidity and Funding Needs by Date](15-fin-2---assess-liquidity-and-funding-needs-by-date.md) (181 lines)
 - [FIN.3 - Manage Working Capital and Cash Conversion](16-fin-3---manage-working-capital-and-cash-conversion.md) (203 lines)
-- [FIN.4 - Prepare Accounts and Forecasts for the Finance Decision](17-fin-4---prepare-accounts-and-forecasts-for-the-finance-decis.md) (159 lines)
+- [FIN.4 - Prepare Accounts and Forecasts for the Finance Decision](17-fin-4---prepare-accounts-and-forecasts-for-the-finance-decis.md) (161 lines)
 
 ### Part B - Investment and value
 
@@ -210,7 +220,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part C - Financing, distributions and recovery
 
 - [FIN.10 - Design Financing Instruments and Terms](23-fin-10---design-financing-instruments-and-terms.md) (225 lines)
-- [FIN.11 - Select Capital Structure](24-fin-11---select-capital-structure.md) (164 lines)
+- [FIN.11 - Select Capital Structure](24-fin-11---select-capital-structure.md) (168 lines)
 - [FIN.12 - Preserve Covenant Headroom and Financing Flexibility](25-fin-12---preserve-covenant-headroom-and-financing-flexibilit.md) (160 lines)
 - [FIN.21 - Decide How Much Capital to Retain or Return](26-fin-21---decide-how-much-capital-to-retain-or-return.md) (164 lines)
 - [FIN.22 - Compare Financial Restructuring and Recovery Routes](27-fin-22---compare-financial-restructuring-and-recovery-routes.md) (197 lines)

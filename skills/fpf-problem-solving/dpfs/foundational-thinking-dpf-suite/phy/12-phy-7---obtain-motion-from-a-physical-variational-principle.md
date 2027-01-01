@@ -70,7 +70,7 @@ Distinguish position constraints from restrictions on velocity that cannot be in
 
 At a fixed time consider the work of each interaction on all allowed virtual displacements. For point forces and a linear space of variations it suffices to use a basis. For each force form its scalar product with the virtual displacement of its point of application. Add these contributions, expressing all displacements through the same independent variations. Their coefficients give the generalized forces on those variations. Zero power along the actual motion tests only one velocity. Dropping an interaction requires zero contribution on all the variations used, or accounting for it elsewhere.
 
-For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q contains the other forces and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
+For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q accounts for applied forces whose contributions are not already included in L and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
 
 #### PHY.7:4.4 - Derive the interior and boundary conditions together
 
@@ -78,7 +78,7 @@ Apply MATH.10 to the allowed family. Vary the complete action, including depende
 
 `delta S = [L_qdot dot eta] at t0,t1 + integral (L_q-d/dt(L_qdot)) dot eta dt`.
 
-With fixed endpoints and otherwise arbitrary interior variations, stationarity gives `d/dt(L_qdot)-L_q=0`. With restricted variations, derive the condition supported by that restricted family. Retain force terms when the selected principle includes their virtual work.
+With fixed endpoints and otherwise arbitrary smooth interior variations, stationarity gives `d/dt(L_qdot)-L_q=0`. To see why, suppose one continuous component of the coefficient of `eta` were positive somewhere inside. It would be positive throughout a short interval there. Vary only that coordinate, with a smooth positive displacement inside the interval that falls to zero at its ends and stays zero outside. The integral would be positive. A negative component gives the corresponding contradiction. This argument needs the freedom to make those local variations. With restricted variations, derive the condition supported by that restricted family. Retain force terms when the selected principle includes their virtual work.
 
 For a field, perform the corresponding integration in space as well as time. First identify the boundary terms, then decide which vanish because the boundary value is prescribed and which produce a condition because its variation is free. An endpoint force or boundary energy can change the latter condition without changing the interior equation.
 
@@ -160,7 +160,7 @@ The action's stationary paths depend on the physical interaction; equivalent gau
 
 #### PHY.7:5.3 - Derive an interior law and change the endpoint condition
 
-A taut string has uniform tension T and mass per unit length mu. Its transverse displacement u(x,t) is small enough that slopes can be treated to leading order; changes of tension and longitudinal motion are neglected. The kinetic energy per length is `mu*u_t^2/2`. Expanding the extra length to second order in slope gives the stored elastic contribution `T*u_x^2/2`. For length l, use
+A taut string has uniform tension T and mass per unit length mu. For transverse displacement u(x,t), assume the slope `u_x` is small throughout the motion. Check the change in displacement over the distance on which it occurs. Even a small amplitude can give a steep slope at a short wavelength. Neglect changes of tension and longitudinal motion. The kinetic energy per length is `mu*u_t^2/2`. Expanding the extra length to second order in slope gives the stored elastic contribution `T*u_x^2/2`. For length l, use
 
 `S[u]=integral over time and 0<=x<=l of (mu*u_t^2-T*u_x^2)/2 dx dt`.
 
@@ -196,12 +196,12 @@ Compact energy expressions can also hide how a constraint is maintained. The ide
 
 | Misstep | Consequence | Repair |
 | --- | --- | --- |
-| Use T-V without recovering the interaction | The magnetic force disappears although kinetic energy is constant. | Supply the coupling from the physical theory and vary the complete Lagrangian. |
+| Use T-V without recovering the interaction | The magnetic force disappears although kinetic energy is constant. | Establish how the interaction acts on the allowed variations. Include it in the action or as separate virtual work as the physical principle permits (§§4.2–4.4). |
 | Differentiate coordinates while omitting their moving reference | The prescribed pivot acceleration is absent from the motion. | Differentiate the complete position map, including its explicit time dependence. |
 | Discard a boundary term before deciding what is fixed | A loaded or free endpoint receives the wrong condition. | Retain the term until the boundary freedom and physical contribution are specified. |
 | Use one constraint rule for every velocity restriction | Different variational constructions are treated as the same physical model. | Recover the constraint's reaction or admissible-variation premise. |
 | Read stationary as minimum | A saddle history receives an unsupported optimality claim. | Use the first-variation result at its established scope and perform the stronger comparison when needed. |
-| Read a changed canonical expression as changed motion | Gauge-related descriptions appear to disagree physically. | Recover the physical quantities and show that the added endpoint term has zero variation for the imposed endpoint conditions. |
+| Read a changed canonical expression as changed motion | Gauge-related descriptions appear to disagree physically. | Compare the motion and boundary conditions in the same physical quantities. If the actions differ by an endpoint term, check its variation under the imposed endpoint conditions (§4.6). |
 
 ### PHY.7:9 - Consequences
 

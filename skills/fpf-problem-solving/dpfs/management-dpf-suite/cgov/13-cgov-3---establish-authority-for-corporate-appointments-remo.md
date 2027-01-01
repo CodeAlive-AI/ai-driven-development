@@ -27,7 +27,7 @@ Name the act and corporation. Identify the provision or qualified interpretation
 
 For an appointment or removal, determine who can initiate, nominate, decide and make it effective. Recover eligibility, consent, term and any other condition that changes the proposed act. A nomination identifies a candidate when the rule still requires another act of appointment. Removal from an office and the consequences for an employment or other contract may require separate answers.
 
-For an existing holder, use the appointment and its effective conditions to determine whether it covers the act at the time in question. If every supported effective date is later, the appointment cannot authorize action today. Investigate a disputed date or missing term when it could change the answer needed.
+For an existing holder, use the appointment and its effective conditions to determine whether it covers the act at the time in question. If the terms and evidence rule out the appointment taking effect by today’s act, it cannot authorize that act. Merely finding a later date in a record may leave an earlier effective act open. Investigate a disputed date or missing term when it could change the answer needed.
 
 #### CGOV.3:4.2 - Trace a delegation and its limits
 
@@ -39,11 +39,11 @@ Separate the authority to decide from the authority to communicate, sign or impl
 
 #### CGOV.3:4.3 - Determine what can happen now
 
-Apply the governing conditions to the act and its participants. If the recipient needs a route to authorization, identify who can perform each required act and which consents remain outstanding. For a question confined to one power, a decisive condition can establish its presence or absence. Distinguish a known act still to be performed from uncertainty over the applicable rule.
+Apply the governing conditions to the act and its participants. For a route to authorization, work back from the proposed act through the powers, appointments, delegations and consents it requires. Identify who can act at each point and on what authority. Show how the acts can take effect in the permitted order and periods, including any that must take effect together. State which acts are still needed. A question about one power can end with a decisive condition. Distinguish an outstanding act from uncertainty over the rule.
 
 Return the supported answer to the person or body for whom the authority question was commissioned. A question about an earlier act can end with the authority effective at the time. For a proposed appointment or delegation, the answer identifies who can make it and what governs its effect. It does not make the appointment or delegation; the authorized participants must perform that act under the applicable procedure.
 
-For a routine matter, a short answer can suffice: “The existing purchasing delegation covers this purchase of 80; the limit is 100 and its stated conditions are met.” A disputed major transaction may need the provisions and reasoning retained so another practitioner can examine them. A new matrix or legal opinion is useful only when the receiving question needs it.
+For a routine matter a short answer can name the act and participant and show why the relevant power covers the act on that date or which limit or condition rules it out (§5.1). A disputed major transaction may need the provisions and reasoning retained so another practitioner can examine them. A new matrix or legal opinion is useful only when the receiving question needs it.
 
 ### CGOV.3:5 - Archetypal Grounding
 
@@ -71,7 +71,7 @@ Prestige, shareholding or a senior title can be mistaken for power to act. The r
 
 ### CGOV.3:7 - Conformance Checklist
 
-Can the recipient tell what authority the named participant has for the corporation, act and date in question? When an affirmative route is requested, does it cover the decision, any further delegation, signing and other consents actually required? Are nomination, appointment and removal distinguished where their effects change? A limit that excludes the proposed act can settle an authority question. Establish exercise separately when the conclusion concerns an act that occurred.
+Trace the named participant’s authority to the rule and any appointment or delegation effective for this corporation, act and date. When an affirmative route is requested, can the required decision, any further delegation, signing and other consents take effect in the proposed order (§4.3)? Are nomination, appointment and removal distinguished where their effects change? A limit that excludes the proposed act can settle an authority question. Establish exercise separately when the conclusion concerns an act that occurred.
 
 ### CGOV.3:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -97,7 +97,7 @@ A responsibility matrix is a useful alternative summary when its assignments are
 
 ### CGOV.3:12 - Relations
 
-CGOV.1 supplies the matter and governing basis; CGOV.2 supplies the relevant shareholder and control rights. The authority account can be used in board design, conflict handling and corporate decision work. It can also answer FIN.16's question about who should receive a finance recommendation without substituting authorization for financial judgement.
+CGOV.1 supplies the matter and governing basis; CGOV.2 supplies the relevant shareholder and control rights. The authority account can be used in board design, conflict handling and corporate decision work. For advice under FIN.16, it can identify who has power to decide or authorize a proposed act. Use the commission and any duty of notice to determine who is to receive the advice.
 
 OCE.6 uses a corporate appointment or authority result when establishing an organizational arrangement; it does not supply the corporate-law predicates itself. For an administrative action that depends on this authority, ADM.2 can use the established appointment or delegation to identify the relevant participants and relations. FPF A.2.1 helps distinguish an effective assignment from a proposal or record. When practitioners cannot connect a rule-relevant operation to the encompassing corporate act, B.1.5.EW helps recover that constituent/encompassing relation; an authority chart alone is not a description of how the work is performed.
 

@@ -61,7 +61,7 @@ For every g in `K_d`, equivariance requires `f(d)=g*f(d)`. This gives the local 
 
 `B(d) = {y in A(d) | g*y=y for every g in K_d}`.
 
-To construct B(d), first obtain the transformations fixing the supplied data, then solve their fixed-point conditions together with membership in A(d). For a finite supplied group and a finite decidable answer set, enumerate those elements and test them. When either is infinite, use an algebraic description or another available construction; a failed finite search leaves the unsearched range open.
+To construct B(d), first obtain the transformations fixing the supplied data, then solve their fixed-point conditions together with membership in A(d). Given finite lists of group elements and permitted answers, apply each transformation to the input. For those that fix it, retain only answers they fix too. This enumeration requires that you can compute the actions and decide the equalities on both inputs and answers. When either is infinite, use an algebraic description or another available construction; a failed finite search leaves the unsearched range open.
 
 If B(d) is empty, no deterministic equivariant rule can answer this input under the stated choice law. Give the grounds for emptiness. If there are permitted answers, show that for each of them some symmetry fixing the input moves that answer. The symmetry can differ from one answer to the next. This rules out keeping the same input, permitted answers and choice law together. Check which of them the use allows you to change (§4.5).
 
@@ -93,9 +93,9 @@ If a direct formula works, check membership in A(d) and equivariance. For a fini
 
 This works even with different sets of choices at different sites and a prescribed map on each link. For one-way maps, start at a site from which all sites in the component are reachable in the given directions. If you need to find such a root, try each site in turn, following links only in their given directions. A directed spanning tree suffices. If no root reaches the component, one starting choice need not determine it. Start another tree at an unreached site until the trees cover the component. Try the permitted root answers together and check every link, including those between trees. The number of combinations can grow as a product of the menu sizes. Check every remaining constraint on the forced assignment. Several possible successors on a tree link would reopen a choice. Failure along just one such branch proves too little.
 
-For one tree per connected component, V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time with the trees given and constant time per candidate, map application, equality and membership test. Count building that graph separately. An input orbit can itself be enormous.
+For one tree per connected component, V sites, E links and at most k candidate answers per root (k ≥ 1), allow `O(k(V + E))` time to propagate the candidates and check site permissions and links with the trees given and constant time per candidate, map application, equality and membership test. Count graph construction and any further constraints separately. If a constraint couples components, check that their surviving choices can satisfy it together. An input orbit can itself be enormous.
 
-**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. This suffices mathematically. Draw once and propagate. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
+**What if we promise probabilities?** To satisfy all the links on each run in a rooted component, the distribution at its root must be supported on survivors. The required distribution at each other site must be the image of that same law along the tree. For these site probabilities and link constraints, this suffices mathematically. Draw once at the root and propagate. That fixes the joint law on the component too. Compare it with any further requirement on how the outcomes occur together. Uniform marginals can agree across every link yet allow no such draw. Around a loop requiring a bit to return flipped, its law returns unchanged but neither value does. Check separately whether participants can share the draw and act on it.
 
 For a larger or infinite range give a formula or other grounds for the compatible choices across the required orbits. Existence on each orbit can leave both the simultaneous choice and its evaluation unresolved. Check further demands such as continuity separately. Pointwise choices on nearby orbits can be unrelated. Compare the cost of repeated use with a direct rule.
 
@@ -137,7 +137,7 @@ With c=(1,3,1,3) and m=3, the distances of minimizers 0 and 2 are 1 and 3, so th
 
 For the unmarked input, returning {0,2} is a compatible set answer. If a probability distribution is wanted, assign probability 1/2 to each of those positions. Both alternatives retain the choice left open by the input.
 
-Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. No rule returning a single minimizing index can be continuous there.
+Let the third cost be `1 − ε` or `1 + ε` for arbitrarily small `ε > 0`, keeping the other costs at 1, 3 and 3. The unique minimizing indices are 2 and 0 respectively. Both inputs approach the tie. Treat the four indices as distinct discrete outputs. Continuity there would require the same index throughout some neighbourhood of the tie. The two approaches force different indices however small the neighbourhood.
 
 #### MATH.9:5.2 - Restrict a unique optimum by exchange symmetry
 
@@ -188,15 +188,15 @@ A symmetry claim also depends on what is supplied. Position names used only for 
 
 ### MATH.9:8 - Common Anti-Patterns and How to Avoid Them
 
-**Use coordinate order as an unannounced priority.** The cycle's smallest-label tie-break fails a half-turn. Supply a distinguished priority that the task permits, or return the alternatives.
+**Use coordinate order as an unannounced priority.** The cycle's smallest-label tie-break fails a half-turn. If the chooser can obtain a permitted priority in time, include it in the input and check the resulting rule. Return the alternatives if the task accepts a set. If the original choice is impossible, state why (§§4.2–4.5).
 
-**Infer a symmetric optimum from a symmetric feasible set.** Preserve the criterion and establish the premise needed for the fixed-point deduction. The sum-of-squares maximum and weighted minimum give different answers.
+**Infer a symmetric optimum from a symmetric feasible set.** Check that the criterion is preserved too. Uniqueness then forces the optimum to be fixed. With several optima test which, if any, are fixed by all the input symmetries (§4.2).
 
 **Normalize the input and discard the transformation.** An answer in source coordinates needs the inverse return. If several normalizing transformations remain, check that their inverse actions agree on the proposed output.
 
-**Average valid answers into an invalid answer.** The zero mean of opposite unit directions is outside the required output set. Test the averaged result's membership or retain the set.
+**Average valid answers into an invalid answer.** The zero mean of opposite unit directions is outside the required output set. Check whether the mean is permitted and transforms as required. Return a set only if it answers the question and respects the transformation law (§4.5).
 
-**Call a compatible pointwise rule continuous.** The cycle's minimizing index jumps near a tie. Apply the receiving regularity requirement when it is part of the task.
+**Call a compatible pointwise rule continuous.** Where continuity matters, compare answers as the input approaches a point along different allowed paths or sequences. In a metric space, different forced limits there exclude a continuous choice. Passing selected comparisons alone does not establish continuity.
 
 ### MATH.9:9 - Consequences
 

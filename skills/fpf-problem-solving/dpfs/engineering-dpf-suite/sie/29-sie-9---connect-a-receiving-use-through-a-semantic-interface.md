@@ -33,7 +33,7 @@ When designers treat the interface as a means of transport alone, the rules for 
 
 ### SIE.9:4 - Solution
 
-*Who must do what with this answer or notice? What will each of them know in time? What could the same response mean to them? Which distinctions, reasons for withholding and paths back to the source must survive? What can we leave out?*
+*Take the finding, action or review each recipient needs. Work back to what the exchange must add to the information, permissions and means they already have. Test a shorter reply against the same uses and disclosure limits (§4.1, steps 4–8).*
 
 Design the interface from the questions or actions the reply or notice must support and the meanings each branch must convey. For each recipient preserve the interpretation, source and version, currentness, accepted loss, identity and claim status, provenance, access assumptions, errors, unresolved returns and paths back to the source that the use requires. Check separately what the exchange may reveal. Bind every field and branch to the use contract, mapping rules, and selected realization.
 
@@ -66,9 +66,9 @@ Design the interface from the questions or actions the reply or notice must supp
 
    When the cost depends only on the fields chosen, compare the costs of the subsets that work. Rule out every cheaper permitted subset before claiming a minimum for these fields. If the cost also depends on the actions, compare the costs of complete plans meeting the target. The plan with the most successes may cost more than necessary. If choices share a resource limit, serving one request can change the outcome of another. For interacting decisions or a change in what the sender can learn or disclose, [compare the complete plans](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain).
 5. **Expose qualified branches.** Represent matched/qualified, unmatched, incompatible, unresolved identity, source-qualified conflict, non-comparability, stale, inaccessible, timeout/source error, and partial result where applicable. For each participant, trace each reason for withholding to the answer, remedy or evidence they need. Try more than one reason at once. If one status could hide a repair still due or a check never run, keep that distinction where permitted. Use independent indications where one code would hide a required distinction. If specified cases must look alike, try one reply for them. If certain answers must [remain possible](../../../sections/10-part-d---multi-scale-ethics-and-conflict-optimization/07-d-7---design-a-service-that-protects-those-at-risk.md#d743---what-would-the-first-approach-tell-someone), keep the situations consistent with what the observer could learn. For each answer the protection rule says must remain possible, can you find a situation consistent with the observer’s information that supports it? In both tests include the [whole exchange](../../../sections/10-part-d---multi-scale-ethics-and-conflict-optimization/07-d-7---design-a-service-that-protects-those-at-risk.md#d745---can-the-service-honour-all-the-claims-together), the time of the reply, the way to challenge it and what observers could learn by comparing accounts. Repeat step 4 with what each recipient can still use. If the receiver must make the very distinction they may not learn, report which use the interface cannot support on those terms.
-6. **Expose provenance and currentness.** Who needs the source and edition, observation or retrieval time, rule versions, derivation and freshness status? Provide the evidence required for each use. Where a reference suffices, make it stable and check that the user is entitled and able to follow it.
+6. **Expose provenance and currentness.** Who needs the source and edition, observation or retrieval time, rule versions, derivation and freshness status? Provide the evidence required for each use. Where a reference suffices, give a stable reference. From the recipient’s starting information trace how it resolves to the required evidence under their access rights and within the time available.
 7. **State access, protection, and authority assumptions.** Explain what the interface verifies, what the caller or event source supplies, who may send and receive it, what may be disclosed, and which actions remain unauthorized by the semantic result.
-8. **Provide challenge and return paths.** Give the receiver a way to identify the disputed response and reach someone authorized and able to trace it, including when the receiver cannot tell which source, rule or operation failed. A reference to the reply can let that person recover the grounds without telling the receiver whether a source record exists. Can the reviewer recover the grounds in time from the records already kept throughout the challenge period? Where necessary, compare tracing disputed replies on demand with preserving the evidence when each reply is issued. Check what each route would disclose (step 5) and whether the receiver could still use a correction in time. If both routes work, compare the effort of obtaining, protecting and reviewing the evidence for the same workload.
+8. **Provide challenge and return paths.** Give the receiver a way to identify the disputed response and reach someone authorized and able to trace it, including when the receiver cannot tell which source, rule or operation failed. A reference to the reply can let a review service recover the grounds without telling the receiver whether a source record exists. If another participant must decide the challenge, what could the service pass on in time? Starting with the reply reference, trace the records the reviewer could use at any permitted challenge time. Would they still identify the evidence for that particular reply and leave time for a finding? Where necessary, compare tracing disputed replies on demand with preserving the evidence when each reply is issued. Check what each route would disclose (step 5) and whether the receiver could still use a correction in time. If both routes work, compare the effort of obtaining, protecting and reviewing the evidence for the same workload.
 9. **Bind service behavior without claiming it.** State latency, availability, pagination/volume, ordering, idempotence or snapshot expectations only where semantic use depends on them; obtain implementation/operation evidence separately.
 10. **Define conformance and reopen.** Give representative requests or triggering events and the replies or notices due for each. Include what happens after an error, which versions must still work together, how users learn of changes or withdrawal and what would prompt reconsideration of the interface.
 
@@ -84,11 +84,11 @@ Design the interface from the questions or actions the reply or notice must supp
 | provenance/currentness | source/edition, times, rule versions, derivation/trace, freshness status |
 | protection/authority | verified and assumed conditions, disclosure limits, action not authorized |
 | challenge/return | stable path to source, semantic premise, mapping, implementation, or direct decision owner |
-| service/conformance | action-sensitive service conditions, examples, errors, compatibility/deprecation, reopen |
+| service/conformance | service conditions needed to establish a finding, provide evidence or act, representative requests or events and the responses due, errors, compatibility/deprecation, reopen |
 
 #### SIE.9:4.3 - What Changes in Practice
 
-The receiver can challenge a reply before diagnosing the fault. Where the receiver needs to distinguish a missing observation from a withheld result, the designer can show how to tell them apart or why the proposed terms prevent it.
+The designer can work out what to send from what each recipient must be able to establish, demonstrate or do in time and what the exchange may reveal. A field can make an action possible even when it tells the recipient nothing new. The receiver can challenge a reply before diagnosing the fault. Where the receiver needs to distinguish a missing observation from a withheld result, the designer can show how to tell them apart or why the proposed terms prevent it.
 
 ### SIE.9:5 - Archetypal Grounding - AP242/QIF Review Interface
 
@@ -129,7 +129,7 @@ What makes the certificate worth sending? If the central service can check cover
 | Architecture | Internal graph or warehouse schema becomes the public contract. | Design for the findings or actions the reply must support and preserve realization independence where useful. |
 | Ontology/Epistemology | Field name, status code, and claim meaning collapse. | Define every output and branch with scope, source, time, and permitted use. |
 | Pragmatics | Full provenance can overwhelm routine use. | Give each recipient the permitted summary they need and a stable way to challenge the reply. Keep the detailed grounds available to those authorized to check them. |
-| Didactics | Error branches look like exceptional implementation failures. | Let the reader try a reply based on a plan excerpt before showing a complete plan. Compare an unresolved assignment with a confirmed absence, then try contradictory assignments and incompatible units (§5). |
+| Didactics | Error branches look like exceptional implementation failures. | Keep the request fixed. Show how incomplete evidence, confirmed absence, conflict, incompatible units and an operational failure can call for different replies or remedies. A plan excerpt omitting the assignment can fit both a plan that contains it elsewhere and one that lacks it. Return unresolved unless the available evidence settles the link. A complete governing plan can rule it out (§5). To assess an actual unaided response, use work done before the complete plan or the answer was supplied. |
 
 ### SIE.9:7 - Conformance Checklist
 
@@ -137,11 +137,11 @@ What makes the certificate worth sending? If the central service can check cover
 - [ ] The form is chosen for receiving use rather than copied from internal realization.
 - [ ] For each request or event report the interface specifies acceptable inputs, how to resolve them, required configuration or effectivity, windows, units or codes, and permissions.
 - [ ] For replies and notices, the claims state meaning, grain, scope, interval, source identifiers, loss, and permitted use.
-- [ ] Qualified, unmatched, incompatible, unresolved identity, conflict, non-comparability, stale, inaccessible, source-error, and partial branches are distinguishable by everyone who needs to tell them apart.
-- [ ] Source/edition, observation/retrieval time, rule versions, derivation/trace, and freshness are recoverable by those who need them. What could each participant or other observer learn, alone or by comparing accounts? Check this against the terms of disclosure.
+- [ ] Qualified, unmatched, incompatible, unresolved identity, conflict, non-comparability, stale, inaccessible, source-error, and partial branches can be distinguished where required. For each recipient, check whether two branches they must tell apart could yield the same information by the deadline (§4.1, steps 4–5).
+- [ ] Source/edition, observation/retrieval time, rule versions, derivation/trace, and freshness are recoverable where required. Follow the references with each verifier’s access (§4.1, step 6). Check the whole exchange against disclosure terms, including what observers can infer together (step 5).
 - [ ] Protection, disclosure, and authority assumptions are explicit; the interface grants no unstated authorization.
-- [ ] The receiver can challenge an answer even before the source of the error is known.
-- [ ] Action-sensitive latency, availability, snapshot, and volume behavior are stated without claiming unobserved performance.
+- [ ] Trace a challenge from the information in the recipient’s hands to an authorized reviewer without assuming the recipient can locate the fault (§4.1, step 8).
+- [ ] The specification covers latency, availability, snapshots and volume wherever a finding, presentation of evidence or action depends on them. Claims about actual performance stay within the evidence.
 - [ ] Representative requests or triggering events, replies or notices, errors, behavior across versions and when an interface is retired, and grounds for reconsidering the design are specified.
 - [ ] A claim that no field can be dropped is supported on the remaining reply. A claimed minimum covers the alternatives and cost the receiver asked about. Each exclusion holds for the actions, evidence and time available with the reply it excludes.
 
@@ -151,7 +151,7 @@ What makes the certificate worth sending? If the central service can check cover
 | --- | --- |
 | Expose the integrated table | Start from what the recipient needs to establish or do. Design the claims and branches that serve that use. |
 | One null or HTTP error hides a required distinction | Check who needs to tell absence and unresolved claims apart from access restrictions, timeouts and implementation failures. Give each recipient the distinctions they need if disclosure permits. If a distinction is still missing, report which use is affected to those who can resolve the issue, observing the same disclosure limits. |
-| Provenance available only in logs the responsible person cannot use | Supply the required source and freshness evidence to the people entitled to use it. Give the recipient a way to refer the reply for review without revealing a protected source. |
+| Provenance available only in logs the responsible participant cannot use | Supply the required source and freshness evidence to those entitled to use it. Give the recipient a way to refer the reply for review without revealing a protected source. |
 | Hide source IDs behind one key | Retain the source entries, the contexts or assignments used to interpret them and the disposition supporting any identity on which the interface relies. |
 | Endpoint is available, therefore usable | Validate meanings, branches, currentness, service conditions, and representative Work through `SIE.10`. |
 | Semantic result authorizes action | Name the application, engineering, quality, safety, legal, or other decision owner. |
@@ -168,7 +168,7 @@ An integration result has practical value only when it crosses into receiving Wo
 
 ### SIE.9:11 - SoTA-Echoing
 
-An agreed API can make a response easy to obtain and parse. Compare two replies that both meet that agreement. Can the receiver establish each required conclusion and make each required decision? Who needs to know why an answer was withheld? In §4.1 use the exchange and provenance practices below to make those distinctions available. A smaller reply can cost less to send and more to interpret or verify.
+An agreed API can make a response easy to obtain and parse. For each permitted reply, derive what each recipient can establish and do with it in time, including which reasons for withholding they need to distinguish. In §4.1 use the exchange and provenance practices below to make those distinctions available. A smaller reply can cost less to send and more to interpret or verify.
 
 | Source line | Adopt, adapt, or reject | Role and limit |
 | --- | --- | --- |

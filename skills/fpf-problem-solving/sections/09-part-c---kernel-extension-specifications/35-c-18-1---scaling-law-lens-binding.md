@@ -7,7 +7,7 @@
 
 **What goes wrong if missed.** Teams compare unequal budgets, call coverage telemetry an objective, claim a knee without probe evidence, or assume more scale means linear improvement across a window where the behavior has already changed.
 
-**What this buys.** A scale-law lens: declare the scale variables, ScaleWindow, probe points, supported class or limit of classification, parity notes and applicable policy thresholds before treating an empirical scale claim as usable in selection, parity, refresh, shipping, or mathematical-lens work.
+**What this buys.** Distinguish a better use of the same allowance from a gain at a larger one (§4.4). For an empirical claim, compare the response at distinct settings. Give the variables, ScaleWindow, probe points, supported class or limit of classification, parity notes and applicable thresholds for the intended use.
 
 **Purpose.** Declare which scale variables change, the ScaleWindow and the supported behavior class. Numeric fits remain domain work. G.9 governs parity, and a selector policy must admit any decision use of illumination.
 
@@ -51,7 +51,7 @@ Notation independence vs useful scaling heuristics; local context vs cross‑con
 For an empirical claim of scale invariance, say which settings or systems you would compare and what response you would expect at the other scale. Give the transformation of the variable and observable and show which relation keeps its form over the proposed range. A change of units alone leaves the operating conditions untouched. A crossover limits that range even when the same investigative method works on both sides. For a proposed scale-free distribution, identify the variable, the range and the evidence that distinguishes the proposed shape from plausible alternatives (C.29.PO:4.4).
 
 #### C.18.1:4.4 - Method — minimal SoTA probe recipe (notation‑agnostic; informative).
-1) **Choose ordered scale variables** `S` from the question the comparison must answer. Identify whose resource is varied, which system or work produces the response and the settings the answer must cover. When using component readings to judge a whole service, establish how their allocation, timing and interaction determine the service result. A direct service measurement or sufficient bound can settle the question. Declare the measurement basis for the selected variables.
+1) **Choose ordered scale variables** `S` from the question the comparison must answer. Identify whose resource is varied, which system or work produces the response and the settings the answer must cover. When using component readings to judge a whole service, establish how their allocation, timing and interaction determine the service result. For a fixed total allowance, follow the increase in one use to what remains feasible in the others. Compare the outcomes attainable within that same total. To study an increase in the total, specify how the increment is allocated (§9). A direct service measurement or sufficient bound can settle the question. Declare the measurement basis for the selected variables.
 2) Choose attainable settings that distinguish the effects in question. Start with a feasible allocation. Which resource could you vary while keeping the other conditions of comparison fixed? For a comparison across two resources, check which settings are feasible together. If a required combination is missing, try other levels within the question’s scope or limit the claim to what the available comparisons establish. To test for departure from additivity between two resources, compare all four combinations of two attainable levels each on a suitable response Scale. How much does raising the first resource change the response at each setting of the second? Subtract the changes. With an additive response the contribution of the second resource cancels in each change and the contribution of the first cancels in their difference. On this rectangle, equality of the two changes lets you recover the fourth response from the first three by adding the same change again. Claim dependence on this rectangle if the contrast is separated from zero under the applicable uncertainty rule. Hold other influences comparable. Three settings along one coordinate allow two adjacent slopes where meaningful. Two settings give only one contrast.
 3) For stochastic trials, choose replication and an uncertainty method adequate to the claimed trend; bootstrap intervals are one option when their assumptions fit the data. Retain the seeds used. For deterministic trials, retain the conditions and applicable error bounds.
 4) For a knee (SLL‑5) take three readings `a, b, c` at fixed settings with positive successive spacings `h, k`. Compare the slope drop `(b − a)/h − (c − b)/k` with the threshold. The common middle reading has coefficient `1/h + 1/k` in the drop. With absolute error bounds `A, B, C`, the drop can be smaller than estimated by at most `(A + B)/h + (B + C)/k`. The bound is attained if the middle reading can be that much lower and both outer readings that much higher simultaneously. For linked errors use their joint possibilities. A common additive offset cancels. To establish a strictly positive rise on the first interval, for instance, it suffices that `b − a > A + B`. A segmented fit can suggest intervals to compare. Logarithmic slopes require positive values and operations admitted by the Scales under `A.18`.
@@ -64,9 +64,9 @@ For an empirical claim of scale invariance, say which settings or systems you wo
 
 ### C.18.1:9 - Archetypal Grounding (post-2015; informative)
 
-The learning-system cases compare performance as a specified resource budget changes. The compute and data allocations in the first example show why two reported scaling curves need a common comparison basis.
+Which comparison do the allocations support (§4.4)?
 
-* **LLM scaling.** Historical Kaplan-style and **Chinchilla-optimal** regimes illustrate different compute/data allocations. **Mixture-of-Experts** and **retrieval-augmented** families require their own capacity and inference-budget account.
+* **LLM training.** Two runs under the same compute limit can allocate it differently between model size and the amount of data processed. Comparing the results can inform that allocation. For an empirical claim about increasing the compute limit, compare performance at a second limit and recover the allocation used there. If only some components run on each request, distinguish total capacity from computation per request. For a claim about use of the trained model, include inference and any retrieval costs on the same basis.
 * **RL/Planning.** A controller can spend more time anticipating the effect of its own actions and leave less time to act (C.43 §4.1.1). Measure the effect by the same decision deadline. Give the earlier observations and later actions that each computation budget permits under the same operating constraints.
 * **QD/OEE.** To compare the coverage of two retained candidate sets, assign their candidates to the same behavior descriptors, ranges and grid. Merging two cells can change the fraction occupied while all candidates stay the same. For a claim about every cell visited during each run, use the visit records or establish that the retained sets preserve those visits on the chosen grid.
 
@@ -110,7 +110,7 @@ Here `χ?` means that the class is omitted when unresolved; uncertainty is not a
 
 **Trade-offs.** An empirical comparison across resource settings needs observations at at least two scale points and recoverable invariants, applicable phase and uncertainty information, any seeds used, and applicable policy thresholds. Reuse of an applicable account can avoid new probing. The gain is that selectors, parity harnesses, refresh telemetry, and mathematical-lens uses can cite one bounded scale claim instead of guessing whether the observed behavior transfers.
 
-**Stop condition.** Stop at C.18.1 when the scale variable, ScaleWindow, probe basis, supported class or explicit classification limit, and parity notes suffice for the receiving question. An unresolved class can finish this inquiry while leaving a scale-dependent preference unsupported. Carry out any required probe. For an optional probe, compare what it could add to the requested finding or decision with its full burden (C.11.DUA §4.2). Move to `G.9`, `C.19`, `G.11`, `C.29`, or a domain annex when the next question concerns parity, selector policy, telemetry refresh, a mathematical lens, or a numeric fit.
+**Stop condition.** For a consequence inside a stated model, stop with an adequate derivation under its assumptions (§12.1). For an empirical scale claim, stop at C.18.1 when the scale variable, ScaleWindow, probe basis, supported class or explicit classification limit, and parity notes suffice for the receiving question. An unresolved class can finish this inquiry while leaving a scale-dependent preference unsupported. Carry out any required probe. For an optional probe, compare what it could add to the requested finding or decision with its full burden (C.11.DUA §4.2). Move to `G.9`, `C.19`, `G.11`, `C.29`, or a domain annex when the next question concerns parity, selector policy, telemetry refresh, a mathematical lens, or a numeric fit.
 
 ### C.18.1:12 - Rationale
 
@@ -129,7 +129,7 @@ Scaling-law fits, knee detectors, segmented regressions and experimental-design 
 - C.27 may flag: a claim that more review capacity, tool calls, tokens, data, model capacity, parallelism, freedom of action, sprints, or another declared scale variable changes rate, learning, recovery, throughput, stabilization, or improvement.
 - This pattern keeps: scale variable, scale window, probe evidence for empirical claims, and the supported class or limit of classification.
 - Non-admissible use: more scale does not by itself establish linear improvement, and a scale word does not create a C.27 rate-change claim by itself.
-- Neighboring-pattern use: for a comparison or benchmark, cite G.9 for parity; if linear improvement is assumed, name the scale variable and scale window or state the improvement claim as an assumption.
+- For a comparison or benchmark, cite G.9 for parity. If you assume linear improvement, say so and give the variable and range. To claim it holds there, justify the relation throughout that range (§§4.2–4.4).
 
 **Builds on:** C.16/17/18.
 
@@ -137,7 +137,7 @@ Scaling-law fits, knee detectors, segmented regressions and experimental-design 
 
 Use C.24 only when a fixed action or option needs tool or service call planning; a scale claim about budgets or freedom of action alone does not require that plan.
 
-> *Pedagogical cue.* **Say what is scaled, use the probe basis and steer only by the behavior it supports.**
+> *Pedagogical cue.* **What varies and which response matters? For a claim inside a model, derive what follows under its assumptions. For an empirical claim of change, compare the response at different settings and allow for uncertainty. Use each result within its limits.**
 
 ### C.18.1:13a - C.29 mathematical-lens use relation
 

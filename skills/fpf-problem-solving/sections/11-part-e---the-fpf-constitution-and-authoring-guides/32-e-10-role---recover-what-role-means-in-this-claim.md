@@ -14,7 +14,7 @@ Use this pattern when a sentence uses *role* to make a claim but leaves the obje
 
 A **system-role assignment** is one exact occurrence under `U.SystemRoleAssignment`. The bare word *role* identifies neither object.
 
-**First useful result.** Rewrite the ordinary domain sentence so that its recognizable object and action or relation are explicit. Select the pattern for that object or relation. Stop there unless the receiving claim needs a technical designation, exact occurrence, predicate, assertion, or reference.
+**First useful result.** Follow the expression to what someone is trying to establish or do. Try stating that without the word *role*. What must hold for that conclusion or action? Use §4 to distinguish any readings that would change it. Rewrite the ordinary domain sentence so that its recognizable object and action or relation are explicit. Select the pattern for that object or relation. Stop there unless the receiving claim needs a technical designation, exact occurrence, predicate, assertion, or reference.
 
 For example:
 
@@ -57,12 +57,12 @@ If the text answers neither question, a fluent rewrite can preserve the word whi
 Use the sentence's intended claim, not the trigger word, to select the result.
 
 1. Quote or locate the bounded phrase only when its source identity matters.
-2. Write the ordinary sentence the reader should understand, naming the recognizable object and action or relation. When the wording still [allows several readings](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
+2. Trace the claim to what the reader wants to find out or do. Try the readings in the table that fit the context. Keep what the sentence actually says fixed and vary what it leaves open, such as who did the work if you know only who was appointed. Write the ordinary sentence naming the object and action or relation the intended use requires. When the wording still [allows several readings](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning), state what follows on each. Use their common consequence if it settles the question. Otherwise identify the fact or passage needed to distinguish them.
 3. Select one branch below from that recovered claim. The examples are non-exhaustive; they illustrate result families and do not define a new role taxonomy.
 4. Apply the selected pattern only as far as the receiving claim needs. Add a Tech designation, occurrence identity, predicate, assertion, reference, evidence, or assurance only when omitting it would change truth, action, reuse, or reliance.
 5. For one recovered claim, stop when you have selected its particular object or relation and the applicable pattern. Otherwise identify the claim that lacks a governing rule (`missing-governor`), state what information is missing, or return the quote-only or ordinary-non-use result.
 
-The same phrase can carry several claims. Give each its direct rule and keep the connection the reader needs. “Alice reviewed the manuscript under her assignment” depends on the work and the assignment being hers for this manuscript. Ambiguity alone leaves it open which claim is meant.
+The same phrase can carry several claims. Give each its direct rule and keep the connection the reader needs. For a claim of work under an assignment, check that the assignment covers that performer, task and occasion ([§5.1](32-e-10-role---recover-what-role-means-in-this-claim.md#e10role51---alice-is-reviewer)). Ambiguity alone leaves it open which claim is meant.
 
 Use A.6.C **Contract Unpacking for Boundaries** only when its contract-like boundary-language trigger holds; otherwise apply the direct rule for each recovered claim. Do not create a multi-claim record or an umbrella role object.
 
@@ -86,15 +86,7 @@ If the recovered claim leaves a direct-participation, reusable-declaration, inte
 
 #### E.10.ROLE:4.2 - The Ordinary Wording as a Result
 
-Ordinary repaired wording is enough. This example assumes that the source establishes the stated evidence use. Include `blocked overread` only when independent local evidence makes that rejected reading plausible and the boundary changes the receiving use:
-
-```text
-source sentence: the report played a role in approval
-recovered sentence: reviewers used Report-R as evidence for ApprovalClaim-C
-applicable rule: the established evidence-use relation; A.10 only if its source-to-use account remains implicit or must be replayed
-blocked overread: Report-R has no system-role assignment by this claim
-stop: ApprovalClaim-C remains the current question
-```
+Use ordinary wording as soon as it conveys the supported claim. For a use of an episteme, recover the relation at issue (§4). If someone is said to have relied on it, establish which content they used, for what purpose and whose use the evidence supports. A statement that someone relied on a claim leaves open whether its grounds were adequate ([§5.2](32-e-10-role---recover-what-role-means-in-this-claim.md#e10role52---a-report-plays-a-role-in-approval)). Include a `blocked overread` only when independent local evidence makes that reading plausible and the boundary changes the receiving use.
 
 No separate repair record is required unless another named use must inspect or reuse the decision.
 
@@ -112,7 +104,7 @@ Classification, assignment, Work, and attribution remain separate. None follows 
 
 #### E.10.ROLE:5.2 - A Report Plays a Role in Approval
 
-The report is an episteme. For the evidence-use reading established by the source, write “reviewers used Report-R as evidence for ApprovalClaim-C” and keep the support and limits needed for that claim recoverable. Use A.10 when the source-to-use account remains implicit or the receiving use needs it replayed. Use B.3 only when an actual named assurance claim is current, including when an applicable material-reliance threshold requires it.
+The report is an episteme. An attachment list can identify the report sent. To establish receipt, check what the delivery record confirms for those reviewers. To establish reliance, look for what the reviewers drew from it in their reasons for approval. If the source establishes this evidence use, write “reviewers used Report-R as evidence for ApprovalClaim-C” and keep the support and limits needed for that claim recoverable. Use A.10 when the source-to-use account remains implicit or the receiving use needs it replayed. Use B.3 only when an actual named assurance claim is current, including when an applicable material-reliance threshold requires it.
 
 #### E.10.ROLE:5.3 - API Provider Role
 
@@ -164,7 +156,7 @@ The pattern favors Onto/Epist precision, which can tempt an author to expand eve
 
 **Costs.** A claim-bearing ambiguous sentence needs one bounded interpretation before it can be reused. Some old compact Tech names must be retired or made explicitly historical.
 
-Reopen this pattern only when an actual bare-*role* use cannot reach one exact object, relation, ordinary non-use, or missing governor without duplicating `A.6.RSIR`, or when repeated cold readers still infer system admission, assignment, agency, capability, participation, or Work from `SystemRole` morphology.
+Reopen this pattern only when an actual bare-*role* use cannot reach one exact object, relation, ordinary non-use, or missing governor without duplicating `A.6.RSIR`, or when the rule lets the ending `SystemRole` alone establish system admission, assignment, agency, capability, participation or Work. Keep the name fixed and look for a missing premise under §4. Reopen also if records of first use show readers repeatedly making that inference despite the distinction.
 
 ### E.10.ROLE:10 - Rationale
 

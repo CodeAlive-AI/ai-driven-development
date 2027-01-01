@@ -4,7 +4,7 @@
 
 ### SYSE.9:0 - Use This When
 
-Use this pattern when an engineering decision needs a result from another professional practice. What do you need the specialist to establish? Under which conditions would the finding support that decision? Recover the requested result and any separately promised document, meeting or performance. An existing specialist judgement can answer the technical question while a required signed report or session remains due.
+Use this pattern when engineering work needs a result from another professional practice. What must the specialist establish or do? For a decision, under which conditions would the finding support it? Recover the requested result and any separately promised document, meeting or performance. An existing specialist judgement can answer the technical question while a required signed report or session remains due.
 
 Try doing the intended work or supporting the requested finding with what the team already knows. Locate the first step, if any, at which the team needs outside judgement and state what it cannot yet establish. Try a favourable answer and an objection there (§4.1). Check what could now proceed and what else would have to be supplied, performed or authorized. Use an existing result where it suffices. A narrower conclusion can settle the engineering question. Compare the value of further inquiry with its full cost through A.15.9 and C.11.DUA. If the order calls for a new test, establish what to test, how and what to return. Where the terms permit, the parties can use an earlier answer while arranging the test or obtaining an authorized change to the order.
 
@@ -30,9 +30,9 @@ The terms below keep the contribution separate from the organizational labels us
 | specialist | The Agent who performed the specialist Work, or who is considered or selected for it on evidence of relevant current capability. When role classification or assignment matters, name the local system-role kind and assignment separately. |
 | discipline | An admitted `U.Discipline`: a durable field-level practice-and-knowledge whole recognized through `C.20`. A field or department name is only a retrieval cue. |
 | profession | A Plain collective designation for a socially maintained practice, its practitioners, and institutions that recognize or regulate their work. Recover the particular culture, practitioner classification, credential, or authority relation used by the decision. |
-| contribution request | An episteme stating the result needed by a receiving decision. Any WorkPlan, assignment, or commitment needed to obtain it is a separate fact. |
+| contribution request | An episteme stating what the specialist is asked to supply or perform and for which use. Any WorkPlan, assignment, or commitment needed to obtain it is a separate fact. |
 | assignment | An `A.2.1` relation occurrence connecting a holder to a system-role kind for a stated situation and interval. Current capability and performed Work require their own support. |
-| returned result | An independently identified result produced by specialist Work and supplied to a receiving decision. Name its governed kind; here it is often an episteme such as a calculation, constraint, observation, objection, or specialist decision. |
+| returned result | An independently identified result produced by specialist Work and supplied for the stated use. Name its governed kind; here it is often an episteme such as a calculation, constraint, observation, objection, or specialist decision. |
 | review | A Plain word that may refer to a reusable review Method or to one dated review Work occurrence. State which is meant and identify any returned claim or decision separately. |
 | authority or decision right | A separately supported relation with a bearer, scope, basis, applicability, and interval. |
 
@@ -121,11 +121,11 @@ assessment and use.
 
 #### SYSE.9:4.2 - Record the Result
 
-Use an ordinary sentence for a small reversible exchange. Where further reliance needs a shared account, include only the following content that changes its interpretation:
+Use an ordinary sentence for a small reversible exchange. Where a shared account is due or needed for further use, include what the order requires and what the recipient needs to interpret and use the result:
 
 | Field | Required content |
 | --- | --- |
-| receiving decision | Question, alternatives, deciding Agent, relying Work, consequence, and needed interval. |
+| receiving work | Finding or performance due, intended use and timing. For a decision, include the alternatives, deciding Agent and consequences. |
 | request and scope | Needed result, intended use, acceptance conditions, subject, configuration, environment, affected Systems, assumptions, and permitted blocker return. |
 | Method, inputs, and evidence | Applicable Method or source, input editions, access, physical subjects, resources, tools, expected observations, uncertainty, and non-use boundary. |
 | performer and governing relations | Candidate or selected Agent, capability envelope and currentness, assignment when relevant, conflicts, and separately supported permission, authority, commitment, or responsibility. |
@@ -145,7 +145,7 @@ develop capability, obtain an external contribution, change the Method, or chang
 subsequent organization, capability, procurement, or engineering decisions; `SYSE.9` makes the need visible
 without absorbing those practices.
 
-For continuing work, try the next occasion on which the same question will arise. Can the project reuse this answer? If the subject changes, who can produce a fresh one, with which means and authority? Where several projects rely on the same specialist or facility, can each obtain its answer when needed? A single report can settle today's question while leaving future provision open.
+For continuing work, try the next use. Could a change in the user's work leave the answer correct but make a different question decisive? Follow that work to the first decision the answer would no longer support. Who could notice the change in time, even if nobody asked for a review? Work out what the design team would have to understand itself and where it could rely on continuing specialist help (SYSE.24 §4.2). Can the project reuse the answer? If the question or the subject changes, who can produce a fresh answer, with which means and authority? Where several projects rely on the same specialist or facility, can each obtain its answer when needed? A single report can settle today's question while leaving future provision open.
 
 If the answer will be available but the team lacks the means to act on it, use `SYSE.3` to identify what to make or arrange first. For shared facilities and support, use `SYSE.12`. Where requests compete or nobody can authorize a shared change, identify the affected decisions and the work or organizational arrangements that would have to change. Keep using the specialist results that still apply.
 
@@ -217,7 +217,7 @@ Standards, courses and publications describe or promote practices. To judge whet
 ### SYSE.9:7 - Conformance Checklist
 Check the conditions on which the claimed result depends. If the decision uses an existing specialist result, establish its applicability. Check the conditions for a new request or newly performed Work when that is the claim.
 
-- [ ] The receiving decision, deciding Agent, relying Work, and consequence are named.
+- [ ] Identify the work or finding due and what it needs from the specialist. For a decision, identify who can make it, which work relies on the answer and what a wrong or late answer could change.
 - [ ] An adequate existing result can finish the question it answers. Where a narrower finding is used, the account identifies what can still be decided and how any work that depends on the restriction can stay within it. A discretionary acquisition has an obtainable contribution worth its whole burden. A specific commissioned performance is identified and completed, or the authorized party changes the commission.
 - [ ] Subject, configuration, environment, interval, assumptions, and non-use boundary prevent application to the
       wrong case.
@@ -227,8 +227,8 @@ Check the conditions on which the claimed result depends. If the decision uses a
 - [ ] Dated Work, enacted Method, performer, production relation, and returned result are recoverable when the
       decision consequence requires them.
 - [ ] The receiver accepts within a reliance limit, rejects, requests repair, selects another contribution, or
-      identifies the blocker and affected decision.
-- [ ] When the decision relies on recurring support, the team has checked which results remain usable and who could obtain new ones in time. A gap in provision or authority reaches the responsible practice with the affected decisions and the constraint to change.
+      identifies what remains unsupported and which work, finding or decision that affects.
+- [ ] When the decision relies on recurring support, the team has checked which results remain usable, who could notice the need for a different contribution and who could obtain it in time. A gap in provision or authority reaches the responsible practice with the affected decisions and the constraint to change.
 - [ ] Reopen conditions name the later change that can invalidate the result instead of requiring a generic
       periodic review.
 
@@ -236,7 +236,7 @@ Check the conditions on which the claimed result depends. If the decision uses a
 
 | Failure | Repair |
 | --- | --- |
-| Ask for a job title, department, review or document without saying what it should supply | Who must choose between which options, and by when? For each option, what must hold that the team cannot yet establish (§4.1)? Ask what a specialist could establish on that point and how a favourable answer or an objection would affect the choice or its grounds. If an identified document or review is itself due, preserve that deliverable and its acceptance terms. |
+| Ask for a job title, department, review or document without saying what it should supply | Start from the intended work or the finding due. Locate the first step the team cannot support (§4.1). Where alternatives are known, do this for each one. Who needs the answer, and when can they still use it? For a decision, establish who can choose. Ask what a specialist could establish on that point and how a favourable answer or an objection would affect the finding, the choice or its grounds. If an identified document or review is itself due, preserve that deliverable and its acceptance terms. |
 | Treat assignment as capability or performed Work | Check current capability, then identify the dated Work and result separately. |
 | Put authority into *architect*, *owner*, or *safety* | Name the authority relation, bearer, scope, basis, applicability, and interval, or return the missing governor. |
 | Ask for broad approval | Bound the claim, subject, configuration, Method, evidence, authority, and intended use; accept a bounded objection or blocker. |
@@ -251,7 +251,7 @@ and evidence become visible early; dissent and applicability limits survive inte
 change without redefining a discipline.
 
 Consequential contributions require more explicit scope, provenance, and acceptance than title-based
-coordination. The account becomes unnecessary administration if it is kept without a receiving decision, so use
+coordination. Keep the grounds needed for the commissioned result or later use. Beyond that, use
 ordinary sentences for small reversible exchanges and add structure only where it changes reliance or action.
 
 ### SYSE.9:10 - Rationale
@@ -260,7 +260,7 @@ Whole-System decisions depend on results from unlike professional practices. The
 system-role kinds, assignment, capability, Method, Work, production, evidence, deontic relations, and decisions
 help engineers establish how each result was obtained and how it may be used.
 
-Engineers begin with the integrating decision, use available support, select worthwhile further acquisition,
+Engineers start from the work or finding due, use available support, arrange any work still owed, weigh the benefit of further inquiry against its cost,
 preserve each specialist Method and authority boundary, and make the useful answer or blocker available. Using the results together does
 not merge the contributing practices into one discipline.
 
@@ -278,7 +278,7 @@ Three further source contributions change that choice or its limits:
   The authors propose deriving role bundles from process and stakeholder evidence, assessing relevance, effort
   and complexity.
   It is a serious organization-design alternative for :5.3, rather than a title catalogue. Its wider evidence
-  burden is warranted when the arrangement is the question; require no such reconstruction to reuse E17.
+  burden is warranted when the arrangement is the question; an existing result can suffice without redesigning how the projects share specialist work (§5.1).
   The abstract reports three industrial cases and limits from workshop judgement, clustering and regulated
   transfer. It supports this boundary comparison, not reproduction or validation of the full algorithm.
 - **Adapt:** [Waterson et al. (2025), pp. 1–7](https://publications.ergonomics.org.uk/uploads/Function-Allocation-for-Responsible-Artificial-Intelligence-How-do-we-allocate-trust-and-responsibility.pdf)

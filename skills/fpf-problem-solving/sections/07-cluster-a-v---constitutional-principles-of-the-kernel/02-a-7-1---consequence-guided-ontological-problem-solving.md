@@ -8,7 +8,7 @@
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the person or controller took as sufficient. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
+Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the decision maker took as sufficient. For a joint decision, find how the participants’ contributions counted together. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
 
 **Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same claim or decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
@@ -37,7 +37,7 @@ Which distinction could change the engineering conclusion, the action or its gro
 | Consequence focus vs ontological completeness | The next action may need one distinction, while the subject admits many legitimate constructions. |
 | Subject-pattern reuse vs missing ontology | Existing patterns should decide ordinary cases, yet a durable missing distinction sometimes must be admitted. |
 | Early stop vs hidden projection loss | Coarse accounts are economical until a consequential counterexample defeats them. |
-| Domain inquiry vs ontology analysis | Missing facts require observation; conflated kinds require conceptual repair. |
+| Domain inquiry vs ontology analysis | Could what you already know settle the question? Seek evidence for any fact still needed (§4.3). When known differences disappear in the rule itself, reconsider what it distinguishes. |
 | Working account vs reusable record | A local decision may be enough; recurrence, automation, dispute, or high consequence can justify durable capture. |
 
 ### A.7.1:4 - Solution
@@ -54,10 +54,10 @@ Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is a
 
 #### A.7.1:4.2 - Start from the defeated consequence
 
-Name five things in ordinary domain language:
+If you have only a failure, work back to where someone lost a way to proceed or accepted a faulty result (§0). What claim about the subject would justify that step? Set aside parts of the claim while the same failure still follows. Name the following in ordinary domain language.
 
 1. the affected engineering result and its required guarantee;
-2. the smallest claim whose current reading fails or is disputed;
+2. the disputed claim or combination of claims. Try dropping one premise at a time while keeping the disputed inference and its consequence in view. Retain a premise if dropping it would change the inference you need to examine, or if you cannot yet tell;
 3. the observed consequence failure, subject-pattern invariant, or grounded counterexample;
 4. at least one candidate correction or a request to recover one (§4.4, step 1); and
 5. any action that must remain blocked until the distinction is settled, with the rule or consequence that requires that stop.
@@ -68,10 +68,10 @@ One defeated reading is enough. Recovering or constructing an alternative can be
 
 The four loci are a named diagnostic set; they are not a mandatory sequence.
 
-1. **Domain inquiry.** Ask whether the relevant behaviors, interventions, evidence, and consequences are known. If not, return domain, measurement, or evidence work without ontology invention.
+1. **Domain inquiry.** Ask whether the relevant behaviors, interventions, evidence, and consequences are known. Try the rule with the alternative facts still possible. If a conclusion depends on an unknown fact, return that question to domain, measurement or evidence work. If the rule would still merge cases requiring different conclusions even with the facts known, examine the distinction it lacks.
 2. **Wording use.** Ask whether one term or sentence obscures distinct claims. Use `F.19`; continue to `C.2.P` or `E.10` only when a semantic question remains.
 3. **Working typed account.** Test whether direct kinds, participant positions, relation direction, temporal qualification, evidence relation, and occurrence identity suffice for the use. Reuse the direct relation, local system-role-kind, system-role-assignment, state, capability, Method, Work, responsibility, and evidence patterns already in FPF.
-4. **Subject-specific constructive ground.** Return to the subject construction only when action, identity, dependence, obtaining, constitution, or decision-changing CT2R loss differs across constructions. Use the direct relation-occurrence, local system-role-kind, direct `U.SystemRoleAssignment` species, system-recognition, Work-occurrence, state or capability, responsibility, or structural-construction pattern. Do not default to `C.13` or a generic constructive calculus.
+4. **Subject-specific constructive ground.** Return to the subject construction when alternative constructions could change the required finding, its grounds or the action. Consider identity, dependence, obtaining, constitution and what a representation may have left out (CT2R, §8). Use the direct relation-occurrence, local system-role-kind, direct `U.SystemRoleAssignment` species, system-recognition, Work-occurrence, state or capability, responsibility, or structural-construction pattern. Do not default to `C.13` or a generic constructive calculus.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
@@ -94,11 +94,11 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations support the requested conclusion or next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+Check that at least one construction fits the established facts and applicable rules. If none does, revisit the conflicting premises. Otherwise a working account is sufficient when admitted direct kinds and relations warrant the conclusion or move you owe, with the required grounds and guarantee, under every construction still in play. For a move due now, find one that works across every construction you cannot yet distinguish. If you are to provide a procedure, follow the choices to their deadlines. What can each participant tell apart by then? Find rules that work together on that information (A.7.2 §4.1, step 4). For any choice that must remain open, keep all promised options available from the same preparation until the decision can guide the work. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
-Admission of a proposed framework pattern or U-kind follows E.24 or E.24.UK respectively; a local distinction follows its subject rule. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
+Apply the subject rule to a local distinction. For rules that several patterns would have to define together, use E.24 to decide whether a durable ontic is needed. For a proposed public U-kind use E.24.UK. Admission or refresh of the pattern that teaches the method is a separate decision under E.19. Persistence alone opens no new-kind admission. If a needed predicate or kind remains unadmitted, return the missing governor or affected blocked claim; rely on it only after the applicable positive admission.
 
 #### A.7.1:4.6 - Reopen and teach without premature structure admission
 
@@ -118,7 +118,7 @@ Use `A7CP-01` and `A7CP-10` only when their claims are load-bearing in this reas
 
 **Missing telemetry non-use.** A team cannot determine pump state because telemetry was never collected. State kinds, evidence relations, and candidate actions are already clear. The result is `returnToDirectOwner` for measurement and evidence work with the blocked state claim; no premise-use occurrence or ontology artifact is created.
 
-**Construction-changing case.** A maintenance account uses “part” both for an item belonging to inventory collection R and for a component installed in pump P. Suppose R's membership rule includes exactly items with an active inventory entry. Closing that entry ends belonging to R; it does not by itself remove the installed component. Physical removal changes ComponentOf only under the direct A.14/subject predicate and case facts. If one item participates in both relations, test each separately. Use C.13 when the decision also needs the resulting construction account. Repair the maintenance claim to name the change and preserve any unaffected relation.
+**Which relation changed?** A maintenance account uses “part” both for an item belonging to inventory collection R and for a component installed in pump P. Suppose R's membership rule includes exactly items with an active inventory entry. Closing that entry ends belonging to R; it does not by itself remove the installed component. Physical removal changes ComponentOf only under the direct A.14/subject predicate and case facts. If one item participates in both relations, test each separately. Use C.13 when the decision also needs the resulting construction account. Repair the maintenance claim to name the change and preserve any unaffected relation.
 
 ### A.7.1:6 - Bias-Annotation
 
@@ -129,7 +129,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 
 | ID | Check |
 |---|---|
-| `CC-A7.1-1` | The use names one engineering result, guarantee, smallest disputed claim, and consequence failure. |
+| `CC-A7.1-1` | The use names one engineering result, guarantee, disputed claim or combination needed to explain the failure (§4.2), and consequence failure. |
 | `CC-A7.1-2` | One grounded defeated reading can trigger the method; fabricated alternatives are not required. |
 | `CC-A7.1-3` | The inquiry addresses differences that can change the result through the relevant domain, wording, typed account or constructive grounds (§§4.3–4.5). |
 | `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Develop an alternative if a suitable one is missing. Choose among available eligible alternatives for the same use and guarantee when a choice is needed. |
@@ -165,7 +165,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 
 | Practice question | Source contribution | FPF alignment | Disposition |
 |---|---|---|---|
-| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | Apply §4.5 to the consequences that could still change the decision. The missing-telemetry case demonstrates non-use. | **Adapt.** No universal cost scalar decides ontology truth. |
+| How should analysis effort be bounded? | Resource-rational cognition ties analysis to decision value under limited resources (Lieder & Griffiths 2020). | Apply §4.5 to the consequences that could still change the decision. When the distinction is clear and only evidence is missing, further typing will not settle the question (§5). | **Adapt.** No universal cost scalar decides ontology truth. |
 | How much model detail is useful? | Resolution is question-relative and balances decision distortion against parsimony (Merrick & Weyant 2019). | A working account is enough when alternatives cannot change the result or guarantee; consequence-changing cases reopen it. | **Adapt.** FPF preserves multiple direct ontological accounts under their applicable patterns rather than one resolution axis. |
 | Do different ontology questions need different methods and outputs? | Competency-question research distinguishes purposes and expected products (Keet & Khan 2024). | The four diagnostic loci and result dispositions keep domain, wording, typed, constructive, and return outcomes distinct. | **Adapt.** No mandatory competency-question artifact is imposed. |
 | When should a coarse account be refined? | Counterexample-guided abstraction refinement repairs only distinctions exposed by a consequential counterexample (Clarke et al. 2000, canonical verification lineage). | A grounded counterexample can trigger one application and reopen the smallest receiving claim. | **Comparator only.** Model-checking authority and tooling are not generalized to ontology. |
@@ -177,7 +177,7 @@ Ontology effort should scale with the consequence that changes. A subject-patter
 - **Consumes:** `A.7.CP` claim content when load-bearing; uses `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs the reasoning-basis account under §4.4.
 - **Coordinates with:** `A.7.2` when a material cross-pattern premise conflict is current; neither method is the other's parent or source of premise truth.
 - **Returns to:** direct relation, local system-role-kind, assignment, System, state, capability, Method, Work, responsibility, evidence, temporal, structural, and domain patterns for the claim being repaired.
-- **Uses for new framework-pattern or U-kind proposals:** `E.24` or `E.24.UK`, with `A.8` and `A.11`. A.7.1 itself admits neither; local kinds and relations retain their subject rules.
+- **For a distinction needed beyond this use**, apply the subject rule, A.8 and A.11. Use E.24 to decide whether to introduce a durable ontic, E.24.UK for a proposed public U-kind and E.19 for admission or refresh of a pattern. This analysis alone admits none of them.
 - **Preserves:** `A.7` Distinction and `A.22.CGUS` admission law.
 
 ### A.7.1:End

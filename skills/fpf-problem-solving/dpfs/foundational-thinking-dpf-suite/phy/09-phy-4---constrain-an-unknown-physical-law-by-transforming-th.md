@@ -41,7 +41,7 @@ Name what interacts, what is prepared, what can be exchanged and what response m
 
 Choose candidate quantities from that physical account. Explain how each quantity describes a participant, preparation or interaction. A.3.3.TR supports constructing a state that distinguishes different possible continuations; here the physical account supplies what retains and changes that state.
 
-Decide what kind of relation is being proposed. An instantaneous mean response `y=F(x)` assumes that the chosen current inputs determine that mean. Memory, unresolved states or several possible responses can require a history, additional state, a probability law or a relation admitting several outputs. MMP.10 and MMP.11 express those mathematical choices after the physical conditions are identified.
+Decide what kind of relation is being proposed. An instantaneous mean response `y=F(x)` assumes that the chosen current inputs determine that mean. Memory, unresolved states or several possible responses can require a history, additional state, a probability law or a relation admitting several outputs. MMP.10 and MMP.11 express those mathematical choices after the physical conditions are identified. If the inputs fluctuate and you need the mean response, average the conditional mean over their joint distribution where the mean exists. To use the response at the mean inputs instead, establish equality or bound the error for this use (§5.3, PHY.8 §4).
 
 Retain the status of the premises. A studied physical law, an idealization and a proposed hypothesis can all support reasoning, with different conditions on its use. Use the resulting conditional consequence when it already answers the present question.
 
@@ -68,9 +68,9 @@ Specify how inputs and responses transform. If x changes by T and y by U, a prop
 
 For a reversible symmetry of a relation R, the corresponding condition is `R(x,y) iff R(T(x),U(y))`. This permits constraining an account before choosing a direction in which to solve it.
 
-Derive the restriction. One useful move is to hold the input fixed under some allowed transformations. A unique response must then stay fixed. For several responses the allowed set may stay fixed while its members move. For a random response test the law, which can be invariant even when a realisation changes. Another is to compare inputs related by a transformation: a value chosen at one constrains the value at the other. MATH.13 develops these mathematical consequences once the physical action has been supplied.
+Derive the restriction. One useful move is to hold the input fixed under some allowed transformations. A unique response must then stay fixed. For several responses the allowed set may stay fixed while its members move. For a random response Y at x, compare the probability of each event in the transformed situation with the probability that U(Y) falls in that event in the original situation. These probabilities must agree under the proposed symmetry even when individual outcomes move. Another is to compare inputs related by a transformation: a value chosen at one constrains the value at the other. MATH.13 develops these mathematical consequences once the physical action has been supplied.
 
-For example, in three-dimensional space, rotations about a nonzero vector w leave w fixed. A vector response determined only by w and unchanged physical conditions must therefore lie along w: any perpendicular component would turn. Rotations between equal-length velocities then make the scalar coefficient depend only on their length. The physical work is establishing that no additional direction or state must also be supplied; :5.1 makes those assumptions explicit.
+Which directions survive? For an ordinary vector response in three dimensions, look for an axis of the preparation or a nonzero vector supplied as an input. Try a half turn about this axis or direction. Split the response into parts along and across that axis. The turn reverses the second part. If it fixes the entire preparation and all inputs relevant to a unique response, that part must vanish (§5.1). Repeat for every such axis. If two nonparallel axes both qualify, only zero lies along both. A second directional input can instead prevent the first turn from qualifying (§5.2). A mere change of coordinates gives no reason for the response to stay fixed in the laboratory.
 
 If a proposed input was held fixed even though the physical transformation changes it, restore that input and repeat the derivation. The anisotropic case in :5.2 shows how the changed argument opens additional response directions.
 
@@ -124,7 +124,7 @@ Now the body is oriented or the environment has an aligned surface. Include its 
 
 `F(Qw,Qn)=QF(w,n)`.
 
-A rotation fixing w can now change n. The earlier argument that fixed all inputs while rotating a perpendicular output component is no longer available.
+If w and n are not collinear, a rotation about w can change n. Fixing w alone then leaves the earlier argument incomplete. For nonzero w parallel or antiparallel to n, every rotation about w still fixes both inputs, so the force must still lie along that axis.
 
 To try a linear law, resolve w into its projection `(n dot w)*n` and the remaining perpendicular velocity. Try resistance coefficients `alpha+beta` along n and `alpha` across it. Adding the two opposing force contributions gives one possible family:
 
@@ -148,7 +148,7 @@ At equal concentrations `J(a,a)=0`. Particles can continue crossing both ways at
 
 Both `J(a,b)=k1*(a-b)` and `J(a,b)=k3*(a-b)^3` satisfy the interchange condition when their constants have the corresponding units. Symmetry has not chosen between them or determined their coefficients. Directional thermodynamic claims would additionally use the physical driving potentials and the applicable dissipation law.
 
-If the passage stores no particles, the mean particle numbers in the chambers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. For fluctuating concentrations use the average of `J(a,b)`. Evaluating a nonlinear flux law at the two mean concentrations can give a different result. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
+If the passage stores no particles and exchange through it is the only change to either chamber’s particle count, the mean particle numbers in the chambers satisfy `dN1/dt=-J` and `dN2/dt=J`, preserving their sum. For fluctuating concentrations use the average of `J(a,b)`. Evaluating a nonlinear flux law at the two mean concentrations can give a different result. If appreciable particles accumulate in the passage, include its particle number and separate inlet and outlet rates. The earlier two-chamber balance then omits a relevant participant.
 
 Exchange and particle balance, like rotation in the preceding cases, identify a family of admissible laws and the physical conditions under which it must be revised.
 
@@ -178,7 +178,7 @@ For the restriction being used:
 
 **Applying an instantaneous dissipation inequality to an energy-storing interaction.** Recover stored energy and the exchange balance. Temporary return of stored energy changes the instantaneous power without establishing an active energy source.
 
-**Using a balance with an omitted participant.** Accumulation in the passage changes the two-chamber balance in :5.3. Include the storage and its exchanges before computing the chamber changes.
+**Using a balance with an omitted participant.** Trace the quantity between the boundaries where you counted it. Account for any intervening storage, exchange or conversion before equating the transfers. In :5.3, accumulation in the passage changes the two-chamber balance.
 
 ### PHY.4:9 - Consequences
 

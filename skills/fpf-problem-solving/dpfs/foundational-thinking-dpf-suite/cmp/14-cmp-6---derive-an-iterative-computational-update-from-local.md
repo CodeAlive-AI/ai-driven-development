@@ -45,7 +45,7 @@ When the iteration serves a model or learner, retain its target through C.29.2 a
 
 #### CMP.6:4.2 - Construct local changes and their obtainable consequences
 
-Specify what may change at one step. Examples include flipping one binary choice, exchanging two assignments, updating a coordinate, adding a vector direction or replacing a violated part of a construction. MATH.10 supplies the comparison under admissible variation; the present task is to obtain a useful change by a finite computation.
+Which part of the comparison could a change affect? Trace that part to an adjustable decision. Hold the other decisions fixed and vary this one within the permitted operations. If a constraint blocks the move, work out what else could change to keep it satisfied. Try the linked changes as one move. Check the other constraints too. Specify what may change at one step. Examples include flipping one binary choice, exchanging two assignments, updating a coordinate, adding a vector direction or replacing a violated part of a construction. MATH.10 supplies the comparison under admissible variation; the present task is to obtain a useful change by a finite computation.
 
 Determine what information is available about a proposed change:
 
@@ -105,7 +105,7 @@ Choose a fixed step `0<eta<=1/L` and compute `x_(t+1)=x_t-eta*g_t`. Substituting
 
 Here `E[||g_t||^2 | H_t] <= ||grad J(x_t)||^2+v`; the zero conditional mean of the error removes its cross term. The term involving v allows for noise in the descent estimate. A realized update can increase J, and the displayed bound need not certify expected decrease close to a stationary point.
 
-For T such updates, sum the inequalities and use the lower bound. With a known `D >= J(x_0)-J_low`, the result is
+Average the inequality over the possible histories at step `t`. Averaging the conditional mean on the left gives `E[J(x_(t+1))]`. Sum over `t=0,...,T-1`. Each intermediate expected objective cancels against its occurrence on the other side. Bound the final one below by `J_low`, then divide by `eta*T/2`. With a known `D >= J(x_0)-J_low`, the result is
 
 `(1/T)*sum_(t=0)^(T-1) E[||grad J(x_t)||^2] <= 2*D/(eta*T) + L*eta*v`.
 
@@ -125,13 +125,13 @@ Select a progress argument appropriate to the state space and update:
 | A decreasing nonnegative integer potential | At most its initial value many decreases of at least one. | The potential's encoded magnitude can be large, and one iteration may be expensive. |
 | A contraction or another quantitative convergence relation | A finite error bound after a chosen number of updates. | An initial error bound where the estimate depends on it, a way to compute the required update and connect that error to the requested result. |
 | A descent estimate with a bounded-below objective | Bounds on accumulated improvement and, under appropriate assumptions, stationarity measures. | Convergence to one point or global optimality requires its own additional conditions. |
-| A conditional mean and second-moment bound for a noisy direction, with the smooth upper model | The finite expected stationarity bound in :4.3.2. | A warranted feedback law, admissible updates, step and sampling cost, and the stated output selection. |
+| A conditionally unbiased gradient estimate with bounded conditional mean squared error, the smooth upper model and an objective bounded below | The finite expected stationarity bound in :4.3.2 for the specified output. | Justify the feedback law. To set the budget, bound the initial gap above a lower bound on the objective and supply the upper model’s coefficient and the noise bound. Check the update, step size, sampling cost and output selection. |
 
 Use MATH.20 for the bound and MATH.21 for the convergence construction when needed. If each step improves but there is no useful stopping guarantee, return that limited procedure or change the method. Equal-value moves need their own cycle handling; strict-improvement reasoning does not cover them.
 
 #### CMP.6:4.5 - Choose a stopping test that supports the receiving answer
 
-Derive the test from the wanted conclusion. Checking every neighbour and ruling out improvement at each establishes local optimality for that neighbourhood. A residual threshold settles whether the residual is small enough. To infer how close the candidate is to a solution, establish a bound on distance in terms of the residual over the region in which the candidate lies. Small successive changes can result from a tiny step even while the candidate remains poor.
+Derive the test from the wanted conclusion. Checking every neighbour and ruling out improvement at each establishes local optimality for that neighbourhood. For a bound on the whole objective, try writing the inequalities that hold at a local stop. Can you combine them to bound every feasible alternative? Account for how often each contribution appears and which signs the comparison needs (§5.1). A residual threshold settles whether the residual is small enough. To infer how close the candidate is to a solution, establish a bound on distance in terms of the residual over the region in which the candidate lies. Small successive changes can result from a tiny step even while the candidate remains poor.
 
 For a constrained optimum, the full gradient need not vanish. Use the absence of a feasible improving variation, a suitable projected update or the relevant constrained condition. Report that condition at the scope it establishes.
 
@@ -205,9 +205,9 @@ Visible improvement can also be mistaken for sufficient progress. Retain the rel
 
 | Misstep exposed by the method | Consequence and repair |
 | --- | --- |
-| Turn an improving direction into an arbitrary finite step | The iterates can oscillate or diverge. Derive step extent or supply an adaptive rule with stated conditions. |
+| Turn an improving direction into an arbitrary finite step | The iterates can oscillate or diverge. For minimization, choose a feasible step whose upper bound beats the current value, or keep reducing a trial step until you establish feasibility and a decrease. Check when this search will finish and what precision it needs (§4.3). |
 | Stop solely because successive values barely change | A tiny step can hide a large unresolved error. Connect the stopping quantity to the result by a bound. |
-| Demand zero full gradient at a constrained optimum | On the stated interval the minimum at `x = 1` has derivative `−4`. Use feasible variations or the appropriate projected condition. |
+| Demand zero full gradient at a constrained optimum | At a boundary, directions of decrease may all be infeasible. Check the feasible variations or the appropriate projected condition (§5.2). |
 | Infer global optimality from a local stop | The neighborhood may miss a better distant candidate. Derive a global comparison or retain the local conclusion. |
 | Treat finite termination as a useful runtime bound | The finite state space or potential may be enormous. Account for encoded magnitude and work per step. |
 
@@ -233,7 +233,7 @@ For the smooth branch, compare a preset step with the upper-model or trial-contr
 
 For noisy feedback, :4.3.1 composes CMP.9's intervals with a finite-change decision and an error budget across adaptive proposals. It is the appropriate alternative when the receiving work needs a warranted decision about each accepted change. Its sampling can be expensive or leave equality unresolved. In :4.3.2, **adapt** the conditional expected-decrease argument and finite stationarity bound of [Bottou, Curtis and Nocedal, sections 4.1 and 4.3](https://arxiv.org/pdf/1606.04838) to obtain an executable noisy-direction procedure and its budget. This established mathematical line trades per-step improvement for an expected finite-output result. Exact information remains the simpler choice when it is affordable. Larger batches, better estimators or variance-reduction methods deserve comparison when they improve the same requested result per total work. A changed conditional mean, variance bound, feasible region or output selection reopens the affected argument.
 
-For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. For the cut in §5.1 flip a vertex with positive gain. To bound the final cut, sum the stopping inequalities over the vertices. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
+For a finite discrete neighborhood, direct gain calculation may be simpler than fitting a continuous model. At a local stop, write the inequalities for the permitted changes. Can you combine them into a bound on every competitor? Check the signs and how often each term is counted (§4.5). For the cut in §5.1 this is why the vertex tests together can bound the final cut. Revisit the chosen direction, acceptance or stopping rule when feedback, admissible moves or a required progress bound changes, or when another construction obtains the same required result at lower total cost.
 
 ### CMP.6:12 - Relations
 

@@ -108,7 +108,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 * `CHR.LegalityMatrix` *(admissible operations per scale type / unit / polarity regimes)*
 * `CHR.AggregationSpecs` *(when published, with typed aggregators or comparators, proof references and applicable editions, §4.3 S7)*
 * `UTS` publication bundle: Name Cards with designations under F.17/F.18, public-id continuity notes, and (when applicable) bridge and loss notes
-* RSCR artefacts: `RSCRTestId[]`, worked examples and their source/proof/measurement provenance, with applicable plane, path and policy pins
+* RSCR artefacts: `RSCRTestId[]`, worked checks, any illustrative examples and their source/proof/measurement provenance, with applicable plane, path and policy pins
 
 **Mandatory provenance pins (conceptual, notation‑independent):**
 
@@ -123,7 +123,7 @@ RSCRTriggerKindId.BaselineBindingEdit
 **S1 — Charter the measurement scope (scope anchor).**
 If the needed characteristics are not established, use `A.19.ECS:4.2` to derive them from the receiving use and consequential success/failure cases. `G.0:4.5.1` connects that construction to the frame’s comparison and evidence requirements.
 
-**What should count as one observation?** Trace one request, attempt or exposure from the point at which it qualifies for the measurement. Follow it even if no one can yet judge the result. Check when the result can be judged. Match the events to the same occasion under the counting rule, even if one order produces several attempts or one operation serves several orders. Trace how people or instruments would record it, including a possible interruption or retry. This can reveal both missing occasions and duplicate records. Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](../09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md#c16531---construct-the-measurement-relation) for the chosen quantity.
+**What should count as one observation?** Trace one request, attempt or exposure from the point at which it qualifies for the measurement. Follow it even if no one can yet judge the result. Check when the result can be judged. Match the events to the same occasion under the counting rule, even if one order produces several attempts or one operation serves several orders. Trace who or what would record it and how, including a possible interruption or retry. This can reveal both missing occasions and duplicate records. Recover the population from the work, the period and the inclusion rule. For a time to completion, trace the interval from the required start to readiness, including waits and allowing for overlap. For total staff time, add the time each person spent on the work. Count that time once even when their work serves several requests. Changing the time unit leaves both questions intact. [Derive what to observe](../09-part-c---kernel-extension-specifications/27-c-16---measurement-metrics-characterization.md#c16531---construct-the-measurement-relation) for the chosen quantity.
 
 Identify the exact declared CG-frame (the framing episteme). For this CHR work, state the bearer or bearers and identify each as an `entityOfConcern`. Also state the scope, any applicable qualification and evaluation windows, `ReferencePlane`, evidence basis, intended downstream use, currentness conditions relevant to that use, and any contested expression whose reuse may require an actual `F.9` relation. Output a design-time `MeasurementCharter` and `KindMap`.
 When the receiving use depends on currentness, apply B.3.4 to the exact claim and use. Retain any binding calibration, regulatory or qualification window; use `G.3:Ext.DecayWiring` when pinning a currentness or decay model or policy.
@@ -172,7 +172,7 @@ CharacteristicCard := ⟨
   Stability/Reliability notes,
   RoleDecls? := RoleDecl[] (wiring‑only; each role declaration names its governing pattern + required pins; see `G.3:4.5`),
   QD.Role? ∈ {Q, D, QD-score} (interop alias for `RoleDecl` with `GoverningPatternId = C.18`; see `G.3:Ext.QD_OEE_Wiring`),
-  Micro-examples (source/proof/measurement anchors; G.6 paths and lane tags when applicable)
+  Worked checks or references to shared checks, with illustrations as needed (source/proof/measurement anchors; G.6 paths and lane tags when applicable)
 ⟩
 ```
 
@@ -212,7 +212,7 @@ Represent the distinctions needed by the measurement. A scale type may be combin
 * **Cyclic:** state the period and principal interval. Recover from the use whether the direction matters and whether complete turns count. For two readings in the same half-open principal interval and a forward move of less than one turn, subtract the start from the finish and add one period if the difference is negative. To measure a reverse move of less than one turn, exchange the readings and use the same calculation for its length. For shortest separation take the smaller of the forward distance and its complement to one period. The end readings alone leave any extra turns unknown.
 
 **S5 — Define `CoordinatePolicy` (encodings without hidden cardinalization).**
-First identify the relation people can establish in the work, such as which deliveries arrived earlier. Trace how the measurement represents it and how a program encodes that value. Two deliveries in the same reported minute might have arrived in a definite order. Giving each its own code would distinguish the deliveries without telling us which arrived first. When a numeric encoding or embedding is used for convenience or tooling, CHR MUST publish the following information.
+First identify the relation the practitioner can establish in the work. Trace how the measurement represents it and how a program encodes that value. If distinct objects have the same reading, identify what the observation still lets you distinguish about them. Distinct identifiers alone cannot restore a distinction the measurement lost. To use their order, establish how they were assigned. When a numeric encoding or embedding is used for convenience or tooling, CHR MUST publish the following information.
 
 * Which relations the encoding lets a user recover and under what changes (the invariants), such as order alone, ratios, neighbourhoods in a topology or the cyclic order across the end of a period.
 * Which operations the user cannot justify with these codes.
@@ -222,7 +222,7 @@ Use the codes only for operations justified by those relations. A claim to stron
 
 **Can we still compare two groups on an ordinal scale?** Take two nonempty groups graded by the same rule on a finite, totally ordered scale. Suppose any common strictly increasing numerical coding is allowed. At each grade above the lowest, compare the fractions of each group reaching at least that grade. If A’s fraction is never smaller and is larger for at least one mark, A has the higher mean code under every allowed coding. This is first-order stochastic dominance. If all fractions agree, the distributions agree. If the leads change sides, the ranking by mean code depends on the coding.
 
-**Why these counts suffice.** Start everyone at the lowest code. For each step up add the gap between successive codes to everyone who reached that step. In a group mean that addition contributes the gap times the fraction who reached it. Every gap is positive. This proves the first comparison. Where the leads change sides, keep the other gaps fixed and increase the gap at a mark favouring A until A leads overall. Do the same from the original coding at a mark favouring B. Both rankings are possible. With further restrictions on the gaps, use only the permitted changes. None of these comparisons measures how much better anyone is.
+**Why these counts suffice.** Give every graded item the lowest code to start with. At each step up, add the gap between successive codes to the running value for every item that reached that step. In the mean this contributes the gap times the fraction of items that reached it. Every gap is positive. This proves the first comparison. Where the leads change sides, keep the other gaps fixed and increase the gap at a mark favouring A until A leads overall. Do the same from the original coding at a mark favouring B. Both rankings are possible. With further restrictions on the gaps, use only the permitted changes. None of these comparisons measures the size of a quality difference. To report this ordinal comparison, give the fractions reaching the marks and the ordering they support. Here we varied hypothetical codes to find out whether the order can change. To report an actual score, establish a scoring rule with its own grounds (A.18 §4.2, E.17 CC-MVPK-4).
 
 **S6 — Publish legality + guard surfaces (Guard Macros + LegalityMatrix).**
 CHR publishes a `CHR.LegalityMatrix` and a `CHR.Guards` surface that downstream operators can reference.
@@ -246,10 +246,10 @@ CHR may publish typed aggregation/comparison specs whose admissibility follows f
 Publish the CHR pack and associated Name Cards to UTS. Attach:
 
 * RSCR tests that check legality and guard coverage and reject illegal ops,
-* worked examples with recoverable source, proof or measurement grounds; G.6 paths when used or required,
+* worked checks and any illustrative examples with recoverable source, proof or measurement grounds; G.6 paths when used or required,
 * applicable currentness and refresh conditions, plus deprecations with lexical continuity.
 
-The pack supplies tests, examples and refresh conditions to the RSCR loop. `G.11` governs its orchestration.
+The pack supplies tests, their worked checks, any illustrations and refresh conditions to the RSCR loop. `G.11` governs its orchestration.
 
 #### G.3:4.4 - Interfaces (normative)
 
@@ -262,7 +262,7 @@ The pack supplies tests, examples and refresh conditions to the RSCR loop. `G.11
 | **G.3‑5 Define_CoordinatePolicy**   | Scale/Level + use‑case constraints                | `CHR.Coordinate[]` + legality annotations                        |
 | **G.3‑6 Publish_GuardsAndLegality** | Scale/Level/Coordinate set                        | `CHR.Guards`, `CHR.LegalityMatrix`                               |
 | **G.3‑7 Publish_AggregationSpecs**  | CHR set + legality hooks + (optional) metric refs | `CHR.AggregationSpecs` (+ proofs/refs + pins)                    |
-| **G.3‑8 Publish_CHRPack**           | all CHR artefacts + tests/examples                | `CHR Pack@CG‑Frame` + UTS rows + RSCR tests                      |
+| **G.3‑8 Publish_CHRPack**           | all CHR artefacts + tests, worked checks and any illustrations                | `CHR Pack@CG‑Frame` + UTS rows + RSCR tests                      |
 
 #### G.3:4.5 - Extensions (pattern‑scoped; non‑core)
 
@@ -395,7 +395,7 @@ An analyst wants to compare the observed sensitivity in two evaluation cohorts t
 
 A composer asks whether an archive offers both sparse and dense rhythms **per beat**, regardless of playback speed. Suppose two phrases each have two note onsets per beat. At 60 and 120 beats per minute they give 120 and 240 onsets per minute respectively. A descriptor that bins by onsets per minute could put them in different cells even though they have identical density for the composer's purpose. The phrases agree on this coordinate. Other descriptors can put them in different archive cells. An editor can use the onset rate to estimate how many cuts a minute might allow. To synchronize them, recover the event times.
 *System:* a quality-diversity search system supplies an archive or front. In the CG-Frame, that set is the source for a declared set-result outcome under `G.5`.
-*CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so archives are reproducible across runs and refresh can be triggered on edition changes. CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
+*CHR authoring:* declare which Characteristics play Q/D/QD‑score roles and pin the metric definitions (descriptor map, distance definition, method editions) so others can apply the same measurements and identify edition changes that call for refresh. To reconstruct the archive itself, recover its contents or enough to derive them under the retention policy, including the competing variants and any consequential order or tie choices (C.18 §§4.1, 4.3). CHR does not scalarize partial orders; set‑return semantics are pinned through `G.Core`.
 
 **AG‑4 — Library requests.** A reader waits from placing a request until the book is ready. Two staff members can prepare the book and arrange access at the same time. Starting both preparations together can shorten the wait while using the same staff hours. Changing minutes to seconds leaves the unit of observation unchanged. For a report on all requests placed this month, include requests still waiting at the end of the month. The time already spent waiting gives a lower bound on the eventual wait if the request is fulfilled.
 
@@ -426,7 +426,7 @@ CHR authoring is where many biases become “baked in” as measurement choices.
 | CC‑G3‑08          | `CHR.AggregationSpecs` are typed and legality-constrained, with grounds for combining contributions and accounting for overlap. Where Γ‑fold is required and no explicit override is pinned, cite `DefaultId.GammaFoldForR_eff` through `G.Core.DefaultGoverningDefinitionIndex`. |
 | CC‑G3‑09          | If any characteristic is intended for promotion into `CG‑Spec`, the linkage is explicit and edition‑pinned (no shadow ids). *(Governing definition: `G.0`; wiring via `G.3:Ext.CGSpecPromotionWiring`.)*                                             |
 | CC‑G3‑10          | UTS Name Cards exist for public ids minted or evolved by the CHR pack (designations under F.17/F.18 plus public-id continuity notes). *(Delegation target: `CC‑GCORE‑UTS‑1` via `CC‑G3‑CoreRef`.)*                                                                      |
-| CC‑G3‑11 | Worked examples and RSCR tests retain their source, proof or measurement basis, with G.6 path citations when used or required. They cover illegal-operation refusal, unit and scale constraints, polarity invariants and coordinate non-entitlements. |
+| CC‑G3‑11 | Worked checks, illustrative examples and RSCR tests retain their source, proof or measurement basis, with G.6 path citations when used or required. Use tests to cover illegal-operation refusal, unit and scale constraints, polarity invariants and coordinate non-entitlements. Use a worked example where readers need help recognising which check applies. One passage can serve both purposes. |
 | CC‑G3‑12          | Thresholds/guard‑bands are not embedded in CHR artefacts; they remain governed by CAL acceptance clauses (`G.4`).                                                                                                                        |
 | CC‑G3‑13          | When method‑role declarations are present (via `RoleDecls` and/or `QD.Role` alias), each declaration is **docked** to its governing pattern via a corresponding `G.3:Ext.*` module, and the edition and policy pins required by the governing pattern are surfaced to make downstream interpretation reproducible. *(QD/OEE governing patterns: `C.18` and `C.19`; wiring via `G.3:Ext.QD_OEE_Wiring`.)* |
 | CC‑G3‑14 | **Evidence wired.** Each `CHR.Characteristic` cites the grounds of its legality and guard claims through A.10 source/carrier references, or G.6 paths when shared path citation or a receiving contract requires them. The chosen representation preserves the actual claim and support relations. |

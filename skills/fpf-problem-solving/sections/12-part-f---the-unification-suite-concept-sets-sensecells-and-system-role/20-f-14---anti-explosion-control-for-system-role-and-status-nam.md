@@ -69,7 +69,7 @@ Use this sequence before minting a durable name or any supporting naming object:
 
 1. **Identify what the reader would name.** Start with the reader’s task. Distinguish a name for each of several values from a name for their governed relation or an independently admitted whole. For the latter, recover what makes the constituents one whole for this use. Trace the intended value to its exact kind and defining or constraining pattern. Separate genuinely different naming decisions. Ordinary wording can stay local.
 2. **Set the naming scope.** State the proposed use and effective naming rules (`ReferenceScheme`). A request for a name already in use can be answered from its naming settlement. When the choice is yours, test whether cases the proposed expression groups together require the reader to distinguish values. An independently selected `BoundedModelUseStructure` matters here only if its organization changes the naming use.
-3. **Select a sufficient treatment.** Try ordinary wording, an existing designation, an alias, a local expression, the subject pattern’s name or a current public row in the proposed uses. What will another author have to look up or explain again? What will someone have to maintain as a result? Try the names together in the same instruction and the same lookup. Can a reader still tell which value is meant? Use F.8 §4 to compare adequate choices over the expected repetitions and changes. Count any shared teaching or maintenance work once.
+3. **Select a sufficient treatment.** Try ordinary wording, an existing designation, an alias, a local expression, the subject pattern’s name or a current public row in the proposed uses. What will another author have to look up or explain again? What will someone have to maintain as a result? Try the names together in the same instruction and the same lookup. Trace each name through the local rules to the value and the grounds for that answer. Where possible, change what justifies one answer while leaving the other intact (§10.5). If the answers must coincide, check which rule establishes each and whether the wording gives access to both grounds. Use F.8 §4 to compare adequate choices over the expected repetitions and changes. Count any shared teaching or maintenance work once.
 4. **What does the next object add?** Resolve the `SchemeSenseCell` when the exact sense matters, including both ends of an F.9 test. Give it a separate address where needed. For a durable name, reuse the applicable F.18 settlement or record a new one in a NameCard. Try the later citation before adding a term row (F.17 §6). To establish availability for an audience, check E.24.PUB.
 5. **Use exact relations instead of fused names.** Bundles and incompatibilities among system-role kinds remain A.2.7 relations; assignment claims remain A.2.1.
 
@@ -142,13 +142,13 @@ A field is omitted when its object is not independently current; filling the rec
 
 #### F.14:7.2 - Reuse before minting
 
-Reuse only when the exact recovered value, kind, direct pattern, proposed use and admitted naming scope match. Before creating a card, cell, row, policy id or new U-kind candidate, ask which use ordinary wording or an existing designation would prevent, or which work a new name would save. Compare the burden of repeated explanation with that of introducing, learning and maintaining a name over [the same expected uses](12-f-8---mint-or-reuse-decision-for-a-name.md#f84---solution). Reuse available grounds for that decision.
+Reuse only when the exact recovered value, kind, direct pattern, proposed use and admitted naming scope match. Before creating a card, cell, row, policy id or new U-kind candidate, ask which use ordinary wording or an existing designation would prevent, or which work a new name would save. Compare the burden of repeated explanation with that of introducing, learning and maintaining a name over [the same expected uses](13-f-8---mint-or-reuse-decision-for-a-name.md#f84---solution). Reuse available grounds for that decision.
 
 Local-sense reuse does not imply sameness with another local sense; row reuse does not widen the row's admitted use.
 
 #### F.14:7.3 - Use relations among system-role kinds before hybrid kinds
 
-If the use requires assignments to several kinds together, recover the A.2.7 bundle condition and its holder-allocation rule. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
+Start with the contributions the job needs together. Which can one holder supply, how many different holders are needed and when? For assignments to several kinds together, recover the bundle condition and allocation rule in A.2.7 §4.5. If several independent judgements by holders of the same kind are due, retain that number and the independence condition in the receiving rule. Listing the kind once loses that distinction. If one kind requires a separately established qualification, recover that relation. If they must stay apart, recover the exact A.2.7 incompatibility.
 
 When checking actual assignments against one of these rules, identify their occurrences under A.2.1 and any applicable A.2.5 currentness condition. Use F.6 only when the receiving claim separately says that dated Work was performed under one of those assignments. When an assignment to one system-role kind may satisfy a condition written for another, use A.2.7:4.2 to establish in which direction and for which use that substitution holds. The relation expression assigns no system and does not become a new kind by name.
 
@@ -189,7 +189,7 @@ existingDesignationOrLocalExpression(v, u) is sufficient and no more burdensome 
   -> keep it. Use F.8 for the comparison and resolve exact cells for any separate semantic test.
 ```
 
-An obtaining `systemRoleKindBundleRelation(K1, K2)` does not by itself establish a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
+For a bundle involving `K1` and `K2`, take the set of kinds together with the rule for admitting assignments jointly (A.2.7 §4.5). Requiring one holder for both and requiring different holders give different rules for that same set. Neither arrangement by itself establishes a new `K1K2` system-role kind. Any such kind requires independent admission under A.2 with C.3.
 
 ```text
 statusVariant(S, windowOrValue)
@@ -258,7 +258,7 @@ Result:
 
 A plant team uses `Operator` for one local system-role kind. An access-control team uses `Operator` for one permission grouping. Recover both independently under their direct patterns; neither spelling nor organizational proximity makes them one value.
 
-If each expression serves its local readers at no greater total cost than the alternatives, keep both for those uses. Otherwise apply F.8 to the local choice. Where readers encounter both meanings, test the instructions they will use. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same person qualifies, can readers recover the grounds they need for each answer? Try a change to one assignment that the other rules permit. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
+Where readers encounter both meanings, follow the instructions they will use before deciding to keep both names. For example, use the duty rule and shift list to find who should respond and the access policy and relevant assignments to find who may open the file. Even when the same agent qualifies for both, check that each instruction leads to its own rule. Try changing one assignment if the other rules permit. Keep both names in their local uses if they still make the required distinctions and cost no more over the combined uses, counting shared costs once (§4). Otherwise apply F.8 to the choices still open. If a cross-local naming use needs a semantic correspondence, resolve the two exact F.17 `SchemeSenseCell` endpoints and test the proposed F.9 relation. Cite a Bridge only when its predicate obtains, then state the use direction, rule, tolerated loss, polarity, and reliance separately.
 
 A Bridge, NameCard, cell, or row imports no access permission as `U.SystemRoleAssignment`, capability, authority, or performed Work. Publish an F.17 row only when the public or durable reuse threshold independently holds.
 
@@ -268,7 +268,7 @@ A project says: "Vasya is an engineer, he works on musical robots, and he is als
 
 Result:
 
-* Ordinary prose may remain `robotics engineer and musician` or `engineer-musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
+* Ordinary prose may remain `engineer and musician` when the reader needs only an informal identification by occupation. If the reader needs to know who teaches the robots, retain that action and its performer. Create no Tech kind merely to explain the phrase, and do not require a `SystemRole` suffix in ordinary prose.
 * If the sentence supports a load-bearing FPF claim, apply E.10.ROLE and recover only the supported branch: for example, a local system-role kind and classification, an assignment occurrence, a capability, a participation or contribution relation, a Method or Work claim, or a finding that no pattern yet defines the needed claim. Do not infer two kinds from the two nouns.
 * Any claim about an engineering or music-teaching Method, robot-training Work, or performed music Work stays under its direct pattern and remains separate from the ordinary phrase. Such a claim does not by itself justify a system-role-kind name.
 * A durable qualified system-role-kind name becomes a candidate only after A.2 with C.3 independently admits that exact local kind through its candidate domain, operative work-facing membership condition, member/non-member boundary, and continuity rule.

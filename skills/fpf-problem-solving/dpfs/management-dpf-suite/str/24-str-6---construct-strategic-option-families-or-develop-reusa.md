@@ -35,7 +35,7 @@ Construct whole alternatives for a stated strategic question, or develop reusabl
 
 Use a direction from STR.5 or another sufficient source. State the result, recipient, situation, horizon and conditions that an option in this family must address. Recover continuing obligations and the question or decision the family will inform.
 
-Identify what each proposed option needs to supply the result to its recipient. A team may use a platform as its means, commission a provider to perform a service and rely on an adviser’s capability to interpret the resulting report. Explain how those contributions would work together. Try using the result of each proposal in the recipient’s work. Keep proposals in one family if each could deliver the result sought for that use on the terms that matter there, even if their implementations or additional benefits differ. Retain any result or means expressly commissioned. If only one proposal could meet the need in question and the other addresses a different need, distinguish the families before comparing the use of shared resources. In the SensorCo case, preparing a trial and improving the device compete for the same four engineer-days. The board can compare what allocating those days to either undertaking would make possible and what it would displace.
+Identify what each proposed option needs to supply the result to its recipient. Trace the delivery and use of the result. Explain how the required contributions work together. Try using the result of each proposal in the recipient’s work. Keep proposals in one family if each could deliver the result sought for that use on the terms that matter there, even if their implementations or additional benefits differ. Retain any result or means expressly commissioned. If only one proposal could meet the need in question and the other addresses a different need, distinguish the families before comparing the use of shared resources. When different families compete for the same means, compare what each allocation makes possible and what it displaces (§§5.1–5.2).
 
 #### STR.6:4.2 - Find and explain complete ways
 
@@ -43,7 +43,7 @@ First ask whether a relevant professional Method already obtains the needed resu
 
 If the way is unknown, search through the result and missing change, including neighboring practices. Recover what a found Method actually compares, transforms or makes possible. When a trial can inform the transfer, follow the relevant operations on available target material. Identify any step for which an input, relation or result is still missing.
 
-Propose the missing connecting action and explain why it could close that gap. Separate the source-supported operation from the new inference and name a plausible answer that would defeat the inference. A useful candidate might connect existing records before a known comparison can discriminate rival explanations. State what already supports the proposed operation in the target conditions and what remains untested.
+What could the recipient do or distinguish if the missing input arrived? Trace where that input could be obtained or where the distinction was still available (FPF C.39 §4.3). Propose a connecting action and explain how it could close the gap. Separate what the source establishes from what you infer here. Check whether a different account of the missing step could defeat that inference. If so, identify what could distinguish the accounts. See §5.3 for a comparison that depends on recovering earlier conditions. State what already supports the proposed operation in the target conditions and what remains untested.
 
 Follow an unresolved constituent contribution further only when a difference in how it is obtained could change the whole way's result, feasibility or burden. The answer may be an existing professional Method, an external contribution or another bounded construction question. Stop when the available results suffice for the next use, or identify the missing Method or support. If the search changes which contribution is worthwhile, return that finding to STR.5.
 
@@ -55,7 +55,7 @@ FPF C.39, *Find and Develop a Way to Obtain a Result*, helps investigate the mis
 
 FPF C.38, *Construct Comparable Ways to Obtain One Result*, supplies the same-result formation method when the alternatives mix unlike results or omit necessary work. Compare adequately specified ways on a common basis and identify any consequential gaps. If a direct professional result already answers this same question, reuse it without producing another account.
 
-Generate variants where a difference could matter to the receiving question. For example, customer-local provision and provider-assisted provision may differ in access, support and switching conditions. A human–AI combination belongs inside such a way with its actual contribution and checks, not beside whole ways as a technology label.
+Generate variants where a difference could matter to the receiving question. Try varying who supplies a contribution. Check what changes for access, support and switching (§5.1). A human–AI combination belongs inside such a way with its actual contribution and checks, not beside whole ways as a technology label.
 
 #### STR.6:4.3 - Expose joint conditions and the price of future exercise
 
@@ -63,18 +63,18 @@ For each retained option, ask who could exercise it, under which permission and 
 
 Examine dependencies across options. Several variants may need the same scarce team, customer agreement or platform. They can be genuine alternatives without being feasible together. Use STR.8 when the capabilities or business-model conditions an option needs are unclear. STR.14 can establish a conflict in simultaneous work and compare feasible responses.
 
-**When must we choose between ways of keeping an option open?** Start where the ways first require different preparations. Could the same agreement, work or reservation serve them up to when we will know which to use? If so, identify what remains to do then. Otherwise compare committing early, securing both preparations and changing the way we obtain the result. Two options we could choose between today may cease to be alternatives tomorrow if each needs a different booking now.
+**When must we choose between ways of keeping an option open?** Start where the ways first require different preparations. Which preparations would let us carry out each option after the decision? Look for one that works for all the options we promise to keep open. A different booking for each pair can still leave us without one for the whole set. From the proposed preparation check how each choice could be made and carried out in time (STR.4 §4.5). If it works, include the cost of the remaining work. Otherwise compare committing early, securing the required preparations together and changing the way we obtain the result. Two options we could choose between today may cease to be alternatives tomorrow if each needs a different booking now.
 
 Separate retaining an explanation from retaining a capability to act. Keeping rejected-design notes may be inexpensive. Preserving a working interface, contracted capacity or trained support can impose continuing cost. Include the contribution sacrificed to carry that option.
 
-#### STR.6:4.4 - Retain diversity for a stated future use
+#### STR.6:4.4 - Explore reusable material and decide which possibilities to keep
 
 When a useful next possibility requires developing material, begin with usable material, such as an editable design, a working operation with its inputs, or a retained intermediate result. Recover the conditions and permitted use needed for that change. An already selected contribution guides the examination; an unsettled receiving contribution does not prevent a bounded exploration of the material. FPF C.40, *Develop Branching Search from Reusable Material*, supplies this material-development Method across domains.
 
 1. To find a variation, examine what the material can do and, where known, how it was made. Try changing one input or setting, restoring something previously left out, combining it with another contribution or using it on a different task. Choose a feasible move and apply the relevant professional operation. State what it changes and what can be examined. If that operation is unknown, return to the bounded obtaining question in section 4.2; a proposed variation is not its performed result.
 2. Examine the resulting difference against the question and protected conditions. Keep intended properties separate from observed ones. A useful unexpected difference can support another continuation even when the variant is worse for today's comparison.
 3. Keep the reusable material and the settings, inputs or explanation needed for the justified next use. Include a failed or mixed result when it changes the next question. Preserve the original material when comparison or recovery needs it.
-4. Compare further work, inexpensive retention and stopping against the full burden and displaced work. Keep only the continuations that warrant that burden.
+4. Compare further work, inexpensive retention and stopping against the full burden and displaced work. Compare groups of continuations too. Which ones need each other, share a booking or preserve the same later choice? Where they share a booking, try releasing it. What work or future choice would become possible and what would we lose? Recommend keeping a combination when what it preserves warrants its full burden under the applicable priorities.
 
 The first result identifies the examined variation and an attainable next use, or explains why further exploration is unwarranted. If the variation suggests a different receiving problem, return that question to STR.5 or the needed C.40.PC inquiry. Until the contribution is qualified, the retained material is not yet a complete option family. Use section 4.5 when constructing problems and trying ways across them are both needed. An adequate existing way can be reused without entering either search.
 
@@ -82,7 +82,7 @@ Keep a possibility when its difference can matter to a plausible later choice, r
 
 Distinguish three questions before using an archive or front claim. What is worth retaining for exploration? Which candidates are currently non-dominated under a stated comparison? What should the chooser select? FPF C.18 governs the archive and front records when those claims matter; C.17 supports a claimed difference; C.11 governs local choice. State the retention or selection grounds if either conclusion is needed.
 
-For a small set, describe the alternatives and their retention reasons directly. First check that the direction itself qualifies. To establish that it is non-dominated, rule out any eligible rival in the stated comparison that is at least as good on every chosen characteristic and better on at least one (STR.9:4.2). A direction may merit further investigation while its standing is open. Funding joint use requires its own grounds and authority.
+For a small set, describe the alternatives and their retention reasons directly. When claiming that a direction is non-dominated, first check that it qualifies for the stated comparison. Then rule out any eligible rival in the stated comparison that is at least as good on every chosen characteristic and better on at least one (STR.9:4.2). A direction may merit further investigation while its standing is open. Funding joint use requires its own grounds and authority.
 
 Stop carrying a possibility when its plausible continuation no longer warrants the full burden. STR.7 can compare retention with a worthwhile experiment, but retention alone does not demand a test.
 
@@ -218,7 +218,7 @@ Generation can also overfit to the current comparison characteristics. Include a
 
 ### STR.6:8 - Common Anti-Patterns and How to Avoid Them
 
-**A result label mistaken for a Method.** “Diagnose the error” or “AI will explain it” hides how the result would be obtained. Examine how a relevant Method works. Use a target case where needed to identify a missing connecting action or premise.
+**A result label mistaken for a Method.** “Diagnose the error” or “AI will explain it” hides how the result would be obtained. Search by the missing change in the work. Follow a promising method from its inputs to the result it could supply (§4.2). Use a target case where needed to identify a missing connecting action or premise.
 
 **A tool priced against a service.** One estimate excludes checking and recovery. Work back from what the recipient must get. Where does each offer stop? Try moving the handover to cover any missing work (§4.2). Compare on the same terms and say what any remaining gap prevents you from concluding.
 
@@ -230,7 +230,7 @@ Generation can also overfit to the current comparison characteristics. Include a
 
 ### STR.6:9 - Consequences
 
-The next comparison receives adequately described candidate courses of action. Useful diversity survives with reasons, while unsupported readiness and hidden carrying costs become visible.
+A comparison can receive adequately described courses of action. Exploration can also reveal a difference worth pursuing before anyone knows which contribution to offer (§4.4). Useful diversity survives with reasons, while unsupported readiness and hidden carrying costs become visible.
 
 Completing options takes work and may reveal that an attractive direction has no presently attainable form. That result can justify narrowing or stopping.
 
@@ -254,7 +254,7 @@ Reopen this combination when a carrying cost, shared dependency, exercise delay 
 
 ### STR.6:12 - Relations
 
-STR.5 supplies a direction or receives a newly exposed problem/contribution question; C.40.PC supplies the needed problem inquiry. STR.6 returns explained option families, precise obtaining gaps, examined exploratory material or target-transfer results with qualified continuation reasons. STR.13 is used when the Method for performing the strategic search itself needs improvement, not merely because the subject's delivery Method is unknown. STR.8 answers a missing support question, STR.9 compares robustness and flexibility, STR.10 compares commitments, and STR.14 examines simultaneous demands. STR.7 is used only for a worthwhile proposed experiment or retention decision.
+STR.5 supplies a direction or receives a newly exposed problem/contribution question; C.40.PC supplies the needed problem inquiry. STR.6 returns explained option families, precise obtaining gaps, examined exploratory material or target-transfer results with qualified continuation reasons. STR.13 is used when the Method for performing the strategic search itself needs improvement, not merely because the subject's delivery Method is unknown. STR.8 answers a missing support question, STR.9 compares robustness and flexibility, STR.10 compares commitments, and STR.14 examines simultaneous demands. Use STR.7 to assess whether a proposed inquiry or the work of retaining a possibility would be worthwhile.
 
 FPF C.38 supplies whole same-result candidate formation. C.17 characterizes a supported difference, C.18 governs archive/front claims, and C.11 governs local choice. G.5 declares a selected-set result when that downstream use is needed; none of these results alone commits resources.
 

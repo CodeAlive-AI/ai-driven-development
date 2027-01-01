@@ -7,7 +7,7 @@
 
 Use this pattern when a proposed vote, financing, appointment or change of ownership depends on who can receive returns, cast votes, give consent or influence the outcome. It helps a governance practitioner explain those relations for a particular corporation and matter.
 
-Begin with the relevant holders and the rights attached to their interests. A current, sufficient ownership account can be used directly. The first useful result is an answer such as “the founder is entitled to 40% of this distribution and holds 400 of the 460 votes on this resolution. This borrowing also requires a separate class consent.”
+Begin with the relevant holders and the rights attached to their interests. A current, sufficient ownership account can be used directly. For the intended act, show what the relevant rights establish for the outcome in question and what still depends on another vote, consent or action (§§4.1–4.3). Section 5.1 shows how one holder can have a voting majority yet need another holder’s consent.
 
 ### CGOV.2:2 - Problem
 
@@ -29,7 +29,7 @@ For a legally defined control question, use that rule's criteria. For a practica
 
 #### CGOV.2:4.2 - Recover rights before calculating percentages
 
-Identify the relevant interests, their holders and the terms that affect this matter. Separate the registered holder from a person entitled to economic benefits or able to instruct the holder when that distinction changes exercise of the right.
+Identify the relevant interests, their holders and the terms that affect this matter. Who, if anyone, is registered as the holder? Who is entitled to the economic benefits, and who can instruct the holder? Where those answers differ, which rights and instructions govern the act in question?
 
 For each material interest, recover from its terms the rights that bear on this question. Examples include participation in a specified distribution, votes for this resolution, class approval, appointment or removal, transfer, or conversion. Record dates, expiry, default or conversion can change the answer. An unexercised option can matter to a future scenario without supplying present votes.
 
@@ -41,7 +41,7 @@ For the chosen matter, apply its voting or allocation rule to eligible rights. U
 
 Follow indirect relations one link at a time. Identify what each link transmits. Proportional economic participation, voting instruction, nomination and a veto are not interchangeable operations. When a coalition matters, distinguish an enforceable or otherwise established agreement from an assumed willingness to cooperate.
 
-Distinguish what holders can do alone or together. To establish that an outcome is attainable, trace a permitted route through the votes, appointments or consents it needs and show one way to secure them together. To test whether this holder’s support is necessary for an attainable outcome, specify what would count as support and try to reach the outcome without it. One such route disproves necessity. To establish necessity, rule out all such routes. To test whether the holder can block an otherwise attainable outcome, fix a course open to that holder and try to achieve the outcome through the others’ remaining choices. One course that defeats every permitted route suffices. To rule out that blocking power, show how the others could still succeed for each course open to the holder. That leaves a further question if the others need to secure the outcome without knowing the holder’s choice. They need one way to act on what they can tell in time that succeeds whatever the holder does. At each choice check what the participant knows and may do. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
+Distinguish what holders can do alone or together. To establish that an outcome is attainable, trace a permitted route through the votes, appointments or consents it needs and show one way to secure them together. To test whether this holder’s support is necessary for an attainable outcome, specify what would count as support and try to reach the outcome without it. One such route disproves necessity. To establish necessity, rule out all such routes. To test whether the holder can block an otherwise attainable outcome, fix a course open to that holder and try to achieve the outcome through the others’ remaining choices. One course that defeats every permitted route suffices. To rule out that blocking power, show how the others could still succeed for each course open to the holder. That leaves a further question if the others need to secure the outcome without knowing the holder’s choice. They need one way to act on what they can tell in time that succeeds whatever the holder does. For a decision in stages, a course can include a different response to each notice that reaches the holder in time. For a small number of choices, set out those responses, keeping the same response wherever the holder would have the same information. Apply the others’ rights to that plan. Repeat for the other permitted plans before ruling out a veto. If a coalition must secure the outcome, check its members’ instructions together on what each can tell by their own deadline. Under a majority of votes cast, voting against can stop a motion that would pass if the holder abstained. Defeating this motion may leave another route open. Influence over board membership alone does not establish power to decide a transaction.
 
 #### CGOV.2:4.4 - Return the decision-relevant account
 
@@ -78,7 +78,7 @@ A visible founder, large investor or state owner can attract a control label bef
 
 ### CGOV.2:7 - Conformance Checklist
 
-Does each percentage name what is allocated and its denominator? Are class rights, eligibility and material separate consents included? Does each control statement identify the outcome and mechanism it concerns? Are assumed cooperation and future rights distinguished from presently supported ones? Can the receiver see what the result permits them to conclude and what remains unresolved?
+Does each percentage name what is allocated and its denominator? Are class rights, eligibility and material separate consents included? Does each control statement identify the outcome and mechanism it concerns? Are assumed cooperation and future rights distinguished from presently supported ones? Derive the requested conclusion from those rights and rules (§4.3). If it depends on a further vote or consent, state what is already established and what could still change the answer.
 
 ### CGOV.2:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -100,7 +100,7 @@ Rights attach to interests and arrangements under conditions; a percentage summa
 
 The [OECD Corporate Governance Factbook 2025, chapter 3](https://www.oecd.org/en/publications/oecd-corporate-governance-factbook-2025_f4f43735-en/full-report/the-rights-of-shareholders-and-key-ownership-functions_b8fa461b.html) compares record dates, share classes, voting caps and other arrangements across jurisdictions. Sections 3.2 and 3.4 support choosing the applicable rights and denominator rather than assuming one share means one vote. The [G20/OECD Principles, II.E](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html) provides the related distinction between economic and voting rights.
 
-This pattern adopts their rights-sensitive approach and specifies the relation each calculation follows. An ordinary capitalization table remains sufficient when its holdings and terms answer the matter. Trace further when the result could change the conclusion. The comparative sources show where arrangements vary. For a claim about this corporation’s rights or informal control, use evidence about the corporation itself. Changed terms, holders, eligibility or the receiving control question reopen the affected calculation.
+This pattern adopts their rights-sensitive approach and specifies the relation each calculation follows. An ordinary capitalization table remains sufficient when its holdings and terms answer the matter. Follow up where required or where further evidence could change the conclusion or its grounds. The comparative sources show where arrangements vary. For a claim about this corporation’s rights or informal control, use evidence about the corporation itself. Changed terms, holders, eligibility or the receiving control question reopen the affected calculation.
 
 ### CGOV.2:12 - Relations
 

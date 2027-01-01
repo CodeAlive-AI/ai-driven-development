@@ -85,7 +85,7 @@ Update the result in its usual place. Correct or retire a cue that could mislead
 
 #### A.15.10:4.6 - Transfer the contribution to another performer
 
-Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Have the recipient use them. A brief explanation or a small continuation can expose a costly misunderstanding. Ordinary performance may already show enough.
+Supply the purpose, governing method, results, unfinished work, relevant conditions and permitted access to their sources. Trace a continuation under §4.1 using what the recipient can reach, interpret and do. If a task has to be resumed, carry it forward under §4.5. Where a possible misunderstanding could change the work, check what ordinary performance already shows. If still needed, a brief explanation or a small continuation can reveal the difficulty.
 
 **Whose choice must remain open?** If a particular participant must judge or learn, preserve their part in the work. To find out what they would try, keep their first attempt before offering a suggestion (A.15.9 §4.1). For an unprompted judgement, wait for that judgement too. If the suggestion has already been seen, establish what remained to choose. Even when working alone, rereading your own plan can remind you of a comparison you had already selected. Recovering it leaves open whether you would have spotted the need afresh.
 
@@ -153,7 +153,7 @@ External support is sometimes helpful and sometimes costly. Confidence that one 
 | Retain everything in a separate report | Preparation, reading and synchronization displace the work. | Keep only the threatened contributions in existing working material. |
 | Trust the old account as present state | A changed input, tool or physical condition invalidates continuation. | Inspect the dependencies that can change the next use. |
 | Restart all work after any doubt | Valid results and effort are discarded. | Return to the last reliable point and revise the affected part. |
-| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore that contribution and test understanding through useful continuation when needed. |
+| Equate delivery with a usable handoff | The receiver lacks a rule, access or capability needed to act. | Restore what is missing and derive the next step from what the recipient will have (§4.6). Use actual continuation to check understanding when needed. |
 
 ### A.15.10:9 - Consequences
 

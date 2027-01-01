@@ -113,9 +113,9 @@ Can the team test both connections without affecting ordinary work? The old pool
 
 In the first history both instances run h2/c2, can reach the database and pass the bounded test. The operator checks the identity of the serving instance for each test. If both tests had reached the first instance, the second would still need a result. Ordinary traffic continues on the old pool. The result for the two candidates covers the tested interaction. Address-form acceptance and permission to expose the change remain separate decisions.
 
-Now suppose the first instance passes and the request for the second times out. Readback finds h2 with c1 on the second instance and the database connection test fails there. The operator keeps ordinary traffic on the old pool. Before issuing another command, the operator checks the installer and its outstanding work for that target. The address test could also have changed a record. The operator checks the saved version and the service log. Here the timed-out test request can no longer write and the available history identifies every committed edit for this record and interval. None came from that request. A current value alone could also follow a later overwrite.
+Now suppose installation on the second instance times out after the first instance passes. Readback finds h2 with c1 on the second instance and the database connection test fails there. The operator keeps ordinary traffic on the old pool. Before issuing another command, the operator checks the installer and its outstanding work for that target. If an address test was also sent, account for that separate request. In a test timeout, establish whether the request can still write. Here it cannot, and the saved version and service log give a complete history of committed edits for that record and interval. None came from that request. A current value alone could also follow a later overwrite.
 
-Suppose the installer stopped before applying c2 and has no commands left in transit. The operator applies the authorized c2 correction to the second instance, verifies that the process loads c2 and repeats the connection and address tests there. If instead the installer is still applying c2, the operator can monitor that job and perform the same checks when it finishes.
+Suppose the installer stopped before applying c2 and has no commands left in transit. The operator applies the authorized c2 correction to the second instance, verifies that the process loads c2 and runs the connection and address tests there under c2. If instead the installer is still applying c2, the operator can monitor that job and perform the same checks when it finishes.
 
 A third possibility is that a recovery job has queued a return to c1. Reading c2 after the correction could then give only a temporary answer. Before crediting a continuing h2/c2 installation, establish that the old command has finished or can no longer take effect and check the resulting state. If only the first instance is usable, report that limit. Keep it for a narrower use only when its test, capacity and authorization cover that use. Removal or return of the other instance depends on the available recovery procedure.
 
@@ -146,7 +146,7 @@ Deployment tools encourage attention to their own job state. That can hide mixed
 | Misuse | Repair |
 | --- | --- |
 | Treat artifact promotion as deployment completion. | Establish which artifact and configuration are running and what the applicable deployment test shows. Recover missing evidence where possible. Deploy or correct the runtime when the required state is absent and the operation is authorised. |
-| Report requested configuration as effective configuration. | Query what the running process uses. |
+| Report requested configuration as effective configuration. | Establish which setting the running process used at the time in question, from a direct query or a report covering that process and time (§4.1). Keep any separately required readback. |
 | Restart the whole deployment after a timeout. | Resolve effects that could make the next step unsafe. Repeat only steps qualified for the remaining states and permitted on the target. |
 | Roll back binaries after incompatible data changes. | Establish the data recovery or forward repair available before relying on return. |
 
@@ -156,7 +156,7 @@ The pattern makes partial deployment visible and supports safer continuation or 
 
 ### SYSE.41:10 - Rationale
 
-Deployment creates or changes the target runtime. Moving an artifact or declaring desired state supplies only part of that result. Observation and a bounded task test establish what the change produced. Separating that result from application acceptance and release preserves the reach of its evidence and authority.
+Deployment creates or changes the target runtime. Moving an artifact or declaring desired state supplies only part of that result. Observations and a bounded task test can establish what runs and works on the target. To attribute that state to a particular change, trace the operation to its effects and account for other work that could have produced or replaced them (§4.1). Separating that result from application acceptance and release preserves the reach of its evidence and authority.
 
 ### SYSE.41:11 - SoTA-Echoing
 

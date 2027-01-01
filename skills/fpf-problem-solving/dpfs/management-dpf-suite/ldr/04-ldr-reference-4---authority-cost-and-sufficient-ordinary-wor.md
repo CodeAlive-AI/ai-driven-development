@@ -1,6 +1,6 @@
 ## LDR.Reference:4 - Authority, cost and sufficient ordinary work
 
-Start with the work needed now and the arrangements already capable of producing it. A competent lead who allocates resources, obtains help, listens, adjusts the plan and checks the result may already satisfy the need. Preserve that arrangement. Add negotiation, specialist inquiry, supported learning or proposal preparation only where its additional contribution is worthwhile.
+Start with the work needed now and the arrangements already capable of producing it. A competent lead who allocates resources, obtains help, listens, adjusts the plan and checks the result may already satisfy the need. Preserve that arrangement. Honour any requirement for consultation, negotiation, specialist inquiry, supported learning or proposal preparation. For additional work, weigh what it would secure against its cost.
 
 Compare the same receiving result over the same period. Include preparation, participation, representation, inquiry, implementation, help, waiting, supervision, maintenance and work displaced elsewhere. For an expert on standby, compare the windows that must still be reserved and the help actually used. Only time freed for other work counts as released availability. Standby cover can also enable another participant to contribute or keep work going through an absence. Where that matters, what could the participant do with the agreed help, or how would the others cover the missing work? To assess actual performance, check what each did and when help arrived.
 

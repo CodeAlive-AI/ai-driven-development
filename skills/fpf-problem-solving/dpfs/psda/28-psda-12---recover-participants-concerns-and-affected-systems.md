@@ -22,7 +22,7 @@ Use the account to judge whose circumstances and concerns affect the inquiry. If
 | concern | A source-attributed matter that a participant, represented person, duty holder, interest holder, or affected-System account makes material to the receiving use. Identify separately the evidence for its substance, priority or support by others when those claims matter. |
 | representation | A supported basis on which one participant speaks, reports, advocates, or acts for another System or constituency. Identify who or what is represented, and the basis and limits of the participant’s remit. |
 | participation condition | An access, timing, language, safety, capability, format, dependency, or other condition that changes whether a contribution can be made or relied upon. |
-| participation and concern account | The smallest recoverable account of current and missing participation, affected Systems, concerns, duties, interests, dissent, evidence, uncertainty, and next use for one bounded inquiry. |
+| participation and concern account | A concise, usable account of current and missing participation, affected Systems, concerns, duties, interests, dissent, evidence, uncertainty, and next use for one bounded inquiry. |
 
 ### PSDA.12:1 - Problem frame
 
@@ -55,11 +55,11 @@ Start with the question and the parties or Systems that could bear its consequen
 
 Use a current `PSDA.11` engagement question or identify the subject, recipient, intended use, horizon and relevant authority directly. Check whether an earlier account fits this inquiry. If the use or engagement is still unclear, use `PSDA.11` to bound it or state what remains undetermined.
 
-Identify whose circumstances, contribution, duty, interest or possible change could affect the answer. Distinguish what is already established from a possible effect and identify the evidence or assumptions supporting each. Ask separately what evidence a party could supply, whether they must have a chance to influence the proposal, and whether an actual answer or consent is required. Having the information already can settle the first question while leaving the others open. Use [PSDA.21 §4.2](37-psda-21---plan-whom-to-consult-before-giving-advice.md#psda2142---whose-contribution-could-we-need) to work back from what the person must still be able to change, including what to look for in the first place.
+Identify whose circumstances, contribution, duty, interest or possible change could affect the answer. Distinguish what is already established from a possible effect and identify the evidence or assumptions supporting each. Ask separately what evidence a party could supply, whether they must have a chance to influence the proposal, and whether an actual answer or consent is required. Having the information already can settle the first question while leaving the others open. Use [PSDA.21 §4.2](37-psda-21---plan-whom-to-consult-before-giving-advice.md#psda2142---whose-contribution-could-we-need) to work back from what that party must still be able to change, including what to look for in the first place.
 
 #### PSDA.12:4.2 - Discover affected Systems before equating them with participants
 
-Start from the change the inquiry concerns and what would count as a material consequence for the question or decision at hand. Follow the use of the affected service into the work of its recipients, including people who did not participate. Work back from the need as well. Consider who might never get through to the service under one arrangement or who might bear a burden without using it. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
+Start from the change the inquiry concerns and what would count as a material consequence for the question or decision at hand. Follow each relevant connection or shared resource to the next person or System. What could change for them even if they took no part in the inquiry? Where a service is affected, follow its use into the work of its recipients. Work back from the need as well. Consider who might never get through to the service under one arrangement or who might bear a burden without using it. Consider whether the same service total could conceal a different allocation of help, access or delay. A question about one possible bearer can close with one supported path. For a complete list, establish which bearers the criterion includes and why the remaining ones are outside it. An adequate common bound may settle that none qualifies. Use an existing affected-System account or `A.1.CSD` where the relevant paths still need investigation. Distinguish a possible consequence from evidence that it occurred.
 
 An affected System may be a participant, be represented by a participant, or have no feasible participation channel. Participation can reveal a bearer or path, but it does not prove System construction, a relation occurrence, a consequence, or authority. For a claim that a particular relation held, use the applicable relation criteria and evidence. If that finding suffices, stop there. For a count or a particular occurrence use [A.6.REL §4.2](../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/12-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md#a6rel42---apply-the-receiving-use-test). The same participants can take part on several occasions. See §§5.1–5.2.
 
@@ -73,7 +73,7 @@ Establish representation when the finding relies on someone speaking or acting f
 
 Record each material concern in ordinary language with its holder or source and what it could change in the answer or in which consequences should be examined.
 
-Establish what the concern is about before joining it to another under the same term. Identify the work, its limits and what would count as completion for each reported result. Can the results occur separately? If so, which is required for which further use? Trace the dependency before transferring a conclusion about one to another. When several questions concern different properties of the same identified object, keep the common reference (§5.4).
+Establish what the concern is about before joining it to another under the same term. Ask what each speaker could check, change or rely on. For a job, identify its scope and what counts as completion. For a right or capability, who holds it, over what, on what terms and when? For a record, what does it report and how was it made? Try keeping one claim true while another fails. What connects the two in this setting? Establish which result is needed for which further use, and whether it suffices. A change in one property alone need not mean there are two objects. When several questions concern different properties of the same identified object, keep the common reference (§5.4).
 
 Use this recovery where ambiguity changes the inquiry; identify who or what may bear the consequence and how the bearer relates to the object being discussed. Distinguish the following claims.
 
@@ -85,7 +85,7 @@ Use this recovery where ambiguity changes the inquiry; identify who or what may 
 
 Keep minority and unresolved positions visible. Facilitation can make a contribution intelligible. Establish any claim of consensus, truth, priority, permission or authority on its own grounds.
 
-#### PSDA.12:4.5 - Return the smallest explicit account
+#### PSDA.12:4.5 - Return a concise account that supports the inquiry
 
 | Result position | Required content |
 | --- | --- |
@@ -115,7 +115,7 @@ The practitioner can report who participated, who or what could be affected, whi
 
 For the emergency investment board's pre-season pump decision, the team begins with the `PSDA.11` engagement. Operations and finance staff are available, but district residents, emergency responders, maintenance contractors, downstream ecology staff, and people with limited mobility may bear different consequences.
 
-An `A.1.CSD` pass distinguishes observed basement flooding and pump downtime from possible displacement, access failure, downstream transfer, and ecological change. The team attributes each resident contribution by district and channel and checks the scope of the association’s mandate before speaking of wider representation. Emergency responders hold operational knowledge and duties but do not thereby own the investment choice. A no-new-purchase concern remains visible beside capacity, equity, maintenance, safety, and environmental concerns.
+The team follows the proposed discharge downstream to find whose premises or habitat might be exposed. It uses maintenance and incident records to distinguish observed basement flooding and pump downtime from possible displacement, access failure, downstream transfer and ecological change (`A.1.CSD`). The team attributes each resident contribution by district and channel and checks the scope of the association’s mandate before speaking of wider representation. Emergency responders hold operational knowledge and duties but do not thereby own the investment choice. A no-new-purchase concern remains visible beside capacity, equity, maintenance, safety, and environmental concerns.
 
 Residents who cannot attend evening meetings describe the obstacle. The team still lacks evidence on mobility services. The concerns already justify comparing several formulations (`PSDA.1`). Consensus and a choice of pumps remain open.
 

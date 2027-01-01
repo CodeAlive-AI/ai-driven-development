@@ -43,9 +43,9 @@ Identify the contribution the recognition concerns. Match credit to the individu
 
 Start from the work to be recognised. When its benefit to a recipient matters, use the available evidence or ask what became easier, clearer or possible and which part helped. A specific answer, a corrected explanation, preparation, translation, coordination or patient clarification can matter more than the most visible performance.
 
-Match the evidence to the claim. For credit based on use, establish what the recipient did with the contribution. To credit someone with preventing a particular loss, trace what they did to the point where the loss was averted. Work out what would have happened without that contribution, allowing for other checks or remedies. Credit prevention only if the loss would otherwise have occurred. Evidence that the contribution reduced a risk can support that narrower claim even when the loss might never have occurred. Where the later outcome is unknown, thank the person for the contribution you can identify and leave the later question open (§5.1).
+Match the evidence to the claim. For credit based on use, establish what the recipient did with the contribution. To credit someone with preventing a particular loss, trace what they did to the point where the loss was averted. Work out what would have happened without that contribution, allowing for other checks or remedies. To say the loss would have occurred without this contribution, rule out an effective substitute in that comparison. When several participants independently detected the same problem, credit the work each did even if another check would have prevented the loss. Evidence that the contribution reduced a risk can support that narrower claim even when the loss might never have occurred. Where the later outcome is unknown, thank the contributor for the work you can identify and leave the later question open (§5.1).
 
-Separate performing, developing and preparing the work. Trace each claim of credit to the part the person supplied and its connection to the result. A team acknowledgement can be appropriate when the rules and evidence concern the group. Identify individual contributions when the claim or award turns on them.
+Separate performing, developing and preparing the work. Trace each claim of credit to what the contributor supplied and how it affected the result. What, if anything, did a helper decide for them? A team acknowledgement can be appropriate when the rules and evidence concern the group. Identify individual contributions when the claim or award turns on them.
 
 Distinguish useful effort from a successful result. A careful attempt can expose why a proposed approach will not work. Explain that value without relabelling the attempt as successful implementation. Conversely, extensive effort alone does not make incorrect advice fit for reuse.
 
@@ -75,7 +75,7 @@ Work back from the intended benefit to the response that could deliver it. For e
 | Access to a useful activity or resource | State what is offered, obtain the provider's commitment and make the participation and selection conditions understandable. | The person lacks needed preparation, the resource is unavailable or the selection would remove access someone is already entitled to. |
 | A material benefit | Choose something the recipient can use, explain any terms and provide it without an unannounced obligation. | Receipt creates expense, unsuitable conditions, disclosure or a burden greater than its value. |
 
-Make the meaning of any title or credential recoverable. If the audience could read it as evidence of competence or decision authority, establish that basis or narrow the claim (§5.1).
+Read the title or credential with the award terms its audience can obtain. Could someone earn it without the skill or decision authority it seems to certify? If so, name the work it does recognise. Establish any stronger claim separately (§5.1).
 
 When an opportunity also calls for work, establish whether the person wants that work and can prepare for it. Agree its scope, time and support. Check that declining it leaves the credit already earned intact (§5.3).
 
@@ -87,7 +87,7 @@ Check the receiving path for a material benefit. Can the person attend the event
 
 Use a recurring arrangement when contributions are repeatedly missed or a shared award needs consistent treatment. Begin with the useful work being recognised and the reason the arrangement is needed. Retain ordinary personal acknowledgement alongside it.
 
-Explain how a contribution becomes known, who examines it and what the recognition means. Use examples to show how the person doing the work, a collaborator or a recipient can bring preparation, correction and quiet help to notice within their permissions. Allow time for the effect being recognised to become visible. Where one group receives the more promising cases or sees others’ attempts first, compare work of similar difficulty with similar access to earlier attempts. Look for what each group did before seeing another answer. Where these influences cannot be separated, leave the skill difference open.
+Explain how a contribution becomes known, who examines it and what the recognition means. Trace a contribution back from its use. Who could attest to the preparation, correction or quiet help that made it possible? Give the contributor, a collaborator or a recipient a way to reach the judge with what they can report within their permissions. If it is hard to tell whose work a report supports, show how the claims differ (§5.1). Allow time for the effect being recognised to become visible. Where one group receives the more promising cases or sees others’ attempts first, compare work of similar difficulty with similar access to earlier attempts. Look for what each group did before seeing another answer. Where these influences cannot be separated, leave the skill difference open.
 
 If nominations or peer responses are used, ask for a concrete account of the contribution and its value. Popularity can help locate a candidate contribution, but it does not supply its correctness or receiving effect. Where a decision-maker has a relevant interest, apply the award’s rule. An independent decision needs a qualified independent judge. When a disclosed interest is permitted, tell the people relying on the award.
 
@@ -181,7 +181,7 @@ An ordinary thank-you can rely on a known episode. A public competence claim, sc
 | Attribute joint authorship or development to the presenter on the strength of the presentation alone | Establish who presented for a presentation credit. For credit for the underlying result, recover the joint or individual work the award recognises and apply its terms. |
 | Make every acknowledgement public | Choose the audience with the person's circumstances and preferences in view. |
 | Promise an introduction or learning place without its provider | Obtain a bounded commitment and feasible access first. |
-| Treat popularity or message volume as contribution quality | Inspect the contribution and its use; revise the misleading incentive. |
+| Treat popularity or message volume as contribution quality | Compare contributions that earn the same count. Could one solve the problem while the other leaves it open (§4.4)? For credit in a particular case, inspect the work and its use. Revise a misleading incentive. |
 | Turn recognition into a new unpaid obligation | Agree new work separately and respect a refusal. |
 | Replace owed payment or missing support with appreciation | Fulfil the obligation or obtain the missing provision. |
 

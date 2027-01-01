@@ -8,7 +8,7 @@
 
 Use this pattern when you know which property an action depends on and need to decide where to check or protect it. What could still change after a successful check? At what point would it be too late to prevent the effect?
 
-Work back from the action. Could the item be replaced, its properties change or a permission expire before use? Find a point where a qualified check can still guide that action, or arrange to preserve the property until use.
+Work back from each action that relies on the property. Where could the item be replaced, the property change or permission expire, even during use? Place checks or protection so that the property holds when needed or a permitted response can still take effect in time (§4.2).
 
 The first result is a design for checking or protecting the property. Identify the subject, the operation, what each outcome means and who can respond to failure or uncertainty. When the rule or the authority to decide is in doubt, settle that question with its source. A release decision belongs to the holder of release authority.
 
@@ -41,7 +41,7 @@ Use SYSE.4 for the relation between evidence and the engineering claim, and SYSE
 
 **Find the interval the check has to cover.** Start with the first action that relies on the property. Trace the subject back through its production, transfer, installation and any alternative or recovery route. Where could the property change, a different item be substituted or the permission to use it expire? On each route identify the steps and intervals in which this can still happen. Can it happen right up to use?
 
-Now trace the response forward. Who receives the finding and when can they act on it? Include the time to interpret the finding and intervene. If they would learn of a failure too late, move the check earlier and protect the remaining interval, hold the action until the result is known or change how the work is done. Where the property can change during use, trace a loss into the work it would interrupt. Take the earlier limit imposed by that work or by the applicable rule. Try a loss just after an observation and include the wait for detection, reporting and correction. Check the longest delay still possible, including a missed or delayed observation where allowed. A design that prevents the loss may be needed.
+Now trace the response forward. Who receives the finding and when can they act on it? Include the time to interpret the finding and intervene. If they would learn of a failure too late, move the check earlier and protect the remaining interval, hold the action until the result is known or change how the work is done. Where the property can change during use, trace a loss into the work it would interrupt. Take the earlier limit imposed by that work or by the applicable rule. Try a loss just after an observation and include the wait for detection, reporting and correction. Cover all possible delays, including a missed or delayed observation where allowed. If delays can approach a strict time limit, check whether any can reach or exceed it. A design that prevents the loss may be needed.
 
 An earlier observation can still settle the question. Establish continuity of the relevant property for the item in use. If the property changes, use a qualified relation for this item, configuration and interval to bound its later value. Compare the whole resulting range with the receiving limit. If the range straddles a limit, find out which values can actually occur or obtain a better observation. An expiring permission has its own period of validity. Identify any question still open before relying on the result.
 
@@ -79,7 +79,7 @@ For consequential reliance, also inspect whether the controlled property can cha
 
 Return the placement, mechanism, outcome interpretation, applicable conditions and remaining gaps. Safety or compliance claims that rely on the control require their own domain evidence; placing the check is not that qualification.
 
-Use qualified evidence for the checker and for the connection between its observation and the dependent action. For a condition that can change during use, establish whether the response arrives in time. If a material failure mode remains untested, choose an exercise that addresses it, such as a substitution after an early pass, a change in applicability or another permitted entry to the same action. Use trials permitted by the domain. Where a direct trial would be destructive or hazardous, use an adequate safe substitute when needed. A desk walkthrough can test the proposed logic. To rely on the implemented control, use evidence of its operation and the domain property it is meant to establish.
+Use qualified evidence for the checker and for the connection between its observation and the dependent action. For a condition that can change during use, establish whether the response arrives in time. If the evidence leaves a consequential failure mode open and an exercise could settle it, or if a test is required, choose an exercise that addresses it, such as a substitution after an early pass, a change in applicability or another permitted entry to the same action. Use trials permitted by the domain. Where a direct trial would be destructive or hazardous, use an adequate safe substitute when needed. A desk walkthrough can test the proposed logic. To rely on the implemented control, use evidence of its operation and the domain property it is meant to establish.
 
 ### SYSE.28:5 - Archetypal Grounding
 
@@ -124,7 +124,7 @@ Teams often place controls where tools make them easy rather than where the prop
 | Misuse | Repair |
 | --- | --- |
 | Check early and assume the property survives every later step. | Identify later changes and cover the actual receiving subject. |
-| Run the same check at every step. | Separate distinct questions and reuse a matching result through protected transformations. |
+| Run the same check at every step. | Separate the questions each check answers. Before dropping a check, establish what the earlier evidence still warrants for this use (§4.3) and whether the check itself is owed. |
 | Checker failure means pass. | Preserve missing evidence and follow only an authorized fallback or stop. |
 | A green badge grants release authority. | Return the bounded evidence to the actual decision holder. |
 

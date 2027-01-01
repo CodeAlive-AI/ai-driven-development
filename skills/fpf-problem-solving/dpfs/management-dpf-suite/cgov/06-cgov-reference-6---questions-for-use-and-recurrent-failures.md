@@ -4,7 +4,7 @@ Before relying on a connected result, ask:
 
 - Is the proposed act attached to the correct corporation and applicable rules?
 - Do the participants have the required powers and eligibility, with cumulative conditions retained?
-- Has each needed contribution reached its recipient in a usable form and at the required time?
+- For a proposed act, can each recipient obtain and use the needed contribution in time? For a completed act, what establishes that it reached them as required?
 - Does the conclusion stay within the advice, observation or comparison that supports it?
 - If the assignment includes implementation, has the relevant act or provision occurred?
 - Does a failed result require another inquiry, a targeted correction, a different arrangement or a stop?

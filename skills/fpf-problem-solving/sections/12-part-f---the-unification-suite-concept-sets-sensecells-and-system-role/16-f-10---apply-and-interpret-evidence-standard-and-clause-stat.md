@@ -8,11 +8,11 @@
 
 **Use this when.** Use F.10 when a receiving use depends on a status word and its exact value, governed target, scope, window, source, rule, or use is still implicit.
 
-Evidence can support a selection decision and still leave a question of fulfilment open. For example, a dashboard marks a service as eligible and the operator cites an approved monitoring method. What did the operator promise the customer? Which result would establish that the operator kept that promise?
+Evidence can support a selection decision and still leave a question of fulfilment open. See §5.1 for the difference the agreed terms can make to the use of one figure.
 
 **Primary EntityOfConcern.** One status-use relation connects an admitted bearer and an admitted target, which may be the same governed object, with one local status value, one ClaimScope/use scope, one validity window and one intended receiving use. F.10 does not define or create the target and does not turn a display, source, list membership, approval act, evaluation rule, result, or evidence item into the status-use relation.
 
-**First useful move.** Ask what decision or report the status must support. Which object and conditions does the governing rule cover? Recover the result needed for that target, then interpret the local status for that use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
+**First useful move.** Ask what decision or report the status must support. Which object has the status (the bearer)? What does it concern (the target), and under which conditions? Recover any result needed for that target, then interpret the local status for that bearer and use. A request for the meaning of a displayed label can finish with its source-local definition (F.0.1).
 
 Recover the rule application and result when they are used. Identify dated evaluation Work separately only when that history is current and independently admitted under A.13/A.15.1.
 
@@ -51,7 +51,7 @@ A compact status label is useful and easy to misread. The same label often hides
 
 **What must the recipient establish or decide?** Look for the rule that would give the status its effect here, for example in the accepted terms or the procedure for the decision. Check whether it specifies the subject, the cases to include, the period and the result to use. What could change the answer or its grounds while the displayed value stayed the same? Follow the displayed entry to its source and the procedure for assigning it. Compare that procedure with the rule the recipient must use. If you start with the rule, trace its required inputs to the results for this subject.
 
-**What would the proposed feature enable?** To establish the proposal’s status, find the rule for assigning that status and check what the relevant source or authority has actually proposed or decided (§4.1). For a claim about its usefulness, identify who would use the feature and what they are trying to achieve (E.10 §0.2b.1). Trace or sketch their work up to the point where the feature could help. Try the step on paper without it. Look for what would fail or cost more. Even if the user succeeds, trace who else would gain or lose from the change. Compare what the step needs with what other means could supply. Check this account with those affected or against evidence of the intended use. If someone requested the feature, compare their request with that account. When designing behaviour, [express the intended use in a test programme](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse24---solution). The test says how the system should respond in the situation you specify. Whether it captures the use is a hypothesis. Revisit the hypothesis when the users’ aims or the circumstances of use change (E.10:0.2b.1).
+**What would the proposed feature enable?** To establish the proposal’s status, find the rule for assigning that status and check what the relevant source or authority has actually proposed or decided (§4.1). For a claim about its usefulness, identify who would use the feature and what they are trying to achieve (E.10 §0.2b.1). Trace or sketch their work up to the point where the feature could help. Try the step on paper without it. Look for what would fail or cost more. Even if the user succeeds, trace who else would gain or lose from the change. Compare what the step needs with what other means could supply. Use the known steps and constraints to show what changes with the feature. For a claim about actual needs or effects, use available evidence first. Consult those affected where their answers could settle an outstanding question. If someone requested the feature, compare their request with that account. When designing behaviour, [express the intended use in a test programme](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse24---solution). The test says how the system should respond in the situation you specify. Compare the situations and responses the test covers with those the use calls for. Could the system pass while failing the user, or fail despite meeting the stated need? Where the intended use is still conjectural, keep the conclusion conditional. Revisit the comparison when the users’ aims or the circumstances of use change (E.10:0.2b.1).
 
 **What follows if the result falls short of what was specified?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
@@ -81,7 +81,7 @@ A local status value is designated through an exact F.17 `SchemeSenseCell`:
 <EffectiveReferenceScheme, LocalExpression, LocalSenseClaim>
 ```
 
-An F.18 NameCard may govern its selected public designation. An F.17 row may collect one or more cells for a named unification use; one-cell rows are valid. Neither the cell, card, row, spelling, nor family membership applies the value to a target.
+An F.18 NameCard may govern its selected public designation. An F.17 row may collect one or more cells for a named unification use; one-cell rows are valid. To assign the value to a bearer with respect to a target, recover the rule and the facts it requires. The designation and its place in a family or row alone cannot settle that judgement.
 
 One `StatusUseRelation` candidate names:
 
@@ -107,7 +107,7 @@ StatusUseRelation:
   NotCarried:
 ```
 
-For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support applying `V` to `T`; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
+For an F.10-family status, `StatusUseRelation(B,T,V,G,W,U)` obtains only when: `B` and `T` resolve to admitted governed objects; exact cell `V` has the required F.10 family/local sense under its effective ReferenceScheme; the family-specific source and any direct result/evaluation basis support assigning `B` the status `V` with respect to `T` under the governing rule; `G` and `W` bound that application; and `U` is the named intended use without a stronger inference.
 
 Apply the rule that assigns the value. If it states only prerequisites, find what else settles the assignment. When deciding facts are missing, withhold the verdict that depends on them. Report what is established and what remains to be checked. Use `Pending` or `Inconclusive` only when the rule for that value applies. If the rule makes submission of a record part of the promise, check delivery of that record separately from the event it was meant to document.
 
@@ -122,7 +122,7 @@ A distinct C.2.1 status-assertion episteme states affirmative or negative polari
 Use this order:
 
 1. identify what the recipient must establish or decide and use the governing clause or question to select the target and the scope of the assertion;
-2. recover the target's identity and direct governor;
+2. identify the object whose status is at issue (the bearer) and what the status concerns (the target). When these differ, recover the rule and facts connecting this bearer to this target. Could a different bearer have another status for the same target? Identify the target’s own governing rule.
 3. recover any measurement, formal, causal, conformance, diagnostic, comparison, acceptance, clause evaluation, gate, assurance, permission, or decision result under its own pattern;
 4. identify the C.2.1 episteme that states that result;
 5. resolve the local status expression to its exact F.17 cell and F.10 family;
@@ -234,7 +234,7 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If the outages overlapped even for part of the hour, the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+Now set aside the reported service figure. Suppose we have only the channel records. Under a different July clause, the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If the outages overlapped even for part of the hour, the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 
@@ -266,7 +266,7 @@ F.10 addresses five recurring biases:
 * **family/bridge explanation bias:** a family edge, shared spelling, row, Card, or Bridge replaces the exact interpretation relation and rule; and
 * **system-role drift:** an evidence, status, standard, or clause use is treated as proof that its bearer is a `U.System`, has a local system-role classification, or holds a system-role assignment.
 
-Recover the target and direct result. What rule assigns a status to that target? Apply it before relying on a display or using the status for another purpose.
+Which object has the status and what does it concern? If the bearer and target differ, check what connects them. Apply the rule for assigning that status to this bearer with respect to this target, using any direct result it requires, before relying on the display or considering another use (§§4.2–4.3).
 
 None of those use facts establishes System admission, a local system-role classification, or an assignment. Recover System admission and any local system-role classification separately. If an assignment is claimed, identify its obtaining occurrence and declared species, with the independently admitted System as holder.
 
@@ -296,7 +296,7 @@ None of those use facts establishes System admission, a local system-role classi
 | `Validated -> approved -> compliant` | One label carries evidence, standard, clause, and release status. | Split the target/result/status occurrences; add exact Bridge, interpretation relation, evaluation work, and rule only where current. |
 | Approved method means SLO satisfied | Design approval becomes runtime result. | Keep MethodDescription approval, method enactment, runtime result, and clause evaluation separate. |
 | Evidence status as domain result | `Measured`, `Corroborated`, or `Refuted` replaces measurement, proof, causal, or diagnostic result. | Recover the direct result and result episteme first; evidence status only classifies evidential standing for the named use. |
-| Status defines target | A `Ready` or `Approved` row is treated as constituting a service, method, clause, person/team state, or product. | Recover target identity under its direct governor before status application. |
+| Status defines target | A `Ready` or `Approved` row is treated as constituting a service, method, clause, state of a performer, or product. | Recover target identity under its direct governor before status application. |
 | Status badge or list membership as use | Display, list, or row membership is treated as source, status application, gate passage, or reliance. | Recover assertion/source and the separate actual receiving-use relation. |
 | Clause-less compliance | *Compliant* is asserted without an exact clause, target, rule, scope, conditions, and window. | Recover the clause and direct evaluation result. |
 | Bridge-free roll-up | A dashboard aggregates local labels as global synonyms. | Establish the rule by which the component results support the displayed conclusion and check its conditions. Use F.9 when a separate correspondence between local meanings is needed. |
@@ -307,7 +307,7 @@ None of those use facts establishes System admission, a local system-role classi
 
 ### F.10:9 - Consequences
 
-F.10 requires relation recovery before status can be relied on. The user names exact target/result, local value, scheme, scope, window, source, rule, and use so the status label does not stand in for any of them.
+F.10 requires relation recovery before status can be relied on. The user identifies the bearer, the target and any required direct result, local value, scheme, scope, window, source, rule and use so the status label does not stand in for any of them.
 
 Teams can compare statuses across disciplines, explain why a status was asserted or rejected, locate bridge/interpretation loss, and stop a display from becoming target truth, permission, assurance, gate passage, or work evidence.
 
@@ -315,7 +315,7 @@ The extra work is obtaining each consumed domain result from its subject pattern
 
 ### F.10:10 - Rationale
 
-Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when target, direct result, local sense, scope/window, source, evaluation rule, and intended/actual use stay visible.
+Status words sit at the meeting point of evidence, norms, and action, so they are tempting shortcuts. The shortcut remains safe only when the bearer, target, any required direct result, local sense, scope, window, source, governing rule and intended or actual use stay visible.
 
 The three status families—`EvidenceStatus`, `StandardStatus`, and `ClauseStatus`—support quick recognition without constituting a common result algebra.
 

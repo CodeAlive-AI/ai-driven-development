@@ -10,7 +10,7 @@ Use this pattern when a claim about an assembly, its architecture or its assuran
 
 **First useful move.** Take the conclusion or decision at issue. In the design, records or argument, follow a step needed to reach that conclusion. What connects it to earlier work or to another part? Try changing what the connection carries or when it holds. For a supply, trace the input back to its source and try dropping or delaying it. Follow the consequences for the result and its grounds. Check which relations could carry the effect (§§4.2–4.3). For instance, if a supplier stops approving releases, will the team also lose an input it needs to test them?
 
-**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover.
+**What this buys.** You can tell which dependency a change removes and what the remaining arrangement can still supply. Use §4.4 to check a handover, find missing inputs or test whether new operations can replace the old ones.
 
 **Not this pattern when.**
 
@@ -101,16 +101,18 @@ Acyclicity, reachability, cutsets, weak links and flow are properties to examine
 | a result used in further work | who produced it, who used it, in which work and by which method. Establish separately who chose the rule or could change it. | E.18.NET §4.7, A.22 §4.5 |
 | representation, dashboard, digital twin, or architecture description | description or representation relation. Establish physical or epistemic parthood separately if the use requires it | `C.2.1`, `E.17`, `C.30.AD`, `C.30.AD.BA` |
 
-#### B.1.1:4.4 - Graph Checks Are Conditional
+#### B.1.1:4.4 - What Can We Still Produce? Conditions for Graph Tests and Replacement
 
 Apply a graph test only where its correspondence holds. Adjacency alone establishes no parthood. Separate paths imply independence only under a rule that warrants it. A planned step gives no evidence of execution by itself. Whole reidentification needs B.2, and an architecture claim needs the holon, selected structure and architecture relation.
 
-**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? For example, a supplier approved proposals and provided expected answers for testing. Waiving approval lets the proposals through. If the service ends, where will the expected answers come from? Even with the answers, obtaining a test report differs from obtaining a pass.
+**What could we still produce without the supplier?** Trace a required result back to the operations that can produce it. Which inputs does each operation need **together**? Keep alternative ways separate. Can the successor carry out each proposed operation with those inputs? If you waive an approval, check which inputs the approver also supplied and whether they remain available. For the loss of a supply when an operation stops, see §5.3. Distinguish obtaining a finding from obtaining a favourable one.
 
 **What can we build from here?** Take finitely many reusable inputs, products and operations. Include versions and origins that affect use. Given the inputs together, an authorised performer can always make the product. Results stay available together and extra items cannot interfere.
 
 1. Mark what the intended maker can use at the start. When all inputs of an operation are marked, mark its product. Keep the first justification for each mark. If one construction suffices, stop at the goal and follow the marks back. For a large collection count missing inputs per operation. Process each first mark once, including initial ones. With lists of uses, one visit per input occurrence suffices. Mark products of operations with no inputs at the outset.
 2. To rule out a construction, include all permitted operations and continue until nothing new follows. Any first missing product in a construction would have had all its inputs marked. A cycle alone gives no first product.
+
+**Could we make the means of production too?** For each proposed operation that needs a means we lack, put the availability of that means among its inputs. What would make it usable here? Trace the work of obtaining it, including any conditions of access, qualification or installation. Under the same assumptions, add those operations and try the construction again. Every new mark still has a way of obtaining it from earlier ones. If making a tool requires that tool in working order, look for a different way to start. If you invent another operation, reconsider any impossibility that depended on the previous list being complete.
 
 **Can we preserve every construction's result?** Suppose a future job can supply exactly the inputs of any old operation and request even an intermediate result. Use the same meanings for inputs and outputs. Treat a standing supply as an operation with no inputs. Write `N(I)` for everything the successor can obtain from its standing supply and inputs `I`. For each old operation `I → y`, test `y ∈ N(I)`. A failure with all permitted ways considered gives a lost job. Success on every operation suffices. In any old construction substitute the new ways in the order the old results became available.
 
@@ -180,7 +182,7 @@ The shop foreman needs to know whether this bracket can go to paint. In the rout
 
 ### B.1.1:9 - Consequences
 
-The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
+To find out what a change leaves possible, try to build the required results using the remaining inputs and operations (§4.4). Preserving a particular result can be easier than replacing each operation throughout its range. The same representation can support several checks when users can recover the relation meant in each. To explain what the whole depends on, show these meanings in the diagram or alongside it. The cost may include separate views, a C.29 comparison or investigation of a previously hidden supplier.
 
 ### B.1.1:10 - Rationale
 

@@ -22,7 +22,7 @@ Do not use OPS.5 to design a queue or buffer policy, identify or exploit the cur
 | eligible demand | An identified call for service or other contribution that may be considered for current admission. For an incident or continuing situation, identify the response or readiness at issue (OPS.1 §4.1). Identify the demand claim and the subject it concerns separately. Eligibility makes it a candidate for this decision, not a permitted start. |
 | option or request | A possible demand item presented for consideration. Its presence in a list or account creates no right to admission. |
 | admission decision | A bounded decision about whether an identified demand item may enter the selected current coordination account under stated criteria, limits, horizon, and authority. |
-| admitted item | Eligible demand whose admission conditions obtain for the stated configuration and horizon. Admission permits a further start decision under its conditions; it does not establish start or result. |
+| admitted item | Eligible demand that has entered under an effective admission rule or decision for the stated configuration and horizon. Admission permits a further start decision under its conditions; it does not establish start or result. |
 | deferred item | Demand not admitted now, with the observation, condition, horizon, or changed fact that would make reconsideration useful. |
 | rejected item | Demand declined for this operating use, with its reason and any receiving return that another owner can answer. |
 | returned item | Demand for which a named missing, stale, unsupported, or externally owned condition prevents this admission decision. |
@@ -70,7 +70,7 @@ For every item under consideration, state the demand subject, claimant or source
 
 #### OPS.5:4.3 - State criteria, non-negotiable conditions, and the explicit-start limit
 
-Record the conditions on which admission depends. Identify the item and what the proposed start must supply. Check its readiness, evidence, permissions, performer and access against that use. Apply the specialist conditions, commitments, capacity, resource access and concurrency or start limits to the work already active and all proposed starts together. Secure the capacity against competing starts and recheck the limits when a start takes effect.
+Record the conditions on which admission depends. Identify the item and what the proposed start must supply. Check its readiness, evidence, permissions, performer and access against that use. Which starts could follow from admitting these items? Apply the specialist conditions, commitments, capacity, resource access and concurrency or start limits to work in progress together with each combination of starts you would leave open. Two jobs admitted now may have to start in turn. If so, what keeps the second from starting too soon, even automatically? Secure the capacity against competing starts and recheck the limits when a start takes effect.
 
 Judge readiness for the proposed consuming operation, not for every eventual use. `OPS.8:4.2` supplies receiver-ready work; `OPS.13:4.2` connects preparation to a promised result. Recover the applicable prerequisites and the evidence or authorized source that can confirm them. Name the start bound's unit, interval and counting rule, including how safe stops and suspended work count. A supplied justified bound can be applied here; deriving its value is a capacity or policy question.
 
@@ -114,13 +114,13 @@ At 09:50 the field contact becomes unavailable. The next live I73 verification i
 
 #### OPS.5:5.2 - Public-hospital emergency-care operation
 
-An emergency-care operating function decides whether work on a patient’s case may start. It considers current observations, bed availability, service horizons, clinical and operating evidence, and the permissions the work requires. The qualified clinical service determines clinical priority and may use the patient’s waiting time as evidence.
+The clinical service has already set priority for a patient. A bed appears free on the board. Check whether it is available to this case for the work due now and who can allocate it. A decision about allocating it leaves clinical decisions with the clinical service.
 
 If a required condition is missing, such as consent, clinical evidence, competence, a medical safety judgement, privacy protection or statutory permission, the result names that blocker and its owner. Operations neither supplies treatment authority nor overrides clinical judgement. Return the disposition the case warrants under the rule. An authorized admission, a deferral for lack of an available slot or a justified refusal can each settle the admission question. Request a missing specialist result when that result could change the disposition or is separately required.
 
 #### OPS.5:5.3 - AI-assisted software operation
 
-One software operation considers user issues, agent episodes, candidate changes, harness and tool access, traces, test results, human decisions, and release commitments. The authorized decision maker uses current context and tool capacity, concurrency, integration burden and required evidence to decide what may start.
+Two proposed checks need the same exclusive test environment. The service may admit both but permits only one to run at a time. Establish which check may start and what releases the environment for the other.
 
 A model score, available agent, free context window, generated patch, or scheduled episode does not by itself establish admission, permission, performed Work, or release. The result admits only the exact bounded Work whose identity, conditions, evidence, access, authority, and start limit obtain; it identifies deferred and returned items with their conditions for reconsideration, and gives the grounds for any rejection. Security, software assurance, provider capability, agenthood, and release authorization remain direct specialist returns.
 
@@ -176,9 +176,9 @@ The four dispositions prevent the false binary “start or lose”. Direct rules
 
 ### OPS.5:11 - SoTA-Echoing
 
-The question is which prepared work may start now. The serious comparator is competent policy-governed pull. The [Kanban Guide 2025.5](https://kanbanguides.org/the-kanban-guide/2025.5/) already provides explicit workflow policies and active-work control; TameFlow's preparation account adds useful-package readiness and distinguishes optional from committed demand. OPS adopts these contributions.
+Which demand can we admit now, what else must hold before a start and what happens to the rest? The serious comparator is competent policy-governed pull. The [Kanban Guide 2025.5](https://kanbanguides.org/the-kanban-guide/2025.5/) already provides explicit workflow policies and active-work control; TameFlow's preparation account adds useful-package readiness and distinguishes optional from committed demand. OPS adopts these contributions.
 
-Apply both approaches to section 5.1. Using a capable pull policy, the coordinator can identify the free slot, preserve the WIP bound and admit I73-D under the authorized exception. E18 then starts the work. The possible residual is narrower: the fixture readiness required for R42-T9 differs from the safety decision required for release, and the operating coordinator cannot manufacture the latter. Sections 4.3–4.6 distinguish those consuming uses, apply the existing bound and return S19 to its owner while retaining permissible work. If the incumbent's policies and records already do this, they are the adequate admission arrangement.
+Try the current policy where two proposed actions need different permissions, or several admitted jobs cannot start together. Can participants tell what each may start, which condition is missing and who can supply it (§§4.3–4.6)? Apply both approaches to §5.1. Using a capable pull policy, the coordinator can identify the free slot, preserve the WIP bound and admit I73-D under the authorized exception. E18 then starts the work. The possible residual is narrower: the fixture readiness required for R42-T9 differs from the safety decision required for release, and the operating coordinator cannot manufacture the latter. Sections 4.3–4.6 distinguish those consuming uses, apply the existing bound and return S19 to its owner while retaining permissible work. If the incumbent's policies and records already do this, they are the adequate admission arrangement.
 
 The addition costs a check of current prerequisites and permission, an exact return for a missing condition, and follow-up on deferred demand. Where eligibility rarely changes and one authority already covers the operation, a separate per-item OPS form costs more without altering starts. Reuse the existing policy and item record; do not duplicate its queue history. Where multiple authorities or prerequisites differ by action, that bounded work can prevent a ready-looking item from acquiring a permission it lacks.
 

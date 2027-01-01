@@ -13,11 +13,11 @@ Use this pattern during assembly of accepted changes into a candidate FPF, DPF, 
 
 Use it especially when a publication form is replaced, split, merged, added, retired, or assigned another bounded use. A clean build, matching source files, or a readable candidate cannot answer the second question.
 
-The primary reader is a framework maintainer or integrator preparing one candidate publication. The primary `EntityOfConcern` is one candidate FPF, DPF, or LPF edition being assembled for one declared publication use. The method returns a preservation conclusion about that edition. Files and build results are construction means or evidence.
+The primary reader is a framework maintainer or integrator preparing one candidate publication. The primary `EntityOfConcern` is one candidate FPF, DPF, or LPF edition being assembled for one declared publication use. The method establishes whether the edition incorporates an accepted contribution, preserves a predecessor’s uses, or both, as requested. Files and build results are construction means or evidence.
 
 **Begin here.** Identify the edition and the publication question. For incorporation of a named contribution, follow its meaning into the expressions and receiving uses on which that conclusion depends. For predecessor preservation, compare the expressions whose continuity is claimed. For a full edition these sets cover the candidate, all accepted contributions and its predecessor under the declared publication use.
 
-The first result is a preservation conclusion for the declared use. It names losses, repairs, accepted content changes or retirements, unexpected additions, blockers, and unresolved correspondences or content decisions. Keep the complete comparison checkable. Ordinary retained content needs no positive prose row.
+For incorporation, report what the intended reader can recover from the assembled edition, what it means and enables, and what is missing or unresolved (§4.2). For predecessor preservation the conclusion names losses, repairs, accepted content changes or retirements, unexpected additions, blockers, and unresolved correspondences or content decisions. Keep the complete comparison checkable. Ordinary retained content needs no positive prose row.
 
 A maintainer can incorporate an accepted change while preserving unrelated predecessor content and assess a changed form while distinguishing the form, carrier, edition, and content.
 
@@ -86,9 +86,11 @@ For the commissioned comparison, identify the following inputs. A full edition u
 
 Complete the accepted input set for the declared assembly or comparison. Start from the decisions that established what to include, amend or leave out. Trace each accepted change to its sources and each contribution you propose to include back to those decisions. One decision may cover only part of a file.
 
+For predecessor preservation, establish the extent of the earlier publication for the commissioned use independently of the list of changes. Start from what was issued to each audience, including material they could consult separately. Which earlier expressions have no counterpart even proposed for them? Check for a decision about each missing form and account for its content (§4.4). If the evidence cannot establish which expressions the publication included, state the limit on the comparison.
+
 If one source contribution changes a public entry, required input, result, field meaning, action order, stop, return, or another consumed interface, either include the affected public entries and direct consumers in this candidate or leave that contribution out until they can be updated with it. To find them, trace what changed to the tasks that use it and to the people or systems performing them. Follow the earlier instructions for those tasks, including summaries and examples that relied on the former rule without citing it (E.8 §4.1.2).
 
-For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, follow the former reader’s path through the candidate with the information and help now available. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
+For either comparison, recover the reader’s assigned work independently of the candidate wording. For incorporation, follow the accepted contribution into the use it was meant to serve. For preservation, take each starting point the declared use covers. Wherever the predecessor gave someone with that preparation a way to do the work, show how the candidate still does so with the information and help available in time. A different route can suffice. If one agent serves several roles, what information can it carry between them? At each choice use only what the participants making it can obtain and retain in time. Which cases must each treat alike? Check that their choices work together throughout those cases. If they must be able to choose between forms independently, include the resulting combinations. To establish a loss of that ability, rule out the available alternatives from the same start. Check separately whether the candidate now licenses an error the predecessor excluded. This applies to a one-to-one replacement as well as a split or merge. A new audience or a new commission calls for its own usability judgement.
 
 Before assigning a receiving passage, recover the content architecture that makes that receiver appropriate. Method placement and architectural-account placement answer different questions.
 
@@ -141,7 +143,7 @@ For comparable text expressions, deletion and replacement spans expose independe
 
 For a card, diagram, retrieval form, or another expression without shared span coordinates, inventory the claims or selected structures required for the declared use. Use the FPF pattern that defines or constrains that form and, when applicable, `C.33` to state captured and lost structure or `C.34` to state a bounded structural correspondence.
 
-Traverse the entire predecessor inventory. Where several entries together supported an inference or action, try it again with their proposed counterparts and the help now available (§4.1). For each named item of content or selected structure, record one outcome:
+Traverse the entire predecessor inventory. Where several entries worked together, trace the inference or action from one start through the proposed counterparts (§4.1). Check that the premises can hold together and that choices entrusted to the reader remain available until they fall due. For each named item of content or selected structure, record one outcome:
 
 - matched by content or selected structure in one or more named candidate expression parts;
 - intentionally changed or retired by an accepted content decision;
@@ -201,7 +203,7 @@ Use this pattern for accepted-source incorporation or a judgement about continui
 
 **One form split into two.** One predecessor pattern-text form is split into two candidate forms. The accepted split decision names all three expressions. The complete predecessor inventory allocates a shared working-situation claim to both candidates, three predecessor claims to one candidate pattern card, and one obsolete tool instruction to an accepted content-retirement decision.
 
-A predecessor non-use warning appears in neither candidate. Retiring the old form does not retire the warning, so the missing line blocks preservation until the warning is restored or its content change or retirement is accepted.
+The predecessor warns readers when the method does not apply. Check both new entries at the point where readers decide whether to proceed. A different instruction that lets them recognise the same exception in time preserves the predecessor warning’s use. Here neither entry does so. The split authorised no change to that use. Report the loss. It blocks the preservation claim until repaired or until an authorised decision changes or retires that content.
 
 **Architecture diagram.** One FPF architecture-diagram form is replaced one-to-one by a candidate diagram for the same orientation use. The diagrams have no useful line diff. The maintainer uses the FPF pattern that defines or constrains that diagram form to select named framework parts, dependency edges, and legend distinctions for the inventory. They use `C.33` to record captured and lost structure and `C.34` to record the declared correspondence.
 
@@ -240,7 +242,7 @@ The sources below come mainly from software transformation, merge analysis, and 
 | `CC-PFIP-5` Pair eligibility established | Every one-to-one pair has the same declared use plus retained form identity or an accepted one-to-one continuity decision. |
 | `CC-PFIP-6` Complete inventory selected | Each pair uses a complete inventory selected through the FPF pattern that defines or constrains the form, or through another accepted comparison basis. |
 | `CC-PFIP-7` Non-text structure handled | A non-span form uses content or selected-structure correspondence chosen for the declared use. Visual or carrier similarity remains only supporting evidence. |
-| `CC-PFIP-8` Predecessor inventory covered | Every named item of predecessor content or selected structure is matched, intentionally changed or retired by an accepted content decision, accidentally lost, or blocked. |
+| `CC-PFIP-8` Predecessor inventory covered | Every named item of predecessor content or selected structure is matched for the reader’s declared use (§§4.1, 4.3–4.4), intentionally changed or retired by an accepted content decision, accidentally lost, or blocked. |
 | `CC-PFIP-9` Candidate additions classified | Candidate content or selected structure without predecessor correspondence is classified as an accepted or unexpected addition. |
 | `CC-PFIP-10` Split and merge allocation complete | Every split or merge traverses every named predecessor inventory across named candidate expression parts even when a narrower pair survives. |
 | `CC-PFIP-11` Form and content decisions separate | Every form retirement, split, or merge has separate outcomes for the content expressed by the predecessor form. |

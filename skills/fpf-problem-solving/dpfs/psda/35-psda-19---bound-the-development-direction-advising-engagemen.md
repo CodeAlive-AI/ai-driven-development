@@ -28,7 +28,7 @@ The adviser needs a bounded relationship in which service competence, participat
 
 | Force | Tension |
 | --- | --- |
-| Recipient and sponsor | The person paying may have legitimate interests without being entitled to every assessment or choice. |
+| Recipient and sponsor | The sponsor may have legitimate interests without being entitled to every assessment or choice. |
 | Help and autonomy | An adviser must offer a useful return without taking the recipient's or another authorized participant's decision. |
 | Breadth and competence | Development questions cross practices; coordinating their results does not qualify the adviser to perform every assessment. |
 | Transparency and confidentiality | The recipient needs intelligible grounds while protected information retains its disclosure limits. |
@@ -43,7 +43,7 @@ Establish the development-advice question and the conditions under which the adv
 
 Use an adequate existing engagement question, or use [PSDA.11 — Bound the Decision-Support Engagement and Authority Boundary](27-psda-11---bound-the-decision-support-engagement-and-authorit.md) to establish the missing part. State whose development is at issue, what contribution or decision the advice serves, the horizon and the return sought now.
 
-Identify who is preparing the advice and who receives it. Development-direction advising here requires a distinct recommending performer. A recipient may also hold the subsequent choice under the applicable authority. A team can receive advice from an internal specialist.
+Identify who is preparing the advice and who receives it. Development-direction advising here requires a distinct recommending performer. A recipient may also hold the subsequent choice under the applicable authority. A team can receive advice from an internal specialist. Trace whose next action the advice would inform. A description of prospective users can guide a provider’s design without supplying grounds for advice to any individual user (§5.4).
 
 A consultant can supply this advising contribution or perform a different professional operation. Establish the actual contribution before treating the title as a promise of advice, learning or target performance. Library.Reference:9.2.2 supplies the shared comparison of recipient and helper contributions.
 
@@ -107,9 +107,9 @@ PSDA.14 supplies the bounded recommendation when that question is current. The l
 
 #### PSDA.19:4.7 - Return the boundary and preserve actual closure duties
 
-Lead with the help available and its main limit. For each recipient, derive what may be disclosed from the purpose of their involvement, the agreed service and the authority for that disclosure. Check what outstanding work or access survives closure. Where the sponsor and the person receiving help differ, state separately what each can expect.
+Lead with the help available and its main limit. For each recipient, derive what may be disclosed from the purpose of their involvement, the agreed service and the authority for that disclosure. Check what outstanding work or access survives closure. Where the sponsor and the recipient of help differ, state separately what each can expect.
 
-**What choice can the client make after the help ends?** In career coaching or consultation, work with the client to clarify the problem, the change sought and the expected consequences of the proposed course. Which part of the next decision does the client want to handle personally? Work through what they can recognise, compare and reconsider with the support they will still have. What change would prompt them to revise their choice or seek help again? If independent judgement is at issue, let them try before suggesting the comparison. For help afterwards, take one expected benefit and follow it back to the work it needs. Try losing an opportunity to do that work. Look together for another occasion or identify which part of the advice now lacks grounds. Distinguish deciding when to seek a specialist’s opinion from being able to produce that opinion (§5.1).
+**What choice can the client make after the help ends?** In career coaching or consultation, work with the client to clarify the problem, the change sought and the expected consequences of the proposed course. Which part of the next decision does the client want to handle personally? Work through what they can recognise, compare and reconsider with the support they will still have. What change would prompt them to revise their choice or seek help again? To see what the advice would still support, trace an expected benefit back to the work it needs. If one opportunity for that work disappears, which others would still suffice? For a question about the client’s own judgement, look for choices they made with the help they will still have. If an attempt is needed, let them try before suggesting the comparison. For help, look together for another occasion or identify which part of the advice now lacks grounds. Distinguish deciding when to seek a specialist’s opinion from being able to produce that opinion (§5.1).
 
 If the service is blocked, identify the particular condition, such as mandate, competence, consent, conflict or disclosure. Name any limited help available and a qualified recipient for a referral when one is needed and known. A service blocker leaves the subject’s development possibilities a separate question. If evaluating them is also requested and permitted, use evidence about the subject and directions.
 
@@ -139,7 +139,7 @@ In this case the adviser is competent for the bounded career service. Specialist
 
 > We can help Mira compare coordinating reviews across disciplines with developing her engineering specialty. She will choose. Recommending one over the other still depends on evidence about practice and transfer. The employer receives only the agreed service summary, not her private assessments, and retains the staffing decision.
 
-Suppose Mira later loses access to cross-team assignments. Can she identify which benefit now lacks support and compare the remaining opportunities? Ask what she would reconsider before naming the missing practice. She may decide to request a specialist assessment. Her choice to seek one would not establish that she could perform it herself (§4.7).
+Suppose Mira later loses access to cross-team assignments. The original plan can no longer supply that practice. Check which expected benefit depended on it and whether another opportunity could serve. If Mira wants to practise reconsidering her choice, or if her independent judgement still needs assessing, ask what she would reconsider before naming the missing practice. She may decide to request a specialist assessment. Her choice to seek one would not establish that she could perform it herself (§4.7).
 
 The employer then requests raw assessment notes for staffing. That use and audience fall outside the agreed summary. The adviser withholds release until an applicable basis permits it and revisits the affected terms. Mira’s earlier assessments retain their established scope. Mira holds her development choice and the employer its staffing decision.
 
@@ -178,7 +178,7 @@ Identify whose question the advice serves, what disclosure is permitted and what
 1. **MUST** identify the distinct recommending performer, recipient, developing subject, receiving use and horizon. Identify the authority for a later choice when that choice matters, or state the limit if its holder is still unknown.
 2. **MUST** separate sponsor, client, recipient, subject, and chooser where the difference changes service, disclosure, protection, or authority.
 3. **MUST** bound the offered service, actual competence, applicable professional conditions, exclusions, and referral or closure requirements.
-4. **MUST** establish the grounds for the participation and information use in question. Where an authorization records the responsible person’s decision, check what it covers, who gave it and the conditions for relying on it. Assess any required capacity or understanding on grounds appropriate to that claim.
+4. **MUST** establish the grounds for the participation and information use in question. For an authorization, check whose decision it records, who gave it and on whose behalf, what it covers and the conditions for relying on it. Assess any required capacity or understanding on grounds appropriate to that claim.
 5. **MUST** address a material conflict under the rule governing the relationship before it can affect the service. If it has already done so, reassess the affected work before relying on it. Disclosure is sufficient where that rule and the circumstances make it so.
 6. When AI assists a performer, **MUST** identify the applicable professional and information-use conditions. When an AI configuration is the development subject, **MUST** qualify the technical claim about that configuration. Both questions can arise together.
 7. **MUST** support specialist premises with suitably qualified work and identify which claim a missing premise limits. Where a stronger conclusion needs work beyond the adviser’s competence, use a qualified external result or report the limit if it is unavailable.
