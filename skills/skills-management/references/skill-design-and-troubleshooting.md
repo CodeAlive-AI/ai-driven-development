@@ -68,7 +68,7 @@ my-skill/
 ## Troubleshooting
 
 - **Skill does not appear in Antigravity / other agent**: Check that frontmatter includes both `name` (matching directory) and non-empty `description`; verify discovery root (`~/.gemini/config/skills`, `~/.agents/skills`, or workspace `.agents/skills`); run `/skills reload` in `agy` or restart session if a brand-new `skills/` parent directory was just created.
-- **Skill never auto-triggers**: Description is too vague or lacks user phrasing. Add concrete trigger phrases and file extensions, then test with `trigger_test.py`.
+- **Skill never auto-triggers**: First check that the model sees the description at all (`references/platform-facts.md`). Otherwise it is too vague or lacks user phrasing. Add concrete trigger phrases and file extensions, then test with `trigger_test.py`.
 - **Skill over-triggers on unrelated requests**: Narrow scope in `description` and add negative triggers (`Do not use for...`).
 - **Instructions are ignored or drift**: Move critical rules to the top under `## Important`, cut prose bloat below 2000 tokens, replace vague checks ("validate properly") with deterministic `scripts/`, and verify `SKILL.md` doesn't contradict `AGENTS.md`/`GEMINI.md`/`CLAUDE.md`.
 - **Duplicate or stale behavior across agents**: Run `audit_skill_duplicates.py` to find divergent copies, stale backups (`*.bak`), or enabled plugin overlaps; consolidate onto one canonical source with `install_skill.py --link`.

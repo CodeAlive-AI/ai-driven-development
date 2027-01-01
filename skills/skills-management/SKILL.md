@@ -25,8 +25,8 @@ Run every script with `uv run scripts/<script>.py …` from this skill's directo
 | List / validate plugins | `agy plugin list --json` · `agy plugin validate --strict <dir\|zip\|github-url>` |
 | Manage plugins / reload / migrate | `agy plugin install <target>` · `agy plugin import claude\|gemini` · `/plugin` · `/skills reload` · `/migrate-workflows` · `/migrate-agent-settings` |
 | **Ecosystem ([Skills CLI](https://github.com/vercel-labs/skills), [skills.sh](https://skills.sh))** | |
-| Find / preview / try / install | `npx skills find [q]` · `add <repo> --list` · `use <repo>@<skill>` · `add <repo@skill> -g -y` (after preflight) |
-| List / remove / update / assess | `npx skills list` · `remove <name> -g -y` · `update` · assess top 3–6 via [remote-skill-assessment.md](references/remote-skill-assessment.md) |
+| Find / preview / try / install | `npx skills find [q]` · `add <repo> --list` · `use <repo>@<skill>` · `add <repo@skill> -g` (after preflight; `-y` bypasses the audit) |
+| List / remove / update / assess | `npx skills list` · `remove <name> -g -y` · `check` · `update` · assess top 3–6 via [remote-skill-assessment.md](references/remote-skill-assessment.md) |
 | **Optimise (SkillOpt-style)** | |
 | Plan / run / test / compare | `optimize_skill.py <name> --tasks t.jsonl --dry-run` (`--agent`, `--path`) · `trigger_test.py` (`--judge agy-cli\|claude-cli`) · `transfer_test.py` · `aggregate_runs.py` |
 
@@ -40,7 +40,7 @@ Keep one active implementation per frontmatter `name` per consumer topology. Ali
 
 - **Confirm before deleting**, then pass `--force` (non-interactive shells refuse otherwise). `delete_skill.py --agent antigravity` leaves shared `~/.agents/skills` intact; `--all-agents` removes canonical dirs and all symlinks cleanly.
 - **Staged atomic swaps**: `install`, `copy`, `move`, and `move_skill_agent` keep old targets on failure. For local sources prefer `install_skill.py --link`.
-- **Mandatory install preflight**: run `audit_skill_duplicates.py --candidate /path/to/skill --fail-on-conflict` before installing. Treat `npx skills check` as potentially mutating; rerun duplicate audit after any managed update.
+- **Mandatory install preflight**: run `audit_skill_duplicates.py --candidate /path/to/skill --fail-on-conflict` before installing. Rerun it after any managed update.
 - **Review & AX audit**: `review_skill.py` checks `name` presence/match, trigger & negative-trigger `description`, XML safety, forbidden docs, 300–2000 token budget, procedurality, patch anchors, `SLOW_UPDATE` markers, TOCs, and progressive disclosure (broken local links, orphaned references, eager-load directives). For manual AX and CLI ergonomics checks, consult [agent-experience-and-progressive-disclosure.md](references/agent-experience-and-progressive-disclosure.md).
 - **Optimise (SkillOpt-style)**: for underperforming skills with 20–100 measurable tasks, use `optimize_skill.py` with `agy -p --disable-slash-commands` or `claude -p`.
 
@@ -56,6 +56,7 @@ Read **only** the reference matching the current task:
 | Read when… | Reference |
 |---|---|
 | Designing or auditing AX, progressive disclosure, context budgets, or bundled CLI ergonomics | [agent-experience-and-progressive-disclosure.md](references/agent-experience-and-progressive-disclosure.md) |
+| Checking listing budgets, missing descriptions, native skill controls, or Skills CLI safety | [platform-facts.md](references/platform-facts.md) |
 | Working with Antigravity App (2.0), IDE, CLI (`agy`), `skills.json`/`plugins.json`, or plugins | [antigravity-skills.md](references/antigravity-skills.md) |
 | Authoring or adapting skills for Mastra workspaces or LangGraph / Deep Agents | [framework-agent-skills.md](references/framework-agent-skills.md) |
 | Structuring a skill, picking a workflow pattern, publishing, or troubleshooting | [skill-design-and-troubleshooting.md](references/skill-design-and-troubleshooting.md) |

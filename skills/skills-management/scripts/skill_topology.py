@@ -76,7 +76,11 @@ _EXTERNAL_SCHEMES = ("http://", "https://", "mailto:", "customization://", "skil
 
 # Known startup catalog / description caps (chars unless marked tokens)
 AGENT_CONTEXT_CAPS: dict[str, dict[str, int | str]] = {
-    "claude-code": {"per_skill_chars": 1536, "catalog_chars": 16000, "note": "Claude Code truncates descriptions >1,536 chars and budgets ~2% context (~16k chars)"},
+    # Verified 2027-01-01 (Claude Code 2.1.358): 1% of the context window; 8,000 chars is the documented
+    # fallback and matches a 200k window. Overflow drops descriptions of the least-used skills, never names.
+    "claude-code": {"per_skill_chars": 1536, "catalog_chars": 8000, "default_fraction": 0.01, "note": "Claude Code caps each description at 1,536 chars and the listing at 1% of context (~8k chars on 200k)"},
+    # Verified 2027-01-01 (Codex CLI 0.177.3): since 0.176.0 descriptions are omitted unless
+    # `[features] omit_skill_descriptions = false`; names and locations always count toward the budget.
     "codex": {
         "per_skill_chars": 1024,
         "catalog_tokens": 5440,
@@ -451,6 +455,34 @@ def load_codex_config(home: Path | None = None) -> dict:
         return data if isinstance(data, dict) else {}
     except (OSError, tomllib.TOMLDecodeError):
         return {}
+
+
+def codex_omits_descriptions(codex_cfg: dict) -> bool:
+    """Return whether Codex CLI (0.176.0+) hides skill descriptions from the model; on by default."""
+    features = codex_cfg.get("features") if isinstance(codex_cfg, dict) else None
+    return not (isinstance(features, dict) and features.get("omit_skill_descriptions") is False)
+
+
+def load_claude_user_settings(home: Path | None = None) -> dict:
+    """Parse ``~/.claude/settings.json``, returning ``{}`` if missing/invalid."""
+    try:
+        data = json.loads(((home or Path.home()) / ".claude" / "settings.json").read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return {}
+    return data if isinstance(data, dict) else {}
+
+
+def _claude_listing_limits(settings: dict) -> tuple[int, int]:
+    """Return ``(catalog_chars, per_skill_chars)`` for a 200k window, honoring user settings."""
+    caps = AGENT_CONTEXT_CAPS["claude-code"]
+    catalog, per_skill = int(caps["catalog_chars"]), int(caps["per_skill_chars"])
+    fraction = settings.get("skillListingBudgetFraction")
+    if isinstance(fraction, (int, float)) and not isinstance(fraction, bool) and 0 < fraction <= 1:
+        catalog = round(catalog * fraction / float(caps["default_fraction"]))
+    max_desc = settings.get("skillListingMaxDescChars")
+    if isinstance(max_desc, int) and not isinstance(max_desc, bool) and max_desc > 0:
+        per_skill = max_desc
+    return catalog, per_skill
 
 
 def _codex_version_sort_key(ver: str) -> tuple[int, tuple[int, int, int, int, str], str]:
@@ -1869,6 +1901,10 @@ def compute_agent_context_budgets(
     """Estimate startup catalog footprint (`name + description`) per agent."""
     home = home or Path.home()
     codex_cfg = load_codex_config(home) if "codex" in agent_ids else {}
+    codex_omits = codex_omits_descriptions(codex_cfg)
+    claude_settings = load_claude_user_settings(home) if "claude-code" in agent_ids else {}
+    raw_overrides = claude_settings.get("skillOverrides")
+    claude_overrides = raw_overrides if isinstance(raw_overrides, dict) else {}
     budgets: dict[str, dict] = {}
     for aid in agent_ids:
         cfg = get_agent_config(aid)
@@ -1896,7 +1932,7 @@ def compute_agent_context_budgets(
                 if not allow_impl:
                     explicit_only_count += 1
                     continue
-                d_len = len(short_desc) if short_desc is not None else len(e.description)
+                d_len = 0 if codex_omits else len(short_desc if short_desc is not None else e.description)
                 eff_desc_by_name[sname] = d_len
                 eff_meta_by_name[sname] = len(e.name) + d_len
                 kept[sname] = e
@@ -1904,11 +1940,16 @@ def compute_agent_context_budgets(
         elif aid in FRONTMATTER_MANUAL_AGENTS:
             kept_fm: list[SkillEntry] = []
             for e in visible.values():
-                if e.disable_model_invocation:
+                override = claude_overrides.get(e.name) if aid == "claude-code" and not e.is_plugin else None
+                if override == "off":
+                    disabled_count += 1
+                    continue
+                if e.disable_model_invocation or override == "user-invocable-only":
                     explicit_only_count += 1
                     continue
-                eff_desc_by_name[e.name] = len(e.description)
-                eff_meta_by_name[e.name] = e.meta_chars
+                name_only = override == "name-only"
+                eff_desc_by_name[e.name] = 0 if name_only else len(e.description)
+                eff_meta_by_name[e.name] = len(e.name) if name_only else e.meta_chars
                 kept_fm.append(e)
             items = kept_fm
         else:
@@ -1919,15 +1960,27 @@ def compute_agent_context_budgets(
 
         total_chars = sum(eff_meta_by_name[e.name] for e in items)
         est_tokens = total_chars // 4
-        caps = AGENT_CONTEXT_CAPS.get(aid, {})
+        caps = dict(AGENT_CONTEXT_CAPS.get(aid, {}))
+        if aid == "claude-code":
+            caps["catalog_chars"], caps["per_skill_chars"] = _claude_listing_limits(claude_settings)
         warnings: list[str] = []
+        if aid == "codex" and codex_omits and items:
+            warnings.append(
+                "Codex CLI 0.176.0+ shows the model names only, so skills are chosen by name "
+                "(set [features] omit_skill_descriptions = false to restore descriptions)"
+            )
         if per_cap := caps.get("per_skill_chars"):
             over = [e.name for e in items if eff_desc_by_name[e.name] > int(per_cap)]
             if over:
                 warnings.append(f"{len(over)} skill(s) exceed {per_cap}-char description truncation cap: {', '.join(over[:4])}")
         if cat_chars := caps.get("catalog_chars"):
             if total_chars > int(cat_chars):
-                warnings.append(f"Total metadata {total_chars} chars exceeds ~{cat_chars}-char budget")
+                hint = (
+                    " of a 200k window (~5x larger on 1M); descriptions of the least-used skills are dropped first "
+                    "(run /skill-doctor, set skillOverrides to name-only, or raise skillListingBudgetFraction)"
+                    if aid == "claude-code" else ""
+                )
+                warnings.append(f"Total metadata {total_chars} chars exceeds ~{cat_chars}-char budget{hint}")
         if cat_toks := caps.get("catalog_tokens"):
             tok_limit = int(cat_toks)
             if aid == "codex":
@@ -1955,6 +2008,7 @@ def compute_agent_context_budgets(
         if aid == "codex":
             row_data["disabled_count"] = disabled_count
             row_data["explicit_only_count"] = explicit_only_count
+            row_data["descriptions_omitted"] = codex_omits
         elif aid in FRONTMATTER_MANUAL_AGENTS:
             row_data["explicit_only_count"] = explicit_only_count
         budgets[aid] = row_data
