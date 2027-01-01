@@ -38,11 +38,13 @@ A blind retry can make matters worse. An unobserved payment may already have occ
 
 ### ADM.9:4 - Solution
 
+*Who needs to be able to do what, when and under whose authority? → Who can provide it? → What would show that this recipient can use it? → What has the first attempt done, and what could it still do? → Which recovery is permitted? → What can the recipient use now?*
+
 #### ADM.9:4.1 - Recover the promised usable condition
 
-Name the recipient, condition, relevant time and intended use. Use existing evidence of the applicable authorization and provider assignment. Identify anything still missing for the promised work. Use ADM.1 or ADM.8 only for an actual unresolved framing or permission question.
+Name the recipient, condition, relevant time and intended use. From the service terms, authorizations and assignments, establish what each provider is allowed to do and what they have undertaken or are bound to supply. Identify anything still missing. If the intended use exceeds that provision, report the gap and seek any further arrangement needed (§4.2). Use ADM.1 or ADM.8 only for an actual unresolved framing or permission question.
 
-Describe completion so the handler and recipient can distinguish it from a preparatory step. “The researcher can retrieve the permitted document on the intended day” is different from “the administrator entered an access rule”. Conversely, when the requested result is a reservation that can later be used, occupied accommodation is not the immediate completion criterion.
+What would the recipient be able to do once the provider had kept the promise? Work back to the condition that makes that possible. The promise may end with a right the recipient can exercise later. Establish when and how they can exercise it. Where the provider owes the use itself, follow the work through to that use (§5.1).
 
 State any prerequisite whose absence still prevents provision. An approved service plan does not establish that a provider has been assigned or can deliver it.
 
@@ -58,7 +60,9 @@ Find who can establish or repair the effect. A support link is useful here when 
 
 If provision remains due, the provider performs it under the applicable authorization. To establish the promised effect, the handler uses evidence such as a recipient's successful use, a qualified provider confirmation or another observation accepted by the applicable arrangement.
 
-Match that evidence to this beneficiary, resource, amount, configuration and time where those distinctions matter. A successful test with an administrator's account cannot automatically establish the beneficiary's access. One document successfully opened establishes only the scope that the observation and supporting conditions carry.
+If provision went to the wrong destination, recover the intended recipient, subject and authority independently of the disputed address. Confirm the corrected effect for that recipient. Separately, trace the original delivery or assignment to the other destination. Check what became available there, for how long and, when relevant, whether there is evidence of actual use. Route any remaining consequence to the party able to contain or reverse it. Correcting the address can leave the earlier effect in force.
+
+Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Trace what the recipient would still have to do after the observed step. Check where that could fail for this recipient. Vary the relevant circumstance in a permitted check or use evidence that rules out a difference for the promised use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
 
 Keep the result proportionate. An ordinary confirmed delivery need not provoke a new independent test unless the promise or actual uncertainty requires it. An “instruction accepted” response cannot establish a downstream effect that the provider has not yet observed.
 
@@ -74,13 +78,13 @@ Locate what actually happened before choosing recovery.
 | The effect may have occurred or still occur but cannot yet be established | How can the provider recover the earlier attempt's actual state before a potentially duplicate action? |
 | The promised condition is usable | Does the available evidence support the requested completion statement within its scope? |
 
-A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule.
+A failed response channel does not prove that the provider action failed. Look up or investigate the same attempt when possible. If the provider cannot establish its present and possible later effects, preserve that uncertainty and restrict the dependent repeat action according to the applicable recovery rule. Compare what the first attempt could have supplied or could still supply with what was promised. For each proposed follow-up, check the combined effect under every remaining possibility. Keep only steps that respect the terms throughout, or report what prevents completion (§5.2).
 
 For a payment, ADM.10 connects the recovered effect to the obligation and records. If data or software must be restored, use the appropriate engineering recovery procedure.
 
 #### ADM.9:4.5 - Recover a permitted path and return the actual result
 
-Apply an adequate existing recovery instruction or permitted alternative. Confirm that it supplies the promised condition within the same relevant authorization. An alternative read channel can be sufficient; sending a downloadable copy may be outside the read grant.
+Apply an adequate existing recovery instruction or permitted alternative. Check separately whether it supplies the promised use and whether the grant covers what the alternative would enable (§5.1).
 
 If the action, amount, recipient, resource or effective time changes materially, check whether the existing grant covers the proposed use. Use ADM.8 for any permission question that remains open. An expired grant cannot be extended by treating the later use as completion of an earlier support ticket.
 
@@ -94,13 +98,13 @@ Use [SYSE.26][SYSE] when the supported interaction or failure recovery itself ne
 
 A researcher has an effective appointment, an accepted identity result and a valid grant to read document D from archive R on 2 October. The provider has been assigned to supply that access. These prerequisites are stipulated as adequate for the example.
 
-An administrator installs the expected access rule and marks the request complete. The researcher attempts to open D under their actual account and receives an access error. The installation is an observed provider action; the promised condition is still unavailable.
+By §4.1 the promise is that the researcher can retrieve D on 2 October. An administrator installs the expected access rule and marks the request complete. Even a successful test under the administrator’s own account would not establish that the researcher could retrieve D. The researcher attempts to open D under their actual account and receives an access error. The installation succeeded and the promised use failed. Compare a service that promises a usable reservation for later accommodation. There the handler can establish completion before the guest occupies the room.
 
-The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its authority. Check whether it exposed D to another account and refer any resulting incident to the responsible party. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
+The existing support instruction lets the archive provider inspect the account/resource mapping for that attempt. The provider finds that the rule was associated with a different account identifier. It corrects the mapping under its authority. By §4.3 the provider still has to check whether the first mapping exposed D to another account and refer any incident to the responsible party. The researcher then opens D through the permitted channel, and the evidence supports completion for the named document and time.
 
 If the service promise instead covered a larger collection, this single opening would need the applicable additional evidence of that scope.
 
-If the ordinary channel remains unavailable, a supplied authorized attended-reading route may provide the same permitted use. A downloadable copy is not a substitute when the grant excludes downloading. If the usable access cannot be supplied until 4 October, the grant for 2 October does not cover that later use; the permission question reopens.
+By §4.5, if the ordinary channel remains unavailable, a supplied authorized attended-reading route may provide the same permitted use. A downloadable copy is not a substitute when the grant excludes downloading. If the usable access cannot be supplied until 4 October, the grant for 2 October does not cover that later use. The permission question reopens.
 
 #### ADM.9:5.2 - A payment response disappeared
 
@@ -108,7 +112,7 @@ Treasury is authorized to transfer 400 units to a specified recipient. The payme
 
 The handler preserves the original attempt reference and requests its effect through the provider's authorized inquiry channel. The provider confirms credit to the intended account. Under the supplied payment terms, that evidence establishes the promised effect; no second payment is needed.
 
-If the provider instead confirms that the attempt ended without credit and can no longer take effect, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler returns that uncertainty and the effect-recovery task. ADM.10 determines what can then be said about the obligation and records.
+If the provider instead confirms that the attempt ended without credit and can no longer take effect, treasury can use its applicable authorized retry instruction. If the effect remains unknown, the handler reports that uncertainty and who can investigate it. Suppose credit in full and no credit are both possible. By [ADM.10 §4.4](20-adm-10---reconcile-administrative-obligations-performance-an.md#adm1044---select-the-correction-that-matches-the-discrepancy), even a partial repeat could overpay in the first case, while withholding all 400 could leave the whole obligation unpaid in the second. The failed connection alone cannot tell treasury which course to take.
 
 ### ADM.9:6 - Bias-Annotation
 
@@ -142,7 +146,7 @@ Authorization, provider action and beneficiary effect are connected but distinct
 
 The working question is how administrative handling reaches the participant's usable condition, including recovery after ambiguous provider effects. The May and July laboratories supply the access and enabling-service failures. Include the participant's effort in obtaining the service when judging whether provision is usable.
 
-For a supported interaction, [SYSE.26][SYSE], §§4.1–4.5, gives the following operations: begin with the user's undertaking, distinguish progress from result and uncertainty, recover the same attempt before a consequential replay, and keep support connected to failed use. ADM adds the explicit institutional grant, promised condition and beneficiary correspondence.
+For a supported interaction, [SYSE.26][SYSE], §§4.1–4.5, gives the following operations: begin with the user's undertaking, distinguish progress from result and uncertainty, account for what the original attempt may already have done or could still do before a consequential replay, and keep support connected to failed use. ADM adds the explicit institutional grant, promised condition and beneficiary correspondence.
 
 One alternative is to rely on a provider completion response. It is sufficient when its actual semantics and evidence establish the promised effect; it is insufficient when it only acknowledges receipt of an instruction. In §§4.3–4.4, match the provider response to the effect it actually establishes for this promise.
 

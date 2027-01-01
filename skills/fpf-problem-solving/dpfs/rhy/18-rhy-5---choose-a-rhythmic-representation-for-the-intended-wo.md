@@ -44,13 +44,13 @@ Consider the conventions that might preserve the relation the user needs. The ta
 | Compare cyclic placements or transform a pattern | Use ordered onsets or a geometric representation. Keep a distinguished origin when entry phase matters. Specify which transformations count as equivalent for the comparison. |
 | Inspect microtiming or continuous shaping | Use a suitably captured sound or movement recording, or a time-varying trace, with its reference and observation rule. A coarse grid can still answer a positional question. Detail lost in that grid must come from a source that retains it. |
 
-Give the convention and the instruction a user needs to interpret this material. A family name may cover several readings. Use NOT.8 to construct the reference, segmentation or reading procedure when needed. Use the relevant rhythmic operation to choose the distinctions the procedure must preserve.
+Give the convention and the instruction a user needs to interpret this material. A family name may cover several readings. With only a sheet, look for its key or a demonstration using that edition. Compare how the same mark is used where the readings call for different actions. One player’s choice may still be optional, so check the instructions before calling it prescribed. Use NOT.8 to construct the reference, segmentation or reading procedure when needed. Use the relevant rhythmic operation to choose the distinctions the procedure must preserve.
 
 #### RHY.5:4.3 - Supply the reference and the meaning of an omission
 
 Make the cycle recoverable when the operation uses it, and retain its origin when the operation depends on phase. For a spoken phrase, give its relation to the maintained reference. A repeated gesture may mark a particular place in the cycle while leaving the accent to another instruction or to the performer.
 
-When an empty position matters, establish what it means in this convention. A position with no new attack can contain a continuing sound or silence. It can also leave ornamentation open, omit another layer or mark an unobserved interval. Preserve the meaning the receiving task needs.
+When an empty position matters, establish what it means in this convention. A position with no new attack can contain a continuing sound or silence. It can also leave ornamentation open, omit another layer or mark an unobserved interval. Look back for a duration or release and check which part the silence or gap belongs to. If several readings remain, mark what is open before asking a player to reproduce a particular one.
 
 For a beat-based task that needs unarticulated beats, locate them and give the user a way to keep their time. A sustained syllable with a continuing gesture, an explicit duration or rest, or a label for an unarticulated beat can supply different parts of the instruction. Make the endpoint recoverable when the final duration matters. A beat can be maintained or inferred between attacks.
 
@@ -68,7 +68,7 @@ A correct reading by a prepared reader can establish that the reader recovered t
 
 #### RHY.5:4.5 - Retain one representation or a useful combination
 
-Use the simplest convention that serves the operation. When two operations are better served by complementary representations, keep a usable correspondence between their references. For example, transform an ordered symbolic pattern and use a recording for its articulation and timing.
+Use the simplest convention that serves the operation. When two operations are better served by complementary representations, keep a usable correspondence between their references. For example, when transforming an ordered pattern, mark which original events move together and which are replaced. Use the recording for the articulation and timing it still illustrates. Supply instructions for the new events if the transformation itself leaves them open and the user needs them specified.
 
 When both representations are needed, explain how their positions and features correspond. Use RHY.6 to construct the rhythmic correspondence and NOT.6 to keep the views consistent. An additional view earns its upkeep when its information is needed.
 

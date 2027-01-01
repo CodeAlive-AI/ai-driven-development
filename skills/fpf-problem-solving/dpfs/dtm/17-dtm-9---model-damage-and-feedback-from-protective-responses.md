@@ -11,7 +11,7 @@ A checking process may consume the capacity it protects. A rule triggered by vis
 
 Start by making the response itself part of the causal account. The first result is a conditional model of its formation, persistence, costs and differentiated effects, sufficient to compare the proposed change with a plausible alternative.
 
-If a fixed external constraint has adequate subject evidence and its response dynamics do not matter to the receiving decision, retain that simpler model.
+If a fixed external constraint has adequate subject evidence and its response dynamics cannot change the required explanation, prediction, comparison or decision, retain that simpler model.
 
 ### DTM.9:2 - Problem
 
@@ -30,7 +30,7 @@ An immediate decrease can therefore coexist with later release of another varian
 
 ### DTM.9:4 - Solution
 
-**Model how the response is generated and sustained, how it acts on each relevant activity, and how those effects return to the conditions that generate it.**
+*What prompts the response? → What does it change now? → Whose work can still continue? → What can those responsible learn afterwards? → How would they recognise the need to revise it in time?*
 
 #### DTM.9:4.1 - Identify the response and its information
 
@@ -38,21 +38,21 @@ Use DTM.8 to name the protected function and target. Recover what generates the 
 
 Specify the operation that follows and the means needed to perform it. C.30.LCA supplies the relevant control relations; the technical or organizational practice supplies the detection and action method.
 
-If recognition is uncertain, retain its consequential errors. An action that perfectly distinguishes useful and faulty variants is not available merely because the model assigns them different symbols.
+If recognition is uncertain, retain the consequential errors. Follow what the decision maker could tell under the rule then in force. A condition distinguished in the model may have been unobservable in time to act ([DTM.8 §4.4](16-dtm-8---compare-protective-actions-against-continuing-or-spr.md#dtm844---which-operations-belong-to-the-current-job-and-which-results-can-it-reuse)).
 
 #### DTM.9:4.2 - Choose the response state and time description
 
 Represent formation, decay, persistence and capacity limits at the resolution needed by the question. A response may depend on current activity, past experience or prediction. Use a state or history sufficient to represent that dependence.
 
-An algebraic rule a=F(x,u) can describe an entitlement that takes effect as soon as its conditions hold. Here x describes relevant activity and u the proposed change. If the same expression approximates how people actually respond, establish whether delay or earlier experience would change the answer. One possible model of a delayed adjustment is
+Distinguish when an obligation or permission takes effect from when its holder can or does act. If the present conditions alone determine the current response, write it as `a = F(x,u)` for relevant activity x and proposed change u. When earlier experience still affects the response, compare histories with the same present inputs. If the rate of adjustment is proportional to the difference from the currently indicated response, with constant time scale τ, the relation is
 
 ~~~text
 τa' = F(x,u) − a, with τ > 0.
 ~~~
 
-This illustrative first-order adjustment does not automatically represent learning, saturation or several kinds of memory. Introduce those relations only where supported. MMP.11/.18 govern the state choice and any reduction.
+At a fixed indicated response, a longer time scale gives a smaller initial adjustment for the same gap. If the gap is already zero the response stays there while the indication stays fixed. Check the proportionality and time scale before using this simplification. Learning, limited capacity or retained evidence can require a different model (§5.4). Use MMP.11 to construct a missing response law, MMP.9 to test what a simpler state or update would preserve and MMP.18 to connect the response to another model.
 
-Test the simplification against the decision. A stationary comparison can tolerate a reduction that would be unsuitable for startup, short disturbances or a deadline. Even a fast response can matter when a brief transient crosses an irreversible boundary.
+Test the simplification against the question at hand. A stationary comparison can tolerate a reduction that would be unsuitable for startup, short disturbances or a deadline. Even a fast response can matter when a brief transient crosses an irreversible boundary.
 
 #### DTM.9:4.3 - Follow effects on useful work, unwanted activity and transmission
 
@@ -60,7 +60,7 @@ For every variant that can change the conclusion, recover how the response chang
 
 Then follow indirect effects through the relations identified in DTM.6: released capacity, lost prerequisite capability, changed compatibility or a changed audience. Connect resulting participant states to transmission with DTM.3.
 
-Do not add a common resource or a biological mechanism merely to complete a familiar model. A compatibility restriction may operate through exchange opportunities alone; a checking process may instead share scarce staff time with the work it checks.
+Establish each link required by the explanation. Which exchanges become possible or cease? Which activities actually draw on the same means? A change in opportunities to exchange can matter even if the participants share no operating capacity. Check capacity separately when the work and its review draw on the same people (§5.4).
 
 #### DTM.9:4.4 - Account for response costs and restoration
 
@@ -74,7 +74,13 @@ For a response that must operate during the work, determine which contributions 
 
 Compare the unchanged arrangement with the feasible response changes. Use DTM.4 for persistence and return, and the appropriate mathematical and computational methods for the calculation.
 
-Where variants can change, examine a consequential alternative that differs in response sensitivity or continuation mechanism. Separate a possible variant from evidence that it will arise. DTM.2 supplies reconstruction or change; DTM.5/.6 explain differential continuation. Reuse the existing improvement and model-revision methods rather than adding an automatic escalation rule.
+Where variants can change, trace a step that the response disrupts or leaves untouched. How else could participants perform or pass on that part of the work with the means still available? Check whether the change alters how the variant responds or continues. Separate a possible variant from evidence that it will arise. DTM.2 supplies reconstruction or change; DTM.5/.6 explain differential continuation. Reuse the existing improvement and model-revision methods rather than adding an automatic escalation rule.
+
+**Could this restriction prevent its own revision?** Work back from the finding that would justify a change. Who could still obtain the evidence, report it and act on it under the proposed restriction? If it rules out the only trial that could give that evidence, compare a separate permitted trial or another source of evidence. Silence under the restriction can persist even after the original difficulty has disappeared.
+
+**Could the evidence arrive in time?** Begin with the rule for revising the decision. Recover the present assessment and work back to a sequence of admissible findings that could change it. Count only observations that the restriction still permits and that can reach the responsible person in time. For a finite sequence of review opportunities, start with the present assessment and apply every still possible update at the first opportunity. Carry each resulting assessment and its remaining permissions forward to the next. Include missed opportunities where allowed. Use the actual dependencies among findings, permissions and schedules. With all feasible extensions and only those extensions retained at each step, the resulting histories are exactly the possible ones. Merge histories only when they give the same options, information and consequences for the remaining decision.
+
+If no history can reach reconsideration by the deadline, new evidence through this route cannot change the decision in time. One favourable history gives a possibility. To promise a timely decision, seek one review procedure that works for every continuation it allows. Try one set of instructions at a time. Follow all possible responses to the choices those instructions prescribe, including any permitted omissions. For each decision, including whether to wait, group the histories still reachable under those instructions by what the reviewer can tell when that decision is due. Keep a decision only if it is justified throughout its group. Work back through the review slots. Keep an earlier choice only if it is possible throughout the cases the reviewer still cannot tell apart and leaves a way to finish after every possible report or missed report. If reviewers work separately, try their instructions together, giving each the same instruction wherever their own information is the same. Distinguish the promise to review from a promise to lift the restriction. Where the rule itself changes whose results can be observed, compare the covered and excluded work before generalising from recorded outcomes (§5.4).
 
 Return the condition under which the response helps, its adverse effects, sensitivity to uncertain relations and the observation that would change the choice. “Protection works” is too broad when the result holds only for one variant or one recipient.
 
@@ -140,9 +146,11 @@ The response state must then distinguish current compatibility from retained evi
 
 For a small constructed case, let m be a retained warning score. The rule holds the format when m≥0.4, starts at m_0=0.8, and updates after an authorized exchange test by m_next=0.8m+0.2e, where e=1 for a failed test and 0 for a successful one. Four successful tests give scores 0.64, 0.512, 0.4096 and 0.32768. The rule therefore still holds the format after the first three tests and releases it after the fourth, although the latest observed outcome is the same throughout.
 
-A rule based only on the latest outcome would release it after the first success. Neither rule is justified by this arithmetic alone: the subject engineering method must establish which exchanges were tested and what evidence warrants admission. If the restriction also prevents every new test and the score has no other update, m remains 0.8 and the restriction sustains its own lack of new evidence.
+A rule based only on the latest outcome would release the format after the first success. Neither rule is justified by this arithmetic alone. Establish which exchanges were tested and what evidence warrants admission. If the restriction prevents every new test and the score has no other update, m remains 0.8 and the restriction sustains its own lack of new evidence (§4.5).
 
-The subject control and learning methods define how evidence is updated.
+Suppose three authorised test slots remain before the purchasing decision and no other update is possible. Starting from the same score, a success gives the lowest next score and the update increases with the previous score. Thus even the lowest reachable score after three tests is 0.4096. A fourth appointment with the reviewer could let the team cross the threshold if all four tests succeed. It must leave time to check the result and notify the buyer. Reserving it can displace other work. It cannot ensure approval. With only the original three slots, the buyer can already plan on the hold remaining.
+
+Suppose some teams now obtain approval. Their successful exchanges leave open what would have happened to excluded teams. Compare what each team needed to send and which conversions were tested. Before applying their results to the excluded teams, compare the required fields, units and reading software with the ones actually tried. Show that the tested conversions cover the needed uses or obtain separate permitted evidence. The subject control and learning methods determine how the evidence changes the next decision.
 
 ### DTM.9:6 - Bias-Annotation
 
@@ -173,7 +181,7 @@ The opposite bias treats any costly response as unjustified. A response may rema
 
 ### DTM.9:9 - Consequences
 
-The model can expose protective actions that worsen the stated outcome and identify when a narrower or differently timed response could help. It also makes uncertainty costly in a visible way: lacking a reliable distinction may rule out the apparently best action. Added dynamics are worthwhile only when they change a consequential comparison.
+The model can expose protective actions that worsen the stated outcome and identify when a narrower or differently timed response could help. It also makes uncertainty costly in a visible way: lacking a reliable distinction may rule out the apparently best action. Retain response dynamics where the explanation, prediction, comparison or decision depends on them.
 
 ### DTM.9:10 - Rationale
 
@@ -185,14 +193,16 @@ A response belongs inside the model when it is produced by, and changes, the mod
 
 [Zilio et al. (2026)](https://doi.org/10.1016/j.tree.2025.12.002) reinforce the need to distinguish interaction routes across scales. A changed local interaction therefore needs a stated connection to transmission, rather than an assumed population benefit.
 
-Compared with a fixed suppression term, an endogenous response can reveal costs, differential sensitivity and memory. Compared with an unrestricted multi-process simulation, the method adds only relations that can change the receiving decision. MMP.18 supplies the reduction test, C.30.LCA the control distinctions and the subject practice the realizable response.
+**Can the restriction obscure its own effects?** We **adapt** [Lakkaraju et al., *The Selective Labels Problem* (2017), Fig. 1](https://www.cs.cornell.edu/home/kleinber/kdd17-selective.pdf#page=4). Earlier decisions can determine which outcomes become observable. Their comparison of predictors has its own assumptions. In §4.5 we also ask whether the observations still allowed could change this decision in time (§5.4). Reopen that comparison when another source of evidence becomes available or the admission rule changes.
+
+A fixed response can suffice when variations in its cost, memory or dependence on the work cannot change the required explanation, prediction, comparison or choice. Otherwise trace those dependencies. Test the reduction with MMP.9, check exchanges between models with MMP.18 and recover the control relations with C.30.LCA. The subject practice establishes which actions are feasible.
 
 ### DTM.9:12 - Relations
 
 - **DTM.6** supplies the interaction relation; **DTM.7** supplies a possible diversion point.
 - **DTM.8** distinguishes action targets before their response dynamics are compared.
 - **DTM.2/.3/.4** connect change, spread and persistence; **DTM.5** distinguishes changes within groups, differences in their contributions and the formation of successor groups.
-- **MMP.11/.16/.18** provide state construction, discriminating evidence and justified coupling or reduction.
+- **MMP.11** helps construct the response law, **MMP.16** designs distinguishing observations, **MMP.18** connects the models and **MMP.9** checks what a reduced model can predict.
 - **C.30.LCA**, **C.32.MWA** and **A.6.P.RI** retain control, simultaneous method support and reference distinctions.
 
 ### DTM.9:End

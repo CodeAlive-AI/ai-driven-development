@@ -6,11 +6,11 @@
 
 ### F.0.2.RC:1 - Problem frame
 
-**Use this when.** A Method-description language claims to preserve useful source contributions, but you need to find out whether a user can recover the promised action, conditions and source basis. Use it again when a source or use changes and you must identify the affected repair without discarding supported work.
+**Use this when.** You need to find out whether readers can reconstruct a promised source contribution from a Method description or language, or what to revisit when a source or use changes.
 
 As a Method engineer maintaining a source-grounded description or pattern language, begin with one promise: **which source contribution should a user be able to reconstruct for this action, and what would count as a consequential loss?**
 
-The first useful result is one reconstruction answer: the contribution recovered, a deliberate omission with a usable return, or the missing or contradicted element and its next repair. A known one-claim contradiction already owned by A.3.1.CC needs no additional reconstruction exercise.
+The first useful result is one reconstruction answer: the contribution recovered, a deliberate omission with a usable return, a gap or contradiction to repair, or a question left open for lack of evidence. For a request confined to correcting one known contradiction, A.3.1.CC can suffice.
 
 ### F.0.2.RC:2 - Problem
 
@@ -44,17 +44,17 @@ Keep the candidate's allocation and source returns available. An absent or stale
 
 #### F.0.2.RC:4.2 - Reconstruct in the direction the question needs
 
-From a source contribution, try to recover its usable meaning through the language. Follow the actual reader entry and full bodies. Can the reader obtain the action and result, recognize the condition or stop, and recover the source basis or retained instructional remainder?
+From a source contribution, try to recover its usable meaning through the language. Follow the actual reader entry and full bodies. Try to carry out the action, obtain the result, recognise when it applies or stops and recover any source basis or instructions needed elsewhere. At the first question or direction on which continuation depends, and again at each later choice, obtain the answer or means to act from what the reader knows, can observe or can reach in time. If the source taught that step, check where the receiving explanation teaches it. A question can recall an earlier lesson. In an exercise intended to elicit an attempt before instruction, check what the learner can try and where they can learn the step afterwards.
 
 From a promised language answer, return to its supporting sources and allocations. Does the cited material support that action and status, or only a similar topic? A pattern that combines sources must retain the reason for the combination and the differences that affect use.
 
 One direction may settle the question. Use both when the language claims source coverage and the risk includes unsupported additions. A held-out passage or a source condition omitted from the authoring route can expose a loss that the destination map misses.
 
-For a promise about performing a composite Method, also recover a constituent action within its ongoing whole and the conditions that make that combination possible. Change an encompassing requirement and ask what must change in the action. A reader who can repeat the steps but cannot recover that dependence has not yet recovered this promised use.
+For a promise about performing a composite Method, also recover a constituent action within its ongoing whole and the conditions that make that combination possible. Try varying what the whole is to deliver, what has to remain possible during the work or when another part uses the result. Trace the consequences for the action. A reader who can repeat the steps but cannot recover that dependence has not yet recovered this promised use.
 
 Practitioners may know how to perform each constituent action and how the whole procedure runs, yet still need to learn how to coordinate those actions. A promised actionable account must explain the coordination or give a usable return to it. If a gap remains, limit the promise (§4.3). Retain genuine earlier-result dependencies; a list of simultaneous activities alone does not explain constitution.
 
-If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, can the reader choose the parts and retain the distinctions their joint use requires? Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
+If the promise includes choosing or constructing the way of working, start the reconstruction with the material that reader would have before the choice. What choices about the way of working did the commission leave to that reader? When several results must work together, try to choose and connect the parts with the information the reader can obtain at the point of choice. Vary how they fit while keeping the separate results intact. If the choice now matters, look for what the reader can use to make it in time or for one arrangement that works in the remaining cases. Check whether the account gives grounds for the choice and its bearing on the outcome. A task that supplies the pieces, their connections and the model can test the reader’s use of that arrangement. For a promise confined to its use, that can suffice.
 
 #### F.0.2.RC:4.3 - State the reconstruction result
 
@@ -76,7 +76,7 @@ A positive reconstruction concerns the inspected claim and use. It does not esta
 #### F.0.2.RC:4.4 - Follow a changed premise
 
 1. **Name the changed source or use fact.** Distinguish changed content, changed qualification window, unavailable access, defeated evidence and a different receiving question.
-2. **Recover what relied on it.** Identify the allocation, Method/candidate claim, description, pattern relation or reader use that consumed the changed premise.
+2. **Recover what relied on it.** Trace the premise through allocations, claims about a Method or candidate, descriptions and their connections to the work they guide. Start also at the uses. Try following a short instruction that relied on help or material elsewhere. Apply the changed premise, or set the former one aside if it is no longer available. Trace which steps become possible, cease to be justified or need different grounds. Check whether that premise also justified leaving material out. Where there is no effect, show why.
 3. **Classify the resulting change at its owner.** F.0.2.MA handles allocation; A.3.2.DE description content; A.3.1.CC a contradicted maintained claim; A.3.1.MV a reusable Method variant or a non-variant change; E.8.ML the language arrangement. Use the direct source, evidence or access result when the question concerns the source, its evidence or access to it.
 4. **Retain independent results.** State why an unaffected result's relied-on basis still holds. A different file or nearby paragraph alone does not establish independence.
 5. **Repeat the affected reconstruction.** Compare the repaired action, condition, result and source return with the same promised use. If the promise itself changes, identify the narrowed or different use rather than report the original test passed.
@@ -99,7 +99,7 @@ A candidate language has a “Reuse review” entry and cites H and L, but its b
 
 The map locates the topic, and the reader can recover the review action. The entry gives no test for matching the reviewed claims, question, grounds and qualification window, or for stopping a source-dependent recheck when its argument is unavailable. Return those missing conditions to the body that promises the decision.
 
-Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck any judgement whose basis changed.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
+Restore the operation. “For each finding, match the claims, question, grounds and qualification window. Recheck judgements still needed where their basis changed. Honour any required checks.” A change of type size may preserve the claims yet defeat a judgement about warning visibility. Recheck that judgement in the new display. Reuse the others where the grounds still apply. If a required argument is unavailable when the decision is due, limit the conclusion. This is a constructed comparison. Actual review performance remains to be established.
 
 #### F.0.2.RC:5.2 - Change one source without rewriting the repertoire
 
@@ -131,7 +131,7 @@ A coverage percentage can reward destinations while hiding a decisive lost stop.
 - The reconstruction tests actionable meaning, conditions, stops and source qualifications, not just the presence of a topic.
 - Unsupported additions and deliberate omissions are distinguished from missing promised content.
 - The result states its tested scope and evidence limits.
-- Every changed premise has an affected claim or an unresolved impact boundary.
+- For each change, identify what depends on it, justify a finding of no effect or say where the extent remains unknown.
 - Preserved results retain their own supporting basis.
 - The repaired or narrowed use receives an affected reconstruction before closure.
 

@@ -64,7 +64,7 @@ If two trials were already agreed, reducing new invitations does not discharge t
 
 ### MKT.Application:2.6 - Compare filtering and mistaken blocking from the affected purposes
 
-A receiving organisation can filter commercial messages to protect attention and information conditions. In the reporting case, suppose a purchaser has requested the supported trial quotation, but the filter blocks it. Delivery failure establishes neither a refusal by the purchaser nor permission for the sender to circumvent the filter.
+A receiving organisation can filter commercial messages to protect recipients’ attention and control which messages can reach them. In the reporting case, suppose a purchaser has requested the supported trial quotation, but the filter blocks it. Delivery failure establishes neither a refusal by the purchaser nor permission for the sender to circumvent the filter.
 
 Use D.1–D.3 to recover the purchaser's need, the protection sought by the recipient organisation, the sender's contribution, other recipients' burdens and who can change the arrangement. Through D.4 compare retaining the block, disabling protection broadly, a narrowly authorised route for this requested quotation, or another agreed means. Ask the responsible operator what each option permits and requires.
 

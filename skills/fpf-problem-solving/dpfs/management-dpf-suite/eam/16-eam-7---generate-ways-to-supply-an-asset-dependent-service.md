@@ -7,7 +7,7 @@
 
 Use this pattern when a needed service contribution has become a proposal to acquire or modify an asset. A team has a preferred machine, supplier or design, but materially different ways of obtaining the contribution could change cost, risk or feasibility.
 
-Distinguish the required service contribution from the asset or provider first proposed to supply it. Return technically meaningful alternatives and the conditions needed to realize each one.
+Distinguish the required service contribution from the asset or provider first proposed to supply it. Show how the proposed arrangement or alternatives could supply that contribution and what each would require.
 
 ### EAM.7:2 - Problem
 
@@ -19,7 +19,7 @@ Ownership can provide control while creating continuing support and exit burdens
 
 ### EAM.7:4 - Solution
 
-Recover the required outside contribution, recipients, conditions and horizon from [EAM.1](10-eam-1---frame-the-engineered-assets-and-required-outcomes.md) and EAM.2. Identify which feature of the incumbent arrangement is an assumption rather than a requirement.
+Recover the required outside contribution, recipients, conditions and horizon from [EAM.1](10-eam-1---frame-the-engineered-assets-and-required-outcomes.md) and EAM.2. Compare the proposed or existing arrangement with the service commitments and operating constraints. Trace the service back to a point where it could be supplied differently. Keep the required performance and access there. Treat the equipment, its location and who provides it as possible choices wherever the terms leave them open. If the asset is specified, look for a choice still open in its design or supply.
 
 Vary that feature while preserving the required service. If ownership is optional, who else could supply the required flow at the connection? Compare modifying or buying an asset, redistributing capacity, sharing a provider, leasing the service or changing demand where permitted. What changes in the way the service is supplied? A change of supplier name alone leaves the architecture intact.
 
@@ -29,7 +29,7 @@ State the realization conditions and consequences for the same required service.
 
 Compare the set with the incumbent or a no-build response. Explain why withdrawal, demand change or another contribution is included or excluded in this case. If an option requires amending a service commitment, identify the separate decision on the amendment and whether the competent authority has made it.
 
-Return enough materially different alternatives to support comparison under [EAM.9](18-eam-9---compare-asset-alternatives-and-reconcile-decisions-w.md). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
+If asked for one workable way to supply the service, a qualified option can suffice. For a comparison, return enough materially different alternatives to apply [EAM.9](18-eam-9---compare-asset-alternatives-and-reconcile-decisions-w.md). Stop adding options when further generation is unlikely to improve the requested answer at a worthwhile burden. For a promising option that cannot yet be used, identify the dependency that still lacks support.
 
 ### EAM.7:5 - Archetypal Grounding
 
@@ -65,7 +65,7 @@ The pattern separates desired contribution from physical or contractual form. Th
 
 For finding materially different ways to obtain an asset's required contribution, adopt SYSE.5:4.1's joint development of functional organization, bearers, interfaces and realization conditions. Adapt it to the receiving asset comparison by retaining the alternatives whose capital, continuing burden, service or dependency differences can change the choice. In CityWater, modification and qualified leased service provide the same additional flow but compete differently for capital and continuing expenditure. The Solution therefore establishes the contribution before fixing ownership or a particular construction.
 
-In specification-led acquisition, hold an already justified asset arrangement fixed and compare designs or suppliers able to realize it. GFMAM's *Asset Management Landscape*, third edition, June 2024, section 6.2 ([pp. 72–73](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf#page=72)), provides the acquisition and integration comparator; its section 3.4 also keeps new, existing and non-asset responses available at planning scope. Retain specification-led comparison when the bearer decision is already supported. Where ownership is only an initial assumption, selecting it first could exclude C's service option before its funding consequence is examined. The broader contribution comparison costs some additional provider/interface analysis, accepted because it can change the feasible asset programme; it stops short of detailed engineering for every conceivable option. The sources describe the methods. To rely on the lease, obtain evidence that the provider is available and that the service is compatible with the required connection. Reopen the choice when a required interface cannot be realized, a provider qualification changes, an incumbent assumption becomes an actual requirement, or a newly supported arrangement could improve the decision enough to justify examining it.
+In specification-led acquisition, hold an already justified asset arrangement fixed and compare designs or suppliers able to realize it. GFMAM's *Asset Management Landscape*, third edition, June 2024, section 6.2 ([pp. 72–73](https://gfmam.org/sites/default/files/2024-06/GFMAM_AM_Landscape_v3.0_English_2024.pdf#page=72)), provides the acquisition and integration comparator; its section 3.4 also keeps new, existing and non-asset responses available at planning scope. Retain specification-led comparison when the bearer decision is already supported. Where ownership is only an initial assumption, selecting it first could exclude C's service option before its funding consequence is examined. The broader contribution comparison costs some additional provider/interface analysis, accepted because it can change the feasible asset programme; it stops short of detailed engineering for every conceivable option. The sources describe the methods. To rely on the lease, obtain evidence that the provider is available and that the service is compatible with the required connection. Reopen the choice when a required interface cannot be realized, a provider qualification changes, a previously assumed feature proves mandatory under an applicable rule or agreement, evidence rules out doing without that feature, or a newly supported arrangement could improve the decision enough to justify examining it.
 
 ### EAM.7:12 - Relations
 

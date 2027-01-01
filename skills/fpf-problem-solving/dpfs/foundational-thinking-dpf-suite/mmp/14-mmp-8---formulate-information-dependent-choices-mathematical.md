@@ -34,11 +34,13 @@ Which quantities can be chosen, on what information, and what result must the ch
 
 ### MMP.8:4 - Solution
 
+*Who can choose what, on which information? What else can happen? What do we have to secure in each circumstance? What may we average? Can one rule meet all the requirements? If it fails, which change would help?*
+
 Separate choices from circumstances, express the relations that must hold and state what information each chooser may use. Construct the policy or establish the requested consequence for the range in the commission. A pair of circumstances that requires conflicting responses can reveal a failure. A common permitted action or a general argument can settle the question directly.
 
 #### MMP.8:4.1 - Name choices, circumstances and consequences
 
-Start from the question in the work. Identify what a participant can change and what is supplied by the subject or environment. Let a denote the choice and w the circumstance. Give both their domains and meanings. A choice can be an arrangement, an input, a rule for later actions or another object the work can construct.
+Start from the question in the work. Trace the consequences of a successful and a failed response for each participant. Find out whose losses could be offset by gains elsewhere and which outcomes matter in their own right. Check separately what was promised to each participant. Trace the result sought back to an input or operation that could affect it. Check the instructions or ask the performer which settings they can actually change by the deadline. Distinguish other participants’ choices from environmental conditions and consequences. Let a denote the choice and w the circumstance. Give both their domains and meanings. A choice can be an arrangement, an input, a rule for later actions or another object the work can construct.
 
 Use the subject relations to connect them to a result. For a deterministic model, a consequence may be written y=f(a,w). An implicit relation R(a,w,y) can retain several possible consequences. Additional unknowns can describe forces, flows, internal states or other quantities jointly constrained by the model. Acausal equations can constrain these quantities without making them free controls.
 
@@ -46,7 +48,7 @@ State what the question requires of the result. For a required action, check tha
 
 #### MMP.8:4.2 - Recover the order and availability of information
 
-Describe what is observed before each decision and what arrives afterward. Express the available observation as h(w) when it is a deterministic description of the circumstance. It may reveal only part of w. For a guarantee with a noisy observation, the possible observations at each w may suffice. If risk, expectation or another probability is required, use the relevant conditional law or enough bounds on it to decide the question. An unknown fixed w can index a family P_w of observation laws without having a probability distribution itself. A population average refers to a joint distribution of circumstances and records. Determine which features of that distribution can change the answer. For example, a conditional risk bound that holds for every admitted w also bounds the population risk for any mixture of them. MMP.7 constructs the recording law when it is needed.
+For each decision, trace the observation from its source to the chooser. Compare the time of receipt and interpretation with the times at which action is still possible. Include missing or late reports among the possibilities when the decision cannot wait. Express the available observation as h(w) when it is a deterministic description of the circumstance. It may reveal only part of w. For a guarantee with a noisy observation, the possible observations at each w may suffice. If risk, expectation or another probability is required, use the relevant conditional law or enough bounds on it to decide the question. An unknown fixed w can index a family P_w of observation laws without having a probability distribution itself. A population average refers to a joint distribution of circumstances and records. Determine which features of that distribution can change the answer. If the conditional risk is at most the same bound in every admitted circumstance, any population average of those risks satisfies the bound too. To claim that protection for every mixture including populations concentrated on a single circumstance, test each circumstance separately (§5.2). MMP.7 constructs the recording law when it is needed.
 
 A deterministic policy pi selects an action from the information available: `a=pi(h(w))`. Two circumstances with the same h(w) must therefore receive the same action. Under a randomized policy based on that information alone they receive the same distribution of actions. This uses MATH.2's condition that an answer remains constant on cases identified by a description. Here the observation determines those groups. The information restriction is often called nonanticipativity: the policy does not use distinctions the decision-maker has yet to observe.
 
@@ -67,7 +69,7 @@ For a deterministic success condition G(a,w), these are different questions:
 | Can one action be selected now that succeeds throughout the admitted circumstances? | There exists a such that, for every w, G(a,w). |
 | Can an observation-dependent rule succeed throughout those circumstances? | There exists an allowed policy pi such that, for every w, G(pi(h(w)),w). |
 
-Choose the statement from the work's requirement. The first two can expose possibilities or limits even when the latter two fail. A stronger claim can require a different action or information source.
+Check what was asked or promised. To assess feasibility with the circumstance known, allow the action to vary with it. For a promise made in advance, find out when the action becomes binding and which reports can still reach the chooser by then. Use the first two rows to investigate possibilities or limits even if you cannot justify either of the guarantees in the last two. A stronger claim can require a different action or information source.
 
 When the receiving use permits failures with a stated probability, name the event and the randomness over which that probability is calculated. For unknown fixed w and random observation O, the question may require `P_w(failure of pi(O)) <= epsilon` for every admitted w. If w itself is modeled as random and the question concerns performance averaged over circumstances, the average is taken over w and O together. If the available conditional results already establish the requested value or bound for every admissible mixture, use them. Otherwise obtain the features of the joint law, such as mixture weights, that affect that answer. An expected cost needs the same choice of what is averaged. Listing possible circumstances specifies neither their probabilities nor the objective. Feasibility, expected performance, tail risk and worst-case performance are alternative questions with different consequences. Use the common choice and characterization methods to decide which matters to the work.
 
@@ -77,11 +79,27 @@ Preserve dependence within the circumstance set. Independently combining several
 
 For each circumstance w, let A(w) contain the feasible actions meeting the requirement. For a guaranteed result in R, keep a only if some y satisfies R(a,w,y) and all such y meet the goal. For a fixed robust choice, seek an action in the intersection of A(w) over the admitted circumstances. An empty intersection refutes that fixed-choice requirement.
 
-For an observation-dependent choice, group circumstances by the observation they produce. For each obtainable observation o, intersect A(w) over the circumstances with h(w)=o. An action in this intersection works throughout that observationally indistinguishable group. In a finite problem with no constraints linking these choices, pick one action per observation. Otherwise solve for the choices together. One empty intersection proves that this observation cannot support the required policy. This construction assumes that the chooser sees the observation defining the group and can carry out the selected action. For several local choosers, choices for different joint reports must also agree in each action component wherever its owner receives the same local report.
+For an observation-dependent guarantee, group circumstances by the observation they produce. For each obtainable observation o, intersect A(w) over the circumstances with h(w)=o. An action in this intersection works throughout that observationally indistinguishable group. In a finite problem with no constraints linking these choices, pick one action per observation. Otherwise solve for the choices together. One empty intersection proves that this observation cannot support the required policy. This construction assumes that the chooser sees the observation defining the group and can carry out the selected action. For several local choosers, choices for different joint reports must also agree in each action component wherever its owner receives the same local report.
 
-For a noisy observation and an all-cases guarantee, construct the allowed pairs (w,o) from the observation mechanism's admitted realizations. This relation, rather than a positive probability for each individual report, determines compatibility. For example, if O=w+E with E uniform on [-1,1] and all errors in that closed interval are admitted, the boundary error E=1 remains in an all-cases guarantee despite having probability zero. An almost-sure or specified-probability requirement is a different claim; state that choice.
+For a noisy observation and an all-cases guarantee, construct the pairs (w,o) from the realizations the observation mechanism admits. An admitted error can have probability zero. Keep its consequences in a guarantee covering every permitted occurrence (§5.1). An almost-sure requirement allows a set of failures of probability zero under the specified law.
 
-For a received report o, first check that at least one circumstance is compatible with it. If none is compatible, return the conflict between the report and the observation model under C.16.IR:4.4. A universal statement over an empty set supplies no guarantee for the situation that produced the report. With a nonempty compatible set, intersect A(w) over its members. For a probability-of-success requirement, instead calculate the event under the conditional family or joint law chosen in :4.3; the set of allowed pairs alone supplies no probability weights.
+For a received report o, first check that at least one circumstance is compatible with it. If none is compatible, return the conflict between the report and the observation model under C.16.IR:4.4. A universal statement over an empty set supplies no guarantee for the situation that produced the report. For a guarantee covering every admitted outcome, intersect A(w) over all members of the nonempty compatible set. For a probability-of-success requirement, use the conditional family or joint law chosen in §4.3. The set of allowed pairs alone supplies no probability weights.
+
+**Can we keep a promise to each participant and improve the average?** Suppose a finite set of circumstances, reports and actions, with one decision based only on the report. Try a rule. Hold one circumstance fixed. Consider each report it could generate. Multiply the probability of that report in that circumstance by the chance of success there under the prescribed response. Sum over those reports. Check the required minimum for that circumstance. Use the same rule throughout. A response to one report contributes to every circumstance that can generate it.
+
+With fixed instructions, try one action per report. Where an independent draw is permitted, use a distribution of actions for each report and weight their success probabilities by their shares of the draw. Require the same distribution wherever that report is received. If the aim is also to maximize average success, weight each circumstance by its probability and compare the resulting averages across qualifying rules. To find out whether a distinction in the report is needed, repeat with the same response required wherever the distinction is lost ([C.11 §4.2.2](../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md#c11422---probe-worthiness-rule)).
+
+**How can we find the best draw with two possible circumstances?** Suppose each calls for its own action and only that action succeeds. Both actions are always available. Use a finite set of reports with known probabilities `u` in the first circumstance and `v` in the second. For each report let `x` be the probability of choosing the first action. Assume we can set each probability independently anywhere from 0 to 1 and the draw affects only this choice. To secure chances of success of at least `a` and `b` respectively, we need
+
+$$
+\sum u x \geq a, \qquad \sum v x \leq 1-b.
+$$
+
+The first sum is success in the first circumstance. The second is failure in the second. How much of that failure allowance should we spend? Take all gains with `v = 0` first. For positive `v`, increase each `x` from 0 to 1 in decreasing order of `u/v`, breaking ties arbitrarily. Stop at the allowance, using a fraction of the last report if needed. This gives the largest possible first sum. If it falls short of `a`, the promises are incompatible.
+
+Why this order? At any fixed expenditure, moving a share of the allowance from a lower ratio to a higher one raises the first sum. Fill the highest ratio first by such transfers, then the next. Equal ratios allow the same transfers without loss. So at every expenditure the ordered construction gives at least as much success in the first circumstance as any rival, with exactly the same success in the second.
+
+To maximize average success, keep the part of this construction satisfying both promises. Weight the two success rates by the frequencies of the circumstances. Between successive full reports, both rates and their weighted average vary linearly with the expenditure. Compare the average at the two ends of the feasible range and at every change of report in between. If the draw is restricted, return to the permitted rules. Rounding the fractions can break a promise (§5.2).
 
 For infinite spaces or long-running interaction, these relations still specify the question, but a usable policy requires the corresponding mathematical and computational construction. A pointwise existence argument does not automatically provide an effective rule. C.29.2 addresses that obtaining work; the present method retains the information restrictions in what it asks the computation to produce.
 
@@ -106,6 +124,8 @@ If w=1, acceptable choices form `[3/4,5/4]`; if w=2, they form `[7/4,2]` after t
 Suppose a reading available before adjustment reports which of the two loads is present. The policy `a=w` then meets the requirement. A reading received only after the preload is locked cannot support that policy at the relevant decision.
 
 Now the tolerance is relaxed to 3/5. The acceptable intervals overlap from 7/5 to 8/5, so `a=3/2` works before any reading. Additional measurement is unnecessary for this revised requirement.
+
+**Can we ignore an error of probability zero?** Keep the relaxed tolerance. Let the reading be `O=w+E`, with E uniform on [−1,1] and both endpoints admitted. Suppose the controller sets the preload to 2 on a reading of 0 and to 3/2 otherwise. For load 1 and error −1 the residual is −1. That failure has probability zero. For load 2 the reading cannot be 0. The rule succeeds almost surely for each load but fails the requirement covering every admitted error (§4.4). Keeping 3/2 even on a reading of 0 restores the guarantee.
 
 #### MMP.8:5.2 - Decide which participant gets a scarce resource
 
@@ -133,21 +153,29 @@ There are four deterministic instructions from one two-valued report:
 | Follow the report | 0.8 | 0.7 |
 | Choose opposite to the report | 0.2 | 0.3 |
 
-If the requirement is success probability at least 0.65 in each admitted circumstance, following the report satisfies it. None of these instructions gives a zero-failure guarantee. The conditional laws are sufficient to make both statements while the circumstance remains unknown and fixed.
+Suppose we ask for at least a 0.65 chance of successful allocation both when L needs the resource and when R needs it. Following the report achieves this. None of these instructions gives a zero-failure guarantee. The conditional laws are sufficient to make both statements while the circumstance remains unknown and fixed.
 
 Change the question to average success in a stream of requests modeled as L with probability 0.95 and R with probability 0.05, retaining the channel procedure. Following the report gives `0.95*0.8+0.05*0.7=0.795`. Always allocating to L gives 0.95; always allocating to R gives 0.05, and choosing opposite to the report gives 0.205. The instruction with greatest average success among the four is now always L. It still fails in fixed R.
 
-Choose the performance requirement from the work's purpose before adopting an instruction. The observing model supplies conditional probabilities; the decision about the work determines whether performance in each circumstance or an average matters.
+Before adopting an instruction, check whether a gain on frequent requests can offset a loss on rare ones. Look for a separate promise to each recipient before choosing by the average.
 
-To retain the zero-failure requirement, the work could obtain a truthful report in time or provide enough resource to serve both requests. Compare the cost of those changes with the consequences of accepting a mistaken allocation, using C.11.DUA. A changed channel, recorded channel identity or permission to randomize the instruction changes the information or choice set; formulate the revised question accordingly.
+**How high can average success be if the dispatcher promises each side at least a 0.65 chance of receiving the resource when that side needs it?** Of the four instructions, only following the report meets the minimum for each request. Its average of 0.795 is then the best we can do with a deterministic instruction on this report. Could we withhold the report and let the dispatcher draw lots? Let `p` be the chance of choosing L with no information about which request needs the resource. We would need both `p ≥ 0.65` and `1 − p ≥ 0.65`. Even this extra freedom cannot meet the promises without some information. The report can thus make service on the agreed terms possible even when it adds nothing to the best average attainable without those terms.
+
+Either report can arise when L needs the resource and also when R needs it. Neither report leaves an action that is certain to work. The promise concerns the chance in each circumstance over the reports it generates (§4.4).
+
+**What could the dispatcher gain by drawing after the report?** Permit an independent draw while keeping the same reporting procedure. For a report of L the two probabilities in §4.4 are `u = 0.8` and `v = 0.3`. For a report of R they are 0.2 and 0.7. Give L priority on reports of L first, since `0.8/0.3 > 0.2/0.7`. Always serving L on that report uses 0.3 of the 0.35 failure allowance in circumstance R. This leaves 0.05. On a report of R, serve L with probability `0.05/0.7 = 1/14` and R otherwise.
+
+Why spend the rest? For each increase in the chance of choosing L on a report of R, the average changes at the rate `0.95 × 0.2 − 0.05 × 0.7 = 0.155`. It increases on reports of L as well. The best permitted rule therefore uses the full allowance. It gives L a success probability of `0.8 + 0.2/14 = 57/70` and R exactly 0.65. Average success rises from 0.795 to about 0.8061. If only the average mattered, both increases would still pay and the dispatcher would always choose L.
+
+For guaranteed success, seek a way to obtain a truthful report in time. If the job allows both requests to be served, consider providing enough resource for both. Compare the cost of those changes with the consequences of accepting a mistaken allocation, using C.11.DUA. A changed channel, recorded channel identity or permission to randomize the instruction changes the information or choice set; formulate the revised question accordingly.
 
 #### MMP.8:5.3 - Find a strategy, rather than an answer chosen with future knowledge
 
-A program repeatedly receives a bit b and emits a bit a. A requirement asks it to emit the same bit. If receipt precedes emission, the rule `a=b` works on every round. If emission must precede receipt, each possible future bit has a matching answer, but no deterministic rule using only the earlier history can guarantee a match against every admitted next bit.
+A program repeatedly receives a bit b and emits a bit a. The task is to match the input on every round. If receipt precedes emission, the rule `a=b` works on every round. If emission must precede receipt, each possible future bit has a matching answer, but no deterministic rule using only the earlier history can guarantee a match against every admitted next bit.
 
 To see the failure, hold the earlier history fixed. The rule chooses either 0 or 1. Both next input bits are still admitted, including the opposite one. That continuation refutes the guarantee for this history. Inspecting more successful traces cannot remove it.
 
-A changed requirement may ask for success probability under independent fair input bits. Any earlier choice then matches with probability 1/2 in one round, including a randomized earlier choice independent of the next bit. Success in every one of N such rounds has probability 2^(-N). These probabilistic claims use the new input assumption. They do not establish success against every input stream.
+Now ask how often the bits match if successive inputs are independent fair bits and the program has no advance information about the next one. Any earlier choice then matches with probability 1/2 in one round, including a randomized earlier choice independent of the next bit. If the next bit remains fair given the full past and the current choice at each round, even after every earlier match, the chance of matching all N is `2^(-N)` by multiplying those conditional chances. These probabilistic claims use the new input assumption. They do not establish success against every input stream.
 
 This is a continuing computational interaction. The same timing constraint applies to a team or controller: a response can use only information available before it acts.
 
@@ -162,7 +190,7 @@ Optimization tools encourage viewing every variable they can assign as an availa
 - Do the quantifiers express the intended possibility, guarantee, policy or probabilistic question?
 - Are dependent circumstances and remaining possible outcomes preserved in the formulation?
 - Does a witness, empty intersection, policy or bound have the claimed meaning?
-- Does the interpreted result support an action, a changed method or a specific unresolved contribution?
+- Does the result answer the question about the choice, support the requested action or change of method, or identify what is still missing?
 
 ### MMP.8:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -171,8 +199,8 @@ Optimization tools encourage viewing every variable they can assign as an availa
 | A solver changes an external load or unknown state to satisfy the goal. | Treat it as a circumstance and apply the required quantifier. |
 | A separately optimal action for every future is presented as one available strategy. | Group cases by the information available at the decision; require a common action within each group. |
 | A favourable outcome or an empty set of outcomes passes for guaranteed performance. | Establish feasibility and check the goal over all allowed outcomes. |
-| A larger uncertainty set is called safer without examining its subject meaning or cost. | Check the joint possible circumstances and choose the requirement for the actual use. |
-| Better observation is required after a sufficient common action is already available. | Compare what the additional information can change before commissioning it. |
+| A larger uncertainty set is called safer without examining its subject meaning or cost. | Check which circumstances can occur together. Trace the effects of a failure in each case and check what protection the work calls for and which cases any agreement covers. |
+| The team insists on a better observation just to choose an action even though one action already works in every case. | Use the common action if it suffices. Meet any separate observation requirement. Weigh what an optional observation could add against its cost. |
 
 ### MMP.8:9 - Consequences
 

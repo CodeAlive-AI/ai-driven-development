@@ -49,7 +49,7 @@ where $x$ contains the inputs and $D$ is the intended region of use. The input m
 
 Choose $Q$ from the receiving operation. A mean, a tail probability and an entire probability law are different targets. So are a field value, its spatial derivative and a quantity integrated over that field. For a random source output $Y_x$, a mean surrogate targets $\mathbb E[Y_x]$; reproducing individual draws or their distribution requires another construction.
 
-Determine how response error affects the receiving result. For a comparison with a limit, the distance to the limit matters. For a ranking, the gap between alternatives matters. If the receiver will differentiate, iterate or invert the response, include the corresponding sensitivity or structural requirement. A low average value error can coexist with a wrong derivative or threshold decision.
+Determine how response error affects the receiving result. For a comparison with a limit, the distance to the limit matters. For a ranking, the gap between alternatives matters. If the receiver will differentiate the response, compare derivatives over the region used. For iteration, propagate the deviations over the steps the receiver will take. For inversion, find how far apart inputs could be while their responses still agree within the error. A low average value error can coexist with a wrong derivative or threshold decision.
 
 #### MMP.17:4.2 - Obtain construction cases that can distinguish useful replacements
 
@@ -77,6 +77,8 @@ $$
 $$
 
 The rule supplies a response between distinct neighboring inputs. It needs no iterative training. Its adequacy between the cases still depends on the response's variation and the receiving tolerance.
+
+**How far apart may the evaluations be?** On an interval $[a,b]$ suppose $r$ is continuous and twice differentiable in the interior with $|r''|\le M$. Subtract the chord through the true endpoints to obtain an error $e$ that vanishes at both ends. Put $u(x)=M(x-a)(b-x)/2$. Both $e-u$ and $-e-u$ have nonnegative second derivative, so each lies below or on its zero chord. Hence $|e(x)|\le u(x)\le M(b-a)^2/8$. With uncertain endpoint values, add their error bounds using the same nonnegative interpolation weights. For a uniform nonnegative allowance $\epsilon$ left after that addition and $M>0$, a spacing at most $\sqrt{8\epsilon/M}$ suffices. If the endpoint uncertainty alone exhausts the allowance, moving nodes closer may leave the question open.
 
 For a field or a large output vector, one can instead construct
 
@@ -109,7 +111,7 @@ For a scalar test $r(x)\leq b$, a justified bound $e(x)$ gives an immediate rule
 
 - if $\widehat r(x)+e(x)\leq b$, the bound supports the test;
 - if $\widehat r(x)-e(x)>b$, the bound rules it out;
-- otherwise the replacement leaves this test unresolved.
+- otherwise this bound alone leaves the test open. Check whether all the cases and constraints together rule out one side (§5.1).
 
 An observed maximum error at finitely many cases is not automatically a bound over $D$. A statistical coverage result retains its sampling and calibration conditions and its pointwise, marginal or simultaneous meaning. A fitted uncertainty indicator can guide the next query without supplying such a result.
 
@@ -123,7 +125,7 @@ Choose the next change from the unresolved receiving result. With piecewise inte
 
 For adaptive case selection, make a finite candidate set in the allowed region, compare its points by the expected relevance of their unresolved responses and an error or disagreement indicator, and query the chosen source cases. Retain coverage of plausible unexplored regimes; a confident but misspecified replacement can otherwise prevent its own correction. Refit after adding the cases and assess the changed replacement under the conditions needed for the claim. The indicator is a reason to investigate a point, not evidence that the source response there has already been obtained.
 
-A useful combination may keep the source near a threshold or regime boundary and use the surrogate elsewhere. It may keep a cheap model with a learned correction, or different replacements for different response questions. Make the selection condition usable by the caller. When a query is outside the supported region or the needed error control is unavailable, call the source if it can answer, restrict the claim, or return the unresolved response.
+A useful combination may keep the source near a threshold or regime boundary and use the surrogate elsewhere. It may keep a cheap model with a learned correction, or different replacements for different response questions. Base the choice on information the caller has before running the expensive calculation. For example, use a bound on the surrogate’s error to enclose the source response. For a threshold decision, use the surrogate where the entire enclosure gives the same verdict. When a query is outside the supported region or the needed error control is unavailable, call the source if it can answer, restrict the claim, or return the unresolved response.
 
 Compare total effort: case generation, fitting, checking, each later evaluation, and repairs after relevant changes. A source call can finish a single difficult query more cheaply than improving a reusable approximation. Stop when the receiving question has sufficient support at acceptable cost. Use the existing FPF choice and improvement methods when several worthwhile replacements or refinements remain.
 
@@ -133,7 +135,7 @@ Make the evaluation rule, input meanings and region, selected responses, and con
 
 When the surrogate enters an inverse problem or an uncertainty calculation, propagate its approximation in the observation metric and into the requested conclusion. A small forward-response error can matter greatly along a poorly resolved direction. Use an existing bound if it settles the requested conclusion throughout the intended range. If an inverse problem remains open, MMP.12 helps determine what ambiguity survives and what regularization changes. Use MMP.13 where the conclusion still needs an inference or uncertainty analysis under the supported assumptions. Treating the replacement as an exact likelihood or forward relation can give a tighter answer than its construction supports.
 
-Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Use C.2.8 to distinguish the structure a reader can recover and EXD to construct an explanation from a supplied subject account. A compact surrogate may expose useful structure, but compactness and predictive fit do not establish that contribution.
+Reopen the construction when the input region, source assumptions or receiving operation changes. A new question about an intervention may need causal identification or a mechanism supplied by the subject practice, even if the old predictions remain accurate. A new request for explanation needs the relevant relations, not only the same output number. Trace the step the reader needs to explain. If the fit is your only ground for a proposed relation, try changing that relation while keeping the fitted responses fixed. For routing, two rules could match the fitted deliveries yet split demand differently when a channel fails. Check what the reader can infer from the replacement itself (C.2.8) and supply any missing grounds from the source and the operating practice (EXD).
 
 ### MMP.17:5 - Archetypal Grounding
 
@@ -151,7 +153,7 @@ $$
 
 The upper endpoint is below $0.3$. One added case and a specified interpolation rule settle the comparison under the curvature premise. The three values alone would not justify the bound.
 
-Now the limit is $0.18$. The interpolation enclosure crosses it, but the three exact values and the curvature bound give a stronger answer. Put $g(x)=r(x)-x^2$. Since $g''(x)\leq0$, $g$ is concave. Its endpoint values are zero, so $g\geq0$ between them. It is also zero at the midpoint. Any strictly positive value to the left would put the chord from that point to the right endpoint above zero at the midpoint. A strictly positive value to the right gives the same contradiction using the left endpoint. Thus $r(x)=x^2$ throughout, and $r(0.4)=0.16$ meets the tighter limit without a further reference run.
+Now the limit is $0.18$. The interpolation enclosure crosses it, but the three exact values and the curvature bound give a stronger answer. The chord from 0 to 1 gives 0.5 at the midpoint. The error there reaches the full downward allowance of 0.25 (§4.3). Try the lower curve from that proof, the chord minus the error bound at each input. Here it is $x-x(1-x)=x^2$. Put $g(x)=r(x)-x^2$. Since $g''(x)\leq0$, $g$ is concave. Its endpoint values are zero, so $g\geq0$ between them. It is also zero at the midpoint. Any strictly positive value to the left would put the chord from that point to the right endpoint above zero at the midpoint. A strictly positive value to the right gives the same contradiction using the left endpoint. Thus $r(x)=x^2$ throughout, and $r(0.4)=0.16$ meets the tighter limit without a further reference run.
 
 If the supported curvature bound is instead $|r''|\leq5$, the same three exact readings permit both $r(x)=x^2$ and $r(x)=x^2+x(x-0.5)(x-1)$. The second has $r''(x)=6x-1$. At $0.4$ the two responses are $0.16$ and $0.184$. Now a sufficiently accurate reference evaluation at the requested input can distinguish the two threshold outcomes. If the supplied node values themselves have numerical error, carry their error bounds through the comparison before treating them as equalities.
 

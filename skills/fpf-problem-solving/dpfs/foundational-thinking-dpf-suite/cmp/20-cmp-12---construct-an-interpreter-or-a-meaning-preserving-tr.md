@@ -10,9 +10,9 @@
 
 The reader can distinguish the admitted expressions and the operations they describe. The task is to turn those distinctions into an algorithm for evaluation or translation. Programs become inputs and outputs of that algorithm: a reader can examine how a rule is executed and change the rule's representation without silently changing its use.
 
-The result is an interpreter or effective translation, with the correspondence needed to use its output. Depending on the question, the preserved observation may include returned values, state changes, interaction, failure or termination. A compiler for a programming language, an evaluator for symbolic expressions and an interpreter for a decision language are different applications of this method.
+The result is an interpreter or effective translation, with the correspondence needed to use its output. Depending on the question, the preserved observation may include returned values, state changes, interaction, failure or termination. An interactive use can also require that a choice remain in the user's hands. A compiler for a programming language, an evaluator for symbolic expressions and an interpreter for a decision language are different applications of this method.
 
-Use an existing suitable evaluator or translator when it provides the needed behavior affordably. Designing the notation's useful distinctions is a separate question when those distinctions are still unknown. Choosing a physical realization follows the computational construction and its actual resource requirements.
+Use an existing suitable evaluator or translator when it provides the needed behavior affordably. If you still need to decide what users must distinguish or do with the notation, compare cases in their work that could require different answers, evidence or actions, or leave different choices to the user (NOT.1 §§4.1–4.2). Once the task is clear, use NOT.2 for missing rules of formation, grouping and binding. If you know the question and the subject matter but lack a way to answer it from the expression, use NOT.3 to interpret the parts and read them together. Choosing a physical realization follows the computational construction and its actual resource requirements.
 
 ### CMP.12:2 - Problem
 
@@ -39,13 +39,15 @@ A mathematical interpretation can assign a meaning without providing an algorith
 
 Identify the constructors of admitted expressions and how their parts bind and compose. Work with a parsed structure when precedence, grouping or scope matters. Trace a name occurrence to its declaration or external input under the applicable rules. If several parses remain admissible, derive what they imply for the requested observations. Agreement can settle that use. Where they differ, a language rule or supplied context may select a reading. An evaluator asked to report all permitted results must cover the alternatives. Report unresolved ambiguity when a single intended reading is needed and its selection is still open.
 
-Specify what evaluation receives and what its user can observe. Inputs can include the expression, name bindings, stored state and external responses. Outputs can include a value, changed state, a sequence of interactions or a failure. Distinguish a language-defined error from the absence of a defined operation; a translator can be required to preserve the former without being required to assign a meaning to the latter.
+Specify what evaluation receives and what its user can observe. Inputs can include the expression, name bindings, stored state and external responses. Outputs can include a value, changed state, a sequence of interactions or a failure. Distinguish a language-defined error from the absence of a defined operation. A translator can be required to preserve the former without being required to assign a meaning to the latter.
 
-For a direct interpreter, specify which observations its evaluation must produce under the source language rules. For a translation, choose the required relation between source and target observations. Equal returned values may suffice for a terminating pure expression. An interactive program may require the same ordered events. A source with several permitted behaviors may allow the target to choose among them; retaining every source possibility is a stronger requirement. Timing, memory use or a probability law belongs in this relation only when the receiving question uses it.
+For a direct interpreter, specify which observations its evaluation must produce under the source language rules. For a translation, choose the required relation between source and target observations. Equal returned values may suffice for a terminating pure expression. An interactive program may require the same ordered events. Who chooses among permitted behaviors? An implementation may be free to supply any one allowed result. Keeping all results possible across runs is a stronger demand. A user entitled to choose needs a way to exercise each promised option when the decision falls due. Timing, memory use or a probability law belongs in this relation only when the receiving question uses it.
 
 #### CMP.12:4.2 - Derive effective evaluation rules for each constructor
 
-Construct the evaluator by cases on expression structure. For a literal, return its value. For a name, obtain its binding. For an operation, evaluate the required operands in the specified order and apply the available primitive. For a conditional, evaluate its test and then only the selected branch when that is the language's rule.
+For each constructor, start with the effect it must have in the current environment and state. Which parts must be evaluated to obtain it? In what order, under which bindings and under what conditions? Write the next action using just the information available at that point. Pass the state produced by an action to the next action that uses it. Specify what happens on failure or a request for external input.
+
+A literal supplies its value. For a name, obtain its binding. For a strict operation, evaluate the required operands in the specified order and apply the available primitive. For a conditional, evaluate its test and then only the selected branch when that is the language's rule.
 
 Give binding an explicit operation. With a nonrecursive call-by-value binding and immutable lexical scope, evaluating `let x=a in b` first obtains a's value in the current environment, then evaluates b in an environment extended with that binding. The extension's scope ends with b. Nested use of the same printed name need not change the earlier binding.
 
@@ -55,31 +57,54 @@ State what operation the primitive performs. An instruction to select an element
 
 #### CMP.12:4.3 - Make control, progress and resource use executable
 
-Decide what remains to be done after the current subexpression returns. A recursive evaluator can retain that continuation in its own call stack. An explicit evaluator can instead store pending operations, environments and return destinations as data. Construct the transition that resumes the pending work with the obtained result.
+**Derive the continuation.** At each point where the evaluator must evaluate a part, write what to do when the answer arrives. Identify the values already computed, unevaluated parts, bindings and return destination that this remaining work will use. A recursive evaluator can keep that information on its call stack if the host provides the needed control and capacity.
 
-Distinguish the termination of translation from the termination of the translated program. A compiler that traverses a finite syntax tree can terminate even when the generated program runs indefinitely. A step limit can return a suspended computation; reaching that limit does not establish divergence. CMP.1 supplies the limit on general termination decision when that question arises.
+For an explicit machine, make a frame for each distinct kind of return. Save the needed data in that frame and start the part. On return, inspect the frame, supply the result and perform the remaining operation or arrange the next evaluation. Start with a destination that delivers the final result. When the next evaluation does all the remaining work, it can use that destination directly. Returning to the caller's lexical environment need not undo changes to shared storage. For an exception, follow the language's handler and unwinding rules, including which effects persist.
 
-Count consequential dispatch, environment lookup, retained continuations, arithmetic and storage. Removing repeated syntax analysis may repay compilation for repeated execution. For a rarely used or frequently changing expression, direct interpretation may be the cheaper choice. Use the existing methods to compare these algorithmic costs.
+Distinguish termination of translation from termination of execution. A compiler can finish by visiting a finite syntax tree even when the code it emits loops. For a promised finite evaluation, justify progress of the calls and primitives as well as the traversal of syntax (CMP.2 §4.4). Finite program text alone gives no bound on repeated calls.
+
+Reaching a step limit establishes a cutoff. To return a resumable computation, preserve its control position, outstanding work, bindings, state and any interaction already committed. Resuming must not accidentally repeat an effect. CMP.1 supplies the limit on general termination decisions.
+
+Count dispatch, lookup, live continuations, arithmetic, storage and recovery of the output. For a choice between interpretation and compilation, compare the costs of the intended runs. Charge compilation and any recompilation, storage of generated code and execution of that code. Compare with the setup and repeated work of the interpreter. Compilation can save repeated analysis until a rule changes. If only conversion is commissioned, report the translator's cost and the conditions its output requires.
 
 #### CMP.12:4.4 - Construct translation from the evaluation structure
 
-A direct evaluator can fulfill a commission for an executable procedure when its rules, available operations and resource needs support the promised behavior. For a commissioned execution, use the procedure to obtain and return the required observation. When the work calls for a translation, choose a target instruction or expression language with defined execution rules. For each source constructor, generate the target operations that perform its required evaluation. Construct the translation of subexpressions and then their combination, retaining temporary results until their consumers use them.
+When only execution is needed, a suitable direct evaluator can suffice. For translation, choose a target with defined execution rules. State how it will represent source values, environments, control positions and observations. Include input conversion and recovery of the result. Check that admitted values fit its arithmetic and storage. CMP.8 supplies the qualified relation for a deliberate approximation.
 
-Preserve binding and control at this construction step. Allocate fresh temporary names or use addresses whose scopes cannot capture unrelated bindings. Place conditional branches behind the appropriate control transfer. Pass arguments and return results through agreed locations. An operator with effects requires the relevant order and number of executions; algebraic reassociation alone does not supply that permission.
+**Can the target decide what to do?** Fix a request. At each decision, group the admitted originals consistent with everything the performer then knows. If none fits, investigate the mismatch. A guarantee of valid requests can narrow the group. If the performer must check validity, the verdict must agree throughout the group. Likewise, an exact answer must agree across the possibilities still open when the answer is due. When any one response will do, find one acceptable throughout that group. When all alternatives must survive, check coverage in the reverse direction too. For a choice kept by the user, apply §4.5.
 
-State how source values, environments and observations correspond to target ones. A target representation may require encoding inputs and decoding outputs. Check that admitted values fit its arithmetic and storage operations. If one representation deliberately approximates another, use CMP.8 for the qualified relation instead of claiming unchanged values.
+To implement the answer, try the existing operation on the translated data. Compare it with performing the source operation and translating the outcome, including the required effects. When an intermediate correction is moved or omitted, NOT.4 §4.3 derives that comparison at the permitted stopping points. If the operation fails the test, construct another from available instructions or identify the missing capability.
 
-When several translation passes are used, connect their input and output relations. Each pass's output must satisfy the next one's premises. MATH.17 and MATH.18 supply composition and interpretation reasoning; the computational work additionally provides the terminating conversion and executable target operations.
+**What information reaches the next operation?** Before acting, choose an instruction that works for all the cases the performer cannot yet distinguish. Follow every possible outcome. When writing the next record, group the histories again by the evidence the writer can use at that moment, including any new observations. Include the possibility of no visible change. The same evidence must support one update that works for every history in that group. Check the next request with the resulting record and the inputs then available. Show that one procedure works for every permitted continuation. If a needed distinction is lost, preserve it in the translation or obtain it in time (NOT.5 §§4.3–4.5).
+
+**Derive the code from what follows.** At the exit from a fragment, write where the continuation expects its inputs, which earlier values it still needs and where control must go. Choose target instructions that establish those conditions from the results of the source parts. Work back to what each part must deliver. Arrange for the emitted instructions to execute in the order the source semantics requires. If a later part could overwrite a needed result, save it or choose another location. Preserve effects that should remain visible.
+
+Use fresh names or scoped addresses to avoid capture. Place branch code behind the appropriate transfer of control. At each join, arrange for every incoming path to supply the state the next fragment expects. For a call, agree on argument locations, access to the saved environment, the return destination and handling of failures. Reordering or sharing an operation requires a reason that its order and number of executions still meet the observation requirement.
+
+For several translation passes, show that each pass supplies the next one's premises and that composing their relations suffices for the final observation. Give a terminating conversion on the promised inputs. If conversion can reject a case, distinguish what successful translation preserves from which inputs the translator accepts.
 
 #### CMP.12:4.5 - Establish the correspondence at the scope needed
 
-For a direct evaluator, derive the required observation from its rules for the constructors, bindings and execution contexts the language admits. For a structurally recursive translation of a terminating expression language, use induction on expression construction. Include the context that surrounding code can supply, such as an arbitrary admitted environment, earlier stored values and the continuation after the translated fragment. A claim that works only with an empty stack may fail when two fragments are composed. Section :5.1 derives a claim that supports this composition.
+For a direct evaluator, derive the required observation from its rules for the constructors, bindings and execution contexts the language admits. For a structurally recursive translation of a terminating expression language, use induction on expression construction. Include the context that surrounding code can supply, such as an arbitrary admitted environment, earlier stored values and the continuation after the translated fragment. A claim that works only with an empty stack may fail when two fragments are composed. Section 5.1 derives a claim that supports this composition.
 
-For stateful or interacting languages, relate source and target states and the observations their transitions produce. Explain how matching transitions reestablish the relation. If several internal steps implement one visible step, account for their completion; an infinite internal loop must not masquerade as successful preservation of a terminating computation. Choose the simulation direction or behavior relation that supports the requested conclusion. Showing that one source run has a target counterpart alone leaves other target behavior unresolved.
+**Which executions have to match?** To rule out extra target behavior, start with an arbitrary execution of the translated program. Show that some permitted source execution accounts for it. If every source behavior must remain possible, also start with each such behavior and find a matching target execution. Check the relation in the intended surroundings, including external inputs and calls. One favorable execution in each program proves neither inclusion for a nondeterministic language.
 
-An alternative is to describe sets of terminating, diverging, failing or interacting behaviors and show that translation preserves the selected relation between them. Use this when the language's semantic operations and composition laws make the argument simpler. Preserve the distinctions that the use needs when choosing this mathematical representation.
+**Can execution start?** For each admitted input and environment, use the entry and calling rules to construct a valid initial state wherever a start is required. Checking all runs that have started would pass even if none could start. Count every possible startup failure as an outcome and check that the specification allows it, even when a successful start is also possible.
 
-Separate a general preservation claim from a check on selected translations. A small comparison can expose a defective rule or settle a bounded receiving case. A claim covering every admitted expression needs an argument covering that class. Use C.11.DUA to choose further testing, translation-specific validation or a general proof according to what the receiving decision requires.
+One sufficient argument for excluding extra behavior applies when the source has no undefined behavior on the admitted inputs and environments. Use it for ordered events and outcomes, including whether execution finishes.
+
+1. Relate the control positions, pending work, bindings and stored values needed on the two sides. Match every possible target start with a permitted source start for the same input and external conditions.
+2. From related states, match **each possible target step** by a finite sequence of source steps with the same visible events in order. Show that the resulting states are again related. For interaction, match the permitted replies as they become available.
+3. At a target return, defined error or other allowed stop, show that the source can reach the corresponding outcome with no extra visible events. Rule out any other halt, undefined operation or stuck target. Distinguish a permitted wait for input from a failure to progress.
+4. If you match some target steps with zero source steps, justify why the target cannot take such steps forever. One way is to assign related states a nonnegative integer that strictly decreases on each such step. It may reset when the source advances. Then an infinite target run has a matching infinite source run.
+
+These obligations exclude an extra silent loop before a required result. If the promise depends on scheduling, timing, memory or probabilities, also establish the corresponding conditions. Alternatively, describe sets of terminating, diverging, failing or interacting behaviors. Derive the required inclusion or equality directly when the composition laws make that simpler and the sets capture what matters.
+
+**Who can still choose?** At each reachable decision, list the options the source promises the user. Include target states reached by hidden steps. For each option, try the commands the user can issue in time. Follow a proposed command from every situation the user cannot yet distinguish. For a choice to be exercised in one command, the target must accept that command throughout the group and give only responses the choice allows. For a longer procedure, follow every possible intermediate response and select each next command using only what the user can tell by then. Check that the whole procedure delivers the promised effect. Start from the admitted initial states. After every possible response, show that the resulting states again support the required choices and responses. This lets the same procedure serve through repeated decisions. Check progress separately (CMP.14 §§4.2–4.6).
+
+For an editor, compare paths from the same start to the same settings, including doing nothing. If the promise is to retain exactly the same opportunities for work, check them on every return. For exact restoration compare the resulting source models themselves, including details absent from the views. For independently editable settings, use C.37.MM.IE §§4.1–4.5 to construct replies and determine what the editor must remember under its stated conditions.
+
+Separate a general preservation claim from a check on selected translations. A small comparison can expose a defective rule or settle a bounded receiving case. A claim covering every admitted expression needs an argument covering that class. Carry out the validation the task requires. For any remaining question, use C.11.DUA §4.2 to decide whether further testing, validation of a particular translation or a general proof would add enough to justify its cost.
 
 #### CMP.12:4.6 - Run the construction and revise the failed correspondence
 
@@ -95,7 +120,7 @@ Expressions are integer literals, names and binary addition, subtraction or mult
 
 The target stack is written from bottom to top. `PUSH n` appends n; `LOAD x` appends ρ(x). For `ADD`, `SUB` or `MUL`, pop the right operand b and then the left operand a, and append respectively `a+b`, `a-b` or `a*b`.
 
-Construct the compiler C:
+Ask what the next instruction needs. The arithmetic instruction needs the right operand on top of the left, above any stack already there. The first fragment must leave its result available while the second runs. Compile each expression to append one value. This gives the following compiler C.
 
 - `C(n) = PUSH n`.
 - `C(x) = LOAD x`.
@@ -109,13 +134,15 @@ With ρ(x)=5, compile `(x+1)*(x-2)` to:
 LOAD x; PUSH 1; ADD; LOAD x; PUSH 2; SUB; MUL
 ```
 
-Starting above an earlier stack value 99 gives successive added values 5, 1, then 6; next 5, 2, then 3; multiplication leaves `[99,18]`. Each syntax-tree node produces one instruction. Integer operation costs and peak live stack values still depend on the values and expression structure.
+Starting above an earlier stack value 99, push 5 and 1 and replace them by 6. Push 5 and 2 and replace them by 3. Multiplication leaves `[99,18]`. Each syntax-tree node emits one instruction. Arithmetic costs depend on the sizes of the integers.
 
-**Changed arithmetic:** suppose the target uses unsigned eight-bit wraparound. For `x+1` at x=255 it returns 0, while the source returns 256. Preserve the source by using a wider or multiword representation, restrict the admitted inputs by a valid range argument, or deliberately change the source meaning to modular arithmetic. A successful parse and a preserved instruction order do not fix the arithmetic mismatch.
+How much room does the claim about an arbitrary earlier stack require? Let `p(e)` count extra stack entries at the peak. A literal or name needs one. For a binary expression, `p(a op b) = max(p(a), 1 + p(b))`. One earlier result stays live during b and the final instruction pops before pushing. Here the stack needs three free entries above 99. For a bounded stack, include this capacity in the premise or implement the computation another way.
+
+**Changed arithmetic.** Suppose the target uses unsigned eight-bit wraparound. For `x+1` at x=255 it returns 0, while the source returns 256. A wider word can cover this case. For a fixed width, justify a range covering the admitted inputs and required intermediate results. To support unbounded integers exactly, use a representation that can grow and account for its resource demands. Changing the required result to modular arithmetic changes the question.
 
 #### CMP.12:5.2 - Preserve a function's binding when its call site changes
 
-Extend the evaluator with immutable lexical bindings, function values and function application. Evaluate:
+Extend the evaluator with nonrecursive call-by-value `let`, immutable lexical bindings, function values and function application. Evaluate:
 
 ```text
 let x = 2 in
@@ -123,15 +150,15 @@ let x = 2 in
     let x = 100 in f(3)
 ```
 
-Creating f saves its body, parameter y and the environment in which x is 2. Calling f extends that saved environment with y=3, so the body returns 5. Looking up free x in the caller's environment would return 103 and implement a different binding rule.
+The name `x` is free in `lambda y: x + y`. Creating `f` saves the function body, its parameter `y` and the environment in which `x` is 2. Calling `f` extends that environment with `y = 3`. Looking up `x` there gives 2, so the body `x + y` returns 5. Looking up `x` in the caller's environment would give 100. The body would then return 103 under that different binding rule.
 
 The closure makes a rule available as a value without discarding its needed surroundings. A procedure can return it, receive it as an argument or construct a new closure that composes it with another rule. Each later application follows the saved bindings and the new arguments.
 
-**Changed feature:** now permit assignment to the original captured x before calling f. If the language specifies capture of that variable's location, assigning it 7 makes `f(3)` return 10. Keeping a copied value 2 would instead return 5. Represent the environment as names mapped to locations and obtain current values from the store; a later shadowing declaration must allocate a different binding. Revise the capture and lookup rules without changing the arithmetic rule.
+**Changed feature:** now permit assignment to the original captured x after creating f and before entering the inner `let x = 100`. If the language specifies capture of that variable's location, assigning it 7 makes `f(3)` return 10. Keeping a copied value 2 would instead return 5. Represent the environment as names mapped to locations and obtain current values from the store. A later shadowing declaration must allocate a different binding. Revise the capture and lookup rules without changing the arithmetic rule.
 
 #### CMP.12:5.3 - Preserve which operation is executed
 
-Let `ifzero(test,a,b)` evaluate test and then only a when the result is zero, otherwise only b. Let division by zero be a defined execution error. The expression `ifzero(x,0,10/x)` returns 0 at x=0 and 5 at x=2.
+Let `ifzero(test,a,b)` evaluate test and then only a when the result is zero, otherwise only b. Use exact rational division with a defined error on a zero divisor. The expression `ifzero(x,0,10/x)` returns 0 at x=0 and 5 at x=2.
 
 A translation that evaluates all three parts and then selects a value raises the unwanted division error at x=0. Instead generate fresh labels and conditional control:
 
@@ -144,15 +171,21 @@ zero: PUSH 0
 end:
 ```
 
-`JZ` pops the test and jumps when it is zero; otherwise execution continues. `JMP` transfers control unconditionally. `DIV` pops right then left and divides left by right, using rational values here. Resolve each fresh label to its instruction position before execution. At x=0 the division instructions are skipped; at x=2 they append 5. Either path preserves earlier stack entries and appends one result.
+`JZ` pops the test and jumps on zero. Otherwise execution continues. `JMP` transfers control unconditionally. `DIV` pops right then left, signals the specified error on a zero divisor and otherwise appends the exact quotient of left by right. Resolve each fresh label to its instruction position. At x=0 the program skips the division and pushes 0. At x=2 the other path pushes 5. Both paths reach `end` with one new value above the original stack. The nonzero branch needs room for two additional entries. At x=3 it must return `10/3`. A target that truncates to 3 would pass the two earlier comparisons.
 
-If the branches instead emit commands, the same construction retains which command occurs. If the source is deliberately changed to evaluate both branches, the preservation claim and translation must change with it. The control rule, rather than a particular programming language's spelling, determines this choice.
+For commands with the same branch rule, use these control transfers with code for each command. Check the required effects and stack at the join. A command may leave no value.
+
+If the source requires evaluation of both branches, derive the permitted order and the required effects and failures from that rule. Revise the preservation claim and change the code wherever it would violate that claim. For instance, if `ifzero` evaluates both alternatives before selecting a value, the code above still returns 0 at `x=0`. A correct translation under that rule must signal the division error there.
 
 #### CMP.12:5.4 - Preserve completion through internal steps
 
-The source instruction is `return 7`; the receiving use requires that return. A target first takes k internal steps and then returns 7, where k is a supplied nonnegative integer. Use a remaining-step counter: each internal step reduces it by one, and at zero the target returns. For every finite k the counter proves that the internal phase finishes, so the target supplies the required result.
+The source instruction is `return 7`. The receiving use requires that return. The caller supplies a nonnegative integer k and can enter the translated code with its counter set to k. The target takes k internal steps and then returns 7. Relate each of those internal positions to the source just before its return. Each target step matched by no source movement reduces the remaining count by one. At zero the target returns and the source can match that return. For every finite k the counter proves that the internal phase finishes, so the target supplies the required result.
 
-Change the target to `loop: goto loop`, leaving `return 7` after this loop. Each internal step goes back to `loop`, so the return is unreachable. A correspondence that allows arbitrarily many silent steps without a completion argument would hide this failure. Restore a finite internal phase to meet the required return.
+Change the target to `loop: goto loop`, leaving `return 7` after this loop. Each internal step goes back to `loop`, so the return is unreachable. The target can now take infinitely many steps with no matching source advance. A correspondence that allows arbitrarily many silent steps without a completion argument would hide this failure. Restore a finite internal phase to meet the required return. A missing entry point would defeat the same promise even earlier. In that case there is no first step to check.
+
+Internal steps can also take a choice away without delaying completion. After a return to the same settings, a program either preserves the effects of two buttons or silently exchanges them. Both effects remain possible either way. The user sees the same display and has one press to obtain a chosen effect. Neither button reliably gives the requested effect. Keep the assignment fixed or reveal it before the choice.
+
+Could the editor reset those buttons to the standard assignment and then undo the reset? One reset instruction works for either starting assignment. Suppose it reports reliably whether it changed the assignment. Save that bit in the undo record. On undo, swap the buttons back if the bit records a change. Otherwise leave them alone. If the reset leaves only the standard assignment and no other information about the earlier state, an exact undo is impossible. The same remaining data would have to yield two different assignments.
 
 ### CMP.12:6 - Bias-Annotation
 
@@ -162,10 +195,11 @@ A familiar implementation language can silently supply truth tests, numeric limi
 
 - Expression formation and binding support the requested observations across the readings the language and its context admit. A choice of one reading has the grounds the use requires.
 - Every required evaluation step has an available operation and an explicit control rule.
-- Execution progress has the scope promised for the admitted programs and inputs. A promised translation terminates on the descriptions it must translate.
-- A direct evaluator implements the required source observations. A translation establishes the required correspondence between source and target values, bindings, states and observations.
+- A promised translation terminates on the descriptions it must translate. For each admitted input and environment, verify that execution can start when required. Check that the specification permits each possible startup failure under those conditions, even when a successful start is also possible.
+- A direct evaluator implements the required source observations. A translation accounts for every target behavior in scope and, when required, preserves every source possibility. In either case execution, including internal steps, meets the progress requirement.
+- Users can recognize and exercise each promised option with the information and means available when they choose. Every possible reply respects their choice and preserves the required continuation. Any record needed for later decisions can be updated from evidence available to its writer at the time.
 - The preservation argument includes the surrounding state or context needed for composition.
-- Cost includes the operations the proposed evaluator or translator actually performs, under the applicable arithmetic and storage assumptions.
+- The cost comparison covers the commissioned work under the stated arithmetic and storage assumptions. When choosing how to run a program, include both translation and subsequent execution on the translated path.
 - A changed rule or failed comparison leads to a specific reconstruction.
 
 ### CMP.12:8 - Common Anti-Patterns and How to Avoid Them
@@ -174,15 +208,15 @@ A familiar implementation language can silently supply truth tests, numeric limi
 | --- | --- | --- |
 | Copy the implementation language's defaults | The interpreted language acquires unintended arithmetic, scope or order. | Implement the source operation and its conditions explicitly. |
 | Substitute names by spelling alone | A new binder captures an unrelated occurrence. | Preserve binding through fresh names, locations or scoped addresses. |
-| Evaluate every child before choosing a branch | An unselected operation fails or produces an unwanted effect. | Compile the language's conditional control. |
+| Evaluate every child before choosing a branch | In a language with selective evaluation an unchosen branch may fail or produce an effect. | Follow the source control rule in the interpreter or emit code that transfers control to the selected branch. |
 | Prove a stack fragment only from an empty stack | The result cannot justify embedding after another fragment. | Establish its effect above any admitted earlier stack. |
-| Treat a timeout as a divergence result | A terminating run may simply require more steps. | Return suspension or use an applicable termination argument. |
+| Treat a timeout as a divergence result | A terminating run may simply need more steps. | Report the cutoff. Supply a suspension only with enough state to resume, or give a separate argument for divergence. |
 
 ### CMP.12:9 - Consequences
 
 Descriptions of computations become material for further computation. A reader can construct an evaluator, remove repeated interpretation work, combine translated fragments and diagnose a changed result through its binding, control or representation rule.
 
-Preservation is relative to the observations and contexts selected. A useful translation may leave a reverse translation unavailable, select among allowed behaviors, or preserve values while having different resource costs.
+Preservation is relative to the observations and contexts selected. A useful translation may leave a reverse translation unavailable, settle a choice left to the implementation, or preserve values while having different resource costs.
 
 ### CMP.12:10 - Architectural Rationale
 
@@ -192,20 +226,23 @@ The preservation claim includes composition because translated fragments are nor
 
 ### CMP.12:11 - SoTA-Echoing
 
-How should expression meaning become executable? **Adopt** the constructor-based evaluation and saved-environment application in [SICP's evaluator](https://sicp.sourceacademy.org/chapters/4.1.1.html) for :4.2–4.3. Its historical contribution is exposing operations otherwise hidden in a host language. A direct evaluator is a serious cheaper choice for changing or infrequently executed expressions. **Adapt** [SICP's compilation construction](https://sicp.sourceacademy.org/chapters/5.5.html) when prior analysis repays its cost over subsequent runs: construct operations instead of repeatedly selecting them during execution. Keep binding and control semantics while comparing conversion, code storage and later execution. A changed execution frequency, primitive or language feature reopens that choice.
+[SICP's evaluator](https://sicp.sourceacademy.org/chapters/4.1.1.html) makes constructor cases and the environment used at application explicit. Use this approach in §§4.2–4.3 to recover decisions that an implementation language can silently make. [SICP §5.5.4](https://sicp.sourceacademy.org/chapters/5.5.4.html) checks which registers a later sequence needs and an earlier one changes. Use that comparison in §4.4 to derive the saves required by a continuation. [Bahr and Hutton's compiler derivation](https://people.cs.nott.ac.uk/pszgmh/ccc-appendix.pdf#page=4) shows how the remaining code and stack enter the claim used to calculate a translation. Compare interpretation and compilation again if execution frequency, primitives or invalidation costs change.
 
-Which preservation claim supports reuse? **Adopt** the explicit behavioral scope in the current [CompCert manual, section 1.2](https://compcert.org/man/manual001.html), for :4.1 and :4.5. Matching final values is sufficient only for uses governed by those values; interaction and termination can require more. CompCert's theorem has its own language-defined behavior and undefined-behavior treatment, and excludes time and memory consumption from its observed trace. A translator for a language with a defined division error therefore needs the error policy chosen in :5.3, not an imported C-specific permission to remove it. A changed observation or admitted execution context reopens the relation.
+The [CompCert manual, §1.2](https://compcert.org/man/manual001.html) limits its guarantee to successful compilation. For source programs free of run-time errors the compiled behavior is one of the permitted source behaviors. Its treatment of undefined behavior can allow a more defined result. Time and memory use lie outside that observation. In §5.3 division by zero is a defined error when executed, so the translation must honor that rule. CompCert's [backward simulation conditions](https://compcert.org/doc/html/compcert.common.Smallstep.html#bsim_properties) distinguish existence of an initial state from matching possible starts. Its [definition of program behavior](https://compcert.org/doc/html/compcert.common.Behaviors.html#program_goes_initially_wrong) counts absence of an initial state as failure. Use these distinctions with the step, final state and progress checks in §4.5.
 
-For larger compositions, **adapt** the choice between operational simulation and denotational behavioral refinement examined in [*Denotation-based Compositional Compiler Verification*](https://arxiv.org/html/2404.17297v1). The latter uses algebraic composition of behavioral sets to reduce proof duplication, while retaining termination, divergence, failure and interaction distinctions that simpler final-state accounts can lose. Use it when those operations fit the language and simplify the preservation argument; a direct structural or state correspondence remains sufficient for the small constructions here. Changed control features, module interaction or proof-maintenance cost can reverse the selection.
+For interactive replacement, [de Alfaro and Henzinger, *Interface Automata*, §4, definitions 11–15](https://web.cs.wpi.edu/~heineman/html/teaching_/CS562/p109-de_alfaro.pdf#page=9) give the two directions used in §4.5 for shared services. The implementation must accept the specified inputs and issue only permitted outputs. The comparison includes internal steps and the states reached next. Also establish what the user can distinguish and do, and the progress and resource guarantees the use requires.
+
+For larger compositions, [*Denotation-based Compositional Compiler Verification*, §7](https://arxiv.org/pdf/2404.17297#page=27) develops refinement of sets of behaviors, including terminating and diverging executions. Use that approach when the language's operations on behaviors preserve the relevant failures, interactions and outcomes and simplify the proof. Direct induction or a state correspondence can suffice for smaller fragments. Changed control features, module interaction or proof costs can reverse the choice.
 
 ### CMP.12:12 - Relations
 
+- **NOT.2 and NOT.3** supply expression structure and intended meaning. **NOT.4 §4.3 and NOT.5 §§4.3–4.5** test which operations and distinctions survive a transformation or translation.
 - **MATH.5, MATH.17 and MATH.18:** supply extension through expression construction, operations on operations and interpretation/composition arguments.
 - **CMP.1:** supplies effective conversion and answer recovery for computational reductions; interpretation here also retains the required execution behavior.
 - **CMP.2, CMP.3 and CMP.10:** supply recursive construction, sharing and computational representation choices used by an evaluator or translator.
 - **CMP.8:** qualifies deliberate approximation of represented values.
 - **CMP.15:** composes independently added expression variants and operations when new required combinations need their own implementation and preservation conditions. A sufficient closed interpreter does not require that extension architecture.
 - **C.29.2 and C.29.3:** supply the surrounding computational formulation and physical realization questions.
-- **C.11.DUA:** selects additional validation or proof by the conclusion it can change.
+- **C.11.DUA §4.2:** distinguish required validation or proof from extra work that could improve the answer, its grounds or its use.
 
 ### CMP.12:End

@@ -38,7 +38,7 @@ Locate the relevant action or change and identify the body, instrument or materi
 
 Select suitable units for the question. They may be bounded actions, portions of a continuous trajectory, identifiable positions on that trajectory, or relations among several such contributions. Define a start, completion or threshold only when it serves the question. If more than one boundary is plausible, preserve the alternatives or use an interval.
 
-A peak detector reports a peak under its detection rule. Before using the peaks to count performed actions, establish how they correspond to the actions in this passage.
+A peak detector reports a peak under its detection rule. To count actions from peaks, use an established correspondence for this passage or check one by aligning the trace with independent evidence of the actions. Look for several peaks during one gesture, gestures without peaks and peaks with no corresponding gesture. Until the match is established, count the peaks as such.
 
 #### RHY.2:4.3 - Preserve the relations that affect the result
 
@@ -50,7 +50,7 @@ Identify whether a relation is observed or proposed. An instruction to align sou
 
 #### RHY.2:4.4 - Try the selection against the question
 
-Use the selected information to answer the question or reconstruct the relevant part of the activity. Can two permitted passages agree on everything retained and still call for different readings or actions? Vary omitted features together where they interact. A contrasting example, an existing observation or a trial can make the difference visible.
+Use the selected information to answer the question or reconstruct the relevant part of the activity. Build another permitted passage by varying what you left out while keeping the selected information fixed. Check whether it calls for a different reading or action. For a list of attacks try stopping each sound early or holding it to the next attack, where permitted. Check the resulting entrance, rest or other action that the account must guide. Vary omitted features together where they interact. A contrasting example, an existing observation or a trial can make the difference visible.
 
 Keep the question and its interpretation fixed while comparing models. One score permits a note attacked at beat 2 to end at beat 3 or 4. A proposed refinement keeps all its requirements and prescribes release at 3. A playable version remains and the formerly permitted release at 4 is excluded. Writing the same release in seconds on a known beat reference can leave precisely the same performances possible. Changing the question from permitted release to how a partner responded calls for another decision about what to observe.
 
@@ -80,7 +80,7 @@ For the exact time of the third attack, preserve attack order and times relative
 
 Suppose a dancer’s foot touches the floor before the partner can use the weight transfer as a cue. A dance recording shows the contact. Its timing may answer a question about foot placement. To explain the partner’s response to the transfer, the account also needs evidence of the load change and of how or when the partner responded.
 
-Use a suitable observation or a bounded trial to recover the relation. If the available evidence establishes only foot contact, report that and identify what remains unknown about loading or the partner’s response. Use RHY.4 to compare the relevant times.
+For this take, look for a simultaneous record of loading and of the partner’s response, with a common time reference. A new trial can show how the pair coordinates under the tested conditions while leaving the earlier transfer unknown. If the available evidence establishes only foot contact, report that and identify what remains unknown about loading or the partner’s response. Use RHY.4 to compare the relevant times.
 
 #### RHY.2:5.3 - A smooth sound has a rhythmic shape
 

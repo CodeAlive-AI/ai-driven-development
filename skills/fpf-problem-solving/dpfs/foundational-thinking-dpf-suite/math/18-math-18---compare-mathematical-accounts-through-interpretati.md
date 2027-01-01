@@ -45,6 +45,8 @@ Decide the strength of the needed conclusion. Transferring one equation, constru
 
 Specify the source objects' target counterparts and the operations or relations that interpret each required primitive. Give a construction rather than a matching name. If an operation is to be recovered through a defining condition, establish that a result exists and is determined to the degree required by the source.
 
+To find an interpretation, leave the images of the primitives open. Translate the defining laws into conditions on those images in the target. Use the target’s operations to solve the conditions together. To recover a relation from an operation, suppose the relation holds between arbitrary inputs. What condition on the output follows from the laws? Try that condition as a definition and check all the required laws throughout the domain. If several assignments satisfy the laws, ask which further requirements distinguish them. One assignment can witness existence. A conclusion meant to survive an unspecified choice must follow for every admitted assignment.
+
 Respect the domains and arities. A binary operation needs two admitted inputs; a relation needs the participants on which it is asserted. When the source uses equivalence classes, establish that different representatives give equivalent interpreted results. MATH.2 supplies the detailed quotient test.
 
 Extend the interpretation through constructed expressions. Interpret each input, then interpret the operation applied to those inputs. A composite expression is handled by repeating this rule through its construction. MATH.5 develops the extension from generators when the source is presented that way.
@@ -91,7 +93,7 @@ Carry the intended calculation, construction or argument into the receiving acco
 
 A changed primitive, quantifier range or allowed-map class can change the comparison. Revisit the affected construction and its argument. Keep conclusions whose ingredients and conditions are unchanged.
 
-For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For a computational or working-method application, C.29 and C.29.2 supply the further correspondence and execution questions. Mathematical agreement can then inform the application through those explicit connections.
+For mathematical work, the result may be an equivalence at the selected scope, a useful one-way interpretation or a separating consequence. For an application, use C.29 to relate the mathematics to the subject, C.29.2 to develop a missing computation and C.29.3 to check its execution and interpret the result. Check how each account’s quantities are obtained and used. For example, trace the origin in §5.4 to the reference level used by each instrument. Comparing two reported positions can require converting to a common origin even when the same rule for differences holds in both.
 
 ### MATH.18:5 - Archetypal Grounding
 
@@ -103,11 +105,11 @@ One account starts with a set S and a binary operation `a∨b` satisfying associ
 
 Another starts with a partial order in which every pair has a least upper bound. An upper bound of a and b is an element z with `a<=z` and `b<=z`. The least upper bound lies below every such z. Antisymmetry makes it unique. We want to move constructions between these descriptions.
 
-From the operation, define `a<=b` to mean `a∨b=b`. Idempotence gives reflexivity. If `a∨b=b` and `b∨a=a`, commutativity gives a=b, establishing antisymmetry. If `a∨b=b` and `b∨c=c`, associativity gives:
+If `a<=b`, then b is already an upper bound of a and b, and any upper bound must be at least b. So an operation intended to give the least upper bound would have to return b. Starting with the operation, try defining `a<=b` to mean `a∨b=b`. Idempotence gives reflexivity. If `a∨b=b` and `b∨a=a`, commutativity gives a=b, establishing antisymmetry. If `a∨b=b` and `b∨c=c`, associativity gives:
 
 `a∨c=a∨(b∨c)=(a∨b)∨c=b∨c=c`.
 
-Thus the relation is transitive. Also `a∨b` is an upper bound of a and b. If z is any upper bound, then `(a∨b)∨z=a∨(b∨z)=a∨z=z`. So `a∨b<=z` and the original operation supplies the least upper bound.
+Thus the relation is transitive. Also `a∨(a∨b)=(a∨a)∨b=a∨b`, and likewise `b∨(a∨b)=a∨b`. Thus `a∨b` is an upper bound of a and b. If z is any upper bound, then `(a∨b)∨z=a∨(b∨z)=a∨z=z`. So `a∨b<=z` and the original operation supplies the least upper bound.
 
 Conversely, define `a∨b` to be the least upper bound in the ordered account. Uniqueness makes the operation commutative and idempotent. Both `(a∨b)∨c` and `a∨(b∨c)` are the least upper bound of the same three elements, giving associativity.
 

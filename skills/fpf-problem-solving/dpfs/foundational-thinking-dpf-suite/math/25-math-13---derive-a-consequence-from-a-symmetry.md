@@ -42,7 +42,7 @@ A second error begins after a real symmetry is established: the solver assumes m
 
 Recover the problem: admitted candidates, supplied data, conditions, criterion if there is one, and the required kind of answer.
 
-Choose a transformation g and say how it acts on those participants. A permutation can exchange components; a rotation can change coordinates or rotate a physical configuration. Explain which operation is intended. For a symmetry claim, the transformation must be invertible on the relevant domain and retain the stated structure.
+Use a proposed transformation g or look for one by comparing how two components enter the constraints and criterion. If they seem interchangeable, try swapping them. State how g acts on the data, candidates and answers. A permutation can exchange components; a rotation can change coordinates or rotate a physical configuration. Explain which operation is intended. For a symmetry claim, the transformation must be invertible on the relevant domain and retain the stated structure.
 
 Several transformations may form a group: they include doing nothing, composing transformations and undoing each transformation. Name the action on the objects used by the problem. A familiar group name alone leaves that action unspecified.
 
@@ -84,7 +84,7 @@ When symmetry reduces a calculation, state what the reduced answer means in the 
 
 For an invariant output use any representative. For an equivariant output, if `h*d=d0` and the answer there is `y0`, use the inverse output action to return `r(h)^(-1)(y0)`. When several transformations normalize the input, compare their **inverse** actions on `y0` to see whether the choice affects the answer.
 
-For example, rotating an image to a standard orientation can help classify the object. Reporting a location in the original image additionally requires the corresponding inverse coordinate transformation. If the task distinguishes orientations, the normalization must retain that information.
+For example, try rotating an image to a standard orientation. Check the labelling rule first. A rotation might preserve the category ‘arrow’ while changing ‘points left’ to ‘points up’. Reporting a location in the original image additionally requires the corresponding inverse coordinate transformation. If the task distinguishes orientations, the normalization must retain that information.
 
 Use C.29.1 when establishing this representation-and-return relation is itself the difficulty. Use C.29.2 to construct the computation; the existence of a symmetric formulation does not supply an efficient algorithm.
 
@@ -94,13 +94,13 @@ When the comparison in :4.2 fails, identify what changed: an allowed candidate, 
 
 An approximate symmetry can still help, but the allowed discrepancy must be related to the requested result. Establish the bound needed by that use. Small-looking changes are insufficient when they reverse a selection or destroy uniqueness.
 
-After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when it answers the current question. Add observations or input distinctions only when they can resolve the remaining choice; C.11.DUA supplies the cost-sensitive decision about further work.
+After obtaining the consequence, continue with the reduced calculation, transferred solution or revised requirement. Stop when you have answered the current question and completed any required checks. Before seeking more observations or changing the input, ask what this could add to the conclusion, its grounds or the choice, and at what cost (C.11.DUA §4.2).
 
 ### MATH.13:5 - Archetypal Grounding
 
 #### MATH.13:5.1 - A symmetric allocation and an asymmetric optimum
 
-Let `x1,x2>=0`, `x1+x2=10`, and minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
+Let x1 and x2 be nonnegative real numbers with `x1+x2=10`. Minimize `J=x1^2+x2^2`. Swapping x1 and x2 preserves both the feasible set and J.
 
 The cost is strictly convex on this feasible segment, and a minimizer exists because the segment is compact and the cost is continuous. Hence the minimizer is unique. The symmetry condition requires `(x1,x2)=(x2,x1)`, so the only possible optimum is `(5,5)`. The direct calculation `J(5+h,5-h)=50+2*h^2` confirms it for every feasible h.
 
@@ -154,7 +154,7 @@ A conserved-looking scalar can also invite the wrong inference from equivariance
 
 | Question | Passing result |
 | --- | --- |
-| What structure is preserved? | The transformation, its domain, inverse and action on relevant participants are stated. |
+| Which conditions, relations or quantities does the transformation leave unchanged? | Identify them and give the transformation, its domain, inverse and action on the relevant objects. |
 | Which problem is related? | The argument identifies a fixed problem or a problem with transformed data. |
 | How does the answer transform? | The solution condition, criterion or required input-output relation is preserved as claimed. |
 | What follows from that relation? | The transferred solution, fixed-point restriction or output obstruction follows with its needed uniqueness or equivariance premise. |
@@ -174,7 +174,7 @@ A conserved-looking scalar can also invite the wrong inference from equivariance
 
 ### MATH.13:9 - Consequences
 
-Symmetry can reduce calculation, generate useful related solutions or expose an impossible selection requirement before implementing a solver. The preservation argument also locates what new information would make a choice possible.
+Symmetry can reduce calculation, generate useful related solutions or show that no solver can choose an answer in the prescribed way. A symmetry of the input that moves every permitted answer suggests looking for data that would change under that symmetry. If those data are available, check the symmetries and the permitted answers again (MATH.9 §4.5).
 
 The main cost is identifying the relevant structure and following the transformation through the whole problem. Large or continuous symmetry groups may require substantial mathematical methods. The direct consequence obtained here can make that further work worthwhile or show that the simpler calculation already suffices.
 

@@ -8,7 +8,7 @@
 
 Use this pattern when the required answer combines models whose shared quantities, representations or scales differ. One model may return an average while another needs a distribution. Two simulations may exchange a flow at different times. Two statistical analyses may reuse the same prior or observations.
 
-Begin at one exchange that affects the answer. Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
+Begin at one exchange that affects the answer. To find one, trace the quantities in the required result back to the models that supply them (§4.1). Identify what the supplying model returns, what the receiving model uses it to mean, and the relation needed to connect them. A matching variable name or software interface leaves that relation to be constructed.
 
 The result is a joint formulation: component models with their shared quantities, interface relations and the assumptions needed to use their combined answer. It may expose a missing closure, incompatible conditions or a dependency that an available simulator cannot realize. The first useful result can be that obstruction, or a restricted coupled answer sufficient for the work.
 
@@ -51,13 +51,13 @@ Also recover the operating conditions. A component calibrated for one boundary c
 
 #### MMP.18:4.2 - Construct the interface relation
 
-Express the exchange as a relation between the component descriptions. A deterministic map is appropriate when the supplied result determines the needed input. Use a broader relation or conditional law when several inputs remain possible.
+Follow one event or state through both descriptions. Express what each reports from the same underlying quantities, allowing for any delay, loss or conversion between the events they concern. Vary the permitted circumstances to derive which reported values can occur together. A deterministic map is appropriate when the supplied result determines the needed input. Use a broader relation or conditional law when several inputs remain possible.
 
 For a conversion, translate the quantity and its reference point. For an aggregate, state the operation over the specified region or interval. For example, an amount over [t0,t1] is the integral of a rate over that interval; a rate at t0 alone determines that amount only under an additional evolution assumption.
 
 Let x range over values expressed by the supplying model and y over those used by the receiving model. A relation H(x,y) states the compatible pairs. A.3.3.TR supplies composition with other relations, and MMP.10 expresses the joint possibilities. MATH.18 helps determine which operations and consequences the interpretation preserves. Equality of numerical values is one possible relation, not the default.
 
-Derive the property the map must preserve. For amounts at locations, a linear map b=W\*a preserves their total for every a when every column of W sums to one. For values of an intensive field, a map preserving a constant field instead has every row sum to one. If amounts must remain nonnegative, nonnegative weights are an additional sufficient condition. Choose a map that preserves the required property.
+Derive the property the map must preserve. For amounts at locations, a linear map b=W\*a preserves their total for every a when every column of W sums to one. For values of an intensive field, a map preserving a constant field instead has every row sum to one. If amounts must remain nonnegative, nonnegative weights are an additional sufficient condition. To see which sums matter, put one unit in one source cell. The delivered amounts form the corresponding column. For a uniform field put one in every source cell. Each target value is then its row sum. Choose the map for the required result.
 
 To preserve both, distinguish amounts from densities. For two partitions of the same region, assume uniform density within each source cell. Send the cell’s amount in proportion to its volume of overlap with each target cell. This distributes its entire amount once. Divide the amount received by each target cell by its volume. A uniform density then gives the same density in every target cell.
 
@@ -91,7 +91,7 @@ Compare the obtained exchange against the joint conditions and the required resu
 
 #### MMP.18:4.5 - Combine uncertainty without duplicating information
 
-When components are probabilistic, identify the joint event or quantity the recipient needs. Construct enough of the dependence between shared and component-specific quantities to obtain or bound it. Marginals determine the sum of expectations for integrable contributions regardless of their dependence. A probability that both exceed their limits can depend on their joint law. Use a supported mechanism, conditional law or bound for the dependence that matters.
+When components are probabilistic, identify the joint event or quantity the recipient needs. Construct enough of the dependence between shared and component-specific quantities to obtain or bound it. Marginals determine the sum of expectations for integrable contributions regardless of their dependence. A probability that both exceed their limits can depend on their joint law. Use a supported mechanism, conditional law or bound for the dependence that matters. For finite possibilities, place one weight on each jointly possible combination. Sum over combinations to recover each given marginal, then bound the total weight of combinations in the event of interest, such as both quantities exceeding their limits (MMP.19:4.5).
 
 For components sharing z, one possible factorization is:
 
@@ -103,7 +103,7 @@ It assumes conditional independence of u1 and u2 given z. If independence is una
 
 For two analyses using the same positive prior pi(z) and conditionally independent data D1,D2, their posteriors satisfy q1(z) proportional to pi(z)\*L1(z) and q2(z) proportional to pi(z)\*L2(z). The combined posterior is proportional to q1(z)\*q2(z)/pi(z) on the common prior support. Use this posterior only if the product after division has a finite, positive integral. Zero calls for reviewing the data and their assumed joint law. Multiplication without the division counts the prior twice.
 
-If the analyses use overlapping records, first recover which observations and likelihood factors are shared. Dividing out a prior does not remove a duplicated observation. If component priors disagree, selecting a common prior or a pooling rule changes the model and needs a stated basis. MMP.7 supplies the record law and MMP.13 the resulting inference; a computational sampler obtains values from that law.
+Trace each analysis back through copies and summaries to the original readings or events. Check their identities and acquisition times to find shared observations, then locate their contributions to each likelihood. Dividing out a prior does not remove a duplicated observation. If component priors disagree, selecting a common prior or a pooling rule changes the model and needs a stated basis. MMP.7 supplies the record law and MMP.13 the resulting inference; a computational sampler obtains values from that law.
 
 A point estimate can suffice for the receiving use. To replace a distribution by a point, establish that the omitted uncertainty does not alter the required result at its chosen tolerance. Keep a consequential dependence when a nonlinear operation or tail probability needs it.
 

@@ -101,7 +101,7 @@ Use these five questions to recover an ordinary local repair:
 | --- | --- |
 | 1 | Which trigger word is carrying unresolved semantic load? |
 | 2 | What lexical-head kind is it naming here? |
-| 3 | Which reading does the wording and its source support here? If several fit, what common content suffices, and what fact would distinguish them if it matters? |
+| 3 | If the meaning is unclear, find the action or relation in the sentence. Who or what could the word name there? See §3.4, step 3. Which readings do the wording and its source support here? If several fit, what common content suffices, and what fact would distinguish them if it matters? |
 | 4 | What active primary entity or relation, carried action or question under repair, and outside work are in play here? |
 | 5 | After one local repair, is local restoration enough, or does another governing FPF pattern or project-side FPF kind and reference named by value now govern the case? |
 
@@ -143,9 +143,9 @@ Do not use it to rescue a unit whose publication-unit reading still shifts, and 
 #### E.17.AUD.LHR:3.4 - Ordinary repair order
 
 Use this order when one local lexical head is carrying too much:
-1. name the overloaded word;
-2. restore the lexical-head kind;
-3. recover the supported reading. If several remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work;
+1. find where the reader would have to guess what to inspect, accept or do next. Trace the uncertainty back to a word or phrase that could refer to different things. Name it.
+2. use the action or relation in the sentence to find what the word could name. If that too is unclear, follow the use of the passage in the surrounding work. Which item could the reader inspect or change? Keep the possible kinds open until step 3.
+3. [recover the supported readings](../12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/01-f-0-1---source-local-meaning-recovery.md#f0141---recover-one-source-local-meaning). For each, [state what is related to what](../06-cluster-a-iv-a---signature-stack-boundary-discipline/24-a-6-p---relational-precision-restoration---recovering-direct.md#a6p41---recover-the-objects-before-choosing-relation-notation) and who or what can take each place. If several readings remain, state what still holds and check a distinguishing fact only when the difference matters to the reader’s work.
 4. restore the active entity or relation, including the relevant whole or part when the same word can name either. For instance, both an entire review Method and one constituent can be called `the method`. Read the sentence in light of the question the reader needs it to answer.
 5. restore the carried action or question under repair, if any;
 6. restore any family, governing pattern, primary entity, active relation, and nearest outside-work boundary the sentence is relying on;
@@ -194,7 +194,7 @@ If the request was to report the release boundary for the service, the note can 
 A paragraph says:
 `This text is the policy.`
 
-The intended claim is that this published text describes the policy.
+Suppose the issuing record identifies a separately adopted policy and calls this passage an account of it. That gives us grounds for the intended reading. If issuing the passage itself adopts the policy under the governing rule, preserve that different claim (E.17.AUD §5.5).
 
 The intended subject is the policy. `Text` names the expression through which readers learn about it. Approving the policy, giving it effect and arranging rollout each require their own grounds.
 

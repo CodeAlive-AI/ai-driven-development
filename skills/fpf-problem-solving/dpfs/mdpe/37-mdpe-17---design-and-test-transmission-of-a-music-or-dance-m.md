@@ -93,7 +93,7 @@ Identify work representative of the use. Use existing evidence of that work for 
 
 #### MDPE.17:3.2 - Name source, provider, receiver, and carrier separately
 
-Describe the arrangement through the participants and their actions.
+Pick one action the receiver needs to perform. Follow its preparation back to the cue, information or example they used or would need. For a past use, trace the material that reached the receiver to what they tried. Identify the version and timing where they matter. If the question is what changed after the material arrived, use the receiver’s account or other evidence of their work to compare what they tried before and after. For a design, trace how the receiver could obtain the material in time and try working from it with the support they will have.
 
 - What material was available, proposed or used? What establishes how it was used?
 - Who provided or would provide instruction, material or assistance, and how, if a provider is needed?
@@ -108,7 +108,7 @@ One participant may have several roles, and one occurrence may realize several m
 
 #### MDPE.17:3.3 - Choose what should persist and what may change
 
-Name the **transmission-relevant relations** for this receiving use. Examples include:
+Try keeping the visible or audible result while changing how the receiver got it. If a teacher could have supplied every entry, a copied phrase leaves open whether the pair can still enter on a partner’s cue. Identify what the receiver must be able to supply or respond to and what can vary. Examples include:
 
 - Music: pulse, articulation, phrasing, rebound, ensemble cueing, relation to musical structure, improvisational response, or live transformation;
 - Dance: weight transfer, effort, focus, timing, contact, invitation, partner readability, spatial relation, or response to music;
@@ -119,7 +119,7 @@ State which differences are acceptable, which changes are wanted and which would
 
 #### MDPE.17:3.4 - Design support and context variation for the claim
 
-What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides it, vary the cue, let the receiver choose a continuation and use the outcome for correction. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Design a trial where the answer warrants the effort or say what remains open.
+What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides a choice, show the receiver how to recognise what the next action depends on. Vary the cue so that copying the demonstration could fail. Let the receiver try, compare the response with what the partner or passage needed, and give feedback. To assess unaided recognition, observe a first attempt before pointing out the cue. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Design a trial where the answer warrants the effort or say what remains open.
 
 | Claim | Evidence to seek in existing work or obtain in a trial |
 | --- | --- |
@@ -156,7 +156,7 @@ Describe an unsuccessful attempt if the evidence establishes it. When a possible
 
 When a receiving performance is at issue, describe the relations it preserved, changed, added or omitted and any that remain unknown. For a design, identify the relations the intended receiving work should preserve or may change. When change is at issue, identify what changed or what the proposal would change in the method, its description, the material, the configuration or a performer’s capability. A new phrase can be taught by the same method, and a new model can be used by the same performer in the same way. Identify a candidate variant when the repeatable way of coordinating or deciding changes. Choose the detail needed for the receiving question. Two pairs can meet the same instruction to enter on the next beat. If timing is the question, that instruction and the observed entries can suffice. To teach a partner-led entry, establish who chooses when to enter and how their partner can use the cue in time. To explain yesterday’s entry, establish whether the partners used that cue or anticipated the beat independently. The timing rule admits both ways. Identify a change in the setting or material only when one occurred and matters here.
 
-If a further choice is required, keep an arrangement already adequate for the use. Compare the likely contribution of a change with its cost and delay. A different carrier, demonstration, exercise, cue, partner, feedback method, tool setting or source comparison may address the particular limitation. Narrow or stop the proposed use when its requirements cannot be met.
+If a further choice is required, include the existing arrangement among the options if it still serves the purpose. Compare the likely contribution of a change with its cost and delay. A different carrier, demonstration, exercise, cue, partner, feedback method, tool setting or source comparison may address the particular limitation. Narrow or stop the proposed use when its requirements cannot be met.
 
 Report the design or the supported finding and its limits. If the question is what the performer did, an adequate performance record can finish it. When the question is what a source changed, identify the particular effect and what bears on that attribution. Evidence about several sources used together may establish their joint effect while leaving the individual effects open. Include the following details as applicable.
 
@@ -167,7 +167,7 @@ provider Agent and Work, when present:
 receiving Method and performing whole:
 support and context variation:
 observed work or proposed trial, relevant change or delay, and limits:
-receiving Method or candidate variant — preserved, changed, added, absent or unknown relations:
+receiving Method or candidate variant — what the receiver still does the same way, what they change, add or omit, how this affects the performance or its use and what remains unknown:
 effect in question, when attribution is requested — named source, instruction or combination, what it may have changed for which receiver, and under what conditions:
 finding about that effect — what the grounds establish, rule out or leave open:
 next step, if requested — retain arrangement, proposed or chosen change, narrower use, or stop:
@@ -224,7 +224,7 @@ At one event, the relevant work can therefore involve different receivers.
 - the performer changes code or an algorithmic process during a bounded Music performance under the selected live-coding Method; and
 - the organizing team programs and runs the event under the selected event-programming Method.
 
-Use the performer’s set for a claim about live coding and the organizers’ work for a claim about event programming. For a transfer claim, use suitable evidence of the relevant changed performance or organizing work. If more evidence is needed and attainable, vary material, tool or venue for the performer, or programme or access conditions for the organizers, preserving the community requirements. Establish use of the manual or guidelines separately from their causal contribution.
+Use the performer’s set for a claim about live coding and the organizers’ work for a claim about event programming. For a transfer claim, use suitable evidence of the relevant changed performance or organizing work. Use §3.3 to identify what the receiver must still be able to do under the changed conditions. If a further trial is warranted and feasible, try changing the material, tool or venue for the performer, or the programme or access conditions for the organizers. Respect the rules of the event and any commitments the organizers made to the community. Establish use of the manual or guidelines separately from their causal contribution.
 
 #### MDPE.17:4.3 - Robot or AI Agent: copied values are inputs, not transmission results
 
@@ -271,7 +271,7 @@ Select the questions that bear on the design, observation or decision requested.
 - Which method did the receiver use, what difference supports a variant claim, and which features are still proposed or uncertain?
 - For a further decision, what supports retaining, changing, narrowing or stopping the arrangement? What would warrant reconsidering that choice?
 
-Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material. Observe the learner repeat the demonstrated phrase. What did that learner do with the help available? A concert recording can document an actual performance. For transfer or retention examine the changed conditions or later occasion. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
+Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material. For immediate repetition, use an existing observation or watch the learner repeat the phrase with the stated help. If the learner must choose a response, look for an occasion when the demonstration left that choice to them. A concert recording can document an actual performance. For transfer or retention examine the changed conditions or later occasion. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
 
 ### MDPE.17:6 - Common Failures and Repairs
 

@@ -12,7 +12,7 @@ Start from what the recipients must observe and what may occur between their obs
 
 The first useful result is a composed procedure with a trace or invariant explaining how it obtains the required observation, or a counterexample that identifies the interaction to change. A small shared-state example needs only a few explicit steps. A general guarantee over an implementation needs the corresponding memory, scheduling and failure assumptions.
 
-Use ordinary sequential composition or dependency scheduling when completed outputs suffice and no relevant interference remains. If the algorithms are already adequate and only their physical communication or timing is unresolved, take those requirements to the realization method. An organizational division of work needs its own account of actual roles, capabilities and authority; a computational model can help compare it once that correspondence is established.
+Use ordinary sequential composition or dependency scheduling when completed outputs suffice and no relevant interference remains. If the algorithms are already adequate and only their physical communication or timing is unresolved, trace a message from the sending operation to the point where the recipient can use it. Use C.29.3 to check whether the actual connection supplies the delivery and timing assumed in the argument. An organizational division of work needs its own account of actual roles, capabilities and authority; a computational model can help compare it once that correspondence is established.
 
 ### CMP.14:2 - Problem
 
@@ -36,7 +36,7 @@ Two correct increments can lose an update. Retrying a request can repeat its eff
 
 #### CMP.14:4.1 - Specify what the combined computation must make observable
 
-State the allowed inputs and required results. Include the observations a receiving component can make while work is in progress, such as returned values, shared-state reads, messages, failures or completed operations. Distinguish a request from each attempt to transmit or execute it when retries are possible. For example, two reports taken on opposite sides of a member's transfer between teams can each give the correct local roster and count that member twice across the reports. If the request is for a combined roster as recorded at one instant, choose a shared revision or another procedure that reconstructs both rosters for that instant. Reports requested as of each team's own observation can use their respective revisions. The promised use decides which histories are acceptable.
+State the allowed inputs and required results. Include the observations a receiving component can make while work is in progress, such as returned values, shared-state reads, messages, failures or completed operations. Distinguish a request from each attempt to transmit or execute it when retries are possible. For example, two reports taken on opposite sides of a member's transfer between teams can each give the correct local roster and count that member twice across the reports. If the request is for a combined roster as recorded at one instant, choose a shared revision or another procedure that reconstructs both rosters for that instant. Reports requested as of each team's own observation can use their respective revisions. If no reporting rule settles the matter, try the recipient’s calculation across a transfer. To count people at one instant, account for each person present then exactly once, even if several reports name them. Check any promises about the reports separately.
 
 Choose the required ordering. For a concurrent object, **linearizability** compares a history of calls and responses with legal sequential behavior. A finite history can contain pending calls. Append responses to any selected pending calls, then omit those still pending. Keep every originally completed operation, including its arguments and returned value. Seek a legal sequential order of the retained operations that respects every case where one operation returned before another was called. Each retained operation appears to take effect between its call and response in this extended history.
 
@@ -56,13 +56,13 @@ A real language or memory model may permit observations absent from simple inter
 
 #### CMP.14:4.3 - Derive a compatible invariant or interaction rule
 
-Construct the relation that must survive composition. For example, the shared counter must equal the number of committed increments, a request identifier must have at most one committed effect, or a waiting computation must request only a resource later in an acquisition order.
+Take an observation the recipient requires. Work back to the changes it must reflect and the events that count as committing them. Try interposing a neighbouring step between each read and its use. Use any resulting mismatch to propose a relation the combined steps must maintain. For example, the shared counter must equal the number of committed increments, a request identifier must have at most one committed effect, or a waiting computation must request only a resource later in an acquisition order.
 
 Establish that relation initially and inspect each allowed transition that can affect it. Local predicates must survive permitted environment steps. **Rely/guarantee reasoning** makes this explicit: a component assumes a stated interference relation from its environment and establishes a stated relation for its own steps. Its neighbors' possible steps must fit that assumption. Check the step-level conditions and their initial basis; mutually assuming that the other component eventually succeeds supplies no initial progress.
 
 When finite exploration is the chosen proof or diagnostic method, follow enabled interleavings until the required counterexample or a closed set covering the permitted runs is obtained. An established invariant may already prove the safety property over that entire set. CMP.4 supplies search and CMP.13 supplies a qualified abstraction when the state space is too large. A counterexample should retain enough state and ordering to reproduce the offending interaction.
 
-When operations commute under the observations of interest, exploit that property: some orders can be combined or avoided in exploration. Include intermediate observations in the comparison. Equality of the final store is insufficient if a neighboring read distinguishes the swapped operations.
+When operations commute under the observations of interest, exploit that property: some orders can be combined or avoided in exploration. Check that both orders remain possible and leave the same relevant continuations. Include intermediate observations in the comparison. For progress claims, also account for any schedules and fairness conditions the reduction could hide. Equality of the final store is insufficient if a neighboring read distinguishes the swapped operations.
 
 #### CMP.14:4.4 - Change the interaction that causes the failure
 
@@ -73,7 +73,7 @@ Construct a repair from the failed premise. Common choices have different costs:
 | An intervening write invalidates a read | Use a single indivisible operation if available, or validate and update atomically. On mismatch reread and recompute. | The primitive must cover the relevant state; retries have a progress cost. |
 | Intermediate state is observed inconsistently | Serialize the affected operation, protect its critical region or publish an immutable result. | Waiting, ownership or retained copies replace the former interference. |
 | A repeated message repeats an effect | Identify the logical request and combine effect application with remembering its result. | Keep the identifier and result while any attempt or duplicate can still arrive. Rely on repeatability alone only if intervening work cannot make the retry change the required effect or reply. |
-| Components wait in a resource cycle | Impose a shared acquisition order or another cycle-breaking protocol. | All participating acquisitions must follow the rule; starvation remains a separate question. |
+| Components wait in a resource cycle | Order all resources and require each new acquisition to rank strictly above every resource still held. In a cycle each wait would lead to a higher rank and eventually back to the starting rank. | Cover every participating acquisition. Fair access and eventual release need their own grounds. |
 | The cost of the proposed coordination threatens the intended use | Determine whether a cheaper implementation can still supply the promised observation. If the observation itself must change, establish what the existing commission already permits. For a change outside those terms, obtain the decision of whoever holds that right, including a joint decision when required. | Establish what the receiving algorithm can conclude under the agreed result specification. |
 
 For a repair, use the original failing trace to explain the changed behavior when that trace is available and informative. Justify the property over the interaction family the receiver needs. A new composition may admit a direct argument from its transition rules before any run has taken place.
@@ -92,9 +92,9 @@ Test the relevant lost-progress case: an unavailable participant, an indefinitel
 
 Relate the detailed execution to the promised higher-level operation. Some implementation steps may leave the chosen observation unchanged. That permits a coarser description, but hiding indefinitely many such steps can conceal lost progress; qualify the correspondence accordingly.
 
-For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Also check that any required outcomes remain available. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
+For replacement, ask whether the new component introduces an observation the allowed context could not obtain before. Also check that any required outcomes remain available. When another participant chooses the next operation, use CMP.12 §4.5 to check each promised option at every relevant decision, including after hidden steps. Include context interactions, failure and progress when they are part of the required behavior. A final-value comparison is sufficient only for a receiving use governed by that value.
 
-Return the constructed coordination procedure, the result it supports and the assumptions the next user must retain. If a supplier changes its operation, memory rule, failure behavior or response promise, reopen the dependent composition. Use the common result-cost comparison and C.11.DUA when deciding whether another experiment, formal argument or alternative implementation would change the next move.
+Return the constructed coordination procedure, the result it supports and the assumptions the next user must retain. If a supplier changes its operation, memory rule, failure behavior or response promise, reopen the dependent composition. Provide the required evidence and run any prescribed experiment. For optional work, use the common result-cost comparison and C.11.DUA §4.2. What would another experiment, proof or implementation add to the answer, its grounds or its use?
 
 ### CMP.14:5 - Archetypal Grounding
 
@@ -179,7 +179,7 @@ Sequential intuition can hide an interleaving between a read and its use. An ato
 - Initial conditions and each relevant component or environment step support the shared invariant or protocol relation.
 - A proposed repair changes the offending interaction and its general transition family.
 - Progress uses named scheduling, delivery and failure assumptions; a finite timeout has its own qualified outcome.
-- A replacement preserves the observations and progress required by its receiving context, with physical realization checked where that correspondence matters.
+- A replacement preserves the observations, choices and progress required by its receiving context, with physical realization checked where that correspondence matters.
 
 ### CMP.14:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -187,7 +187,7 @@ Sequential intuition can hide an interleaving between a read and its use. An ato
 | --- | --- | --- |
 | Compose isolated correctness results | Another component invalidates a locally established fact. | Test the permitted interference against that fact. |
 | Treat a read-modify-write statement as indivisible | Interleaving can lose an update. | Construct or justify the required atomic operation. |
-| Infer failure of the effect from a missing reply | The effect may have happened before the reply was lost. | Identify the logical request and recover its result. |
+| Infer failure of the effect from a missing reply | The effect may have happened before the reply was lost. | Use the request ID or other evidence linking the operation to this request. Return any established result and say what is still pending or unknown (§4.5). Retry only if the required effect and reply are preserved even if the earlier attempt completes (§4.4). |
 | Infer eventual response from absence of a bad state | All participants may keep waiting. | Establish an enabled progression and its fairness conditions. |
 | Assume each component progresses because the other does | The circular assumptions may admit no first move. | Derive progress from initial enabling and justified dependencies. |
 | Hide a changed memory or crash model in an implementation detail | The former permitted executions no longer cover the implementation. | Reconstruct the affected interaction and preservation argument. |
@@ -202,7 +202,7 @@ Coordination can add waiting, retries, retained state or stronger primitives. So
 
 Mathematical composition supplies an operation for combining descriptions. Computational composition must also establish how the resulting process runs and what other processes can observe. Interference makes a component's admissible context part of its meaning.
 
-Which interaction can defeat the result? For an interleaved update, make the conditional change atomic. For retried messages, preserve the identity of the request. For cyclic acquisition, impose a common order. Justify allowed histories and progress separately. To use this reasoning in a comparison of working methods, establish where the corresponding interactions occur.
+Which interaction can defeat the result? For an interleaved update, make the conditional change atomic. For retried messages, preserve the identity of the request. For cyclic acquisition, impose a common order. Justify allowed histories and progress separately. To compare working methods, trace what each participant reads, changes or waits for. Look for intervening changes and cycles of waiting. Where a request can be retried, follow it through assignment, action and acknowledgement. Check what another attempt could repeat and how the participants could recognise the first attempt and its effect.
 
 ### CMP.14:11 - SoTA-Echoing
 
@@ -212,7 +212,7 @@ When reasoning about a concurrent implementation by using an abstract atomic spe
 
 Which interference may a component assume? **Adopt** the memory-model parameterization demonstrated by [Lahav and colleagues' rely/guarantee treatment of causally consistent shared memory](https://arxiv.org/abs/2305.08486) as a boundary on :4.2–4.3. Sequential interleaving is a convenient comparator, while weaker visibility needs a compatible semantics and reasoning rules. Retaining the simpler model is justified when the implementation supplies its conditions. Otherwise synchronization, the algorithm or the claimed observation must change.
 
-When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol incurs persistence and recovery costs. It can be cheaper to allow an uncertain result or justify safe repetition under §4.4. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
+When restart is admitted, **adapt** the explicit crash-aware observation in [*Linearizability with Crashes*](https://flint.cs.yale.edu/flint/publications/crashlin.html) for :4.2 and :5.2. A no-crash history can omit the retained-state distinction that recovery needs. A durable coordination protocol incurs persistence and recovery costs. If the task permits an uncertain result, returning it can cost less. Another option is to justify safe repetition under §4.4. The framework distinguishes forms of crash-aware correctness. Change the failure model or the effect's location and reconsider the corresponding claim.
 
 ### CMP.14:12 - Relations
 

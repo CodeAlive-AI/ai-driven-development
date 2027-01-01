@@ -34,7 +34,7 @@ These supports justify or challenge the claim without creating its subject or re
 Teams need **one shared Working-Model** to make timely decisions. Historically, teams have faced two failures:
 
 * **Jargon.** Teams use different terms for one shared Working-Model value, slash labels, and partly overlapping terminology.
-* **Excessive formality.** The model becomes too formal for day-to-day design and review.
+* **Excessive formality.** Formal detail that a practitioner does not need can obstruct day-to-day design or review. A designer can read every label yet still have to invent a way to use a formula or identify the connection it describes on the equipment. A formal rule that helps the designer do the work can stay.
 
 Two uses of the same account create different reading needs. Someone making a decision needs a **small, stable Working-Model text**. Someone checking a claim needs access to its basis and limits. One person may need both while working through a single decision.
 
@@ -98,7 +98,7 @@ Where episteme-publication-heavy or transform-heavy patterns need a compact onto
 - the modeling substrate or mathematical lens when one is load-bearing;
 - the publication face or working text by which the claim is presented.
 
-Put the working explanation first. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
+Put the working explanation first. Start with what the practitioner can inspect, derive or try. Trace each term of the claim to the thing it denotes, using the local names, definitions, drawings or records available to the practitioner. Show how the rule for connecting them applies there and what the practitioner can infer from it. Keep that reasoning in reach even if the formal proof belongs in the assurance account. Show when a reader must check the grounds before deciding, and where to find them. Keep the assurance account available for inspection.
 
 When empirical evaluation is current, put the ordinary subject claim first. Keep a proposed evaluation distinct from completed performance; use `U.WorkPlan` when the receiving question requires coordination of future Work, and retain the actual Method and any relied-on MethodDescription edition.
 
@@ -156,7 +156,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 #### E.14:5.1 - Working‑Model (what humans see)
 
-**Purpose.** A small, curated graph of kinds and relations that a mixed team can read at a glance.
+**Purpose.** Trace the team’s work from the first question to the required result. Identify the kinds of things the team must tell apart and the relations the reasoning uses. Draw a node for each kind and label each link with the relation it shows. Keep this graph small enough for the team to see the relevant connections together. Try merging two names or omitting a link. Vary what that change would conceal. If this can change a step or its grounds, keep a way to recognise the difference.
 
 **Elements.**
 
@@ -173,7 +173,7 @@ Each layer has a purpose and a guarantee when selected. Start from the Working-M
 
 **Purpose.** Consolidate human labels from varied sources and **bind them to the chosen model values** used in the Working-Model, including admitted U-kinds where kindhood is live.
 
-**What to check.** When Mapping assurance is selected, verify the Working-Model label's alignment to its chosen model value in the current scope. Recover the synonyms, abbreviations, locales, and registers needed for that comparison in the Mapping account.
+**What to check.** When Mapping assurance is selected, verify the Working-Model label's alignment to its chosen model value in the current scope. Recover the synonyms, abbreviations, locales, and registers needed for that comparison in the Mapping account. How do the teams decide what qualifies? Look for a condition one team checks. Try varying it in a case where the other tests leave the verdict up to that one. For instance, if either of two tests admits the item, try the first test where the second fails. Allow linked changes where necessary. Compare the rules on the cases you obtain, including any disputed boundary. A disagreement can reveal a mismatch. For a shared reading over the scope, check the rules across that scope. If both call a pump ‘installed’, does each require a connection to the drive? Use the shared term only for the meaning established in that scope.
 
 This can contribute to **Concept-Bridge Assurance (CBA)** under B.3.3 when it establishes a claim-relevant meaning correspondence; collecting labels alone does not raise assurance.
 
@@ -187,7 +187,7 @@ This can contribute to **Concept-Bridge Assurance (CBA)** under B.3.3 when it es
 
 **Guarantee.** When Logical assurance is selected, a Working-Model edge such as *Component-of* or *Aspect-of* carries one stated reading, including the scope and relation properties needed for the current use, so an auditor can assess whether that use is legitimate.
 
-**Deliverable.** When the current use needs an explicit label-meaning account, give a short rule such as: “When an edge is labeled *Component-of* in the Working-Model text, it intends the direct structural reading whose participants, relation occurrence, construction rule, and identity conditions must be recovered before the assertion is accepted.”
+**Deliverable.** When the current use needs an explicit label-meaning account, give a short rule such as: “Here *A Component-of B* means that A forms part of the assembly B. For the pump on the skid, establish which pump, which skid and how that pump is integrated into the skid under the assembly rule. After a replacement check what remains of the assembly, which pump is fitted and whether the component relation still holds for the named pair. Use the identity rules for both units.”
 
 The Logical shoulder ties the human label to that accepted meaning; it does not make the relation obtain.
 
@@ -237,7 +237,7 @@ Under B.3/B.3.3, Empirical Validation contributes what its result establishes fo
 
 #### E.14:5.6 - Purpose-selected support for a single Working-Model statement
 
-Start with the direct Working-Model arrow **A –Component-of→ B**. Establish the component’s place in this whole under the applicable assembly and identity rules. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
+Start with the direct Working-Model arrow **A –Component-of→ B**. Use the diagram key or source to identify the part A and the whole B. Which connections does the assembly rule require? To judge the design, check what the design prescribes. For the installation, match the identifiers to the units and check those connections on site or from records covering the installation and subsequent changes. Apply the identity rules for the component and the whole. To explain how an arrangement works, connect that membership to the relationships on which the result depends. When a profile or current requirement calls for assurance, add its prescribed support:
 
 1. **Mapping**, when source-word alignment matters, shows that *A* and *B* are the chosen labels for their model values and records background labels without making them Working-Model names.
 2. **Logical**, when the relation reading needs assurance, states what **Component-of** means here and the boundaries of that use.
@@ -262,7 +262,7 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 #### E.14:6.2 - `U.Episteme` - Working-Model first; Logical, Mapping, and exact empirical support as appropriate
 
-* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval.
+* **Publication (Working-Model).** Does the inspection chart represent the measured vibration? The same curve could show a limit. Its legend may settle the intended meaning. For correspondence to actual measurements recover the series and how it was plotted. Peak and root mean square can differ even for the same channel, units and interval. Check the calculation used for the chart against the quantity the inspection rule calls for. To rely on the readings for a particular pump, also check which sensor was connected to that channel then and which pump it was measuring.
 * **Assurance (downward grounding).** If interpretation alone suffices, stop there. Use Mapping for the channel names and Logical support for the rule relating chart values to readings where needed.
 
   When observation supplies the needed basis, retain the target claim, supported result, scope and temporal qualification required by the use.
@@ -276,7 +276,7 @@ The selected support stays below the readable claim. It makes the needed basis i
 
 #### E.14:6.3 - Pump-vibration measurement: short recognition, exact assurance underneath
 
-**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and whether the reading resolves it given the uncertainty. A decision about starting work also depends on the authority and other conditions required for that action.
+**Recognition text.** `Pump-37 vibration at 09:00 was 2.1 mm/s with stated uncertainty 0.2 mm/s under the current inspection method.` This answers a request for the stated reading at 09:00. If the reader must decide whether maintenance is due, find the applicable criterion, its operating conditions and how that criterion treats uncertainty. Look up how the inspection method defines the reported 0.2 mm/s before using it. A standard uncertainty alone supplies no hard bound on the error. Apply the decision rule to the reading under the observed conditions. If that leaves the maintenance question open, say which further observation or rule is needed. A decision about starting work also depends on the authority and other conditions required for that action.
 
 **Assurance text.** Suppose we need empirical grounds for attributing the measurement to the station.
 
@@ -304,8 +304,8 @@ The **Working-Model layer remains the canonical publication face** for authors a
 
 | Bias | Symptom in drafts | Response | Where to check this |
 | --------------------------------- | ------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
-| **Formalism capture**             | Treating a constructive narrative as “the real thing,” with **ut:\*Of** reduced to a label. | Re‑assert Working‑Model primacy: publish in **ut:\*Of**; attach assurance **downwards** only when needed.                                      | E.8 template; Notational‑Independence guard‑rail.                    |
-| **Canonical inversion**           | Demanding constructive grounding for epistemic links by default.                            | Keep the **progressive** stance: prefer Logical/Mapping assurance for knowledge claims; raise to Constructive only when structure is at issue. | Authoring template; Working‑Model pattern family.                    |
+| **Formalism capture**             | Treating a constructive narrative as “the real thing,” with **ut:\*Of** reduced to a label. | State the claim in the reader’s terms or use the corresponding **ut:\*Of** relation. Give the assurance that use requires beneath it.                                      | E.8 template; Notational‑Independence guard‑rail.                    |
+| **Canonical inversion**           | Demanding constructive grounding for epistemic links by default.                            | Supply the logical, mapping or empirical support the claim needs. Give a construction account when the profile or use requires it for a structural claim (§5.4). | Authoring template; Working‑Model pattern family.                    |
 | **Layer leakage (order and time)** | Inferring parthood from sequence, phase labels, or temporal coverage alone. | Establish a Work-part claim under A.15.1 or a proper-phase claim under A.14; keep order and temporal claims separate. | A.15.1, A.14, and the applicable temporal or ordering pattern. |
 | **Collection and composition swap** | Using a collection's belongs-to claim as if it implied **ComponentOf**, or treating a `set` narrative as the source of belonging. | Keep collection identity and belonging separate from integrated assembly; a C.13 account reports those facts and creates none of them. | Working-Model mereology guidance in Parts B and C. |
 | **Notation lock‑in**              | Letting a diagram or syntax define meaning.                                                 | Apply **Notational Independence**: explain interpretation and any operative use; mark illustrative renderings informative, and retain reasoning or construction steps under E.5.2.                               | Notational‑Independence guard‑rail.                                  |
@@ -330,7 +330,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 | **CC-E14-10 (Structural grounding handshake).** | When a publication elects `B.3.5` for a structural parthood or collection-belonging assertion, the author **SHALL** keep the readable claim first, declare `validationMode=axiomatic`, and link through `tv:groundedBy` to exactly one current C.2.1 construction-trace episteme in the applicable C.13 form: `sum` or `slice` for structural parthood, or `set` for collection belonging. Another named current assurance requirement governs its own obligations. Outside those conditions, a direct structural claim has no E.14 mode, link, or trace obligation. In every case, the direct relation pattern and the candidate's identity or reidentification rule decide occurrence and continuity; a trace and mode create neither. | Makes selected construction assurance inspectable while keeping ordinary use, ontology, identity, and currentness separate. |
 | **CC‑E14‑11 (Postulate and empirical-result bindings).** | Authors **SHALL** retain the elected profile's actual support obligations. A permitted B.3.5 `postulate` states scope, links an admissible evidence object and gives empirical challenge cues. Reliance on an evaluation or measurement result **SHALL** preserve its necessary subject, result, scope, interpretation and source grounds. Where consumed, dated Work has its A.13 performer basis and independent A.15.1 admission, enacted Method and applicable bindings; F.6 supplies assignment-bound attribution. MethodDescription, classification, result-episteme identity and temporal qualification are retained when required by the claim or profile. Use A.10 when the source-to-use account needs explicit recovery or replay and B.3 for a current assurance claim. | Keeps empirical support and selected obligations recoverable without creating unused identities or a universal provenance route. |
 | **CC-E14-12 (F-declaration).**             | Normative Working-Model epistemes **SHALL** make the expression conditions needed for their intended use recoverable under C.2.3. Use stable terms and explicit conditions where ambiguity would change that use; a separate profile or local score is needed only when a receiving comparison or check consumes it. Readability remains a separate Working-Model duty. Any composite-F cap applies to the assessed expression and its essential content or inference under C.2.3, not automatically to external evidence. An assurance use consumes F only when its own argument needs it. | Makes required expression properties recoverable without a universal formality rank. |
-| **CC‑E14‑13 (Self-contained working explanation).** | Readers **MUST** be able to understand the problem, use the working model and find the grounds it supplies without access to nearby project notes. Keep a detail, argument or worked passage when its removal would cost the reader that ability. | Keeps the working explanation usable on its own. |
+| **CC‑E14‑13 (Self-contained working explanation).** | Readers **MUST** be able to understand the problem, use the working model and find the grounds it supplies without access to nearby project notes. Preserve each detail needed for that use. When a worked passage supplies a necessary inference, give it in the explanation where the reader needs it. | Keeps the working explanation usable on its own. |
 | **CC‑E14‑14 (Recognition text before assurance text).** | When a pattern claims a Working‑Model or other human-facing benefit, authors **SHALL** give the reader the working account and identify what further assurance can justify. The assurance account **SHALL** preserve the meaning of the working claim. For a claimed use across disciplines, the working account **SHOULD** show early how the common relation applies in the relevant disciplines and where the correspondence holds. An `F.16` comparison or a direct account of those interpretations can serve this purpose. | Makes the claimed reach and the grounds needed for reliance intelligible to the reader. |
 
 
@@ -393,7 +393,7 @@ The **Working-Model layer remains the canonical publication face** for authors a
 | Assurance leakage upward | Mapping, proof, or empirical records rename the public working vocabulary. | Preserve downward grounding: Working-Model terms are not back-defined by assurance publications. |
 | Slash-label compromise | Several source labels are displayed because no model value was chosen. | Establish which labels share a meaning. Keep separate names for consequential differences. |
 | Structure-time collapse | Sequence, phase labels, or temporal coverage are treated as sufficient grounds for parthood. | Recover the Work-part or proper-phase relation under A.15.1 or A.14 respectively, and keep order and temporal claims separate. |
-| Forever-light prose | The reader cannot tell which problem the working model resolves or what further evidence its use requires. | Restore what the reader needs to draw the conclusion and recognize its grounds. The statement of a reading in E.14:6.3 can carry this distinction directly. Use a worked case when it makes a necessary relation accessible. |
+| Forever-light prose | The reader cannot tell which problem the working model resolves or what further evidence its use requires. | Restore what the reader needs to draw the conclusion and recognize its grounds. The statement of a reading in E.14:6.3 can carry this distinction directly. A worked case can help the reader recognize the relation and use it. |
 
 ### E.14:10 - Consequences
 

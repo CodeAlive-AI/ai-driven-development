@@ -9,13 +9,15 @@
 
 **Normativity.** Normative unless explicitly marked informative
 
-**Purpose.** Keep Part G invariants tied to their governing definitions, with stable references for defaults and refresh triggers. Use the **RSCR trigger kind catalogue** and **Default Governing Definition Index** below when authoring or changing Part G patterns.
+**Use this when** you need to find the rule behind a Part G result, decide which changes call for another check or keep earlier citations usable when moving a rule. Start with what the recipient must establish (§4.2). For a change compare what they depended on before and after it (§§4.3–4.5).
 
 **Pattern placement.** New Part‑G `PatternId`s are permitted when (i) they introduce a new **kit/pack class** (typically in `G.2–G.5`), or (ii) they are required to preserve **one governing pattern per wiring extension** and wiring-only separation. Method/discipline/generator specifics SHOULD default to `GPatternExtension` modules under `G.x:Extensions` (scoped by `PatternScopeId = G.x:Ext.*` and `GoverningPatternId`), rather than adding new Part‑G patterns.
 
 ### G.Core:1 - Problem frame
 
-Part G contains patterns for CG‑frame characterization and its downstream artefacts (cards, evidence graphs, bridge surfaces, refresh/shipping orchestration, parity harnesses, dashboards, interop surfaces). These patterns reuse invariants defined by their governing patterns as **conditions on the suite and its protocols**.
+Part G helps a team compare ways of working in a discipline, explain the grounds for its choices and decide when to reconsider them. It covers the setting and rules for a comparison (the CG‑Frame and its CG‑Spec), the evidence, the links between different schools, the tests and the results a team can issue or update. A card, graph or dashboard is one way to make some of that material available.
+
+To read an *invariant* in Part G, find which uses it covers, what can vary between them and what each one still has to deliver or demonstrate. For instance, if a comparison leaves two methods incomparable, report that finding even when the dashboard lists one first. If a further comparison justifies a ranking under an applicable policy, report it separately with its grounds. The reporting rule holds even when the methods, figures and displays change. Whether the two methods remain incomparable after a new measurement is a separate question (§7, `CC‑GCORE‑SET‑1`). Check each invariant against the **suite and its protocols** wherever its stated conditions apply.
 
 *Part‑G‑wide* invariants are governed by `G.Core` so every `G.x` can:
 
@@ -48,7 +50,7 @@ Part G requires a single place where these invariants and refactoring discipline
 
 ### G.Core:4 - Solution
 
-`G.Core` establishes Part‑G‑wide invariants as **delegation rules + typed catalogs + authoring discipline**.
+Try using a result for the job at hand. Start with one conclusion a reader might draw. Follow it back to the operation that produced it and the rule that allowed that operation on these inputs. Use §4.1 to locate the rule and §4.2 to identify the edition and conditions that apply. When you rely on a default, check the governing rule in §4.4. For a change, use §4.3 to identify what needs another look, and §4.5 to keep earlier citations usable. The catalogues below shorten references to shared rules.
 
 #### G.Core:4.1 - Delegation-first citation for Part‑G‑wide invariants
 
@@ -64,10 +66,10 @@ For each Part G invariant already defined elsewhere, `G.Core`:
 | `transport_declarative_only` + `cg_spec_cite_required_for_numeric_ops` | A.6.7 + A.19.CN (CN‑Spec) + G.0 (CG‑Spec) + A.19.CHR | Cite the pinned edition of each specification that governs this use (CN‑Spec, CG‑Spec or both). Keep its definition in the governing pattern. |
 | `semantic_correspondence_conditions` | A.6.7 + F.9 + C.3.3 + E.18 | A claimed semantic correspondence between different local interpretation bases uses F.9; a kind correspondence uses C.3.3; a plane relation keeps its own predicate. The receiving use, reliance and any authorization remain separate. G.7 calibrates these claims; no CL minimum grants the use. |
 | `crossing_visibility_required` | E.18 (CrossingBundle) + A.6.7 | When a named downstream use requires durable E.18 crossing evidence, publish the required **CrossingBundle**. `edition_key` changes on **crossing‑relevant artefacts** (Bridge/CL surfaces, BridgeCards, CrossingBundle registries, and UTS rows for crossing artefacts) are treated as crossing-bundle edits. If the bundle required by that use is missing/non‑conformant, downstream consumers MUST **abstain** from that cross-Context or cross-plane use (no silent crossings). |
-| `independent_correspondence_conditions` | A.6.7 + C.3.3 | When a use actually relies on correspondence between distinct kinds, cite the obtaining KindBridge and separately check receiving admissibility and classification. A changed entity alone establishes no kind or semantic Bridge. |
+| `independent_correspondence_conditions` | A.6.7 + C.3.3 | When a use actually relies on correspondence between distinct kinds, cite the obtaining KindBridge for that direction. To classify a candidate, separately check admissibility and, if admissible, apply the receiving criterion. A changed entity alone establishes no kind or semantic Bridge. |
 | `guard_decision_tristate(pass`\|`degrade`\|`abstain)` + `unknown_never_coerces_to_pass` | A.6.7 + C.23 | `GuardDecision := {pass`\|`degrade`\|`abstain}` only; `unknown` maps to `degrade`/`abstain` via explicit SoS‑LOG branch/policy pins. |
 | `penalties_route_to_r_eff_only` | A.6.7:4.2(2) | Model-bound penalty condition: apply the named model's result meaning and applicability; loss assessment and numerical assurance penalties follow that governing clause. |
-| `no_silent_scalarisation_of_partial_orders` + `no_silent_totalisation` | A.6.7 | Preserve the declared result of the operation. A completed A.19.CPM comparison returns relation or poset tokens. A completed G.5-3 `Select` returns a set of candidates. G.5-6 `DeclareSetResult` identifies members already fixed for a use, including framework editions. A scalar ranking or total order needs an admitted comparator or policy for this use (CC‑GCORE‑SET‑1). |
+| `no_silent_scalarisation_of_partial_orders` + `no_silent_totalisation` | A.6.7 | Preserve the declared result of the operation. A completed A.19.CPM comparison returns relation or poset tokens. A completed G.5-3 `Select` returns a set of candidates. G.5-6 `DeclareSetResult` identifies members already fixed for a use, including framework editions. Make any totalization explicit under the applicable policy. A scalar summary can guide this comparison only if admitted as a comparator for this use (CC‑GCORE‑SET‑1). |
 | `planned_filling_in_workplan` + `actual_launch_facts_and_witness` + `gate_decision_separation` | A.15.2 + A.15.3 + A.19.CHR + A.6.7 + E.18:5.6 | A baseline adopted as planned work is A.15.2 WorkPlan content; A.15.3 applies only to typed planned filling of an independently declared argument or relation position. Preserve the planned values. An actual launch claim requires independently admitted Work and obtaining direct relations or exact application bindings; any FinalizeLaunchValues witness is a separate episteme. GateDecision/DecisionLog semantics remain with their gate governor. |
 | `DefaultGoverningDefinitionIndex.single_governing_definition_per_DefaultId` | this pattern | Any default names exactly one governing definition; `G.Core.DefaultGoverningDefinitionIndex` is an index, not a second spec. |
 
@@ -82,7 +84,9 @@ This pattern also governs four pieces of Part‑G‑wide infrastructure that are
 
 Each Part-G pattern makes its applicable core conditions, pins, defaults and refresh triggers recoverable. A direct reference with its use conditions is sufficient; `GCoreLinkageManifest` provides a compact representation when several shared sets are used.
 
-Start from the use the recipient has commissioned. Follow the result they need back to the contributions, relations and rules it depends on. To supply an existing result, establish which result the recipient needs and the conditions for relying on it. If the work calls for comparison, an author asked for the governing default can finish by locating the rule and establishing that its conditions hold. An author entrusted with designing the comparison can use G.0:4.5.1 to choose its subjects and basis. The entries below identify governing definitions for the operations actually used.
+Start with what the recipient needs to establish or do. You may need the result yourself. For commissioned work, check which part you have been asked to provide. Follow the result they need back to the contributions, relations and rules it depends on. To supply an existing result, establish which result the recipient needs and the conditions for relying on it. If the work calls for comparison, an author asked for the governing default can finish by locating the rule and establishing that its conditions hold. An author entrusted with designing the comparison can use G.0:4.5.1 to choose its subjects and basis. For example, to report all proposals that passed, identify the proposals in scope, match each pass to the tested proposal and edition, and check that no pass could have gone unreported. To find every proposal that would pass, check untested proposals against that same rule or obtain the missing results. A rule that requires a trial can leave an untested proposal undecided. It may be possible to report those proposals without ranking them. If the recipient also asks which perform better, identify the criteria and comparison rule separately. The entries below identify governing definitions for the operations actually used.
+
+**Reading the notation.** A pin identifies the exact version or choice specified for an operation. Check the record of the run to establish what was actually used. A set name can stand for several checks, triggers or pins. Expand it using the catalogues below. Check when each entry applies and include any others the job calls for. In the manifest a question mark after a field name allows its omission under the stated rule. Within a set of pins it marks a reference to include when the object or use calls for it. Check also whether a selected kit or contract calls for that reference (§4.2.3).
 
 * Cite `G.Core` and the governing definitions of the conditions used.
 * When using a `GCoreLinkageManifest`, identify the applicable sets or individual ids:
@@ -174,7 +178,7 @@ When more than one channel is used, retain every channel's independently require
   ⟩
   ```
 
-  Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
+  Compare the editions, observations or applicable conditions behind the signal. A deadline for using evidence can pass with no change in the evidence itself. Trace each change to the results that depended on the earlier condition, including any selection that excluded a proposal because of it. For example, find the comparison that used the earlier test result and check whether it still qualifies under the revised conditions. For each established cause and affected scope, identify the result that relied on what changed. Include in `payloadPins` the pins needed to act on the trigger, such as edition pins, policy IDs, Bridge IDs, evidence pins, and regression-set IDs.
 
 ##### G.Core:4.3.2 - Governing-definition model
 
@@ -259,13 +263,13 @@ EvidenceGraph `H3` example causes → canonical kinds:
 * `G.6:H3:freshness/decay change → { RSCRTriggerKindId.FreshnessOrDecayEvent }`
 * `G.6:H3:Bridge CL/CL^k or loss update → { RSCRTriggerKindId.CrossingBundleEdit }`
 * `G.6:H3:Φ/Ψ policy change → { RSCRTriggerKindId.PenaltyPolicyEdit }`
-* `G.6:H3:lane tag correction → { RSCRTriggerKindId.EvidenceSurfaceEdit }`
+* For `G.6:H3:lane tag correction` (also written `G.6:H3:lane-tag correction`), use `RSCRTriggerKindId.EvidenceSurfaceEdit` where the correction can affect admission, acceptance or comparison. Keep the label as received.
 * `G.6:H3:ReferencePlane correction → { RSCRTriggerKindId.ReferencePlaneEdit }`
 * For `G.6:H3:QD/OEE artefact updates (U.DescriptorMapRef.edition/DistanceDef, EmitterPolicyRef, InsertionPolicyRef, archive K-capacity)` map a changed descriptor or distance edition pin to `RSCRTriggerKindId.EditionPinChange`. Use `RSCRTriggerKindId.PolicyPinChange` for changed emitter, insertion or other configuration pins. Check how archive capacity was bound. Record both kinds when applicable.
 
 #### G.Core:4.4 - Default Governing Definition Index
 
-The index below identifies **one governing definition** per `DefaultId`: a CC item, policy-id or TaskSignature rule. It also states the default's applicability conditions.
+The index below identifies **one governing definition** per `DefaultId`: a CC item, policy-id or TaskSignature rule. Follow that reference for the conditions of use and any permitted override.
 
 ##### G.Core:4.4.1 - Definitions
 
@@ -273,7 +277,7 @@ The index below identifies **one governing definition** per `DefaultId`: a CC it
   Stable identifier of a default (a default constant or default rule).
 
 * **DefaultGoverningDefinitionRef**
-  A reference to the governing definition of the default (e.g., a CC item id like `CC‑G5.23`, or a policy id, or a TaskSignature rule definition).
+  A reference to the governing definition of the default (e.g., a CC item id like `CC-G5.23`, or a policy id, or a TaskSignature rule definition).
 
 ##### G.Core:4.4.2 - Rules
 
@@ -286,8 +290,8 @@ The index below identifies **one governing definition** per `DefaultId`: a CC it
 
 | DefaultId                       | DefaultGoverningDefinitionRef                                           | Notes |
 | ------------------------------ | --------------------------------------------------------- | ----- |
-| `DefaultId.PortfolioMode`       | `CC‑G5.23`                                                | Existing governing definition; other mentions delegate to it. |
-| `DefaultId.DominanceRegime`     | `CC‑G5.28`                                                | Existing governing definition; other mentions delegate to it. |
+| `DefaultId.PortfolioMode`       | `CC-G5.23`                                                | Retention during selection. A declaration of members already fixed needs no new retention mode. |
+| `DefaultId.DominanceRegime`     | `CC‑G5.28`                                                | For a dominance comparison check which dimensions count under the applicable rule and any pinned override. |
 | `DefaultId.GammaFoldForR_eff` | `CC‑G5.4` | Model-qualified support composition under B.3/C.2.2; no universal numeric fold. Keep separate support when no common model is justified. |
 
 To add a default, name its governing definition. Use `G.Core` as that definition only for a Part G default not governed elsewhere. Any change in a row (addition, deprecation, removal or a change of governing definition) SHALL be treated as a refresh‑sensitive edit and recorded as `RSCRTriggerKindId.DefaultGoverningDefinitionChange` (payload: the affected `DefaultId.*` and the previous and new governing definition references where each exists).
@@ -300,7 +304,7 @@ When moving universal norms out of `G.x` into `G.Core`:
 * such CC items SHALL become **delegation** items that point to the relevant `CC‑GCORE‑…` item(s);
 * each affected `G.x` SHALL put exactly one `CC‑Gx‑CoreRef` first in its CC list, delegating the applicable `CC‑GCORE‑…` conditions.
 
-Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
+Cite each checklist item exactly as written in its governing edition. For an earlier citation with a different spelling, look it up in the cited edition. Compare the obligation and the circumstances in which it applied with those at the proposed destination. Try a case covered by one wording that the other might exclude. Keep the original citation. If an edition or the intended rule cannot be identified, say which use still lacks a basis. Deprecated trigger labels (e.g., `G.11:T*`, `G.6:H3:*`) are preserved as aliases and MUST map to canonical trigger kinds.
 
 The same Δ-discipline applies to every non-CC public identifier, including `UTSRowId` and `RSCRTriggerAliasId`. Publications MUST preserve earlier ids. Use aliases, deprecation notices and edition changes to express drift (see `F.17 (UTS)`). When downstream use may be affected, emit the applicable canonical trigger kinds (`RSCRTriggerKindId.TokenizationOrNameChange`, `RSCRTriggerKindId.EditionPinChange`).
 
@@ -320,10 +324,10 @@ The same Δ-discipline applies to every non-CC public identifier, including `UTS
 A Part G pattern can present a short normative Core linkage section alongside its pattern-scoped `Extensions`. A direct reference with its use conditions also suffices (§4.2). Authors cite the governing definitions of shared conditions, including `A.6.7`, `A.15.3`, `A.19`, `G.0`, and `A.19.CHR`. Typed RSCR trigger kinds and `DefaultGoverningDefinitionRef` references point to named definitions.
 
 **Which change calls for another examination?**
-`G.11` uses trigger tokens `T0…T7`. `G.Core` keeps them as aliases and maps them to canonical trigger kinds (e.g., `TelemetryDelta`, `EditionPinChange`, `CrossingBundleEdit`). This makes RSCR reason codes consistent across patterns and avoids re-explaining trigger semantics in every pattern.
+Suppose an earlier record says `G.11:T4`. Find the references to the material used to transfer the claim and to the policy for adjusting its support. Compare each with its earlier version. Look at the use that depended on them. Which claim or calculation could now give a different answer or need different grounds? A revised bundle with unchanged policy calls for `CrossingBundleEdit`. If its pinned edition also changed, include `EditionPinChange`. If the policy changed too, include `PenaltyPolicyEdit` and check for a change of policy id. The label alone leaves those questions open (§4.3).
 
 **Where is the applicable default defined?**
-When selecting portfolios, first check for overrides allowed by the task or policy. Use `CC‑G5.23` for the default retention mode and `CC‑G5.28` for the separate default on dominance. Keeping a candidate in an archive leaves its role in a dominance comparison open. Cite the governing definition wherever another pattern needs the default.
+When selecting portfolios, first check for overrides allowed by the task or policy. Use `CC-G5.23` for the default retention mode and `CC‑G5.28` for the separate default on dominance. For example, suppose the archive includes a fast method that needs more memory and a slower one that needs less. Compare the two on speed and memory alone, with faster and smaller preferred. Neither is at least as good on both, so neither dominates the other on those criteria. A display ordered by speed puts the fast one first. That tells us how to find it and leaves open which to use. Keeping a candidate in an archive leaves its role in a dominance comparison open. Cite the governing definition wherever another pattern needs the default.
 
 ### G.Core:6 - Bias-annotation (informative)
 
@@ -366,31 +370,31 @@ The following conformance items retain their stated applicability conditions. Ea
 ### G.Core:8 - Common anti-patterns and how to avoid them
 
 * **Anti-pattern:** Restating CN‑Spec/CG‑Spec rules inside a `G.x` “for convenience”.
-  **Avoid:** cite the applicable specification (`A.19.CN`, `G.0` or both) through `CC‑GCORE‑CN‑CG‑1`.
+  **Repair.** Cite the applicable specification (`A.19.CN`, `G.0` or both) through `CC‑GCORE‑CN‑CG‑1`.
 
 * **Anti-pattern:** Adding a fourth guard status (“unknown”, “maybe”, “probe-only”) as a separate decision value.
-  **Avoid:** keep guard domain tri‑state; express “probe-only” as policy/branching and record via pins/audit.
+  **Repair.** Use `pass`, `degrade` or `abstain`. When an input is unknown, apply the rule for this case in the specified policy (§4.1). Missing information alone gives no permission to proceed. Where only a probe is permitted, record which rule and branch apply in the audit record.
 
 * **Anti-pattern:** Treating mandatory invariants as “defaults” to centralize them.
-  **Avoid:** Cite mandatory invariants through their `CC‑GCORE‑*` items and governing definitions. Reserve the Default Governing Definition Index for defaults, including constants and conditional default rules.
+  **Repair.** Cite mandatory invariants through their `CC‑GCORE‑*` items and governing definitions. Reserve the Default Governing Definition Index for defaults, including constants and conditional default rules.
 
 * **Anti-pattern:** Turning partial orders into scalar ranks silently.
-  **Avoid:** report what the declared comparator established about its operands. To obtain a frontier, apply the dominance rule to the candidate domain (C.18). Use G.5-3 to select candidates or G.5-6 to declare members already fixed for this use. Any ranking that guides a decision needs an admitted comparator or policy.
+  **Repair.** Report what the declared comparator established about its operands. To obtain a frontier, apply the dominance rule to the candidate domain (C.18). Use G.5-3 to select candidates or G.5-6 to declare members already fixed for this use. Use an explicit policy for a total order. To rank by a scalar summary, establish that the comparator is admitted for this use (CC‑GCORE‑SET‑1).
 
 * **Anti-pattern:** Competing defaults scattered across multiple patterns.
-  **Avoid:** Default Governing Definition Index; delegate duplicate statements to the one governing definition.
+  **Repair.** Use the Default Governing Definition Index. Refer each duplicate to the one governing definition.
 
 * **Anti-pattern:** Local trigger tokens without canonical mapping.
-  **Avoid:** provide/cite a `TriggerAliasMap` with namespace‑qualified aliases.
+  **Repair.** Supply or cite a `TriggerAliasMap` with namespace‑qualified aliases.
 
 * **Anti-pattern:** Breaking public CC ids during dedup.
-  **Avoid:** convert to delegation items; preserve IDs.
+  **Repair.** Keep each public CC ID. Make its entry point to every `CC‑GCORE‑…` item that governs the check (§4.5).
 
 ### G.Core:9 - Consequences
 
 * **Positive:** Part‑G patterns cite `G.Core` to find the governing definitions of shared invariants; refactors become safer and easier to audit.
-* **Positive:** RSCR becomes reason-code driven (typed triggers), improving traceability and preventing semantic drift.
-* **Positive:** Default conflicts become detectable and resolvable because each `DefaultId` names one governing definition.
+* **Positive:** A shared reason code lets reviewers trace where a change matters. They still need the scope and facts behind each recorded cause.
+* **Positive:** When two instructions give different defaults, the reference under `DefaultId` shows where to check which rule applies. Resolving an actual disagreement can still require a ruling or a correction.
 * **Negative:** Authors must identify the core conditions their `G.x` uses. A dedicated linkage section adds work when that form is chosen. Moving shared norms into `G.Core` entails the checklist changes in §4.5.
 * **Negative:** Requires careful governance of the trigger catalogue to avoid excessive fragmentation.
 

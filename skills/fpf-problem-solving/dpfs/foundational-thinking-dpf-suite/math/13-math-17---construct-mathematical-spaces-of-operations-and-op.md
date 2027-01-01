@@ -43,9 +43,9 @@ Formulate the intended operation on rules. It might take two operations and comp
 
 #### MATH.17:4.2 - Construct the admissible collections
 
-For each relevant pair A, B, specify `Adm(A,B)`, the collection of operations allowed from A to B. Give a condition that can be used to establish membership. Examples include preserving an order, maintaining a relation between components, or mapping a designated subset into itself.
+For each relevant pair A, B, specify `Adm(A,B)`, the collection of operations allowed from A to B. To decide which operations to admit, trace what their users rely on and which changes the problem allows. Write the resulting test for an arbitrary candidate and the inputs it must handle. If a relation has to hold at every step, apply the condition to each transition, including intermediate ones (§5.1). Examples include preserving an order, maintaining a relation between components, or mapping a designated subset into itself.
 
-When the operations are functions, MATH.16 supplies the function object and evaluation `ev(f,x)=f(x)`. Restrict that object by the required condition. A rule with several inputs can be represented by a function on their product when a tuple contains all the inputs it needs.
+When the operations are functions, MATH.16 §4.3 constructs the function object and evaluation `ev(f,x)=f(x)`. Restrict that object by the required condition. A rule with several inputs can be represented by a function on their product when a tuple contains all the inputs it needs.
 
 For a partial operation, include its domain of definition. If f is defined on D within A and g on E within B, their composite is defined on `{x in D | f(x) in E}`. Whether this is an acceptable domain belongs to the current question.
 
@@ -67,7 +67,7 @@ An interchange of steps is another claim. Establish `g∘f=f∘g` when a propose
 
 #### MATH.17:4.4 - Construct an operation on operations and its law
 
-Give the higher-order operation its own input and output types. For a transformation sending a function f to a new function T(f), start with an arbitrary input x of the desired new function. Express its required output using f and the available operations. That expression defines T(f)(x). Then establish that the constructed function belongs to the promised output collection.
+Give the higher-order operation its own input and output types. For a transformation sending a function f to a new function T(f), start with an arbitrary input x of the desired new function. What does the specification require of T(f)(x)? Express it directly in terms of f and the available operations when you can. If a condition links several output values, check which combinations of inputs it covers. Where permitted, try equating inputs or substituting an input with a known output. Solve for T(f)(x) if possible. Check the proposed expression against the original conditions on their full domains. Then establish that the constructed function belongs to the promised output collection.
 
 Choose the law from the needed use. If T is meant to translate a sequence stage by stage, test:
 
@@ -95,7 +95,7 @@ The result consists of the usable construction and the conditions supporting the
 
 Return to the affected condition when the task changes. A new interaction between entries may invalidate pointwise lifting. A narrower resource budget may invalidate closure. A new question about how the operation was obtained may require retaining the construction that an input-output function discarded.
 
-When this mathematics describes a working method, use C.29's correspondence to identify what the mathematical operations represent and which practical distinctions they retain. A proposed program transformation also needs its execution semantics. Those connections let the result inform the work while keeping the mathematical and subject claims recoverable.
+When this mathematics describes a working method, use C.29's correspondence to identify what the mathematical operations represent and which practical distinctions they retain. For a proposed repetition, check whether the next run takes the previous output, rereads the original or acts on a state that has since changed. Only the first directly supplies the argument for the second application in §5.2. A proposed program transformation also needs its execution semantics. Those connections let the result inform the work while keeping the mathematical and subject claims recoverable.
 
 ### MATH.17:5 - Archetypal Grounding
 
@@ -105,7 +105,7 @@ Let `X={0,1} x {0,1}`. An update is allowed to change at most one coordinate of 
 
 If the requirement limits each elementary step, keep a sequence of these steps and inspect intermediate states. If it limits the difference between initial and final states, test the composite against that bound and reject this pair. The same counterexample distinguishes the two intended uses.
 
-Now take another requirement: the two coordinates must stay equal. Put `P={(0,0),(1,1)}` and admit functions sending P into P. The joint flip belongs; either single-coordinate flip fails. Closure follows from :4.3. This change of admissibility supplies a composable class suited to the equality requirement.
+Now change the rule. Whenever the two coordinates start equal, they must end equal. Put `P={(0,0),(1,1)}` and admit functions sending P into P. Flipping both coordinates in one update belongs to this class. Either single-coordinate flip fails. On either starting pair in P the first of the two single flips makes the coordinates unequal. The second restores equality. That sequence cannot be used when the coordinates must agree after every step. The new class is closed under composition by :4.3.
 
 #### MATH.17:5.2 - Lift a rule, then change how repetition is distributed
 

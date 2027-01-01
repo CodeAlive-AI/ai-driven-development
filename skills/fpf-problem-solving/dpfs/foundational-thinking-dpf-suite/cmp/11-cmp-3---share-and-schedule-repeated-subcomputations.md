@@ -37,11 +37,11 @@ How can repeated computations be identified and reorganized without merging case
 
 #### CMP.3:4.1 - State what a subcomputation means
 
-Describe the result of one subcomputation as a function of its inputs and fixed environment. Include every condition that can change the returned answer or its use. A pair of sequence indices identifies an edit-distance subproblem only within specified sequences, edit operations and costs.
+Describe the result of one subcomputation as a function of its inputs and fixed environment. Which data, operations or costs did you hold fixed when you named the question? Try changing what you held fixed. If a change affects the answer or how the next step can use it, keep that information in the question or restrict reuse to where it stays fixed (§5.1).
 
 For optimization, distinguish the best remaining value from accumulated cost already incurred. If two histories lead to the same remaining problem but have different past costs, share the remaining answer and combine it with each history's cost. Merging the complete histories may lose a better total. When history changes the allowed future choices, retain that history information in the state.
 
-This question is also useful before an implementation exists: identify the small family of questions that many possible constructions would ask. A recursion tree can then be designed around those questions instead of optimized after the fact.
+Even before implementation, trace a proposed calculation back from the answer. Where it branches, look for inputs to one branch that another branch must also obtain. If the split is still open, try the alternatives for the last step and work back to what each would need (CMP.2). Check whether one answer can serve the different calls (§4.2). If the pattern of calls is unclear, try varying the input to see where the question recurs. A recursion tree can then be designed around those questions instead of optimized after the fact.
 
 #### CMP.3:4.2 - Define reuse by the answer the continuation needs
 
@@ -51,7 +51,7 @@ MATH.2 supplies the reasoning behind an identification: the operation used after
 
 Distinguish completed answers from computations that have merely begun. Reading an unfinished entry as a result can introduce circular reasoning. In parallel evaluation, decide whether repeated demand waits for one producer or safely computes another copy; preserve the meaning of completion in either case.
 
-For an operation with effects, state what reuse preserves. Replacing two reads of a changing sensor by one stored reading changes the observation sequence. Drawing again and reusing the same sample can give different dependence between the two results. Sharing a pure calculation on an already obtained reading or sample can be valid. Select the intended operation before choosing the reuse rule.
+For operations with effects, ask what would happen a different number of times. Would reuse change what is observed, what is done or how the results depend on each other? If it would, separate obtaining the inputs from the pure calculation on them. Check which occurrences the recipient needs to keep (§5.2).
 
 #### CMP.3:4.3 - Construct the dependency graph and an evaluation order
 
@@ -64,6 +64,8 @@ For finitely many required states with acyclic dependencies and finite work at e
 | Memoized evaluation | On a call, return a completed stored answer if present; otherwise obtain prerequisites, compute the result and store it. | Only part of the possible graph is expected to be reached. |
 | Ordered table evaluation | Obtain a topological order, in which prerequisites precede their consumers, and compute states in that order. | The needed state region and dependency order are known and regular access helps. |
 
+To order a finite graph, direct each dependency from prerequisite to consumer. Take any state with no incoming edges, enter it in the order and remove its outgoing edges along with that state. Continue among the remaining states. Each enters after all its prerequisites. If states remain but none is ready, follow a remaining incoming edge backwards at each step. Finiteness forces a repeated state, exhibiting a cycle.
+
 These methods can be combined by regions. Independent ready states can also be evaluated concurrently, provided the sharing and combination operations preserve the result.
 
 A directed cycle prevents this simple ordering. Determine whether it is an erroneous recursive dependency, a finite-horizon problem missing its horizon coordinate, or a genuine fixed-point problem. For a genuine cycle, provide the iteration, ordering or other solving method and its result conditions. Adding memoization alone does not solve mutually dependent equations.
@@ -72,7 +74,7 @@ A directed cycle prevents this simple ordering. Determine whether it is an erron
 
 A value is live along an execution path while a later operation on that path still needs it. Find its last consumer, including any use in reconstructing the requested output. The storage can be reused after its last use. A live value can also be discarded earlier if it can be obtained again when needed at an acceptable cost and with the required meaning.
 
-Compare full retention, a moving set of recent values, and selected stored checkpoints from which intervening work is recomputed. Include key storage, lookup, copying, arithmetic size and transfer costs when they can change the choice. The mathematical dependency graph can be unchanged while these execution costs differ substantially.
+Compare full retention, a moving set of recent values, and selected stored checkpoints from which intervening work is recomputed. Include key storage, lookup, copying, arithmetic size and transfer costs where they affect the required cost estimate or choice. The mathematical dependency graph can be unchanged while these execution costs differ substantially.
 
 Recomputation must reproduce the needed value from retained inputs and conditions. If it repeats an external effect or uses changed data, its meaning needs separate treatment. A stored checkpoint is useful only if it contains enough information to restart that part of the computation.
 
@@ -80,15 +82,17 @@ Recomputation must reproduce the needed value from retained inputs and condition
 
 For each return, ask what the recipient must obtain. A dynamic program may return only an optimum value, one attaining sequence of choices, a count, or all attaining sequences. Store a selected predecessor when one witness is required, retain all relevant alternatives when their multiplicity matters, or provide an additional reconstruction procedure.
 
-A small table is not automatically a complete answer. Sometimes an extra pass or a recursive split reconstructs a witness using less storage than retaining all predecessors. Include that work in the cost comparison.
+**How can we recover one optimal path after discarding predecessors?** On a finite acyclic graph with additive costs, find a set of states that every feasible path must visit. In a topological order (§4.3), coincident endpoints need only the empty path and a finish before the start is unreachable. Otherwise cut the order between start and finish. Take the heads of all edges crossing the cut. Every path has to cross. Compute the least costs in that order from the start and in reverse order from the finish, taking the cheapest extension at each step. At each such state obtain the least cost to reach it and the least cost to finish from it. Keep only states reachable from the start and able to reach the finish. If none remain there is no path. Otherwise minimize the sum, counting each cost once. Every path costs at least that much. Joining minimizing parts attains the bound if the state carries everything needed to make the two parts compatible (§4.1).
 
-When inputs or requirements change, identify the affected dependencies. Invalidate or recompute their consumers, or show that the changed information cannot alter those results. Choose the simplest reuse boundary that pays for itself; rebuilding a small calculation can be cheaper than maintaining fine-grained dependencies.
+Repeat on the two parts when both parts are smaller. Otherwise solve directly or change the split. Release the stored costs before descending. Count the work of the extra passes and the space for outstanding calls, as well as what the computation must retain for each pass. A tie permits a choice when any optimal path will serve. To reproduce a particular choice, preserve the tie rule across the split (§5.1).
+
+**What changes when we use the answer again?** Check the requested result and key first. Invalidate affected consumers, recompute them or establish why the change cannot affect them. For a fixed, deterministic calculation on immutable inputs for each run, with all reads recorded and no other effects, check the old reads in their original order. Unchanged answers imply the same next read or return. Upon the first changed answer, [recover which inputs the calculation now needs](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/20-a-6-3-rt-oe---construct-an-operative-expression.md#a63rtoe45---perform-the-operation-and-repair-the-expression). A later read from the old run may no longer be valid. Retain the new dependencies even when the returned value agrees. Continue reusing that value wherever agreement settles the whole receiving question (§5.2). Rebuilding a small calculation can cost less than tracking these dependencies.
 
 #### CMP.3:4.6 - Compare the resulting procedure with the original
 
 Evaluate one complete use under both procedures and follow a changed condition that can break the proposed identification or storage policy. Check returned content as well as operation counts. The method's result is the changed computation and its resource consequence.
 
-Use C.11.DUA when deciding whether another measurement, argument or experiment would change the choice. A theoretical bound can guide an initial implementation; actual resource observations can select among alternatives whose constant factors or memory behavior matter.
+A theoretical bound can guide an initial implementation. Measurements can distinguish alternatives whose constant factors or memory use matter. Obtain the observations and arguments the task requires. For optional work, use C.11.DUA §4.2 to compare what a measurement, argument or experiment could establish with the cost of obtaining it.
 
 ### CMP.3:5 - Archetypal Grounding
 
@@ -106,7 +110,7 @@ D(i,j) = min(D(i-1,j)+1,
 
 The original characters that survive keep their order. Align them with their final positions. Each changed survivor costs at least one substitution, each lost original a deletion and each new character an insertion. Editing by columns attains that cost. Thus an optimal alignment suffices even when edits occur in any order. Its last column consumes A’s last character, B’s or both. Removing it gives a smaller prefix problem. Appending it to an optimal smaller alignment gives the corresponding candidate. Positions start at 1.
 
-Naively unfolding this recurrence repeatedly requests the same prefix pairs. Within one fixed pair of sequences and one cost rule, use `(i,j)` as the key. Dependencies have smaller `i+j`, so increasing rows and then columns gives a valid order.
+Naively unfolding this recurrence repeatedly requests the same prefix pairs. Within one fixed pair of sequences and one cost rule, use `(i,j)` as the key. Each dependency lies in the previous row or earlier in the current row, so increasing rows and then columns works. The decrease in `i+j` also permits evaluation in increasing order of that sum.
 
 For `A=CAB` and `B=AB`, the complete table is:
 
@@ -119,15 +123,21 @@ For `A=CAB` and `B=AB`, the complete table is:
 
 The result is 1; deleting the initial C attains it. There are `(m+1)(n+1)` states for lengths `m,n`, with constant work per interior state under constant-cost character comparison and small-integer arithmetic. Full retention uses `O(mn)` cells. If only the distance is required, the preceding and current row suffice, giving `O(n)` working cells.
 
-**Changed output:** the recipient now needs an edit script. The final distance and two surviving rows do not supply the deleted path. One repair stores a minimizing predecessor for each cell and traces back from `(m,n)`. Another computes forward and backward costs to an interior middle row, chooses a column minimizing their sum, and recursively reconstructs the two halves. Every edit path crosses that row, which justifies the split. Solve directly when the first sequence has length zero or one. Otherwise each half strictly shortens it. This second construction exchanges recomputation for storage; CMP.2 supplies the recursive decomposition. Neither choice alters the meaning of an allowed edit.
+**Changed output.** The recipient now needs an edit script. To see what the last two rows can lose, compare editing `CAA` and `ABA` to `AA`. Both end with rows `2,1,1` and `3,2,1`. A one-edit script must delete the first character in one case and the second in the other. The rows alone cannot choose the position. Storing a minimizing predecessor in each cell would let us trace a path back from `(m,n)`.
 
-**Changed reuse scope:** for `A=CB`, `B=AB`, the value at `(2,2)` is 1; for `A=CA`, `B=AB`, it is 2. A global cache keyed only by `(i,j)` would conflate them. Restrict the cache to a fixed input pair or include the input identity and relevant conditions.
+**If we can reread the strings**, apply §4.5. Every edit path visits the middle row because each step advances at most one row. Compute costs to that row from both ends, using the suffixes for the backward pass. Choose a column minimizing the sum. Discard the rows and reconstruct the two paths [recursively](10-cmp-2---derive-a-recursive-procedure-from-a-problem-decompos.md#cmp24---solution). Solve directly if either string is empty or the first has length one.
+
+Splitting the first string as evenly as possible gives each part at most two thirds of its length for $m\ge 2$. The two widths sum to $n$, so the total area still to process falls by at least a third per level. With constant work per cell, the passes together take $O(mn)$ time for positive lengths. Empty sides need only the edits they emit. Rolling rows take $O(n+1)$ cells and the stack takes $O(1+\log m)$ entries with ranges into the given strings. The allowed edits stay the same.
+
+**Changed reuse scope:** for `A=CB`, `B=AB`, the value at `(2,2)` is 1; for `A=CA`, `B=AB`, it is 2. A global cache keyed only by `(i,j)` would conflate them. Restrict the cache to a fixed pair of strings with fixed edits and costs or include the input identity and any differences in permitted edits or costs that affect the answer.
 
 #### CMP.3:5.2 - Share an expression while preserving its interpretation
 
 For `f(x,y)=(x+y)*(x+y)+(x+y)`, build one node `t=x+y` with three uses, then obtain `t*t+t`. With `x=2,y=3`, the result is 30. This replaces three additions of `x+y` by one and shares its stored value until the final addition.
 
-If `y` changes to 4, `t` and its consumers must change; the result becomes 42. If each occurrence instead meant “read the next measurement and add x,” the shared expression would change the computation's meaning. The subproblem must be a fixed pure addition of supplied values for this identification to hold.
+If `y` changes to 4, `t` and its consumers change. The new result is 42. But suppose each occurrence of `y` means “read the next measurement”. Reuse can replace three different measurements by one. Repeating a random draw and sharing one sample can also give different dependencies. Share the pure addition only where the intended inputs permit it (§4.2).
+
+Now obtain `y` from one of two records selected by a flag. Switch the flag when both records say 4. The answer stays 42. The next change to the newly selected record must reach the addition, even if the former record has since been removed (§4.5).
 
 In differentiation of a longer expression graph, intermediate values may be needed again in reverse order. Keeping all of them can exceed memory. Retain selected restart values and recompute intervening pure operations when needed, comparing the extra work with reduced storage. This applies the same method to a different receiving algorithm.
 
@@ -170,13 +180,13 @@ The mathematical identification is supplied by MATH.2, the subproblem constructi
 
 ### CMP.3:11 - SoTA-Echoing
 
-[Erickson, *Algorithms*, chapter 3](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. Follow the edit from CAB to AB to see why storage sufficient for a distance can lose the edit script.
+[Erickson, *Algorithms*, chapter 3, especially §3.7](https://jeffe.web.engr.illinois.edu/teaching/algorithms/book/03-dynprog.pdf) develops memoization, deliberate evaluation order, space saving and reconstruction of sequence-editing answers. Adopt the progression from a meaningful recurrence to distinct subproblems and their evaluation. Extend the identity question explicitly to changing inputs and effectful operations. Section 5.1 shows what the last two rows allow us to infer.
 
-[Hirschberg's linear-space reconstruction](https://ics.uci.edu/~dhirschb/pubs/p341-hirschberg.pdf) is a historical counterexample to the assumption that reconstructing a sequence requires retaining a complete table. Its middle-split method also applies to edit paths. Adopt reconstruction as a choice between storage and additional calculation. Compare the costs for the input representation and machine in use.
+[Hirschberg, Algorithm C](https://ics.uci.edu/~dhirschb/pubs/p341-hirschberg.pdf) reconstructs a longest common subsequence in linear space. **Adapt** the split to additive path costs in §4.5 and to edit scripts in §5.1. It saves the predecessor table at the cost of repeated passes. It relies on access to the inputs and on being able to join both paths at the chosen state.
 
-Current [JAX checkpointing documentation](https://docs.jax.dev/en/latest/gradient-checkpointing.html) shows the same storage/recomputation choice in automatic differentiation. Adopt its substantive distinction between saved intermediates and recomputed pure operations. Compiler behavior and hardware costs affect the best schedule; a particular library interface is an example of realization rather than a prerequisite of this method.
+The [JAX checkpointing guide](https://docs.jax.dev/en/latest/gradient-checkpointing.html) shows what to save, transfer to host memory or recompute for differentiation. **Adopt** that choice in §4.4. The best schedule depends on the compiler and hardware. For a changed input, **adapt** [rustc’s ordered dependency checks](https://rustc-dev-guide.rust-lang.org/queries/incremental-compilation.html) in §4.5. Revisiting an obsolete branch first can attempt an answer that is no longer defined (§5.2).
 
-The working choice in :4.3–4.5 is between retaining all needed intermediate answers, recomputing them when requested, and retaining selected answers from which others can be reconstructed. Full retention is simpler when memory is ample and reconstruction would dominate. Recalculation avoids maintaining entries whose results are cheap or rarely reused. Selective retention pays extra scheduling or reconstruction work when it preserves the required answer under a tighter memory limit; the edit-script construction supplies one such choice. Reconsider it when effects change which calls can be shared, the recipient needs a different witness, readout costs change, or a competing reconstruction method improves the same resource trade-off.
+Compare the cost of repeated passes with storing and retrieving the answers (§§4.3–4.5). Full retention is simpler when memory is ample and reconstruction would dominate. Prefer recalculation for cheap or rarely used answers. Reconsider the choice when effects change what can be shared, the requested witness or readout costs change, or a competing method improves the trade-off.
 
 ### CMP.3:12 - Relations
 
@@ -184,6 +194,6 @@ The working choice in :4.3–4.5 is between retaining all needed intermediate an
 - **MATH.2:** supplies identification under operations; **A.3.3** helps restore state information when equal retained states allow different continuations.
 - **C.29.2:** supplies computational result and resource conditions. **C.29.3** applies when realization changes the relevant execution assumptions.
 - **MMP.8:** supplies information restrictions for adaptive choices; a computation used to obtain such a policy must preserve the observations and history on which its choices depend.
-- **C.11.DUA:** selects additional checking or measurement for a decision that could change, including the value of further optimization.
+- **C.11.DUA §4.2:** identify the checks and measurements due. Weigh the value of further evidence or optimization against its cost.
 
 ### CMP.3:End

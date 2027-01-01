@@ -27,7 +27,7 @@ Recover the conflict as a relation in a particular matter. Identify its conseque
 
 Name the proposed act or decision and the contribution the participant would make or already made: preparing information, negotiating, advising, deliberating, voting or implementing. Recover the duty or participation condition relevant to that contribution. A shareholder, a director and an external adviser need not have the same duties even when they support the same outcome.
 
-Identify the interest or other duty involved. It may involve an economic benefit, a family or business relationship, another appointment, dependence on a participant, or an incentive tied to the outcome. Explain how the interest or other duty could influence this contribution.
+Compare what each outcome would mean for the participant and for the company. Check the participant’s declarations and any relevant holdings, appointments or payment terms you may examine for another interest or duty. It may involve an economic benefit, a family or business relationship, another appointment, dependence on a participant, or an incentive tied to the outcome. Explain how the interest or other duty could influence this contribution.
 
 A conflict can concern the risk of affected judgement before any improper act is shown. An allegation of misconduct needs evidence of the alleged conduct.
 

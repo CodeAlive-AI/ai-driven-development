@@ -7,7 +7,7 @@
 
 Use this pattern when a community has a question or piece of work that participants could help with, but useful contributions are not yet reaching a recipient who can use or accept them. A support question attracts many replies without a usable answer. Product suggestions accumulate without a response from the product team. A volunteer is asked to maintain a resource without access, criteria or time.
 
-The subject is the arrangement for obtaining a useful contribution from participants and returning its result. Contributions can include advice, practical support, a description of experience, a candidate recommendation, an improved requirement, teaching material or a permissible piece of maintenance work. Their domain methods and receiving responsibilities remain distinct.
+The subject is the arrangement for obtaining a useful contribution from participants and returning its result. Contributions can include advice, practical support, a description of experience, a candidate recommendation, a better account of what a user must be able to do or a proposed change to acceptance terms, teaching material or a permissible piece of maintenance work. Their domain methods and receiving responsibilities remain distinct.
 
 **First useful result.** For a promised delivery, the recipient obtains the contribution in usable form. For a promise of availability, the intended users can obtain it on the agreed terms. When a response is part of the exchange, the contributor learns what the recipient accepted, used, wants revised or could not assess. If the contribution cannot be obtained, identify what remains unavailable.
 
@@ -33,13 +33,13 @@ How can an organiser connect the need, suitable voluntary or agreed work, its re
 
 ### CB.5:4 - Solution
 
-Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Where the exchange calls for a response, return the recipient’s decision and grounds, or explain what is still open. Use the applicable professional judgement and authority.
+Start with the result the recipient needs. Agree on feasible work with a suitable contributor and arrange the support it requires. Get the contribution to its recipient or make it available as promised. Give contributors any assessment, decision or reasons they were promised. Make clear what remains open. Use the applicable professional judgement and authority.
 
 
 
 #### CB.5:4.1 - Turn a general request into a receiving use
 
-Ask who will use the contribution, for what next action, and under which conditions. Replace “we need more content” with the question a reader cannot yet answer or the action they cannot perform. Replace “we need ideas” with the use difficulty and the kind of proposal the receiving team can consider.
+Find out what the recipient needs to know, receive or do. Where that is still unclear, follow a task to a step they would like to improve, cannot complete or cannot justify (CB.2 §4.2). Replace “we need more content” with the question a reader cannot yet answer or the action they cannot perform. For “we need ideas”, describe a difficulty in use or an opportunity worth exploring. If the work already goes well, see what a different practice or an unused result could make possible (CB.1 §4.1). Say what kind of proposal the team can consider.
 
 Choose the result before recruiting contributors. For a case, establish the subject and relevant configuration, what has been tried, the uncertainty, permitted material and useful response window. For a shared resource, establish who will use it and which content serves their purpose. If that use depends on updates, establish who can make them in time. For a recommendation, establish what the recipient needs to decide and what the recommender actually knows.
 
@@ -63,7 +63,7 @@ Identify the receiving work. For a contribution promised to a particular recipie
 
 The following branches illustrate different contributions. Select the branch that matches the receiving result and combine branches only with an explicit connection.
 
-**Answer a question or provide peer support.** Prepare the question, connect it with a competent willing respondent and compare the response with the case's conditions. Ask for the basis and applicability of the answer when these change its use. If the exchange calls for a report on later use, the case owner can return what they tried, what it enabled or which condition still prevents action. Use the relevant service route when a response or escalation must be dependable.
+**Answer a question or provide peer support.** Prepare the question, connect it with a competent willing respondent and compare the response with the case's conditions. Ask for the grounds and conditions of the answer when they are part of the request or affect its use. If the exchange calls for a report on later use, the case owner can return what they tried, what it enabled or which condition still prevents action. Use the relevant service route when a response or escalation must be dependable.
 
 **Enable self-service.** Give the user an applicable instruction, necessary access and a recognisable result or stopping point. Try the route under the user's conditions and provide a route for exceptions. A public reference may serve many people who never join the discussion. OPS.6 supplies the action and return discipline when this is an operational case; the applicable domain method supplies the action itself. A confusing or obsolete instruction returns to its owner for correction.
 
@@ -71,7 +71,7 @@ The following branches illustrate different contributions. Select the branch tha
 
 **Recommend an offer to a potential user.** Connect a real receiving need with an accurately described offer. State the experience or evidence behind the recommendation, its limits and the recommender's relationship to the provider. Let the recipient inspect the terms and decide whether to continue. CB.1 supplies the honest-offer discipline; the provider remains responsible for product claims. A community relationship supplies no obligation to promote a sponsor, and a purchase alone does not demonstrate that the recommendation served the person.
 
-**Co-design a result or product.** Choose what contribution is wanted: a use account, requirement, concept, design alternative or tested part. Give contributors the relevant problem, constraints, available material and acceptance question. SYSE.2 helps connect the use situation to a candidate concept and compare changes on either side of the system boundary. A set of alternatives can fulfil a commission before the product specialist chooses one. The role authorised to decide on adoption assesses the alternatives when that choice is due. If a response is owed, return what the agreement calls for to its intended recipients. They may be due the name of the selected option, the grounds for the choice or a technical assessment while the choice is still open. A popular proposal still needs the applicable engineering judgement.
+**Co-design a result or product.** Decide whether to ask for an account of use, a proposed test or change to the terms of acceptance, a concept, a design alternative or a tested part. Give contributors the problem, the limits already established, the available material and any acceptance question they are to address. To propose a test, find a step where the user’s work depends on what the product supplies or withholds. Try varying what reaches the user or the conditions of use. Describe what the product could do in each case, how a tester could tell and what the user could then accomplish. Compare that with what users want and, separately, with any terms in force. Where they differ, show what a proposed change would allow and who could agree to it. SYSE.2 helps connect the use situation to a candidate concept and compare changes on either side of the system boundary. A set of alternatives can fulfil a commission before the product specialist chooses one. The role authorised to decide on adoption assesses the alternatives when that choice is due. If a response is owed, return what the agreement calls for to its intended recipients. They may be due the name of the selected option, the grounds for the choice or a technical assessment while the choice is still open. A popular proposal still needs the applicable engineering judgement.
 
 **Produce or improve material.** Establish the reader’s intended action and how to judge the material’s correctness for that use. Obtain the subject expertise it requires. Arrange upkeep if users will depend on current content. Ask participants for useful cases, explanations, corrections or a bounded authored contribution. Inspect the result through a representative use before presenting it as a reusable answer. For a teaching publication, establish the learning design needed for the reader’s intended action. Use Learning Product LPF when the commission calls for that production practice, under the access condition in [CB.Reference:8](08-cb-reference-8---actual-supplier-returns.md). Different people can supply the subject expertise, authorship, learning design and provision. If a necessary contribution cannot be obtained, preserve the gap instead of treating submitted material as a complete learning product.
 
@@ -83,7 +83,7 @@ When a contribution spans institutions, make sure the needed contributions and p
 
 Choose a construction that fits the question, available experience and time. The following adaptations from the Communities of Practice Guidebook retain different results.
 
-**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. Arrange a later response when actual use can be observed.
+**Case clinic: obtain a reasoned continuation.** Ask the case owner for a real challenge, a focused question and just enough permitted context. Begin with clarification; let contributors ask about conditions before offering solutions. Then draw out relevant experiences and compare proposed actions with the case. Keep observations, experience-based suggestions and qualified technical conclusions distinguishable. The owner explains what they will take away, what they will not use and what remains undecided. If a later report is due, agree when and how the owner will report what they tried, what it enabled or what prevented a trial. The owner can also offer feedback to help refine the advice.
 
 For a complex case, the work may require substantial clarification and more time than a short round permits. Divide the question or obtain separate preparation when needed. With a large group, CB.4 can provide a speaking circle or smaller groups with a return. A facilitator protects the question and turn-taking; domain contributors supply technical judgement. If advice conflicts, recover the differing conditions or the missing evidence rather than choosing the most popular answer.
 
@@ -111,7 +111,7 @@ If the desired result is a continuing course, service or research project, obtai
 
 Give the recipient the contribution together with what determines its use: the question, applicable conditions, evidence or domain basis where needed, and unresolved limits. Use the existing discussion or work record when it can carry these facts.
 
-When the receiving decision is part of the exchange, establish what happened on the agreed terms. A decision or use already recorded can supply the return. If the outcome is open, ask the recipient what they could use, accept, decline or still need changed. Relay the reason when it will help the contributor improve the work or understand the decision.
+When the receiving decision is part of the exchange, establish what happened on the agreed terms. A decision or use already recorded can supply the return. If the outcome is open, ask the recipient what they could use, accept, decline or still need changed. Relay any reasons due under the agreement and, where permitted, those that help the contributor improve the work or understand the decision.
 
 Read the agreement for the work that comes next. It can already provide for another review, several revisions or recurring maintenance. Establish that the promised effort and support are available when due. If the new work exceeds the agreed result, period or effort, obtain a further commitment from whoever would undertake it.
 
@@ -195,9 +195,9 @@ A plausible match is enough to begin a bounded invitation. Reliance on correctne
 | Ask for “engagement” or “content” without a receiving use | Name the question, recipient and usable result. |
 | Treat every volunteer as available production capacity | Agree the bounded work and obtain missing resources or another provider. |
 | A popular answer becomes the accepted technical result | Inspect its basis and applicability through the domain criteria. |
-| A short design clinic is presented as a completed decision | Establish what the clinic added, if anything, and obtain the remaining comparison or acceptance. |
+| A short design clinic is presented as a completed decision | Correct the claim. State what the clinic added, if anything. Obtain any comparison or acceptance still due and give contributors any reply they were promised. |
 | A guest delivers a standard lecture unrelated to participants' questions | Prepare the guest around the receiving problem and connect interaction to later use. |
-| Suggestions disappear into a receiving team's inbox | Establish inspection and a reasoned response before soliciting more work. |
+| Suggestions disappear into a receiving team's inbox | Before inviting more suggestions, arrange for someone to assess them and tell contributors what reply, if any, to expect and how to obtain it. |
 | A one-case answer becomes a timeless general instruction | Preserve its conditions and obtain a maintained, qualified reusable explanation. |
 
 ### CB.5:9 - Consequences
@@ -235,6 +235,6 @@ The clinic and external-contribution variants are analytical adaptations of the 
 - **Uses [SYSE.2 (SYSE.2:4.3)](../../engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together):** connected use and system-concept proposals for co-design contributions.
 - **Uses [MNT.1 (MNT.1:4)](../../engineering-dpf-suite/mnt/12-mnt-1---identify-the-maintained-system-use-and-permission-bo.md#mnt14---solution):** the bounded technical-maintenance question, operating conditions and relevant control.
 - **Uses [HCD](../../human-capability-engineering-dpf-suite/hcd/_index.md) and Learning Product LPF:** HCD guides learning design where needed. Learning Product LPF gives the production method for commissions that require this local practice.
-- **Returns to [Method development in Core (FPF C.39)](../../../sections/09-part-c---kernel-extension-specifications/99-c-39---find-and-develop-a-way-to-obtain-a-result.md) or [Research Method Practice (RMP)](../../rmp/_index.md):** an unavailable professional method or an unresolved inquiry needed by the contribution.
+- **Returns to [Method development in Core (FPF C.39)](../../../sections/09-part-c---kernel-extension-specifications/105-c-39---find-and-develop-a-way-to-obtain-a-result.md) or [Research Method Practice (RMP)](../../rmp/_index.md):** an unavailable professional method or an unresolved inquiry needed by the contribution.
 
 ### CB.5:End

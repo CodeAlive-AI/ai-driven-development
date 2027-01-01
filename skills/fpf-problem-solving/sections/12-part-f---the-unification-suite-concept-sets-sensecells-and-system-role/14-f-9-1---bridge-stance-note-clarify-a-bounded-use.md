@@ -12,7 +12,7 @@
 
 **Start here when.** You already have the Bridge and its bounded-use claim, but a reader may still overread a phrase such as “operationalizes”, “projection”, or “roughly analogous”.
 
-**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and write “For this named use, read the relation as `___`.” Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
+**First useful move.** Locate the reader’s difficulty. If a gloss would resolve it, point to the exact bounded-use claim and say in ordinary words what that claim supports or rules out for the reader. Add a rejected overread only when it has an independent local ground and changes the intended reader's interpretation, as F.19 requires. Choose a stance word only if it makes the sentence shorter and clearer.
 
 **What goes wrong if missed.** An interpretive gloss is treated as proof of equivalence, permission to substitute, or evidence that a use happened. Authors can also build a second bridge taxonomy where one warranted use needs a gloss.
 
@@ -34,7 +34,7 @@ Three values determine its C.2.1 identity:
 - its `ClaimGraph` states the selected stance, the ordinary-language reading that stance abbreviates, and any grounded overread it needs to reject;
 - its effective `ReferenceScheme` supplies the local meanings of the stance wording.
 
-Changing the bounded-use claim, stance, material reading boundary, or effective scheme identifies another stance episteme. Rewording that preserves those values may be a new edition of the same claim-bearing account under the applicable C.2.1 edition rule. Changing how the note is published or found—for example, its Card, registry entry, file, or visual placement—does not reidentify it.
+Changing the bounded-use claim, stance, material reading boundary, or effective scheme identifies another stance episteme. Rewording that preserves all three values gives another expression of the same episteme. To establish a later episteme edition, identify the change to one of these values and check continuity under C.2.1 §4.5. Changing how the note is published or found—for example, its Card, registry entry, file, or visual placement—does not reidentify it.
 
 The underlying bounded-use claim remains primary. It names the obtaining Bridge, proposed use, direction, correspondence rule, tolerated loss, and polarity. The stance note describes how to read that claim; it supplies none of those values and cannot change them.
 
@@ -51,7 +51,7 @@ The underlying bounded-use claim remains primary. It names the obtaining Bridge,
 
 #### F.9.1:4.1 - Recover the claim before writing the gloss
 
-Start with the reader’s difficulty. What could they infer from the wording that would change their use of the claim? If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
+Start with the reader’s difficulty. Read the phrase where the reader would use it, for instance in an explanation or instruction. Try a reading suggested by the wording, the reader’s question or their practice. Compare the resulting action or inference with what the bounded claim warrants. If the existing explanation already serves them, finish there. When a separate interpretive note would help, confirm the following.
 
 1. the two exact F.17 local senses are known;
 2. an F.9 Bridge between them obtains;
@@ -70,7 +70,7 @@ Write the note in this order:
 - state the nearest overread only when F.19's grounded-contribution test requires the correction; and
 - emphasize a material loss only when that emphasis changes how the reader should understand the claim.
 
-The stance note may cite evidence or a current A.10 or B.3 reliance result, but it does not create either. If the proposed direction, rule, tolerated loss, polarity, or reliance result changes, repair that object under F.9, A.10, or B.3 rather than editing the stance as a proxy.
+The stance note may cite evidence or a current A.10 or B.3 reliance result, but it does not create either. If the proposed direction, rule, tolerated loss, polarity, or reliance result changes, return to F.9, A.10 or B.3 for the affected judgement. Check whether the note still explains the claim. A different claim needs its own note if the reader still needs help (§2).
 
 #### F.9.1:4.3 - Starter stance vocabulary
 
@@ -98,33 +98,33 @@ A Bridge Card is optional claim-bearing packaging. A Card may package the Bridge
 
 The Card's layout and edition, and any publication occurrence or file carrying it, remain separate from the objects it brings together.
 
-`CL` is optional F.9 shorthand for evidence strength about a stated correspondence. It is not a substitution threshold and does not rank the stance. A stance note establishes neither suitability nor permission from `CL`, a loss note, or the gloss itself.
+`CL` is optional F.9 shorthand for evidence strength about a stated correspondence. It ranks no stance. F.9 sets no substitution threshold. Check any separate minimum under the receiving policy (G.7 §4.2.1). A stance note establishes neither suitability nor permission from `CL`, a loss note, or the gloss itself.
 
 #### F.9.1:4.5 - Preserve source return and coarsening boundaries
 
 A `projection` or `nonEquivalent` stance can highlight loss, but it does not provide the source tether, narrower admissible use, blocked downstream use, or return trigger required for controlled coarsening. When those duties are live, use A.6.3.CSC and keep the stance note only if it still helps explain an independently established bounded-use claim.
 
-When checking the Bridge or bounded-use claim requires the source episteme or source publication, return to that source first. Publication cannot substitute for the missing source.
+When checking the Bridge or bounded-use claim requires the source episteme or source publication, return to that source first. Check what the available edition actually supplies. Publishing the gloss alone cannot supply missing grounds.
 
 ### F.9.1:5 - Archetypal Grounding
 
 #### F.9.1:5.1 - Local rename inside one bounded use
 
-See the `localRename` row in [F.9.1:4.3](14-f-9-1---bridge-stance-note-clarify-a-bounded-use.md#f9143---starter-stance-vocabulary).
+Two registers call a submitted request “filed” and “received”. Suppose F.9 establishes the correspondence and supports copying the label from the first to the second for requests submitted in person, with the filing date preserved. Readers take “received” to mean accepted for processing. A note can say, “For these entries, ‘received’ tells you that the request was filed. You still need to check whether it was accepted.” This `localRename` leaves other submission routes open.
 
 #### F.9.1:5.2 - Operational reading of a control cue
 
-In the training exercise consider signals received by one operator. One alarm triggers a response, another is only logged. A manual cue triggers a response without an alarm. Under the definitions in use these establish `Partial-overlap` between alarms and response cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
+In the training exercise consider signals received by one operator. In the signal register only the first two of three signals are alarms. The third is a manual cue. The exercise instructions require the operator to intervene on the first and third and only to log the second. An intervention cue here means a signal requiring that response. These rules establish `Partial-overlap` between alarms and intervention cues (F.9). The affirmative bounded-use claim concerns explaining how the first alarm works as a cue. Preserve the trigger, leave the rest of the control model out and allow no inference to authority to change it.
 
 For this training use, a current A.10 reliance judgment says the available evidence supports relying on that narrow claim.
 
-A trainer who has seen learners treat every alarm as a command could add, “This alarm calls for the response. The logged alarm does not.” The stance `operationalizes` concerns this trigger only.
+A trainer who has seen learners treat every alarm as a command could add, “The first alarm calls for intervention. For the second, log it.” The stance `operationalizes` concerns this trigger only.
 
 #### F.9.1:5.3 - Projection into a report
 
-The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. A `projection` stance note may foreground that the report keeps only queue age and drops causal and capacity distinctions.
+The Bridge relates the two local senses. The bounded-use claim says that this relation suits a weekly report showing one aspect of the operations concept. The claim names the report use, direction, correspondence rule, and tolerated omission. Trace the reported age back to the event that starts the clock. A single stalled request and a surge of new requests could leave the oldest request waiting equally long. If that is the only figure carried over, a `projection` note can tell readers that the report gives the age of the oldest request while the cause and available capacity remain open.
 
-If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: return to the source and do not use the report for those decisions. The stance note alone cannot set that boundary.
+If readers must return to the source account before making a staffing or release decision, follow A.6.3.CSC: identify what should prompt a return, where to recover the missing distinctions in time and which uses must wait. The report may still tell readers when to look. The stance note alone cannot set that boundary.
 
 #### F.9.1:5.4 - Partial analogy without substitution
 
@@ -136,7 +136,7 @@ An affirmative bounded-use claim says that the Bridge is suitable for placing tw
 
 #### F.9.1:5.6 - Anti-case: the gloss comes first
 
-“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value preserves from a source account, establish the correspondence and what it permits the reader to infer. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
+“The dashboard metric is basically a projection of operational resilience.” First ask what the reader needs from the sentence. To choose staffing for the next shift, establish which demand the staff must cover and what capacity will be available. A gloss about the metric could leave both open. To explain what the displayed value tells you about the operation, follow the calculation back to its inputs and their meanings. For a report of events, check how the records relate to what happened (§5.3). Establish the correspondence needed to interpret the display. Compare what the reader can infer from it with what the source account supports. Apply A.6.3.CSC if a controlled reduction is needed. Add the stance only where a remaining ambiguity affects the reader.
 
 ### F.9.1:6 - Conformance checklist
 
@@ -158,7 +158,7 @@ An affirmative bounded-use claim says that the Bridge is suitable for placing tw
 | Card-first entry | Packaging is made a prerequisite for relation or claim truth. | Start from the obtaining Bridge and exact bounded-use claim; add a Card only when reuse pays. |
 | Stance as Bridge kind | The gloss competes with F.9 relation semantics. | Keep the F.9 kind unchanged and make the stance a separate episteme about one use claim. |
 | Stance as licence | The gloss is used to authorize substitution or action. | State claim polarity and current reliance separately; apply the pattern that defines the needed authorization. |
-| `CL` as threshold | Evidence shorthand becomes a rule for use. | Keep `CL` in the evidence account and retain the exact use rule and tolerated loss in the bounded-use claim. |
+| `CL` as sole authority | Evidence shorthand is taken to warrant use by itself. | Keep `CL` in the evidence account and retain the exact use rule and tolerated loss in the bounded-use claim. |
 | Loss note as tolerance | An observed difference is treated as accepted loss. | Keep observed loss in evidence and permitted loss in the bounded-use claim. |
 | Several stance tags | Labels replace one intelligible sentence and hide incompatible readings. | Use one primary stance plus plain loss and boundary wording. |
 | Stance as coarsening cure | `projection` or `nonEquivalent` replaces source return and blocked-use duties. | Apply A.6.3.CSC and keep the stance only as optional interpretation help. |

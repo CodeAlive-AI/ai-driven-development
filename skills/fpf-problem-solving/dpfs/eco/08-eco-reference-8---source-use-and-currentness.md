@@ -8,6 +8,7 @@ The Methods draw on historical accounts of economic mechanisms, disagreements am
 | Huerta de Soto | Discovery of opportunities among different plans and the temporal, heterogeneous character of productive means. Actual discovery and provision retain resource costs. |
 | Williamson | Comparison of feasible ways to adapt under dependence; no automatic preference for integration. |
 | Akerlof and Holmström | Private information, private action, participation and incentive consequences; model assumptions remain explicit. |
+| Cooperative game theory | [ECO.11](17-eco-11---set-contributions-when-participants-can-leave-toget.md) applies the core of a cost sharing game to joint departures where savings can be shared freely. Rights, payment dates and the response of other participants can change what a departing group can secure. |
 | Ostrom and later polycentric-governance research | Shared-resource arrangements, interacting centres and change over time; no guarantee from the label “polycentric”. |
 | Foss, Klein and Murtinu | Resource mobilization and differences in understanding novel ventures; conceptual accounts do not guarantee stakeholder agreement. |
 | Rebound research, including recent AI work | Demand and wider-use responses to efficiency, with explicit causal and measurement limits. |

@@ -66,13 +66,13 @@ The title of an office, the presence of two records or the handler's preferred o
 
 State which action by which performer is permitted, under which conditions and limits, or why the required basis is absent or unresolved. Include the relevant source or decision reference where the recipient needs it to rely on the result.
 
-Apply the ordinary service response to an established negative condition. When the recipient asks about one named basis, its terms may settle the inquiry. When deciding whether the intended action is permitted, consider other applicable grants or rules, including ones the requester did not name. Refusal on every basis requires grounds that cover them all. A missing grant, conflicting evidence and a settled prohibition need not receive the same response.
+Apply the ordinary service response to an established negative condition. When the recipient asks about one named basis, its terms may settle the inquiry. When deciding whether the intended action is permitted, consider other applicable grants or rules, including ones the requester did not name. Before ruling out every basis, check which rules and issuing authorities can cover this action. Establish that the evidence covers every route, or find a restriction that excludes all of them. A missing grant, conflicting evidence and a settled prohibition need not receive the same response.
 
 Keep a request for permission separate from the received grant. Use ADM.6 to obtain a missing competent answer or resolve an unavailable authority arrangement. Report the unresolved authority when nobody can supply the needed decision.
 
 #### ADM.8:4.5 - Exercise within the established bounds
 
-If the present task is only to answer the permission question, stop with that answer and its conditions. When the task includes the action, the authorized performer carries it out under those conditions and obtains the evidence of actual performance needed by its consumer.
+If the present task is only to answer the permission question, stop with that answer and its conditions. When the task includes the action, the authorized performer carries it out under those conditions and obtains the evidence of actual performance needed by its consumer. To establish that a grant was exercised, match the work to the permitted action and scope. Check who performed it and in what capacity, whether they qualified under the grant and whether it was in force throughout. For joint exercise, check each required contribution (A.2.8.PER §4.5).
 
 For a one-use grant or shared limit, secure the amount needed against competing uses when committing. Check this reservation and the grant at execution. The unreserved balance can then be zero. For delay consider expiration, revocation, changed amount, resource, purpose or performer. A permission for one date does not extend because provision was late. A different permitted action may proceed while a separate grant remains pending.
 

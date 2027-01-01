@@ -52,7 +52,7 @@ Before an intended use, the governing rule or a known resource bound may settle 
 
 #### IS.2:4.2 - Distinguish explanations that matter to the finding or response
 
-State the explanations at the extent of the question. They may concern how one episode went, which recurring condition prevents use or why a proposed service cannot meet its obligations. “The lookup route cannot retrieve this edition” is more useful than “technology barrier”. State what evidence would distinguish the claim and which response, if any, would depend on it.
+At the step where progress or the result falls short, compare what the performer needs with what reached them or would be available under the proposal. Trace any shortfall back through preparation and delivery. If you still need to distinguish a failure of supply from a problem with the practice itself, work through the step with the missing contribution supplied, using existing evidence or a walkthrough where sufficient. If that still leaves the recipient unable to proceed, examine what the practice asks for and how the result is used. Frame explanations for the episode or range in question. They may concern how one episode went, which recurring condition prevents use or why a proposed service cannot meet its obligations. “The lookup route cannot retrieve this edition” is more useful than “technology barrier”. State what evidence would distinguish the claim and which response, if any, would depend on it.
 
 | Possible explanation | Observation that could distinguish the explanation | Different response |
 | --- | --- | --- |
@@ -133,7 +133,7 @@ A freelance repairer obtains a diagnostic procedure from a publisher. The new in
 
 The support practitioner asks for an allowed sample and follows it through the lookup. A subject expert can map the new identifier unambiguously. The existing instruction assumed the older format. The immediate response is a qualified input adapter and an explanation of its boundary.
 
-Suppose two new identifiers map to one older code. To select a diagnostic instruction, ask whether that instruction is suitable for both instruments under the customer’s conditions. If it is, the adapter can return it directly. Otherwise, check whether another permitted instruction fits both. When no common action meets the order, use the original identifiers before reducing them to the old code or obtain another distinction in time for the repair. For a request to recover the exact original identifier, a retained original can suffice.
+Suppose two new identifiers map to one older code. Trace each step of the proposed diagnostic instruction to the readings, controls and operating conditions it assumes. For each instrument in the customer’s setting, check that the repairer could follow those steps and obtain the diagnostic result sought. If the same instruction works for both and is permitted for both, the adapter can return it directly. Otherwise, check whether another permitted instruction fits both. When no common action meets the order, use the original identifiers before reducing them to the old code or obtain another distinction in time for the repair. For a request to recover the exact original identifier, a retained original can suffice.
 
 #### IS.2:5.3 - Preserve uncertainty when the response does not depend on it
 

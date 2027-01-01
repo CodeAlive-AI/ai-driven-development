@@ -7,9 +7,9 @@
 
 Use this pattern when you want to improve a process, clear a backlog, raise utilization, accelerate flow, or redesign a board but cannot yet name the operation whose result must continue. Typical warning signs are an organization name used as the operating boundary, one ticket called the customer need, a queue column treated as the Work, or a service promise discussed without its parties, conditions, or horizon.
 
-The first useful result is one bounded operating focus. An existing account or a short statement can carry it:
+The first useful result is one bounded operating focus. Take an item of work or a duty to keep something available. Trace who relies on it, for what and over what period. Use §4.1 to identify which operation supplies it, what is promised and what to count for the decision. An existing account or a short statement can carry it:
 
-> For this decision and horizon, `OperatingSystem-X` must continue supplying `Result-or-Service-Y`; current demand and commitments are `...`; the decision-bearing subjects and counted units are `...` under these identity rules; any boundary, authority, evidence or control question that still affects this decision is `...`.
+> To decide how many repairs to start this week, follow the repair service through to the customer’s acceptance test. We have ten requests, six promised repairs and one test rig. Count each repair once even if we test it twice. We still need to know who can reserve the rig and whether an incident could displace a booking.
 
 That statement is useful before a workflow, target, priority, or policy is chosen. Use this focus in `OPS.2` if coordination needs a decision, or in `OPS.3` if subject identities or relations need clarification.
 
@@ -22,8 +22,8 @@ Use an established operating boundary when it already answers the decision. When
 | Name used here | Meaning |
 | --- | --- |
 | operating System | One actual System whose continuing operation and results are current for the decision. It is not inferred from an organization name, process diagram, product label, software tool, or reporting boundary. |
-| continuing result or service | The result, service, or preserved condition the operation must keep supplying to a named receiver under stated conditions. Continuation does not prove value, quality, acceptance, or fulfilment. |
-| demand | A request, need, condition, candidate Work claim, arrival, or other input entering the operating decision. Demand is not automatically admitted Work or a commitment. |
+| continuing result or service | What the operation must keep delivering, or what must stay true for whom, about which equipment, service or work, and during which intervals. For example, an incident team must remain able to respond while the rig operator takes a break, even if nobody calls. Continuation does not prove value, quality, acceptance, or fulfilment. |
+| demand | A need or request for the operation to supply or maintain a result. A fault can create demand for a repair before anyone asks for one. Demand is not automatically admitted Work or a commitment. |
 | commitment | A promise or obligation with parties, promised result or service, conditions, horizon, authority, and current status. A due date or priority label alone is not a commitment. |
 | operating subject | The exact System, item, case subject, material, service relation, account, or other entity whose state or relation can change the operating decision. |
 | flow or case unit | A decision-specific counted or tracked unit with an identity rule and receiving use. Treat Work items, cases, physical items, batches, transactions, commitments, and results as different units unless their identity rules and evidence establish that the labels denote the same counted or tracked unit for this use. |
@@ -56,18 +56,18 @@ The failure propagates. Queue, constraint, capacity, quality, service, finance, 
 
 ### OPS.1:4 - Solution
 
-Start with the result that must continue. Identify the operating System, relevant commitments, subjects and units at the boundary the current decision needs.
+Start with the result that must continue. If all you have is a queue, a board or a proposed change, take one item or planned action. Look in the request or handover for what that work supplies and who uses it. If you cannot tell, ask the requester or the performer what would be lost if the work stopped and who would notice. Before any request, examine standing duties and the work that relies on them. Imagine a lapse during that work. Trace what could fail and how soon cover would have to take effect. This can reveal a need to arrange relief or test readiness now. Check that account against the request, commitments or actual use. Keep competing answers open where the evidence allows them. Identify the operating System, relevant commitments, subjects and units at the boundary the current decision needs.
 
 #### OPS.1:4.1 - Pattern-Use Unfolding
 
 1. **Name the first user and decision.** State who needs the focus, what decision it enables, the relevant horizon, and the first useful result or the condition that prevents it.
-2. **Resolve the operating-System boundary.** Use the already supported referent when it fits the decision. Where the boundary is unsettled, compare materially different plausible candidates: for example, the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, or coordination software. Use `A.1.SCR` only when System identity changes the decision; otherwise name the actual subject and leave through its pattern.
-3. **State the continuing result or service.** Name its receiver, conditions, horizon, and the observation that would show interruption or degradation. Keep value, quality, acceptance, fulfilment, safety, and causal effect as separate claims.
-4. **Recover demand and commitments.** Distinguish requests and candidate Work from admitted Work. For each decision-bearing commitment, name parties, promised result or service, conditions, horizon, authority, current status and any gap in the evidence.
+2. **Resolve the operating-System boundary.** Use the already supported referent when it fits the question. If you need a first candidate, trace an actual or proposed delivery back from the receiver (step 3) to the people or systems that supply it. Could their work continue while delivery failed? At each handover, compare what reaches the next participant with what they need. For a missing contribution, try including its provider or checking the terms of outside supply. Where the boundary is unsettled, compare materially different plausible candidates: for example, the whole organization, a service operation, production cell, development operation, hospital function, supply relation, personal operation, product or asset, or coordination software. Use `A.1.SCR` when identifying the System matters to the answer or its grounds. Otherwise name the actual subject and use the corresponding pattern.
+3. **State the continuing result or service.** Use the service terms or the receiving work to establish who depends on what, under which conditions and for how long. Distinguish an uninterrupted duty from a result due at an agreed time. Identify what would show interruption or degradation. For a claim of actual use, follow the delivery into the recipient’s actions. Readiness throughout an uneventful shift can meet a duty without any call for help. Keep value, quality, acceptance, fulfilment, safety, and causal effect as separate claims.
+4. **Recover demand and commitments.** Start with a request or proposed task, or follow the receiving work to a result that could fail or become unavailable. Identify what the operation could contribute, for whom and when. Distinguish the need, any proposed Work and what has been admitted. For each decision-bearing commitment, name parties, promised result or service, conditions, horizon, authority, current status and any gap in the evidence.
 5. **Name operating subjects.** Identify the customers, cases, physical items, release candidates, incidents, transactions, materials, services, accounts, or other subjects whose state or relation changes action.
 6. **Define every tracked unit.** Derive it from the result and the boundaries at which a contribution can become ready, be assigned or be used. Retain the difference between a customer matter, an operation on it, a processing batch and an accepted result where their events diverge. State the unit's identity rule, start and finish when it is a Work item, subject/result relation, counted interval, and receiving use. If the unit itself needs a different work boundary or preparation arrangement, use OPS.11.1:4.2a; a count on a board alone does not supply that construction.
 7. **Draw the operating boundary.** Include only the Work, resources, relations, environments, and time horizon needed by the decision. Name the specialist questions left outside the boundary and when their results matter to the operation. Examples include product design, asset condition, finance, law, safety and capability.
-8. **Check the control branch.** If observation, decision, actuation, supervision, feedback, or rate separation can change coordination, record the control-relevant operating concern for `OPS.2`. Do not construct a control view or infer a feedback relation here.
+8. **Who can change the work in time?** Identify which decisions could change delivery, the observations they need and what each can affect. Pass unresolved questions about their timing or interaction to `OPS.2`. A claim that an observation actually led to a correction needs evidence of that connection.
 9. **Recover authority and evidence limits.** Name who may use the focus for which decision, what evidence supports it, any material uncertainty and any missing fact or authority that limits reliance.
 10. **Return the focus and any needed continuation.** State the supported operating focus or exact unresolved condition. Explain rejected candidates when a boundary comparison was needed. A sufficient answer can finish here; name a next contribution only when the receiving decision still needs it. For a focus maintained across uses, identify changes that would require revision. When a field changes, check the known views, accounts, policies and decisions that relied on it; explain which need rechecking or a return and which remain usable. Communicate that disposition in the account used by the affected participants.
 
@@ -81,7 +81,7 @@ Use the current account when it preserves the needed content below. Maintain a r
 | --- | --- |
 | use boundary | First user, decision, horizon, the result that suffices or the condition limiting the answer. |
 | operating-System boundary | Supported System or subject-pattern return; decisive identity and boundary facts, with alternatives and their disposition when comparison was needed. |
-| continuing result or service | Receiver, result or preserved condition, operating conditions, interruption observation, and any value, quality, safety or acceptance claim that remains open. |
+| continuing result or service | Who needs which result by when, or what condition must hold on which subject, for whom and during whose work. Include the operating conditions, how to tell whether provision continued (§4.1), and any value, quality, safety or acceptance claim that remains open. |
 | demand and commitments | Demand classes; commitment parties, contents, conditions, horizons, authority, status and any gaps in their evidence. |
 | subjects and units | Identified subjects, unit identity rules, Work-item start/finish where relevant, subject/result relations, and receiving uses. |
 | boundary and returns | Included Work, resources, relations, environments, horizon, exclusions, and specialist results needed. |
@@ -111,7 +111,7 @@ The weekly release commitment names the product/service receivers, required evid
 
 The operating subjects include the release candidate, field installation, incident case, safety question, provider change, rig booking, evidence results, and service relation. A release-candidate Work item may be counted for one workflow; the incident case and field pump remain separately identified. The selected boundary excludes product redesign, safety acceptance, corporate finance, and provider-contract decisions except as named returns.
 
-Unlike rates make a control concern current: sub-second product control, minute-to-hour field observation, daily incident triage, weekly release, and slower provider change can affect the release decision. Use OPS.2 to determine which of these timing and control relations matter for the release decision. A conclusion about stability or safety needs its own engineering grounds.
+The pump controller regulates the installation. The people deciding about the release need to know whether an incident can take the rig before the next test. Use [OPS.2](30-ops-2---select-work-management-views-and-coordination-method.md#ops241---pattern-use-unfolding) to find who can hold the test and when a change to the release plan is still possible. A conclusion about stability or safety needs its own engineering grounds.
 
 Reopen the focus if the operation's continuing result changes, field-service Work makes another System the decision bearer, a commitment's parties or authority change, or the current units cannot preserve subject identity across the next decision.
 
@@ -121,12 +121,12 @@ Suppose `ProviderChange-P8` becomes a separately authorized provider-transition 
 
 | Recurring bias | Likely drift | Repair |
 | --- | --- | --- |
-| process-name bias | “The release process” becomes the operating System. | Start from the continuing result. Use a supported System boundary, or compare plausible candidates when their differences matter to this decision. |
+| process-name bias | “The release process” becomes the operating System. | Follow one item of work to its next use (§4). What result must continue, and for whom? Use a supported System boundary, or compare plausible candidates when their differences matter to this decision. |
 | organization-boundary bias | A department or company name fixes the operation. | Recover the Work and relations that make the bounded operation relevant. |
-| ticket-as-subject bias | The record becomes the customer, product, incident, or commitment. | Name the represented subject and the record relation separately. |
-| commitment-by-date bias | A due date or service target is treated as an obtaining promise or authority. | Recover parties, content, conditions, horizon, status, and authority. |
+| ticket-as-subject bias | The record becomes the customer, product, incident, or commitment. | Trace the ticket back to the request, item or incident it reports. Check for several tickets on one incident and several items on one ticket (OPS.3 §4.1). |
+| commitment-by-date bias | A due date or service target is taken as proof of a promise or permission. | Find the term or authorised act that put it in force. Check who owes or may do what, for whom, when and on what conditions. |
 | unit-of-value bias | Every counted item is called value or flow. | State identity and receiving use; use the source-local term only within its boundary. |
-| controller-name bias | A controller product makes every operating question a control question. | Enter the control branch only when control relations or rates change coordination. |
+| controller-name bias | A controller product draws attention away from who controls the work of delivering it. | Follow the information and the decision that can change delivery. |
 
 ### OPS.1:7 - Conformance Checklist
 
@@ -145,7 +145,7 @@ Suppose `ProviderChange-P8` becomes a separately authorized provider-transition 
 
 | Anti-pattern | Repair |
 | --- | --- |
-| “Optimize the whole value stream.” | Name the operating System, receiver, result, subjects, and exact selected transformation-flow structure before optimizing. |
+| “Optimize the whole value stream.” | Start with the operation and the result its recipient needs. Follow an order through the changes to its parts or inputs. Identify which work uses each result before deciding what flow to improve (§4.1). |
 | “The backlog is demand.” | Distinguish external demand, candidate Work claims, admitted Work, deferred demand, and records. |
 | “One ticket equals one customer outcome.” | Recover the customer or service subject, case, Work items, results, and record relations. |
 | “All urgent items have commitments.” | Recover the actual promise or obligation and its authority; urgency and queue rank are separate. |

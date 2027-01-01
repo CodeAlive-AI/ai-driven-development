@@ -8,7 +8,7 @@
 
 **Use this when a choice changes what can be done or learned later, and comparing its immediate result does not settle the useful course of action.** You might reserve a resource for a later request, inspect an unfamiliar document before choosing how to process it, or pursue a target whose attainment depends on several moves.
 
-Start with two possible first actions. For each, write what becomes available before the next choice and what the next choice can change. This small decision tree often reveals the missing resource, remembered event or uncertainty that a proposed “current state” has discarded.
+Start from a later choice or task. Trace what you could learn or use by then. Look for a permitted first action that could change that information, the time left, the stock available or what can still be done. Compare it with another permitted action where there is one. Waiting may be an option. Even a compulsory first action can produce different observations. For each action, write what becomes available before the next choice and what the next choice can change. This small decision tree often reveals the missing resource, remembered event or uncertainty that a proposed “current state” has discarded.
 
 The object being constructed is a **sequential decision model**: a mathematical account connecting available information, allowed actions, subsequent observations and accumulated consequences. Its result lets a reader compare a present action together with an admissible continuation. A continuation is the later policy: a rule for choosing actions from the information available then.
 
@@ -76,7 +76,7 @@ For a small problem, enumerate the allowed actions and possible next observation
 
 #### MMP.8.SD:4.3 - Retain a state sufficient for the selected continuation
 
-Propose `Z_t=s_t(H_t)`, a summary obtainable from the information available at time t. It may be an observed state, a history window, a set of possibilities or a belief: a probability distribution over the hidden state conditional on the available history.
+Start with a later choice or a consequence that matters during the work or at the end. Trace what makes it possible back to earlier observations, commitments and resources. Try retaining what the chooser can still know of those conditions, such as the energy left after serving a request (§5.1). Write this proposed summary as `Z_t=s_t(H_t)`. It may be an observed state, a history window, a set of possibilities or a belief: a probability distribution over the hidden state conditional on the available history.
 
 When the retained state is a belief, A.3.3.PI:4.4 supplies its prediction and observation update under a specified model. Use that distribution and update here. Include uncertain fixed parameters or other remembered quantities when they affect future consequences. A point estimate can discard differences that change an action's value. A posterior over physical coordinates alone can also be insufficient when a resource budget or terminal target depends on the past.
 
@@ -127,6 +127,8 @@ For indefinitely continuing use, first select a finite total, discounted sum, av
 When the available information is a set of possible circumstances, evaluate a policy over the permitted complete trajectories. Compare its worst consequence, an interval or another requested result without inventing a probability distribution.
 
 A stage-by-stage worst-case calculation is justified only if the retained description preserves which continuations remain possible. In particular, one unknown parameter fixed throughout a run cannot silently take a different worst value at each stage. Retain the possible parameters coupled to the costs already incurred under each, even when those costs were unobserved. Keep whole trajectories if needed. :5.4 shows a choice reversed by losing this dependence.
+
+**Who can act on the next observation?** A technician can change the next test after seeing a reading. A colleague who gets only the final report may have to use the same rule after several different readings. Plans made separately after each reading can rely on the colleague interpreting the same report in two incompatible ways. For a guarantee, [keep track of which rules for the colleague still work](22-mmp-16---design-observations-to-separate-mathematical-model.md#mmp16451---which-tests-and-what-report-will-let-someone-else-decide).
 
 Likewise, a terminal threshold depends on the accumulated amount. Retain that amount if it is observed; otherwise retain the uncertainty about it together with the other relevant state. In :5.3, current expected gain is enough to compare one objective but insufficient for another.
 
@@ -194,7 +196,7 @@ Now the diagnostic result is delayed until after the final decoder choice. The d
 
 A different changed condition also reverses the comparison: with a timely but weaker symmetric diagnostic that is correct with probability 0.55, using its result gives `-1+10*0.55=4.5`. Skipping still gives 5 and is preferable.
 
-The decoder and diagnostic behavior are premises of this example. A real use requires the applicable processing and observation methods to supply those consequences.
+The decoder and diagnostic behavior are premises of this example. Before relying on this comparison in practice, check the reporting accuracy and delays against cases whose formats were established independently. Use existing evidence or permitted trials on comparable files to check which outputs each decoder can deliver in usable form. Keep the single application on the file at hand for the selected decoder. Recompute the choice if the probabilities, diagnostic cost, timing or payoffs differ.
 
 #### MMP.8.SD:5.3 - Retain accumulated progress when the terminal goal changes
 
@@ -238,7 +240,7 @@ A model with one decision maker can also conceal information held separately by 
 - The accumulated consequence includes the relevant terminal contribution, resource constraint or remembered progress.
 - The continuation relation preserves the order of observation, choice and aggregation over uncertainty.
 - The derivation, applicable result or comparison establishes the requested policy consequence, bound or unresolved distinction. A changed premise is followed to the decision it affects.
-- Additional data or computation is selected for its possible effect on the decision. A sufficient result can be used directly.
+- Meet any required checks. A sufficient result can be used directly. Weigh optional data or computation against what they could add to the required comparison, explanation or choice.
 - The mathematical model, computed policy and subject performance have distinct claims and required contributions.
 
 ### MMP.8.SD:8 - Common Anti-Patterns and How to Avoid Them

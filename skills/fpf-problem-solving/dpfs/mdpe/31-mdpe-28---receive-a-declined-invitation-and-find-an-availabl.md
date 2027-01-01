@@ -58,7 +58,7 @@ For a practical difficulty, find the condition that would enable the person’s 
 | Present difficulty | Possible action | Supported conclusion |
 | --- | --- | --- |
 | The inviter keeps asking after a clear refusal. | If the inviter wants practice, contrast an acknowledgement and disengagement with bargaining. Let them try the complete exchange. | Describe whether the invitation ended without pressure in the observed conditions. |
-| The inviter wants another activity and has yet to choose one. | Compare available activities and let the person choose one they want. They can take it or change their mind. | The choice identifies a continuation. Its conditions establish availability, and evidence of performance establishes whether the person took it. |
+| The inviter wants another activity and has yet to choose one. | Compare available activities and let the person choose one they want. They can take it or change their mind. | The choice identifies a continuation. Access, the means to act and permission at the relevant time establish availability, and evidence of performance establishes whether the person took it. |
 | A wanted break or departure has no accessible place or route. | If a change is wanted, arrange it within your authority or request it from the provider who can supply it. The person may instead choose a suitable available alternative. | Verify the result that matters, such as an accessible seat, a clear route or the person’s actual movement. |
 | The person knows the action and has access, but cannot begin it alone. | Ask whether they want support for that action. A willing companion might offer to walk to a seat, or an agreed reminder might mark the first step. | A completed supported action can establish what happened with that help. An unassisted action, a claim that the support made the difference, and a reduction in distress each need evidence about that result. |
 | The wanted action remains unavailable with the help tried, or the person wants to reduce distress. | A person can end an exercise at any time. Ask which result they still want and whether they want help with it. | Report the actual limit of the participation method. For a claim about emotional change, use suitable evidence over the relevant period. |
@@ -103,13 +103,13 @@ For a claim about past performance, use evidence of what the person did and unde
 
 ### MDPE.28:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misreading | Consequence and repair |
+| Question | What to check or do |
 | --- | --- |
-| A possible reason for refusal is reported as the actual reason. | Report the answer and any reason the person gave. Where evidence of the reason is missing, leave it open. |
-| A courteous reply proves the whole task is complete. | Inspect whether pressure ceased and, if the person wants another action, whether it is available. |
-| The next action must be another invitation. | Let the person choose listening, rest, willing company, departure or another appropriate activity. |
-| The refusing participant is expected to help the inviter recover. | End the demand. If help is wanted, seek a separately willing source of it. |
-| Repeated staged refusals are credited with necessarily reducing distress. | Identify what was practised and observed. Use grounds suited to an emotional outcome before claiming it changed. |
+| Does a plausible reason explain this refusal? | Report the answer and any reason the person gave. Where evidence of the reason is missing, leave it open. |
+| Does a courteous reply show that the work is complete? | Inspect whether pressure ceased and, if the person wants another action, whether it is available. |
+| Must the person make another invitation? | Let the person choose listening, rest, willing company, departure or another appropriate activity. |
+| Does declining an invitation oblige the person to help the inviter? | No. End the demand. If help is wanted, seek a separately willing source. If none is available, check what the inviter can do without it (§4.2). |
+| Does rehearsing refusals guarantee less distress? | Identify what was practised and observed. Use grounds suited to an emotional outcome before claiming it changed. |
 
 ### MDPE.28:9 - Consequences
 

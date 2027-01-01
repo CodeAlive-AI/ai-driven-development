@@ -18,9 +18,9 @@
 
 ### C.3.5:1 - Purpose
 
-Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction.
+Teams need a quick answer to a planning question: is this local kind intended as a curated instance-like cohort, a behavioral pattern, a formal invariant-bearing kind, or a kind considered up to structural equivalence? The answer can guide where declaration rigor and assurance effort are likely to pay off. An ordinary description of those planning needs is sufficient when a shared tag adds no useful distinction. If a structural match must survive further edits, check what the recipient can still choose (§3.4).
 
-**K0–K3 describe the intended treatment of a kind.** To compare models on L0–L4, fix the question and interpretation ([B.5.MR §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/32-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr43---read-the-levels-of-model-abstraction-and-refinement)). Suppose one-day and three-day schedules both satisfy a service policy. A revised model keeps the earlier commitments and limits the interval to at most two days. If the one-day schedule is still feasible, the three-day schedule shows which previously possible answer the model excludes. The kind of service order can keep the same K tag throughout.
+**K0–K3 describe the intended treatment of a kind.** For L0–L4, compare what the models let you conclude about a fixed question under a shared interpretation ([B.5.MR §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr43---read-the-levels-of-model-abstraction-and-refinement)). A consistent revision that retains all earlier constraints and excludes a previously admissible answer narrows the possible answers. The same kind with the same K tag may occur in both models. For example, a team may still use a roster to identify its approved devices (K0) after replacing a handwritten list by an executable membership test. Check the test against the same list, including names it must exclude. A complete and accurate test can speed up the lookup without changing which devices qualify. Keeping the roster but limiting issue to devices available on site can exclude a device previously available for issue without changing the notation. To claim strict refinement for the question of which device we may issue, show that the restriction rules out an earlier answer, that some device can still be issued and that every issue the revised rule allows satisfies all the earlier restrictions under the same facts. Use C.2.3 to assess what the notation lets the user express or compute.
 
 ### C.3.5:2 - Orthogonality and rationale
 
@@ -48,7 +48,7 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Cues.** A `KindSignature` may use controlled prose, behavioral obligations, or executable acceptance predicates.
 
-**Non-example.** A kind with stable explicit predicates and order relations belongs nearer K2.
+**Non-example.** If the planned work depends on explicit conditions that every member must meet and on the relation to narrower or broader kinds, consult K2 as well. An executable test of behaviour alone can still serve K1.
 
 **Planning.** Invest in making the signature criterion evaluable and in testing behavioral diversity. For a bridge that compares behavioral distinctions, its assertion states the demonstrated preservation and loss.
 
@@ -70,7 +70,9 @@ Teams need a quick answer to a planning question: is this local kind intended as
 
 **Non-example.** A class whose candidate identity matters beyond the declared structure is not K3.
 
-**Planning.** For a use that relies on equivalence, make the equivalence witnesses explicit and establish receiver acceptance. If the recipient must continue a construction, does each permitted change have a permitted counterpart with the required result? Check both directions for interchangeable representatives. High `CL^k` is justified only when the obtaining bridge and its assertion demonstrate preservation of the relevant equivalence structure.
+**Planning.** Start with the membership rule and the job for which one representative will stand in for another. What must the recipient inspect or be able to change? Identify the parts, connections and designated positions this work depends on (§9). State which of these the correspondence must match. Show the correspondence and establish that the recipient accepts it for this use. Does the membership verdict survive the substitution? If the use also depends on particular conditions of the criterion, check each of those separately. A changed condition can leave the verdict intact. High `CL^k` requires grounds that the obtaining bridge preserves the relevant equivalence structure.
+
+**Will the recipient keep working on the result?** Recover the permitted operations on each representative. Include which parts the agent can select and change. Match each permitted choice to one that leaves corresponding results **with the rights and means for the next choice**. Can the agent identify and carry out a matching choice with the information available then? Before cases can be distinguished, one choice must work across them. If every step preserves the correspondence on these terms, repeat the match to carry across any finite sequence. For interchangeability check both directions on the same corresponding pairs. If a match fails, identify the property or permission on which it turned. Require that too in choosing a representative, restore the option separately or limit what the substitution promises. A fixed goal may still be reachable. For the case where the agent chooses the operation but cannot select its result, see [C.40 §4.12.1](122-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another).
 
 ### C.3.5:4 - Manager heuristics (informative)
 
@@ -133,10 +135,10 @@ These are planning cues, not default F values, R values, classification results,
 
 - **K0.** `Account_US_GAAP_2025_Q1_Cohort`: suppose the approved quarter roster defines this cohort. Check the account identifier against that edition of the roster. Counting the confirmed entries answers a separate question.
 - **K1.** `RetrySafeRequest`: the declared criterion permits repeating a request after a lost reply without duplicating its intended effect. Check that property for the admitted failures, including a reply lost after the first execution completed.
-- **K2.** `Account`: use explicit posting and balance invariants, test relevant subkinds, and evaluate each candidate with the signature edition and slice.
-- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. A distinct-kind correspondence still needs its own grounds under C.3.3.
+- **K2.** `Account`: suppose a local rule requires the closing balance to equal the opening balance plus the signed entries for the period. For an account that must also stay nonnegative after every entry, test both rules. Start with 20. Withdraw 30 and deposit 40. The account closes at 30 but dips to −10. Reversing those entries gives the same closing balance and the account stays nonnegative. Use the signature edition and period that apply to each account. Check other relevant subkinds under their own rules.
+- **K3.** Treat two simple undirected graphs alike for this use if a one-to-one pairing of all vertices preserves adjacency both ways. A four-vertex path and a triangle with an isolated vertex both have three edges, yet no such pairing exists. The isolated vertex would need a partner with no neighbours, and every vertex of the path has one or more. A distinct-kind correspondence still needs its own grounds under C.3.3.
 
-**Now change the use.** A builder can attach one new leaf only at a designated vertex. Two four-vertex paths still match as plain graphs. If the designated vertex is an end on one and internal on the other, only the first can grow into a five-vertex path in one step. Ask the supplier to identify the attachment point and match that too. If any vertex is available on both paths, the original pairing carries every choice across. [C.40 §4.12.1](112-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another) shows when one representative can support further changes.
+**Now change the use.** A builder can attach one new leaf only at a designated vertex. Two four-vertex paths still match as plain graphs. If the designated vertex is an end on one and internal on the other, only the first can grow into a five-vertex path in one step. Ask the supplier to identify the attachment point and match that too. If any vertex is available on both paths, the original pairing carries every choice across. [C.40 §4.12.1](122-c-40---develop-branching-search-from-reusable-material.md#c404121---which-parents-can-replace-one-another) shows when one representative can support further changes.
 
 ### C.3.5:10 - Conformance checklist (normative)
 
@@ -146,6 +148,6 @@ These are planning cues, not default F values, R values, classification results,
 | **AT-02** | The tag designates one local kind; catalogs only represent that assignment and its references. |
 | **AT-03** | No text makes KindAT change F, G, R, classification truth, or extension contents. |
 | **AT-04** | KindBridge relation, bridge assertion, `CL^k`, and KindAT remain separate. |
-| **AT-05** | A catalog identifies the kind and reference scheme and separately references any related objects it uses. |
+| **AT-05** | When a catalogue gives a tag it should identify the kind and reference scheme and separately reference any related objects it uses. |
 
 ### C.3.5:End

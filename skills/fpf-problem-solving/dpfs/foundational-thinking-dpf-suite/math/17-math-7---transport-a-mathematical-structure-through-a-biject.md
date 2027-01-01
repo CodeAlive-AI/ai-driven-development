@@ -43,7 +43,7 @@ For a single update, C.29.1's correspondence comparison can be sufficient. Use t
 
 #### MATH.7:4.2 - Establish the reversible map on its declared sets
 
-Give `h:X→Y` and `r:Y→X` and establish both equations:
+Given `h:X→Y`, try solving `h(x)=y` for an arbitrary y in Y. If the solution is unique for each y, take it as `r(y)`. For a finite table reverse the pairs and check for missing inputs and multiple answers. For this or a supplied `r:Y→X`, establish both equations:
 
 `r(h(x))=x` for every `x` in X;
 
@@ -149,7 +149,7 @@ Now ask for squared Euclidean length, `L_X(x,y)=x^2+y^2`. The result is a real n
 
 The source vector `(0,1)` has squared length 1 and maps to `(1,1)`. The transported formula still returns 1. The familiar formula `u^2+v^2` would return 2.
 
-A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. A later physical interpretation of these coordinates uses C.29 for its subject correspondence.
+A length bound `L_X(x,y)≤1` consequently becomes `(u-v)^2+v^2≤1`. It does not become `u^2+v^2≤1` through this coordinate map. For a physical use (C.29), trace how the readings were obtained. Check that x and y measure perpendicular components in the same units and that the instrument or conversion actually reports their sum as u and the second component as v. A pair labelled (1,1) alone leaves both length calculations open.
 
 ### MATH.7:6 - Bias-Annotation
 

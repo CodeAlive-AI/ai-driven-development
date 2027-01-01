@@ -1,6 +1,6 @@
 ## MDPE.Reference:11 - Practical judgement, bias, and what changes next
 
-Begin with the contribution that answers the music or dance question.
+Begin with what someone wants to hear, see, feel, perform or establish. Work back to the actions, evidence and support this would require (§§1–2).
 Where several results must work together, account for the effort of
 obtaining relevant observations, reconciling the findings and supporting
 alternatives that must remain reproducible. A settled performance can answer
@@ -38,7 +38,7 @@ design. A local investment method, costs, capacity and community recognition eac
 need their own grounds if the question depends on them. Use adequate existing
 results and identify the particular claim limited by any missing contribution.
 
-Identify what a change affects. A new instrument or model may require an assessment of configuration or
+For each use already made or planned, trace the change to the part a performer, judge or listener relies on. Try the same task under the new conditions or compare what it requires with what would still be available. Could the performers still do the work? Which judgements would still hold, and on what grounds? If selection changes, take a condition that changed. Vary a feature the performers control and compare what the two rules would admit or reward (MDPE.13 §3.3). What might they now offer that the earlier rule discouraged them from preparing? A new instrument or model may require an assessment of configuration or
 performance. A changed teaching method may require transfer evidence, and a different selection rule
 may affect which variants or capabilities receive support. A changed population or capacity can reopen
 a combination while its individual methods remain usable elsewhere. Reconsider the framework boundary

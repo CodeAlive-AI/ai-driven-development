@@ -47,9 +47,9 @@ Recover the initial unfinished work and its remaining service requirements. Pres
 
 For each necessary resource, identify capability, access, calendar, location, configuration and skill conditions. Deduct known unusable intervals only where they actually remove the needed service. Keep uncertainty about outages or absence separate from known deductions.
 
-Translate each demand class into resource-time requirements under the supplied Method. Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. Use unavoidable load to rule out a fit, scenario load for a particular history and expected load for a mean. State which effects are already included in a service-time estimate so they are not counted again as lost capacity.
+Follow one order of each kind through the steps the service requires. For each resource count the time each visit would occupy it, allowing for visits several orders could share (OPS.10.1 §4.2). Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. Use unavoidable load to rule out a fit, scenario load for a particular history and expected load for a mean. State which effects are already included in a service-time estimate so they are not counted again as lost capacity. For a change in method or design, start from the [same conditions of use](../../engineering-dpf-suite/syse/02-syse-reference-1---choose-a-useful-result-and-combine-its-ne.md#sysereference12---one-capability-two-decisions). Derive the internal calls for service again. What can now be done locally? Which calls arise together? What [continuing obligations](41-ops-10-1---construct-and-compare-operating-capacity-models.md#ops10142---construct-usable-service-and-a-first-load-bound) will each introduction leave?
 
-Use compatible units. Two hours of a specialist and two hours of a general resource are not four hours of interchangeable service. A test attempt and an accepted release are not two interchangeable outputs.
+Which resource can perform this work to the same standard? Allow for transfer time and the rate after transfer. Which results would the recipient accept in place of one another? Common units let us add hours or count results. Use the total as an interchangeable supply only to the extent that these substitutions work.
 
 For a given workload to fit, the time it requires from each resource must fit that resource’s usable time in the window. Passing that bound is not enough when precedence, arrival timing, simultaneous resources or non-interchangeable classes can prevent a schedule.
 
@@ -80,7 +80,7 @@ Use C.11.CRC for the finite comparison of consequences, resource cost, transitio
 
 Name each result as a hard bound, a feasible schedule under stated inputs, a stress scenario, an estimated mean, a percentile/probability forecast or an unresolved question. Attach the relevant uncertainty, data window and model limitations. Historical coverage of a target is not automatically its future probability.
 
-For a consistently defined population with stable compatible averages, Little's relation L = λW connects mean in-system count, effective flow rate and mean time. Returns, rework, abandonment and finite-window boundary terms need correct population accounting. The arrival/exit rate of service visits is not necessarily the rate of accepted final results. The relation is useful for consistency; it neither supplies a delay distribution nor makes a protective buffer sufficient.
+For a consistently defined population with stable compatible averages, Little's relation L = λW connects mean in-system count, effective flow rate and mean time. Follow each arrival to the exit that counts for this measure. Keep return visits separate from new orders and include departures without completion where they end the wait. For a finite interval account also for work already present or still waiting at the end (OPS.15.1). The arrival/exit rate of service visits is not necessarily the rate of accepted final results. The relation is useful for consistency; it neither supplies a delay distribution nor makes a protective buffer sufficient.
 
 If the available basis supports only a load bound, return the bound. If the question also requires a service result the bound cannot establish, identify the missing information. A missing distribution does not prevent a known infeasibility result or a useful conditional stress comparison.
 
@@ -88,7 +88,7 @@ If the available basis supports only a load bound, return the bound. If the ques
 
 Return demand and result units, horizon, usable capacity and load assumptions, the selected analysis, the consequences of any alternatives compared and the supported option, bound or unresolved question, provision/decision authority, residual demand and reopening conditions.
 
-OPS.5 can use this basis for admission. OPS.8 can use it for release and protection. Use OPS.7 when capacity evidence bears on the feasibility or continued support of an existing commitment. Use OPS.13, or an appropriate method from the responsible service practice, to establish a wider credible service offer; the local capacity result alone does not supply it.
+OPS.5 can use this basis for admission. OPS.8 can use it for release and protection. Use OPS.7 when capacity evidence bears on the feasibility or continued support of an existing commitment. Use OPS.13, or an appropriate method from the responsible service practice, to establish a wider credible service offer; the local capacity result alone does not supply it. If the operation cannot supply the result, identify the missing capability under those conditions. To change the system that must provide it, [specify the expected behaviour as tests](../../engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). Before promising it, check when the changed arrangement can actually take over.
 
 Reopen when mix, arrivals, access, capability, absence, failure/rework, resource coupling or the service criterion changes. Retain observations of actual performance so the next decision can test, rather than silently inherit, the previous model.
 
@@ -160,7 +160,7 @@ The calculation is recognizable when another practitioner can reproduce its inpu
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| Total demand is below total hours, so the deadline is safe. | Timing, precedence or incompatible capability can prevent a schedule. | Recover the actual resource windows and a feasible witness. |
+| Total demand is below total hours, so the deadline is safe. | Timing, precedence or incompatible capability can prevent a schedule. | Show how the jobs fit together in the available slots (OPS.10.2). If one arrangement fails, try another. To rule out the date, use a bound or another argument that covers all permitted arrangements. |
 | Use mean utilization as a service guarantee. | The wait distribution and relevant tail remain unknown. | State the intended service criterion and select a suitable analysis. |
 | Treat a scenario as a probability. | No occurrence model or calibrated data supplies that probability. | Label the conditional result and return the missing probabilistic basis. |
 | Treat every person or machine-hour as interchangeable. | Capability, configuration and access differ. | Compare usable service capacity by the relevant class. |

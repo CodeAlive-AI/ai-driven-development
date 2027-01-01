@@ -35,7 +35,7 @@ The comparison must also separate representation from effect. To establish a tra
 
 Establish what each participant needs to know, decide or do. A payer may need to establish whether an obligation is discharged; a recipient may need to allocate a receipt to an invoice. Return the correspondence that answers the question, with its implications for any action the participant must take.
 
-Recover each source statement in its own terms. Ask what the participant means by “paid”: an instruction was issued, a transfer settled, or a particular obligation was discharged under an applicable rule. Retain the author, source, intended use and time when those facts affect interpretation. A source's authority matters to the claim for which it is used.
+Recover each source statement in its own terms. Check which event leads someone or their system to mark an item “paid”. Compare the stated convention with how this entry arose. An instruction may have been issued, a transfer settled or a particular obligation discharged under an applicable rule. Retain the author, source, intended use and time when those facts affect interpretation. A source's authority matters to the claim for which it is used.
 
 If a supplied statement is already clear and adequate, use it.
 
@@ -71,7 +71,7 @@ Correct a source record only through the source's appropriate authority and proc
 
 If the correspondence and supplied facts answer the receiving question, return the conclusion for that use. Where action follows, use the correspondence under the applicable instruction. Keep the correspondence available for work that depends on it.
 
-If an amount, time or effect remains unknown, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
+When several readings remain possible, work out the answer or permitted actions under each, keeping only combinations consistent with the evidence. Report what all readings support. Where action is needed before clarification, look for a move that works under every remaining reading and protects later obligations (ADM.10 §4.4). If the task still requires an unknown amount, time or effect, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
 
 The reconciliation can finish with a correspondence plus one bounded unresolved claim.
 

@@ -15,7 +15,7 @@ Typical moments:
 - a project has a durable kind name such as `InspectorSystemRole`, but readers cannot recover which systems are candidates, what condition distinguishes members from relevant non-members, what change would make it another kind, the current `KindSignature`, or the work-facing boundary;
 - a MethodDescription names a required system-role kind, but readers cannot tell which exact local kind must classify a candidate before an assignment can be checked;
 - a kind name is starting to carry assignment, capability, Method, Work, permission, responsibility, evidence, publication, or status claims that belong elsewhere; or
-- source prose says that a report, standard, dataset, theorem, dashboard, publication, or requirement has a “role”, and the writer must recover whether that wording denotes a system-role kind at all.
+- source prose says that a report, standard, dataset, theorem, dashboard, publication, proposal or clause has a “role”, and the writer must recover whether that wording denotes a system-role kind at all.
 
 **Primary EntityOfConcern.** A `SystemRoleKindDescription` is one `U.Episteme` constituted under C.2.1. Its exact EntityOfConcern is one local system-role kind. Its ClaimGraph makes the C.3 recovery basis readable: the candidate domain, operative membership condition, intended member/non-member boundary, and continuity rule.
 
@@ -37,7 +37,7 @@ The description also names the current `KindSignature` edition, the description'
 - If the current question concerns admission substitution, incompatibility, qualification, a bundle, or another relation among system-role kinds, use A.2.7.
 - If the current question is capability, use A.2.2.
 - If it is about a Method, MethodDescription, WorkPlan, or performed Work, use A.3 or A.15 and the direct neighboring pattern.
-- If an episteme is used as evidence, source, standard, requirement, publication, assurance input, status bearer, gate input, or decision input, use the direct relation. Do not classify the episteme as a system-role holder by wording.
+- For evidence, source, standard, publication, assurance, status, gate or decision claims involving an episteme, identify the direct relation. For a clause, distinguish citing its wording, using it as a premise or criterion and establishing that its rule applies (§7.3). Do not classify the episteme as a system-role holder by wording.
 - If only a durable name is needed, use F.18.
 - If the current question relates two exact local system-role kinds, use C.3.3. If it relates two exact source-local senses, address them as F.17 `SchemeSenseCell` values and use F.9. Scheme difference or shared spelling alone triggers neither relation.
 - If bare *role* may mean a relation participant, declaration slot, representation position, ordinary wording, or another object, use E.10.ROLE and A.6.RSIR where relation recovery is needed.
@@ -46,7 +46,7 @@ The description also names the current `KindSignature` edition, the description'
 
 A local system-role kind often needs a recognizable description before its users can classify a candidate, assign a system, compare kinds, or use the kind in a Method condition. A name such as `InspectorSystemRole` is not self-explanatory. Readers need to know which systems are candidates, what condition distinguishes intended members from relevant non-members, when that distinction continues, which `KindSignature` states it, and where neighboring claims begin. Source or practice provenance can help them locate and compare that definition; it cannot decide kind identity.
 
-The recurring failure is to make the description carry too much. A compact card is tempting: put kind, status, permission, responsibility, evidence, capability, Method, assignment, Work, and publication cues into one “assignable” template. That convenience creates duplicate ontology. A standard used as a requirement source becomes a “standard role”; a report used as evidence becomes an “evidence role”; an access-control label becomes a system-role kind; a kind name becomes proof of capability or performed Work.
+The recurring failure is to make the description carry too much. A compact card is tempting: put kind, status, permission, responsibility, evidence, capability, Method, assignment, Work, and publication cues into one “assignable” template. That convenience creates duplicate ontology. A standard cited for one of its clauses becomes a “standard role”; a report used as evidence becomes an “evidence role”; an access-control label becomes a system-role kind; a kind name becomes proof of capability or performed Work.
 
 F.4 treats the description as an episteme about one exact local kind. It may cite neighboring relations but does not absorb them.
 
@@ -72,7 +72,7 @@ The following errors confuse a kind, its description or the claims made when tha
 | Kind continuity versus local reuse | The candidate domain, operative membership distinction, member/non-member boundary, and continuity rule decide whether one kind continues. A practice or source change only tells the reader where to compare definitions; a later use may still need a C.3.3 relation between distinct kinds or an F.9 relation between distinct F.17 local-sense cells. |
 | Compactness versus completeness | A useful description is small, but a stronger receiving claim may need state, capability, Method, assignment, evidence, or status checks. |
 | Open-world use versus form burden | Some uses need only a recognition paragraph; stronger uses need explicit neighboring references without pretending every possible relation is current. |
-| Work-facing classification versus episteme use | An admitted system may satisfy a system-role kind and participate in an assignment. An episteme is instead used through evidence, source, publication, requirement, explanation, assurance, or status relations. |
+| Work-facing classification versus episteme use | An admitted system may satisfy a system-role kind and participate in an assignment. For an episteme, identify the evidence, source, publication, explanation, assurance or status relation, or how a particular clause enters the work (§7.3). |
 
 ### F.4:4 - Solution
 
@@ -89,7 +89,7 @@ The following is a content checklist, not a relation signature or mandatory reco
 - the current `KindSignature` edition and effective reference scheme;
 - a short recognition explanation;
 - the candidate-system range, clarifying the broad A.1 meaning of System when the intended reader could otherwise misread it;
-- the smallest direct-feature criteria or invariants needed by the current use; and
+- direct criteria or invariants sufficient to distinguish members in the stated domain; and
 - the boundaries needed to distinguish this description from neighboring claims in the current use.
 
 **Add only when the current use depends on them:**
@@ -116,7 +116,7 @@ These are claims or references in an episteme. They are not `SlotSpec` declarati
 | Conditional neighboring references | Add neighboring references for assignment state, capability, Method, naming, and Bridges only when the receiving use depends on them. |
 | Non-inference boundary | Keep description, classification, assignment and other neighboring claims separate; state an explicit contrast when it prevents a plausible mistake in the current use. |
 
-A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. If either lies outside its scope, return `not-applicable`. With a defined criterion, settle whatever the evidence warrants. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
+A description can suffice for recognition. For classification check the candidate and situation against the applicable `KindSignature`. Return `not-applicable` for a candidate outside the declared domain or a situation outside the declared applicability. If applicability is unresolved, withhold judgement (C.3.2 §6). Apply the criterion only to an admissible case. One failed necessary condition rules out membership. Missing facts leave a result unknown only when they can change it (C.3). For an appointment before performance, check the qualifications the appointment actually requires.
 
 #### F.4:4.2 - Description versus Neighboring Values
 
@@ -129,9 +129,9 @@ A description can suffice for recognition. For classification check the candidat
 | Which Method, MethodDescription, WorkPlan, or Work occurrence is current? | A.3, A.15, A.15.1, and A.15.2 |
 | Which substitution, incompatibility, qualification, bundle, or other relation among kinds obtains? | A.2.7 |
 | What durable name should the kind or description have? | F.18 and F.5 |
-| How are two exact local kinds related? | C.3.3, only when its predicate obtains |
-| How are two exact source-local senses related? | F.9 between exact F.17 `SchemeSenseCell` values, only when its predicate obtains |
-| How is an episteme used in evidence, source, requirement, status, publication, or assurance claims? | The exact direct relation |
+| Can a claim about one kind serve a purpose stated in terms of another? | C.3.3 to test a directional correspondence between distinct kinds |
+| How are two exact source-local senses related? | F.9 to test the proposed relation between exact F.17 `SchemeSenseCell` values with distinct meanings |
+| How does an episteme figure in a claim about evidence, a source, status, publication, assurance or the use of a clause? | Identify the direct relation. For a clause, distinguish a source, a premise, a criterion and a rule governing the work (§7.3 and F.18:4.2d). |
 | Which relation position admits which filler kind? | A.6.5 and A.6.RSIR |
 
 F.4 points to these loci; it does not copy their ontology.
@@ -144,11 +144,11 @@ Write a description in this order:
 
 1. Name the described local system-role kind and state its candidate domain, operative membership distinction, one useful member/non-member boundary, and continuity rule. Record source or practice provenance only when it helps the reader locate or compare the definition.
 2. Name the current `KindSignature` edition and effective reference scheme.
-3. Give one short recognition paragraph, including the broad A.1 system range when a cold reader could narrow it incorrectly.
-4. State the smallest direct criteria or invariants that distinguish the kind.
+3. Give one short recognition paragraph. Start with the work the criterion concerns. Say whether it requires the ability to perform it, actual performance or another condition. To show the boundary in step 1, try a candidate in the domain that meets the criterion. Vary how it contributes and try to make one condition of membership fail while keeping the candidate in the domain. Check whether it still qualifies by another route. Use a near miss if possible, or explain the boundary by the rule itself. Include the broad A.1 system range when a cold reader could narrow it incorrectly.
+4. Recover the conditions of membership from the current signature. Which must hold together and which can replace one another? If asked about a particular system, check applicability and apply the conditions to that system (§4.1). When several parts contribute, establish how their contributions together meet the condition on that system. To shorten the description, try omitting one distinction at a time. Restore it if a member could be excluded, a non-member admitted or a required judgement left open. Test each omission against what remains. This can give a sufficient account without establishing that it is the shortest possible.
 5. State an explicit boundary when the current use could otherwise confuse the description with classification, assignment, capability, Method, Work or another neighboring claim.
 6. Add neighboring references only when the receiving use depends on them.
-7. Use F.18 for a durable public name. Use C.3.3 only when the receiving claim concerns an obtaining relation between exact local kinds; use F.9 only when the receiving claim relates distinct F.17 local-sense cells.
+7. Use F.18 for a durable public name. Use C.3.3 to test a proposed correspondence between distinct kinds and F.9 for a proposed relation between distinct local meanings.
 
 ### F.4:5 - Invariants
 
@@ -157,10 +157,10 @@ Write a description in this order:
 3. **Description boundary.** The description is a `U.Episteme`; it is not the kind, candidate, classification judgment, assignment, holder system, capability, Method, Work, or status-use relation.
 4. **System range.** A candidate must independently pass A.1 as `U.System`. Use the local membership rule to determine which Systems qualify. Establish any restriction to personal, organizational or machine performance from that rule.
 5. **No hidden assignment.** Classification under a local kind neither creates nor proves a `U.SystemRoleAssignment` occurrence.
-6. **No hidden capability.** Capability requirements may be cited, but the description proves no capability.
-7. **No hidden Method.** Method requirements may be cited, but the description is not a MethodDescription.
+6. **No hidden capability.** The description may cite what a holder has to be able to do. If a claim depends on a particular system having that capability, establish it separately under A.2.2.
+7. **No hidden Method.** The description may cite a method or a rule prescribing its use. That reference alone does not make it a `U.MethodDescription`.
 8. **No hidden Work.** The description may support later Work-attribution checks, but it is not evidence that Work occurred.
-9. **No status or episteme-use fusion.** Status, evidence, source, requirement, publication, and assurance uses remain direct relations, not another description branch.
+9. **No status or episteme-use fusion.** Describe status, evidence, source, publication and assurance through their direct relations. For a clause, distinguish what someone uses it for from any grounds for treating it as binding (§7.3). Keep these claims separate from the description of the kind.
 10. **Position discipline.** Bare *role* that denotes participation, a declaration slot, interface place, or representation position is recovered through E.10.ROLE and A.6.RSIR rather than made a system-role kind.
 11. **Name after meaning.** Durable naming follows F.18 only after the exact kind, description, scheme, and local sense are recovered.
 
@@ -186,7 +186,7 @@ Assignment A relates admitted holder system X to K
 ```
 
 ```text
-D cites capability requirement CapReq or Method requirement MReq
+D cites what the holder must be able to do and under which circumstances (CapReq) or a rule prescribing a Method (MReq)
   -> apply A.2.2 or the direct Method pattern; the citation proves neither result.
 ```
 
@@ -204,7 +204,7 @@ Source says “episteme X has role Y”
 
 `PlantA-PumpInspector-KindSignature-v4` and `Plant-A-Maintenance-Scheme` state the current definition and interpretation. Plant A provenance locates that definition; it does not identify the kind. The same kind continues through an aligned edition while the candidate range and two-part distinction continue; a material change to either calls for another kind.
 
-To apply this definition establish what the system actually did. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. While they are unavailable, leave a judgement under a defined applicable rule `unknown`. Use A.6.F if the source hides the claims behind *function*.
+To apply this definition, match the readings to the pump and inspection and trace their use in the judgement returned. A team might have taken fresh readings but sent a judgement copied from the previous inspection. Recover a missing predicate under A.6.RCD (`missing-governor`) or seek the missing decisive facts. If the rule applies, leave the answer `unknown` only while the missing facts could change it (§4.1). For a rule that requires the team to take readings, proof that it took none already rules the team out. Use A.6.F if the source hides the claims behind *function*.
 
 The description says the kind concerns pump-condition inspection and does not denote repair. It may cite pump-inspection capability conditions or an inspection Method when a receiving Work claim needs them. Its boundary says that an inspection report is an episteme used through evaluation, evidence, source, or publication relations, not a system-role holder.
 
@@ -216,7 +216,7 @@ The description makes `PumpInspectorSystemRole` recognizable. It does not say th
 
 `PatternReview-2026-Reviewer-KindSignature-v2` states the current condition. The PatternReview source locates that definition; it does not identify the kind. The same kind continues only while the candidate range and substantive-review distinction continue under aligned editions.
 
-This criterion requires evidence that the system made the comparison and returned the judgement. A prior appointment alone leaves both open. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
+This criterion requires evidence that the system made the comparison and returned the judgement. To check this, follow the reasons in the returned review back to the scales and the claims assessed. For attribution, use drafts, work records or witness accounts to check who made the comparisons and returned the judgement. If someone else sent it, establish whose judgement they were delivering and whether delivery counted as a return by that system. A prior appointment alone leaves both open. Compare A.2’s JournalReview case, where the criterion asks whether the candidate can supply the judgement. A candidate can satisfy that condition before doing this review. If a required predicate lacks a definition, return `missing-governor` under A.6.RCD. For missing facts apply §4 to the remaining evidence.
 
 Alice's classification under that kind, any review appointment she holds, any dated review Work she performs, and any report used as evidence remain four separate claims. This compact description names none of their occurrence identities.
 
@@ -245,13 +245,13 @@ RBAC *role* often names a permission grouping. If the current claim concerns per
 | Description as kind admission | A card is treated as if it constituted the local kind. | Establish the kind under A.2 with C.3; keep F.4 for its description. |
 | Description as classification | “The card lists Alice, so Alice is a reviewer.” | Test Alice in this situation against the applicable `KindSignature`. If it requires actual review, establish that performance. |
 | Description as assignment | “The inspector is assigned” appears without an exact holder, kind, direct species, and assignment occurrence. | Use A.2.1; keep F.4 for description of the kind. |
-| Description as capability proof | “ReviewerSystemRole can verify formal models.” | Put capability under A.2.2; F.4 may cite the requirement. |
-| Description as Method | The description contains a procedure. | Move the procedure to Method or MethodDescription patterns. |
+| Description as capability proof | “ReviewerSystemRole can verify formal models.” | Use A.2.2 to assess the holder. The description in F.4 may cite the ability needed for the work. |
+| Description as Method | The description of who qualifies substitutes for an account of how to do the work. | Explain the procedure under its Method or MethodDescription. Keep any membership condition that requires using it. |
 | Description as Work evidence | A card is cited as proof that review occurred. | Recover the exact `U.Work` occurrence and evidence relation. |
-| Episteme as system-role holder | A report, standard, dataset, theorem, dashboard, or publication is said to hold a role. | Recover the exact evidence, source, standard, requirement, publication, status, or assurance relation. |
+| Episteme as system-role holder | A report, standard, dataset, theorem, dashboard or publication is treated as a holder because of its use as an episteme. | Recover the particular use. For a system such as a deployed display, check classification and any assignment separately. |
 | Status-template fusion | A status, permission, or evidence standing becomes another kind-description branch. | Use the direct status, policy, permission, or evidence relation. |
 | Relation position as system role | “The subject role in this relation …” | Recover participant meaning, `SlotKind`, `ValueKind`, and `RefKind` under A.6.RSIR and A.6.5. |
-| Bridge by label | Shared spelling, or a changed practice or source, is treated as proof of kind sameness or difference. | Compare the exact C.3 definitions first. Reuse one kind when its candidate domain and operative distinction continue; identify two only when those distinctions differ. Use C.3.3 only when a relation between two exact kinds obtains. Use F.9 only for an actual relation between distinct F.17 local-sense cells. |
+| Bridge by label | Shared spelling, or a changed practice or source, is treated as proof of kind sameness or difference. | Compare the exact C.3 definitions first. Check the candidate domain, membership distinction and continuity rule. If the kind continues, reuse it. For a proposed correspondence between distinct kinds use C.3.3. For a relation between distinct local meanings use F.9. |
 
 ### F.4:9 - Consequences
 
@@ -289,7 +289,7 @@ Reopen F.4 when A.2, C.3, A.2.1, A.2.5, A.2.7, A.15, A.6.5, A.6.RSIR, C.2.1, F.9
 
 **Builds on.** A.2, C.3, C.3.2, A.6.5, A.6.RSIR, A.7, C.2.1, E.10.ROLE, E.10.D2, and E.24.
 
-**Coordinates with.** A.2.1, A.2.2, A.2.5, A.2.7, A.15, A.15.1, A.15.2, F.5, F.9, F.10, F.14, F.15, F.18, and direct evidence, status, source, publication, requirement, permission, responsibility, and assurance relations.
+**Coordinates with.** A.2.1, A.2.2, A.2.5, A.2.7, A.15, A.15.1, A.15.2, F.5, F.9, F.10, F.14, F.15, F.18, and direct evidence, status, source, publication, permission, responsibility, and assurance relations. For the use of a clause see §7.3 and F.18:4.2d.
 
 **Constrains.**
 
@@ -310,7 +310,7 @@ Reopen F.4 when A.2, C.3, A.2.1, A.2.5, A.2.7, A.15, A.6.5, A.6.RSIR, C.2.1, F.9
 | `CC-F4-05` | Are classification and assignment handled separately under C.3.2 and A.2.1? |
 | `CC-F4-06` | Are capability claims handled under A.2.2? |
 | `CC-F4-07` | Are Method, plan, and Work claims handled under A.3, A.15, and their direct neighbors? |
-| `CC-F4-08` | Are evidence, source, standard, requirement, publication, assurance, status, permission, and responsibility claims sent to exact direct relations? |
+| `CC-F4-08` | Are evidence, source, standard, publication, assurance, status, permission, and responsibility claims sent to exact direct relations? Where a clause is cited, is its use clear and any claim that it governs this work justified separately? |
 | `CC-F4-09` | Are bare-*role* participant, declaration, interface, and representation uses recovered through E.10.ROLE and A.6.RSIR? |
 | `CC-F4-10` | Are durable public names handled through F.18 and actual cross-local relations handled through C.3.3 or F.9 according to their endpoints? |
 | `CC-F4-11` | Are missing neighboring values left `unknown`, unresolved, not asserted, or not current rather than forced into the card? |
@@ -321,10 +321,10 @@ Prefer:
 
 - “description of the local kind currently named `ReviewerSystemRole`; JournalReview-2026 locates the definition”;
 - “candidate-system admission is established under A.1; classification and any assignment are separate”;
-- “capability requirement cited by the description”;
-- “Method requirement cited by the description”;
+- “the description specifies which models the inspector has to be able to check”
+- “the description cites the inspection method specified for this assignment”
 - “review report used as evidence for this claim”;
-- “standard used as a requirement source”; and
+- “the cited clause of the specified edition supplies the criterion for this inspection”; and
 - “relation position declared by this `SlotSpec`.”
 
 Avoid as live Tech vocabulary:

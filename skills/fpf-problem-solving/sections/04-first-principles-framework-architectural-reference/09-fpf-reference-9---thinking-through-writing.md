@@ -2,13 +2,13 @@
 
 Writing can help obtain an understanding as well as make its grounds inspectable. Putting claims beside one another, making a relation explicit or trying a provisional formulation can reveal a distinction that conversation or memory had left unclear. The useful result may be a better question, an alternative worth considering, a reasoned decision or a precise limit on what is known.
 
-Choose the written form by the work it should help perform. When the subject is unclear, compare the relevant statements and what each would imply; use the difference to develop the question. When choosing, keep the alternatives and grounds comparable. When another participant must continue or a premise may change, retain enough of the subject, reasoning and conditions to recover the affected conclusion. Revise the form if it hides the distinction that this work needs.
+Choose the written form by the work it should help perform. When the subject is unclear, compare the relevant statements and what each would imply. With just one statement, follow the work it describes. Which different things or events could the same words refer to? Use any difference in what you would have to establish or do to frame the question. When choosing, keep the alternatives and grounds comparable. When another participant must continue or a premise may change, retain enough of the subject, reasoning and conditions to recover the affected conclusion. Revise the form if it hides the distinction that this work needs.
 
 Conversation, memory, chat logs, sketches or tool outputs can suffice for immediate work. Addressable records become useful when delegation, review, reuse, publication, AI assistance or delay requires durable access. An exploratory note can help develop the subject even when it does not constitute one episteme under C.2.1. A filled card can be an episteme; its selected layout can serve as a publication form under E.24.PUB. The claims and their form of expression remain different objects.
 
 Written forms support different reasoning actions. For example:
 
-- developing a problem card can turn an initial complaint into a formulation whose subject, constraints and unresolved relations later work can use;
+- on a problem card, follow a complaint to what someone cannot do or establish, or what doing it costs them. Say why it matters, what they need to accomplish under the actual constraints and how to tell whether the difficulty is resolved. Record any question about the work, its purpose or the connections you still have to establish (C.22.2);
 - a TaskSignature makes an accepted problem usable by later eligibility, acceptance, and method-family selection without selecting the method or planning the work inside the problem record;
 - a comparison frame makes explicit what is being compared, by which characteristics and under which conditions;
 - declaring a CharacteristicSpace makes its selected characteristics and Scales recoverable before their values are used in an evaluation or comparison;

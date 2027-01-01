@@ -50,7 +50,7 @@ A Concept-Set row under F.7 displays established comparison content; the row doe
 
 A SystemRoleKindDescription under F.4 describes a particular system-role kind identified independently. Recover any continuity of the named value, description episteme, or F.17 UnifiedTermRow under its own rule. Changed identity-bearing claims require the corresponding later object or episteme.
 
-If meaning changes, first apply that subject rule and settle the later naming use under F.18. Split or merge only for one-to-many or many-to-one changes in senses or rows. A one-to-one revision needs its own revision or replacement decision under the subject rule. Preserve the earlier meaning and read-path; when that decision is missing, stop the dependent continuity claim.
+If meaning changes, first apply that subject rule and use F.8 to decide what naming work is needed. Use F.18 for a durable designation. Split or merge only for one-to-many or many-to-one changes in senses or rows. A one-to-one revision needs its own revision or replacement decision under the subject rule. Preserve the earlier meaning and read-path; when that decision is missing, stop the dependent continuity claim.
 
 > **Keep aliases local.** Compare the exact `<ReferenceScheme, LocalSenseClaim>` projections. A different projection opens F.9 only when a current semantic correspondence is needed. Establish the relation and any bounded-use claim separately. Decide what the receiving use may rely on. A shared name establishes none of them.
 
@@ -64,7 +64,7 @@ If meaning changes, first apply that subject rule and settle the later naming us
 
 ### F.13:6 - Solution — Continuity
 
-Use the least-committing continuity relation that tells the truth after recovering the subject's identity or change under its own rule.
+For a question about earlier usage, read the passage with its original definitions, instructions and exceptions (F.0.1). If several readings fit, try what each would let the reader infer or do then. Keep those supported by the original account and leave any remaining ambiguity open (§12.3) before applying a current label. An author's use of a word can be clear even if the claim made with it is doubtful. For continuity with a later name, recover the subject's identity or change under its own rule and choose the weakest relation that answers the question. Establish which choice took effect, where and when (§4).
 
 #### F.13:6.1 - Continuity relations (normative meanings)
 
@@ -78,7 +78,7 @@ Use the least-committing continuity relation that tells the truth after recoveri
 
 3. **`splits(label_old ⇒ {label_A, label_B})`** — one earlier label gives way to distinct labels for previously combined senses or rows.
    *Use when:* The designation decision distinguishes uses F.3 has recovered or comparisons F.7 requires separately. Preserve a comparison that still needs both meanings.
-   *Effect:* Deprecate the old label for new writing and retain a disambiguating read-path. Neither new label is asserted to continue the whole earlier meaning.
+   *Effect:* Deprecate the old label for new writing and show which clues in the earlier passage and its circumstances identify the intended sense. Retain any unresolved alternatives (§12.3). Neither new label is asserted to continue the whole earlier meaning.
 
 4. **`merges({label_A, label_B} ⇒ label_new)`** — several labels are consolidated for one recovered naming use.
    *Use when:* The local label uses have the same scheme, local-sense claim and use, with the same governed value where applicable; or two F.7 rows are duplicate displays of the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion.
@@ -88,7 +88,7 @@ Use the least-committing continuity relation that tells the truth after recoveri
    *Use when:* The label misleads and no single successor preserves its earlier use.
    *Effect:* Keep a warning for historical reading and point to the relevant meanings or rows. A known single successor for an unchanged meaning belongs to rename, not retirement.
 
-**Meaning-change boundary.** These five label relations do not exhaust changes to the things being named. For a one-to-one changed criterion, recover the revision or replacement under the subject's rule, preserve the exact earlier claim, and settle the later name under F.18. If the governing continuity decision is unavailable, state that missing decision instead of inventing a split or merge.
+**Meaning-change boundary.** These five label relations do not exhaust changes to the things being named. For a one-to-one changed criterion, recover the revision or replacement under the subject's rule, preserve the exact earlier claim, and use F.18 for any durable successor name. If the governing continuity decision is unavailable, state that missing decision instead of inventing a split or merge.
 
 A needed relation between different semantic projections is a separate F.9 question.
 
@@ -123,7 +123,7 @@ A needed relation between different semantic projections is a separate F.9 quest
 
 *Illustrative premise:* A local state-space control vocabulary has independently established the same scheme, sense and use for **“control output”** and **“actuation”**. This premise requires source-local recovery in a real application; the words alone are insufficient.
 **Relation:** `aliases("control output" ↔ "actuation")`.
-**Effect:** Keep the distinct expression-bearing cells and one historical read-path. New text uses the locally selected preferred expression **“actuation”**.
+**Effect:** Keep the distinct expression-bearing cells and the link readers need from either expression to the other. New text uses the locally selected preferred expression **“actuation”**.
 
 #### F.13:9.3 - Split of a muddled local sense (Enactment)
 
@@ -135,7 +135,7 @@ Legacy label **“process”** was used to mean both **“collaboration”** and
 #### F.13:9.4 - Merge duplicate comparison rows
 
 Suppose the two Concept-Set rows labelled **“DBaaS”** and **“Database-Service”** display the same named comparison or use, exact entries, independently established relations, losses, basis and receiving-use conclusion. They are duplicate displays; combining them asserts no new sameness among their entries.
-**Relation:** `merges({"DBaaS","Database‑Service"} ⇒ "Database‑Service")`.
+**Relation:** `merges({"DBaaS","Database-Service"} ⇒ "Database-Service")`.
 **Effect.** A reader following an earlier reference to the comparison row under “DBaaS” can find it under “Database-Service” using the retained alias and its effective date. Any proposal to use the two names interchangeably for services themselves requires the meanings and grounds for that separate use.
 
 #### F.13:9.5 - Not a rename: Cross‑context temptation (forbidden)
@@ -150,12 +150,12 @@ Temptation: “Let’s rename *process* to *activity*.”
 | #       | Anti‑pattern               | Symptom in texts                                                      | Why it harms thinking                                          | Remedy (conceptual move)                                                                                                         |
 | ------- | -------------------------- | --------------------------------------------------------------------- | -------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
 | **A1**  | **Cross‑context rename**      | “Let’s rename *process (BPMN)* to *activity (PROV)*.”                 | Erases Context boundaries; hides loss; violates locality.         | **Do not rename across semantic contexts.** Keep both labels; test any needed F.9 relation and its bounded-use claim with current reliance. CL remains optional.              |
-| **A2**  | **Retroactive rewrite**    | Old passages silently updated to new names.                           | Breaks provenance; misleads readers about what was meant then. | **Non‑retroactivity.** Past texts stand; add **read‑paths** via `renames/aliases`; attach **epoch notes** when helpful.          |
+| **A2**  | **Retroactive rewrite**    | Old passages silently updated to new names.                           | Breaks provenance; misleads readers about what was meant then. | **Non‑retroactivity.** Past texts stand; add **read‑paths** under the applicable continuity decision (§6.1); attach **epoch notes** when helpful.          |
 | **A3** | **Alias flood** | Long lists of unused synonyms. | Obscures the preferred current designation. | Keep the main presentation economical and preserve the historical aliases needed to recover actual uses. |
 | **A4**  | **Paint‑over rename**      | Rename used where the sense changed.                             | Confuses continuity with revision; hides splits.               | Recover the changed meaning under its subject rule, preserve the earlier claim, then settle the later name. Split or merge only when those relations hold.                |
 | **A5**  | **Global alias**           | One catchy word reused as alias in several Contexts.                     | Creates a pseudo‑global dictionary; invites category errors.   | **Local aliases only.** Recover each local meaning and keep aliases within one exact naming use. Use F.9 only for a needed semantic correspondence.                  |
-| **A6**  | **Euphemism treadmill**    | Frequent cosmetic renames (“modernising” labels) with no gain.        | Cognitive noise; readers lose confidence in names.             | Apply the **Same‑sense test**. If gain is marginal, **do nothing**; if clarity improves materially, one **`renames`** is enough. |
-| **A7**  | **Grandfather everything** | Never deprecate confusing legacy labels.                              | Drags ambiguity forward; blocks sharper distinctions.          | When a label misleads and has no single successor, **`retires`** with a short **pointer note** to Contexts/rows.              |
+| **A6**  | **Euphemism treadmill**    | Frequent cosmetic renames (“modernising” labels) with no gain.        | Cognitive noise; readers lose confidence in names.             | Apply the **Same‑sense test**. Follow an effective naming rule. For an optional rename, weigh the gain against learning, migration and upkeep (F.8 §4). |
+| **A7**  | **Grandfather everything** | Never deprecate confusing legacy labels.                              | Drags ambiguity forward; blocks sharper distinctions.          | Record a justified split when distinct successors have been chosen for the old uses. For withdrawal without a successor, record `retires` and point to the relevant meanings or rows.              |
 | **A8**  | **Row drift via rename**   | Concept‑Set row is relabeled while its membership silently changes.   | Hides that the set changed; breaks Cross‑context alignment.       | Recover the changed F.7 comparison content and its earlier/later displays. Rename only when the displayed comparison and receiving use are unchanged; split or merge only when warranted.                             |
 | **A9**  | **Bridge‑by‑alias**        | Using an alias to hint two Contexts are “the same.”                      | Asserts correspondence without testing the meanings or proposed use.                          | **No Cross‑context aliasing.** If similarity matters, test the proposed **Bridge** under F.9 and state the result. Keep the labels separate.                         |
 | **A10** | **Acronym absolutism**     | Treating acronyms as preferred labels everywhere (“SLO” in any Context). | Obscures Context‑specific senses; hurts didactics.                | Choose the preferred designation for this naming use under F.5. Use the expansion when it helps readers recognize the meaning, and retain the acronym as a local alias when readers need it.            |
@@ -170,13 +170,13 @@ Temptation: “Let’s rename *process* to *activity*.”
 * **Before:** An illustrative local service-objective description used **“SLO”** (plain “target”), and older texts also used **“service target”** for the same locally recovered meaning.
 * **Move:** `renames("SLO" → "service‑level objective")` (Context: ITIL). Keep `aliases("service target" ↔ "service‑level objective")`.
 * **Why:** The example assumes the same scheme, local-sense claim and use. Retain each expression's exact cell and the later naming settlement; SOSA/SSN labels are unchanged.
-* **Pay‑off:** Runtime **Observations** (SOSA) are later compared to **service‑level objective** clauses (ITIL) without Cross‑context aliasing.
+* **Pay‑off:** Compare the results of the runtime **Observations** (SOSA) with what the **service‑level objective** clauses (ITIL) require, after matching the measure, population and period (F.12). Each term keeps its local meaning.
 
 #### F.13:11.2 - Sys‑CAL × LCA‑CAL — separating *execution* vs *actuation*
 
 * **Contexts:** *IEC 61131‑3 (run)*; *state‑space control texts (design)*.
 * **Temptation:** Rename **“task execution”** to **“actuation”** “to sound control‑ish”.
-* **Diagnosis.** In the two passages being compared, one expression identifies a program run and the other the control output it produces. The same run can return the output or fail before returning it. A rename would erase a difference on which the reader’s report depends.
+* **Diagnosis.** In the two passages being compared, one expression identifies a program run and the other the control output it produces. One run of the program may return the output and another may fail before doing so. A rename would erase a difference on which the reader’s report depends.
 * **Move:** **No rename.** Keep the labels. Establish any actual Work-to-signal production or output relation under the pattern for that relation, following F.11. Add F.9 only when a separate semantic correspondence between the particular local senses is needed. Then keep the bounded-use claim and reliance separate.
 * **Pay-off.** The reader can distinguish a running program from its control output. To claim that plant writers have changed their usage, compare what their earlier and later texts actually say.
 
@@ -185,14 +185,14 @@ Temptation: “Let’s rename *process* to *activity*.”
 * **Contexts:** *OWL 2 (types, design)*; *SPEM 2.0 (methods, design)*.
 * **Issue:** A row labeled **“Class”** tried to absorb **“WorkProductKind”** by a `renames`.
 * **Diagnosis.** Here *Class* can apply to classes of people as well as classes of things made. *WorkProductKind* groups work products. Expressing such a category as a class can be useful, but replacing either term with the other would change what the reader could include.
-* **Move:** Reject the rename. If the team adopts distinct labels for the two meanings formerly sharing one, record `splits("class" ⇒ {"type‑class","work‑product‑category"})`. Preserve the earlier reading path and any comparison that needs both.
+* **Move:** Reject the rename. If the team adopts distinct labels for the two meanings formerly sharing one, record `splits("Class" ⇒ {"type‑class","work‑product‑category"})`. Preserve the earlier reading path and any comparison that needs both.
 * **Pay-off:** Later descriptions can cite the exact local meaning they use. Any SystemRoleKindDescription still describes its independently recovered system-role kind under F.4; a source-cell pointer does not establish that kind.
 
 #### F.13:11.4 - Enactment × KD‑CAL — replacing a misleading metaphor
 
 * **Context:** *BPMN 2.0 (design)*.
 * **Legacy:** Team jargon **“heartbeat”** used for a **timer event**. Newcomers confuse it with **sensor heartbeats** (KD‑CAL).
-* **Move:** `renames("heartbeat" → "timer event")` for the team’s unchanged BPMN timer-event meaning. Keep a local historical read-path; the sensor-liveness use remains a different local meaning.
+* **Move:** `renames("heartbeat" → "timer event")` for the team’s unchanged BPMN timer-event meaning. Check what an old instruction tells the reader to wait for. A timer can expire even when the sensor sends no report. Keep the historical link to the timer meaning where that reading holds. A sensor-liveness report has its own meaning.
 * **Pay-off.** In the revised vocabulary the reader can tell a timer event from a sensor-liveness report. Whether teams have adopted the designation is a question about their actual usage.
 
 #### F.13:11.5 - Concept‑Set row refactor after duplicate comparison is established
@@ -220,7 +220,7 @@ Under the same conditions, a legacy expression may remain a read-path to `pref(t
 
 #### F.13:12.3 - Split detection
 
-When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. When those grounds leave two meanings open, report both. The reader may still act if the same action is warranted under either reading.
+When the naming decision now separates senses or rows previously covered by one label, record the split and prefer the precise later labels. Use the old passage and its circumstances to distinguish them where possible. Report any readings still possible and what follows under all of them. Check whether the reader can justify the proposed action and give any further explanation required.
 
 #### F.13:12.4 - Merge admission
 
@@ -268,14 +268,14 @@ All Part C patterns when editions shift; all examples and tutorials when teachin
 
 ### F.13:14 - Migration notes (conceptual playbook)
 
-1. **Recover the same meaning and use first.** Distinguish the expression from its exact cell and governed value. Use `renames` only for unchanged meaning and use; recover any subject change before settling the later name.
+1. **First check whether meaning and use stayed the same.** Distinguish the expression from its exact cell and governed value. Use `renames` only for unchanged meaning and use; recover any subject change before settling the later name.
 2. **Keep aliases local.** Different semantic projections open F.9 only for a needed correspondence; the difference itself establishes no Bridge.
 3. **Choose for the audience.** When proposing a new name under F.5, explain which actual reading difficulty it would resolve. An observed improvement in recognition requires a comparison with the previous form under relevant reading conditions.
 4. **Keep useful read-paths.** Preserve the legacy expressions readers need to interpret historical or continuing uses; keep unused synonyms out of the main presentation.
 5. **Keep historical reading clear.** For a rename, point from the legacy label to its preferred successor. For retirement without a single successor, point to the relevant meanings or rows.
 6. **Rows before names.** If a rename request coincides with a shift in what the row covers, **refactor rows** (F.7) first, then choose labels.
 7. **Edition changes.** Compare the affected definitions. When meaning changes, recover the revision, replacement, split, merge or retirement and preserve the earlier claim. If the source adopted a new designation with scheme, local sense, named subject and use unchanged, record that change and retain the historical alias where readers need it. The new edition establishes its designation even when the audience preferred the old one.
-8. **Teach the delta.** In primers, show a **mini table** with legacy → preferred pairs only where readers will encounter both.
+8. **Teach the delta.** Where readers will encounter both uses, show how to read the older wording. A table can help with several changes. Preserve any split or uncertainty.
 
 ### F.13:15 - Acceptance tests (SCR/RSCR — concept‑level)
 

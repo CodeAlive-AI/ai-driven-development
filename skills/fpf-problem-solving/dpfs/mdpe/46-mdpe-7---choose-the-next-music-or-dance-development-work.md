@@ -25,9 +25,9 @@ For selected work, identify the intended result, performer, resources, permissio
 Use `A.15.7` when new facts change the next action within work already under way by an identified method. Use the existing result of a domain choice directly when it answers the question. Other useful entry points follow.
 
 - Use `MDPE.8` when the practice subject or question needs identification.
-- Use `MDPE.9`, `C.18` or the direct method when the task is to generate alternatives.
+- Use `MDPE.9`, `C.40` or the direct method to generate alternatives. Use `C.18` to recover what was generated or retained.
 - Use an applicable `C.11 OptionSet`, domain rule and choice already made when they supply the answer.
-- For planning or tool calls after a choice, use `A.15.2` or `C.24`.
+- Use `A.15.2` for planned work and `C.24` to plan tool or service calls once the action is fixed.
 - Use `MDPE.15` to carry out or investigate a selected local change.
 - Use `C.36` or the relevant domain method to establish cultural recognition, transmission, retention or loss.
 
@@ -119,7 +119,7 @@ Use an adequate existing result directly. Seek a missing contribution when the a
 
 #### MDPE.7:4.3 - Identify the options for this decision
 
-For a current decision, identify the proposals and assess whether the decision holder can select or test them under the actual conditions. Identify any requirement a proposal fails or any feasibility question that remains open. To examine an earlier choice, establish which options were then available or considered and which remain unknown. Typical work options include the following.
+If no work has yet been proposed, start with what someone hopes to achieve, for instance at the next rehearsal. Walk through it with the people and means available. Where would a contribution be missing, arrive too late or limit what the participants could do? Try changing who supplies it, when or how. For a current decision, check what the chooser can select or test. For each proposal, trace what it would let the participants do. Look for ways it could fail or breach a commitment and say what remains uncertain (§§4.1–4.2). To examine an earlier choice, establish which options were then available or considered and which remain unknown. Typical work options include the following.
 
 - continue or vary creation Work;
 - investigate a specific uncertainty through performance, an existing observation or a feasible trial,
@@ -155,11 +155,11 @@ Use `A.19.CPM` for a needed formal comparison. Preserve binding constraints, tie
 
 #### MDPE.7:4.5 - Apply or recover the rule for choosing
 
-Apply or recover the `ChoiceRule` for this comparison. A feasible option can lose to keeping the programme. If preferences leave a trade-off open, identify it and who can decide. Possible outcomes under `C.11` include the following.
+For a current choice, apply the agreed `ChoiceRule`. If none is fixed, identify which outcomes matter most to the chooser. Use their stated priorities or ask where a gain could justify a loss. Exclude options that cannot work or would violate a binding condition (§4.4). Compare what the remaining options would achieve and displace in light of those priorities. For a past choice, look for the rule then in force and the decision maker’s reasons. Several rules can favour the same winner. A new comparison alone cannot show how the earlier choice was made. A feasible option can lose to keeping the programme. If preferences leave a trade-off open, identify it and who can decide. Possible outcomes under `C.11` include the following.
 
-- **Choose now.** Select one feasible option or the permitted set of tied options when further inquiry would not justify its cost.
+- **Return the supported choice or set.** Apply the agreed rule. If asked for all nondominated options, keep each feasible option for which no other feasible option does at least as well on every criterion and better on one. Trade-offs need not be ties. For a tie, apply the agreed rule for choosing one or returning several. For a single choice, establish what resolves any remaining trade-off and who may decide. If missing evidence could change the requested set or choice, give only the supported result and identify the gap.
 - **Reject the current set.** Each available option fails at least one binding requirement for the occasion. A required permission or confirmation that cannot be obtained in time can settle this decision while playability remains open. Identify a different question if further work is wanted.
-- **Probe again.** A feasible observation could identify a different preferred option, establish which options meet the requirements or affect whether to reject the set. Its attainable contribution justifies the full burden.
+- **Probe again.** Carry out required checks or report the obstacle. A feasible additional observation could change which option is preferred, establish eligibility, justify rejecting the set, or clarify the grounds you must give. Compare its attainable contribution with the full burden.
 - **Another question is current.** Identify what must be resolved, such as generating candidates, planning, performing the work or establishing cultural continuation, and the method suited to that question.
 
 Explain which musical or movement qualities, effects on participants, feasible alternatives, timescale, cultural uncertainty or resource limits mattered to the result. Give the substance and conditions of any practitioner judgement the comparison relies on.
@@ -173,7 +173,7 @@ Distinguish the recommendation or choice from authority to make it and from the 
 - Permission or non-prohibition under `A.2.8.PER` for the relevant action, separately from decision authority and the ability to perform.
 - The work and result envisaged, and separate evidence for any actual occurrence.
 - A `U.WorkPlan` under `A.15.2` when planning is required.
-- A tool or call plan under `C.24` when that planning is needed.
+- A plan under `C.24` for any tool or service calls that need arranging once the action is fixed.
 
 Some conditions may already have been met before the choice. A valid choice can also leave necessary permission or provision outstanding.
 
@@ -237,7 +237,7 @@ In the [constructed social-dance and live-music application](48-mdpe-application
 
 Two dancers perform one Urban Kiz phrase fluently together. In the trial, partner readability declines under the reported faster-tempo and denser-floor conditions. The result establishes what happened to this pair under these conditions. A general class or party involves other partners and conditions.
 
-The teacher or school can compare a varied-partner trial, a cue repair at a slower tempo, an advanced branch and a teaching format for lower floor density. It can reject all proposed options for the crowded floor if none meets the requirement. Identify the dancers' contribution, venue and relevant practitioner population. Use `System` for a community or arrangement only when its organization warrants that kind. Select another partner trial when it is feasible and its expected effect on the choice justifies time, effort and displaced practice.
+The teacher or school can compare a varied-partner trial, a cue repair at a slower tempo, an advanced branch and a teaching format for lower floor density. For the crowded floor, specify what partners need to notice and how soon they must respond. Reject all the proposals for that use only on grounds that rule out each of them (§4.5). Identify the dancers' contribution, venue and relevant practitioner population. Use `System` for a community or arrangement only when its organization warrants that kind. Select an optional partner trial when it is feasible and its expected contribution to the finding or choice justifies time, effort and displaced practice.
 
 The observations and decision conditions are stipulated for this example.
 
@@ -248,9 +248,9 @@ uses for different outputs can motivate another project's comparison, while leav
 broader dancer preferences open. `MDPE.9:4.1` shows how to adapt it when needed. Identify
 any locally selected branches, their intended uses and the evidence of availability.
 
-To select a dancer trial that uses the branch now, establish access to its output, a capable and permitted performer and whichever model, interface and configuration the named use requires. If a condition is missing, a feasible repair or reconstruction can itself be selected. Compare its required material, rights, skills, costs and expected result. A surviving description can support a proposal without establishing the branch's present usability. Reject the set if none of the available options meets the requirements.
+To select a dancer trial that uses the branch now, establish access to its output, a capable and permitted performer and whichever model, interface and configuration the named use requires. If the trial cannot proceed, identify what blocks it. You can consider a feasible repair or reconstruction in its own right. Compare its required material, rights, skills, costs and expected result. A surviving description can support a proposal without establishing the branch's present usability. Reject the set only if every option fails for this use (§4.5). Distinguish a missing fact about playability from permission or confirmation that cannot be obtained by a binding deadline.
 
-The project team or other holder decides within its established authority. Making a release available, transmission and cultural recognition each need grounds from the relevant work. A model score that would leave the performer-facing comparison unchanged need not delay the choice.
+The project team or other holder decides within its established authority. Making a release available, transmission and cultural recognition each need grounds from the relevant work. An optional model score need not delay the choice if it would change neither the comparison for the performers nor any grounds the team has to provide.
 
 #### MDPE.7:5.4 - Shimon: the team chooses a configured trial; the robot performs it
 
@@ -262,7 +262,7 @@ For a selected trial, identify the robot configuration, tempo, observer's task, 
 
 Across occasions at their event, organizers observe a social-dance variant less often than before. They consider declaring it lost or launching a restoration programme. Their records establish a change in appearances at that event. A claim of population loss needs evidence from that population. A local restoration proposal can identify the work, providers and authority it would require.
 
-If the question is whether the practice continued, use an adequate finding or investigate the relevant population through `MDPE.19`. If the decision concerns this event, the organizers can recommend or choose to continue or retire their local arrangement within their authority. A further test, observation of a receiver or local experiment is a separate option whose expected contribution must justify its full burden and be feasible. A broader restoration needs the parties, resources and authority that work depends on. Establish wider adoption from what actually happens.
+If the question is whether the practice continued, use an adequate finding or investigate the relevant population through `MDPE.19`. If the decision concerns this event, the organizers can recommend or choose to continue or retire their local arrangement within their authority. Meet any separate testing commitment or report the obstacle. For an optional test, observation of a receiver or local experiment, check feasibility and compare the expected gain with the full burden. A broader restoration needs the parties, resources and authority that work depends on. Establish wider adoption from what actually happens.
 
 #### MDPE.7:5.6 - Constructed choice: a useful available trial costs too much for this use
 
@@ -287,7 +287,7 @@ Use an existing decision or a suitable direct artistic, rehearsal, teaching, eve
 | **Founder or expert authority** | Artistic contribution or skill is treated as authority to decide. | Establish the actual decision right and identify who gave advice. Permission to implement concerns a separate action. |
 | **Institutional-source bias** | Attention from a university, the press, platform, contest or archive is treated as evidence of all practice value. | Identify what the source actually establishes and use appropriate evidence or qualified expert judgement for the intended use. |
 | **Cultural control** | A project decision is reported as binding an entire practitioner population. | Identify the holder's authority and use evidence of wider reception and practice when that is the claim. |
-| **Analysis bias** | Every missing result triggers another study. | Probe only when an obtainable observation can change the choice and its contribution warrants cost, delay and displaced work. |
+| **Analysis bias** | Every missing result triggers another study. | Retain required checks. For an optional probe, ask whether an obtainable observation could improve the answer, its grounds or the choice enough to justify cost, delay and displaced work. |
 
 ### MDPE.7:7 - Conformance Checklist
 
@@ -302,7 +302,7 @@ Use an existing decision or a suitable direct artistic, rehearsal, teaching, eve
 | **CC-MDPE7-07 — Authority separation** | Choice, recommendation, authority, permission, consent, commitment, planning, and Work remain distinct. |
 | **CC-MDPE7-08 — Intended work** | For a selected activity, identify its intended result and the performer, method and conditions it requires, including anything still to be arranged. Use evidence of actual work for any claim that it occurred. |
 | **CC-MDPE7-09 — Cultural boundary** | Claims about transmission, recognition, selection, retention, spread or loss use evidence at the stated scale. |
-| **CC-MDPE7-10 — Probe discipline** | For a proposed optional probe, its result is obtainable and could improve the decision enough to justify its full burden. A past inquiry can be reported and evaluated on the grounds then available. |
+| **CC-MDPE7-10 — Probe discipline** | For a proposed optional probe, its result is obtainable and could improve the decision or the finding and grounds owed enough to justify its full burden. A past inquiry can be reported and evaluated on the grounds then available. |
 | **CC-MDPE7-12 — Practical return** | The reader can recover the recommendation, authorized decision, earlier choice or limit that answers the question, and any conditions for acting or revisiting it. |
 
 ### MDPE.7:8 - Common Failures and Repairs
@@ -314,7 +314,7 @@ Use an existing decision or a suitable direct artistic, rehearsal, teaching, eve
 | “The artist decides.” | The creator, performer, developer and holder of authority may differ. | Establish who decided or can decide and the scope of that authority. Identify who performed when attributing work. Identify an assignment where the attribution depends on it. |
 | “The robot chose its next development.” | Autonomous performance establishes the robot's action within that task. | Identify the actual chooser and grounds for any claimed development authority. |
 | “The community wants this.” | The statement leaves the relevant members, representation and grounds unclear. | Establish whose views or decisions the available evidence represents. Use an appropriate inquiry for a remaining question that warrants it. |
-| “More data would help.” | A useful observation may still cost more than it contributes. | Compare the expected effect on the choice with full effort, delay and displaced activity. Use the best supported decision or limit when further inquiry is unwarranted. |
+| “More data would help.” | A useful observation may still cost more than it contributes. | For optional work, compare the expected contribution to the finding, its grounds or the choice with full effort, delay and displaced activity. Use the best supported decision or limit when further inquiry is unwarranted. |
 | “The decision is the plan.” | Selecting, committing, planning and performing are distinct activities. | Give the established choice. If implementation requires a plan, use the appropriate planning method. |
 | “Next means the next lifecycle stage.” | Work can recur, overlap or stop. | Relate the choice to the particular holder, question, period and conditions. |
 
@@ -322,7 +322,7 @@ Use an existing decision or a suitable direct artistic, rehearsal, teaching, eve
 
 A practitioner can relate different types of evidence to a bounded choice and distinguish a performer's skill, a recommendation, the holder's decision and subsequent work. A qualified estimate can support a choice where its grounds and limits are known.
 
-The comparison takes time, and a missing right, capability, safe option or observation can limit what can be decided. Exclude questions whose answers would not affect the comparison. A record may establish a former choice even when its implementation conditions no longer hold.
+The comparison takes time, and a missing right, capability, safe option or observation can limit what can be decided. Set aside optional questions whose answers cannot affect the comparison or what you must establish about it. A record may establish a former choice even when its implementation conditions no longer hold.
 
 ### MDPE.7:10 - Rationale
 
@@ -351,7 +351,7 @@ Statements drawn from mutable web sources refer to 26 August 2026. Reconsider a 
 - Use `MDPE.16` when availability, the value of a stepping stone, a repair or grounds for removal affect the options or their comparison.
 - Use `MDPE.15` to carry out a feasible selected change or examine what happened to a previously selected change, including an unsuccessful attempt. Identify who decided and who could implement it, with relevant assignment, permission, capability and resources. For a claim about actual implementation, use its performance evidence.
 - Use `A.2.8` for obligations and prohibitions, `A.2.8.PER` for permission and non-prohibition, `E.10.ROLE` for ambiguous role language, `A.2.1` for a real assignment of a specified kind and `F.6` for attribution of dated work under it. Use the governing rule for the decision right or `A.6.RCD` for a needed but missing rule. A recommendation may use the same comparison. To establish an authorized decision, identify the actual choice and the authority to make it.
-- Use `A.15.2` for a needed work plan, `C.24` for tools or calls and `A.15.1` for the occurrence of subsequent work.
+- Use `A.15.2` for a needed work plan, `C.24` for planning tool or service calls once the action is fixed and `A.15.1` for the occurrence of subsequent work.
 - Use `C.36` and `MDPE.17`–`MDPE.20` for questions about reception or cultural development. For project work, establish the limits of the decision holder's authority.
 
 ### MDPE.7:End

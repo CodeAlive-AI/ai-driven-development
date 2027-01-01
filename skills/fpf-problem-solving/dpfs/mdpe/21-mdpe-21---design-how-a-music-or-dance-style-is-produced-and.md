@@ -75,7 +75,7 @@ or MDPE.1 to clarify it. Change a figure, instrument or setting. What must parti
 
 #### MDPE.21:2.2 - Recover the current reproduction architecture
 
-For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. Trace the conditions for reuse when the question concerns recurrence.
+For a historical question, trace the performance to the conditions that made it possible. To assess what a current or proposed arrangement permits, use the rules and provision that apply to the occasions in question. A rule excluding improvisation can settle whether an improvised entry is admissible before anyone submits one. If performances rely on the same performers, providers or equipment, check when and under what conditions the shared contribution is available. For recurrence, start at the later performance. Follow one needed response back to the material or encounter that could teach it and the occasions that could keep it in use. Check rehearsal records or ask the performers what reached them, what they practised and where they used it. The questions below help locate missing contributions. Use the methods in §7 for the ones you need.
 
 | Architecture concern | Practical question |
 | --- | --- |
@@ -119,7 +119,7 @@ Identify the relation at issue. State its observed consequences or what the desi
 
 #### MDPE.21:2.4 - Compare consequential architecture candidates
 
-When a comparison is needed, compare materially different arrangements that bear on the question, including the current one where relevant. Develop another candidate when its possible contribution could change the conclusion. If an option cannot meet a required condition, use that finding in the comparison. The following directions can help locate alternatives.
+When a comparison is needed, compare materially different arrangements that bear on the question, including the current one where relevant. Develop another candidate when its possible contribution could change the conclusion. If an option cannot meet a required condition, use that finding in the comparison. For a first proposal, take a contribution that is missing or at risk (§2.3). Look for a person or tool that can supply it and a time and place the performer can use it. Follow that change into the next performance to find what else must change with it. The following directions can help locate alternatives.
 
 | Candidate emphasis | Change considered | What it may reveal |
 | --- | --- | --- |
@@ -194,7 +194,7 @@ teacher-minutes. Both already have the cue-response exercises and observation me
 | Short clinic followed by extended shared practice | One teacher would lead the cue task while the other observes, then both would support rotating-partner practice. The 120 minutes comprise 20 for setup and warm-up, 20 for cue work, 60 for shared practice, 10 for review and 10 for changeovers. | More receiving interaction with changed partners, less protected time for examining an individual difficulty in responding to a cue. |
 | Two teaching stations followed by a receiving attempt | Groups would rotate between cue-response work and guided improvisation, each with one teacher, then join the receiving attempt. The 120 minutes comprise 20 for setup and warm-up, two station blocks of 35, 10 for the receiving attempt, 10 for review and 10 for changeovers. | More individual feedback and a controlled return to the whole interaction, with 10 minutes of final shared practice and more coordination. |
 
-Both arrangements fit the room and teacher time. Check which pairings will still be unfamiliar after six weeks of rotation.
+Both arrangements fit the available room and teaching time. Establish whose response to an unfamiliar partner the trial is to test and when. Specify which prior experience together would count as familiarity for this task. For each of those dancers, check encounters so far and the planned rotations. List willing partners who would still qualify at the test. Try the pairings together, without using a dancer twice at the same time. Reserve a workable set or revise the plan if the trial would run short.
 The school initially chooses the short clinic. Its priority is more receiving practice, and
 the teachers expect the cue task to fit the 20-minute block. The school accepts less protected
 feedback time and keeps the station arrangement available. It will reconsider the choice if
@@ -258,7 +258,7 @@ result includes reproduction across variants, performers, conditions or generati
 
 | Source or practice line | Contribution used here | Boundary |
 | --- | --- | --- |
-| [FPF `C.36 — Cultural Evolution and Cultural-Evolution Engineering`](../../sections/09-part-c---kernel-extension-specifications/93-c-36---cultural-evolution-and-cultural-evolution-engineering.md) | General distinctions between a local intervention and distributed generation, transmission, recognition, selection, retention and loss. | Use music and dance sources for the domain methods, cases and representative evidence. |
+| [FPF `C.36 — Cultural Evolution and Cultural-Evolution Engineering`](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md) | General distinctions between a local intervention and distributed generation, transmission, recognition, selection, retention and loss. | Use music and dance sources for the domain methods, cases and representative evidence. |
 | Music-and-Dance eco-evo-devo synthesis (unpublished source note) | Hypotheses and cases concerning development, ecology, recognition, selection, memory, conflict and the formation of new practice wholes. | Use evidence of the relevant practice for claims about prevalence or whether an arrangement works. |
 | [Vanchurin et al., *Toward a theory of evolution as multilevel learning*](https://doi.org/10.1073/pnas.2120037119) | A model of learning-like dynamics across scales and effects from higher to lower scales. | Applying the model to cultural or engineering work is a hypothesis whose suitability must be established for the proposed use. |
 | [Mauch et al., *The evolution of popular music: USA 1960–2010*](https://doi.org/10.1098/rsos.150081) | A method for classifying styles from audio features at scale, applied to harmonic and timbral change in 17,094 songs from the US Billboard Hot 100 between 1960 and 2010. | Establish how a particular practice is produced, taught, performed, recognized or retained from evidence about that practice. |

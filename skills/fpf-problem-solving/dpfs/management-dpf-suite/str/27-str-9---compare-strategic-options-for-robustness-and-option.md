@@ -33,7 +33,7 @@ Compare each option against the stated criterion or protected condition. When th
 
 Identify the strategic subject, current configuration, option or alternatives, horizon, criterion and protected conditions. Use existing accounts of the options and their conditions when they fit. STR.6 can supply missing alternatives and STR.8 can identify supported conditions and gaps. Apply a common question to the alternatives being compared.
 
-Distinguish an option excluded by a current condition from one with a low expected benefit or an unresolved premise. Required permission is an eligibility question; uncertain demand is a consequence question. Leave an unestimated effect open.
+Distinguish an option excluded by a current condition from one with a low expected benefit or an unresolved premise. Check when a required permission must be in force. Estimate how demand would affect the outcome and whether it could also breach a condition of the offer, such as a limit on waiting time. Leave an unestimated effect open.
 
 Use a qualified PSDA.9 robustness account when it already covers the relevant configuration and variation. Strategy adds the effect on direction, commitment timing, capability and future exercise. Check the horizon and configuration before transferring a result.
 
@@ -65,7 +65,7 @@ Compare the attainable addition with the current arrangement. Include the cost o
 
 #### STR.9:4.4 - Find holding regions and meaningful reversals
 
-Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter; changing one input at a time can miss them.
+Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter. For a claim about the whole range, state what has to hold throughout, such as meeting a deadline, recovering the cost or retaining an advantage over a rival. Check every case or show why the cases or bounds used cover the rest. Where later action depends on what happens, check that the people responsible can choose in time using what they will then know (STR.4 §4.5). A failure at one permitted combination can defeat the claim even when varying each input alone reveals none.
 
 Separate the uncertain input, such as future demand, from the response created by a particular service or resource arrangement. If a central-input estimate could hide a material nonlinear response, use PSDA.9 section 4.3.1's paired test or reuse a sufficient qualified analysis. Carry back the response values, tested domain, threshold result and limits on extrapolation. Equal weights describe the test. Event probabilities need a separate basis, and two arrangements can respond differently to the same demand.
 
@@ -76,6 +76,8 @@ A new beneficiary, criterion or horizon may define a different comparison rather
 #### STR.9:4.5 - Price the ability to decide later
 
 For a staged or retained option, identify who could exercise it, any observation needed first, its expiry and the time required to respond. If futures still look alike when action is due, compare what the same available move gives in each. Determine what must remain available and what carrying it displaces.
+
+Compare the same preparation with and without the chance to learn, where both arrangements are possible. Which later choice can the information improve? Now keep the information fixed and vary the reservation or permission. Which action becomes possible? If either change alone would achieve little, try both together. Perhaps the only gain from waiting is the chance to use a forecast, and the forecast would come too late to use without the reservation. Count the gain from combining them once.
 
 Compare the retained flexibility with a serious immediate-commitment or continuation alternative. Include monitoring, coordination, switching and temporary exposure where they matter. An informative signal arriving after a contract becomes irreversible cannot preserve that decision.
 
@@ -99,7 +101,7 @@ All facts in this case are constructed. SensorCo can sustain its current device 
 
 Two prospective customers may discuss a bounded paid service trial next quarter at a price ceiling, subject to agreement and permitted use. Four funded internal days before the next Board consideration can complete costing and specify a possible trial. They could instead improve device diagnostics.
 
-SensorCo compares spending the next four days on service preparation, which could inform the twelve-month choice, with spending them on device diagnostics.
+SensorCo compares spending the next four days on service preparation, which could inform the twelve-month choice, with spending them on device diagnostics. Each row below gives the advice if the relevant condition is known in time to allocate the days. If the team will learn it later, evaluate each proposed allocation across the possibilities still open. If the team could wait to decide, include that course and its cost ([STR.4 §4.5](22-str-4---construct-scenarios-for-strategic-choices.md#str445---return-the-usable-set-and-its-limits)).
 
 For the exit comparison, assume that orderly exit and device continuation both satisfy the protected-service requirement under the three conditions below. The supplied comparison for this twelve-month decision includes the exposure avoided, net disposal proceeds, the best attainable use of released resources and any later consequence material to the choice. Under the Board's criterion, exit's supported advantages are outweighed by the continuing device contribution forgone and the full customer-transition burden.
 
@@ -107,11 +109,11 @@ For the exit comparison, assume that orderly exit and device continuation both s
 | --- | --- | --- |
 | Commoditization continues and an accountable-service opportunity remains attainable | Preparation can establish whether a relevant service arrangement is economically plausible; diagnostics improve the viable current direction but do not answer that question | Prefer the bounded preparation at the Board's accepted four-day sacrifice; keep the twelve-month service direction open |
 | Purchasing freezes throughout the horizon, preventing a useful paid trial | The trial was the only useful continuation for the proposed preparation. Device work supports existing obligations | Prefer device-only continuation and retain the four days for diagnostics |
-| Data reuse is restricted | A permitted customer-local service might still be possible, while cross-customer licensing requires its own right | Continue preparation only if an attainable determination leaves a relevant permitted option; otherwise prefer device continuation |
+| Data reuse is restricted | A permitted customer-local service might still be possible, while cross-customer licensing requires its own right | Compare the value of preparation with the device improvement if a permitted local offer remains possible. If every offer is blocked, prefer devices on the assumptions below. |
 
-The Board supplied this trade-off. Restrictions can coincide with a purchasing freeze. Even with permission, check what the estimate could still change before giving up four days. Licensing is not currently selectable without its required reuse right. Under the supplied whole-consequence comparison, continuation is preferable to exit. Reopen that comparison if an exit benefit, transition burden, continuing contribution or protected-service condition changes enough to reverse it; continuation need not become infeasible for exit to become preferable.
+The Board supplied this trade-off. Restrictions can coincide with a purchasing freeze. Even with permission, check what the estimate could still change before giving up four days. Here [the right to reuse data could be confirmed only after applications close](36-str-application-1---app-str-01---choose-sensorco-s-response.md#strapplication12---frame-the-uncertainty-and-preserve-a-serious-rival). That timing excludes licensing for this horizon. If confirmation could come in time, bring licensing back into the comparison before selecting a direction. Under the supplied whole-consequence comparison, continuation is preferable to exit. Reopen that comparison if an exit benefit, transition burden, continuing contribution or protected-service condition changes enough to reverse it. Exit could become preferable while device provision remains feasible.
 
-Costing can also settle the service question. If no relevant permitted configuration can cover delivery cost at attainable customer terms, the recommendation is device continuation without a trial. A bound covering all relevant configurations can rule them out despite an unknown cost. Seek the cost if the answer could improve the choice enough to warrant the effort.
+Costing can settle the comparison without a trial. Apply [STR.7 §5.1](25-str-7---decide-whether-and-how-to-experiment-while-preservin.md#str751---sensorco-can-obtain-a-sufficient-negative-answer-without-a-trial) on terms attainable for the proposed twelve-month service. A bound covering all permitted configurations can favour device continuation despite an unknown cost. Seek that cost if the answer could improve the choice enough to warrant the effort. Suppose the only decisive finding would arrive after the team had to release the provider’s slot. Compare the cost of extending that reservation with the decisions that could then change. If the finding could still guide an internal service, losing the slot forecloses only the provider route for that date.
 
 Later capacity arithmetic answers another question. A proposed 78-person-day configuration fits the 80-day ceiling including protected service and reserve. Strategic merit and delivery capability require supporting evidence of their own. Of the six available days of platform work, two preserve device-compatible interfaces and instructions, postponing a two-day service-diagnostic enhancement. That is the cost of the fallback through the first staged decision. It differs from the four-day device improvement forgone in the present preparation choice.
 
@@ -187,7 +189,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 **The average winner.** Good mean performance hides failure of a required condition. Separate eligibility from the comparison among eligible options.
 
-**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. Test the materially different mechanism that could reverse the choice.
+**Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. What did all three assume about demand, supply or when you would learn of a change? Try changing one shared assumption on its own where that is possible. Also test combinations the conditions allow. If one change requires another, carry both through the comparison. Where would the option fail or another become preferable (§§4.4–4.5)?
 
 **Free option value.** The fallback requires maintained interfaces and scarce support that the plan omits. Include them or state the option's expiry.
 
@@ -197,7 +199,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 The recipient can use the conditions under which an option is acceptable, any supported preference or reversal, and the cost of keeping a later choice available. These results can guide a recommendation or a further inquiry when either is needed.
 
-The result can remain set-valued or conditional. Its limits can follow from the model, evidence or an unsettled value rule. It can still support a bounded current commitment.
+Several options may remain in contention, or the answer may depend on a condition still to be established. Its limits can follow from the model, evidence or an unsettled value rule. It can still support a bounded current commitment.
 
 ### STR.9:10 - Rationale
 
@@ -207,7 +209,7 @@ The current configuration matters because a strategic addition interacts with wh
 
 ### STR.9:11 - SoTA-Echoing
 
-**How should strategy compare commitments under deep uncertainty?** The robust-decision and adaptive-pathway methods discussed in [Lempert and colleagues' 2024 analysis](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1380054/full) use consequential information even at lower confidence to identify conditions of failure and feasible adaptations. Sections 4.2–4.5 apply this to strategic options. The serious rival is a qualified expected-value comparison, retained when its model and probabilities suffice. The source concerns climate assessment and methods, not evidence that one corporate strategy will succeed.
+**How should strategy compare commitments under deep uncertainty?** The robust-decision and adaptive-pathway methods discussed in [Lempert and colleagues' 2024 analysis](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1380054/full) use consequential information even at lower confidence to identify conditions of failure and feasible adaptations. Sections 4.2–4.5 apply this to strategic options. The serious rival is a qualified expected-value comparison, retained when its model and probabilities suffice. The source concerns climate assessment and methods, not evidence that one corporate strategy will succeed. In §4.5 varying the reservation and the information separately and then together can reveal that we need both. Use the simpler comparison of two complete courses when the choice does not require separating their contributions.
 
 PSDA.9 supplies the operational tests of holding regions, reversals and adaptive limits, including the bounded paired-response check when a central input conceals nonlinear exposure. A compatible existing test can supply the result for the same comparison. C.11.CRC supplies the finite configuration-relative contribution when an isolated score or marginal-rate argument misses interactions and indivisibility. This changes section 4.3 and the separate treatment of SensorCo's preparation, capacity and fallback costs.
 

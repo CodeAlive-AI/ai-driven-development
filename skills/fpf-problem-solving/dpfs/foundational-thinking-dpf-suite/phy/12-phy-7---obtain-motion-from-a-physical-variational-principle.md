@@ -40,7 +40,7 @@ These choices can change the resulting motion. A missing velocity-dependent inte
 
 State the consequence needed and the physical situation it concerns. Choose the retained participants, interactions and regime. PHY.5 helps decide which physical detail matters.
 
-Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Select the one appropriate to the question.
+Recover an applicable variational principle from the physical theory, or propose one with a stated physical basis and conditional use. Identify what it assigns to a history and what property the realized history is required to have. A stationary action, minimum energy at equilibrium and a dissipative variational rule impose different conditions. Try to move a retained part in a way its supports allow. Trace which forces would act and what energy could pass to the surroundings. Compare these contributions with those the principle includes. A test for a resting configuration can leave the response to a sudden release entirely open.
 
 For a smooth classical configuration history `q(t)`, a common form is
 
@@ -52,7 +52,7 @@ If the action or its physical grounds are missing, identify the interaction or a
 
 #### PHY.7:4.2 - Construct the histories and their action
 
-Choose coordinates or fields that represent the retained physical configuration. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
+Try varying one position or orientation at a time, moving the connected parts as the constraints require. Use the settings you can vary independently as candidate coordinates. Try to reconstruct the configuration from them, including any choice between branches. For a distributed system try a field of local values. State how they recover the physical quantities needed by the question. Include the time dependence of that recovery: for a position `r=F(q,t)`, velocity is `r_dot=F_q*qdot+F_t`. The second term describes motion of the chosen mapping, such as a moving support.
 
 For a classical mechanical description with the appropriate conservative interactions, construct kinetic energy from those velocities and potential energy from the interactions, then use `L=T-V`. Check the interaction rather than infer this form from the word *energy*. A velocity-dependent coupling, a dissipative interaction or an eliminated environment can require another term or another principle.
 
@@ -67,6 +67,8 @@ Specify the interval, endpoint conditions, constraints and regularity used in th
 The endpoint values used to derive an equation need not be known future observations. Fixing them in the variation removes its endpoint contribution. After deriving the local evolution equation, an initial-value use supplies compatible initial position and velocity; it does not add a guessed final position as another condition.
 
 Distinguish position constraints from restrictions on velocity that cannot be integrated into position constraints. For such a restriction, varying entire constrained histories and requiring zero work of ideal reactions on selected instantaneous virtual displacements can give different equations. A *virtual displacement* here is a comparison of configurations at one fixed time used to state that reaction condition. Obtain the reaction or allowed-variation rule from the physical constraint model before using either construction.
+
+At a fixed time consider the work of each interaction on all allowed virtual displacements. For point forces and a linear space of variations it suffices to use a basis. For each force form its scalar product with the virtual displacement of its point of application. Add these contributions, expressing all displacements through the same independent variations. Their coefficients give the generalized forces on those variations. Zero power along the actual motion tests only one velocity. Dropping an interaction requires zero contribution on all the variations used, or accounting for it elsewhere.
 
 For example, an ideal reaction model for `A(q,t)*qdot+b(q,t)=0` may prescribe zero reaction work on displacements satisfying `A*delta_q=0`. Generalized forces Q are defined by their virtual work, `delta W=Q dot delta_q`. The Lagrange-d'Alembert equations then have the form `d/dt(L_qdot)-L_q=Q+A^T*lambda`, together with the velocity constraint; here Q contains the other forces and `lambda` determines the reactions. This result uses the ideal-reaction premise. Simply putting the velocity constraint into an action with a multiplier is a different construction and need not reproduce it. Use PHY.6 when the balance and reaction description is the sufficient route.
 
@@ -98,7 +100,7 @@ When an interaction changes, revise its action term or force contribution. When 
 
 Equivalent expressions can describe the same motion. In the ordinary fixed-endpoint principle, adding `dF(q,t)/dt` changes the action only by endpoint values, so it preserves the interior equations. A use with different endpoint freedoms must also carry the changed boundary term. Distinguish this redescription from introducing another physical interaction.
 
-If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Seek additional physical evidence only where its possible result could alter the decision or action; a useful conditional derivation can be used within its stated limits.
+If a computed consequence fails, locate whether the fault is the physical principle, admissible comparison, mathematical derivation or obtaining procedure. B.5.MPC.R provides the combined return. Use a conditional derivation within its limits. Obtain any required evidence. Seek more if what it could establish about the explanation or choice justifies the effort.
 
 ### PHY.7:5 - Archetypal Grounding
 
@@ -118,7 +120,7 @@ Varying theta with fixed temporal endpoints gives
 
 `m*l^2*theta_ddot+m*g*l*sin(theta)=0`.
 
-For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. It can be recovered from the physical acceleration if a later question concerns the rod load.
+For `l=1 m`, `g=10 m/s^2` and initial `theta=pi/6`, the angular acceleration is `-5 rad/s^2`. The radial reaction need not be solved to obtain that consequence. For the rod load project the force balance towards the pivot. Gravity contributes `-m*g*cos(theta)`, so the inward force from the rod must be `m*l*theta_dot^2+m*g*cos(theta)`. We still need the speed at that angle.
 
 **Changed support.** Prescribe a horizontal pivot position X(t). The physical position becomes `x=X(t)+l*sin(theta)` while y is unchanged. Differentiating the complete position gives
 

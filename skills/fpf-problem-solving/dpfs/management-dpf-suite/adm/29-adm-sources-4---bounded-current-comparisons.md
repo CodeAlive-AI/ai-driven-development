@@ -12,9 +12,9 @@
 
 [Goth, Catala-Perez and Hedderich's 2025 shared-service cost review][SSC] is used through its author-institution abstract. Its qualified concern about weak or unclear company-wide financial baselines limits a general administrative-cost-reduction claim in ADM.15. A claim about savings in a particular service needs a suitable cost baseline.
 
-[REL]: ../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/05-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md
+[REL]: ../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/12-a-6-rel---relation-obtaining-and-individuation-distinguish-o.md
 [PER]: ../../../sections/05-part-a---kernel-architecture-cluster/17-a-2-8-per---granted-permission-exercise-and-non-prohibition.md
-[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/84-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
+[MWA]: ../../../sections/09-part-c---kernel-extension-specifications/87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md
 [EW]: ../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/07-b-1-5-ew---recover-how-constituent-actions-enact-encompassin.md
 [OPS]: ../ops/_index.md
 [OCE]: ../oce/_index.md

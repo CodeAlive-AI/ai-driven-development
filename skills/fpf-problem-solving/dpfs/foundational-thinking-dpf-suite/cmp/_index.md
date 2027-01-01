@@ -101,7 +101,7 @@ You can ask an assisting agent, “Explain this and give me your comments in the
 
 Start with an admitted event containing a sender identifier, message identifier and content. Suppose sender identity is supplied reliably, events arrive once in order, and a notification operation is available. An interpreter can read a description such as `If(SenderIs(Vasya), Notify, AddToDigest)`: test the supplied identifier and perform the selected action. CMP.12 derives the meaning of those constructors and their composition. Defining the description as data also permits a later tool to translate or analyze rules.
 
-The word *immediate* introduces a further obligation. Decide whether the receiver needs an eventual response, a bound after receipt, or a bound after the message was sent. The last bound also depends on message transport. An interpreter that selects the correct action does not establish any of these timing guarantees by itself. C.29.3 connects computational operations to an actual executor and readout; the receiving work supplies the useful deadline and the consequences of missing it.
+Find out what the recipient means by *immediate*. Check separately what, if anything, the service promises and which event starts the clock. Decide whether the receiver needs an eventual response, a bound after receipt, or a bound after the message was sent. The last bound also depends on message transport. Start from what the recipient must still be able to do. Work back through that action to find when notice could still help. Allow time for delivery and recognition. Check whether reaching the limit exactly is too late. Check whether the service records dispatch, receipt or actual display. An interpreter that selects the correct action does not establish any of these timing guarantees by itself. C.29.3 connects computational operations to an actual executor and readout; the receiving work supplies the useful deadline and the consequences of missing it.
 
 Now the transport may repeat a message. Re-executing `Notify` can duplicate an external effect, even if rule evaluation is a pure function. A message identifier and retained delivery state can support a changed operation, but recording before or after sending leaves different crash cases. CMP.14 develops the interaction and failure conditions; the Readme's retry case below shows why a repeated logical request needs a different argument from a cached function result. CMP.10 helps select storage only after the required identity and retention conditions are known. Deleting delivery state after an arbitrary interval cannot preserve a promise covering later repetitions.
 
@@ -117,7 +117,7 @@ This one use can involve an interpreted description, learned behavior and an int
 - **Start with:** [CMP.15 - Compose Independent Extensions of Data Variants and Operations](23-cmp-15---compose-independent-extensions-of-data-variants-and.md). Use CMP.12 when the interpretation itself still needs construction; use CMP.14 when shared state or changes during execution affect the result.
 - **Stop or return:** Keep a sufficient closed design when independent extension adds no useful freedom. A new required pair, changed meaning or changed dispatch rule reopens the affected composition.
 
-For example, one extension supplies lexical `Let` and its evaluation, while another supplies free-variable analysis for the old arithmetic forms. Combining the modules leaves `FreeVariables(Let)` to be written. The bound name is removed from the body's free names, but not from the value expression's free names. CMP.15:5 derives this joining rule and shows both an executable assembly and a typed alternative. Successful registration alone cannot establish that meaning.
+For example, one extension supplies nonrecursive lexical `Let` and its evaluation, while another supplies free-variable analysis for the old arithmetic forms. Combining the modules leaves `FreeVariables(Let)` to be written. The binding covers only the body. Remove the bound name from the body's free names before combining them with the free names of the value expression. CMP.15 §4.3 derives the rule. Section 5.1 identifies where it is needed, and §§5.2–5.3 show an executable assembly and a typed alternative. Successful registration alone cannot establish that meaning.
 
 ### CP-TRANSLATION-SCOPE - A translation works on test inputs; which executions does it preserve?
 
@@ -129,7 +129,7 @@ For example, one extension supplies lexical `Let` and its evaluation, while anot
 
 For example, the source computes `(x + 1) * (x - 2)` with unbounded integers. The target uses unsigned 8-bit arithmetic, wrapping modulo 256. CMP.12 specifies evaluation and translation: evaluate each operand in order, pop the right operand before the left, and append the expression's result without changing an existing stack prefix. At `x = 5`, both executions produce 18. That test does not establish correspondence for other inputs.
 
-Suppose the allowed integers satisfy `2 <= x <= 16`. CMP.13 can compute ranges at the expression's intermediate steps: `x + 1` lies in `[3,17]`, `x - 2` in `[0,14]`, and their product in `[0,238]`. These ranges cover every source execution under the stated input condition. No arithmetic intermediate overflows the target range. This discharges the arithmetic premise of CMP.12's correspondence argument; it does not replace the argument about operand order and preservation of the stack.
+Suppose the allowed integers satisfy `2 <= x <= 16`. CMP.13 can compute ranges at the expression's intermediate steps: `x + 1` lies in `[3,17]`, `x - 2` in `[0,14]`, and their product in `[0,238]`. These ranges cover every source execution under the stated input condition. No arithmetic intermediate overflows the target range. This discharges the arithmetic premise of CMP.12's correspondence argument. The code must also preserve operand order and earlier stack entries. It needs three free stack entries at its peak (CMP.12 §5.1).
 
 Now allow `x = 17`. The source returns 270 and the target 14. The changed range calculation warns that wrapping is possible; this concrete execution establishes a mismatch. Return to CMP.12 to choose wider arithmetic, retain a justified input restriction, or explicitly change the intended arithmetic. Do not “repair” the analyzer by removing a real input. For a different abstract warning, CMP.13 checks the proposed execution against the original computation. If reconstruction establishes that a lost distinction produced an impossible path, refine that distinction; failure to resolve a path is not proof that it is impossible.
 
@@ -173,7 +173,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [CMP.Reference:1 - Problem frame and the algorithmic difficulty](01-cmp-reference-1---problem-frame-and-the-algorithmic-difficul.md) (64 lines)
 - [CMP.Reference:2 - Forces that shape the construction](02-cmp-reference-2---forces-that-shape-the-construction.md) (13 lines)
 - [CMP.Reference:3 - The methods and their connections](03-cmp-reference-3---the-methods-and-their-connections.md) (38 lines)
-- [CMP.Reference:4 - Worked connection - One best selection becomes every best selection](04-cmp-reference-4---worked-connection---one-best-selection-bec.md) (28 lines)
+- [CMP.Reference:4 - Worked connection - One best selection becomes every best selection](04-cmp-reference-4---worked-connection---one-best-selection-bec.md) (30 lines)
 - [CMP.Reference:5 - Use checks, assumptions and recurring failures](05-cmp-reference-5---use-checks-assumptions-and-recurring-failu.md) (25 lines)
 - [CMP.Reference:6 - Consequences and Architectural Rationale](06-cmp-reference-6---consequences-and-architectural-rationale.md) (18 lines)
 - [CMP.Reference:7 - Shared sources, alternatives and relations](07-cmp-reference-7---shared-sources-alternatives-and-relations.md) (20 lines)
@@ -181,25 +181,25 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Part A - Construct an algorithm
 
-- [CMP.1 - Solve One Problem through Another or Transfer a Limit (Computational Reduction)](09-cmp-1---solve-one-problem-through-another-or-transfer-a-limi.md) (231 lines)
-- [CMP.2 - Derive a Recursive Procedure from a Problem Decomposition](10-cmp-2---derive-a-recursive-procedure-from-a-problem-decompos.md) (173 lines)
-- [CMP.3 - Share and Schedule Repeated Subcomputations](11-cmp-3---share-and-schedule-repeated-subcomputations.md) (190 lines)
-- [CMP.4 - Construct Computational Search with Justified Exclusions](12-cmp-4---construct-computational-search-with-justified-exclus.md) (210 lines)
-- [CMP.5 - Bound an Optimum or Recover a Feasible Candidate through a Relaxed Problem](13-cmp-5---bound-an-optimum-or-recover-a-feasible-candidate-thr.md) (171 lines)
+- [CMP.1 - Solve One Problem through Another or Transfer a Limit (Computational Reduction)](09-cmp-1---solve-one-problem-through-another-or-transfer-a-limi.md) (233 lines)
+- [CMP.2 - Derive a Recursive Procedure from a Problem Decomposition](10-cmp-2---derive-a-recursive-procedure-from-a-problem-decompos.md) (184 lines)
+- [CMP.3 - Share and Schedule Repeated Subcomputations](11-cmp-3---share-and-schedule-repeated-subcomputations.md) (200 lines)
+- [CMP.4 - Construct Computational Search with Justified Exclusions](12-cmp-4---construct-computational-search-with-justified-exclus.md) (237 lines)
+- [CMP.5 - Bound an Optimum or Recover a Feasible Candidate through a Relaxed Problem](13-cmp-5---bound-an-optimum-or-recover-a-feasible-candidate-thr.md) (173 lines)
 - [CMP.6 - Derive an Iterative Computational Update from Local Information](14-cmp-6---derive-an-iterative-computational-update-from-local.md) (248 lines)
-- [CMP.7 - Construct a Learner from Examples and Feedback](15-cmp-7---construct-a-learner-from-examples-and-feedback.md) (206 lines)
+- [CMP.7 - Construct a Learner from Examples and Feedback](15-cmp-7---construct-a-learner-from-examples-and-feedback.md) (210 lines)
 
 ### Part B - Control error and computational cost
 
-- [CMP.8 - Construct an Approximate Computation with Controlled Error](16-cmp-8---construct-an-approximate-computation-with-controlled.md) (179 lines)
-- [CMP.9 - Construct a Randomized Estimator or Sampling Procedure](17-cmp-9---construct-a-randomized-estimator-or-sampling-procedu.md) (189 lines)
-- [CMP.10 - Choose a Computational Representation for Its Access and Update Operations](18-cmp-10---choose-a-computational-representation-for-its-acces.md) (180 lines)
+- [CMP.8 - Construct an Approximate Computation with Controlled Error](16-cmp-8---construct-an-approximate-computation-with-controlled.md) (181 lines)
+- [CMP.9 - Construct a Randomized Estimator or Sampling Procedure](17-cmp-9---construct-a-randomized-estimator-or-sampling-procedu.md) (191 lines)
+- [CMP.10 - Choose a Computational Representation for Its Access and Update Operations](18-cmp-10---choose-a-computational-representation-for-its-acces.md) (200 lines)
 - [CMP.11 - Derive a Computational Lower Bound from Indistinguishable Inputs](19-cmp-11---derive-a-computational-lower-bound-from-indistingui.md) (201 lines)
 
 ### Part C - Interpret, transform and compose computations
 
-- [CMP.12 - Construct an Interpreter or a Meaning-Preserving Translation](20-cmp-12---construct-an-interpreter-or-a-meaning-preserving-tr.md) (212 lines)
-- [CMP.13 - Construct a Computational Abstraction for the Property Being Asked](21-cmp-13---construct-a-computational-abstraction-for-the-prope.md) (188 lines)
+- [CMP.12 - Construct an Interpreter or a Meaning-Preserving Translation](20-cmp-12---construct-an-interpreter-or-a-meaning-preserving-tr.md) (249 lines)
+- [CMP.13 - Construct a Computational Abstraction for the Property Being Asked](21-cmp-13---construct-a-computational-abstraction-for-the-prope.md) (194 lines)
 - [CMP.14 - Compose Interacting Computations through Their Required Observations](22-cmp-14---compose-interacting-computations-through-their-requ.md) (227 lines)
-- [CMP.15 - Compose Independent Extensions of Data Variants and Operations](23-cmp-15---compose-independent-extensions-of-data-variants-and.md) (455 lines)
-- [CMP.16 - Construct Computational Units and Operations for a Required Whole](24-cmp-16---construct-computational-units-and-operations-for-a.md) (245 lines)
+- [CMP.15 - Compose Independent Extensions of Data Variants and Operations](23-cmp-15---compose-independent-extensions-of-data-variants-and.md) (459 lines)
+- [CMP.16 - Construct Computational Units and Operations for a Required Whole](24-cmp-16---construct-computational-units-and-operations-for-a.md) (247 lines)

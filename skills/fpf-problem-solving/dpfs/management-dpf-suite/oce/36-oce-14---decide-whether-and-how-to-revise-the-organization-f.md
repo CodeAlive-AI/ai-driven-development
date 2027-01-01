@@ -43,9 +43,9 @@ One consequential result can justify examining a relation. Establish stronger gr
 
 #### OCE.14:4.1 - Recover what can be revised now
 
-Name the relation or condition, its participants, the contribution it supports and the evidence of its current state. Separate an obtaining arrangement from a selected but unrealized design. If only a proposal is being changed, the result remains a revised proposal until a proper owner decides and the applicable conditions take effect.
+Name the relation or condition, its participants, the contribution it supports and the evidence of its current state. Separate an obtaining arrangement from a selected but unrealized design. A revised proposal can be selected by those with the relevant decision rights. Identify any further acts needed for their decisions to take effect and check separately what has been put into use.
 
-Recover the present problem, relevant observations and limits, accepted commitments, affected parties and hard constraints. Ask which current premise is defeated or uncertain. “Performance is down” is too broad if the actual issue is one support interval that now overlaps a service obligation.
+Recover the present problem, relevant observations and limits, accepted commitments, affected parties and hard constraints. Work back from the intended use and any affected commitment to find out who would need what and when. Compare those needs with the current assignments, permissions and available means (OCE.2). A mismatch can expose a failed assumption. A missing record may leave it open. “Performance is down” is too broad if the actual issue is one support interval that now overlaps a service obligation.
 
 Identify the owner and scope of the contemplated decision, including its effective period. A manager's assignment authority, a provider's commitment, a safety acceptance and a member body's ballot decision can be separate. An old approval may not cover a new holder, a different configuration or a later term.
 
@@ -97,7 +97,7 @@ Reuse the common preparation and qualified participant or provider results in bo
 
 Carry non-negotiable conditions separately from trade-offs. An organization owner cannot waive clinical, safety, legal, labor, privacy or financial conditions merely because the organization alternative looks attractive. Use the applicable professional result or obtain a missing required determination from its qualified source.
 
-Use C.11 after the options, chooser and comparison basis are defined. The result may be a choice, rejection of the set, further probe or reroute. A probe also needs its own permission, exposure and recovery conditions; choosing to investigate does not authorize arbitrary live work.
+When a commitment must hold even if a reply comes late, work back from the deadline through each alternative, including handover and recovery. Check whether finishing at the limit counts. Allow for any earlier booking or notice. Check what the chooser can tell before waiting would rule out a needed alternative. Look for one action or preparation that leaves a feasible continuation in every case still indistinguishable then. Include the possibility of no reply where the work allows it. Repeat at the next choice. Use C.11 after the options, chooser and comparison basis are defined. The result may be a choice, rejection of the set, further probe or reroute. A probe also needs its own permission, exposure and recovery conditions; choosing to investigate does not authorize arbitrary live work.
 
 Request stronger evidence where its attainable result could improve the grounds for the choice or change its permitted scope or outcome enough to justify the work. For example, an actual double allocation can justify a scheduling repair without proving the overall causal effect of the organization design. If the choice depends on that effect, obtain the appropriate causal and domain evaluation result.
 
@@ -166,7 +166,7 @@ Now remove one supplied condition: protected service coverage is not available. 
 
 **Compare the work of obtaining this revision.** If the ordinary operating review has already delivered the middle-row decision with current coverage, substitute, authority and accepted loss, use it. Complete any outstanding allocation acts, integration, service protection and observation that the decision requires.
 
-For a different starting condition, suppose the conflict and manual recovery are qualified, but the substitute's compatibility with current obligations has not yet been established. The receiving question is a permissible support disposition for the next two weekly releases, retaining the release contribution where feasible while protecting service. Competent current management can already answer it by using manual recovery for those two cycles and reconsidering the hybrid repair at the next ordinary allocation review. That decision meets the requirement for the two upcoming releases.
+For a different starting condition, suppose the conflict and manual recovery are qualified, but the substitute's compatibility with current obligations has not yet been established. The receiving question is a permissible support disposition for the next two weekly releases, retaining the release contribution where feasible while protecting service. Competent current management can already answer it by using manual recovery for those two cycles and reconsidering the hybrid repair at the next ordinary allocation review. That decision settles how to provide support for the two releases. The participants still have to secure any outstanding allocations and perform the checks and handovers.
 
 | Way of obtaining and using the disposition over those two cycles | Work and consequence to compare |
 | --- | --- |
@@ -187,9 +187,9 @@ After an authorized decision-maker supplies a current decision, use OCE.6 to est
 
 #### OCE.14:5.3 - Protective action before causal attribution
 
-A hospital's qualified safety owner supplies a current requirement to pause one organization-flow trial under a stated patient-protection condition. The available waiting-time comparison has changed case mix and cannot attribute an overall effect.
+Suppose the hospital’s qualified safety lead, acting within the assigned authority, has ordered a pause in one trial of a change to patient flow. The order identifies the patient protection at stake and when it applies. The available waiting-time comparison has changed case mix and cannot attribute an overall effect.
 
-OCE.14 can carry the actual authorized pause and its organization scope while preserving the unresolved causal question. It cannot alter clinical treatment, statutory responsibilities or protection requirements by preference. A favorable median waiting time supplies no missing authority to continue.
+Use OCE.14 to apply that order to the organizational work it covers. Leave the causal question open. The team’s preferred arrangement confers no authority to alter clinical treatment, statutory responsibilities or mandatory protections. A favorable median waiting time supplies no missing authority to continue.
 
 ### OCE.14:6 - Bias-Annotation
 
@@ -212,7 +212,7 @@ Sponsor power can hide burdens accepted by someone else. Identify the affected p
 
 | Anti-pattern | Better move |
 | --- | --- |
-| “One metric worsened; redesign the whole organization.” | Recover the challenged premise and what must be revised as a result. |
+| “One metric worsened; redesign the whole organization.” | Trace the change in the figure to the work counted and how it was measured (OCE.13). Which commitment, assignment or other condition does the evidence call into question, if any? Check whether a local correction would suffice. |
 | “The sponsor approved it, so every condition is satisfied.” | Separate the sponsor's scope from other authority, protection, assignment and provision results. |
 | “The revised chart is now the organization.” | Identify which decisions and relations actually took effect and which contribution remains unrealized. |
 | “We can always roll back.” | Qualify the former holder, access, obligations, support and present recovery conditions. |

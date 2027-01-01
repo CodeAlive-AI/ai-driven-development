@@ -49,7 +49,7 @@ Use sufficient evidence for the period in question. Suppose the next installatio
 
 #### CGOV.13:4.3 - Require the account needed for the response
 
-Use the information already available about the discrepancy. A confirmed threshold crossing and a standing instruction may be enough to take the required action now. For an explanation of a discrepancy, establish the sequence or mechanism that produced it. Operating records may suffice. A resolution that records the effective act may settle what the organ decided and when. If the question concerns its reasons, judgement or responsibility, establish which information and choices were available to the organ and which consequences it could influence. To attribute a choice or failure to an individual, examine that participant's circumstances and conduct. Obtain a response from the organ or officeholder when it owes the account or its contribution is needed to settle the question.
+Use the information already available about the discrepancy. A confirmed threshold crossing and a standing instruction may be enough to take the required action now. To explain a discrepancy, follow both the work and the preparation of the report. Compare the work with the undertaking or forecast in question and the report with the underlying events and the rules for reporting them. Where either first differs, reconstruct how that could have produced the discrepancy and check against records or accounts that would distinguish other explanations (§4.2). Operating records may suffice. A resolution that records the effective act may settle what the organ decided and when. If the question concerns its reasons, judgement or responsibility, establish which information and choices were available to the organ and which consequences it could influence. To attribute a choice or failure to an individual, examine that participant's circumstances and conduct. Obtain a response from the organ or officeholder when it owes the account or its contribution is needed to settle the question.
 
 Keep the findings distinct. A missed result can arise because necessary work was never assigned or was left undone, means were insufficient, execution was poor, an assumption was wrong, or an accepted uncertainty materialized. More than one can apply. An adverse outcome by itself does not establish misconduct, while a favourable outcome does not erase a violated condition.
 
@@ -146,6 +146,6 @@ A corporate decision made using CGOV.11 supplies the undertaking and follow-up c
 
 Use OCE.13 for consequences of an organization change. Operating-management methods supply allocation and correction within existing arrangements. Use CGOV.14 when a finding warrants a change to governing instruments or arrangements. CGOV.16 helps when constituent actions fail to enact the required account or governing response.
 
-C.11.DUA guides discretionary inquiry by the difference its result can make to action. It does not remove an applicable duty to obtain or provide information.
+C.11.DUA guides discretionary inquiry by what it can add to the finding, its grounds or the action. It does not remove an applicable duty to obtain or provide information.
 
 ### CGOV.13:End

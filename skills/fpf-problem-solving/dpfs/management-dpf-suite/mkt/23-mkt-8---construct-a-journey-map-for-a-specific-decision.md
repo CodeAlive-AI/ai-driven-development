@@ -5,7 +5,7 @@
 
 ### MKT.8:1 - Problem frame
 
-Use this pattern when understanding an activity across several contacts, participants or periods could change a marketing decision. A customer may understand an offer but fail to obtain access, encounter conflicting promises from two providers, or return to an earlier question after beginning use. The map helps locate the connection that matters and choose an attainable change or a precise inquiry.
+Use this pattern when understanding an activity across several contacts, participants or periods could change a marketing decision or the grounds you must give for it. A customer may understand an offer but fail to obtain access, encounter conflicting promises from two providers, or return to an earlier question after beginning use. The map helps locate the connection that matters and choose an attainable change or a precise inquiry.
 
 A journey map is a selective representation of the relevant activity and encounters, including their order, conditions and possible continuations. Its result is useful when someone can act on the represented difference. It can describe an observed history, compare possible future experiences or support a proposed intervention; keep these uses distinguishable.
 
@@ -15,13 +15,13 @@ The intended reader knows the activity and can obtain evidence about the relevan
 
 A familiar stage diagram can hide the very difference that matters: the purchaser is not the user, contacts occur outside the provider's channels, several conditions coexist, or the customer returns and changes direction. A map can also mix what happened with what the team hopes will happen. An arrow then appears to explain a transition whose enabling work is absent.
 
-Build the representation from a decision and qualified accounts of the relevant activity. Keep actors, observations, interpretations and proposed work recoverable. Use the map to decide whether to keep or change the arrangement, or to identify an unresolved question that matters to that decision.
+Build the representation from a decision and qualified accounts of the relevant activity. Keep actors, observations, interpretations and proposed work recoverable. Use the map to decide whether to keep or change the arrangement, explain the decision or identify what remains open.
 
 ### MKT.8:3 - Forces
 
 | Tension | What the map must retain |
 | --- | --- |
-| A concise view is easier to use; omitted work can determine the result. | The connections that can change the decision and the consequential unknowns. |
+| A concise view is easier to use; omitted work can determine the result. | Connections and unknowns that could change the decision or its grounds. |
 | A shared account helps coordination; people's histories differ. | Differences that defeat a common intervention. |
 | Sequence is visible; causation and feasible transition need more. | The conditions and actual work connecting events. |
 | Providers can improve some conditions and only observe others. | Control, negotiated influence and conditions outside their reach. |
@@ -29,11 +29,13 @@ Build the representation from a decision and qualified accounts of the relevant 
 
 ### MKT.8:4 - Solution
 
-#### MKT.8:4.1 - Begin with the decision the map should change
+*What could change about the decision or its grounds? → What was the customer trying to do? → What could they do before and after each encounter, including without us? → How do we know? → Which connection should we change, investigate or leave alone? → What happened next?*
 
-Name the useful result at issue, whose activity receives it and which decision can change that activity. For example: should the provider change an invitation, obtain an access contribution, redesign the support handover or stop an unsuitable offer? Determine who will use the answer and what the evidence could change about their action or the grounds for taking it.
+#### MKT.8:4.1 - “Begin with the decision the map should change”?
 
-Choose a sufficient reach in time and participants. Start far enough before the apparent problem to include its prerequisites, and continue far enough afterward to see the receiving use. Include a third-party approval, a customer's preparation or a later support need when it can change the decision. Stop expanding when another contact would add nothing material to the choice or its grounds.
+A map can help explain a decision even if it stands. Name the result at issue, whose activity it serves and which decision can change that activity. Who will use the answer? Which actions could that person take? Identify what the evidence could change about an action or the grounds for taking it (§5.1).
+
+Choose a sufficient reach in time and participants. Start far enough before the apparent problem to include its prerequisites, and continue far enough afterward to see the receiving use. Include a third-party approval, a customer's preparation or a later support need when it can change the decision or its grounds. Stop expanding when another contact would add nothing material to the choice or its grounds.
 
 Select the intended use of the representation. A history asks what occurred. A possible route asks what could occur under stated conditions. A plan asks which actions someone will undertake. These accounts can be compared, but do not let the proposed route fill gaps in the historical evidence.
 
@@ -41,17 +43,17 @@ Select the intended use of the representation. A history asks what occurred. A p
 
 Use sufficient existing accounts first. When evidence is missing, [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md) supplies the decision-specific inquiry. Use relevant observations or records to establish what happened. If the available evidence leaves a participant’s experience in question, ask about a concrete occasion. Keep each report’s source, time and limits clear.
 
-Recover the customer's own actions as well as encounters with the provider. Establish what the customer was trying to accomplish, what they used, who else contributed, what had to become available and what happened when a condition failed. An activity need not produce a contact visible to the firm. Advice from a colleague or an internal budget decision can matter more than another visit to a page.
+Recover the customer’s own activity before, between and after encounters with the provider. What were they trying to accomplish? Which alternatives could they recognise and use at each decision? What did they actually do, with whose contribution? Follow the work even when it produces no contact visible to the firm (§§5.1–5.2).
 
-Distinguish who performs the activity, chooses, pays, approves and receives the result. A purchaser's approval can occur while a user's access is still absent. For example, having the prerequisite skills, having access to instruction and wanting to buy can occur in different combinations. Do not assign a single stage to the whole customer when that would conceal the needed condition.
+Distinguish who performs the activity, chooses, pays, approves and receives the result. For each alternative check the customer’s understanding, ability, permission, means, time and willingness where these matter. Establish which conditions held together. If an alternative became available or disappeared, find which condition changed and when. Which choices does the customer retain? Include waiting, declining and proceeding without the provider wherever these are open.
 
-For a common route, establish what connects the contacts and what would keep the proposed intervention suitable across the customers it covers. A service rule may establish that everyone using the route must obtain authorisation before a handover. Where the actual routes are in doubt, compare histories that could reveal a consequential difference. Identify a route assembled from several histories as a synthesis. A claim that a particular customer followed it needs grounds about that customer.
+For a common route, establish what connects the encounters and what would keep the proposed intervention suitable across the customers it covers. Identify which prerequisites follow from the applicable service rules. Where actual routes are in doubt, compare histories that could reveal a consequential difference. When combining parts of different histories, identify the source of each part. Could the same participants meet all the conditions in the required order? Establish that before presenting the route as possible. To say that a particular customer followed it, obtain grounds about that customer.
 
 #### MKT.8:4.3 - Choose a representation that exposes the live connection
 
 Stop adding detail once the reader can make and explain the decision. A short story can recover a sequence; a table can compare actors, conditions and evidence; a diagram can show alternative continuations or overlapping work. A graphical template is useful only if it preserves the distinctions needed here.
 
-Make the meaning of the representation explicit. Identify the actors or activities represented by rows or nodes, what an arrow means, and how a reader can distinguish observed, reported, inferred and proposed content. An arrow for time order does not assert a cause; an arrow for a planned handover does not establish that the receiving team can perform it.
+Make the meaning of the representation explicit. Match each row or point to a participant or activity. Say what each arrow means and follow it back to the account, proposal or rule that warrants it. Check whether the same order of events could occur without the handover you intended to show. Distinguish what was observed, reported, inferred or proposed. An arrow for time order does not assert a cause; an arrow for a planned handover does not establish that the receiving team can perform it.
 
 At each relevant connection, retain the following content in whatever form serves the reader:
 
@@ -59,19 +61,19 @@ At each relevant connection, retain the following content in whatever form serve
 - the useful result or condition sought there;
 - what is observed, reported, inferred or proposed there, with the relevant sources and limits;
 - the prerequisite, response or contribution needed for a continuation; and
-- the party able to change that condition, or the fact that it lies outside the provider's control.
+- who can supply or change what the next step needs, and which circumstances the provider cannot control.
 
-Add reported experience or evaluation when the decision concerns it. Keep these separate from an observer's account of performance. A long wait can be observed; whether it felt reassuring, frustrating or acceptable needs an appropriate account from the person. If recollection concerns the whole service, do not distribute that answer across individual contacts as though each had been measured.
+Add reported experience or evaluation when the decision concerns it. Establish how the person experienced the activity separately from what an observer could record about performance (§5.1). Keep an evaluation at the scope for which the person supplied it. A judgement about the whole service can leave individual encounters unevaluated.
 
 #### MKT.8:4.4 - Check the proposed explanation at the consequential connections
 
 Read the representation from the receiving activity, not only along the provider's preferred sequence. Look for an unexplained transition, missing participant, external contribution, simultaneous condition or return to an earlier question. Compare the picture with the underlying accounts and ask the relevant participants to correct consequential errors where possible.
 
-Challenge the connection that would justify the intended intervention. If the map suggests that a customer stopped after a message, ask what establishes the reason and what else changed. Temporal proximity can direct an inquiry without identifying a causal effect. If an arrow implies a handover, recover what is transferred, who receives it, what they need and what happens if they cannot act.
+Challenge the connection that would justify the intended intervention. Establish what else could account for the sequence. Temporal proximity can direct an inquiry without identifying a causal effect. For a handover, recover what is transferred, who receives it, what they need and what happens if they cannot act.
 
-Distinguish a missing observation from evidence that an event did not occur. A provider's record can omit contact with another firm or the customer's own work. Where that unknown can change the intervention, obtain the needed answer or qualify the decision. Filling the gap with a standard funnel stage would conceal it.
+**What can we infer when the record ends?** Trace how the activity would enter the record, who could see the entry and when. Check for routes around that recording step and for delay or loss. Could we count on seeing the entry by now if the activity took place? Only then can the absence of that trace rule it out. Keep the recorded encounters fixed and vary what the customer could have done outside them. Would we choose the same response on the same grounds? If the response or its justification could change, identify the difference worth checking, obtain evidence where appropriate or qualify the decision (§5.1).
 
-For a map of possible futures, trace the continuations relevant to the decision and the contributions they require. A variation that could change the intervention, such as a missing permission, reveals which branch the map must preserve. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
+For a map of possible futures, preserve the variations that could change the intervention or the grounds you must give for it. Trace what each continuation requires. Test the proposed action against all the histories still possible when the provider must choose. When later evidence can change the response, check which actions remain open until it arrives. A rule covering the permitted variations can establish the answer directly. Retain a feasible current arrangement among the alternatives. A route that needs a new service returns a construction question to MKT.9 and its engineering suppliers.
 
 #### MKT.8:4.5 - Select an intervention, inquiry or justified non-change
 
@@ -93,7 +95,9 @@ Update only the reach affected by new evidence, a different customer situation o
 
 In a constructed reporting-service case, a dashboard shows an invitation to Sever's purchaser marked as opened and no trial booking. The team considers sending another invitation. Its live decision is whether to change communication or resolve a different condition before inviting again.
 
-The provider reconstructs the relevant interval from the purchaser, operator and available correspondence. The purchaser understood the assisted scope and forwarded it internally. The operator found a suitable sample but could not obtain the required permission in time. A colleague recommended waiting for the next reporting period. That advice occurred outside the provider's channels.
+Use §4.4 before concluding that the invitation caused the pause. The same dashboard could accompany a message opened without reading the explanation, a budget decision to wait or a decision to use a different firm. Which would another invitation help? A purchaser’s approval could still leave the operator without access. Check who needs help before changing the invitation or the support handover.
+
+The provider reconstructs the relevant interval from the purchaser, operator and available correspondence. The purchaser understood the assisted scope and forwarded it internally. The operator found a suitable sample but could not obtain the required permission in time. A colleague recommended waiting for the next reporting period. That advice occurred outside the provider's channels. The record of a long wait does not tell us whether the operator found it reassuring, frustrating or acceptable. Ask about that wait if the decision turns on the operator’s experience (§4.3).
 
 | Relevant part of the account | Kind and grounds | Consequence for the decision |
 | --- | --- | --- |
@@ -107,19 +111,23 @@ The provider clarifies the permission question and offers a later session if the
 
 The provider records whether the later trial occurs and what its result establishes. It does not label the earlier pause as a completed trial or treat this one account as a universal route for all customers.
 
+What could the purchaser do even without another booking? Suppose that during the pause the purchaser compares other offers with a colleague and learns to check permission before a handover. The purchaser can now question a proposed date internally or seek terms that cover an approved sample. The provider could learn of this change from the purchaser’s account of that later choice. Silence alone leaves the change open (§4.2). A service rule requiring authorisation establishes a prerequisite for everyone it covers. It leaves open who applied and what they learned. If one customer had permission only in the first week and another obtained support only in the second, combining those accounts would still leave open whether anyone could have used both together (§4.2).
+
 #### MKT.8:5.2 - A learner's activity exceeds a supplier's course
 
 A learner combines a course, workplace practice, advice from colleagues and a later change of project. A provider wants to decide whether to add a practice consultation. The relevant map includes the work opportunity and the learner's own attempts because they determine whether consultation can help. It does not turn the course sequence into the person's whole learning history. HCD supplies the learning intervention; if the actual obstacle is absence of suitable work, another lesson may be the wrong contribution.
 
+Under §4.2 distinguish wanting to buy, being able to reach the instruction and already having the prerequisite skills. A colleague’s advice can help the learner choose a suitable task at work without a further visit to the provider’s site. Find out what the learner attempted and what help was still needed before recommending another contact.
+
 ### MKT.8:6 - Bias-Annotation
 
-Provider records favour visible contacts and successful completions. Teams can also make a synthesized persona unusually cooperative. Seek the action-changing work outside those records and preserve refusals, returns and unresolved conditions. Use a different history to challenge a claimed common route where that difference could alter the intervention.
+Provider records favour visible contacts and successful completions. A customer portrayed from several accounts can appear unusually cooperative. Look outside those records for work that could affect the action or its justification and preserve refusals, returns and unresolved conditions. Use a different history to challenge a claimed common route where that difference could alter the intervention.
 
 ### MKT.8:7 - Conformance Checklist
 
 - A named decision determines which participants, period and detail the map covers.
 - Observed history, interpretation, possible continuation and planned work remain distinguishable.
-- Different actors, customer work, relevant external encounters and unknowns are represented where they affect the decision.
+- Different actors, customer work, relevant external encounters and unknowns are represented where they affect the decision or its grounds.
 - Arrows and grouping have explicit meanings that do not silently assert cause or control.
 - A selected change has a responsible contributor and an attainable receiving result, or the missing question is returned.
 - Later observations revise the applicable account without rewriting earlier events.
@@ -128,9 +136,9 @@ Provider records favour visible contacts and successful completions. Teams can a
 
 | Misuse | Repair |
 | --- | --- |
-| Fill a standard funnel before finding the problem. | Start from the decision and retain the activity that could change it. |
-| Treat several people's accounts as one observed customer. | Mark the synthesis and preserve consequential differences. |
-| Turn a missing record into proof that nothing happened. | Preserve the unknown and obtain a needed external account. |
+| Fill a standard funnel before finding the problem. | Keep an adequate proposal. If the choice or the reasons you must give still need checking, start with the customer’s aim and hold the known contacts fixed. Could waiting, seeking permission or doing the work elsewhere change your choice or its grounds (§§4.2, 4.4)? |
+| Treat several people's accounts as one observed customer. | Identify whose account supports each step. Check that the conditions can hold together and preserve differences that would change the decision or its grounds. |
+| Turn a missing record into proof that nothing happened. | Would this action necessarily have left a trace available by now (§4.4)? If so, its absence rules out that action. Otherwise keep the alternatives open and seek an outside account if it could change the decision or its grounds. |
 | Infer a cause from the order of boxes. | Establish the needed causal basis through MKT.10 or return a narrower explanation. |
 | Announce an improved journey after redrawing its map. | Obtain the actual changes and evidence of their receiving use. |
 

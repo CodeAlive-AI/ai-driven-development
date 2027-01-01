@@ -44,7 +44,7 @@ Start with the strategic work for which someone needs a method. Use C.11.MV when
 
 State the strategic question, its horizon and the first result needed. It might be a defined problem, futures that distinguish the serious options, comparable options, a sufficient cost comparison or grounds to stop. For a decision, identify who can make it and by when. Use the uncertainty, stakes, available capability and support, and constraints that bear on the method.
 
-Check whether anything prevents the required result. The team may lack a way to construct alternatives, an intelligible instruction or access to a qualified cost estimate. A description can clarify an operation. The customer’s permission and the shared capacity have to be established on their own grounds when the work requires them.
+Try obtaining that result with what the team has, or trace an earlier attempt. Compare what each step supplied with what the next one needed. Locate any obstacle before proposing a new method. The team may lack a way to construct alternatives, an intelligible instruction or access to a qualified cost estimate. A description can clarify an operation. The customer’s permission and the shared capacity have to be established on their own grounds when the work requires them.
 
 Where a method is already in use, recover its operations, entry and stopping conditions and the grounds for using it. A working note may contain enough to answer the question.
 
@@ -67,11 +67,11 @@ Use the comparison to recommend keeping, revising, replacing, branching or endin
 
 #### STR.13:4.3 - Change the right thing
 
-Determine what would change. A new order for applying decision rules may alter the reusable method. A clearer instruction may describe the same rule. Compare the operations, their dependencies and their entry and stopping conditions, as well as the description, representation or support that a practitioner would use.
+Take the same strategic question before and after the proposed change, using the instructions or what you can recover of the work (§4.1). Include an early stop where one is allowed. Compare what each way requires or permits. Check separately what practitioners can do with the instructions and help available. A new order for applying decision rules may alter the reusable method. A clearer instruction may describe the same rule. Compare the operations, their dependencies and their entry and stopping conditions, as well as the description, representation or support that a practitioner would use.
 
 For a proposed variant, identify the earlier way or its description, the changes and their reason, the features retained and the intended situations. Determine which earlier evidence still applies and where the changed way lacks support. An entry that identifies the proposal and this basis can complete the maintenance task.
 
-When later users need an identified FPF U.Method, use A.3.1.MV’s independent admission step under A.3.1. Establish the reusable way, its participants, conditions of use, intended result or condition to preserve, and applicable limits or stops. A proposed change remains a candidate until it meets those conditions. Use C.11.MV for the separate question of its practical worth in the receiving situation.
+When later users need an identified FPF U.Method, use A.3.1.MV’s independent admission step under A.3.1. Trace a strategic question through the work of those who have to answer it. Identify what they are trying to establish, change or keep possible, for whom and for how long. For instance, a choice may have to stay open while analysts compare forecasts. Separate that aim from the later business result. Establish the reusable operations, participants, conditions of use and any limits or stops. Keep the changed method as a candidate unless it independently qualifies as a Method under A.3.1. Evidence that a team could use it on one occasion applies to that use (A.3.1.MV §4.1, steps 6–7). Use C.11.MV for the separate question of its practical worth in the receiving situation.
 
 When the method stays the same, identify the affected description, support or use, the claim or edition concerned and the repair needed. If an instruction was ambiguous, revise it and inspect the uses that relied on it.
 
@@ -155,7 +155,7 @@ A polished description can also hide weak transfer evidence. Preserve candidate 
 
 **More analysis is always better.** A workshop continues after a sufficient constraint settles the decision. Compare attainable decision benefit with its full burden.
 
-**New template, new Method.** A wording or layout revision creates false variants. Recover changed reusable semantics before naming a branch.
+**New template, new Method.** A wording or layout revision creates false variants. Before declaring a new variant, compare what practitioners using each version are supposed to do, when they may stop and on what grounds (§4.3).
 
 **Local success becomes a universal rule.** One favourable occurrence erases performer, support and situation limits. Preserve what the evidence actually reaches.
 

@@ -63,7 +63,7 @@ team chooses the subsequent engineering or development work.
 
 #### MDPE.11:2.2 - Recover what exists before Work
 
-For the performance in question, recover the relevant starting conditions.
+Take the passage at issue. For a past performance match the score, settings, rehearsal or players’ recollection to that occasion. Check what the performer had learned or could consult by the time of the entry. For a proposal, walk through the entry and locate the material, support and latitude each performer would need. Use the questions below to fill any gaps.
 
 | Before-Work position | Question |
 | --- | --- |
@@ -95,24 +95,25 @@ fix an articulation that an ensemble or social partner allows the performer to v
 Perform the passage using the relevant domain method, or establish which methods contributed to the performance being studied. A dancer can use balance and timing,
 partner interaction and an Urban Kiz method simultaneously. When these relations matter, establish the temporal order from the performance. To identify a submethod, establish which operation the encompassing method requires or accepts as one way of producing a required contribution. A passage can call for a cue to be prepared as part of performing it, or allow the players to use a cue prepared elsewhere. Which operation belongs to the method depends on those arrangements. To find which one the players used, examine the performance.
 
-When sound, movement, a partner’s or audience’s response, running code, equipment or safety changes what can be done
-next, ask what remains open to change. After an attack the performer may still shape its duration or prepare the next entry. Use FPF situation-responsive work steering to choose from the facts, intended result,
-authority and conditions for stopping. A score, recommendation, signal or response can inform the choice. To explain
-a past choice, establish what was available to the performer at that point and what evidence supports the account.
+When sound, movement, a partner’s or audience’s response, running code, equipment or safety changes what can be done next, find the first action that would have to differ. Has its preparation already committed the performer? Once the attack is over, can the performer still shorten or sustain the sound? For a sung vowel, check how long the singer can sustain it. For a triggered sound of fixed duration, check what the player can still prepare or change in the next entry. Check what the instrument allows and what the performers agreed to vary. Keep the effect that matters and try changing how it is produced. Who else uses the present action as a cue? Follow the change into their response and use what actually happens to choose the next move. A score, recommendation, signal or response can inform that choice. Use [A.15.7 §4.2](../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/22-a-15-7---situation-responsive-work-steering-and-next-action.md#a15742---run-the-seven-step-steering-method) for the facts, intended result, authority and conditions for stopping.
+
+**What can guide the accent now?** In [rehearsal](../rhy/24-rhy-11---coordinate-simultaneous-rhythmic-layers.md#rhy11441---keep-a-common-time-while-allowing-different-actions) you can hear both parts through the end before choosing another version. In performance, find what distinguishes the possible replies while you can still shape your part. A breath may reveal an early pickup in time to shorten a stroke. Can you hear it over your own playing? If you can tell in time, use the stroke that suits the reply. Until then, keep a preparation from which you can play either stroke. If you must commit sooner, try one stroke that leaves room for both replies. If none works, fall back on the agreed response to a missing cue or omit an optional accent. For the next exchange, arrange an earlier indication or change the phrase. Evidence first available at the end of the movement or on replay can guide a later attempt. If the partner must answer the quality of a movement, use a difference they can feel or see in the movement itself. A separate signal may tell them when to enter while leaving that choice open.
+
+To explain a past choice, compare what was fixed, left open and available to the performer then with what they used. An ending heard for the first time by the audience could have been selected from two rehearsed endings. Look for what was already prepared, when a further difference first appeared and who introduced it. A change in one part may have obliged a partner to adjust another. If the last rehearsal is missing, the performance can still establish what sounded while leaving its invention open.
 
 
 
 #### MDPE.11:2.5 - Identify what interpretation or material was realized or changed
 
-At a significant point in the passage or after it, examine the questions that bear on the receiving use.
+At a significant point or afterwards, compare what was prepared (§2.2) with what reached the performers and what they produced. Follow any difference back to where it arose. Check when an edit took effect, for instance, before crediting it with a change you hear (§4.2). Use the questions that bear on the task.
 
 1. Which prepared material was used or interpreted?
 2. What material or operative constraints, if any, were generated, selected, transformed or revised during the performance?
 3. Which distinctions had to be preserved? Which held, which changed and which does the evidence leave open?
 4. Which observation or resulting artifact supports the claim about that performance, and what remains unknown?
 
-For example, the pair kept the pulse and a weight transfer the partner could read, changed path as the floor grew crowded
-and added a turn response. Video can show the path. Perceived pressure needs evidence of the partner’s experience.
+For each claimed change, choose evidence that can establish that particular feature of the performance (§4.3).
+Use observations of movement for the path and the partner’s experience for how the contact felt.
 
 #### MDPE.11:2.6 - Preserve only traces with a use
 
@@ -195,6 +196,8 @@ path, figure, timing nuance, or articulation.
 Describe what was preserved, any change and how the partner’s response figured in the performance when the evidence establishes it. Use the observation or report that
 supports the particular finding. A teacher may use it later to choose practice; their judgement has its own grounds.
 
+In one crowded passage the pair kept the pulse and a weight transfer the partner could read, changed path and added a turn response. Video shows the changed path. Ask the partner how the pressure felt and what made the transfer readable (§2.5).
+
 To establish how the pair achieved a quality or transition, or to construct one that familiar figures leave unavailable, [MDPE.26](28-mdpe-26---construct-and-change-a-partnered-movement-organiza.md) develops the bodily means and relates them to the music and partner’s response. It can identify the means already used, prepare the next entry, or address a specific remaining difficulty. When a capability gap is established and developing it is wanted, select suitable practice.
 
 #### MDPE.11:4.4 - Shimon generation and performance
@@ -233,7 +236,9 @@ Both constructions prepare and articulate a chosen event within continuing suppo
 
 ##### MDPE.11:4.5.3 - Keep freedom when the passage changes
 
-Change the accent from the midpoint of an interval to a later subdivision, then use a new short sequence of accent places. Keep the selected pulse and required accent character. A performer who can repeat the first joint pattern has that pattern available. Following a new sequence can show that the player can vary the placement and may show a choice of preparation. To assess composition of the accents, entrust the player with their positions and judge the resulting phrase against its musical purpose. If the musical reference changes tempo, locate the continuing pulse and accents against the new intervals. Move any old absolute event time that no longer meets its required musical position.
+To practise a change of placement, try a later subdivision in place of the midpoint, then a new short sequence of accent places. In the Balboa hold in §4.5.2, keep the tap unweighted. Can the foot still return in time to take weight on 3? Keep the selected pulse and required accent character. A performer who can repeat the first joint pattern has that pattern available. Following a new sequence can show that the player can vary the placement and may show a choice of preparation. To assess composition of the accents, entrust the player with their positions and judge the resulting phrase against its musical purpose. If the next voice changes its pickup, can the player keep the close clear and let us hear the pickup? Listen for the result even when the player keeps the original accent. If the musical reference changes tempo, locate the continuing pulse and accents against the new intervals. Move any old absolute event time that no longer meets its required musical position.
+
+In the partnered figure, the free foot may already be chosen when the duration of the hold becomes clear. Can the dancer keep the foot free while feeling for a change in the partner’s pressure? What does the change tell them, and when? A change felt on the next beat comes too late to guide a tap halfway there. If either of two beat lengths is still possible, the two exact midpoints differ. Try an earlier indication of the length or a common approach that leaves time to steer the foot once the length is known. With some latitude, [look for a contact time that works for the lengths still possible](../rhy/24-rhy-11---coordinate-simultaneous-rhythmic-layers.md#rhy11441---keep-a-common-time-while-allowing-different-actions). Check it from the preparation already made, through the return for the weight transfer. A fixed time that works in both cases meets the timing requirement. To find out whether the dancer actually followed the pressure change, look for occasions when following it and keeping that fixed time would give different results ([MDPE.15 §4.6](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1546---examine-or-design-a-representative-trial)).
 
 When the choices cannot yet be performed and the task calls for developing them, [MDPE.10:4.6](26-mdpe-10---develop-and-test-music-or-dance-performing-capabil.md#mdpe1046---learn-to-vary-accents-over-a-continuing-pulse) develops the needed capability from this construction. During an occurrence, use an already available variant within the agreed material. Omitting an optional tap, as in :4.5.1, can solve that occurrence's problem; a phrase that requires the tap still needs a means of performing it.
 

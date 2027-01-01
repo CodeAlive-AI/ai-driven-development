@@ -6,7 +6,7 @@
 
 Use this pattern when an engineering decision depends on several descriptions. What would you do differently if you relied on one account or the other? Check which claims apply to the same system, which describe interacting parts, and whether the configurations, times, interpretations and evidence fit the decision.
 
-The first move is to name one receiving decision and the claims that could change it.
+The first move is to name one receiving decision and the claims that could change it or the grounds it requires.
 For every description used by those claims, identify its subject, edition, reference scheme, intended use,
 currentness, and the Work that relies on it. State a cross-description relation only when its participants and
 meaning are recoverable.
@@ -24,15 +24,15 @@ change, release, or a changed source edition is the governing problem.
 
 #### SYSE.7:0.1 - Terms and Distinctions
 
-When someone refers to “the requirement”, establish what the description contributes to this decision. A request can suggest a way to help the user. What makes the engineers expect it to work? Which assumptions went into their calculation? If the parties also agreed to accept only certain designs, find out who can change that agreement. The following distinctions help interpret other terms that recur in engineering work.
+When someone calls a statement a requirement, trace it to the work it concerns. Compare any request with what the people doing or affected by the work need. For a proposed behaviour, follow its effect through that work. If there is a [test programme](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd), check which behaviour it specifies and whether passing would give those people the intended result. Recover the assumptions of any calculation. Where a rule or agreement limits the designs, establish its scope and who can change it.
 
 | Cue | Decision-usable interpretation in this pattern |
 | --- | --- |
 | description | One claim-bearing `U.Episteme` with a recoverable `EntityOfConcern`, claim content, effective reference scheme, edition, and current use. An expression or carrier—for example, a file, diagram, database row, screen, or spoken utterance—may carry it or be used in a publication occurrence; identify the episteme and publication relation separately. |
-| model | A description episteme used under a stated modeling purpose, assumptions, omissions, interpretation, and validity boundary. Record these conditions independently of its executable, mathematical, visual, or tool form. |
+| model | For comparing descriptions here, identify the claims of the model, what they concern and how to interpret them. State its purpose, assumptions, omissions and range of validity whatever form carries it. When a physical setup serves as a model, distinguish it from its description. Establish what the setup can show about the target before comparing that finding with a design claim (§4, step 8). |
 | view | The same episteme individual qualifies as `U.View` only when a `U.Viewpoint` episteme and obtaining `EpistemeViewpointConformanceRelation` are present under `E.17.0`. Establish that membership through the conformance relation; presentation labels—for example, a page title, diagram type, dashboard face, or `viewpointRef`—remain publication cues. |
 | viewpoint | A claim-bearing episteme specifying concerns and conformance rules for a view. A cue such as a stakeholder name, discipline label, screen layout, or familiar view list qualifies only when it supplies that content. |
-| representation | A visible or formal expression used under an interpreted correspondence to an object, relation, claim, or mathematical structure. Diagrams, tables, queries, graphs, or executable files can serve this use when the correspondence is established. Ground performed Work through Agent–Work attribution, authority through its own relation, and depicted claims through evidence. Use `C.29` for a declared mathematical-lens use and its preserved and lost structure. |
+| representation | Here, an expression used under an interpreted correspondence to an object, relation, claim, or mathematical structure. Diagrams, tables, queries, graphs, or executable files can serve this use when the correspondence is established. Ground performed Work through Agent–Work attribution, authority through its own relation, and depicted claims through evidence. When the choice or interpretation of a mathematical representation matters (`C.29`), trace a quantity or relation from the work into that representation and the inference back to the work. Identify what makes the inference hold there and which differences the representation can hide. |
 | publication | An `E.24.PUB` publication occurrence with its form, carrier, audience, bounded use, and selected source edition when those identities matter. Ground the described world-side relation independently and use `E.17.0` when `U.View` membership matters. |
 | engineering data | Claim-bearing epistemes and values used in engineering Work, together with the identities, editions, reference schemes, provenance, applicability, and relations needed by that use. Ground their world-side subjects separately. |
 | trace or link | A recoverable direct relation: for example, a claim depends on a source claim; a test result assesses a named claim; an interface description concerns a selected configuration; or a change affects a configuration item. A hyperlink or same-name token is only an index until the intended relation and participants are stated. |
@@ -42,55 +42,15 @@ When someone refers to “the requirement”, establish what the description con
 | consistency | A named set of claims can be jointly used under stated schemes, configurations, intervals, and tolerances. Establish it from claim content under those conditions; syntactic agreement, shared identifiers, and storage co-location are only comparison cues. |
 | coherence | The selected claims and their correspondences support the receiving decision without an unresolved contradiction or missing distinction material to that use. Its scope is the named decision and material claims. |
 
-Restore only the distinctions that can change the receiving decision.
+Restore only the distinctions that can change the receiving decision or its required justification.
 
 ### SYSE.7:1 - Problem Frame
 
-Engineering decisions often depend on several descriptions. For example, a controller design can depend on a plant model and a sensor specification. These descriptions may concern different subjects,
-scales, configurations, and intervals. They may use different reference schemes and intentionally omit
-different characteristics.
-
-The difficulty is not solved by putting every expression into one repository or by declaring one model
-authoritative. Engineers need to know which claims support which decision, what each claim concerns, how a
-cross-description comparison is warranted, and what world-side or evidence result would expose a mistake.
-Otherwise a shared part number or generated link can be silently treated as identity and agreement.
-
-Two symmetric failures recur.
-
-1. **One-model overreach.** One favored description is expected to contain every useful engineering distinction.
-   Its local ontology and omissions then become hidden project law.
-2. **Unrelated-description accumulation.** Specialists maintain useful local epistemes but no one states their
-   shared subjects, configuration applicability, interpretation, evidence, contradictions, or receiving
-   decisions. The project has many artifacts and little joint decision support.
-
-The general FPF distinctions support the applied engineering move between these failures: make descriptions
-jointly usable for decisions about an engineered System and its affected Systems.
+Specialists describe a system and its interactions for different purposes. Each can deliberately leave out something the other needs. When all use one model, an omission can disappear from view. With several models, the same name can hide different subjects, scales or assumptions.
 
 ### SYSE.7:2 - Problem
 
-A hidden gap in the description set can invalidate an engineering decision. Check whether the descriptions make
-the following clear:
-
-
-- the receiving decision and the claim from a description that could affect that decision;
-- each claim's subject or intended referent, with its own identity and independently established kind;
-- whether two descriptions concern the same individual, the same kind, related parts, successive
-  configurations, or merely similarly named subjects;
-- the reference scheme, scale, coordinate frame, units, tolerance, assumptions, omissions, and modeled interval;
-- whether an alleged cross-description link is a representation correspondence, source dependency,
-  configuration relation, transformation relation, evidence relation, or only a navigation aid;
-- the edition and currentness of each source episteme and the Work that still relies on it;
-- whether a diagram or simulation output describes a candidate, an intended configuration, an actual
-  configuration, an observed occurrence, or a possible-future structure;
-- which Agents produced, checked, changed, published, or use each result, through which Work and with what
-  capability and authority;
-- any contradiction, unsupported relation, or omitted characteristic that blocks the next decision;
-- what observation, configuration change, source change, or decision change requires refresh.
-
-The result is often a false impression of precision. Every artifact may have an identifier and version while
-the central engineering claim remains ambiguous. Automated trace generation can multiply this impression:
-thousands of links exist, yet the project cannot say which direct relation each link records or which decision
-would change if the linked claim failed.
+Which designs would you retain on the strength of the models? Does the installed system meet the assumptions of the calculation? The answer can depend on a distinction lost in translation between models. A link can identify two descriptions precisely yet tell us nothing about which observation would contradict the calculation or what else we would have to revise. What must survive the exchange?
 
 ### SYSE.7:3 - Forces
 
@@ -121,44 +81,45 @@ unaffected claims. This work can remain within the existing data-management arra
 
 #### SYSE.7:4.1 - Perform the Move
 
-1. **Name the receiving decision and its decision-changing claims.** State the decision, decision subject,
+1. **Name the receiving decision and the claims that matter to it.** State the decision, decision subject,
    intended use, project focus, current option set, and the claims for which a changed value, contradiction, or
-   evidence result could change the choice.
-2. **Recover each described subject.** For every needed claim, identify its subject or intended referent and
+   evidence result could change the choice or the grounds required for it. To find them, try carrying out the proposed work. Trace the first disputed step back to what the design assumes and what the specialist or supplier actually supports.
+2. **Recover each described subject.** Trace the designation in each claim back to the rule, observation or design that supplied it. For a measurement, follow the signal to the device, place and time of acquisition. Identify the subject or intended referent and
    retain its independently established kind. A description of an engineered System concerns that System;
    a description of a selected organization of relations concerns a `U.Structure`. Distinguish an individual
    from its kind, one selected structure from another, and an actual configuration from a possible-future
    candidate.
-3. **Select descriptions at the resolution the question needs.** For a claim about a component, the installation or their interaction, ask which admissible states the description treats alike. Could they require different action or different grounds for the same decision? Expose the relevant difference in that description or obtain it through a qualified relation to another source. If the same supported answer holds across those states, the coarser account suffices. A drawing of a smaller part is not thereby a refinement of a model of the whole.
+3. **Select descriptions at the resolution the question needs.** For a claim about a component, the installation or their interaction, vary what the description omits while keeping its statements true. Try a different installation or a different sequence of events between updates. Could they require different action or different grounds for the same decision? Expose the relevant difference in that description or obtain it through a qualified relation to another source. If the same supported answer holds across those states, the coarser account suffices. A drawing of a smaller part is not thereby a refinement of a model of the whole.
 4. **Identify each episteme and expression.** Record claim content, `EntityOfConcern`, effective reference
    scheme, edition, source, provenance, modeled interval or effectivity, assumptions, omissions, and relying
    Work. Separately identify any material expression or publication object when its identity changes use.
-5. **State how one model can support the decision made with another.** Establish the units, frames, assumptions, boundary conditions, inference procedures and limits used in the comparison. For the same question, identify which admissible cases one model combines or excludes. A limit on every case in a wider model also bounds the narrower set when the correspondence preserves the measured property. A design possible only in the wider set still needs an admissible realization. When the models concern different subjects, establish the interface, composition or other relation that carries the particular conclusion between them.
+5. **State how one model can support the decision made with another.** Establish the units, frames, assumptions, boundary conditions, inference procedures and limits used in the comparison. For the same question, identify which admissible cases one model combines or excludes. To use a bound from a wider model, show how every case of interest fits that model. Identify what the wider model bounds in those cases. If it is the same quantity under the same interpretation, the bound applies directly. Otherwise work out how far the quantity of interest could vary within the bound, using the relation between the quantities. Say what remains open if the relation or the bound is insufficient. For measured values, trace what was measured, where and when. Convert units where needed and allow for relevant errors. A design possible only in the wider set still needs an admissible realization. When the models concern different subjects, establish the interface, composition or other relation that carries the particular conclusion between them.
+
+   **Should specialists share a model?** Translate a claim needed for design or testing into the proposed common model. Can you recover the same limits on behaviour and the same conditions for using them? Try changing a local assumption that could change the design. If the new implication disappears in translation, keep the distinction in the shared model or maintain the correspondence between the specialist descriptions. Where either works, compare the cost of subsequent revisions as well as the initial conversion.
 6. **Recover cross-description relations.** For every material link, state its participants and relation:
    same subject under different schemes; part or interface correspondence; claim dependency; source derivation;
    configuration applicability; transformation from one expression to another; test-to-claim assessment; or
    another direct relation. If the project lacks a governed relation kind or evidence for that claim, record an unsupported
    correspondence rather than inventing a generic trace edge.
-7. **Check the claims together for the original question.** Align the subject, configuration, interval, scheme and tolerance. If the team can choose and fix one configuration, find one that fits all the applicable descriptions and delivers the agreed result throughout the intended operating range. If the configuration is already fixed, check that one. If only one operating condition matters, check that condition. Pairwise agreement can hide a conflict. For example, a calculation admits profiles A or B, the firmware admits B or C and the measurement chain admits A or C. No profile works for all three. For an installed unit establish which configurations fit the evidence. Resolve contradictions before relying on the set. Check the actual configuration or cover all those still possible.
+7. **Check the claims together for the original question.** Align the subject, configuration, interval, scheme and tolerance. If the team can choose and fix one configuration, find one that fits all the applicable descriptions and delivers the agreed result throughout the intended operating range. If the configuration is already fixed, check that one. If only one operating condition matters, check that condition. Pairwise agreement can hide a conflict. For an installed unit establish which configurations fit the evidence. Resolve contradictions before relying on the set. Check the actual configuration or cover all those still possible.
 
    If the operator can adapt, start from each message and history they can actually have at decision time. Which situations could have produced them? These sets can overlap if the same situation can yield different observations. Choose an authorized action covering the entire set. Before committing, check that the action leaves a way to meet the promise with what the operator can learn and do later (`SYSE.17:4.1`). If no common action works, could more information arrive in time?
 
    Where choices are left independent, check the combinations they can produce. If the evidence covers only selected combinations, identify the choices for which the evidence still applies and those that call for another check (`SYSE.6:4.1`). Report the decision this supports or the conflict or gap that prevents it.
-8. **Compare the descriptions with the system.** Identify the configuration behind each observation from production, integration, trials or use. Which design claim can it support or challenge? Where only a prototype is available, establish which conclusions carry over to the design under consideration. Distinguish the intended configuration, the assumptions of a calculation and the observed behavior. When two accounts differ, first check whether both could be accurate. A calculation may assume more than a supplier guarantees. Find out what the installed system actually does or repeat the calculation with the bounds the supplier supports. If two sources report incompatible observations, check how the quantities were measured and which units and periods they cover. Establish which decisions depend on the disputed claim. Keep using the conclusions that have independent support. A corrected source can call for a fresh assessment under `SYSE.19`. A change to an installed part can also call for checking its interactions under `SYSE.11`.
+8. **Compare the descriptions with the system.** Identify the configuration behind each observation from production, integration, trials or use. Which design claim can it support or challenge? When relying on a prototype or a physical model, start with the property you need to establish. Trace the property to what determines it in each system. Match those features and check how any differences would affect the inference. For a claim about behaviour, compare how the loads, surroundings and construction produce it in each system. If scale or operating conditions differ, use the governing laws to compare the relative contributions to that behaviour (PHY.1 §§4.1–4.5). Carry over only the findings the comparison supports. Distinguish the intended configuration, the assumptions of a calculation and the observed behavior. When two accounts differ, first check whether both could be accurate. A calculation may assume more than a supplier guarantees. Find out what the installed system actually does or repeat the calculation with the bounds the supplier supports. If two sources report incompatible observations, check how the quantities were measured and which units and periods they cover. Establish which decisions depend on the disputed claim. Keep using the conclusions that have independent support. A corrected source can call for a fresh assessment under `SYSE.19`. A change to an installed part can also call for checking its interactions under `SYSE.11`.
 9. **Choose publication forms for their users.** Keep required forms and those needed by the receiving Work and its
    users. Reuse or author a viewpoint only when `U.View` membership and conformance matter. Keep the source
    episteme, view, publication occurrence, form, carrier, and audience use separate.
-10. **Arrange maintenance when continued reliance needs it.** For the affected entries, identify the Agent
-    assigned to change a description, decide a contested interpretation, accept a cross-description relation,
-    or stop reliance, together with the needed capability and authority. Specify the observations that call for
-    refresh and the Work that will update the affected account.
+10. **Which changes have to go together?** When a description changes, [trace its consequences](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse19413---find-the-engineering-consequences-and-the-boundary-of-propagation) to the calculations, tests and configurations that use it. If the descriptions change at different times, [find a permissible order of revision](../../../sections/09-part-c---kernel-extension-specifications/102-c-37-mm---coordinate-related-models-for-use-and-handover.md#c37mm44---reopen-only-the-dependent-conclusions). For each combination of parts and settings that could come into use in the meantime, repeat steps 7 and 8 with the editions that apply to it. Where a combination lacks support, obtain the missing evidence or keep it out of use. A drawing may be revised long before the first installation.
+
+    For continued use, specify when to revisit the claims and who can update the descriptions, settle a contested interpretation, accept a correspondence or suspend reliance. Check that they have both the means and the authority.
 11. **Return the bounded result.** Make the usable claims, contradictions, unsupported correspondences, gaps,
     reliance limits, and refresh conditions available to the named engineering decisions and dependent Work.
 
 Description production, realization, checking, operation, and decision Work can overlap. Comparing claims
 requires recoverable claim content and subjects.
 
-**When the commission specifies whole-system coverage.** Recover the agreed scope of the account. One systems-modeling brief calls for function, construction, spatial placement and life-cycle cost at relevant system scales, together with the creator systems and the methods of creation and evolution. Check that coverage when the brief calls for it. Identify the subject of each claim. A proposed placement can support a design decision. Claiming the component is actually installed requires an obtaining part relation. The builder's schedule concerns planned work, and its cost estimate depends on priced resources and assumptions. Only an admitted system can hold a system-role assignment under A.2.1. For a narrower engineering decision, stop once its decision-changing claims have adequate descriptions and grounds.
+**How far should the descriptions extend?** For an account of the whole system, relate the function, construction, spatial arrangement and cost over its life at the scales the enquiry calls for. Include the systems that create and change it and their methods when those fall within the enquiry. Distinguish the intended placement from evidence that the part is installed, the creator’s plan from work performed and an estimate based on resource prices from actual cost. Only an admitted system can hold a system role under A.2.1. For a narrower decision stop once the choice and any required justification are adequately supported.
 
 **When a successor must check or reproduce the result.** To repeat, adapt or examine the original derivation, make its production method, inputs and assumptions recoverable. For an independent comparison, establish the target, configuration, conditions, units and meaning needed to compare the results. A conflicting measurement can challenge a prediction even when the original calculation is unavailable. An estimate based on field failures and one based on scheduled replacements can agree for the current design yet require different updates. A usable reference to the method and the applicable local inputs can suffice. C.37.MM gives the general coordination and handover method.
 
@@ -171,7 +132,7 @@ existing results that supply the content below. Add what is missing or must chan
 | Field | Required content |
 | --- | --- |
 | receiving decision | Decision, decision subject, intended use, interval, and downstream Work that will use the result. |
-| decision-changing claims | Claims whose value, contradiction, evidence, or absence can change the decision. |
+| material claims | Claims whose value, contradiction, evidence, or absence can change the decision or its required justification. |
 | description entries | For each episteme: source and edition, claim content, `EntityOfConcern`, reference scheme, configuration/effectivity, modeled interval, assumptions, omissions, and relying Work. |
 | expression and publication entries | Material expressions, publication occurrences, forms, and carriers whose identities change use; identify each separately from the source episteme. |
 | model-use conditions | Purpose, scale, units, coordinates, tolerances, boundary conditions, parameter sources, interpretation, calculation or inference Method, and validity limits needed by this use. |
@@ -220,7 +181,11 @@ The engineers identify the procured sensor and its installed signal path. Using 
 
 For the storage decision the team can qualify the whole sensing or estimation path, including cable and filtering, against both assumptions. Or it can repeat the analysis with bounds justified for the available path. The board can use the direct modulation result within its tested scope. It needs the new evidence to judge the storage option. Adding storage later calls for its own decision about that configuration.
 
-For example, to test whether the two claims apply together, suppose the supplier reports that one filter setting gives fresh readings every half second and another meets the accuracy limit. Can either setting meet both with the installed cable? Ask for the results by setting. If only one property has been tested at each setting, obtain the other result for the setting the team proposes to use. If the case rests on a particular setting, keep it or recheck the affected claims before changing it.
+Suppose the supplier reports that one filter setting gives fresh readings every half second and another meets the accuracy limit. Can either setting meet both with the installed cable? Ask for the results by setting. If only one property has been tested at each setting, obtain the other result for the setting the team proposes to use. If the case rests on a particular setting, keep it or recheck the affected claims before changing it.
+
+What if the firmware and the sensor change separately? Suppose each matched pair works for direct modulation. Before fitting the sensor first, check what the old firmware will make of its readings. If neither mixed pair works, fit both before returning the plant to service or provide and test a temporary conversion. Even a successful conversion needs checking for delay.
+
+For a proposed storage option, suppose the calculation admits only profiles A and B, the firmware B and C, and the measurement chain A and C. Each pair shares a profile. The only one shared by the calculation and firmware, B, is unavailable on the measurement chain. To use A, change the firmware and check its response.
 
 The team records the editions used, tested configuration, unresolved claim about the estimator and the changes that would call for another comparison, including changes in the requested response to the grid. Engineers working on the controller, procurement, integration, configuration and assurance can use different publication formats while tracing each claim to the source that supports it.
 
@@ -230,10 +195,7 @@ the selected variant, the engineers reuse that result. When procurement later su
 reconsider the affected timing and error claims and the dependent architecture branch. Unchanged descriptions
 and qualified earlier results keep their stated applicability.
 
-An AI System also produces a proposed cross-description summary and candidate correspondence list. Those
-outputs are new epistemes produced by performed Work. They are checked against source editions and
-accepted only where the relation and participants are recoverable. The generated confidence score supplies
-neither an evidence relation nor authority to alter the architecture decision.
+An AI assistant matches the sensor names correctly but proposes that the purchased variant meets the storage assumptions. Check the cited supplier edition and signal path. Until the comparison supports the proposed link, mark it as a hypothesis. The assistant’s confidence score neither proves compliance nor gives it authority to change the design.
 
 ### SYSE.7:6 - Bias Annotation
 
@@ -277,7 +239,7 @@ This pattern resists four recurrent source and practice biases.
 - [ ] For continued uses needing maintenance, the Agent, assignment, capability, authority, triggering
       observations, and refresh Work are stated for the affected entries.
 
-- [ ] The returned account explains what the descriptions jointly establish for the requested design, installed configuration or operating choice, and identifies any contradiction, unsupported relation or remaining decision-changing uncertainty.
+- [ ] The returned account explains what the descriptions jointly establish for the requested design, installed configuration or operating choice, and identifies any contradiction, unsupported relation or remaining uncertainty that affects the choice or its required justification.
 
 ### SYSE.7:8 - Common Failures and Repairs
 
@@ -286,7 +248,7 @@ This pattern resists four recurrent source and practice biases.
 | --- | --- |
 | Treat a list of documents or views as the whole purpose | Deliver the documents the parties agreed on. For the engineering decisions, find the claims the team will rely on and add descriptions where the missing information could affect the work or its outcome. |
 | Treat one repository as one model | Recover each claim-bearing episteme, source edition, subject, scheme, and use independently of storage co-location. |
-| Treat same names as same subjects | Resolve actual identity, kind, part, configuration, interval, and designation separately. |
+| Treat same names as same subjects | For the time of each claim, look up what the name picked out. Compare installation and replacement histories for a unit, design specifications for a type, and the configurations to which each claim applies (§4.1, step 2). |
 | Count links as traceability | For each material link, name its participants, relation, relying decision, and failure consequence. |
 | Call every publication face a view | Apply `E.17.0` only when `U.View` membership matters; otherwise name the publication form and bounded use plainly. |
 | Let a simulation stand for the plant | State the modeled subject, assumptions, validity boundary, and evidence needed for the physical claim under `SYSE.10`. |
@@ -338,14 +300,7 @@ when they meet project requirements. **Adopt** that selection and reuse principl
 already provide all the content review this decision needs. Retain an applicable result whose claim interpretation,
 configuration basis and receiving use remain recoverable.
 
-For a concrete comparison, give both approaches the HP-2 inputs in :5 and engineers able to interpret the sensor
-specifications and control-model assumptions. Either can find the gap between the required fresh two-hertz,
-0.1-kelvin readings and the weaker guarantee of half-hertz updates and 0.3 K. Controlled exchange alone leaves
-compliance open. Where the existing review already connects those claims to the selected variant and the
-architecture choice, :4 and :4.2 reuse it. Where that connection is missing, :4.1 moves 4–8 recover the
-interpretation, test the correspondence and return the unsupported architecture claim. The additional useful
-result is a recoverable reason for limiting the storage branch and reconsidering it after sensor substitution,
-as :5 demonstrates.
+R8, *Systems Engineering*, on asynchronous development of system descriptions, motivates the return from a revised model to each installation in §4.1, step 10. The [Pact Broker](https://docs.pact.io/pact_broker/can_i_deploy) checks which versions have been verified together against software contracts. The same question arises for the sensor and firmware in §5. For physical use, check the installed path as well. Neither version history nor a successful exchange of messages establishes the age or accuracy of a reading.
 
 
 Both arrangements need the specialist interpretation. This pattern additionally asks that the material
@@ -392,8 +347,8 @@ applicable to the same architecture decision, configuration and horizon can info
 ### SYSE.7:12 - Relations
 
 - `C.2.1` supplies episteme identity, `EntityOfConcern`, effective reference scheme, and edition discipline.
-- `C.2.P.DR` repairs declarative-representation overread; `C.29` applies only when a mathematical-lens use and
-  its explicit correspondence, preserved structure, loss, and stop condition are current.
+- Use `C.2.P.DR` when a declarative description could suggest more than it warrants. Use `C.29` to choose or interpret a mathematical representation for the engineering question or to check a proposed transfer.
+  Check which engineering relation it preserves, which differences it can hide and how far the inference carries.
 - `E.17.0` supplies the dependent `U.View` membership and viewpoint-conformance relation; `E.17` and
   `E.24.PUB` keep selected episteme, publication occurrence, form, carrier, reader, and use distinct.
 - `A.6.3.RT` helps an engineer change the representation of the same `EntityOfConcern` when the new language or reasoning medium supports a needed inspection, comparison or calculation. Establish the identity of the actual subject and the grounds for the resulting claim separately.

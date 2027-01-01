@@ -12,7 +12,7 @@ Start by writing the sentence the result must support. “This procedure covers 
 
 The result is an estimator or posterior and its consequence for the requested target, with an interpretable account of uncertainty. It exposes which assumptions make the conclusion possible and which change would require recalculation. Reporting a fitted coefficient and a number labeled “error” can otherwise leave the question unanswered.
 
-This is statistical inference within mathematical modeling. MMP.7 supplies the law of the records; MMP.12 supplies unresolved recovery ambiguities and any regularization choices. The present method constructs what may be concluded under that law and additional inferential assumptions. Selecting an action also needs its consequences and preferences, supplied by a decision method such as MMP.8.
+This is statistical inference within mathematical modeling. MMP.7 supplies the law of the records; MMP.12 supplies unresolved recovery ambiguities and any regularization choices. The present method constructs what may be concluded under that law and additional inferential assumptions. To choose an action, trace its consequences for those affected. Find out which gains and losses they care about, who can act on the result and what rules or commitments apply. Use MMP.8 to compare the choices available on that information.
 
 The reader needs conditional probability, expectations and quantiles; continuous models also use integration. A mathematically qualified collaborator can supply those operations when the practitioner can specify the observation process and interpret the target.
 
@@ -24,7 +24,7 @@ The distribution of the observed records does not itself choose an estimator, an
 
 The inferential target may also differ from the fitted parameters. A nonlinear function of parameter estimates can give a different answer from averaging that function over a posterior. Shared uncertainty can remain after many repeated readings. A narrow interval for an expected response can coexist with a wide distribution for the next response.
 
-The problem is to construct the inference needed by the receiving use while preserving its sampling, conditioning and approximation assumptions. Changing one of those assumptions must change the relevant calculation, rather than only the qualification attached to an unchanged number.
+The problem is to construct the inference needed by the receiving use while preserving its sampling, conditioning and approximation assumptions. When an assumption changes, trace it through the calculation. Reuse an unchanged result if you can show why the change has no effect on it.
 
 ### MMP.13:3 - Forces
 
@@ -38,7 +38,7 @@ The problem is to construct the inference needed by the receiving use while pres
 
 ### MMP.13:4 - Solution
 
-Specify the target and the intended uncertainty claim. Combine the record law with the inferential assumptions needed for that claim, derive the estimator or posterior, and propagate it to the target. When a premise or target changes the result, revise the affected calculation. Compare a plausible alternative assumption only when doing so can change the use or returned claim. Return the sufficient result at the scope the calculation supports.
+Specify the target and the intended uncertainty claim. Combine the record law with the inferential assumptions needed for that claim, derive the estimator or posterior, and propagate it to the target. When a premise or target changes the result, revise the affected calculation. Make any required comparisons. For an optional comparison, ask whether a plausible alternative assumption could change the claim, its grounds or its use (§4.6). Return the sufficient result at the scope the calculation supports.
 
 #### MMP.13:4.1 - Fix the target before choosing a fitting routine
 
@@ -46,7 +46,7 @@ Write q=g(theta), where theta denotes the unknowns in the observation model. It 
 
 For prediction, instead name the new outcome Y_new and its observing conditions. A conditional mean of Y_new is a function of theta; the realized Y_new also varies under the model. A proposed intervention requires a supplied causal identification argument before a fitted association can be interpreted as its effect.
 
-Select the smallest result that changes the next use. It may be a point estimate with a stated error property, an upper confidence bound, a posterior probability of a threshold, or a predictive distribution. A threshold action still needs its loss or decision rule; a probability or confidence level does not choose that action by itself.
+Select the simplest result that supports the required claim or decision. It may be a point estimate with a stated error property, an upper confidence bound, a posterior probability of a threshold, or a predictive distribution. A threshold action still needs its loss or decision rule; a probability or confidence level does not choose that action by itself.
 
 #### MMP.13:4.2 - Recover the law and the assumptions being added
 
@@ -72,7 +72,7 @@ After observing y, retain those theta for which y lies in A_theta, and map them 
 
 `P_theta(g(theta) in C(Y)) >= 1-alpha`
 
-under the stated law. A target-specific statistic can make this much cheaper than constructing a set for every nuisance parameter. The binomial inversion in :5.1 is a small example.
+under the stated law. To construct such a region, choose a statistic sensitive to the target and use its distribution at each theta. For an upper bound on a rate, for example, small counts can argue against high rates. For discrete counts, exclude the largest lower tail with probability below alpha, keeping ties together. A target-specific statistic can make this much cheaper than constructing a set for every nuisance parameter. The binomial inversion in :5.1 is a small example.
 
 Coverage describes the procedure across repetitions allowed by the model, at fixed theta. It does not assign posterior probability to the parameter in the one observed interval. Nor is a confidence set the set of all logically possible values: a value outside it may still assign a small positive probability to these records.
 
@@ -82,7 +82,7 @@ The observation plan belongs to the guarantee. An interval justified at a fixed 
 
 #### MMP.13:4.4 - Construct a posterior when conditional probability is needed
 
-Supply a prior probability law Pi with its subject meaning. Reweight that law by the observed likelihood and normalize, preserving any point masses and continuous parts. For a set A to which the prior assigns a probability,
+Supply a prior probability law Pi with its subject meaning. To propose one, use earlier evidence or a specialist’s assessment of plausible ranges and their chances before seeing the records at issue. Compare the outcomes it predicts through the observation model with that knowledge. Keep unsupported choices conditional (§5.1). Reweight that law by the observed likelihood and normalize, preserving any point masses and continuous parts. For a set A to which the prior assigns a probability,
 
 `Pi_y(A) = integral_A L(theta;y) Pi(dtheta) / integral L(u;y) Pi(du).`
 
@@ -121,7 +121,9 @@ This includes both uncertainty in unknowns and the modeled variation of a new ou
 
 The second term alone concerns uncertainty in the conditional mean. It is not the full predictive variance.
 
-A frequentist prediction interval also needs the joint law of the original and future records. Derive a prediction error or another statistic with the needed coverage. Sharing a calibration influence with the old readings and using a fresh calibration produce different prediction problems, as in :5.2.
+For a frequentist prediction set, construct a region of past and future records with at least the required probability under each admitted parameter value. Given the observed past, return the future values paired with it in that region. The set covers the future exactly when the pair belongs to the region. This gives repeated-sampling coverage over the pair. Coverage conditional on a particular past needs a separate argument.
+
+One construction subtracts a predictor based on the past from the future value. Substitute the observation laws before bounding this error. A shared calibration term with the same coefficient cancels. A fresh one can add variation (:5.2). Add the error limits back to the predictor to obtain the prediction limits.
 
 For a posterior of a real parameter vector theta with covariance V, the linear target q=a\^T\*theta has posterior variance a\^T\*V\*a. A frequentist covariance calculation instead uses the sampling covariance of the joint estimator, retaining its repeated-use interpretation. For a nonlinear target, propagate the joint posterior or derive uncertainty from the estimator's sampling law; an approximation needs its own conditions. A confidence set for theta can be mapped through g to obtain a confidence set for q; projecting a large joint set can be conservative. A marginal interval for each coordinate does not automatically give simultaneous coverage for a function of them.
 
@@ -131,11 +133,11 @@ Then obtain the numerical answer with the needed accuracy. To preserve a one-sid
 
 Check the derivation at the level needed for its use. In a finite model, normalization, enumeration or an exact calculation may suffice. For an approximate frequentist procedure, simulation at fixed parameter values can expose bias or coverage failures under the assumed law. For a posterior computation, a suitable simulation-based calibration check draws parameters and data from their joint model and tests the inference computation. These are different checks. Agreement under a model does not establish that the model describes the subject.
 
-Select these checks for an unresolved claim. An applicable exact result can suffice. Data generated for a simulation add no observations of the subject.
+Follow any prescribed checking procedure. Where only the claim needs establishing, an applicable exact result can suffice. Choose further checks for what remains unresolved. Data generated for a simulation add no observations of the subject.
 
-When a premise or target changes, recalculate the affected target and uncertainty; reuse unaffected results. Compare a plausible alternative dependence, prior scale, inclusion probability or target-population weight only when that comparison can change the intended use or returned claim. State whether an altered result comes from changed records, changed assumptions or a changed target, and keep a material disagreement visible.
+When a premise or target changes, recalculate the affected target and uncertainty; reuse unaffected results. For an optional sensitivity check, compare a plausible alternative dependence, prior scale, inclusion probability or target-population weight only if it could change the claim, its grounds or its intended use. State whether an altered result comes from changed records, changed assumptions or a changed target, and keep a material disagreement visible.
 
-If observed failures call for a richer model, return the model-criticism and revision question to the relevant subject method and MMP.11. If the desired effect is not causally identified, return that identification question. Consider a new observation when the existing result is insufficient.
+If predictions fail, use MMP.14 to locate the discrepancy and test a revision. Draw on the subject method and MMP.11 for a change to the model family. If an intervention effect still needs identification, use MMP.15. Consider a new observation when the existing result is insufficient.
 
 #### MMP.13:4.7 - Return the conclusion at its established meaning
 
@@ -229,7 +231,7 @@ Its posterior mean is 0.35 and its posterior variance is
 
 No new fitting is needed for this changed target. Carrying forward 0.5 would answer for the old mixture. If the target were an individual future completion indicator, its posterior predictive probability would be 0.35 and its variance 0.35\*0.65, rather than 1/110.
 
-The transfer assumes that the within-class probabilities remain applicable. Changed operating conditions require their own relation. Uncertain class proportions or a shared influence on the two probabilities require joint uncertainty, rather than the independent weighted-variance calculation above.
+The transfer assumes that the within-class probabilities remain applicable. Check whether the classes compete for the same staff or equipment. Even with unchanged service times, the new mix can change how long each class waits. If so, derive or estimate completion chances under that load before transferring the calculation. Uncertain class proportions or a shared influence on the two probabilities require joint uncertainty, rather than the independent weighted-variance calculation above.
 
 ### MMP.13:6 - Bias-Annotation
 
@@ -243,7 +245,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 - The observation law retains consequential recording, dependence and stopping assumptions.
 - The estimator's repeated-use claim or the posterior's conditioning assumptions are recoverable; normalization or coverage has an applicable basis.
 - Joint uncertainty is propagated to the target. Parameter uncertainty, future-observation variation and numerical error are distinguished.
-- A change affecting the result is carried through the affected target and uncertainty calculation. A sensitivity comparison addresses a live alternative that can change the use or returned claim; an unchanged sufficient inference needs none.
+- A change affecting the result is carried through the affected target and uncertainty calculation. Any required sensitivity comparisons are complete. An optional comparison addresses a plausible change that could affect the claim, its grounds or its use. An unchanged inference sufficient for that use needs no further comparison.
 - The returned conclusion is sufficient for its use or names the missing contribution.
 
 ### MMP.13:8 - Common Anti-Patterns and How to Avoid Them
@@ -275,7 +277,7 @@ This preserves the distinction from inverse-problem regularization, numerical co
 
 **Uncertainty near a parameter boundary.** A common default is the normal standard-error interval, which collapses in :5.1. **Adopt** binomial tail inversion when its fixed-sample coverage is the requirement; **retain** a posterior alternative when its prior-conditional probability is wanted. [NIST/SEMATECH e-Handbook, §7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) supplies the explicit comparator and small-sample construction. The few tail calculations cost little here and repair the degenerate result; discreteness can make coverage conservative. A posterior requires the additional prior and can change materially with it. This comparison governs :4.3–4.4 and :5.1, not a universal preference for exact intervals. Reopen for a changed sampling law or a justified approximation that meets the same coverage need more efficiently.
 
-**Inference when observations determine stopping.** **Adapt** simultaneous coverage as a conditional alternative to fixed-time intervals in :4.3. [Howard et al., *Time-uniform, nonparametric, nonasymptotic confidence sequences*, §1 and equation (1), arXiv:1810.08240v9](https://arxiv.org/html/1810.08240v9) supplies the stronger guarantee and its cost in interval width. Its stated stochastic conditions still apply. A fixed-time method can suffice for the observation plan it covers. Reopen when the actual stopping rule changes or a narrower valid construction improves the needed inference at comparable effort.
+**Inference when observations determine stopping.** **Adapt** the simultaneous coverage construction in :4.3 when the observation plan allows a data-dependent stopping time. The guarantee concerns the chance that the intervals each contain their respective target simultaneously over the times considered. [Howard et al., *Time-uniform, nonparametric, nonasymptotic confidence sequences*, §1 and equation (1), arXiv:1810.08240v9](https://arxiv.org/html/1810.08240v9) supplies the stronger guarantee and its cost in interval width. Check that the sampling process meets the assumptions of the particular sequence you use. A fixed-time method can suffice for the observation plan it covers. Reopen when the actual stopping rule changes or a narrower valid construction improves the needed inference at comparable effort.
 
 ### MMP.13:12 - Relations
 

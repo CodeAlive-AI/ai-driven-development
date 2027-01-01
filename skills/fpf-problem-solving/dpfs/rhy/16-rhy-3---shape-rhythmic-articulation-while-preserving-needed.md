@@ -30,7 +30,7 @@ An event list can locate accents and omit how to move between them. Improving ea
 
 Identify the interval, the contribution that must continue and the effect that depends on it. For example, brush contact can sustain a sound and a continuing movement path can make the next transition possible.
 
-Determine which property the performance needs. Remaining in contact, sustaining an audible sound and staying ready to redirect are different requirements. A simpler version without the added articulation can provide a reference.
+Follow the next movement or sustained sound back through the accent. Try marking where a break in contact, in sound or in support would first interfere with it. Check each effect the passage calls for. Where contact continues, for instance, could the sound still fade or the performer lose the ability to redirect the movement in time? A simpler version without the added articulation can provide a reference.
 
 A path can remain continuous through a direction reversal even when instantaneous speed reaches zero. Use constant speed or constant force as a criterion only when the activity requires it.
 
@@ -54,7 +54,7 @@ When the combined attempt leaves the failure hard to interpret and the distincti
 
 Include the following action when continuation is part of the intended use. Examine the range of timing, intensity or direction that the task requires. Evidence of one successful start from rest leaves repeated performance open.
 
-When another participant must use the cue, examine evidence of its usability for their task. If the question concerns their response, establish how they actually responded. The performer’s own feeling or a camera view may leave that question open. If another performer or a controller sustains the carrier, examine how the contributors coordinate and whether the sustaining performer or controller can respond and recover as the passage requires.
+When another participant must use the cue, work back from the next move. Allow time for the preparation that depends on the cue. From the participant’s position, could they see, hear or feel enough to recognise the cue in time? An upper bound on preparation time can suffice. Can they distinguish the cue with at least that much time left and stay ready until the move? To see how early they could tell, compare what the possible cues would look, sound or feel like as they unfold (RHY.9 §4.3). If the question concerns their response, establish how they actually responded. The performer’s own feeling or a camera view may leave that question open. If another performer or a controller sustains the carrier, examine how the contributors coordinate and whether the sustaining performer or controller can respond and recover as the passage requires.
 
 Report which combinations the evidence supports under the stated conditions, their relevant costs and any incompatibility or unresolved condition. When asked to choose, select a viable combination, retain alternatives whose different costs matter, or state what prevents a choice. A different allocation, instrument or technique may help. Seek further evidence when the remaining uncertainty matters to the requested finding or choice and the test is worth its cost.
 

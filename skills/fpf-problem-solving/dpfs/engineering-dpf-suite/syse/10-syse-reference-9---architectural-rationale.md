@@ -24,14 +24,14 @@ the change if the project altered only the product or only the means of making a
 Compare both alternatives with changing them together and with continuing as planned. Include transition work,
 the evidence needed and continuing costs. Establish what the investment decision authorizes and check its
 consequences when the work is done. SYSE.24 constructs ways of obtaining the needed
-result by changing what is supplied and completing the remaining receiving Work. An unsupported provider
-condition can return the choice to that construction without invalidating an unaffected technical Method.
+result by changing what is supplied and completing the remaining receiving Work. If the proposed arrangement relies on a provider’s contribution,
+check the provider’s ability to supply it and any permission or undertaking needed. If something is missing, reconsider how to obtain that contribution. The technical Method can still be valid.
 These Methods can be entered independently. Connecting their results requires compatible configurations,
 use conditions, horizons, authority and shared resources. SYSE.2 supplies a missing linked use–concept
 construction, SYSE.3 the realization branch, and SYSE.6 a needed architecture decision. Their numbers do not
 prescribe the order of Work.
 
-Platform Engineering uses `SYSE.12` for the enabling-System question, `SYSE.24` for obtaining alternatives
+Platform Engineering uses `SYSE.12` for the enabling-System question, `SYSE.24` for ways to obtain an engineering contribution
 and `SYSE.18` for independent provider decisions. For supported interaction, interface change, control
 placement or migration, choose the Method by the result needed. Likewise, enter the software Method for a
 build, data change, alert or restoration question when its operation or evidence is needed.
@@ -45,9 +45,9 @@ through artifact identity, environments, data, provider limits, task observation
 with contributions from SYSE.30–SYSE.41. When only one result is missing, its direct source or pattern can suffice;
 performing the complete path would add no necessary result.
 
-To choose a platform architecture, compare keeping a repaired local arrangement, sharing selected operations, obtaining a contribution elsewhere and adding an interface where these are real alternatives. What work could one provider do for several users and which work remains specific to each? Compare how the alternatives cope when several users need the same scarce resource.
+To choose a platform architecture, compare keeping a repaired local arrangement, sharing selected operations, obtaining a contribution elsewhere and adding an interface where these are real alternatives. Which parts of the users’ requests could one provider meet together? Compare what each user needs with what one run of a proposed operation would supply. Which results can they share and which operations or observations does each need separately (SYSE.20 §5.6)? Compare how the alternatives cope when several users need the same scarce resource.
 
-For example, in [APP-SYSE-05](79-syse-application-5---app-syse-05---worked-application-constr.md) the repaired local and shared arrangements both handle the ordinary change in a matched trial. The teams still need to compare the work of adapting to provider changes, supporting users and recovering from failure. Developing the shared candidate makes that comparison possible.
+For example, in [APP-SYSE-05](80-syse-application-5---app-syse-05---worked-application-constr.md) the repaired local and shared arrangements both handle the ordinary change in a matched trial. The teams still need to compare the work of adapting to provider changes, supporting users and recovering from failure. Developing the shared candidate makes that comparison possible.
 
 The common and software Methods are available together so that a reader can follow these result
 dependencies without duplicating the common Methods in every profile. A focused profile can reuse that

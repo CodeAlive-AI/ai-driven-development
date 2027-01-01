@@ -41,17 +41,17 @@ Even established convergence can leave a practical question open: which stage su
 
 Name the space of intended objects, the approximating objects and how the latter are compared with the former. If they initially have different kinds, supply an embedding or interpretation. For example, a rational number can approximate a real number; a finite word can determine the beginning of an infinite word.
 
-State the requested result. Does the receiver need a value, an operation on the limit, an existence theorem, or a finite observation? For a numerical use, specify the error quantity and tolerance. For a prefix use, specify which entries must be settled. The mathematical question determines the approximation requirement.
+State the requested result. Does the receiver need a value, an operation on the limit, an existence theorem, or a finite observation? For a numerical use, specify the error quantity and tolerance. For a prefix use, specify which entries must be settled. If the tolerance is open, vary the approximation and trace the error through the next operation. Find a range over which the conclusion still holds, allowing for when the input will be chosen.
 
-Choose a convergence notion that supports that result. In a metric space, with distance d, a sequence x_n converges to x when, for every positive epsilon, all sufficiently late terms satisfy d(x_n,x)<epsilon. For functions, pointwise convergence allows the sufficiently late index to depend on the input; uniform convergence requires one index to work for all inputs in the named set. For infinite words, convergence can mean eventual agreement on every fixed finite prefix.
+When the approximation will be applied to an input, establish when that input becomes known. If one stage must meet a tolerance for any input chosen afterwards, seek a bound valid across those inputs. If the input is fixed first, a bound for it alone may suffice. Choose a convergence notion that supports the required operation (§4.4). In a metric space, with distance d, a sequence x_n converges to x when, for every positive epsilon, all sufficiently late terms satisfy d(x_n,x)<epsilon. For functions, pointwise convergence allows the sufficiently late index to depend on the input; uniform convergence requires one index to work for all inputs in the named set. For infinite words, convergence can mean eventual agreement on every fixed finite prefix.
 
 These are different constructions of the convergence requirement. Use their definitions to decide what they permit. Numerical distance is useful when it measures the requested difference; finite observation or another mathematical relation can be more suitable elsewhere.
 
 #### MATH.21:4.2 - Construct and compare the finite stages
 
-Give the approximating rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
+To devise a rule, isolate a finite part of the requested information. Try fixing one more entry at each stage or excluding part of the remaining range by a comparison you can perform. Give the rule and establish the relations needed for the requested conclusion. When building an infinite word by extending compatible prefixes, show that later prefixes retain earlier entries and that lengths grow without bound. A bounded nondecreasing real sequence has a limit by completeness. Its first N equal terms may still precede a jump, however late N is chosen. For a numerical approximation with a promised error, bound the unresolved remainder or enclose the limit within the required width. For a procedure that must stop, also show how it can recognize that accuracy in the available information.
 
-The same argument must cover the stages used by the conclusion. A finite sample can suggest a bound or expose a failure; a claimed statement about all later stages needs the corresponding argument.
+For a continuous strictly increasing function on a closed interval, suppose its endpoint values bracket the target. Compare the midpoint value with the target. Stop at equality or keep the half that still brackets the target. The nested closed intervals shrink to one point by completeness. Continuity gives the target value there and strict increase gives uniqueness. Each halving halves the width, so the required input accuracy gives a stopping rule. Use reliable comparisons or stop when the enclosure already answers the question (§4.5). If equality might remain undecidable but arbitrarily tight enclosures of the target and function values are available, try the two trisection points instead. Narrow all three enclosures until one function value is separated from the target. Strict increase makes the values distinct, so at least one comparison will resolve. Discard the portion it excludes. Each repetition retains at most two thirds of the width.
 
 When the candidate limit is not yet available, a Cauchy condition can express progress using only the approximations. In a metric space it says: for every positive epsilon there is N such that d(x_m,x_n)<epsilon whenever m and n are at least N. This compares the entire remaining tail.
 
@@ -77,7 +77,9 @@ For every operation used next, establish the relevant interchange. If F is conti
 
 Check the property the next operation needs. A limit of objects in a closed subset remains in that subset. Other properties can disappear: finite words padded with zeros can converge to an infinite word with infinitely many ones.
 
-For a function limit, distinguish a claim about its values from a claim about integration or differentiation. The required limit theorem may ask for uniform control, domination, or another hypothesis specific to the operation. In :5.3 a uniform value bound supports integration over a finite interval, but it does not support differentiating the approximations to obtain the limiting derivative.
+To pass a limit through integration on a finite interval, suppose the functions and their limit are integrable. A uniform bound on the absolute difference bounds the absolute error of the integral by that bound times the interval length. If the bound tends to zero, the integrals converge.
+
+For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Hold that late function fixed and shrink the secant to the point. Since the derivative bound can be made arbitrarily small, the limiting derivative is the limit of the derivatives. Uniform control of values alone leaves this step open (§5.3).
 
 When an interchange fails, retain the established limit and repair the affected operation. Strengthen the convergence condition, choose another family, restrict the domain, or calculate that operation by a different argument. Select the repair from the receiver's need.
 
@@ -97,7 +99,7 @@ Use the limiting object in the argument, or use the finite result for the select
 
 A changed tolerance can require a later stage. A changed operation can require a stronger convergence result. A changed space can remove existence or uniqueness. Reopen the affected argument and retain the finite constructions and proved consequences that survive.
 
-In modeling, interpret the resulting mathematical consequence against the subject using C.29 and the corresponding modeling method. The approximation's mathematical convergence and its ability to answer the subject question remain separately assessable.
+In modeling, interpret the resulting mathematical consequence against the subject using C.29 and the corresponding modeling method. Trace the requested quantity to the measurement or operation that uses it. For instance, if a sensor reports a time average, first carry the approximation through that average. A claim about an instantaneous rate also needs grounds relating the rate to the average (MMP.12 §5.3).
 
 ### MATH.21:5 - Archetypal Grounding
 
@@ -146,7 +148,7 @@ The examples use ordinary classical mathematics. An effective or constructive ac
 For the proposed construction:
 
 - The intended space, approximation family and comparison between their objects are stated.
-- The receiving observation or operation determines the convergence requirement.
+- The chosen notion of convergence supports the receiving observation or operation with the input available at the stated time.
 - The general argument covers the stages claimed, including the unresolved tail when it matters.
 - The limit exists in the admitted space, or the required extension is justified.
 - Uniqueness and representative independence are established where the subsequent use needs them.
@@ -188,7 +190,7 @@ Avigad, Lewis and van Doorn's [Logic and Proof, §§21.3-21.4](https://leanprove
 
 Bauer and Kavkler's [A Constructive Theory of Continuous Domains Suitable for Implementation](https://math.andrej.com/wp-content/uploads/2008/01/constructive-domains.pdf), 2008, is an implementation-oriented methodological anchor. It compares prescribed approximation rates with interval representations that test a requested width during computation, keeping the logical assumptions of that implementation explicit. The adopted contribution to :4.5 is the choice between a supplied rate and a justified stopping observation. Its logic and real-number implementation provide one way to obtain the requested approximation.
 
-Use the weakest established condition that supports the requested result. Reopen the comparison when the space or operation changes, when a claimed approximation cannot be obtained, or when a different representation supplies the same use with less work. These sources support the stated constructions; choosing a numerical algorithm is a separate question when execution is needed.
+Use an established condition that suffices for the requested result. If you need to extend the result, identify which assumptions the argument uses and try weakening them. Verify the inference over the wider range. Reopen the comparison when the space or operation changes, when a claimed approximation cannot be obtained, or when a different representation supplies the same use with less work. These sources support the stated constructions; choosing a numerical algorithm is a separate question when execution is needed.
 
 ### MATH.21:12 - Relations
 

@@ -8,7 +8,7 @@
 
 Use this pattern when you can predict records from a proposed state or model, but recovering the needed unknown from the records is ambiguous or too sensitive to their errors. A mixture can reveal its total while scarcely distinguishing its components. Accumulated activity can be known much more reliably than its instantaneous rate. You need to decide what can be recovered and what additional structure a usable reconstruction would impose.
 
-Begin with the quantity the next use needs. Write how a candidate unknown would produce the recorded result, then vary the unknown in a direction that changes that quantity. If the records remain unchanged, that distinction is unidentified. If they change only slightly, calculate how their uncertainty affects recovery. Introduce regularization only when the remaining task warrants its extra assumptions.
+Begin with the quantity the next use needs. Write how the proposed unknowns and other influences produce a record under the observation plan. Vary them together within the allowed conditions so that the target changes. In a deterministic model, can the ideal record stay the same? In a probability model, can the **law** of the records stay the same? If the answer for your model is yes, the observations cannot identify the distinction. A particular report may fit several candidates even when their laws differ. Look also for substantial target changes that produce only small differences in the data. Determine what the actual report and its uncertainty allow you to recover. Introduce regularization only when the remaining task warrants its extra assumptions.
 
 **Regularization** constructs a controlled reconstruction by restricting candidates or discouraging selected variations. Its practical gain is a usable answer whose dependence on that restriction is visible. It can suppress error amplification while also suppressing real detail. The result may be a conditional estimate, a sufficient target bound, or a reason the requested reconstruction needs another contribution.
 
@@ -54,9 +54,19 @@ Include consequential uncertainty in calibration and in the forward approximatio
 
 #### MMP.12:4.2 - Locate the part that needs regularization
 
-Use C.16.IR to establish what the records resolve before choosing a regularizer. If the computed enclosure crosses a decision limit, look for feasible inputs on both sides. A tighter calculation using the existing data can sometimes settle the question. If two admissible inputs fit the same records and give different answers, say what additional assumption, observation or preference a reconstruction would use. Then assess the recovery rule's sensitivity.
+Use C.16.IR to establish what the available records resolve. For a given report, retain all admissible candidates that could produce it under the stated error account. If an enclosing interval straddles a decision limit, seek feasible cases giving different decisions. A tighter calculation can settle the question if the enclosure included impossible values.
 
-For a linear relation y=A\*x, a change h with A\*h=0 is invisible to the records. If both x and x+h are admitted and T(x+h) differs from T(x), full recovery of that target needs another premise. If T is unchanged, the invisible direction may be irrelevant to the current use. For unknown influences, vary x and z jointly.
+Separate that compatibility question from **identifiability**. Hold the observation plan fixed. Can two admissible candidates with different targets give the same ideal record or, in a probability model, the same law for all possible reports? Vary the unknowns and nuisance quantities together, respecting any values they share across observations. Such a pair rules out identification. One shared possibility does not establish equality of the laws (§5). For probabilistic conclusions about a finite sample use MMP.7 and MMP.13.
+
+For a linear relation `y=A*x`, a change h with `A*h=0` is invisible. If both x and x+h are admitted and T differs between them, recovering that target needs another premise. To show that an invisible direction cannot affect the answer, check T over all the relevant pairs.
+
+**Can we recover just the target?** In finite real coordinates, for a scalar target `c^T*x`, try weighting the observations. Solve `A^T*w=c` as in [C.16.RM §4.3](../../../sections/09-part-c---kernel-extension-specifications/30-c-16-rm---repair-a-measurement-model-or-arrangement.md#c16rm43---compare-changes-by-their-predicted-contribution). Then `w^T*y=c^T*x`. For unrestricted x the condition is necessary too. If c lies outside the row space of A, its component h perpendicular to that space satisfies `A*h=0` and `c^T*h≠0`. On a restricted domain this change may be unavailable.
+
+With `y_delta=A*x+e`, subtract the required target from the weighted observation:
+
+`w^T*y_delta - c^T*x = w^T*e + (A^T*w-c)^T*x.`
+
+For fixed w, bound the first term over the admitted errors. On a norm ball of radius delta its largest absolute value is `delta*||w||_*`, where the dual norm is the largest absolute weighted error on the unit ball. To minimize worst-case error on this ball among solutions of `A^T*w=c`, choose one with smallest dual norm. For other weights also bound the second term over the admitted x. If errors and states are linked, their separate worst cases may be incompatible. Before rejecting a reconstruction on that sum of bounds, check the error over jointly possible pairs.
 
 Next examine changes that are visible but weak. In finite dimensions, after meaningful scaling, singular values of A describe the response to orthogonal input directions. A small nonzero singular value sigma means that direct inversion multiplies the corresponding record error by 1/sigma. Estimate the effect on T, not merely on an unnecessarily detailed reconstruction. For nonlinear models, a derivative can reveal local weak directions; it does not establish global uniqueness or exclude another branch.
 
@@ -66,15 +76,15 @@ If the supported target bound is sufficient, stop. If the premises are inconsist
 
 #### MMP.12:4.3 - Turn the added structure into a reconstruction problem
 
-State which alternatives should be excluded or discouraged, and why. A known nonnegative quantity can justify a hard domain restriction. A supported slowly varying response can justify discouraging rapid changes. A reference state can justify penalizing departure from it. When the structure is only a preference for selecting one nominal model, say so; the selected model then remains one conditional representative.
+Take a change that the observations miss or barely register (§4.2). Trace what would have to happen to produce it. Check whether the process rules it out or gives grounds to expect a smaller change. For a nominal input, use the simulation or other intended use to decide which departures to discourage. A known nonnegative quantity can justify a hard domain restriction. A supported slowly varying response can justify discouraging rapid changes. A reference state can justify penalizing departure from it. When the structure is only a preference for selecting one nominal model, say so; the selected model then remains one conditional representative.
 
 A useful variational formulation is
 
 `(x_lambda,z_lambda) in argmin over (x,z) in C of D(F(x,z),y_delta) + lambda*R(x,z).`
 
-C contains the hard conditions. D measures discrepancy in records. R is the regularizer: the quantity whose increase discourages a candidate. The parameter lambda controls its weight. Explain each term's subject meaning and scaling. Adding squared errors with different units, or changing units without changing the weights, changes the problem.
+In C keep the pairs (x,z) admitted by the domain restrictions and any additional limits imposed on the reconstruction. Identify which limits follow from the process and which you chose for this use. D measures discrepancy in records. R is the regularizer. A larger value makes the candidate less attractive at positive weight. Choose `lambda ≥ 0`. At zero weight minimize D alone on C. Explain each term's subject meaning and scaling. Adding squared errors with different units, or changing units without changing the weights, changes the problem.
 
-Choose R by deriving which variations it penalizes. For a quadratic example,
+Choose R by deriving which variations it penalizes. For a quadratic penalty on transformed deviations from a reference, write
 
 `R(x) = ||L*(x-x0)||^2.`
 
@@ -92,15 +102,27 @@ A learned regularizer is another way to construct R. Its training examples and t
 
 #### MMP.12:4.4 - Select strength from the required sensitivity and tolerated loss
 
-Work out how the added structure changes recovery before choosing its numerical strength. For L=I, x0=0 and one nonzero singular direction, quadratic regularization replaces division by sigma with multiplication by
+Work out how the added structure changes recovery before choosing its numerical strength. For the unconstrained linear problem of §4.3 with L=I, x0=0 and a singular value sigma>0, quadratic regularization replaces division by sigma with multiplication by
 
 `sigma/(sigma^2 + lambda).`
 
-This reduces noise amplification. With exact data, it also multiplies the true component by `sigma^2/(sigma^2+lambda)`, shrinking it toward zero. A component invisible to A is selected through the regularizer, not recovered from the records.
+At zero weight the multiplier is `1/sigma`. The data leave components in the null space of A free. For positive weight the multiplier is smaller, reducing noise amplification in this direction. With exact data, the recovered component is `sigma^2/(sigma^2+lambda)` times the true one. The penalty also selects zero for each component invisible to A.
 
-Choose lambda using the error account and the receiving use. A bound on acceptable noise amplification, together with a bound on tolerated shrinkage, can determine an interval of useful values. Section :5.1 computes such a choice. A supported discrepancy level can instead guide a parameter search: compare each candidate's residual with the level warranted by the observation and model errors. An empirical choice rule needs evidence appropriate to its own claim; fitting the available records best is not a general parameter-selection argument.
+Choose the strength for the required target. For each candidate strength, bound how much the data error can change the reconstructed target. Then apply the reconstruction to exact data from the admitted unknowns. How much of the required detail can it lose? If these contributions have separate limits, retain the strengths meeting both. If several survive, use the stated preference among them. A change in the error allowance can admit direct inversion (§5.1).
 
-Evaluate both sides of the trade-off. Compare the changed target when the data are perturbed within their error account and when the reference, penalty or strength changes within its justified range. State which changes in the data or regularization change the conclusion for the target. A few numerical trials can reveal a failure; they establish a bound only when an argument covers the claimed variation.
+**Searching by discrepancy.** Keep the data, domain, discrepancy D and regularizer R fixed. Compare two nonnegative strengths `a<b`. Let `D_a, R_a` and `D_b, R_b` be the finite values at their respective global minima of §4.3. Trying each solution in the other problem gives
+
+`D_a+a*R_a ≤ D_b+a*R_b` and `D_b+b*R_b ≤ D_a+b*R_a`.
+
+Adding yields `(b-a)*(R_b-R_a) ≤ 0`, so `R_b ≤ R_a`. The first inequality then gives `D_a ≤ D_b`. Thus a larger strength can reduce the penalty value at the expense of fit. This argument need not hold for two local solver returns.
+
+Different global minimizers at one weight can yield different discrepancies. Decide which must meet the ceiling. You may need one attainable solution, the solution selected by a specified rule, or all permitted solutions. To use this ordering, establish existence across the candidate weights and finiteness of D and R at the relevant minima. At each weight tested, resolve the question you chose. The ordering above holds between **any** such minimizers at different weights, so a pass at a larger weight implies a pass at each smaller one under any of these criteria.
+
+If you want the largest weight lambda that meets a discrepancy ceiling, sort the distinct candidate weights in increasing order. For a finite list you can use the order proved above when the ceiling applies to D or D is a strictly increasing function of the residual being tested. For a nonempty list, check the ends first. None passes if the smallest already fails. All pass if the largest does. Otherwise keep the passing and failing endpoints. While they are separated by other weights, test a middle weight and replace the endpoint with the same outcome. Once the endpoints are adjacent the lower weight is the last that passes. If the aim is to minimize a bound on target error, compare those bounds separately. If you cannot establish whether a weight passes, keep the unresolved range open. A residual threshold used to select a weight can exceed the observation error allowance. Check compatibility under §4.6 before claiming it.
+
+For a smoothing scale or a stopping time, derive how the scale affects both contributions. If a bound on total error is the criterion, minimize that bound over the attainable choices. Compare interior candidates and boundaries. On a grid compare the available values on both sides of a continuous minimum when the bound decreases up to that minimum and increases thereafter. A smaller upper bound need not mean a smaller actual error.
+
+Repeat the comparison when the reference, penalty or observations change. An empirical selection rule needs evidence for the intended use. A few numerical trials can reveal a failure. A guarantee needs an argument covering the stated variation.
 
 If no supported strength gives the needed sensitivity and tolerable loss, narrow the target or return the missing contribution. A stronger penalty can make outputs nearly constant while leaving them useless for the question.
 
@@ -110,7 +132,9 @@ For a linear reconstruction rule H_lambda and exact data y, the triangle inequal
 
 `||H_lambda*y_delta - x_target|| <= ||H_lambda*(y_delta-y)|| + ||H_lambda*y - x_target||.`
 
-The first is propagated data error; the second is the displacement caused by the reconstruction rule even with exact data. Choose x_target explicitly: an identified true unknown, a specified minimum-norm solution, or another admitted target. Those are different claims. Numerical approximation adds its own contribution, which MATH.20 and CMP.8 can bound.
+The first term bounds propagated data error. The second measures displacement even with exact data. Choose the target explicitly. Recovery of the true unknown, a specified minimum-norm solution and a particular feature have different error claims. For a linear feature of a linear reconstruction, combine their weights as in §4.2. Count numerical error in the computed result separately (MATH.20, CMP.8).
+
+**What if you choose the strength from the data?** Let Q(y) denote the entire procedure, including selection of the strength and recovery of the target. At a fixed error allowance, add and subtract Q(y), where y is the exact record. Bound `||Q(y_delta)-Q(y)||` and `||Q(y)-x_target||`. Apply the same rule to each record, allowing the selected strength to change. The gain at a fixed strength omits the effect of switching. Include all permitted ties or specify how the rule resolves them. If numerical error can change which strength passes a test, account for the possible change of choice as well.
 
 For a fixed regularization strength, establish only the stability supported by the formulation. A unique minimizer in a general nonlinear problem is not automatically a quantitative stability bound. If the claim concerns recovery as noise tends to zero, specify how strength and any discretization change with that noise. Fixed-strength bias may persist. Classical regularization analysis supplies conditions for this limit.
 
@@ -126,9 +150,11 @@ Regularization changes the grounds for selecting an answer; it creates no new ob
 
 You can propose a formulation, calculate its consequences and compare alternatives under stated assumptions. For the intended use, establish the needed subject relation and mathematical argument yourself or obtain them from a qualified source. If a premise remains open, state which conclusion depends on it and what would settle it. B.5.RR carries a changed premise through the reasoning; B.5.MPC.R helps coordinate a revision spanning subject, mathematical and computational contributions.
 
-A methodological use can take the same result back to a working method: for example, replace an unstable instantaneous-rate target by a sufficient interval total, or revise how records are obtained when a needed distinction remains invisible. Choose such a change when it serves the original use.
+For two cases that the records fail to distinguish, trace a difference to something you can observe, directly or through its effects (MMP.16). For instance, count the units dispatched from a store even when its stock is unchanged (§5.2). Check the proposed recording rule on both cases and then over the required range. If recovery is unstable, follow the next calculation to see whether it uses only a total, difference or other less sensitive quantity (§5.3). Check that the receiving work can use the proposed answer. If a different result was promised, seek agreement before changing it.
 
 ### MMP.12:5 - Archetypal Grounding
+
+**Can one report distinguish the laws?** A single Bernoulli trial produced a success. Any success probability greater than zero admits this report. Two distinct probabilities assign different chances to it, so the law identifies the probability even though this one report leaves its value open (§4.2).
 
 #### MMP.12:5.1 - Recover a split whose contrast is weakly observed
 
@@ -152,13 +178,15 @@ The data-error contribution is bounded by `0.01*0.02/(0.0001+lambda)`. The bound
 
 The nominal result is d_lambda=1.5, hence (x1,x2)=(2.25,0.75). Its predicted contrast record is 0.015, leaving residual 0.015 within the supplied error bound. For this fixed strength, the interior reconstruction gain is 50, compared with 100 for direct inversion. Projection onto the admitted interval cannot increase that gain.
 
-The bias matters. If the underlying contrast were d=1 and the error e=0.02, direct inversion would return 3 and this regularized rule would return 1.5. If the underlying contrast were d=3 with e=0, the same observed record would make direct inversion correct and the regularized rule would understate the contrast by 1.5. These are two constructed compatible cases.
+Could we increase the weight lambda until the residual reaches 0.02? At `lambda=0.0002` the reconstructed contrast is 1 and the residual is 0.02. This fits the measurement, yet loses two thirds of an exact contrast. It violates the nominal input requirement.
 
-For a worst-case guarantee from these records, retain [1,3]. Its midpoint 2 has maximum absolute error 1 over that interval, while the selected nominal value 1.5 has maximum error 1.5. The midpoint is the better choice for that different criterion. Regularization is justified here by the declared response and shrinkage requirements, not by a claim that it improves every error criterion.
+Return to the selected weight `lambda=0.0001` and examine its bias. If the underlying contrast were d=1 and the error e=0.02, direct inversion would return 3 and this regularized rule would return 1.5. If the underlying contrast were d=3 with e=0, the same observed record would make direct inversion correct and the regularized rule would understate the contrast by 1.5. These are two constructed compatible cases.
 
-**Changed condition.** A new acquisition reports the same z=0.03 with supported error bound 0.002. The compatible interval is now [2.8,3]. Direct inversion has data-error contribution at most 0.2, already below the allowed 1. Choose the weakest penalty meeting that requirement: lambda=0 now suffices and introduces no shrinkage. It returns d=3 with the interval [2.8,3]; a receiver minimizing worst-case absolute error could instead use 2.9.
+What if you may report any real number and want the smallest worst-case absolute error for this record? The compatible interval is [1,3], and both ends are attainable. Any number lies at least half the interval length from one of the ends, since the distances to the two ends sum to at least that length. The midpoint 2 reaches this lower bound. Its maximum error is 1, compared with 1.5 for the nominal value 1.5. The earlier choice answered the separate requirements on channel error and shrinkage.
 
-Keeping the old strength would return d=1.5 and residual 0.015, incompatible with the new error bound. The changed observation condition, not more accurate minimization of the old objective, changes the useful formulation.
+**Changed condition.** A new acquisition reports the same z=0.03 with supported error bound 0.002. The compatible interval is now [2.8,3]. Direct inversion has data-error contribution at most 0.2, already below the allowed 1. Among weights meeting the error limit, choose lambda=0 if you want the least shrinkage. Direct inversion then returns d=3. Report the compatible interval [2.8,3] alongside it. To minimize worst-case absolute error over that interval, use its midpoint 2.9, with maximum error 0.1.
+
+Keeping the old strength `lambda=0.0001` would return d=1.5 and residual 0.015, incompatible with the new error bound. The smaller measurement error changes which rule can serve the original use.
 
 #### MMP.12:5.2 - A circulation selected away by minimum norm
 
@@ -182,6 +210,14 @@ A justified bound on rapid rate variation, or a penalty on changes in the rate, 
 
 If the use needs only the total over this interval, both curves give 4\*pi. Recover that target from the endpoints without differentiating. For a fixed sampling interval a finite-difference inverse is continuous, but its error amplification grows as the interval shrinks; this differs from the discontinuity of the function-space inverse just exhibited.
 
+**If the current rate is needed, how far back should we look?** Suppose the errors in the readings of N are each bounded in magnitude by delta. Suppose also that `|r(t)-r(s)| ≤ M*|t-s|` over the interval in use. If you have a reading at t and another at t−h with h positive, estimate r(t) by
+
+`[N_delta(t)-N_delta(t-h)]/h`.
+
+The reading errors contribute at most `2*delta/h`. A common additive offset cancels. With exact endpoints the quotient is the average rate. The difference from the rate at t is bounded by the average of `M*(t-s)` from t−h to t, which is `M*h/2`. Add these two contributions to bound the error in the current rate (§4.4).
+
+For fixed positive delta and M the derivative of `2*delta/h + M*h/2` with respect to h is `-2*delta/h^2 + M/2`. The bound falls up to `h=2*sqrt(delta/M)` and rises thereafter. In a finite set of available gaps, take that gap if present. Otherwise compare the bound at the nearest smaller and larger available gaps, using the one available side if necessary. With zero reading error and M positive, take the shortest gap. With M=0 a longest gap suffices. If the bound is too large, try tighter joint information about errors or rates. The bound alone does not establish that every estimator would fail. Section 11 gives conditions under which the optimal gap also attains a lower bound for the entire signal class.
+
 ### MMP.12:6 - Bias-Annotation
 
 The quadratic case makes sensitivity and shrinkage calculable. A smoothness preference can remove discontinuities; a sparsity preference depends on the representation; a learned preference can lose features absent from its construction cases.
@@ -191,17 +227,17 @@ The derivations in §5 establish consequences of stated premises. For a claim ab
 ### MMP.12:7 - Conformance Checklist
 
 - The target and forward relation are recoverable, including consequential unknown influences, units and record-error assumptions.
-- Indistinguishable alternatives and error amplification are distinguished; a sufficient target is used without demanding full recovery.
+- Compatibility with one report is distinguished from equality of ideal records or record laws. Which changes in the unknowns leave the target unresolved even with ideal data? Which change the data so little that uncertainty can mask a consequential target difference? If a target can be recovered directly or bounded closely enough, the remaining unknowns need not be reconstructed.
 - Each hard restriction or penalty has a subject justification or an explicit nominal-selection purpose. Its excluded or discouraged variation is identifiable.
 - The strength choice exposes both sensitivity reduction and target loss. A changed observation condition is carried through that choice.
 - Existence, uniqueness, stability, vanishing-noise recovery and solver convergence are claimed only at the scope established for the formulation.
-- The returned target retains consequential dependence on added structure and the uncertainty needed for its receiving use.
+- For a claim of compatibility, the forward residual meets the measurement and model error conditions and all other restrictions hold. Report what remains uncertain and which features depend on the chosen regularization.
 
 ### MMP.12:8 - Common Anti-Patterns and How to Avoid Them
 
 | Failure | Repair |
 | --- | --- |
-| A unique penalized minimizer is reported as an identified subject value. | Show which data-indistinguishable alternatives the penalty selected among; retain the selection premise. |
+| A unique penalized minimizer is reported as an identified subject value. | Check what the records identify and whether the minimizer fits the observation limits. Show what the penalty favours, which alternatives remain possible and what the choice assumes. |
 | A smaller residual is treated as a better reconstruction. | Compare propagated error and regularization bias for the required target, as in :5.1. |
 | An old penalty is retained after the noise or forward relation changes. | Recalculate its discrepancy, sensitivity and lost target detail under the changed condition. |
 | A smooth or learned reconstruction is used for a feature its construction suppresses. | Change the restriction or return the feature as unresolved. Section 5.3 proves instability and explains why smoothing could hide a surge. |
@@ -221,11 +257,19 @@ This method extends compatible-case interpretation by constructing the recovery 
 
 ### MMP.12:11 - SoTA-Echoing
 
-**How should a needed reconstruction be stabilized at the available accuracy?** The selected line separates propagated error from regularization bias and chooses strength for their receiving use. The alternatives are direct inversion or least-squares fitting, and the sufficient-bound route of C.16.IR. In :5.1, elementary calculations expose the direct gain of 100 and the selected gain of 50 at comparable effort, with shrinkage as the accepted cost. The bound wins when it settles the question; direct inversion wins after the tighter observation. **Adopt** this conditional choice in :4.2–4.5 rather than a default penalty. [Clason, *Regularization of Inverse Problems*, arXiv:2001.00617v2, Chapter 4, equation (26), and Chapters 6–7](https://arxiv.org/html/2001.00617v2) supplies the mathematical error decomposition and parameter-dependent recovery line, including iterative regularization. Its operator assumptions delimit those results; it does not justify a subject penalty. Reopen the choice when a simpler recovery or bound meets the same target conditions, or when changed error or model structure defeats the selected strength.
+**How should a needed reconstruction be stabilized at the available accuracy?** Compare direct inversion or least squares, a sufficient bound (C.16.IR) and regularization. In §5.1 the sign needs only the bound. The nominal split requires a gain of at most 50 with the original errors. With the tighter observation, direct inversion with gain 100 meets the error limit with no shrinkage. To minimize worst-case absolute error over the new interval, choose its midpoint instead.
 
-**When can newer learned reconstruction change that choice?** **Adapt** the distinction between reconstruction fit and recovery guarantees from [Bednarski and Roith, *Introduction to Regularization and Learning Methods for Inverse Problems*, arXiv:2508.18178v1, §§1.3–1.4, 2.3 and 3.2–3.3](https://arxiv.org/html/2508.18178v1). Its comparison of classical and data-dependent regularization shows how the training distribution and parameter rule affect the resulting guarantee. This changes :4.3–4.5 by retaining the added structure and its recovery conditions when R is learned. A trained replacement is a serious alternative when a simple penalty loses important structure, but requires a target-specific comparison including its extra preparation cost.
+**Adopt** the separation of propagated error and bias in [Clason, *Regularization of Inverse Problems*, Chapter 4, (4.2) and (4.4), Chapters 6–7](https://arxiv.org/pdf/2001.00617v4#page=35). A discrepancy rule with threshold `tau*delta` for `tau>1` can accept a residual larger than delta. This is why §§4.4–4.6 distinguish selection, compatibility and the target criterion. Check the assumptions on the forward operator for the result you use. Justify the penalty by properties of the subject or by the stated purpose of a nominal selection. Reopen the choice when a simpler recovery suffices or a change in errors or model defeats the selected strength.
 
-[Hertrich et al., *Learning Regularization Functionals for Inverse Problems: A Comparative Study*, arXiv:2510.01755v1, §§5.1–5.5](https://arxiv.org/html/2510.01755v1) supplies bounded rival and failure evidence: its imaging comparisons show dependence on training, task and cost, and report attractive reconstructed geometry that differs from ground truth. **Reject** transferring an imaging ranking into a general reconstruction rule. Retain its action-changing lesson in :4.3: compare how well the reconstruction preserves the required feature under the applicable conditions. Reopen when a learned alternative preserves that feature better at justified total effort, or when a changed observation model or subject domain invalidates the comparison.
+**When can a learned regularizer change that choice?** **Adapt** the distinction between reconstruction fit and recovery guarantees from [Bednarski and Roith, *Introduction to Regularization and Learning Methods for Inverse Problems*, arXiv:2508.18178v1, §§1.3–1.4, 2.3 and 3.2–3.3](https://arxiv.org/html/2508.18178v1). Its comparison of classical and data-dependent regularization shows how the training distribution and parameter rule affect the resulting guarantee. In §§4.3–4.5 check those conditions for the data used to learn R and the observations on which you plan to use it. If a simple penalty loses a required feature, compare a learned alternative on that feature and include its preparation cost.
+
+[Haimovich et al., *Differentiator for Noisy Sampled Signals with Best Worst-Case Accuracy*, Algorithm 1 and Theorem 1](https://arxiv.org/pdf/2106.05320#page=3) consider measurements at times `0,T,...,kT` with positive T and integer k ≥ 1. **Compare** their worst-case guarantee with §5.3. Use their full class of differentiable signals whose derivatives have global Lipschitz constant at most M and arbitrary errors of magnitude at most delta at each sample. Here M and delta are positive. Additional restrictions on the initial value, the sign of the rate or the joint errors can change the conclusion.
+
+Let K be the smallest positive integer satisfying `K(K+1) ≥ 4*delta/(M*T^2)`. This is where the bound in §5.3 first stops decreasing. Increasing the gap from `j*T` to `(j+1)*T` changes it by `M*T/2 - 2*delta/(T*j*(j+1))`. With `h = min(k,K)*T`, write `B = M*h/2 + 2*delta/h`. Theorem 1(a,c,d) gives width `2B` for the possible current derivatives when all readings are zero. A point estimate using only readings up to the present cannot guarantee absolute error smaller than B over this class. On that record, an interval of smaller radius around the estimate would fail to cover all possibilities. Applying the difference quotient in §5.3 to the current reading and the one h earlier already guarantees error at most B. To repeat the estimate at each tick, keep access to the reading the required number of steps back.
+
+For a **particular history**, additional readings can narrow the interval. You can intersect the bounds from several gaps ending at the current sample. Algorithm 1 uses constraints across the sample history to enclose the current derivative. For a compatible history use the midpoint for an error bound of half the enclosure width. The theorem gives a worst-case guarantee, while a claim of the tightest interval for these particular readings needs its own justification.
+
+[Hertrich et al., *Learning Regularization Functionals for Inverse Problems: A Comparative Study*, arXiv:2510.01755v2, §§5.1–5.5, especially Figure 3](https://arxiv.org/pdf/2510.01755v2#page=21) compare reconstructions across imaging tasks and training conditions. They report evaluation times for their first experiment. In Figure 3, reconstructed geometry can look plausible and differ from ground truth. **Reject** using the ranking on these images to select a regularizer for a different task. In §4.3 compare recovery of the required feature under your observation conditions. Reconsider the choice if a learned alternative preserves that feature better at an acceptable total cost or if the observation model or subject domain changes.
 
 ### MMP.12:12 - Relations
 

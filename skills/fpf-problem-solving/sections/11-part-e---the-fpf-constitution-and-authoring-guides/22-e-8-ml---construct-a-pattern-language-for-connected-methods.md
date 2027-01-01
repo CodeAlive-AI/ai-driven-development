@@ -8,7 +8,7 @@
 
 **Use this when.** The Method-related content has been recovered and allocated, but a linear description leaves recurring users without a way to start from their own problem, reach a neighboring decision or return to a source when they need to. You must decide which patterns and relations will make that content usable as a language.
 
-The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Then identify the smallest body or cooperating set that can supply it. If a shorter account could make readers dependent on another text, [find what must remain available together](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns).
+The working reader is a Method engineer or domain-framework author. Start with a user's question, such as “May I reuse this review after the source changed?”, and name the first useful result. Work back from that result to what the user needs to obtain or choose at each step. Match those needs to the available contributions and try a direct account, then a cooperating set where necessary (§4.1). If a shorter account could make readers dependent on another text, [find what must remain available together](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns).
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
@@ -45,11 +45,11 @@ Build the language around the questions it must answer and which results each an
 3. **Identify what each body describes or governs.** Use A.3.2.DE to describe how an admitted Method is performed or to improve an account of a proposed way while retaining its unresolved identification conditions.
 
    Keep neighboring selection, evidence, permission, architecture, representation and source-return questions under their own subjects. A body can cite those results without absorbing them.
-4. **Compare the direct alternative.** Try a direct description or existing pattern entry for the same use. Retain a new body or language relation only when it changes a required judgement, its grounds, who chooses, an action, a result or a boundary, or saves material reconstruction at acceptable burden.
+4. **Compare the direct alternative.** Try a direct description or existing pattern for the same use. Would the new account change who chooses, the judgement or its grounds, the action, the result or its limits? What would readers no longer have to reconstruct? Keep additional content or relations only for a useful difference at acceptable cost. Reuse an adequate explanation. If practitioners select the whole Method for a distinct recurring task, give it a full pattern under [E.4.CM §4.5](06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm45---choose-the-public-owner-by-problem-and-scale), even when you can reuse every step of its description.
 5. **Assign the contributions to bodies.** Give each body its own recognizable problem, useful move, grounding under E.7 and stop. Explain the shared conditions and the reasons for the selected combination in the profile's account of the whole. For each inherited answer, point readers to where the contributing body gives that answer.
 6. **Name the material relations.** State in ordinary language which result another use consumes, what condition enables that use, what is an alternative, what conflicts and where a failed or missing result returns. Apply the defining FPF relation when a stronger relation claim is needed.
 7. **Provide direct reader entries.** A reader should reach the relevant full body from a problem question without reading the complete production account. The explanation of the whole remains available to readers choosing, combining or adapting the language.
-8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct-description or smaller-language answer when it is sufficient.
+8. **Challenge the proposed arrangement.** Use F.0.2.RC to attempt reconstruction and a changed-source return. Use C.37.CF only when a material claim about content or representation advantage remains. Keep a direct description or a smaller language when it serves the required uses. Test proposed omissions together (§4.3.1). To claim a smallest arrangement, say what you are minimising and why no smaller eligible arrangement serves those uses. Otherwise report the reduction you can justify.
 
 The list is an authoring aid. It does not prescribe the order of every user's Work.
 
@@ -76,7 +76,7 @@ Use the relation on which the commissioned action, explanation or construction d
 | Result dependency | This review of the description needs the qualification of these claims. If it is missing, return to the work of qualifying them. |
 | Alternative | Either representation can serve this action under its stated loss limits; choosing one does not prove the other false. |
 | Source support | This assertion relies on this recovered passage for the named use. If that basis changes or becomes unavailable, reopen the decision to rely on it. |
-| Conflict | These candidate conditions cannot both govern the same selected use; retain the conflict for the owning decision. |
+| Conflict | These proposals call for incompatible actions in the same situation. State what each would have the practitioner do and on what grounds. Keep the conflict open for those entitled to decide which proposal to adopt. |
 | Reuse or specialization | This profile reuses the general action and adds this source-specific condition. |
 | Method composition | This independently admitted Method is a part of that whole under the B.1.5 result. |
 | Publication grouping | These bodies are shown together to help discovery; their display order makes no stronger relation claim. |
@@ -101,9 +101,15 @@ B.1.5.RS supplies the distinct comparison when a constituent is replaced across 
 
 Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
 
-Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. **Try removing both explanations together.** If the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each entry that reader may use, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
 
-If separate groups must be free to [combine their options](../09-part-c---kernel-extension-specifications/73-c-31---modularity-and-reusable-structure-characteristics.md#c31411---which-choices-can-remain-independent) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer. For a [managed change](../09-part-c---kernel-extension-specifications/84-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately), make the shared answer reachable first, then shorten either instruction. If an assessor must act from one instruction alone, the other copy never supplied that use. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](../09-part-c---kernel-extension-specifications/100-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms451---can-i-recover-the-question-without-already-knowing-the-answer)).
+**What freedom do the authors need?** To retain every usable arrangement and let groups [combine their choices freely](../09-part-c---kernel-extension-specifications/75-c-31---modularity-and-reusable-structure-characteristics.md#c31411---which-choices-can-remain-independent), try recombining the choices of different groups. If a reader could lose the explanation, find which choices must stay together. Check whole combinations even when every pair can occur (§5.3).
+
+If only the starting and final arrangements are prescribed, which changes can groups adopt in either order? [Group the changes](../09-part-c---kernel-extension-specifications/77-c-31-ia---group-changes-for-independent-adoption.md#c31ia43---must-these-two-changes-go-together) so that every intermediate arrangement they could produce still serves the readers. Can a group make the shared answer available as it withdraws its own copy?
+
+If the authors can [prescribe an order](../09-part-c---kernel-extension-specifications/87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately), find which changes have to precede which withdrawals. Can the authors now change the instructions separately? Check actual access between changes, including during the change itself.
+
+If a reader needs to act from one instruction alone, a copy in another may have been of no help. Keep the local rule or provide an accessible equivalent. Even with a shared answer, removing the last cue can defeat discovery. Check the return from the answer to the decision ([C.39.SMS §4.5.1](../09-part-c---kernel-extension-specifications/109-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms451---can-i-recover-the-question-without-already-knowing-the-answer)).
 
 #### E.8.ML:4.4 - Explain the profile at its own scope
 
@@ -132,7 +138,7 @@ The proposed arrangement gives users three entries.
 | Reader's question | Contribution | Material connection |
 | --- | --- | --- |
 | What did we decide to carry from these sources? | F.0.2.MA's allocation answer | The review can cite the allocated claim and its retained conditions. |
-| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | A contradiction returns to the maintained claim that owns it. |
+| Do the relied-on claims still agree with their maintained basis? | A.3.1.CC's coherence answer | If the evidence defeats a claim, return the finding to the account that makes it. If you cannot tell which claim to change, keep the question open. |
 | What promised source contribution can no longer be recovered? | F.0.2.RC's reconstruction answer | A missing allocation or source relation returns to that affected question before dependent reuse. |
 
 These are independently useful entries. Their colocation does not make these pattern subjects parts of one review Method. The A.3.2.DE description retains its one-Method subject; the profile explanation concerns the broader arrangement.
@@ -146,6 +152,16 @@ The language is useful because the first result and return are visible at either
 The allocation relied on an argument now unavailable for a required new recheck. The earlier answer is preserved, but the dependent claim about current use has no recoverable basis. The reader returns only that claim and its source relation. A separately supported allocation and review remain usable.
 
 If the user's question changes from reviewing the description to authorizing publication, it is another receiving use. The language points to the applicable publication result; a completed review is not that authorization.
+
+#### E.8.ML:5.3 - Can either author shorten an instruction first?
+
+Suppose two instructions for arranging independent assessments each explain when to disclose the first verdict. A new coordinator consults both before disclosure and needs just one copy of the rule. You propose to put it in a shared pattern, with a recognizable question in each instruction directing the coordinator there. If both instructions omit the rule and the shared answer is inaccessible, the coordinator loses the rule. Yet each pair of these three choices occurs in a usable arrangement. Either instruction can omit the rule while the other retains it, and both can omit it once the shared answer is available.
+
+If separate groups must be free to [combine their options](../09-part-c---kernel-extension-specifications/75-c-31---modularity-and-reusable-structure-characteristics.md#c31411---which-choices-can-remain-independent) while preserving every supported arrangement, treat the two omissions and the availability of the shared answer as one joint choice. Splitting them would let someone omit both copies and withhold the answer.
+
+**Could we let the two groups adopt the shorter instructions in either order?** Start with both local copies and no shared answer. We want to end with the shared answer and neither copy. [Group the changes](../09-part-c---kernel-extension-specifications/77-c-31-ia---group-changes-for-independent-adoption.md#c31ia43---must-these-two-changes-go-together) so that neither removal can leave the coordinator without the rule. Three independent changes would allow both removals before the shared answer arrives. Putting just the removals together has the same defect. Give one group responsibility for making the shared answer reachable as part of shortening its instruction. If that group goes first, the shared answer covers the next removal. If the other goes first, one local copy remains. In that case make the shared answer reachable before withdrawing the remaining copy. Either group can take this responsibility if it has the means and authority. We have given up the freedom to withhold the shared answer when that group switches.
+
+If we can [prescribe the order](../09-part-c---kernel-extension-specifications/87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately), we can keep all three changes separate. Make the shared answer reachable first, then shorten either instruction. If an assessor uses only the shortened instruction and cannot find the shared answer, even this order fails. Return to [§4.3.1](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns) for that reader.
 
 ### E.8.ML:6 - Bias-Annotation
 
@@ -177,7 +193,7 @@ The worked arrangement demonstrates language and identity distinctions. It is no
 
 The language supports problem-first reuse and makes its connections inspectable. Users can select a small contribution, follow only a necessary dependency and revisit affected claims after change.
 
-The cost is maintaining the cross-pattern explanation and relations. A direct description is preferable when it serves every required use at acceptable effort, including uses that have the same action but different grounds or decision makers.
+Maintaining the explanation and relations across patterns costs work. Prefer a direct description when it serves every required use at acceptable effort. Include the choice of Method itself and uses that share an action but differ in grounds or decision makers. One pattern can supply that description.
 
 ### E.8.ML:10 - Architectural Rationale
 

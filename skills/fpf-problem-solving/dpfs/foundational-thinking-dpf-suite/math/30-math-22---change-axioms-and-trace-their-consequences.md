@@ -99,7 +99,7 @@ Return the changed assumptions together with the construction, theorem or obstru
 
 Choose between revised theories by the work they enable and the costs they impose. One can admit more objects, another can make a needed construction available, and another can retain an effective procedure. FPF's ordinary characterization and choice methods apply when these alternatives must be compared; the present method supplies their mathematical consequences.
 
-Use the changed result to reformulate a model, modify a method, or pose the next mathematical problem. For a new conjecture, state which further relation might hold under the retained assumptions. A later failure reopens the assumption or inference on which the failed use depends.
+To revise a model or method, locate the affected step. Where a new result or construction is available, substitute it and check what the next step requires. To pose a new problem, follow the argument to the first unsupported step. Try replacing the old axiom by just the instance or consequence used there, then repeat the argument (§5.1). State any extra premise separately. If a construction survives, apply it to inputs linked by a retained relation and try to derive that relation for the outputs. Where possible, test the conjecture on a case that separates the theories (§4.3, MATH.23 §§4.1–4.3). A later failure reopens the assumption or inference on which the failed use depends.
 
 ### MATH.22:5 - Archetypal Grounding
 
@@ -129,7 +129,7 @@ The partial-order axioms alone do not supply that operation. Take four distinct 
 
 Consequently, writing "x join y" for every pair in an arbitrary partial order adds an existence requirement unless a construction has already supplied it. The work can select an order where joins exist, add the join assumption and accept its narrower class of models, or undertake a construction that enlarges the objects. Choosing one of u or v alone supplies an upper bound, not the missing least one.
 
-This separates two changes that a generic instruction to "relax the order" would hide: allowing incomparability and requiring a combining operation. A model of alternatives can use the resulting order; any decision to prefer one alternative remains a separate choice.
+This separates two changes that a generic instruction to "relax the order" would hide: allowing incomparability and requiring a combining operation. To use this order for plans, check what the two coordinates measure and which pairs the same plan can achieve. A coordinatewise maximum may combine the speed of one plan with the quality of another. It represents an available option only if a plan attains both. Choosing a preferred option is a separate task.
 
 #### MATH.22:5.3 - Introduce total reciprocal notation without retaining a false law
 

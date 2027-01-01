@@ -57,7 +57,7 @@ An existing arrangement that meets the requirements can be retained. A failed us
 
 Use an observed episode for a question about what happened. An entry rule or a timetable in force can establish who may join or when the floor is available across the occasions it covers. For a proposed occasion, state the premises. Trace relevant preparation, selection and support before it, then what followed or could follow under the proposed conditions. Determine which contributions and consequences the evidence connects to the episode and where an explanation remains open.
 
-A learner completes a memorized sequence with the instructor, then interrupts an unfamiliar partner who pauses. Perhaps the instructor supplied an unnoticed cue, the lesson rewarded sequence completion, or the contest encouraged practice of a fixed routine. Compare these explanations with limited practice, an unclear signal, an unsuitable track or a partner choosing another activity. What in the record distinguishes them?
+A learner completes a memorized sequence with the instructor, then interrupts an unfamiliar partner who pauses. Perhaps the instructor supplied an unnoticed cue, the lesson rewarded sequence completion, or the contest encouraged practice of a fixed routine. Compare these explanations with limited practice, an unclear signal, an unsuitable track or a partner choosing another activity. Trace when the partner paused, what the learner could sense then, and when the learner committed to continuing. Look for the same task with the instructor’s cue absent or late. To investigate the contest, compare what earned awards with what the learner chose to practise and why.
 
 Look for connections that matter to the question. For a proposed repair, identify which can change. For example,
 
@@ -91,11 +91,11 @@ When continuity matters, identify the feature to preserve and the allowed variat
 
 #### MDPE.25:4.4 - Compare whole arrangements, including who bears the change
 
-Follow each serious proposal through the occasions it must support and check which demands on a teacher, room or social floor can coincide. Include changeovers and check what the remaining rooms and staff can still provide after a loss. Include the current arrangement when retaining it is possible, and use the same requirements for each comparison.
+Follow each serious proposal through the occasions it must support and check which demands on a teacher, room or social floor can coincide. Place each activity on the timetable with its staff, rooms and changeovers. Try reassigning a shared room or teacher and carry the change into the later bookings. When a loss may be reported late, keep early bookings workable until the organiser can learn of the loss and notify everyone who must act (§§2,4.3 of MDPE.24). Include the current arrangement when retaining it is possible. For each proposal, check the same opportunities for the same participants (§4.1). Distinguish the aims and commitments you keep from the entry rules, schedules or teaching methods you propose to change.
 
 Count each real use of space and instructor time, including simultaneous demands and the work of making the resources available. Count a shared contribution once when it serves both activities. A second room needs the floor, sound, staff and affordable access the activity requires. Moving advanced practice to another day can exclude people unable to attend twice. Welcoming newcomers can create a paid or unpaid demand on skilled participants.
 
-Set aside proposals that would defeat a binding requirement. Compare the feasible alternatives on relevant differences in effort, access, achievement, continuity and development. Keep distinct criteria visible when combining them would hide a loss or a veto.
+Set aside proposals that cannot preserve the participation at issue or would breach rules or commitments in force. If a rule itself prevents that participation, consider a change with those entitled to make it (§4.1). Compare the feasible alternatives on relevant differences in effort, access, achievement, continuity and development. Keep distinct criteria visible when combining them would hide a loss or a veto.
 
 A technically suitable proposal can still lack a provider or a participant's agreement. If an agreement is needed, negotiate the work, compensation or allocation with whoever can decide. An existing agreement may suffice. If provision remains unavailable, consider a smaller feasible arrangement or separate activities. If provision is the question, identify what is missing and what that prevents.
 
@@ -105,7 +105,7 @@ A participant may need an explanation, an opportunity to learn, access to someon
 
 A newcomer may need the pause-and-response relation explained, practice that makes the cue perceptible, or a willing partner. An experienced performer may already know the response but miss a quiet cue in a noisy room. Reducing noise can make that skill usable there.
 
-When learning is wanted, establish what the performer can do, which help was available and used, and the conditions of the intended performance. Keep useful support that belongs in the receiving activity. Change or withdraw it when the task requires independence, the support will be unavailable, or another arrangement better meets the requirement. Use suitable evidence of performance under the conditions claimed. Arrange another attempt if the missing result warrants it.
+When learning is wanted, establish what the performer can do, which help was available and used, and the conditions of the intended performance. Keep useful support that belongs in the receiving activity. Change or withdraw it when the task requires independence, the support will be unavailable, or another arrangement better enables the performer to do the intended work with the help they may use. Use suitable evidence of performance under the conditions claimed. Arrange another attempt if the missing result warrants it.
 
 Arranging a class and providing a place to use the skill solve different problems. A party can supply the occasion while an instructional or performing capability is still missing. C.36.RP distinguishes preserving an answer, making a Method obtainable and keeping a later occasion in which participants can use it.
 
@@ -121,7 +121,7 @@ If further repair is wanted, return to the connection affected. An unavailable r
 
 #### MDPE.25:4.7 - Renew the criteria as well as the selected repertoire
 
-Keep a way for practitioners to bring forward an otherwise excluded variant. When one challenges a rule, identify the intended use it supports and the condition it violates. Compare these possibilities where they bear on the question.
+Offer a way to show an excluded variant without first having to qualify under the disputed rule. To look for one before a complaint arrives, vary the feature the rule requires while trying to keep the result it was meant to secure (§5.1). For a variant excluded by the rule, identify what participants can do with it and which provision excludes it. Check whether that provision is needed for the intended use. Compare these possibilities where they bear on the question.
 
 - the variant fails a still-necessary condition;
 - the condition described the predecessor too narrowly and should change;
@@ -177,11 +177,11 @@ In this case the group changed the timetable, instruction, award, provision and 
 
 A community percussion group wants newcomers to join an open ensemble session. Its monthly solo challenge rewards a fast, uninterrupted pattern, and the winners are invited to lead the next session. The group can already supply instruments and a quiet room. Its experienced facilitator can teach the cue task and has agreed to lead the current session. Some newcomers can reproduce the pattern alone, yet lose their place when another player changes the cue. A faster solo test would still leave their response to another player’s cue unexamined.
 
-The group keeps the solo challenge for its stated achievement and compares two ways to lead the open session. One continues to appoint its winner automatically. The other uses a short ensemble task: a leader establishes a common pulse, gives an agreed audible entry cue, leaves space for another player, and resumes after that player returns the cue. Use suitable existing evidence or examine an ensemble attempt. The facilitator can observe the cue and resumption. The other players can report whether they could follow it and continue. If the winner’s leadership remains unestablished, the experienced facilitator who has agreed to lead can provide the current session.
+The group keeps the solo challenge for its stated achievement and compares two ways to lead the open session. One would appoint a willing and available winner on the solo result alone. The other uses a short ensemble task: a leader establishes a common pulse, gives an agreed audible entry cue, leaves space for another player, and resumes after that player returns the cue. Use suitable existing evidence or examine an ensemble attempt. The facilitator can observe the cue and resumption. The other players can report whether they could follow it and continue. If the winner’s leadership remains unestablished, the experienced facilitator who has agreed to lead can provide the current session.
 
 For learners who lose the cue, the facilitator uses an easy pattern with a spoken count, then varies the player who gives the audible cue while keeping the pulse and pattern familiar. A count can remain if the open session permits it. Before expanding the pattern, the group checks the skill under the intended conditions. The learners' response, their solo dexterity and the provision of an experienced leader answer different questions.
 
-Suppose a quiet cue that worked in the small room becomes inaudible at a larger event. The organizer can retain the smaller session, arrange a visible cue with the players or obtain adequate sound. Compare the feasibility and consequences of each. The small-room performance and the solo challenge retain their meaning. These are stipulated conditions for choosing what to do at the larger event.
+Suppose a quiet cue that worked in the small room becomes inaudible at a larger event. The organizer can retain the smaller session, arrange a visible cue with the players if the task allows it or obtain adequate sound. A visible cue would leave the response to an audible cue untested. Compare the feasibility and consequences of each. The small-room performance and the solo challenge retain their meaning. These are stipulated conditions for choosing what to do at the larger event.
 
 ### MDPE.25:6 - Bias-Annotation
 

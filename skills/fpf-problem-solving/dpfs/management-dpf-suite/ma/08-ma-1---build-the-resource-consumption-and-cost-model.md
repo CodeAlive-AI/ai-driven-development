@@ -34,48 +34,64 @@ Grouping resources makes an account usable. It loses value when the group hides 
 
 ### MA.1:4 - Solution
 
+*What work would deliver the result? What does it consume, when and in which units? Which demand can we bound, and which would we have to measure? What can we use from existing provision? When would we have to obtain more? Which payments would change, which costs are we assigning and which differences matter to the decision?*
+
 #### MA.1:4.1 - Begin with the missing explanation
 
 State the work being considered, the relevant result and the period over which the model must answer. Use the recipient’s question to examine the existing account. Recover their judgement where the use or an assumption is still open. Identify any dependency the account cannot presently explain: the resources required for another order, the effect of a changed batch size, the cost of unused provision or some other concrete dependency.
 
-Choose the resource evidence by the decision it must support. For a proposed order, begin with the available ways to do the work. If every authorized route needs at least six hours on a rig and only five are available before the deadline, that bound can exclude the order on those terms. To accept it, establish a route that works throughout the promised conditions, or show who can distinguish the conditions, choose an authorized route and finish the work in time. An upper bound within the rig hours available in the required windows can settle that capacity question once a means of delivery is known. A verified meter reading can establish actual consumption directly. When inferring consumption from routes whose use changes the answer, establish which route was taken. For a reusable product-cost account, obtain the routes and variation its users need. A ledger category identifies recorded money. The method, units and conditions of the work explain its resource use.
+Choose the evidence by the conclusion needed. To rule out a proposed order, check whether even the least work needed on a common resource exceeds its usable supply. The obstacle can also differ from one way of serving the order to another. In that case show what excludes each way. A lower bound on use within a required window can exclude a route if it exceeds the usable supply there (§5.1).
+
+To establish feasibility, find an authorized way to serve the order throughout the promised conditions. If the route can be chosen later, establish who can tell which permitted route to use and still finish the work in time. For a resource whose only remaining limit is a quantity within a given window, an upper bound on the chosen plan's demand no greater than the usable quantity settles that constraint. Where timing within the window matters, obtain the schedule as well.
+
+For actual consumption, use an adequate direct observation or establish which route was taken where it affects the amount. For a reusable product-cost account, cover the routes and variation its users need. A ledger category identifies recorded money. The method, units and conditions of the work explain its resource use.
 
 #### MA.1:4.2 - Recover outputs and resource dependencies
 
-Identify the accepted outputs and the intermediate results that materially consume resources. Recover setups, attempts, rework, inspection and handling where their resource demands differ. Distinguish quantities of accepted results from quantities of attempts: a charge on every processing attempt will not generally equal a charge on every accepted output.
+Identify the accepted outputs and the intermediate results that materially consume resources. Recover setups, attempts, rework, inspection and handling where their resource demands differ. Which event consumes the resource? Which earns acceptance? Which incurs a charge, and when is payment due? Relate the counts, including unsuccessful attempts. The charge can change while the work stays the same (§5.3).
 
-For each relevant resource, express the dependency in meaningful units. A simple relationship may be:
+**What drives consumption?** Start at the output whose cost matters. For completed work, follow its record back to the people, materials and services used. For a first order, trace the proposed operations with the provider, including what would have to be set up, repeated or checked. Then follow one of those resources forward. Which other outputs use it? At what point does another output call for another issue of material, a fresh preparation or another visit? For example, compare two orders with the same output but different numbers of batches, attempts or visits. Ask those doing the work what made the extra event necessary. A cost driver is useful here if it explains the change in use we need to predict.
 
-> Required rig-hours = setup hours + processing attempts × rig-hours per attempt.
+If you need to estimate a quantity per event from records, match the resource issues or occupied intervals to occurrences under comparable conditions. Separate preparation before dividing the recurring use by the count. Try the result on another mix. When preparation and volume always move together in the observations, several explanations can fit. Seek work records, process evidence or a trial that separates them before advising a change of batch size.
 
-Other resources can require a table, interval, threshold or conditional rule. A one-time setup, a resource shared by simultaneous tasks and a failure-dependent repeat are not all linear per-unit demands. Preserve the conditions under which each relationship holds, including product type, qualification, batch size or equipment state when these matter.
+For each resource, determine how much one performance uses, how many performances are needed and which preparations they share. When amounts in the same unit add, count each separate use and add each common use once. For a fixed preparation and a constant amount per attempt this gives
 
-Establish the reason for the relationship. Engineering knowledge, applicable terms and observations of the process can support different parts of it. Mark an estimate as an estimate and retain the assumption that makes it usable. An observed association between order value and staff expense may help prediction; it does not establish that an extra currency unit of sales consumes a particular staff quantity. When that distinction changes the decision, investigate the mechanism or return the missing dependency.
+> Required quantity = preparation quantity + number of attempts × quantity per attempt.
+
+Establish which changes in output, grouping or conditions would alter those quantities. When actual use overlaps or the next requirement depends on an earlier outcome, reconstruct which uses occur together and which recur. Use a table, interval, threshold or conditional rule where needed. Retain the conditions under which each relation holds (§§5.1, 5.3).
+
+One performance can serve several orders only if its result meets each requirement and can be used by each recipient in time. Retain the work of adapting and delivering it to each. Use [OPS.11.2][OPS] for a disputed sharing decision. Group the demands that the same plan places on the same provision before pricing any thresholds. Check separately what the supplier counts. A common test can save rig time and still incur two certificate fees.
+
+Establish the reason for the relationship. Engineering knowledge, applicable terms and observations of the process can support different parts of it. Mark an estimate as an estimate and retain the assumption that makes it usable. An association can support a prediction while leaving open which operations would change when the order changes. If that difference matters, investigate what consumes the resource or return the missing dependency (§§5.1, 5.3).
 
 If the calculation is familiar but you cannot relate its quantities to the account being constructed, use [FPF B.1.5.EW][EW] to locate the missing modeling operation. Obtain that contribution or learn to perform it before relying on the calculation. Greater arithmetic precision does not recover an omitted resource dependency.
 
 #### MA.1:4.3 - Keep resource quantities and supplied capacity distinct
 
-A rig-hour, a qualified staff-hour and an elapsed hour measure different things. Recover what each resource must provide. When estimating staff attendance, check how much of the machine time requires a member of staff.
+Recover what each resource must provide. For how long is it occupied, when is attendance required and how much time elapses? Determine each quantity from the work that calls for it (§5.1).
 
-Group resources only while the grouping preserves relevant capability, consumption and money. Two machines can share a pool if their interchangeable capability and behavior suffice for this use. A specialist machine that alone performs a required test needs its own boundary. Likewise, splitting identical consumables by invoice number may add detail without improving the answer.
+Try exchanging two resources within a proposed group. Would the substitution change the capability, consumption or payment the question turns on? Separate them if that difference would be lost. Use a pool while the grouping preserves those answers, including when several demands occur together (§5.1).
 
-Compare demand with the supplied capacity conditions for the required time window. Retain commitments to other work, unavailable time and protected reserve. Keep thresholds such as an additional shift, license tier, supplier block or specialist booking visible. Obtain an adequate operating result when feasibility, the constraint or the schedule is unresolved; the cost model uses that result rather than establishing a feasible schedule from a total number of hours. [MA.2](09-ma-2---explain-the-cost-and-use-of-capacity.md) deepens the account when the meaning or cost of capacity itself needs explanation.
+For a pool that supplies work to others, choose a measurable output such as a qualified test hour. Match the resources it draws on to that output over the same period. Separate the cost of keeping the rig ready from supplies drawn with each run. Trace direct purchases straight to the order where possible. If a supporting team serves several pools, trace the service units each receives, value them at the rate for that service and pass on each amount once, keeping any cost of sustaining the team as a whole visible. Reconcile what went to the work and what remains with the original amounts. A pool can be adequate for pricing time even when scheduling still requires the identity of each rig.
+
+Compare demand with the supplied capacity for the required time window. Retain commitments to other work, unavailable time and protected reserve. At what point would extra demand change what has to be supplied? Keep those thresholds visible. Obtain an operating answer when feasibility, the constraint or the schedule is unresolved. [MA.2](09-ma-2---explain-the-cost-and-use-of-capacity.md) deepens the account when the meaning or cost of capacity itself needs explanation.
 
 #### MA.1:4.4 - Attach the relevant monetary meanings
 
 Connect resource quantities to money through the applicable relationship. For each amount that could be misread, make clear whether it is:
 
-- consumption valued for the account, such as materials issued from stock;
-- the payment required to supply or obtain a resource, such as a whole additional shift;
-- a payment at a particular time; or
+- consumption valued for the account,
+- the payment required to supply or obtain a resource,
+- a payment at a particular time, or
 - an assigned share under an allocation convention.
 
-The distinction can be carried in ordinary columns or explanatory prose.
+**How should we value consumption?** For material issued from stock, apply the stores valuation rule to the quantity issued. Where the question concerns only the payment or use, that valuation may be unnecessary. For a decision to replace what we use, obtain the quantity and price of the replacement actually triggered. For a scarce item that cannot be replaced in time, identify the best available use forgone. State the alternative against which the loss was calculated. Counting a forgone receipt again after comparing the two complete plans would double the loss.
 
-A supplied resource can be consumed without another payment in the period. Record the capability used and the account's warranted value without inventing a cash saving or expenditure. Conversely, obtaining a resource block may require paying for more capacity than the proposed work consumes. Use the charging rule for that block. An average rate multiplied by consumed hours does not reproduce every supply arrangement.
+For the cost of making a resource available, choose the capacity basis in MA.2 §4.4. For an input consumed in proportion to the work, use the quantity per unit of output and the value per unit of input. Add the results only for distinct contributions on compatible bases. Keep the purchase terms alongside this calculation. A price per unit of use can be a useful internal standard even when a supplier sells whole packs.
 
-Preserve the horizon. A salaried hour whose payment is unchanged this week can still matter to a later staffing decision or to displaced work now. Stock consumption can trigger a replacement payment, use scarce inventory or have another relevant consequence even though the original purchase is sunk. Obtain those facts for the receiving comparison instead of classifying a cost as permanently fixed or variable.
+A supplied resource can be consumed without another payment in the period. Conversely, obtaining a block may require paying for more capacity than the work consumes. Apply the charging rule to the provision in each alternative, including minima, credits and fees for changing the order. When only a tariff changes, reprice the same work and provision first. [Can we still finance it on time](../fin/15-fin-2---assess-liquidity-and-funding-needs-by-date.md#fin242---choose-dates-that-reveal-the-decision)? Would we now choose another way to obtain the capacity? Recalculate demand for any changed plan.
+
+Preserve the horizon. Which payments are already settled? Which capabilities would otherwise serve other work? Could present consumption make replenishment or a later increase in provision necessary? Find out what triggers the next supply decision, when it takes effect and who can make it (§§5.1–5.2).
 
 When a shared assignment is the unresolved issue, use [MA.3](10-ma-3---assign-shared-costs-for-the-stated-use.md). When management, reporting and cash amounts appear inconsistent, use [MA.4](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md). These are separate questions that can also be answered from adequate existing accounts.
 
@@ -83,7 +99,9 @@ When a shared assignment is the unresolved issue, use [MA.3](10-ma-3---assign-sh
 
 Ask which plausible differences could change feasibility, a payment threshold, the comparison or the assurance needed for this use. Split a resource group or obtain another observation when such a difference is concealed. Preserve a justified range when all values in it support the same relevant conclusion.
 
-For example, a setup estimate of six to nine hours may be sufficient if every value requires exactly one additional ten-hour block and fits the supplied arrangement. Measuring setup to the minute adds little to that choice. If the estimate straddles the available capacity, its uncertainty matters: obtain a better bound, change the option or report unresolved feasibility.
+**Would refining the estimate change the decision?** Take a single pool of interchangeable units, a fixed quantity already secured and a limited number of identical extra blocks. Suppose only the total matters within the window. Find the [number of blocks needed](09-ma-2---explain-the-cost-and-use-of-capacity.md#ma243---connect-a-capacity-change-to-a-supply-action) and compare it with the number available.
+
+Try both ends of the supported demand range. The required number cannot fall as demand rises. If both ends require the same attainable number, that settles the quantity for the whole range (§5.1). If even the lower end exceeds supply including available additions, that rules out this provision. If the answers differ, check which values could actually occur. To guarantee cover in advance, [find a booking that covers every demand still possible](12-ma-5---construct-and-update-an-operating-forecast.md#ma543---carry-the-outlook-through-work-and-monetary-accounts). Would a more precise estimate reach the buyer in time to change that booking? To determine what a particular order needs, seek the missing distinction, change the arrangement or report the remaining alternatives. A change in timing, qualification, price or the cost of errors can still call for finer evidence.
 
 This stopping rule applies to the stated use. A model sufficient for one order can be inadequate for a pricing policy, capital decision or assurance claim with a longer horizon. Reuse the established relations, then deepen only the part the new use needs. [FPF C.11.DUA][DUA] supplies the broader inquiry decision when the value of further information is itself disputed.
 
@@ -103,9 +121,13 @@ When the design itself is unresolved, the model also identifies relationships th
 
 A test service considers an order for 100 accepted units at 12 currency units each. Its standard report assigns an average cost of 15 per unit. The manager first needs the resource model; the comparison follows from it. The following is a constructed case with supplied operating and contractual facts.
 
+First suppose the only available window has five rig-hours. Every authorised route needs at least six for setup. That excludes the order in that window even before counting processing (§4.1). Now consider a different window.
+
 The resource owner supplies an adequate schedule, qualification and reserve account. There are 20 uncommitted usable rig-hours in the required window. Exactly one additional contiguous ten-hour block can be obtained for 240, subject to booking. Setup requires six to nine rig-hours, followed by 0.2 rig-hours per processed unit. One successful attempt per accepted unit is assumed.
 
-The work requires 14 qualified staff-hours; 16 usable hours are available and pay is unchanged. Materials for this order must be bought now at 2 per unit. A supplier charges 1 per processed unit.
+The work requires 14 qualified staff-hours; 16 usable hours are available and pay is unchanged. Materials for this order must be bought now at 2 per unit. A supplier charges 1 per processed unit. Only this rig is qualified. We cannot pool it with an idle rig that lacks the test capability. Nor must a technician attend throughout processing (§4.3). The sales value alone would tell us neither the rig time nor the attendance. Use §4.2 to calculate rig-hours as setup hours plus attempts times hours per attempt.
+
+**Where did 0.2 come from?** Suppose two earlier runs of the same test occupied the rig for 16 and 18 hours. The log shows six hours of preparation in each and 50 and 60 attempts respectively. That leaves 10 and 12 hours of processing. Each gives 0.2 hour per attempt. The test cycle takes twelve minutes, and the rig is free after the last cycle. Dividing 16 by 50 would also spread a preparation over the attempts. Using that rate for 100 attempts predicts 32 hours. With one six-hour preparation we need only 26. With two such batches of 50 we really would need 32 (§4.2).
 
 | Recovered dependency | Quantity or amount | What the receiving comparison can use |
 | --- | --- | --- |
@@ -122,19 +144,21 @@ Payment time changes what is feasible. Without the order, unrestricted cash avai
 
 If an additional receipt of 50, unchanged between accepting and declining the order, instead arrives before day 7, cash after both payments is **10**. The order's incremental difference remains 660. The unchanged receipt cancels from that difference but changes the whole cash position used to establish payment feasibility.
 
-The setup interval is sufficient for the one-block question: 26–29 hours always lies within the supplied 30. A new product requiring an eleven-hour setup would require **31 hours**. That case reopens feasibility and the resource model; the earlier result cannot be extended by merely changing the sales quantity. Failed attempts, different staff qualifications or changed supplier terms likewise require attention where they affect the dependencies.
+After using the 20 existing hours, the shortfall ranges from six to nine. Dividing either end by ten and rounding up gives one. Measuring setup to the minute cannot change that booking (§4.5). At eleven hours of setup, demand would be **31 hours**. A second block would cover the additional quantity but only one is available. If setup could take anywhere from nine to eleven hours, ask whether it can be kept to ten or less before relying on the booking. Failed attempts, changed staff qualifications or different supplier terms can reopen other parts of the account.
 
 #### MA.1:5.2 - A faster method with unchanged wages
 
-A repair method reduces salaried technician attendance from six hours to four for one job. The two released hours become usable capability if the schedule and qualification allow their use. Pay this week remains unchanged.
+A repair method reduces salaried technician attendance from six hours to four for one job. The two released hours become usable capability if the schedule and qualification allow their use. Pay this week remains unchanged. The saved hours could also affect the next staffing decision (§4.4).
 
-The model returns the two-hour reduction and the unchanged payment. If another valuable job can use the released time, OPS.14 can compare the resulting options. If no work is displaced and no payment changes, the model provides no current cash saving. For a later staffing question, construct the relevant demand and supply relationship over that later horizon.
+The model returns the two-hour reduction and the unchanged payment. If another valuable job can use the released time, OPS.14 can compare the resulting options. If no work is displaced and no payment changes, the model provides no current cash saving. For a later staffing question, construct the relevant demand and supply relationship over that later horizon. Similarly, material taken from stock may have been paid for last month. The storekeeper checks what else needs it and whether using it now triggers a replacement order. The old invoice still records the same payment.
+
+Suppose instead that the repair draws two clips from stock carried at 3 each. This account records 6 of material used. Only one clip would remain, below the reorder point of two. If that triggers the only purchase in the period, one pack of ten at 40, the buyer now needs 40 on the due date. The next order that draws a clip may require no payment at all. For a longer comparison find when we would have bought the pack anyway and account for the stock left on each path.
 
 #### MA.1:5.3 - Correct arithmetic in an incomplete resource account
 
-Return to the test order with a nine-hour setup. Suppose obtaining 100 accepted units now requires 20 additional unsuccessful attempts. Each of the 120 attempts occupies the rig for 0.2 hours, and there is no extra setup. Counting only accepted units gives 9 + 100 × 0.2 = 29 hours; retaining every attempt gives **9 + 120 × 0.2 = 33 hours**. The supplied 30 hours are insufficient. The supplier's charge also rises from 100 to 120 under its per-attempt rule. A revised payment comparison must retain this change as well as the unresolved capacity.
+Return to the test order with a nine-hour setup. Suppose obtaining 100 accepted units now requires 20 additional unsuccessful attempts. Each of the 120 attempts occupies the rig for 0.2 hours, and there is no extra setup. Counting only accepted units gives 9 + 100 × 0.2 = 29 hours; retaining every attempt gives **9 + 120 × 0.2 = 33 hours**. The supplied 30 hours are insufficient. For that work the supplier would charge 120 at one per attempt or 100 at one per accepted unit (§4.2). Under the actual per-attempt rule, include all 120 in the proposed payment comparison. Neither price supplies the missing three hours.
 
-While doing that multiplication, the accountant is deriving rig demand and constructing the order's resource account. The accepted-output requirement governs which attempts must enter the calculation. A colleague may supply the process relationship when the accountant cannot establish it; the accountant still needs to understand how that contribution affects the model. Repeating multiplication exercises would not supply the missing relationship.
+While doing that multiplication, the accountant is deriving rig demand and constructing the order's resource account. Start with the number of accepted units the order calls for. Count every attempt that uses the rig to produce them, including the failures. A colleague may supply the process relationship when the accountant cannot establish it; the accountant still needs to understand how that contribution affects the model. Repeating multiplication exercises would not supply the missing relationship.
 
 Return the changed demand to the operating comparison. If costing the accounting work too, count the shared calculation only once. [OPS.11.1][OPS] can recover the routing, shared-resource and completion conditions when a different operating arrangement is needed. Recalculating existing assignments or changing an authorized allocation is an operating question. [OCE][OCE] becomes relevant if the proposed repair changes who may commit resources or other organizational arrangements.
 
@@ -152,7 +176,7 @@ For the model's stated use, examine whether:
 2. Attempts, setups, resource units and capability boundaries are retained wherever they can change the answer.
 3. The relationships have adequate support, with material estimates and unresolved assumptions identifiable.
 4. Capacity conclusions use an adequate supplied operating account, including commitments, reserve and relevant thresholds.
-5. Consumption values, supply payments, timing and allocations can be distinguished where their meanings affect use.
+5. Where a consumption value is needed, can the recipient reconstruct it from quantities and rates? Do amounts traced through a pool, its unused provision and any residual reconcile without duplicating direct purchases? Can the recipient distinguish supply payments, timing and allocations where they affect use?
 6. The chosen detail preserves the consequential variation, and the returned result names any premise still needed by its recipient.
 
 A plausible entry cue establishes a reason to inspect the account. These questions assess the model and its warranted use; observing consumption, obtaining a resource and achieving the business result require their own evidence.
@@ -185,7 +209,7 @@ Keeping the model separate from the option comparison makes both usable independ
 
 The practical question is how much resource and monetary structure an internal account needs to support its use. The selected line combines causal management-cost modeling with the constraint-accounting distinction between consumed capability and payments. It adapts IMA's [Developing an Effective Managerial Costing Model][IMA2019]: model resources and their quantitative dependencies, distinguish their monetary treatment, and choose sophistication for the decision. Here those contributions change the construction and detail decision in §§4.2–4.5.
 
-Recovering a few consequential relationships can distinguish the extra capacity block from a reported average that obscures it. A detailed activity or time-driven model becomes preferable when repeated decisions need the distinctions it supplies and their maintenance is worthwhile. Its use still needs adequate capacity and monetary premises.
+A transaction count can suffice where the use per transaction is stable. Where orders use different amounts of time, [Kaplan and Anderson’s time-driven activity-based costing][TDABC] estimates the time from features of the transaction and prices it against practical capacity. Sections 4.2–4.4 retain that construction where time explains use. For one test order, a setup interval can already settle the purchase. For repeated decisions about batch sizes, recover the setup separately when the improvement in the decisions justifies gathering and maintaining the data. A fee per certificate still follows the supplier’s own count.
 
 Bragg's *Throughput Accounting* (2007), printed pp.44–47 and 84–86, supplies historical examples and assumptions behind short-run comparisons. The pattern retains their attention to changed payments and capacity, while including supplier charges, setup supply and other changed flows when actual terms require them. Caspari and Caspari's *Management Dynamics* (2004), printed pp.1–11, supplies the counterexample in which local time reduction need not improve the constrained system or reduce wages. These sources inform the returned quantities and the faster-method case.
 
@@ -197,6 +221,6 @@ Reconsider the model when observed work, relevant terms or the receiving use def
 
 MA.2 explains capacity use and its cost; MA.3 resolves shared assignment; MA.4 reconciles differing accounts. MA.5 can reuse the dependencies in a forecast, MA.7 in a variance explanation and MA.8 in a cohort or product account. Each is entered for its own unresolved question.
 
-[FPF C.16][MEAS] supplies measurement discipline when a quantity's meaning or evidence is disputed. C.11.DUA supplies the inquiry decision when further information could change the action.
+[FPF C.16][MEAS] supplies measurement discipline when a quantity's meaning or evidence is disputed. Use [C.11.DUA §4.2](../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua42---compare-attainable-inquiry-with-its-receiving-value) to decide how to meet an inquiry requirement or whether more information would be worth obtaining for the decision or its justification.
 
 ### MA.1:End

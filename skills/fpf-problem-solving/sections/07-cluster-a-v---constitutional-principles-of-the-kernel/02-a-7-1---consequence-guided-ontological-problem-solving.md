@@ -8,9 +8,9 @@
 
 Use this pattern when a clear or apparently clear engineering claim produces the wrong action, identity, dependence, obtaining, responsibility, or projection consequence, and a typed or constructive distinction may repair it. One grounded counterexample or one subject-pattern invariant can trigger the work; you do not need two alternative ontologies before starting.
 
-Name the engineering result and the disputed claim. Start where resolving a difference could change that result. Follow the remaining differences that matter until the next action is warranted or you can identify what blocks it.
+Start with the result the engineer sought or the difficulty they noticed. Include any claim already in dispute. If you have only a failure, follow the work to what someone could no longer do or establish. If a rule was broken, find what it prescribed or ruled out in this case. At the step in question, look for a claim that could justify what happened or block an alternative. Would it allow a faulty result or exclude a permissible way of doing the job? Compare what it allows with what would let the work proceed and with any applicable rule (§§4.2, 4.4). If someone acted, trace what the person or controller took as sufficient. If you can reconstruct only a possible reason, test that explanation without attributing it to the decision maker. Start where resolving a difference could change that result. Follow the remaining differences that matter until you can support the required conclusion or action, or identify what blocks it.
 
-**Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
+**Not this pattern when.** If the blocker is missing observation or evidence, reopen the domain or evidence question and its predicate. If wording alone hides the distinction, use `F.19`, with `C.2.P` or `E.10` for a remaining semantic question. Use `A.7.2` when FPF methods have incompatible consequences for the same claim or decision. For a design question, identify the proposed clauses and an admissible case in which their prescribed conclusions conflict. For a disagreement between actual applications, identify what each application concluded and relied on. A proposed new framework pattern or U-kind follows the applicable `E.24` or `E.24.UK` admission, with `A.8` and `A.11`; a local clarification or saved result alone requires neither proposal.
 
 The primary reader is a domain engineer or ontology analyst responsible for the affected use. The procedural content describes the consequence-guided ontology-analysis Method developed in §4. To assert `U.MethodDescription` membership for a pattern episteme, identify that admitted Method as its EntityOfConcern and satisfy A.3.2.
 
@@ -28,7 +28,7 @@ Choose how far to take ontology analysis for one engineering use and its require
 
 Ontology work often starts from available vocabulary rather than a failed consequence. That encourages blanket constructive replay, premature kind admission, and durable records even when direct kinds and relations already decide the next action. The opposite failure treats clear words as sufficient and leaves a category error inside Work, evidence, system-role-kind, assignment, state, capability, relation, responsibility, or representation claims.
 
-Which distinction could change the engineering decision? Stop when the grounds suffice for that decision. A claim of least effort needs a comparison with the other feasible ways to obtain those grounds (C.19.2).
+Which distinction could change the engineering conclusion, the action or its grounds? Stop when the evidence and applicable rules suffice for the result you owe. A claim of least effort needs a comparison with the other feasible ways to obtain those grounds (C.19.2).
 
 ### A.7.1:3 - Forces
 
@@ -50,7 +50,7 @@ The normal short path uses the already selected A.7.1 analysis method as its one
 
 If the analysis needs a different method, model, formalism or other apparatus for the same declared use, identify what the alternative must let you establish. Use `C.39` to develop a missing way to establish it or `C.40` to change an available apparatus and examine what follows. Use `C.18` when you need to establish which alternatives were produced or kept, or which belong on the current front. Use `C.11` only when two or more already available apparatuses are eligible for that same use and guarantee and a local choice is needed.
 
-Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 when tool-call enactment planning is the remaining question.
+Apply A.15.2 when planning remains necessary, the §0 basis when dated Work is asserted, and C.24 to plan tool or service calls once the action is fixed.
 
 #### A.7.1:4.2 - Start from the defeated consequence
 
@@ -59,7 +59,7 @@ Name five things in ordinary domain language:
 1. the affected engineering result and its required guarantee;
 2. the smallest claim whose current reading fails or is disputed;
 3. the observed consequence failure, subject-pattern invariant, or grounded counterexample;
-4. at least one candidate correction or a request to recover one; and
+4. at least one candidate correction or a request to recover one (§4.4, step 1); and
 5. any action that must remain blocked until the distinction is settled, with the rule or consequence that requires that stop.
 
 One defeated reading is enough. Recovering or constructing an alternative can be part of the work.
@@ -75,11 +75,11 @@ The four loci are a named diagnostic set; they are not a mandatory sequence.
 
 #### A.7.1:4.4 - Perform only consequence-changing ontology work
 
-1. Start with a difference that could affect the result. Which of the four inquiries can resolve it?
+1. Start with a difference that could affect the result. To find one, trace the disputed inference back to the facts or relations it uses. Which cases does that step treat alike even though the work or the applicable rule calls for different answers? Where does it rule out a permitted case? Trace the difference to what someone could observe or do in those cases, or to a clause that distinguishes them. Try making that distinction explicit or removing an unwarranted restriction. Check the result against the failure and the cases that must remain possible. Where the grounds are missing, ask the practitioner what would warrant the step and check against the work or the applicable rule. Which of the four inquiries can resolve the difference?
 2. Perform the required domain inquiry, wording repair, typing, evidence assessment or construction analysis.
 3. Cite `A.7.CP` claim IDs when their contents are load-bearing. Use `ClaimUsedAsReasoningBasisRelation@Context` when the receiving use needs to recover the Work, receiving result, posture, scope, or interval of that reliance. Do not traverse the compact by default.
 4. Preserve direct evidence, currentness, source-use, kind-admission, and subject-construction patterns.
-5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the decision they block.
+5. Apply §4.5. If the answer still turns on another difference, repeat from that difference. Return a sufficient result or identify the missing grounds and the claim or decision they block.
 
 The method result uses one of these closed local dispositions in its result episteme:
 
@@ -94,7 +94,7 @@ These are method-result dispositions, not new U-kinds. Each names the affected u
 
 #### A.7.1:4.5 - Decide whether the working account is enough
 
-A working account is sufficient when admitted direct kinds and relations determine the next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
+A working account is sufficient when admitted direct kinds and relations support the requested conclusion or next move and plausible constructional alternatives do not change the result or guarantee. Stop without declaring the alternatives false. Do not create an occurrence ledger, evidence apparatus, publication package, or ontology record whose distinctions cannot change the use.
 
 Save the ontology result when reuse, dispute, consequence, automation or cross-pattern change makes persistence valuable.
 
@@ -102,7 +102,7 @@ Admission of a proposed framework pattern or U-kind follows E.24 or E.24.UK resp
 
 #### A.7.1:4.6 - Reopen and teach without premature structure admission
 
-Reopen on a consequential counterexample, changed guarantee, failed use, projection loss, changed occurrence identity, or a newly admitted subject-pattern distinction. Reopen only the affected engineering and ontology decisions.
+Reopen on a consequential counterexample, changed guarantee, failed use, projection loss, changed occurrence identity, or a newly admitted subject-pattern distinction. Reopen only the affected findings and decisions.
 
 A short presentation of the domain inquiry, wording repair, typed account or constructive ground may remain an ordinary explanation. Identify any claim-bearing episteme under C.2.1 when its identity matters; persistence is a separate choice.
 
@@ -132,7 +132,7 @@ Ontology-display bias favors elaborate category systems even when existing predi
 | `CC-A7.1-1` | The use names one engineering result, guarantee, smallest disputed claim, and consequence failure. |
 | `CC-A7.1-2` | One grounded defeated reading can trigger the method; fabricated alternatives are not required. |
 | `CC-A7.1-3` | The inquiry addresses differences that can change the result through the relevant domain, wording, typed account or constructive grounds (§§4.3–4.5). |
-| `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Candidate generation and choice open only for alternative direct-kind apparatuses eligible for the same use and guarantee. |
+| `CC-A7.1-4` | The normal case uses the already selected A.7.1 analysis method as its one apparatus; the engineering subject and its subject pattern remain inputs and constraints. Develop an alternative if a suitable one is missing. Choose among available eligible alternatives for the same use and guarantee when a choice is needed. |
 | `CC-A7.1-5` | Keep the reader, description episteme, Method and problem-facing result distinct. A MethodDescription claim satisfies A.3.2; an asserted dated Work uses the independent A.13/A.15.1 basis in §0, with F.6 only for the precise attribution consumed. Local system-role-kind classification and the obtaining assignment remain separate claims. |
 | `CC-A7.1-6` | Cite only load-bearing `A.7.CP` claims; identify their reasoning-basis occurrences when the receiving use needs the reliance account under §4.4. |
 | `CC-A7.1-7` | Direct relation, local system-role-kind, assignment, state, capability, responsibility, evidence, source-use, Work, and kind-admission patterns remain authoritative. |
@@ -144,10 +144,10 @@ Ontology-display bias favors elaborate category systems even when existing predi
 
 | Anti-pattern | Repair |
 |---|---|
-| Begin from a glossary or full ontology checklist. | Begin from the affected result and defeated claim; follow the distinctions that can change the decision until §4.5 holds or the missing grounds are clear. |
+| Begin from a glossary or full ontology checklist. | Begin from the affected result and defeated claim; follow the distinctions that can change the claim or decision until §4.5 holds or the missing grounds are clear. |
 | Treat missing evidence as a missing kind. | Return to measurement/evidence with the blocked claim. |
-| Run constructive analysis for every typed relation. | Stop when direct kinds, positions, direction, time, and identity already determine the move. |
-| Treat a graph, predicate, or formal class as the world construction. | Recover CT2R loss and the direct subject construction before reverse inference. |
+| Run constructive analysis for every typed relation. | Stop when direct kinds, positions, direction, time, and identity already settle the required finding or action and its grounds (§4.5). |
+| Treat a graph, predicate, or formal class as the world construction. | Check how the author chose what to show and how the entry was made. Which differences in the subject disappear in the representation (CT2R)? Keep the entry fixed and vary the underlying facts. If the conclusion changes, recover the missing facts before inferring back (§4.4). For example, check how the parts are actually joined against what the drawing shows. |
 | Let a description episteme, local kind or assignment act. | Name the capable System when it is unclear. For a deliberately asserted dated ontology-analysis Work, apply the §0 basis; keep local-kind classification, assignment and any F.6 attribution distinct. Ordinary reader action needs no invented Work identity. |
 | Copy the twelve compact claims into the method. | Cite `A7CP-*` IDs only when load-bearing; keep `A.7.CP` as the authoritative source. |
 
@@ -159,7 +159,7 @@ The pattern gives ontology work a practical exit. It can repair a consequential 
 
 Ontology effort should scale with the consequence that changes. A subject-pattern invariant or grounded counterexample exposes why the current account fails. The four loci distinguish where repair can occur without forcing an order. C.19.2 supplies the consequence-relative effort boundary, result separation and sufficient one-apparatus path.
 
-**Repair only the ontology that changes the engineering move.**
+**Repair the distinction that matters to the engineering claim or action.**
 
 ### A.7.1:11 - SoTA-Echoing
 

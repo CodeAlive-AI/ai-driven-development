@@ -28,7 +28,7 @@ The document's macro-order organizes explanation. It does not prescribe one prac
 
 After the Table of Contents, the Readme offers recognizable working questions and direct entries. The Architectural Reference explains the whole pattern language, its cross-cutting ideas, connections and architectural choices, including introductory explanation.
 
-Choose the opening from the reader’s question. What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. E.11 helps when several plausible entries would lead to different work.
+Choose the opening from the reader’s question. If you have only a topic, look in the practice for an instruction, a request or an account of work on that subject. What was someone trying to do? If you have a finding, trace what it concerns to a task in which it might help. Try that task. Compare what the available account settles with what the next step needs. Vary a part or connection that step depends on and see whether the same advice would still work (FPF.Reference §16.1). What are they trying to understand, do or construct? Which whole, constituent or relation is the question about, and what must the model let them distinguish? Begin where the reader can obtain the first grounds or perform the first operation they need. Follow its contribution to the promised result across Parts when necessary. Use E.11.FIND when you are looking for help with a task. Use E.11 to help readers choose among entries that would lead to different work.
 
 Keep the main explanatory sequence recoverable:
 
@@ -47,7 +47,7 @@ This publication order does not require readers to traverse every Part. Practica
 
 ### E.6:5 - Archetypal Grounding (System / Episteme)
 
-An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial timed extraction. The author leads the reader from that finding to the work still required for checking and final review. For the specified weekly workload, the three activities are estimated to require 15 hours from an engineer with 10 available. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
+An author preparing a reading route first needs to know what the reader will use the conclusion for. In FPF.Reference:16.1 a team wants to know whether it can rely on a proposed report-review arrangement. The early trial found that engineers selected passages sooner with the local assistant. What work would remain even if selection took no time? The proposal allows three hours a week for selection, eight for source checks and four for final review. No hour serves twice. Of the fifteen hours, twelve would still be needed. The engineer has ten. If the checker must be independent of the extractor, another five hours for the extractor cannot supply that checker. Those relations explain why improving extraction alone cannot settle the team's question.
 
 For a question about constituents, choose the definition and application that let the reader reach the needed conclusion.
 

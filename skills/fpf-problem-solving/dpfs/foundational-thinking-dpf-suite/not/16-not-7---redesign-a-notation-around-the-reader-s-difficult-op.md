@@ -8,11 +8,11 @@
 
 **Use this when** a notation can express the required content, yet reading or changing that content is unnecessarily difficult. A reader repeatedly loses a dependency, has to reconstruct a grouping, or must change the same assumption in several places. Another symbol or a shorter inscription may leave the difficult operation unchanged.
 
-Begin with the operation whose cost or reliability matters. Find what the reader has to locate, infer, remember or alter. Change the convention or editing arrangement at that point and determine what follows for the requested use. Follow a transferred burden into another operation when that operation is needed. Use actual expressions or observations when they can decide a remaining question.
+Begin with the operation whose cost or reliability matters. Find what the reader has to locate, infer, remember or alter. Change the convention or editing arrangement at that point. Check what the change saves, what it takes to adopt and maintain it and which other required operations may become harder. Try the change on actual expressions or observe a reader at work if that could settle the choice. If you need to know how the reader found a relation, preserve their first attempt before pointing out the connection.
 
 The result is a repaired notation with a reason to prefer it for the intended work, or a decision to retain the existing form. A useful diagnosis may instead identify missing subject knowledge, an unavailable operation or inaccessible content that a notation change cannot supply.
 
-The reader needs the subject criterion for a correct result and enough knowledge of the existing notation to inspect its interpretation. NOT.1 supplies a missing use requirement; NOT.2–.3 supply formation and interpretation. A sketch and a worked comparison can be enough for a local repair.
+The reader needs the subject criterion for a correct result and enough knowledge of the existing notation to inspect its interpretation. NOT.1 helps identify the operation readers need to perform and the distinctions it depends on; NOT.2–.3 supply formation and interpretation. A sketch and a worked comparison can be enough for a local repair.
 
 Keep a sufficient familiar form when no consequential reading or change difficulty is present. If the underlying account is wrong, repair that account. Use EXD.1–.3 when the needed work is to construct an explanation; use the instructional method appropriate to the missing capability when the reader cannot yet perform the required subject operation.
 
@@ -40,7 +40,7 @@ The repair also has to separate expression from assistance. An author can explai
 
 #### NOT.7:4.1 - Locate the operation and its failure
 
-Identify the operation at issue and the conditions under which a reader must perform it. For a claim about the work imposed by the notation, follow its reading and editing rules. For a claim about a reader’s difficulty, recover what the reader actually did, including what they looked for, the references they followed and where their answer or edit went wrong.
+Identify the operation at issue and the conditions under which a reader must perform it. For a claim about the work imposed by the notation, follow its reading and editing rules. For a claim about a reader’s difficulty, recover what the reader actually did, including what they looked for, the references they followed and any mistake, delay or extra work even when the final result was right.
 
 The available editing operations can settle a design question directly. If values can only be changed one field at a time, changing one shared parameter requires one edit and changing the same value in n independent fields requires n edits. Time taken and mistakes made by readers require evidence of their use. When plausible responses could lead to different repairs, observe the operation under the intended conditions or state the remaining uncertainty.
 
@@ -52,15 +52,19 @@ Keep the intended result in view. If the reader has correctly recovered the nota
 
 Describe the burden through operations: repeated searching, uncertain grouping, reconstruction of an unstated dependency, simultaneous retention of distant values, or many edits for one intended change. Establish which operations the form requires and which the reader chose in the observed case, when that case is the subject.
 
-Locate the source of the burden. The expression, the construction rule, the editing environment and the reader's preparation can make different contributions. An editor that cannot show two needed passages together may be changed without introducing a new notation. A missing dependency needs expression even when the display is large enough.
+**Where does the extra work first arise?** Trace one reading or edit. At each return to an earlier entry, identify the value or link the reader still needs. For a step performed without looking back, check what the reader has to remember. Try obtaining that information directly from the expression, a known convention or an available tool under the same conditions.
 
-Use Cognitive Dimensions as a vocabulary for such trade-offs when it helps the design conversation. Its activity-relative descriptions suggest where to look.
+Try a change that would separate two possible causes. If the relation is already expressed, keep the marks and the reading rule fixed and change what the reader can see together. Which search or act of recall would that remove? A change to the editor may suffice. If the same expression and context would still fit two different dependencies, find what distinguishes them in the work before devising a sign for the difference. If the reader needs both a new sign and an explanation of its use, assess that combination (§4.4).
+
+The Cognitive Dimensions framework suggests other costs to look for. In revising an expression, which extra edits repeat the original change? Which restore consistency elsewhere? Making a definition available in one place can remove repeated edits while leaving the work of updating its dependents.
 
 Retain successful uses of the current form. They identify what the repair must preserve and may reveal why an apparently awkward convention exists.
 
 #### NOT.7:4.3 - Construct a change at the source of the burden
 
-Choose a change that alters the difficult operation. The following constructions supply starting points; compare their benefits and costs before deciding which to keep.
+Try placing the missing result or relation at the point of use. To see if a tool can supply it, derive it from the available entries and their rules. If different dependencies fit the entries, try an allowed edit on each reading. If no single update serves all the readings, obtain the missing distinction from the author or the work before automating that edit.
+
+**Which occurrences should change together?** Trace each to the decision, definition or observation it expresses. If two rules fit the current values, try a later change that would separate them. Check the source or ask the person who can settle the question. If the choice belongs to a later user, keep both options available. Try changing how the notation names the occurrences or how the editor selects them. What can the reader still edit separately? Compare what each alternative asks the reader to do. The following constructions give starting points.
 
 | Difficult operation | Possible construction | Other work to inspect |
 | --- | --- | --- |
@@ -72,11 +76,11 @@ Choose a change that alters the difficult operation. The following constructions
 
 A local label, grouping mark or rearrangement can suffice. Use NOT.4 when an expression transformation needs a preservation argument, NOT.5 when the alternative omits distinctions, and NOT.6 when both forms will remain in joint use.
 
-Keep the alternative small enough to inspect. If construction reveals that the original question was wrong or incomplete, revise the requirement through NOT.1.
+Keep the alternative small enough to inspect. If construction reveals that the original question was wrong or incomplete, return to NOT.1 and try the newly identified operation or case with the proposed notation.
 
 #### NOT.7:4.4 - Preserve what the work needs from the expression
 
-Identify the meaning and operations that must survive the change. A construction or decoding rule may already show that the required differences are recoverable across all admitted expressions. To investigate a possible loss, work through a consequential contrast such as reversing a dependency, inserting a local exception or changing a group. Establish which results the new form supports.
+Identify the meaning and operations that must survive the change. A construction or decoding rule may already show that the required differences are recoverable across all admitted expressions. To investigate a possible loss, work through a consequential contrast such as reversing a dependency, inserting a local exception or changing a group. Establish which results the new form supports. If users must be free to choose, try each promised option under the new rules. Could they still recognize and exercise it after the change ([NOT.1 §4.2](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md#not142---find-cases-whose-difference-changes-the-work))?
 
 If the repair adds a claim that was absent before, treat it as a content addition. If it supplies a new procedure or teaches a missing convention, include that contribution in the comparison. A useful combined repair is allowed; attribute its effect to the combination used.
 
@@ -88,13 +92,19 @@ Compare what the old and new forms let the recipient recover or do under the req
 
 Follow any burden the change could move into another required operation. A shared parameter may make a global change easy and a local exception harder. An outgoing-dependency index may improve downstream search while an incoming-dependency list remains better for finding prerequisites. Try the affected operation if the comparison is unresolved and matters to adoption. An established property of the representation can settle it directly. For work confined to one operation, compare that use and its necessary preparation and upkeep.
 
-In a reader trial, retain the first response before explanation or correction. If the same reader sees both forms, practice can contribute to the second result. For a local decision, that limitation may be acceptable. A general superiority or learning claim requires a comparison that supports that stronger conclusion; EXD.6 and, for instruction intended to develop human capability, HCD.19 supply the corresponding evaluation methods.
+**What did the layout let the reader do?** A shortcut that works throughout the intended use can be a reason to keep the layout. Before a trial, try getting the answer without the operation you want to observe. If you find a shortcut, look for a case within the intended use where the two routes give different answers (§5.1). If they always agree, the answer alone cannot tell you which route the reader took.
 
-A family of alternatives can justify matched examples and computed measures. Use those measures to locate an expression or change that needs inspection. Shorter code, fewer symbols or a smaller edit count does not alone establish better understanding. Do not build a comparison gallery when one bounded contrast can settle the local repair.
+For a trial of the working notation, keep its usual tools and displays available. To see whether readers can discover a relation for themselves, give them the original material and a chance to try before you supply the relation. Check what your selection and grouping of the material already reveal. The observer may need links, a pairing or an answer key to interpret that attempt. If so, give the observer a separate view.
+
+Record what the reader saw and could infer from the arrangement. Retain the first response before explanation or correction (NOT.8 §4.4). A correct answer with links available establishes success under that condition. To find out whether the reader used a link, look for evidence of that step. To examine independent recognition, use the earlier attempt (NOT.5 §5.4). If the same reader sees both forms, practice can contribute to the second result. For a local decision, that limitation may be acceptable. A general superiority or learning claim requires a comparison that supports that stronger conclusion. EXD.6 and, for instruction intended to develop human capability, HCD.19 supply the corresponding evaluation methods.
+
+**When would a gallery help?** If a single contrast settles the local choice, stop there. For a recurring comparison, take the tasks from the intended work. Which tasks can each notation support? A required task that only one notation supports may decide the choice. Keep that difference visible when comparing the tasks they share.
+
+If the comparison warrants building a gallery, match examples by task. For each shared task, hold the inputs, intended result and requested changes fixed across notations. Express the task as a practitioner would in each notation. Include work done in advance or moved to a tool. Use a measure related to the suspected burden to find an unusual expression or edit. Trace what caused the difference. A shorter expression may still be harder to understand. To judge understanding, compare what readers could explain or do under comparable conditions.
 
 #### NOT.7:4.6 - Choose the repair at the needed scale
 
-Retain the change when its demonstrated or reasonably expected contribution is worth the new burden for the work it must support. Include the transition cost. Keep an adequate incumbent if the change offers too little benefit. If different forms serve different important operations, preserve the useful alternatives and their correspondence.
+Weigh the demonstrated or reasonably expected gain against the additional work, including the cost of switching to the new notation. Keep an adequate existing form when the gain is too small. If the reader needs both forms to do the work, preserve both and check that the reader can follow the correspondence through the required changes (NOT.6). If one form suffices, what does the second add? Include the cost of switching between forms and keeping them in agreement ([NOT.1 §4.5](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md#not145---compare-the-work-enabled-and-the-work-displaced)).
 
 Use the existing contribution and choice methods in C.11.CRC/C.11 when cost or competing improvements affect the decision. When the work needs maintained comparison and selection rules, use A.19.CPM for comparison and A.19.SelectorMechanism for selection. This method supplies notation changes and the differences they make to the reader’s work.
 
@@ -121,11 +131,13 @@ This form answers “what does D need?” directly: B and C. The new working que
 
 Construct the reverse index: `A → {B, C}`, `B → {D}`, `C → {D}`, `D → {}`. Here an arrow goes from a supplied input to a task using it. Starting at A, follow arrows and retain newly reached tasks until none remains. The resulting set is {B, C, D}; D is retained once even though two paths reach it.
 
-The repair changes the lookup arrangement and supplies a reading procedure. It does not add a new dependency. It makes the required direction directly available, but finding the immediate inputs of D is now less direct. Keep the original table as a complementary view if that operation remains frequent, using NOT.6 to maintain the connection.
+The repair changes the lookup arrangement and supplies a reading procedure. Every arrow comes from an entry in the original table. To find the immediate inputs of D from the index alone, look for D in the sets on the right. If that search matters, compare the work saved by keeping the table with the work needed to keep both views current (NOT.6).
 
 Now remove C from D's input list. Remove the arrow from C to D as well. A still reaches D through B. A reader who merely drops D from the downstream set has confused removal of one path with removal of every path.
 
 The index gives direct access to dependents. Compare actual reading times on the intended displays before claiming a speedup.
+
+**Could a reader find the dependents without the index?** With the original table, a reader could name every row below A and get the right answer. For a first attempt, give the reader the original table with their usual tools, before showing the index or explaining the search. Ask what may need reconsideration after B changes. The rows below B are C and D. Only D depends on B. Listing every later row would now give a wrong answer. A correct answer still leaves open how the reader found D (§4.5).
 
 #### NOT.7:5.2 - Share a parameter while retaining a local exception
 
@@ -133,7 +145,9 @@ Three quoted amounts use the same tariff, 3 units per item, for quantities 2, 5 
 
 To make a common tariff change local, introduce `p = 3` and write `p*2`, `p*5` and `p*7`. A change to p = 4 then gives 8, 20 and 28. There is one tariff definition to change, while a reader of an individual expression now follows p to that definition. The definition must remain accessible.
 
-Instead, suppose only the first and third quotes should rise to tariff 4. A global change of p alone cannot express that request. Write the second expression as `3*5`, with its fixed-tariff meaning stated, while the others remain `p*2` and `p*7`. The amounts are now 8, 15 and 28. If later exceptions acquire their own shared rule, give that rule its own name.
+Instead, suppose only the first and third quotes should rise to tariff 4. Changing `p` alone would change all three. With `p = 4`, keep `p*2` and `p*7` and write the second quote as `3*5` for this calculation. The amounts are 8, 15 and 28.
+
+**What should happen at the next change?** If the second quote has a fixed tariff of 3, record that meaning with `3*5`. If it skips only this increase and then takes the prevailing tariff, mark the exception for this revision and restore the reference to `p` at the next change. If `p` then becomes 5, the second amount will be 15 under the first rule and 25 under the second. The amounts 8, 15 and 28 fit both rules. Check the agreement to find out which applies. If several exceptions follow one rule, give that rule its own name.
 
 For work dominated by common tariff changes, the shared parameter can be useful. For independently negotiated quotes, the assumption of a common tariff may be wrong. The notation repair therefore needs the subject's sharing relation; identical printed numbers alone do not establish it.
 
@@ -145,13 +159,13 @@ Optimizing a visible measure can also remove the method's value. A shorter inscr
 
 ### NOT.7:7 - Conformance Checklist
 
-When the repair needs checking, ask the questions that can change its adoption.
+When the repair needs checking, use the questions that bear on the required finding or decision.
 
 - Is a concrete difficult operation identified, with its intended result?
 - Does the repair change the cause of that difficulty?
-- Can the needed distinctions and references still be recovered?
-- Are content, notation, preparation, help and access changes distinguished where they affect attribution?
-- Has an operation plausibly burdened by the repair been considered?
+- Can readers still recover the needed distinctions and references and carry out each operation the work requires?
+- Are content, notation, preparation, help and access changes distinguished where they affect attribution? Could the arrangement have supplied the very connection the reader was to discover?
+- Which other required operations could become harder? Could these costs, preparation or upkeep change the choice?
 - Does the comparison support the claimed scope of benefit?
 - Can the work stop with a sufficient local repair or a justified choice to retain the current form?
 
@@ -184,9 +198,9 @@ The existing characterization and contribution methods compare the relevant gain
 
 | Source and contribution | Adoption and limit |
 | --- | --- |
-| Blackwell and Green, [Notational Systems: The Cognitive Dimensions of Notations Framework](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), 2003, §§2 and 4 | Historical foundation for activity-relative trade-offs among notation, editing environment and medium. Use it to diagnose burdens in :4.2–.3, not as a universal score or evidence of a particular reader effect. |
-| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), 2023, §§1–4 | Adopt matched examples and computed measures as aids to close comparison in :4.5 when several reusable alternatives warrant that work. The measures do not replace interpretation or establish usability by themselves. |
-| Brazauskas and colleagues, [PUX Explorer and PUX Matrix study](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf), 2024, §§5–7 | Adapt problem/solution co-development into :4.3 and retain existing benefits during repair. Six specialist music-notation researchers supplied bounded, mixed feedback; the study does not establish universal effectiveness or empirical quality coefficients. |
+| Blackwell and Green, [Notational Systems: The Cognitive Dimensions of Notations Framework](https://www.cl.cam.ac.uk/~afb21/publications/BlackwellGreen-CDsChapter.pdf), 2003, §§2 and 4 | This historical account relates trade-offs to the activity, medium and tools. Its treatment of viscosity distinguishes repeating the same change from restoring consistency elsewhere (see NOT.7 §4.2). Check which changes the editing environment can already make for the user. Study actual use to establish the effort involved. |
+| Kruchten, McNutt and McGuffin, [Metrics-Based Evaluation and Comparison of Visualization Notations](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf), 2023, §§3–4 and [gallery limitations, PDF p. 9](https://ieeevis.b-cdn.net/vis_2023/pdfs/v-full-1328.pdf#page=9) | Their comparison of visualization specifications holds the dataset and intended mapping fixed and includes data preparation. In §4.5 we use the same idea to compare reading and editing operations. A gallery covers only the tasks represented in it. Use the metrics to find cases for closer reading. |
+| Brazauskas and Blackwell, [PUX Explorer and PUX Matrix study](https://ppig.org/files/2024-PPIG-35th-brazauskas.pdf), 2024, §§5–7, especially §§6.3–6.4 | Ask which proposed changes the designer would reconsider after trying another way to express the work (§4.3). Three of six specialist music notation researchers reported considering a reformulation. Feedback on finding new issues was mixed. Use such feedback to propose a repair. For a claim about time saved, compare readers’ work under §4.5. |
 
 **Choice of repair method.** A local walkthrough can settle an explicit lost dependency or burdensome edit. Activity-based diagnosis helps discover the trade-off when the trouble is less obvious. Matched galleries become useful for recurring comparisons across a family, but add construction and interpretation cost. Reader trials answer a remaining recoverability question when their outcomes can alter the choice. None of these methods replaces subject correctness.
 

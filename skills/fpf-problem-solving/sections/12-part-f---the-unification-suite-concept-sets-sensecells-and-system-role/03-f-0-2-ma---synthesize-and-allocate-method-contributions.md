@@ -6,9 +6,9 @@
 
 ### F.0.2.MA:1 - Problem frame
 
-**Use this when.** You have recovered useful Method-related material from several sources, but still have to decide which contributions belong together and where they should be used. Documentary sources and accounts recovered from practice may use the same words for different actions, or different words for the same useful move.
+**Use this when.** You have recovered guidance about a Method and need to decide where it belongs or which contributions to use together. Documentary sources and accounts recovered from practice may use the same words for different actions, or different words for the same useful move.
 
-Begin with the work the intended reader must be able to do. Which part of their explanation or way of working depends on the disputed contribution? This identifies the description or pattern in which the reader needs to find it. If the commission asks only where one known contribution belongs, settle that allocation directly.
+Begin with the work the intended reader must be able to do. Try explaining or doing that work with the material already available. Set the proposed contribution aside. Find where a required inference or action would lose its grounds or where the reader would have to invent a step. For an improvement to work that already succeeds, locate the effort or limitation it would change. This identifies the description or pattern in which the reader needs to find it. If the commission asks only where one known contribution belongs, settle that allocation directly.
 
 The first useful result is one justified allocation. For example: “Use the existing coherence-checking Method; keep this source's narrower qualification window with the affected description claim; leave the observed shortcut as a candidate account.” Stop there if it settles the receiving decision.
 
@@ -41,18 +41,18 @@ Reconcile meanings before assigning destinations. Preserve every difference that
 1. **Name the receiving use and contribution.** Identify the description, Method question or pattern-language use being changed. Take the recovered source claim together with its difficulty or opportunity, proposed action, result, conditions and source location.
 2. **Keep the input roles distinct.** A documentary claim remains what that source asserts. A returned MR account keeps its candidate, rival and evidence limits. A current FPF/DPF result keeps its declared scope. For a claim about an occurrence, ask what the reporter observed and where their information came from. An eyewitness account can supply evidence of the action witnessed. Two documents repeating one participant’s account give one underlying basis for that action. A second observer’s own observation can add a distinct basis for the part they witnessed.
 3. **Resolve only the meaning difference that matters.** Use F.0.1 when a source expression is ambiguous, F.1 when the source cut is insufficient, and F.0.2 when cross-source synthesis is needed. Use F.0.2’s provisional synthesis, contrast or unresolved-inquiry result, with its source edition, grounds and any disposition already made. Preserve a locator when later citation needs it; a similarity score does not replace the comparison.
-4. **Subtract the current answer by value.** Open the current FPF or DPF supplier that appears to cover the contribution. Compare the practitioner question, action, first result, applicability and stop. Use the supplier directly where it answers those questions and the practitioner can reach it in time. When a source adds a warranted Method-specific condition or move, retain that remainder and explain its receiving use.
+4. **Subtract the current answer by value.** Start with an operation or result the reader needs. Find a current FPF or DPF supplier through E.11.FIND if necessary. Where one appears to cover the contribution, open it and try the work from the reader’s starting point. Compare the practitioner question, action, result, required grounds, conditions of use and stopping point. Use the supplier directly where it answers those questions and the practitioner can reach it in time. When a source adds a warranted Method-specific condition or move, retain that remainder and explain its receiving use.
 5. **Decide whether the contributions can share an account.** Compare reusable action, participant meanings, preconditions, result, variation and stop. When the schools appear to share a method, try deriving their different operations from one relation. Which conditions of each school yield its way of working? Share that explanation where it succeeds, retaining those conditions. A single passage can also describe the work the sources already agree on. Split incompatible actions or statuses. Keep an unresolved alternative when the evidence cannot distinguish them. If the reader must use several contributions together, explain where the outcome of each is used and which conditions must hold jointly. Independently produced contributions may have to refer to the same item or fit the same version. An account of the encompassing work can carry that explanation while each source retains its own method. Use A.3.1.QM and B.1.5.CM for an actual claim of Method identity or composition.
 6. **Assign the contribution and its remainder.** Identify the existing result to reuse, the addition or change to a Method description or pattern, the material to keep at its source and any unresolved question. Allocate the shared construction by its premises. A Method, corpus or publication can be the subject of a transdisciplinary operation. Retain a domain contribution where its action depends on that discipline's substantive knowledge; do not infer either Core placement or exclusion from the subject's name.
 7. **Make the decision usable and revisable.** Give the reader the contribution, reason, destination, retained difference, source return and next action. If a later user will cite the allocation, keep a stable local locator with its edition. Name the source or supplier change that reopens it.
 
-One justified placement can finish an allocation. If the reader must choose or change an arrangement, show how its requirements determine which contributions to retain, replace or obtain elsewhere. Put the reason where the reader makes that choice. A list of destinations can remain the useful index to that account.
+One justified placement can finish an allocation. If the reader must choose or change an arrangement, trace what the practitioner must be able to do to the contributions that make it possible. Show which to retain, replace or obtain elsewhere and why. Put the reason where the reader makes that choice. A list of destinations can remain the useful index to that account.
 
 #### F.0.2.MA:4.2 - Preserve what the destination cannot carry
 
 Include what readers need for a promised self-contained use. A worked derivation, local convention, dataset or detailed instruction may otherwise stay at its source. Say how to obtain any part still needed and check that readers can use it in time.
 
-When contributions merge, retain the reason that their common action is usable under the resulting conditions. When they split, preserve the action-changing difference and the relation between the resulting accounts. Shared terminology, publication order and apparent granularity are not sufficient reasons for either decision.
+When contributions merge, retain the reason that their common action is usable under the resulting conditions. When they split, preserve the difference that matters to the action, finding or grounds for reliance and the relation between the resulting accounts. Shared terminology, publication order and apparent granularity are not sufficient reasons for either decision.
 
 The allocation concerns source contributions and their uses. It is not a Method-composition result. Method parts are independently identified Methods related through B.1.5; a pattern body, tool, source fragment or source-recovery step is not a part by position.
 
@@ -88,8 +88,8 @@ The engineer's allocation is:
 | Contribution | Allocation and practical reason |
 | --- | --- |
 | Recheck a relied-on claim against its prior basis | Reuse A.3.1.CC. The sources do not require another general coherence Method. |
-| Reuse the earlier review after a change of display | Match the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
-| Shortening the warning | Retain W's rival accounts and the missing comparison. Do not create an admitted “shortcut Method” from one reported occurrence. |
+| Reuse the earlier review after a change of display | Use H within L’s limits. Even with no change beyond layout, a finding confined to one period cannot by itself establish the same claim for another. Check the claims, question, grounds and qualification window. If the review covered visibility, check whether the new display still makes the warning visible. Reuse the unaffected findings. |
+| Shortening the warning | Retain W's rival accounts. Compare the two warnings. If a restriction may have disappeared, try varying the circumstance it governed while keeping the rest of the instruction applicable. Check whether the reader can still recover the restriction before acting and whether any applicable case was lost. To explain the earlier decision, seek evidence of what the team considered. Do not create an admitted “shortcut Method” from one reported occurrence. |
 | Layout instructions for the handbook's publishing tool | Keep them in H. They do not belong in the reusable Method claim. |
 
 A description author can now decide which findings carry over and what to recheck with A.3.1.CC. If the warning omits a necessary condition, check what the reader can still conclude and whether the warning now asserts more.
@@ -102,7 +102,7 @@ If the complete argument had already been preserved with a suitable basis, loss 
 
 ### F.0.2.MA:6 - Bias-Annotation
 
-A source familiar to the engineer can become the vocabulary into which every other source is translated. Counter this by stating each source's action-changing meaning before merging. A desire for a neat language can also make every contribution look like a new Method; retain the non-Method and unresolved material that the receiving use needs.
+A source familiar to the engineer can become the vocabulary into which every other source is translated. Counter this by stating what each source means for the action and its grounds before merging. A desire for a neat language can also make every contribution look like a new Method; retain the non-Method and unresolved material that the receiving use needs.
 
 The worked case illustrates allocation decisions. It does not establish the effectiveness of review reuse in an external project.
 
@@ -122,7 +122,7 @@ The worked case illustrates allocation decisions. It does not establish the effe
 | --- | --- |
 | One source chapter becomes one Method or pattern. | Recover the contributions and decide their subjects before allocation. |
 | Similar wording is treated as the same action. | Compare participants, result, conditions and stops; retain a contrast when they differ. |
-| “Already covered by FPF” removes the specialized useful move. | Show the current answer and the remaining domain filling at the same receiving use. |
+| “Already covered by FPF” removes the specialized useful move. | Show what the existing guidance supplies for this work and what the practitioner still needs from the discipline. |
 | A source gap is treated as a false claim. | Preserve the unresolved inquiry and state the source action that could settle it. |
 | A source-reference list stands in for an allocation. | State what changes in the receiving description or pattern and why. |
 

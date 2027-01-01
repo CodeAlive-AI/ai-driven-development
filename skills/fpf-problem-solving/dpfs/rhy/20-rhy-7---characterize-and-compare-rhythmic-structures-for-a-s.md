@@ -38,7 +38,7 @@ Use sufficient existing RHY.2 content selections and RHY.5 representations direc
 
 For onset-based patterns, state the cycle or passage length, origin, direction, time unit and event convention when these affect the answer. For continuous material, retain the trajectory or envelope feature being compared and its temporal reference.
 
-Establish which differences the question permits you to ignore. A shape comparison can identify rotations as equivalent. An entry comparison needs the phase relative to its cue. Relative durations can be divided by the cycle length. Restore actual tempo when execution depends on it. Keep normalized and original views when both questions remain live.
+Try a change you propose to ignore. Recalculate the requested position or try the required action with the original reference. One change that alters the answer rules out ignoring it. To ignore a whole class, show why its allowed changes leave that answer intact. A shape comparison can identify rotations as equivalent. An entry comparison needs the phase relative to its cue. Relative durations can be divided by the cycle length. Restore actual tempo when execution depends on it. Keep normalized and original views when both questions remain live.
 
 When the source conventions differ, use an adequate existing correspondence or construct one with RHY.6. Distinguish prescribed silence from an unobserved interval. Keep an allowed ornament when it can alter the property being compared.
 
@@ -81,7 +81,7 @@ Report the comparison within the scope it supports, including any property still
 
 Consider two eight-unit cycles. A has onsets at 0, 1, 2 and 4, and B at 0, 1, 3 and 4. Their cyclic gaps are (1, 1, 2, 4) and (1, 2, 1, 4). In each gap distribution, length 1 has probability 1/2 and lengths 2 and 4 each have probability 1/4 when gaps are weighted equally.
 
-The Shannon entropy is 1.5 bits for both gap distributions. That equality leaves the order of the four gaps open.
+Take each distinct gap length with positive frequency p. Multiply p by log₂(1/p) and add the contributions to obtain the Shannon entropy in bits. Here the two equally frequent short gaps of length 1 count as one length with p = 1/2. For each distribution the result is ½ × 1 + 2 × ¼ × 2 = 1.5 bits. That equality leaves the order of the four gaps open.
 
 For a third attack required at position 2, A meets the requirement and B places it at 3. The ordered onsets answer this question. A claim about a listener’s experience of either pattern needs evidence of that response.
 
@@ -148,7 +148,7 @@ Toussaint’s *The Geometry of Musical Rhythm* (2020), chapters 8 and 17, develo
 
 [Senn and colleagues (2024)](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0311877) found no overall effect of perceived complexity on urge-to-move ratings for their forty idiomatic drum patterns. Their comparison with earlier syncopation studies shows why the stimuli and the meaning assigned to complexity matter. The forty-pattern result can coexist with earlier inverted-U findings. To choose a complexity level for a performance, establish how the relevant findings apply to its conditions.
 
-Keep the gaps in order to locate an entrance. For recovery, measure between strikes of the same actuator, including across the return to the first beat. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
+To locate an entrance from the gaps, keep their order, direction and starting point, then add the gaps up to that entrance. For recovery, measure between strikes of the same actuator, including across the return to the first beat. Use A.19.CPM for comparison, C.11 for choice and C.16 to interpret a measurement. Select the rhythmic features and their relations by the performance or analysis question.
 
 In their [meter comparison](https://doi.org/10.1038/s44271-025-00360-0) (2025), Spiech and colleagues found different complexity–groove relationships for common and less-common meters among Western listeners. Preserve the metrical reference and relevant listener preparation when interpreting such comparisons. Familiarity is a proposed explanation. Establish its causal contribution separately for a claim that depends on it. Choosing a complexity level for a performance requires grounds for that use.
 

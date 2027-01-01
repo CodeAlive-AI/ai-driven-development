@@ -6,7 +6,7 @@
 
 **Normativity.** Normative unless a passage is marked informative.
 
-> **One-sentence summary.** When a claim or the conditions for relying on it change, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter what a receiver can conclude or do. Return each subject result with its limits.
+> **One-sentence summary.** When a claim or the conditions for relying on it change, identify which uses count for the question, look for any that still need to be found, and follow direct uses as far as the change could alter the answer, the grounds a receiver needs or what they can do. Return each subject result with its limits.
 
 ### A.10.1:1 - Problem Frame
 
@@ -16,7 +16,7 @@ The `EntityOfConcern` is the bounded source-to-use structure. Which results, dec
 
 **First useful move.** Compare source episteme `S0` with later or replacement episteme `S1` for the present question `Q`. Identify what changed in the claim or the conditions for relying on it for `Q`, or state what prevents that comparison.
 
-When meaning, applicability, access and other conditions of reliance such as carrier integrity and permitted use remain compatible, a repaired reference can be the completed result. It needs no multi-use search or additional subject-result record. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
+If only the address or presentation changed, check that people can still reach and use the same content on the same terms. Check integrity, permission and any duties triggered by republication. Once these conditions are met, correcting the reference can finish the task without a wider search or a second account. A new URL, file, layout, revision label, carrier, or publication occurrence alone establishes no material claim change. Missing claim content or access leaves a scoped gap rather than establishing unchanged meaning.
 
 When a material change warrants revalidating several uses or finding additional ones, state:
 
@@ -24,18 +24,18 @@ When a material change warrants revalidating several uses or finding additional 
 
 **What goes wrong if missed.** One team replays every analysis because a version changed. Another preserves every result because the represented world did not change. A third follows citations or graph edges and calls every reachable item affected while missing an undeclared use of the premise. All three replace actual reliance with a proxy.
 
-**What this buys.** The practitioner can finish with a repaired reference, a qualified subject result, or a scoped limit. When a common receiving question needs an affected-use account, it remains local, replayable, and bounded by its coverage. Inspected unaffected uses remain usable for their stated conditions; unresolved reliance and inaccessible surfaces bound the conclusion. Apply the subject rule to uses classified as `depends`. Follow each branch through the last use whose conclusion, conditions, required grounds, checks or actions could change.
+**What this buys.** The practitioner can finish with a repaired reference, a qualified subject result, or a scoped limit. When a common receiving question needs an affected-use account, it remains local, replayable, and bounded by its coverage. Inspected unaffected uses remain usable for their stated conditions. State how unresolved reliance or gaps in coverage limit the conclusion. Apply the subject rule to uses classified as `depends`. Follow each branch through the last use whose conclusion, conditions, required grounds, checks or actions could change.
 
 **Not this pattern when.**
 
 - Use `A.10` when one already-known bounded reliance use is the whole question.
 - Use `C.2.1`, `E.17`, or `E.24.PUB` when source identity, edition continuity, publication, carrier, form, audience, or availability is the live question and no revalidation across several uses is needed.
-- Use `G.11` when currentness, decay, refresh planning, or refresh reporting is the live result.
+- For one claim, [establish when its grounds support it](../08-part-b---trans-disciplinary-reasoning-cluster/19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3442---state-what-each-date-bounds). Use `G.11` to plan or report a refresh.
 - Use `E.15` when the changed object is one FPF pattern edition; it retains Delta-Class, predecessor-function continuity, pattern checks, and its own change result.
 - Use the direct subject pattern for a world-side change with no source change; examples include a changed sensor, market, organization, configuration, or situation affecting a law's applicability.
 - Use the direct subject pattern for the judgment or action needed after discovering an affected use. Section 4.5 identifies the governing contributions for those questions.
 
-**What changes in practice.** The team compares the claims and identifies any missing evidence. If it needs to find affected uses, it states which uses count, searches for them, and checks reliance in the receiving content. It then applies the relevant subject guidance where the change could alter a conclusion or action. A sufficient direct result closes its receiving question.
+**What changes in practice.** The team compares the claims and identifies any missing evidence. If it needs to find affected uses, it states which uses count, searches for them, and checks reliance in the receiving content. It then applies the relevant subject guidance where the change could alter a conclusion, its required grounds or an action. A sufficient direct result closes its receiving question.
 
 ### A.10.1:2 - Problem
 
@@ -58,19 +58,21 @@ Without a bounded search frame, “no affected use found” can silently mean �
 | Unknown receiving uses vs bounded effort | Receiving uses cannot all be named before discovery, but a global corpus search is rarely justified. |
 | Source-outward trace vs receiver-side reality | Backlinks and lineage find declared uses; receiver inspection finds equivalent or undeclared premises. Neither direction alone is generally adequate. |
 | Automation vs judgment | Search, lineage and traces can expose a candidate dependency. Test actual reliance in the receiving content under its rule. The same capable system can find and test a dependency, or the work can be divided. A separately commissioned judgement needs its own performer and grounds. |
-| Local closure vs hidden gaps | Independent resolved branches should finish, while inaccessible or unindexed surfaces must not become implicit evidence of no impact. |
+| Local closure vs hidden gaps | Finish independent branches. To conclude that there are no other uses in scope, account for what the search might have missed. |
 | Reuse vs changed grounds | Reuse an unaffected result directly; when a consumed premise changes, recheck the needed condition and retain the result if it remains justified. |
 | Common move vs subject authority | Source-to-use discovery is reusable; materiality remains specific to the subject, including any separate evidence, assurance, or release question. |
 | Short account vs recoverability | The result should be usable without a universal impact record, yet another practitioner must be able to reproduce the frame, coverage, direct-use test, and stop. |
 
 ### A.10.1:4 - Solution
 
+*Which claim changed? Where was it actually used? What did it let us consider or exclude? Which other premises changed with it? What still follows, on what grounds, and for whom? Where can we stop?*
+
 Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its comparison criteria, fields, and stop conditions.
 
 #### A.10.1:4.1 - Perform the Nine-Step Move
 
 1. **Start from the changed source, not a presumed receiver.** Name the predecessor and later or replacement source epistemes, the claim set whose change may matter, and the present question that bounds the search. Leave source identity, edition continuity, access, or applicability unresolved when the required fact is missing.
-2. **Compare what receivers can rely on (§4.2).** Where meaning, applicability and all conditions of reliance remain compatible, finish with any needed reference repair. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
+2. **Compare what receivers can rely on (§4.2).** Check what publication itself requires, who must act and by when. Attend to obligations that fall due even while the comparison continues. Where meaning, applicability and all conditions of reliance remain compatible, correcting a reference may be all that remains. Identify any gap that prevents comparison and the reliance it limits. Follow material differences even if the wording is unchanged.
 3. **Bound the receiving uses.** State which uses count for the question. If the question concerns named uses, identify them. If you rely on a list to cover a wider frame, establish what makes it complete for that frame. Use the search-frame fields in 4.3 when some uses must still be found.
 4. **State discovery coverage where you search.** Name the source identifiers, aliases and claim addresses used, the included surfaces, the source-outward and receiver-oriented routes, and any material gap in coverage.
 5. **Inspect candidate receiving uses.** Start with the identified uses. Where others must be found, use search, citations, lineage, traces, indexes or relevant practitioners’ knowledge. Inspect the receiving content and identify the premise, evidence use, operation argument, specification, decision basis or other direct relation through which it used the claim.
@@ -81,7 +83,7 @@ Use the outline in 4.1 to locate the current move; sections 4.2–4.7 give its c
 8. **Supply a common account when a receiver needs it.** A sufficient direct subject result can finish the use. If another receiving question needs an overview, cite the independently governed results and summarize only the consequences it needs. That summary neither replaces those results nor changes `A.10 RelianceDisposition`.
 9. **Stop at the completed receiving answer.** Apply the branch conditions in 4.7. Preserve the coverage and direct-use basis needed for the conclusion returned, including material gaps. Name a next actor or reopen observation when the receiving use needs that continuation. An unresolved independent branch need not delay a completed one.
 
-The numbered outline presents the information dependencies of the Method. Discovery, source recovery, subject inquiry and communication may overlap; the numbering alone establishes neither a lifecycle nor a sequence of dated Work. An A.22.CGUS claim additionally requires its independently identified structure and admission conditions.
+The steps show which answers you need for each decision. You can recover sources, search for further uses and examine known ones at the same time. A finding can be ready for an authorised recipient while other branches remain open. Say which part still needs checking.
 
 #### A.10.1:4.2 - Compare the Source at Claim Size
 
@@ -99,11 +101,11 @@ Treat a difference as material here only when it can alter a receiving action, r
 
 Wording can change without meaning changing; one word can also reverse an obligation. A text diff is a locator, not the semantic verdict.
 
-If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Search across uses only if a reliance condition could change, including access, integrity or permission to use the carrier.
+If the same source episteme is merely republished on a new carrier, update the governed identity, publication, representation, availability, or one-use reliance facts through `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable. Check who must be notified and what, if anything, they must confirm. Search for additional uses only where access, integrity, permission or another condition of reliance could change.
 
 #### A.10.1:4.3 - Bound the Search Frame and Make Coverage Reproducible
 
-These fields apply when affected-use discovery is selected. Set the frame before treating found candidates as the universe. Keep it in the existing result or working source at the detail needed to interpret the search. A harmless reference repair opens none of these fields. A claim of no impact across a frame does require adequate coverage and support for that frame.
+These fields apply when affected-use discovery is selected. Derive the scope from the question or obligation. For example, for a service release start with the terms of delivery and the units and configurations they cover. Compare that scope with the installation records and retain any units whose installation is still uncertain. Trace the conditions for releasing those units back to the calculations, instructions and decisions that could depend on the source. Check that the places you can inspect cover those uses. Set the frame before treating found candidates as the universe. Keep it in the existing result or working source at the detail needed to interpret the search. A harmless reference repair opens none of these fields. A claim of no impact across a frame does require adequate coverage and support for that frame.
 
 | Search-frame field | Minimum useful content |
 | --- | --- |
@@ -118,11 +120,11 @@ These fields apply when affected-use discovery is selected. Set the frame before
 Coverage is adequate only relative to that frame. Use complementary routes:
 
 - **Source-outward discovery** starts from source identifiers, aliases, citations, backlinks, provenance, data or model lineage, declared traces and transformations, using claim addresses where they help locate the relevant content.
-- **Receiver-oriented discovery** inspects the included receiving families for the same or an equivalent premise, limit, parameter, assumption, evidence use, or decision basis, even when the source identifier is absent.
+- **Receiver-oriented discovery** inspects the included receiving families for the same or an equivalent premise, limit, parameter, assumption, evidence use, or decision basis, even when the source identifier is absent. Include decisions about what to admit for consideration. A rejected input can leave no trace among the accepted results.
 
-One justified complete index may cover both directions. Otherwise state both routes and their limits.
+One inspection can do both jobs. Show how it covers the sources and receiving uses in scope, including uses without a citation. If you rely on an index, establish what it includes, how current it is and whether your query can recover those uses.
 
-For every surface, record the query or inspection basis, the source identifiers and aliases used, the date or source value inspected when it matters, and the result or gap. An unsearched, inaccessible, stale, unindexed, or identity-ambiguous surface is a discovery-coverage gap. For an uninspected surface, use occurrence remains unknown; absence from the returned search results establishes neither no use nor no impact.
+For each place searched, give the basis for inspection, any identifiers and aliases used, the date or version where it matters, and what you found. What could you have missed? Account for gaps in access, identification, indexing or currency. Say how you covered the material by other means, if you did. A full inspection can settle the question even without an index. For any remaining gap state which conclusion it limits. An empty result cannot settle whether there are uses outside the coverage established.
 
 #### A.10.1:4.4 - Confirm Direct Reliance Before Following Reach
 
@@ -138,7 +140,13 @@ These dispositions classify direct use. A result can rely on a changed premise a
 
 A citation, a present or missing trace, storage, indexing, carrier co-location, succession, ownership, declared dependency, graph reachability, or a shared keyword does not establish `depends`. A missing trace may be a discovery or coverage gap; it is not impact and it does not prove no impact. Conversely, an undeclared use can `depend` when the receiving content uses an equivalent premise.
 
-Follow the direct uses to the result the recipient relies on. Establish which premises changed in the applicable edition and how the receiving rule uses them together. Replace the affected premises in that rule and derive what it now supports. Two grounds can independently suffice for the same decision. If the edition withdraws both, keeping either old ground in a one-at-a-time comparison would conceal the change. If one valid ground remains, the decision may stand while its justification needs revision. Follow the consequences through later uses as far as they can change a required result, its conditions, its grounds or the action it permits.
+Follow the direct uses to the result the recipient relies on. Establish which premises changed in the applicable edition and how the receiving rule uses them together. Replace the affected premises in that rule and derive what it now supports. Trace apparently separate grounds back to any premise they share. Two grounds can each suffice for the same decision. If the edition withdraws both, keeping either old ground in a one-at-a-time comparison would conceal the change. If one valid ground remains, the decision may stand while its justification needs revision. Follow the consequences through later uses as far as they can change a required result, its conditions, its grounds or the action it permits.
+
+**What if only a summary of the changes reaches us?** Recover the possible changes consistent with the summary and the other evidence available at the decision. First check that at least one fits. For a question with one required answer, establish that answer by cases if all agree. If two require different answers, find what would distinguish them. If any one of several actions will do, look for one permitted action you can carry out with the means available and that achieves the required result in every remaining case. Different pairs can have different actions in common and leave none for the whole group. If no action works because a case lacks any solution, better evidence alone cannot make it feasible. Otherwise, where a distinction is needed, find who could observe and communicate it. Consider what each available inquiry could reveal before asking. Group the cases by what the person choosing will learn in time, including the possibility of silence. Look again for a common action in each group, allowing for time and resources spent on the inquiry. For a sequence of choices follow A.7.2 §4.1 step 4. This shows which distinctions are needed and who could supply them in time. For withdrawals, [test whether counts by source or by contribution suffice](../08-part-b---trans-disciplinary-reasoning-cluster/04-b-1-3---knowledge-aggregation-synthesis-and-target-scheme-co.md#b1345---core-rules-for-target-scheme-compilation). If the decision must cite a particular surviving argument, [check that argument throughout the possibilities](../08-part-b---trans-disciplinary-reasoning-cluster/17-b-3---is-this-claim-supported-for-this-use-trust-and-assuran.md#b348---preserve-time-currentness-and-designrun-distinctions). A justified action can still leave the history of reliance unresolved (§5.1).
+
+**Did the source decide what we would see?** Find the first selection that used it. Work from the candidates before that choice. Which would pass under one rule and fail under the other? Derive the difference from the rules or apply both to the earlier inputs. If only the accepted list remains, what else could the old rule have excluded? Two possible original collections giving that same list but different revised answers show [what the list cannot settle](06-a-9---choose-and-check-an-aggregation-law-for-the-intended-r.md#a941---select-only-the-relevant-property). Seek evidence from before selection that distinguishes them. If its absence leaves both answers possible, keep the question open. If the rule can change who comes forward, compare the possible populations under each rule.
+
+Reconsider the decision that used the selection, including an inference from finding no exception. A newly eligible candidate can displace an earlier choice even if the earlier candidate’s assessment stands. Before retaining a decision on [other grounds](../08-part-b---trans-disciplinary-reasoning-cluster/31-b-5-rr---revise-reasoning-after-a-premise-or-question-change.md#b5rr431---which-losses-would-remove-every-ground-for-a-conclusion), check whether they too relied on the same exclusions. For a synthesis, [return to the search and interpretation together](../09-part-c---kernel-extension-specifications/109-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms46---reopen-the-method-when-the-task-or-the-practice-changes).
 
 For a branch that needs subject judgment, supply the following discovery-and-reach content at the detail required by its receiver. It may already be present in the direct result; no second statement is needed:
 
@@ -165,11 +173,11 @@ Discovery and reach classification prepare the branch for subject judgment. Appl
 | Choice or decision | `C.11` or the applicable subject decision pattern |
 | Assurance | `B.3`, only when a named assurance claim is current |
 | Authority, responsibility, commitment, permission, gate, or release | The direct authority, commitment, permission, gate, or release pattern |
-| Currentness and refresh planning | `G.11` |
+| Currentness and refresh planning | [B.3.4 §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3442---state-what-each-date-bounds) for the period of support, `G.11` for planning |
 | Planned or performed Work and actual bindings | `A.15.2` for a current WorkPlan/PlanItem question; `A.13` and independent `A.15.1` for a deliberately asserted dated Work; `F.6` only for precise assignment-bound attribution; `A.6.1` for actual operation bindings |
 | FPF pattern-edition continuity | `E.15` |
 
-The practitioner may, by applying the direct subject rule or test, narrow or reject the proposed affected reach. Return the independently obtained result to its receiver: for example, `SYSE.14` for an engineering release decision, `FIN.4` for revising a financial account or forecast, `STR.3` for a needed strategic problem formulation, or `STR.4` for needed scenario construction.
+Applying the subject rule or test can narrow or exclude a proposed dependency. Return the result to the practitioner who needs it for a decision, correction or further question (§§5.1–3).
 
 When a common account is needed, it cites independently governed subject results and is never their own input. The information dependency is:
 
@@ -191,7 +199,7 @@ Prepare a common account only when a receiving question needs an overview beyond
 
 `Preserved`, `narrowed`, `reopened`, `superseded`, `reliance withdrawn`, and `blocked` are local prose summaries, not a universal status vocabulary. When they summarize subject judgments, they require those judgments' basis. They replace neither `RelianceDisposition` nor assurance, permission, authority, release or decision.
 
-Keep earlier source editions and prior results recoverable for their original uses and conditions. A later source does not rewrite what an earlier source meant. Reuse a result directly when its conclusion and conditions remain applicable and the changed content lies outside its consumed basis. If a consumed premise changed, recheck the affected condition or step under the subject rule; retain the result when that check still justifies it, with the updated basis. Unaffected work need not be repeated.
+Keep earlier source editions and prior results recoverable for their original uses and conditions. A later source does not rewrite what an earlier source meant. Reuse a result directly when its conclusion and conditions remain applicable and the changed content lies outside its consumed basis. If a premise changed, recheck the affected step under the subject rule. When the answer stands on different grounds, identify the grounds now in use. Ask what the next decision takes from this step. If it needs only the answer and that answer still holds on the required terms, stop recalculating along this path. If it needs a particular proof, check or permission, establish that too before stopping.
 
 #### A.10.1:4.7 - Stop, Return Gaps, and Reopen Locally
 
@@ -199,14 +207,14 @@ Close the branch that answers the present question:
 
 | Branch taken | Sufficient completion |
 | --- | --- |
-| Compatible meaning, applicability and all conditions of reliance (§4.2); only a reference or carrier changed | Complete the needed reference repair. No affected-use search, separate subject-result record or common account follows merely to certify that stop. |
+| Only the reference or carrier changed and all conditions of reliance still hold (§4.2) | Repair the reference and fulfil any duty triggered by republication. No wider search or separate report is needed solely to confirm the repair. |
 | A claim of no impact within a receiving-use frame | Supply a bounded frame, adequate discovery coverage and the actual-use basis supporting that claim. Equivalent irrelevant mentions may be grouped. Missing coverage limits the claim; absence of a search hit alone does not establish no impact. |
 | Affected uses need subject judgment | Return their independently governed supported results or scoped blockers with the direct dependence, affected reach and material coverage limits. Finish independent resolved branches. A common summary follows only when its receiver needs it. |
 | Comparison, dependence, access or subject qualification remains unresolved | Return the gap and its effect on current use. Preserve independently supported results. Name further Work only when it is needed and selected for the receiving question. |
 
-Retain the history and reasoning needed to reuse the result. State who must receive an unresolved action question or what would reopen a continuing use when that information changes practice; a completed small repair need not create a monitoring arrangement.
+Retain the history and reasoning needed for reuse. When a decision remains, identify who needs the question and what they can still decide. For continuing use, which changes to the grounds now in use would call for another decision? [Who could notice in time, even if the change itself could silence the signal?](../09-part-c---kernel-extension-specifications/133-c-40-rq---requalify-changed-opportunities.md#c40rq46---close-the-bounded-update-and-keep-a-feasible-reopen-condition) A completed one-off repair need not create a monitoring arrangement.
 
-An inaccessible or unsearched surface is not established unaffected. Reopen locally when a source, claim, direct relation, included surface, subject result or applicability condition changes enough to affect the current conclusion. Reassess the affected conclusion on the revised grounds. If that work depends on another practice, use `A.15.9` to determine what it must supply, including any separately agreed assessment. For an optional extension, use `C.11.DUA` to weigh its contribution against its full cost. Preserve the evidence and authority required for the use.
+Leave open the effect on uses the inquiry could not cover. Reopen locally when a source, claim, direct relation, included surface, subject result or applicability condition changes enough to affect the current conclusion. Reassess the affected conclusion on the revised grounds. If that work depends on another practice, use `A.15.9` to determine what it must supply, including any separately agreed assessment. For an optional extension, use `C.11.DUA` to weigh its contribution against its full cost. Preserve the evidence and authority required for the use.
 
 ### A.10.1:5 - Archetypal Grounding
 
@@ -214,24 +222,26 @@ A source change matters through a claim that a receiving use relied on. Search f
 
 #### A.10.1:5.1 - Show: Sensor-Calibration Range
 
-A pump-controller project used edition E2 of a sensor-calibration `MethodDescription`. E2 states that temperature compensation for module `TS-2` is valid from `-20 °C` to `50 °C`. E3 narrows ordinary validity to `-10 °C` through `50 °C` and requires a new calibration Method and evidence below that range. The service-release requirement includes cold start at `-15 °C`, below E3's ordinary validity range.
+A pump controller uses a `TS-2` temperature sensor. The supplier’s calibration method in edition E2 supports an error bound of `0.8 °C` from `-20 °C` to `50 °C`. E3 retains the bound only from `-10 °C` to `50 °C`. It offers method C3 to qualify individual sensors for colder use. The project still needs a justified bound at `-15 °C`. What must the controller do there? On a start request from rest with the other interlocks clear, it must withhold the start signal and report a cold inhibit. At `-10 °C` on a fresh request under otherwise identical conditions, it must issue the start signal.
 
 The search frame is the named pump-controller project, `TS-2` configurations, current service-release interval, and the model, test, safety, interface-architecture, and decision stores used for that release question. Other hardware configurations are excluded when they do not use `TS-2` under the changed condition.
 
-The source-outward route follows exact E2 references and established traces. The receiver-oriented route scans the included stores for the old temperature range and equivalent cold-start premises. Inspection finds:
+The engineer follows exact E2 references and established traces. The engineer also inspects the stores for the old range and equivalent assumptions about cold operation, including uses without a reference to E2. The following uses emerge.
 
 - the thermal-model parameter bound `depends`;
-- the use of the measurement as evidence at cold start `depends`. The required test temperature remains `-15 °C`.
+- the justification for using the reading in the cold-start test `depends`. The required responses and test temperatures stay the same.
 - the safety claim `depends` on the evidence from that test. The release decision uses the safety claim.
 - the interface description's bibliography entry `mentions only`.
 
-The affected reach stops at the last service-release action that can change. The practitioner applies `SYSE.19` to the discovery-and-reach statement. The independently governed engineering revalidation result records tests using the new calibration Method at `-15 °C` for units `S006`–`S008`, supporting that release condition, and leaves `S009`–`S010` without the needed calibration evidence. That result goes directly to `SYSE.14`, where the authorized release decision remains.
+[SYSE.19 §§5.2–3](../../dpfs/engineering-dpf-suite/syse/40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1952---construct-and-choose-the-revalidation) shows how the engineers choose C3 for the three available controllers with verified installations. C3 gives sensor bounds of `0.8`, `0.9` and `0.8 °C` for `S006`–`S008`. For two, the number is unchanged. A later correction to C3 could now affect all three. Separate chamber trials establish the two responses. Release still relies on wider test coverage. `S005` is unavailable in this window and the installations on `S009` and `S010` are unconfirmed. All three lack the current evidence needed for cold use. The last affected decision here is [release for the specified service](../../dpfs/engineering-dpf-suite/syse/39-syse-14---make-a-release-decision-for-named-engineering-work.md).
 
 The release coordinator also needs one overview across the unit groups. That common account cites the engineering result, preserves the bibliography-only use and unaffected configurations, and summarizes the affected release branches. The engineering result could otherwise finish its direct receiving use without a second account.
 
+**A different notice.** Suppose instead that each of S006–S008 has one qualifying calibration record from each of the same two laboratories. Either suffices for its unit. The notice reports that each laboratory withdrew exactly one of its three records. The same two withdrawals by count could remove both results for S006 or leave at least one for each unit. We cannot decide coverage. Ask how many records were withdrawn for each unit. If every unit retains one, coverage stands, even though we may still need the record identities to supply the evidence or establish what the release reviewer actually used (§4.4). In a different round, suppose a notice gives just the count per unit and reports one withdrawal for each. Each unit still has support. For any named record, its withdrawal remains possible. The notice cannot tell us which record to present.
+
 #### A.10.1:5.2 - Show: Financial Model and Data Refresh
 
-A market-data supplier corrects a yield-curve claim for a named date range. The old claim was used by a valuation model and a cash forecast; a nearby finance memo merely cites the vendor report.
+A supplier corrects a yield curve for a stated period. A valuation model discounts payments using the curve. A cash forecast uses it to estimate a floating-rate payment. A finance memo merely cites the report.
 
 The search frame fixes the corporation and portfolio, jurisdiction, decision date, currency and instrument families, model and dataset inventory, finance-account stores, and the desks and periods explicitly excluded from the current question. Data lineage and source identifiers provide the source-outward route. A receiver-side scan checks model inputs, forecast assumptions, liquidity-account premises, and exposure calculations for the same or an equivalent claim.
 
@@ -245,17 +255,17 @@ An industry-research edition corrects an adoption estimate used as a premise for
 
 The search frame fixes the named strategic decision, assumption and option registers, current scenario set, decision horizon, and source store. Source references and a receiver-side assumption scan identify the relied-on assumption branch as `depends` and the nearby citation as `mentions only`. An inaccessible business-unit assumption store remains a coverage gap.
 
-The practitioner applies `STR.2` to the discovery-and-reach statement. That application keeps signal qualification, uncertainty, the affected strategic assumption, option or commitment consequences, horizon, and the assumption-impact result within `STR.2`'s governing scope. The independently governed impact judgment supplies the supported disposition or scoped limit for the affected strategic choice. The nearby scenario prose remains a `mentions only` use. A market or competitor change with no changed source claim goes straight to `STR.2`; it is not forced through A.10.1.
+The practitioner applies `STR.2` to the discovery-and-reach statement. That application keeps signal qualification, uncertainty, the affected strategic assumption, option or commitment consequences, horizon, and the assumption-impact result within `STR.2`'s governing scope. The independently governed impact judgment supplies the supported disposition or scoped limit for the affected strategic choice. The nearby scenario prose remains a `mentions only` use. A market or competitor change with no changed source claim goes straight to `STR.2`; it is not forced through A.10.1. If the correction changes the problem the team should address, return to `STR.3`. If it calls for new scenarios, use `STR.4`. In §5.1 the release authority needs the result to decide on service use (`SYSE.14`). In §5.2 the forecaster needs it to revise a calculation (`FIN.4`).
 
 #### A.10.1:5.4 - Reduced Boundary Cases
 
 | Case | A.10.1 response | Direct continuation |
 | --- | --- | --- |
-| The same source episteme appears at a new URL with a new layout. | Unchanged claim, applicability, access, integrity and permission to rely on the carrier; repair the reference and finish without multi-use discovery or another result record. | `C.2.1`, `E.17`, `E.24.PUB`, and `A.10` as applicable to one bounded use. |
+| The same source appears at a new URL in a new layout. | The claim, applicability, access, integrity and permission to use it remain unchanged. If no further action is due, correct the reference and finish. | When the agreement requires notice and confirmation of access, [complete both](../../dpfs/engineering-dpf-suite/syse/40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1954---change-a-condition-without-discarding-the-valid-remainder) even if every conclusion stands. |
 | A bibliography or catalogue mentions the changed source but uses none of its claims. | `mentions only`; no affected reach. Group equivalent mentions and retain a short reason only when the existing result's receiver needs it. | No subject revalidation follows from mention alone. |
 | A revised service study widens its estimate of weekly demand from 40–60 hours to 35–65. A maintained report gives the estimate for current planning, and a planning brief uses that range. | Reassess the current range in both documents. Both uses count as `depends`. The staffing rule adds capacity whenever even the lower estimate exceeds 30 hours. Both ranges meet it. | Update the report and brief for current planning. Preserve the earlier report edition with its original basis. Retain the staffing decision on its revised basis. |
 | Candidate content appears to use the claim, but the premise or applicability cannot be recovered. | `unresolved` with the missing fact. | Return the gap now. Complete any agreed inquiry or obtain an authorized change. Seek additional evidence when a needed stronger conclusion warrants the work. |
-| An included repository is inaccessible or its index is stale. | Record a discovery-coverage gap; finish independent resolved branches. | Do not call possible uses in that surface unaffected. |
+| An included repository has a stale index. | Inspect the missing material directly if needed and possible. A complete inspection can settle the question. | If the repository is inaccessible and no other evidence covers it, report the gap. Finish independent branches and leave any effect on unseen uses open. |
 | The source is unchanged but the represented world changed. | Outside this pattern's selected branch. | Use the direct configuration, currentness, change, or decision pattern. |
 
 ### A.10.1:6 - Bias-Annotation
@@ -269,9 +279,9 @@ The repair is asymmetric: tools may broaden candidate discovery, while inspectio
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | **CC-A10.1-1 (Source and claim).** | A conforming use **MUST** name predecessor and later or replacement source epistemes, exact claim addresses or recoverable content, and unresolved identity or edition facts. | Prevents carrier or version labels from becoming source meaning. |
-| **CC-A10.1-2 (Material difference).** | A conforming use **MUST** separate changes to meaning or reliance from changes in presentation or carrier. Where meaning, applicability and all conditions of reliance (§4.2) remain compatible, finish with any needed reference repair. Report gaps that prevent comparison and their effect on use. | Keeps harmless republication cheap while detecting changed rights to use identical content. |
+| **CC-A10.1-2 (Material difference).** | A conforming use **MUST** separate changes to meaning or reliance from changes in presentation or carrier. Establish who must act on publication itself and meet the applicable deadlines even if the comparison is still open. Where meaning, applicability and all conditions of reliance (§4.2) remain compatible, make any needed reference repair. Report gaps that prevent comparison and their effect on use. | Keeps harmless republication cheap while detecting changed rights to use identical content. |
 | **CC-A10.1-3 (Bounded frame).** | The present question, organizational or product boundary, receiving families, conditions, discovery surfaces, and explicit exclusions **MUST** be stated before a clean no-impact conclusion. Owners or contacts **MUST** be named when they affect discovery, the conclusion, or a needed continuation. | Makes “where uses count” inspectable. |
-| **CC-A10.1-4 (Coverage and gaps).** | When a search supports the returned impact conclusion, coverage **MUST** name exact identifiers and aliases, source-outward and receiver-oriented routes or a justified index covering both, included surfaces, and each known unsearched, inaccessible, stale, unindexed or identity-ambiguous surface within the frame. | Prevents omitted coverage from becoming evidence of no use. |
+| **CC-A10.1-4 (Coverage and gaps).** | When a search supports the conclusion, it **MUST** identify the sources and places covered, the identifiers and aliases used, how the inspection covered both directions and any remaining gaps. Account for missing or stale indexes, uncertain identities and inaccessible or unexamined material. If the changed premise governed selection, how were the inputs to the first affected choice checked? | Keeps a missing trace from passing for evidence that a premise went unused. |
 | **CC-A10.1-5 (Direct reliance).** | Every `depends` disposition **MUST** cite a receiving action or result and the direct premise, evidence-use, operation-argument, specification, decision-basis, or other relation by which it relies on the changed claim or condition. | Rejects mention, adjacency, and graph reachability as impact. |
 | **CC-A10.1-6 (Discovery dispositions).** | A searched frame **MUST** distinguish dependent, irrelevant and unresolved candidates at the detail needed for its conclusion. Equivalent irrelevant mentions **MAY** be grouped; a separate exclusion record per mention is not required. Discovery values **MUST NOT** replace `A.10 RelianceDisposition` or a subject result. | Keeps discovery membership distinct from use admissibility and subject judgment. |
 | **CC-A10.1-7 (Closure over affected uses).** | Reach **MUST** follow direct uses. Check each dependency and stop propagation when the changes together cannot affect further results, conditions, required grounds, checks or actions. | Prevents transitive fanout. |
@@ -285,7 +295,7 @@ The repair is asymmetric: tools may broaden candidate discovery, while inspectio
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| **Version fanout** | A new edition reopens every downstream result. | Compare the claims first. Follow direct uses while the changed premise could alter what a receiver can conclude or do. |
+| **Version fanout** | A new edition reopens every downstream result. | Compare the claims and the conditions for relying on them first. Follow direct uses while the change could affect a receiver’s conclusion, its required grounds or what the receiver can do. |
 | **Carrier preservation** | The same world object or familiar file shape is treated as proof that all uses remain valid. | Separate source episteme, claim content, publication, carrier, and world-side change. |
 | **Search hit equals impact** | Every textual hit is classified affected. | Inspect the receiving content and direct use relation. |
 | **Declared graph equals reality** | Every reachable node is reopened and undeclared premises are missed. | Combine source-outward and receiver-oriented discovery; establish each relation independently. |
@@ -301,7 +311,7 @@ The repair is asymmetric: tools may broaden candidate discovery, while inspectio
 
 **Costs and limits.** Claim-sized comparison and receiver-oriented inspection require judgment. Coverage can be expensive when repositories are fragmented or access is restricted. The method makes those limits visible; it cannot convert incomplete access into assurance. A broad claim with many actual consumers can still produce broad revalidation.
 
-**Failure containment.** A missing source fact, unresolved direct relation, inaccessible surface, or subject blocker narrows or blocks only the affected frame or branch. It neither invalidates unrelated uses nor supports a global unaffected-use claim.
+**Failure containment.** A missing source fact, unresolved direct relation, remaining gap in coverage, or subject blocker narrows or blocks only the affected frame or branch. It neither invalidates unrelated uses nor supports a global unaffected-use claim.
 
 ### A.10.1:10 - Rationale
 
@@ -311,17 +321,17 @@ The search frame solves the unknown-receiver problem without claiming a universa
 
 The subject-application/result sequence is acyclic. The common method can identify where subject judgment is needed, but applying it does not establish engineering release, finance reconciliation, strategic consequence, assurance, permission, or other domain meaning. When a receiver needs an overview, completing it afterward preserves that use without replacing the independently governed results that justify it. A sufficient direct answer needs no duplicate completion.
 
-No new kind or primitive relation is needed. Existing epistemes, direct relations, subject results, Work, plans, publications, and representations can carry every required claim. The method establishes how far to follow a change through actual uses.
+A change can alter the basis for the next decision without altering its value. Following the revised grounds now lets a practitioner identify the next correction that matters. The earlier grounds still explain the original decision.
 
 ### A.10.1:11 - SoTA-Echoing
 
 | Problem-solving claim | Practice and source | A.10.1 alignment and working implication | Adoption |
 | --- | --- | --- | --- |
-| Reverify only the slice that can affect the checked property, and reuse an unchanged prior result when its actual dependency is outside the change. | Dependency-aware incremental build practice distinguishes actual from declared dependencies ([Bazel dependency concepts](https://bazel.build/concepts/dependencies)); change-aware model checking reuses prior results through property-relevant dependency slices (Li, Chen, Huang, and Ding, [2024](https://doi.org/10.1002/smr.2626)). | Sections 4.3–4.4 require actual receiving-use inspection, closure over affected uses, and explicit reuse conditions. A build or program graph is only an analogy: it cannot establish prose meaning or reliance. | **Adopt and adapt.** Adopt dependency-bounded reverification and result reuse; adapt the dependency test to claim use and independently governed subject results. |
-| Traceability, heterogeneous-model links, and automated analysis can lower the cost of candidate impact discovery, but conflict and semantic judgment remain explicit. | A systems-engineering change-impact case connects heterogeneous model semantics, traceability, conflict handling, and versioning (Wu et al., [2025](https://doi.org/10.1016/j.aei.2025.103490)); `SYSE.19` supplies the current FPF-aligned engineering host. | Section 4.3 uses traces and tools for source-outward discovery, pairs them with receiver inspection, and treats gaps and `unresolved` candidates as results rather than hiding them. The calibration case in section 5.1 shows the practical boundary. | **Adapt.** Use tools to find candidates and coverage limits; retain direct-use and subject-authority tests. |
-| Broad rerun and graph reach do not replace discovery of actual reliance. | Broad replay can be warranted by a broad change or a subject rule. Graph reach alone can omit undeclared uses and include irrelevant nodes; rerunning known consumers does not establish that all consumers were found. | Sections 4.2–4.7 bound the frame, inspect receiver-side content and extend revalidation when actual dependence or a material coverage gap requires it. | **Reject as automatic defaults.** Retain broad replay when its frame or subject rule warrants it. |
+| What allows a practitioner to stop tracing a change? | [Bazel](https://bazel.build/concepts/dependencies) distinguishes actual and declared dependencies. [Skyframe](https://bazel.build/reference/skyframe) can prune further work when rebuilding restores the old value. [Li, Chen, Huang and Ding](https://doi.org/10.1002/smr.2626) test reuse for a particular temporal property of a concurrent program. | In §§4.3–4.6 ask what the next use requires. A program can consume just the value. A decision can also depend on the source, its validity or a specific test. | **Adapt.** Reuse the answer where justified. Carry forward its current grounds so a later change can still be traced. |
+| What if the search starts from incomplete links? | [Wu and colleagues](https://doi.org/10.1016/j.aei.2025.103490) connect changes across versions of heterogeneous engineering models. [Lee and colleagues, §§2–3](https://arxiv.org/pdf/1701.05699#page=3) explain missing answers to database queries by examining failed derivations over specified domains. | In §§4.3–4.4 follow traces and recover inputs to the first affected selection. A trace can save inspection work. Replaying a rule on the old inputs leaves open whether different candidates would have come forward. | **Adapt.** Find uses and exclusions. Leave engineering judgement to the engineers ([SYSE.19](../../dpfs/engineering-dpf-suite/syse/40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md)). |
+| What can a short notice establish? | [Green, Karvounarakis and Tannen, Definition 3.2](https://www.cs.ucdavis.edu/~green/papers/pods07.pdf#page=3) distinguish contributions joined in a derivation from alternative contributions in positive relational algebra. [Cochrane §4.6.2](https://www.cochrane.org/authors/handbooks-and-manuals/handbook/current/chapter-04) distinguishes studies from reports of them. | Trace shared premises even where either argument would suffice. In §4.4 different losses can yield the same notice. A conclusion by cases may suffice for one use and fail to identify the evidence another needs. | **Adapt** the distinctions between joint and alternative contributions and between studies and reports. We derive the test in §4.4 from what the recipient must establish. For a guarantee, the chosen action must work throughout the cases the recipient cannot distinguish. |
 
-The practical SoTA contribution is the combination of claim-sized comparison, bounded bidirectional discovery, actual-use classification, dependency-closed reach, reuse of unaffected results, and an acyclic subject-application/result sequence. No one graph, repository, or status vocabulary substitutes for that combination.
+If a small, known set of uses can be checked more cheaply in full, check it. A broad correction or a prescribed test can also justify a full rerun. Repeating the known work alone cannot discover a missing use. Compare the cost of following dependencies with the cost of a fresh check over the same scope. Reconsider the search when you find a use it missed or a less costly way to attain the same coverage. Reconsider the stopping point when an unchanged answer conceals a change in the grounds, permission or follow-up needed by a recipient.
 
 ### A.10.1:12 - Relations
 
@@ -334,7 +344,7 @@ The practical SoTA contribution is the combination of claim-sized comparison, bo
 **Coordinates with:**
 
 - `G.6` when an addressable evidence or provenance path slice is useful; graph representation remains optional and establishes no reliance.
-- `G.11` when currentness, decay, or the completed result justifies a refresh plan or report; G.11's result shape remains unchanged.
+- [B.3.4 §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3442---state-what-each-date-bounds) for the period an argument supports and `G.11` for planning or reporting a refresh.
 - `E.15` as the specialization for changes to one FPF pattern edition, retaining Delta-Class, predecessor-function continuity, proportionate pattern checks, and its candidate-plus-change-account result.
 - `B.3` and every direct evidence, truth, causal, choice, authority, permission, gate, release, planning, and Work pattern governing the corresponding results.
 

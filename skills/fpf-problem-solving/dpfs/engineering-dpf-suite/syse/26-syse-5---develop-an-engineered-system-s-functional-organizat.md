@@ -4,32 +4,22 @@
 
 ### SYSE.5:0 - Use This When
 
-Use this pattern when engineers can name a desired outside effect, use situation, or observed functioning
-failure, but have treated one familiar bearer cue—for example, a component, product, service, software
-partition, or supplier offering—as the only candidate. Use it also when a functional diagram exists but no one
-can show which actual Systems or intended System referents could bear the contributions named by its claims under
-decision-relevant conditions—for example, operating, interface, placement, integration, or assurance conditions.
+What makes a system deliver its effect in use? Could the same parts work together differently? Which functions could move to other parts, and which would disappear with a different design?
 
-The first result answers the question about the arrangement. It may establish what was assigned, how a whole can provide a service, what occurred in use, or why a specified arrangement cannot deliver the agreed effect under the stated conditions. For an open design choice, develop the materially different organizations or allocations that could change the decision. Identify relevant interfaces, conflicts, evidence limits and any dependency that blocks it.
+**First move.** If you need to find the effect, follow the use to the point where a missing or late contribution could interrupt the recipient’s work (§4.1). You can also start with an assignment, a reported failure or a statement of the effect sought. If someone has asked for a particular feature, trace how the recipient would use it and where the work might still fail (SYSE.2 §4.1). Check separately what the parties have promised. What do you need to establish?
 
-**First move.** Which condition of the receiving system matters, and what must the engineer establish about it? An approved allocation can answer what a part was assigned to do. For an episode, trace the operation or failure as far as the evidence and the question require. For a question about capability, establish how the parts can achieve or maintain the condition together in the specified modes. For an open design choice, trace what the recipient needs back to the Systems that could supply it. Where would a change in the way they work together make a difference? Use `A.6.F` directly if only the function claim is in question.
+- Which parts were assigned the function? Check the allocation in force.
+- What actually worked or failed? Trace the interaction as far as the evidence and the question require. The outcome can be known even if you cannot yet say which part produced it.
+- Could the arrangement deliver the service? Work out how the parts would do it together, or what would prevent them, under the specified operating conditions.
+- What could you build? Work back from the effect to the interactions and systems that could produce it (§4.1.1). If you have only one familiar solution, vary how the parts cooperate. If you have only a functional diagram, find parts capable of the exchanges it depicts. Compare the arrangements that could change the choice. Identify interfaces, conflicts and gaps in the evidence.
 
-Use this pattern when someone needs to explain an existing allocation of functions, establish whether a required allocation can work, or choose one. For one function-like
-claim, use `A.6.F`; for one module or interface claim, use `A.6.M`; for transdisciplinary candidate synthesis
-across several structures, use `C.32`; and for choosing an architecture from developed alternatives, use
-`SYSE.6`. When a subject-specific Method—for example, one for physics, software semantics, clinical action,
-electrical protection, or structural integrity—determines the answer, use the relevant application DPF with this
-allocation account.
-
-For software allocations, `SYSE.6:4.4` explains how layers, pipelines, plugins and service arrangements
-change the candidate mechanisms and consequences to compare. Use that repertoire while developing
-alternatives; the style name supplies no allocation or performance result.
+For a single function claim use [A.6.F](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/30-a-6-f---function-and-functional-precision-restoration.md); for a module or interface claim use [A.6.M](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/31-a-6-m---module-and-interface-claim-repair.md). Use [C.32](../../../sections/09-part-c---kernel-extension-specifications/79-c-32---architecture-candidate-synthesis.md) to vary several structures together. For software, [SYSE.6 §4.4](27-syse-6---decide-and-reopen-the-engineering-architecture.md#syse644---compare-software-architecture-arrangements-by-their-mechanisms) suggests mechanisms to compare. A style name alone tells you neither which part performs a function nor how well. Establish what the parts could actually do by the relevant specialist methods. Take developed alternatives to [SYSE.6](27-syse-6---decide-and-reopen-the-engineering-architecture.md) for the architecture decision.
 
 #### SYSE.5:0.1 - Terms and Distinctions
 
 | Name in this pattern | What it denotes |
 | --- | --- |
-| required outside effect | A claim about a change or preserved condition needed in a named receiving System under stated use and operating conditions. Actual occurrence of that effect needs separate evidence. |
+| required outside effect | A claim about what has to change or stay true in the receiving system for the stated use to succeed under the operating conditions in question. Work back from that use (§4.1, step 1), including any deadline or interval of continuous service. Try the activity with that effect absent. If a substitute keeps the activity going, check whether it supplies the same effect or makes it unnecessary for this use. To say it happened, check what observations establish at the receiving end (§4.1.1). |
 | functional contribution claim | A function-like claim recovered through `A.6.F`: it names a predicate, a possible bearer, conditions, and the larger effect or functioning to which the contribution matters. A label such as *sense*, *control*, *store*, or *protect* is only a source cue until those positions are recoverable. |
 | functional organization | A selected structure of required effects, functional contribution claims, and relations among them for a named System and use. Its description states what is proposed or supported; an account of actual functioning needs its own evidence. |
 | candidate bearer | An actual System considered for a contribution, or an intended System referent in a proposal. Identify the proposed contribution and the System that could bear it. |
@@ -47,17 +37,7 @@ allocation proposal.
 
 ### SYSE.5:1 - Problem Frame
 
-An engineered System participates in a use situation through interactions under stated conditions. A desired outside effect can often
-be produced by several functional organizations, and one functional contribution can often be borne by several
-Systems together. Conversely, one System can bear several contributions in one configuration and different
-contributions in another. Distribution can change, for example, across operating modes, failure states, product
-variants, sites, and time.
-
-The engineer therefore needs more than functional decomposition and more than a component search. The working
-result links functional and constructive candidates to their outside use, proposed allocations, interface
-realizations, placement, integration dependencies, and evidence. These selected structures answer different
-questions. State how they correspond wherever the decision
-depends on them.
+Several systems may have to cooperate to perform one function. Conversely, one system can perform several functions. Change the operating mode or configuration and the same parts can divide the work differently. A functional model shows what they contribute together. To judge a design, show how the proposed parts, their placement and their connections could make those contributions possible.
 
 ### SYSE.5:2 - Problem
 
@@ -66,39 +46,18 @@ alone makes abstract elements look like purchasable or assignable things. A supp
 for proof that the proposed functioning is feasible, while an unsuccessful search can be mistaken for proof
 that no bearer is possible.
 
-The result is an allocation that survives on paper but fails in use. For example, a bearer may lack power,
-capacity, placement, access, timing, environmental tolerance, or realization support. Two nominally conforming
-interfaces may fail to interoperate. Several Systems must cooperate but their joint contribution and failure
-handling are absent. A standard connector admits a damaging wrong connection. A general-purpose supporting
-System can reduce one development burden while increasing, for example, latency, energy use, certification Work,
-or continuing-change burden. Procurement and Work are
-then organized around functional labels before actual supply items, assembly relations, and evidence needs are
-known.
+Even a part rated for the load may lack the power, time or access it needs where it will operate. Interfaces that meet the same specification can fail to work together or permit a damaging connection. A common platform may save development work but add latency, energy consumption or the need to qualify every change across several products. Check interactions and the cost of realizing them while the choice of parts remains open.
 
 To avoid endless decomposition and candidate generation, return the alternatives and conflicts needed for the named
 decision. If feasibility depends on an unsupported claim, identify the missing support. Defer any new promise that relies on it. If an existing undertaking is at risk, alert the responsible parties and seek a remedy under its terms.
 
 ### SYSE.5:3 - Forces
 
-The move must manage these recurring tensions:
-
-- Reusing an incumbent construction saves effort, while it can hide a better physical principle or distribution.
-- Functional abstraction protects solution freedom, while abstract labels can conceal, for example, physics,
-  operating conditions, or what the bearers have to achieve together.
-- A general-purpose bearer can absorb several contributions, while specialization can improve, for example,
-  performance, safety, energy use, evidence production, or fault containment.
-- Standard interfaces can reduce coordination cost, while compatibility, integration, substitutability, and
-  correct-use claims need their own grounds.
-- More alternatives preserve option value, while every alternative adds Work—for example, modeling, specialist
-  analysis, comparison, or evidence production.
-- Early quantitative estimates help eliminate infeasible candidates, while premature precision can hide
-  unknown models, wrong subjects, or unsupported measurements.
-- AI-assisted generation can widen a functional candidate set quickly, while bearer-feasibility and
-  project-correctness claims need project evidence.
-- Engineering Work must proceed under incomplete knowledge, while each commitment—for example, purchase,
-  realization, integration or release—needs grounds appropriate to its consequences and conditions.
-- Selected structures—for example, functional, constructive, placement, control, information, configuration,
-  and evidence structures—constrain one another while each answers its own engineering question.
+- Reusing a familiar arrangement saves effort but can hide a better physical principle or distribution of functions.
+- Functional abstraction keeps the choice of parts open. It can also hide what their physical interaction demands.
+- One general-purpose system can carry several functions. Separating them can contain a fault or let us change one without requalifying the others.
+- Standard interfaces can ease coordination. Check separately whether parts work together, can replace each other and prevent damaging errors.
+- Generating alternatives can be cheap. Establishing which ones can work takes engineering effort. An early estimate can rule a design out only if the grounds and precision support that conclusion. Distinguish what suffices for further exploration from what would justify committing to a design.
 
 ### SYSE.5:4 - Solution
 
@@ -106,60 +65,21 @@ Start with the effect the recipient needs. Work back to the contributions that c
 
 #### SYSE.5:4.1 - Perform the Move
 
-Start with what the recipient needs to know about the specified system. For a question about the arrangement in force, recover it at the requested date. For a particular outcome, establish what the available evidence shows about the functioning or failure on that occasion. For qualification, determine whether the arrangement can deliver the service under the required conditions. For a design, develop alternatives for the choices still open. Apply the following operations wherever they affect that answer.
+For the question you chose in §0, use the following operations where they can affect the answer. For an assignment, check which allocation applied at the time in question. For an episode, which configuration was actually in use?
 
-1. **Recover the engineering question.** Name the actual System or intended System referent whose functioning and bearer alternatives are under consideration, the requested explanation, qualification or design decision, the use situation, required outside effect or observed failure, configuration, operating envelope, horizon and protected characteristics. For a creator, state the products or classes of use that ground its required contribution; its own functions and construction remain the subject here. Use `SYSE.2` candidates and unresolved use–System mismatches when
-   they are current and compatible; otherwise use a qualified direct source or record the missing result.
-2. **Clarify the function-like claims that matter to the decision.** For each material contribution, use `A.6.F` to state the
-   predicate, possible bearer, receiving whole or effect, conditions, and claim status. Begin from outside use,
-   an observed internal failure, a candidate construction, or a feasibility result as the current question
-   requires.
+1. **What must the system do?** For each relevant configuration, take the activity the existing or proposed system must enable. Try delaying or interrupting its contribution while allowing reserves and substitutes to respond. Look for the first loss in that activity or evidence it could continue without that contribution. Work back to what must arrive by when or stay within limits throughout. Trace any other use that relies on the operation or protection. Check whether the participants need it in its own right and what an applicable rule or agreement prescribes, even when a substitute keeps the activity going. For a reported failure, establish what was expected under the conditions then in force. If designing a system that makes or tests another, work back from what has to be possible with its products. Here you are designing the maker or tester itself. Start with the applicable [tests of use](23-syse-2---develop-linked-use-and-system-concepts.md#syse24---solution) and unresolved discrepancies. If they do not cover the question, seek direct evidence or identify the gap.
+2. **What contributes to that effect?** You can start from use, an internal failure, a design or a feasibility finding. Use [A.6.F](../../../sections/06-cluster-a-iv-a---signature-stack-boundary-discipline/30-a-6-f---function-and-functional-precision-restoration.md) to say what could perform each function, under what conditions, for which larger effect and on what grounds.
 3. **Construct the functional organization needed by the decision.** Explain how the contributions cooperate under the relevant operating, degraded, maintenance or recovery conditions. Use §4.1.1 when the connection needs further explanation. Identify effects that would differ if the parts interacted differently, even with the same individual ratings. Compare organizations when this relation is open. When it is fixed, hold it constant while developing the bearers or interfaces still open to design.
-4. **Develop the bearer arrangements the decision needs.** For a fixed allocation, assess how its bearers can work together under the required conditions. Develop and compare alternatives for choices that remain open. Start with actual or intended Systems that might
-   carry the contributions. For each arrangement, state how each candidate System would be obtained and operated—
-   for example, by using an available System, procuring or realizing one, relying on provider Work, or combining
-   software and physical Systems. Include the shared resources and supporting Systems on which each route relies. One System can both perform a function and limit the routes that depend on it. Check a common capacity limit, outage or changeover delay where it could defeat the promised service. Vary decision-relevant structures—for example, physical principle,
-   distribution, placement, redundancy, containment, control boundary, or interface grammar. State separately
-   whether an actual System exists, whether it is procurable, what realization or provider Work is needed, and
-   any candidate claim that lacks support.
-5. **Relate functions to their bearers.** Recover the allocation that the question asks about. An approved design can settle what it specified. For an actual installation or episode, identify bearers to the precision the claim needs. For a proposal, identify which bearers would contribute each function. The relation may be one-to-one, shared among several bearers or reused across functions. If a proposed allocation fixes a choice in a parent model, compare the designs it permits under the same operating conditions. Check that at least one feasible design remains. For every design the allocation permits, test all the parent commitments relevant to the inquiry, including the required contribution under its operating conditions. If a newly permitted design violates one such commitment, narrow the comparison to the service it does preserve or revise the allocation. For a claim of strict refinement, identify the answers admitted by each model to the same question under the same interpretation. At least one answer must remain admissible under the proposed allocation. Every answer it admits must also be admitted by the parent, and the allocation must exclude at least one answer the parent admitted. An excluded design proves exclusion when the design itself answers the question. An allocation can exclude a design while leaving every previously admissible service behavior possible. Where two competing allocations each allow a design the other excludes, keep them as alternatives under the parent (B.5.MR).
-   Permit several bearers for one contribution, several contributions for one bearer, and different
-   allocations by mode, use, configuration, place, or effectivity. Treat weak cues—for example, co-location,
-   matching names, diagram overlap, product kind, ownership, or system-role assignment—only as possible evidence
-   for a separately stated claim.
-6. **Develop interface and placement conditions.** For every material interaction, state the boundary and
-   participants. Add the conditions that matter to the decision—for example, exchanged quantity or signal,
-   units, geometry, protocol states, timing, capacity, environment, error handling, configuration, and
-   effectivity. Identify the physical realization or missing realization separately from the interface
-   specification. Add decision-relevant constraints—for example, placement, access, assembly, maintenance,
-   supply, or resource constraints—when they change feasibility.
-7. **Challenge intended and unintended interaction.** Test the proposed arrangement against relevant cases—for
-   example, loads, failures, swaps, reversals, stale configuration, unavailable resources, human or machine
-   misuse, and external change. For consequential wrong use, compare candidate changes—for example, to geometry,
-   keying, protocol, control, detection, containment, or operation. A test can settle the tested interaction. To use it elsewhere, establish which interface property prevents the same error across the proposed configurations and whether any admitted combination defeats it.
-8. **Check realization and integration dependencies.** Identify each dependency needed to make and join the
-   bearers—for example, a System, Method, capability, resource, service, assembly Work, configuration episteme,
-   or specialist result. Record each dependency with its own kind and relation to the proposal. Distinguish a missing catalogue
-   item from a missing physical principle and from a missing project capability. When a recursive realization
-   dependency is current, use `SYSE.3` to develop it; do not hide it in a module name.
-9. **Establish the engineering consequences.** For a fixed arrangement, establish its capability when that is the question. To explain a particular outcome, trace the contribution or failure under the conditions then in force. When comparing proposals, state their predicted gains, losses, and unknowns for the
-   current decision. Compare proposals for the engineering concerns that matter, such as performance, energy,
-   safety, security, fault containment, latency, placement, service access, manufacture, assembly, integration,
-   supply, cost, configuration, changeability, evidence burden, and affected-System consequences. Express each
-   comparison through a characteristic with an explicit subject, conditions, Scale, and comparison frame.
-   Use the specialist methods needed to establish the physical and risk claims on which the comparison relies.
-10. **Examine a representative slice.** Use available evidence that supports the present claim under the needed
-    representative conditions. Preserve required inspections and trials. Where discretionary challenge Work could change the decision, use `C.11.DUA` and the
-    applicable `C.11` or specialist experimental-design Method to decide whether to obtain it, comparing its
-    attainable contribution with the whole burden. For selected Work, choose the Method suited to the claim—for
-    example, computation or simulation, prototype-building and testing, or a physical trial. For an analysis
-    or trial whose result is relied on, identify the performed work, its performer and Method, configuration
-    and conditions, observations, and claim limits. A model, simulation result, or trial observation remains
-    an input to later claim assessment; its form alone does not establish feasibility of the whole proposal.
-11. **State the decision use and local stop.** Give the finding about the specified arrangement, its functioning or its capability. When alternatives are at issue, record which remain usable, were revised, combined or rejected, the reasons, protected losses and dependencies that block the receiving commitment. When an architecture
-    decision is current, use this account as an input to the Work governed by `SYSE.6`. When no admitted bearer
-    can satisfy a sound contribution, choose explicitly among another bearer, a changed functional organization,
-    new realization or supporting-System capability, bounded exploratory Work, or stopping the current proposal. Identify which new commitments must wait and which existing ones need attention.
+4. **What could carry each function?** Try changing the physical principle, the distribution of functions or where the parts connect. For a fixed allocation, examine how the parts would work together. In either case, what would it take to obtain and operate each part? Distinguish what already exists, what you can buy, what has to be built or provided as a service and what remains conjectural. A shared system may perform a function and limit it at the same time. Check load, outages and changeover together with the other uses of that system (§4.1.1).
+5. **Which parts perform which functions?** For an assignment, consult the applicable design. For an installation or a particular use, identify the parts actually involved to the extent the conclusion needs. For a proposal, show which parts would contribute each function, including joint and shared contributions. If an allocation is meant to refine a parent design, check that a feasible design remains and that every admitted design meets the relevant parent commitments in the same conditions. Otherwise revise the allocation or limit the claim to the service preserved. For [strict refinement](../../../sections/08-part-b---trans-disciplinary-reasoning-cluster/33-b-5-mr---compare-models-by-refinement-and-abstraction.md#b5mr42---test-preservation-and-strictness) show which previously possible answer to the same question has become impossible. Excluding a design can leave every service behaviour possible. Two allocations can each exclude a design the other admits. Keep them as alternatives.
+   Check the allocation again wherever a change in mode, use, configuration, location or date could shift a contribution to another system. A role, ownership, co-location or a match on a diagram can suggest an allocation. What establishes it?
+6. **Can the parts interact where they will be installed?** State what must cross each boundary, between which parts, in what form and quantity, and when. Match units, timing and protocol states through errors and recovery as well as normal use. Compare the interface specification with the actual connection or the means of making it. Check fit, access, environment, supply and capacity through assembly, operation and maintenance.
+7. **What else can that connection do?** Test under the loads, faults and external changes the design must withstand. Which wrong connections, reversals, outdated settings or missing resources could matter? Try them under controlled conditions. What harmful interaction could an operator or an automatic system still cause? Try preventing it at the connection, detecting it in time or containing its effects. Check that the remedy still admits the intended interactions. For a wider claim, find the property responsible and check it across the permitted combinations (§5.1).
+8. **Can the system be made and assembled?** Trace each dependency to what it supplies and how. A missing catalogue item, an unknown physical principle and a missing production capability call for different work. When the means of building or testing must themselves be engineered, apply [SYSE.3](33-syse-3---plan-the-next-system-realization-action.md#syse344---how-far-back-should-we-trace-the-means-of-production).
+9. **How would that affect the choice?** Compare gains, losses and unknowns for the systems affected, including what it will take to make, maintain and change each arrangement. For each characteristic name the system, conditions, scale and basis of comparison. Use specialist methods for the physical effects and risks at issue.
+10. **What would settle the remaining question?** Keep required inspections and trials. Use evidence that covers the relevant conditions. For further investigations use [C.11.DUA](../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md) to compare what you could learn with the full cost and [C.11](../../../sections/09-part-c---kernel-extension-specifications/21-c-11---decision-theory.md) or specialist experimental design to choose the comparison. For each analysis or trial you rely on, establish who did what, by which method, in which configuration and conditions, what they observed and how far it applies. What could still fail in the whole?
+11. **What can be decided?** Give the finding about the arrangement. Which proposals could you retain, combine, revise or rule out, and why? Identify any loss of a protected property and any unresolved dependency. Take the remaining alternatives to [SYSE.6](27-syse-6---decide-and-reopen-the-engineering-architecture.md) for the architecture decision.
+    If no admissible part can make an essential contribution, reconsider how the system is to work, develop a new part or the means of making it, investigate a specific uncertainty or stop the proposal. Which new commitments must wait? Which existing ones need action?
 
 Revisit these questions in the order that helps answer the current decision. Functional reasoning,
 construction search, realization, integration, and testing can overlap and recur. A claim's reliance on another
@@ -167,20 +87,17 @@ result does not require all work producing that result to finish before work on 
 
 ##### SYSE.5:4.1.1 - Construct the Joint Functioning
 
-Begin with the condition of the receiving system that the arrangement must change or maintain. For an actual episode, connect the evidence of the outside result to the interaction in question. Establish that at least one operating path fits the record. If several fit, what follows on all of them? An observed service can be reported even when the active bearer is uncertain. For attribution to a particular part, establish what it supplied or maintained under the conditions then in force. A direct trace may identify it, or the observed configuration and outcome may exclude every alternative. For a proposed design, trace how each candidate arrangement would work. For qualification, a failure under the prescribed operating rule can refute its guarantee. If the project may choose a recovery strategy, look for an initial action with a feasible continuation in every mode still possible to the operator. Allow different responses only once the operator can distinguish the modes that require them. A common constraint may exclude every strategy. Failure of one choice alone leaves others open.
+Begin with the condition of the receiving system that the arrangement must change or maintain. For an actual episode, match observations at the recipient to that use and time. For a continuing condition, check whether a breach could fit between readings, allowing for measurement error (§7 of SYSE.Reference). Trace the effect back to the interaction in question. Establish that at least one operating path fits the record. If several fit, what follows on all of them? An observed service can be reported even when the active bearer is uncertain. For attribution to a particular part, establish what it supplied or maintained under the conditions then in force. A direct trace may identify it, or the observed configuration and outcome may exclude every alternative. For a proposed design, trace how each candidate arrangement would work. For qualification, a failure under the prescribed operating rule can refute its guarantee. If the project may choose a recovery strategy, look for an initial action with a feasible continuation in every mode still possible to the operator. Allow different responses only once the operator can distinguish the modes that require them. A common constraint may exclude every strategy. Failure of one choice alone leaves others open.
 
-When judging a change, compare what can reach the recipient in each configuration over the relevant modes and time. A standby can preserve the ability to deliver during an outage even when it supplies none of the normal flow. Establish that it can take over in time with the resources still available in that outage. Two routes may share the conversion, storage or authorization on which both rely. If loss of that common support is within scope, follow what remains available, including any independent supply or stored output over the required interval.
+**What can take over?** Compare what reaches the recipient in each configuration over time and across operating modes. A standby may carry no flow in normal operation. Can it take over in time with what remains during an outage? Look for common causes of failure. Two routes may depend on the same converter, store or authorization. Even separate supplies can fail together through a design error, a maintenance procedure or a common exposure. For each cause in scope, trace all the effects it could have together. What would still be supplied, perhaps late or in error? Would the standby even start? Trace the service still possible, including how long stored output would last. Would separation, shielding or a different operating principle break that particular dependence? Test the revised arrangement under the same disturbance.
 
 **Work back from the effect.** What has to reach or act on the receiving System, where and by when? Identify the inputs and initial states available to the proposed arrangement. What transformation, transfer, decision or continuing interaction could supply what is missing? Follow each intermediate result back to a possible producer or an available source. Identify the authority for decisions on which the proposal depends.
 
 **Find where the design is still open.** Take a contribution that appears necessary and ask what would happen if it were unavailable when the recipient needed the effect. What would fail, and what in the proposed arrangement makes the effect depend on that contribution? Try supplying it elsewhere, supplying it earlier and preserving the result, or changing the interaction that made it necessary. Check whether any alternative can still produce the effect. If the parties have agreed to use a particular means, identify who can approve a change before relying on the alternative.
 
-**Make the cooperation possible.** Connect what one contribution produces to what another needs, retaining
-the identity and relevant properties of what passes between them. Distinguish an exchange from a condition
-for starting, continuing, or stopping an operation. State where contributions must coexist, synchronize, wait,
-or feed back, and what changes with the operating mode. If two inputs must meet, explain the operation that
-combines them and how candidate bearers could perform it. If production and use occur at different times,
-identify what preserves the needed material, energy, information, or state between them.
+**Connect the flows.** Try substituting a second item with the same reported properties. Check whether the receiving operation would still work and whether the terms allow substitution. Trace what it needs from the actual item and what a signal or permission alone can supply. Locate the points where contributions must coexist, synchronize, wait or feed back. If production precedes use, what preserves the material, energy, information or state in between?
+
+At a junction, how could the proposed parts combine the inputs to produce the needed output? At a fork, what can reach each branch in full and what has to be divided? For demands that can coincide, work out the quantities needed on each branch and at the inlet. Account for losses and changes in storage. Find a device or interaction that can actually produce the split. As demand changes on one branch, what reaches the others? Repeat the check in each relevant operating mode.
 
 **Reason forward through one complete use.** Starting from the available inputs and states, explain what
 each cooperating contribution changes, what becomes available next, and why the receiving System would obtain
@@ -190,15 +107,13 @@ Check that the account has no required input without a source, unavailable initi
 handover, or unexplained jump from individual contributions to the whole effect. State assumptions that still
 need support. A coherent conditional explanation is a candidate for investigation, not observed functioning.
 
-If automated numerical planning can help, supply compatible initial states, goal conditions, and permitted
-quantitative transformations with their units and constraints. Use the generated arrangement only within
-that model's scope. If a search stops without settling the modeled existence question, retain any support from other sources.
-An unsuccessful search alone does not rule out a physical arrangement. §11 compares this branch
-with construction that begins from less complete information.
+**Which steps must the design provide?** If you can specify the initial quantities and states, target conditions and allowed transformations with their units and constraints, a numerical planner can search for a sequence. At each step, are its inputs still available in the quantities it needs? Recompute the balances after removing a step or changing the order. Which operations could run together? Check each limit while it applies and each target when it must be reached.
+
+A solution establishes feasibility in that model. Check the relations it leaves out before committing to a design (§11). If the search stops without an answer, keep alternatives supported on other grounds. Failure to find a sequence does not establish physical impossibility.
 
 **Compare what each arrangement depends on.** If the same interaction remains, change which System performs it and trace what must now cross a boundary. If the interaction changes, work through the new sequence or cooperation before assigning its functions to Systems. Check the inputs, resources and decisions available in each operating mode. State what works unchanged and where further evidence or a different interface is needed. If different teams will choose the parts, try to find a combination that works. Which properties of the parts make the interaction possible? Could the teams choose a combination that breaks it, even if each substitution works with the original parts? Use `SYSE.6:4.1` to decide which choices the teams can make independently. If no credible means of providing an intermediate result is known, use specialist development or the alternatives in step 11.
 
-Choose a representation that exposes the difficult relation:
+Try changing the order, a quantity or a signal the current account leaves open. If the engineering conclusion changes, choose a representation that shows what it depends on.
 
 | When the decision depends on... | Make this visible |
 | --- | --- |
@@ -207,12 +122,9 @@ Choose a representation that exposes the difficult relation:
 | Several participants cooperating | Exchanges, ordering or concurrency, and the conditions under which participants can use one another's results. |
 | Regulation or coordination through feedback | What is observed and actuated, how decisions affect the plant, and the assumptions between control functions. |
 
-These are choices for the current question, not four required diagrams. A short explanation can suffice;
-combine representations only when one hides a consequential relation. A control-layer split is also not a
-physical containment hierarchy. When reliance depends on stability, response bounds, capacity, or another
-specialist property, obtain the relevant domain construction and evidence; use `C.30.LCA` for the conditions
-of a relied-on layered-control view. This pattern does not derive a controller or establish physical
-adequacy from the organization alone.
+Use the simplest account that shows the relation. Combine views when one hides a dependency. In a generated function graph check the number and meaning of the inputs and outputs of each operation. Trace each required flow through to its use. If a connection is missing or has the wrong meaning, correct the proposed operation or connection and repeat the trace. What actual parts could make those exchanges? Check their joint behaviour against the same effect in use.
+
+A split into control layers need not correspond to physical containment. Use [C.30.LCA](../../../sections/09-part-c---kernel-extension-specifications/72-c-30-lca---control-structure-view-adequacy.md) for the conditions of a layered control description. Use [C.32.LCA](../../../sections/09-part-c---kernel-extension-specifications/80-c-32-lca---construct-and-compare-a-control-architecture.md) to develop and compare control architectures. Establish stability, response bounds and capacity by the relevant domain methods.
 
 #### SYSE.5:4.2 - Record the Result
 
@@ -262,6 +174,8 @@ building's changing loss, a circulating water path, and suitable water condition
 pump must transfer energy from its source, with electrical input, to that water circuit. This identifies a
 cooperating thermal path before deciding which controller should carry each decision.
 
+Suppose the two rooms lose 6 and 4 kW respectively. To hold both temperatures steady with no other heat exchange, the emitters must supply those amounts to the respective rooms. The total alone would not distinguish 6 and 4 kW from 8 and 2 kW. Increasing the total supply could overheat the first room further. Check how the valves and pipework distribute the flow and measure the heat delivered to each room as the other valve moves.
+
 The team then connects regulation to that path. Room and water observations support an estimate of demand;
 unit-state observations delimit the operating capability. A valid price or flexibility request can change
 the supervisor's requested operating point within those limits. The local controller accepts a compatible
@@ -301,10 +215,7 @@ Work challenges thermal and tariff behavior; Hardware-in-the-Loop Work
 challenges timing and fallback; a bounded plant trial challenges actual integration. Each produces observations
 with different claim limits.
 
-An AI coding Agent proposes a fourth function graph and controller split. That Agent and the engineers perform
-candidate-generation and criticism Work; the generated graph is a description candidate. It enters the
-account only after its functional claims, candidate bearers, interface assumptions, and any unsupported physical
-dependencies are recovered.
+An AI coding agent proposes a fourth split. Its graph feeds the supervisor’s request straight into the drive. The engineers restore the local controller’s comparison with the protection limits. Now disconnect the supervisor. Where does the local demand signal come from? They must find an available measurement and test regulation on that signal before relying on the new design.
 
 Proposal 1 leaves the isolated units able to stop but unable to regulate heat delivery. The owner's continuity condition therefore excludes it. If the owner accepted shutdown during communication loss, the engineers would still have to establish whether the local stop provided the specified protection. Keep proposals 2 and 3 for the architecture comparison in `SYSE.6`. Carry forward their different allocations, the possible loss of comfort, the open questions about charging and cycling and the circumstances in which to reconsider each proposal.
 
@@ -346,7 +257,7 @@ even when the proposed bearers cannot deliver its effects. Recover the claims, c
 | Incumbent-parts decomposition | The current bill of materials becomes the functional organization. | Identify the outside effect and the interactions or constraints that explain the result. For a fixed allocation, determine whether the arrangement provides the intended effect under the stated conditions. Develop alternative allocations when the decision leaves them open. |
 | Functional element as purchase item | A box named *sensor*, *protection*, or *storage* is treated as a procurement specification or purchase item. | Recover the function-like claim, candidate actual or intended bearer, interfaces, placement, capability need, and assembly relation. |
 | One-to-one allocation | Every contribution is forced into one component and every component into one contribution. | Permit many-to-many and mode-dependent proposals; inspect joint and shared functioning. |
-| Diagram overlap as relation | Matching labels or co-located symbols establish identity, allocation, or functioning. | State the direct claim and supporting evidence; keep representation correspondence separate. |
+| Diagram overlap as relation | Matching labels or co-located symbols establish identity, allocation, or functioning. | Trace the matching symbols to the allocation in force, then to the installed parts and exchanges for the episode in question (§4.1, step 5). Stop at the assignment if that is all you need. |
 | Interface label as proof | *Standard*, *open*, or a connector name establishes compatibility or substitution. | State interface conditions and test conformance, integration, intended interaction, and consequential wrong use separately. |
 | Available product as only candidate | Catalogue availability is treated as the boundary of possible construction. | Keep physical candidate generation separate from the choice of obtaining arrangement; use `SYSE.24` when that obtaining choice becomes current. |
 | Unavailable product as no construction | An unsuccessful search erases candidate bearer descriptions already examined. | Retain the candidates and failure reasons; distinguish market absence, physical infeasibility, and missing project capability. |
@@ -390,38 +301,26 @@ or a contributor who can produce it. §4.1.1 supplies that connection and §5 wo
 A serious alternative is the enhanced sequence diagram of [Yildirim and Campean (2020),
 §§3–4.3](https://doi.org/10.1007/s00163-020-00343-8). It connects functional flows with possible design
 elements and supports changes to an existing arrangement. **Adapt** its treatment of transformation,
-transmission, and joining conditions in §4.1.1; use the fuller ESD when a systematic flow representation is
+transmission, joining and branching (§3.4, Fig. 5) in §4.1.1. Use the full diagram when a systematic flow representation is
 needed. SYSE.5 makes representation conditional and carries the construction into alternative allocations,
 obtaining arrangements, evidence limits, and local return. Compared with developing one ESD arrangement,
 that adds comparison and realization work. The gain is that the next decision can distinguish
 different ways of obtaining the effect and any dependency that still needs support. The heat-pump case supports
 this conditional reasoning; it establishes neither measured effort savings nor general superiority.
 
-For a compatible quantified problem, [Rosenthal, Heesch, and Niggemann (2026),
-§§3–5](https://doi.org/10.1017/pds.2026.10437) offers a serious numerical-planning alternative.
-The cited formulation is linear; inherently nonlinear couplings such as pump or fan flow losses fall outside
-it. Before choosing the method, check that the relations needed for the decision fit this boundary. For an
-unsupported relation, justify a linear approximation for a stated operating range and error tolerance, with
-evidence adequate for the intended decision, or use another Method with its own applicability and evidence
-limits. Otherwise leave the affected quantitative conclusion unsupported.
-**Adapt** the cited method's explicit states, goal conditions, and admissible quantitative transformations for the optional
-automated branch in §4.1.1. Its two cases demonstrate model-level consistency, with results dependent on the
-specified problem and search; they do not qualify this plant or every realization. Preparing that model costs
-work. Prefer the branch when its consistency checks or search can change the decision and the requisite model
-can be supplied. **Reject** making that formalization a prerequisite for every early alternative: unresolved
-operating concepts may first need the joint reasoning and specialist inquiry described here. This choice
-accepts less automatic assurance in exchange for useful conditional development with incomplete inputs.
+[Rosenthal, Heesch and Niggemann (2026), §§3–5](https://doi.org/10.1017/pds.2026.10437) give the numerical method in §4.1.1. Their two solutions include unnecessary operations and show one ordering of steps, some of which could run in parallel. Hence the check on what the design actually needs. Use the planner when the constraints can guide a consequential choice and justify the cost of building the model. With less information we can still trace conditional alternatives back from the effect.
 
-The constructive connection and its realization/decision use are this pattern's authored synthesis. The
-sources below support particular premises and limits, with their dispositions stated at that scope.
+Their formulation is linear. It omits nonlinear couplings such as flow losses in pumps and fans. To use a linear approximation, justify its error over the operating range and check whether that error could reverse the decision. If so, use a suitable model or test, or leave that conclusion open.
+
+These studies supply different parts of the argument. Here we use them together to find ways of producing an effect and to decide what it would take to realize them.
 
 | Source line and role | Use here | Epistemic boundary |
 | --- | --- | --- |
 | [Eisenbart, Gericke, and Blessing 2017, §4.7](https://doi.org/10.1007/s00163-016-0242-3): evidence against a single function-model purpose | **Adopt** the distinction among modeling purposes and connected function/solution reasoning; §4.1.1 chooses representation for the consequential relation. | The ten-company exploration reports heterogeneous practice and collaboration gains; it does not establish controlled general effectiveness or one best notation. |
 | [She, Belanger, and Bartels 2024, Abstract and §5](https://doi.org/10.1007/s00163-024-00434-w): bounded decomposition and metric alternative | **Adapt** exploratory decomposition as a way to generate candidates; **reject** a decomposition metric as sufficient grounds for selecting a bearer organization in steps 3 and 9. | The preliminary metrics, simple examples and subjective benchmark leave semantic coverage and its cost material. Decomposition quality alone does not decide the engineering consequences. |
 | [Monetti, Lundström, and Maffei 2025](https://doi.org/10.1080/21693277.2025.2566066) and [Grønvald et al. 2026, §§4–5](https://link.springer.com/article/10.1007/s11740-025-01412-4): assembly consequences and evidence of data limits | **Adapt** early assembly consideration and **adopt** explicit economic/data limits in steps 8–9. | The bounded assembly and company evidence does not establish general modularity benefit, cost reduction, substitutability, or Method dominance. |
-| [Haddad and Seibel 2025, §§3.3–4.2 and §5](https://doi.org/10.1017/pds.2025.10205) | Supports AI-assisted generation and iterative refinement of candidate function structures. | In the automated graph evaluation of 50 products, GPT-4o + MCTS-FD produced 42% of outputs without errors detected by the study's semantic/structural checks and 72% without disconnected components. The graduate-student comparison was a separate qualitative study. Non-functional requirements, domain interdependencies, physical effects, and principal solutions remained outside the demonstrated result. These graph metrics support the bounded generation use; project correctness, bearer feasibility, and architecture selection require project evidence. |
-| [Jones (2025), *Common Cause Failures Dominate and Defeat Redundancy*](https://ntrs.nasa.gov/citations/20240013164) | **Adopt** the check for shared support in redundant arrangements. Trace which paths a common loss would disable and what service would remain through the required interval. | Sharing a resource identifies a possible common dependency. The project determines whether its loss is in scope and which other paths or reserves are available. |
+| [Haddad and Seibel 2025, §§3.3–4.2 and §5](https://doi.org/10.1017/pds.2025.10205) | Use the checks on node inputs and connections to refine a generated function structure (§4.1.1). | In the automated graph evaluation of 50 products, GPT-4o + MCTS-FD produced 42% of outputs without errors detected by the study's semantic/structural checks and 72% without disconnected components. The graduate-student comparison was a separate qualitative study. Non-functional requirements, domain interdependencies, physical effects, and principal solutions remained outside the demonstrated result. These graph metrics support the bounded generation use; project correctness, bearer feasibility, and architecture selection require project evidence. |
+| [Jones (2025), *Common Cause Failures Dominate and Defeat Redundancy*](https://ntrs.nasa.gov/citations/20240013164) | In §4.1.1 trace a common cause across redundant paths. Compare separation and diversity by the failure they could prevent. | Different manufacturers can implement the same faulty design. Assess independence for the causes and conditions at issue before multiplying failure probabilities. |
 | Current FPF `A.6.F`, `A.6.M`, `A.22`, `C.30`–`C.32`, representation, comparison, evidence, and assurance patterns: governing distinctions and general synthesis | **Adopt** the distinctions and **adapt** the candidate palette to the engineering use in §4.1 and §12. | These contributions constrain claims, structures, interfaces and candidate use. The engineering construction and its subject-specific adequacy still need the explanation and domain grounds required here. |
 
 For the AI-generation branch, **adapt** generated graphs as proposals to examine; **reject** using graph

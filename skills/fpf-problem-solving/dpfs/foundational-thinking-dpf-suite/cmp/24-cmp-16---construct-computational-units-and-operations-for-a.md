@@ -20,7 +20,7 @@ Keep units and operations that serve the work. Use CMP.10 directly when the oper
 
 How can units, operations and their assembly be constructed together so that the required computational whole can be obtained, understood and changed without inventing a missing connection at every use?
 
-Starting only from small familiar operations can make the whole unnecessarily difficult. Starting only from an elegant abstract interface can hide an unimplementable operation or an excluded case. The construction must work in both directions: from the whole's requirements to the contributions it needs, and from available contributions to a whole that meets those requirements.
+Starting only from small familiar operations can make the whole unnecessarily difficult. Starting only from an elegant abstract interface can hide an unimplementable operation or an excluded case. Work back from what a client should be able to do to the contributions that would make it possible. Then assemble the available operations and check what the client could do with their combined result.
 
 ### CMP.16:3 - Forces
 
@@ -35,19 +35,19 @@ Starting only from small familiar operations can make the whole unnecessarily di
 
 ### CMP.16:4 - Solution
 
-Construct a whole with proposed units and operations and establish what its clients can obtain under its implementation conditions. If the first construction suffices, its justification can complete the design. When a join or a permitted use reveals a missing contribution, revise the units and operations together. An existing interface can supply the result when it meets the requirements.
+Construct a whole with proposed units and operations and establish what its clients can obtain under its implementation conditions. If the first construction suffices, its justification can complete the design. When a join or a permitted use reveals a missing contribution, revise the units and operations together. An existing interface can suffice if its operations support those uses within the available resources and any agreed restrictions.
 
 #### CMP.16:4.1 - Recover the behavior and the freedom to change its construction
 
 State what a recipient must observe or do with the result. Include consequential continuations: a value may later be updated, an object traversed, a description interpreted, or an event acknowledged. Distinguish a finite answer from continuing behavior. For a continuing computation, state what must always hold and what response must eventually occur under which environmental assumptions.
 
-Recover the admitted cases and the available operations through C.29.2. Separate required behavior from an inherited implementation choice. A requirement to preserve order does not require an array; a capacity limit does not necessarily require exposing a mutable counter. Conversely, a physical coupling, a particular external format or an existing client's observation can be binding. Do not change those requirements merely to make the preferred construction easier.
+Recover the admitted cases and the available operations through C.29.2. Separate required behavior from an inherited implementation choice. A requirement to preserve order does not require an array; a capacity limit does not necessarily require exposing a mutable counter. Trace which connections the equipment permits, which format the parties agreed to exchange and which observations existing clients rely on. Check the proposed construction against each restriction that applies. If it would change what a client can observe, try the client's next operation with the changed result and check what the agreement allows.
 
-Begin with a whole use that exposes the difficulty. If several uses are promised, determine which must succeed together, which may be served independently and what results or resources they share. Hold a proposed unit fixed and change an allowed input, continuation or interaction that could change one of those uses. Keep distinctions whose loss would change the required observation or prevent its timely production. A direct argument covering the uses can already settle the choice. If a proposed change would answer a different question, return that difference to the receiver.
+Begin with a whole use that exposes the difficulty. Trace the uses that could coincide or depend on an earlier result. Establish from the clients’ work and any promises which must succeed together, which may be served independently and what results or resources they share. Hold a proposed unit fixed and change an allowed input, continuation or interaction that could change one of those uses. Keep distinctions whose loss would change the required observation or prevent its timely production. A direct argument covering the uses can already settle the choice. If a proposed change would answer a different question, return that difference to the receiver.
 
 #### CMP.16:4.2 - Try the whole before fixing the units
 
-Sketch the computation at a level where its intended effect can be followed. Treat a proposed higher operation as a temporary obligation: say what it receives, what it must return or change, and why the rest of the construction needs it. Do not yet assume that the operation exists or costs one step.
+Take a use from §4.1 and follow it from the first input to the required observation. Where one step supplies another, try treating what the next step needs from it as one unit. Include what must be passed on to another participant or remembered across a pause when either can occur. Sketch the operations needed to produce and use it. For a proposed operation on the new unit, sketch what it would receive and what it might return or change. Follow the next use to find what the caller has to be able to rely on, including when the operation could fail. Do not yet assume that the operation exists or costs one step.
 
 Suppose each proposed part has supplied exactly its promised result. Attempt the next join or continuation. At the first missing contribution, identify the distinction or action that would make the join possible. Typical remedies have different grounds:
 
@@ -65,13 +65,15 @@ Describe what a unit represents and which operations clients may perform. Includ
 
 Decide which distinctions can be hidden. If two lower-level states represent the same unit, the permitted observations and continuations must respect that identification on the promised scope. A summary that forgets the order of items cannot support an arbitrary future order query. A mutable object and an independent copy may have the same current values but differ after a change. MATH.2 and MATH.18 supply the mathematical identification and interpretation questions; the construction here chooses what the computational client needs them to preserve.
 
-For pure composition, state the operations and the laws the intended assembly uses. Associativity permits regrouping, not reordering. An identity supplies an empty case; an inverse is needed only if the proposed operation undoes a contribution. For stateful behavior, state admissible transitions and observations instead of forcing it into a pure algebra. For a language of descriptions, specify constructors and meanings; CMP.12 develops the corresponding interpreter or translation.
+For pure composition, state the operations and the laws the intended assembly uses. Associativity permits regrouping in order. An identity supplies an empty case. If you must undo a contribution, derive how to recover the remainder. An inverse is one way. CMP.10 §4.3 checks when the available summaries suffice without one. For stateful behavior, state admissible transitions and observations instead of forcing it into a pure algebra. For a language of descriptions, specify constructors and meanings. CMP.12 develops the corresponding interpreter or translation.
 
 This is an abstraction boundary only when clients can use the stated operations without depending on hidden detail. If a client bypasses it by editing internal state or inspecting an undocumented encoding, either include that behavior in the agreement or remove the bypass.
 
 #### CMP.16:4.4 - Obtain the operations and establish usable composition
 
-Construct each required operation from available steps, or obtain a sufficiently qualified supplier. For a constructor, show how it produces a valid unit from admitted input, or how it detects and reports an unsupported input before the client relies on validity. For an update, derive the changed state from the invariant rather than assuming that a familiar assignment preserves it.
+Construct each required operation from available steps, or obtain a sufficiently qualified supplier. For a constructor, show how it produces a valid unit from admitted input, or how it detects and reports an unsupported input before the client relies on validity.
+
+For an update, write the required effect on what the client can observe and the invariant on the next state. Hold fixed everything the operation must leave unchanged. Solve the resulting conditions for the fields the operation can write. Substitute the proposed values back into both requirements. Which current states and requests permit this update? Derive a test from the information available before it acts. If a concurrent change could invalidate that test, protect the relevant state until the update takes effect or validate and apply the change together (CMP.14). For a required request outside the resulting domain, try another update or representation.
 
 Then establish the whole-forming claim. For a pure assembly, show that the join of admissible contributions has the required meaning and remains usable in the next join. Account for base and empty cases. For a transition system, show that initialization establishes the state condition and every permitted transition maintains it; include the environmental actions that can affect that condition. Induction can then cover arbitrary finite assemblies or execution prefixes under those premises. It does not by itself prove eventual response or cover an omitted operation.
 
@@ -216,7 +218,7 @@ The burden is designing and maintaining the boundary, its operations and their g
 
 ### CMP.16:10 - Architectural Rationale
 
-To choose a unit, derive what its neighbours must know or be able to do. At a fragment join, the caller needs the balance change and the worst prefix deficit. In the grant service, the capacity limit requires the check and the grant to act as one step. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
+To choose a unit, derive what its neighbours must know or be able to do. At a fragment join, the caller needs the balance change and the worst prefix deficit. In the grant service, making the check and grant act as one step prevents competing callers from claiming the last place twice. Other designs could divide the available places in advance. Try composing the units again. Where does an interaction still escape the description? Justify preservation for the full range of permitted compositions.
 
 Choosing a data structure is a serious alternative when the operations are already adequate; CMP.10 supplies it. Recursive decomposition is useful when subproblems and sufficient returns yield a finite answer; CMP.2 supplies that construction. Direct validation of a complete candidate can be cheaper than restricting every intermediate state. The present method is needed when units and operations must change together to make the whole obtainable or its repeated use tractable. CMP.13's approximate analysis can help establish a property, but it has a different result from the computational interface being designed.
 

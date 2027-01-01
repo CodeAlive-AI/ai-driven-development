@@ -44,13 +44,13 @@ These errors share a missing connection between what can vary, what the variatio
 
 State the candidate, the conditions to retain, the scalar quantity and the conclusion sought. Write the candidate as `x` and the quantity as `J(x)` when that notation helps. For minimization, smaller values of J are preferred; for maximization, reverse the comparisons below.
 
-Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior.
+Keep the meaning of J visible. It might be a supplied allocation cost, an approximation error or a physical action functional, which assigns a number to a history. A physical principle can require stationarity of an action without selecting its minimum. Recover that principle and its conditions before using the variational calculation to describe physical behavior (PHY.7 §§4.1–4.3).
 
 Distinguish a search for one improving change from a claim of local or global optimality. Local optimality concerns a specified neighborhood of the candidate; global optimality concerns all candidates admitted by the problem.
 
 #### MATH.10:4.2 - Construct changes that remain admissible
 
-Choose a change relevant to the comparison you want to make and ask which other parts must move with it for the result to remain admissible. Write their constraints after the change. Solve them for the dependent parts, use a transformation known to preserve the constraints, or construct a set of jointly allowed moves. This produces a family `x(h)` with `x(0)=x`. In a discrete problem h might select an exchange of two assignments. Substitute the family back into the original conditions to find its allowed parameters.
+To find a change to try, trace the quantity being compared back to a value or assignment supplied by the candidate. Vary that value or assignment. Which other parts must move with it for the result to remain admissible? Write their constraints after the change. Solve them for the dependent parts, use a transformation known to preserve the constraints, or construct a set of jointly allowed moves. This produces a family `x(h)` with `x(0)=x`. In a discrete problem h might select an exchange of two assignments. Substitute the family back into the original conditions to find its allowed parameters.
 
 For a fixed total `x1+x2=b`, choose `x1+h` as the freely changed component. The total then determines the other one as `b-(x1+h)=x2-h`. Nonnegativity gives `-x1 <= h <= x2`. A further capacity limit can shorten that range.
 
@@ -74,7 +74,7 @@ For a differentiable comparison with a scalar parameter h near zero, write
 
 when that expansion is justified. The coefficient a is the first variation along this family. Higher-order terms or a bound on the remainder can be needed when a vanishes, or when choosing a finite step.
 
-A derivative tells how sufficiently small changes behave under its limit assumptions. To select a step, check the finite difference or a bound that covers that step. For a discrete family, compare its admissible members directly; differentiability is not an entry requirement.
+A derivative tells how sufficiently small changes behave under its limit assumptions. To select a step, check the finite difference or a bound covering it. For minimization with a nonzero derivative, try an allowed step of the opposite sign. If the test fails to certify improvement, try halving. With all sufficiently small steps of that sign allowed and exact comparisons, the expansion guarantees eventual decrease. A fixed numerical tolerance can hide it. For a discrete family, compare its admissible members directly; differentiability is not an entry requirement.
 
 If the calculation uses a numerical approximation, relate its error to the sign or comparison being used. C.29.2 develops that computational task. For a closed enclosure `[L,U]` of new minus old in minimization, `U < 0` proves improvement. `L ≥ 0` rules out strict improvement. Otherwise the interval alone leaves that question open.
 
@@ -134,7 +134,7 @@ Keep the weighted cost `J=x1^2+2*x2^2`, make the units divisible again, and add 
 
 This family covers every newly feasible allocation. Thus `(6,4)`, with cost 68, is the unique global minimizer despite its nonzero derivative along the unrestricted line. The parameter domain carries the decisive information.
 
-These are calculations for the stated cost model. Its use in an allocation decision requires the supplied cost to represent the consequence being compared.
+These are calculations for the stated cost model. To advise on an actual allocation, trace how shifting units between the uses would change the cost, including any shared preparation. Check the relative weights against those consequences. A change affecting both uses can also require a term absent from these separate squares.
 
 #### MATH.10:5.2 - Compare histories between fixed endpoints
 
@@ -150,11 +150,11 @@ The first integral is `eta(T)-eta(0)=0`. The remaining term is nonnegative, and 
 
 
 
-Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. Yet the admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
+Now include a restoring potential. In dimensionless variables, use the harmonic-oscillator action `J[q]=integral from 0 to 2*pi of (qdot^2-q^2)/2 dt`, with `q(0)=q(2*pi)=0`. At the history `q=0`, every admissible family `q_h=h*eta` has zero first variation. To look for changes of both signs, keep the endpoints fixed and vary the frequency. Faster oscillations can raise the squared derivative term without raising the integral of the squared displacement. The admissible directions `eta=sin(t/2)` and `eta=sin(3*t/2)` give respectively `DeltaJ=-3*pi*h^2/8` and `DeltaJ=5*pi*h^2/8`: for `eta=sin(n*t/2)` the derivative is `(n/2)*cos(n*t/2)`. Both squared trigonometric functions integrate to `pi` over `[0,2*pi]` for positive integers n, so `DeltaJ=(pi*h^2/2)*(n^2/4-1)`. Arbitrarily small changes of both lower and higher action are available. The stationary history is therefore a saddle, not a minimum.
 
 Changing an endpoint condition also requires rebuilding the allowed histories before reusing the free-particle argument. Its vanishing cross term depended on both endpoint values.
 
-This example uses a supplied classical model. Constructing an appropriate action for an unfamiliar physical system is a further physical and mathematical modeling task.
+This example uses a supplied classical model. For an unfamiliar physical system, use PHY.7 §§4.1–4.3 to check whether such a principle applies, construct the action and establish which variations it allows.
 
 ### MATH.10:6 - Bias-Annotation
 

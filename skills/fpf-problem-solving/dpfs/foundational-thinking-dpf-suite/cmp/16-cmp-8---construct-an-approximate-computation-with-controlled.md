@@ -37,7 +37,7 @@ A small internal change can produce a large output change. A small residual can 
 
 #### CMP.8:4.1 - Choose what approximation means for this answer
 
-State the original input, admissible answers and receiving use. Select the comparison that use needs: absolute error in a value, relative error away from zero, distance between objects, an optimization ratio, or agreement on a named finite observation. An approximate optimum usually still needs an admissible witness.
+State the original input, admissible answers and receiving use. Use a specified comparison and tolerance where they apply. To choose them, vary the returned value or object and trace the change through the recipient’s calculation or action. Find which deviations would alter the conclusion or prevent the action. Use that dependence to select and justify a comparison and an acceptable error. Possible comparisons include absolute error in a value, relative error away from zero, distance between objects, an optimization ratio, or agreement on a named finite observation. An approximate optimum usually still needs an admissible witness.
 
 For a threshold decision, an enclosure entirely on one side can settle the question even when it is wide. If the enclosure crosses the threshold, return the unresolved decision or refine it. Equality may require another method; do not promise that arbitrary refinement will decide every equality case.
 
@@ -45,7 +45,7 @@ Separate the computational target from any claim about a modeled subject. A resu
 
 #### CMP.8:4.2 - Construct a family of cheaper procedures
 
-Choose what to simplify and provide the operations that obtain the simplified answer. Possibilities include rounding values to reduce the number of states, truncating a series with a bounded tail, evaluating on a finite grid, retaining a compressed summary, or stopping an iteration once a sufficient bound is reached.
+Trace the expensive part of the computation to the distinctions it keeps. Try combining nearby values or dropping a term. Follow the change into the requested answer (§4.3) and estimate the work saved. Choose what to simplify and specify how to obtain the simplified answer. Possibilities include rounding values to reduce the number of states, truncating a series with a bounded tail, evaluating on a finite grid, retaining a compressed summary, or stopping an iteration once a sufficient bound is reached.
 
 Let a parameter control the discarded information. It can be a rounding interval, polynomial degree, mesh size, retained rank, iteration count or arithmetic precision. Describe how changing it alters both the algorithm and the information retained. One parameter need not control every source of error.
 
@@ -61,6 +61,8 @@ For example, if an intermediate approximation has distance at most e from its ta
 
 For a claim about how well a feasible candidate performs, compare its original objective with the original optimum. For a value or threshold question, propagate the bounds on that value in the direction the question needs. Follow every inequality in its proper direction. Rounding values can bound objective loss while leaving constraints unchanged; rounding constraint coefficients needs a separate admissibility argument.
 
+Suppose we maximize a sum of at most `n` terms per feasible candidate, with `n>0`. Round each term down to a multiple of `h>0`, keeping feasibility unchanged. The original maximizer loses at most `n*h` in the rounded score. The best rounded score is at least that high, and its winner’s true score is at least its rounded score. Thus the loss is at most `n*h` with no second rounding allowance. For relative loss at most `ε` take `h≤ε*B/n`, where `B` is any established positive lower bound on the optimum, such as the value of a known feasible candidate. Rounding in both directions can also inflate the winner’s score. Include that error when comparing the two.
+
 When several approximations are composed, carry their bounds through the downstream operations used. Allocate finer resolution where it changes the final bound most usefully. An unbounded sensitivity or a lost discontinuous distinction can require another formulation rather than further use of the same family.
 
 #### CMP.8:4.4 - Include finite arithmetic and the sensitivity of the question
@@ -71,15 +73,15 @@ An algorithm implemented with finite representations performs approximations bey
 
 A small backward error supports a small forward error only with suitable sensitivity control. A stable calculation cannot recover a distinction already absent from uncertain input data. Conversely, a well-conditioned question can be computed poorly by an unstable expression; :5.2 demonstrates a local repair.
 
-Use a cheap bound or estimate of sensitivity when a stronger computation would not change the decision. When even the error bound is computed approximately, preserve the direction needed for its use.
+Use a cheap bound when it establishes the required accuracy or settles the requested comparison. An estimate of sensitivity can guide the choice of what to refine. When even the error bound is computed approximately, preserve the direction needed for its use.
 
 #### CMP.8:4.5 - Derive refinement and stopping from the receiving requirement
 
-Choose a stage from an a priori bound or use an observable enclosure with a justification that refinement reduces it. Include the work and storage needed to reach that stage. A bound polynomial in a numeric magnitude can still be exponential in that magnitude's encoded length.
+Choose a stage from an a priori bound or monitor an enclosure. To promise a finite answer, show how to recognise a sufficient stage and why refinement will reach it (MATH.21 §4.5). Include the work and storage needed to reach that stage. A bound polynomial in a numeric magnitude can still be exponential in that magnitude's encoded length.
 
-Identify what currently limits the answer: approximation loss, arithmetic, insufficiently known input, or an unresolved subject assumption. Refine the responsible part. Comparing two resolutions can reveal failure or help estimate a rate, but their agreement alone is not a bound on the unresolved remainder.
+Identify what currently limits the answer: approximation loss, arithmetic, insufficiently known input, or an unresolved subject assumption. Try tightening one input or error bound and trace the change through to the requested result. Check combinations where several contributions matter. For each case consistent with the data, apply the comparison from §4.1 to that case and keep the answers it admits. Look for an answer common to all those sets. For example, with absolute tolerance e on a scalar, intersect the intervals from each possible value minus e to that value plus e. To rule this out, exhibit cases that admit no common answer. A loose bound alone may call for a better estimate of the error. Refine where the tighter information would help. Comparing two resolutions can reveal failure or help estimate a rate, but their agreement alone is not a bound on the unresolved remainder.
 
-Stop when the supported result is sufficient or when further refinement is not worth its expected effect. C.11.DUA helps compare additional computation with acting under the remaining uncertainty. Return a conditional or partial answer when that is what the available construction supports.
+Stop when the result and its justification meet the request and the required checks are complete. If uncertainty remains, use C.11.DUA §4.2 to compare the benefit of optional refinement with its cost. Can the recipient act on the present evidence? If you cannot meet the requirement, return what the calculation supports and identify the remaining gap.
 
 #### CMP.8:4.6 - Use the result and revise the affected construction
 
@@ -143,7 +145,7 @@ Numerical language can conceal discrete approximation. The subset construction k
 | --- | --- | --- |
 | Treat a good objective value as an admissible answer | Rounded constraints can admit an invalid object. | Preserve constraints or construct and justify recovery. |
 | Stop because adjacent refinements agree | Both can omit the same contribution. | Bound the unresolved tail or use a justified enclosure. |
-| Increase precision for every failure | Input uncertainty or subject-model error can dominate. | Identify the limiting contribution first. |
+| Increase precision for every failure | Input uncertainty or subject-model error can dominate. | Suppose the arithmetic were exact. Would one answer meet the requirement in every case consistent with the data (§4.5)? |
 | Use a relative error at a zero target | The ratio is undefined or unstable. | Select an absolute or otherwise meaningful comparison. |
 | Transfer an approximation guarantee to a changed output | Near-optimal value need not identify all optima or preserve derivatives. | Reconstruct the comparison for the new requested result. |
 

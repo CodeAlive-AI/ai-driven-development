@@ -1,6 +1,6 @@
 ## RHY.Reference:3 - Forces - Preserve the relation at an affordable cost
 
-| Requirement | Choice it creates |
+| What to balance | Choice it creates |
 | --- | --- |
 | A manageable representation and a usable performance | An onset list makes some comparisons easy; duration, movement or another reference must remain available when the operation depends on it. |
 | A clear articulation and a continuing contribution | Making an accent stronger can interrupt the sound, movement or contact which the rest of the performance needs. |

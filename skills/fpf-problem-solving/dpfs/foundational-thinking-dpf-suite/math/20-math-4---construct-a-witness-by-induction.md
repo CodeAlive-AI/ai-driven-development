@@ -8,7 +8,7 @@
 
 Use this pattern when an input is given as a finite construction from smaller inputs, and you need a way to produce an object with a required property for every such input. You may know the desired equation or have an existence argument, while the operation that obtains an answer remains missing.
 
-A witness is the object that satisfies the requirement: a quotient and remainder, for example, or a coloring with a stated property. Construct a witness for each base case, then construct one for a larger input from the witnesses for its immediate constituents. The same case structure gives a reason why the result has the required property.
+A witness is the object that satisfies the requirement: a quotient and remainder, for example, or a coloring with a stated property. Construct a witness for each base case, then construct one for a larger input from the witnesses for its immediate constituents (§§4.2–4.3). The same case structure gives a reason why the result has the required property.
 
 Start with the smallest input and one step that builds the next input. Return a base witness and a usable step, or identify what the step still cannot construct. You need functions, elementary logical conditions and the input's formation rules. The number example also uses integer arithmetic; the tree example explains its own constructors.
 
@@ -18,7 +18,7 @@ This method starts with freely formed constructor expressions: each input suppli
 
 An assertion that a suitable object exists can leave the receiver unable to obtain it. A recursive formula can leave a different gap: it may call itself without reaching an answer, omit a case, or return objects that fail the required property.
 
-The mathematical task is to build the operation and its justification together. The case for a larger input must use only what the smaller-input results provide. Sometimes this reveals that the proposed result was too weak: the step needs an extra parameter or an auxiliary value.
+The mathematical task is to build the operation and its justification together. In the larger case, use only the supplied data and what the smaller cases have established. Sometimes this reveals that the proposed result was too weak: the step needs an extra parameter or an auxiliary value.
 
 ### MATH.4:3 - Forces
 
@@ -43,15 +43,15 @@ Use the input's formation rules to choose the cases. A proof about trees cannot 
 
 #### MATH.4:4.2 - Construct the base witnesses
 
-For each constructor with no smaller inputs, give an output and show that it satisfies the required property. This supplies the point at which recursive evaluation can return a value.
+For each constructor with no smaller inputs, substitute it into the required property and simplify the conditions on the output. Substitute any values they force into the remaining conditions. If you can list the remaining possibilities and test them in finite time, try them in turn. Give an output and show that it satisfies the whole requirement. This supplies the point at which recursive evaluation can return a value.
 
 If the base fails, inspect the specification or its parameter conditions. Do not invent a default output that fails the requirement merely to complete the cases.
 
 #### MATH.4:4.3 - Construct the step and strengthen what it needs
 
-Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Give an operation that uses those outputs to build the required output for the whole input.
+Take one constructor with smaller inputs. Assume that each smaller input already has an output satisfying the stated property. Substitute the new constructor into the required property. Which parts do the smaller outputs already satisfy? For what remains, try extending or combining those outputs at the places the constructor changes or joins. If different cases need different changes, find what in the input or the smaller outputs tells them apart. Use those tests and changes to give a rule for the whole input.
 
-Show why the construction preserves the property. Check each branch that changes the returned object. If an output does not fit, try transforming it while preserving the property. If the step still lacks information, strengthen the result or generalize a fixed parameter, then revisit the base cases and affected steps.
+Show why the construction preserves the property. Check each branch that changes the returned object. If a smaller output does not fit, try transforming it while preserving its property. If a recursive call needs a different value for something held fixed, pass the required value as a parameter. If information seems to be missing, hold the smaller results fixed and vary the inputs. If the step needs different answers, look first for a distinction already supplied to that step. If none is available, trace the conflicting requirements back to the information the smaller calls must provide and strengthen what they return. Revisit the base cases and affected steps after changing the inputs or results.
 
 For tree colouring, inverting both colours throughout a subtree changes its root colour and preserves every edge contrast. A root colour parameter can save this extra traversal.
 
@@ -150,7 +150,7 @@ Simple recursion can also look like a recommended implementation. The division c
 
 **Fill an uncovered case with an arbitrary value.** A total expression can still violate the specification. Check the value under the case's premises or expose the failed condition, as with division by zero.
 
-**Reuse smaller solutions without checking the new edges.** Check the new edges. Invert subtree colours or construct the subtrees with the required root colour.
+**Reuse smaller solutions without checking the new edges.** Where a child has the same colour as the new root, invert all colours in that child’s subtree or construct it with the opposite root colour.
 
 **Recurse on an unchanged input.** The finite-constituent argument no longer establishes termination. Change the recursive calls or obtain a different well-founded argument.
 

@@ -41,7 +41,7 @@ List the generators and the rules for building finite expressions from them. An 
 
 Distinguish the freely formed expressions from any equations imposed on them. For example, treating `x*y` and `y*x` as the same requires a commutativity equation. The written resemblance of the expressions does not supply that equation.
 
-Name the target set and a corresponding operation for each source operation, including the value of each constant. Every required target operation must be defined on the inputs it receives. This pattern's total-operation construction does not supply a partial operation's domain.
+Name the target set. Use the corresponding target operations when given. To devise one from an intended interpretation, take arbitrary operands and try expressing the image of their result in terms of their images (§5.2). Two uses of the same operation that give identical operand images but different result images rule out that interpretation. A single operation on those images could return only one result. Where the task permits a change, try retaining more information or revising the assignment. Supply the image of each constant. Every required target operation must be defined on the inputs it receives. This pattern's total-operation construction does not supply a partial operation's domain.
 
 For a word construction, state the target composition `star` and its identity `e`. The operation must be associative for unparenthesized words to denote a composition independently of grouping. MATH.1 constructs the source words or paths; here the task is to build their map into the target structure.
 
@@ -97,7 +97,7 @@ A failed equation gives a concrete choice: change the generator assignment, chan
 
 Evaluate the needed expression or pass the reusable map to its consumer. The preservation argument permits calculation by parts and supports substitution of an equivalent source expression.
 
-For any preimage, a representative of the fibre suffices. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
+To find a preimage of a target value y, look for an admissible source t with `E(t)=y`. For a finite list with decidable matches, evaluate the candidates until one matches or you exhaust the list. Some target values may have no preimage. To identify the actual input, show that only one admissible input maps to that target or retain what distinguishes it from the others. A homomorphism alone need not identify it.
 
 After a changed generator value, reuse the recursive definition and preservation proof for freely formed expressions. Recheck any imposed equation whose evaluated sides can change. After a changed target operation, revisit the clauses and laws that used it.
 
@@ -131,7 +131,7 @@ Let a word contain commands `I` and `D`. Their mathematical effects on an intege
 
 `I(x)=x+1`, `D(x)=2*x`.
 
-Represent an affine transformation `x -> s*x+t` by the pair `(s,t)`. Thus `I` receives `(1,1)` and `D` receives `(2,0)`.
+Start with x. One command gives `x+1` and the other `2*x`. Allow both the multiplier and the added constant to vary, giving `s*x+t`. Adding one changes the constant and doubling scales both coefficients. So try keeping the pair `(s,t)` to represent the affine transformation `x -> s*x+t`. Thus `I` receives `(1,1)` and `D` receives `(2,0)`.
 
 For `(s,t)` followed by `(u,v)`, define:
 
@@ -190,7 +190,7 @@ If the question is whether an assignment extends to a map, one required equation
 
 **Check one instance of a general equation.** Recover its substitution range. Establish the law there or return a failing instance.
 
-**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. A representative gives one possible source. Recovering the original requires uniqueness or further information.
+**Infer reversibility from operation preservation.** The cost map returns the same value for different effects. To verify a possible source, check that it is admissible and maps to the given value (§4.5). Recovering the original requires uniqueness or further information.
 
 **Drop a composition precondition.** An unavailable word is not repaired by assigning it a numerical image. Use a source that represents permitted joins.
 

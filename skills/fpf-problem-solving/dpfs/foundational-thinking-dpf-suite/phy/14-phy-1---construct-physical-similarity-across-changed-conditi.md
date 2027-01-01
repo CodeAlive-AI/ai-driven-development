@@ -8,7 +8,7 @@
 
 Use this pattern when you want to learn about a physical situation through another arrangement, but changing its size, material, speed or surroundings changes the effects that produce the answer. You may be designing a smaller experiment, comparing observations made under different conditions, or deciding which part of a previous physical result can be reused.
 
-Start with the quantity or behavior you need to infer about the original situation. Then identify one physical effect whose relative importance could change in the proposed comparison. For instance, at constant density and gravity, weight scales with volume. With the same shape and allowable direct stress, tensile capacity scales with cross-sectional area. That difference can determine how the comparison should be built and loaded.
+Start with the quantity or behavior you need to infer about the original situation. Which physical effect could gain or lose importance? To find one, trace how the inputs, initial conditions and constraints affect the result. For a field, include the distances and times over which it varies. Use the governing laws to compare the scales of the competing effects in the two arrangements (§§4.2–4.3). For instance, at constant density and gravity, weight scales with volume. With the same shape and allowable direct stress, tensile capacity scales with cross-sectional area. That difference can determine how the comparison should be built and loaded.
 
 The result is a set of physically compatible comparison conditions, a justified transfer of a selected result, or a conflict that directs the next construction. Here **physical similarity** means correspondence of the physical behavior needed by the question under stated changes of scale or conditions. Geometric similarity preserves shape under scaling; further conditions can be needed to preserve the relevant behavior.
 
@@ -36,7 +36,7 @@ The difficulty is constructing the conditions of a useful comparison. A familiar
 
 #### PHY.1:4.1 - Choose the physical result and the proposed change
 
-Name the original arrangement and the comparison arrangement. Say what each does and what the comparison is intended to reveal. Distinguish a proposed experiment from an observed one.
+Describe the original arrangement and any proposed comparison. If you need to devise one, take a practical limit on what you can build or observe. Try changing a scale in the original arrangement to meet it. For example, try fitting the part carrying the effect of interest into the space on the test bench. Use §§4.2–4.5 to find which other changes this would require. Say what each does and what the comparison is intended to reveal. Distinguish a proposed experiment from an observed one.
 
 Specify the result at the detail needed for its use: total extension under a load, the location of a maximum, a response after a stated duration, or a distribution of repeated outcomes. Include the location, interval and preparation when they affect that result. A request for average deformation differs from a request for deformation at every point.
 
@@ -56,7 +56,7 @@ Bring the preparation into the same account. Geometry, contacts, constraints and
 
 #### PHY.1:4.3 - Express the comparison through meaningful scales
 
-Choose reference quantities from the physical question. A reference length might be a gap rather than the total apparatus length; a response time might be compared with the duration of forcing. Explain that choice in the working terms.
+Choose reference quantities for the effects that matter to the comparison. For a varying field, estimate how far apart two points must be for its value to change appreciably, or how long the change takes at one point. Keep distinct scales if the answer depends on both a rapid change and a slow one. A gap may set the length scale even in a large apparatus. Compare the response time with the duration of forcing where that comparison matters. Explain that choice in the working terms.
 
 For a quantity q, choose a positive reference magnitude Q with the same units and write `q=Q*q_hat`. The number q_hat is its value in that scale. When the law concerns a difference from a reference q0, use `q=q0+Q*q_hat` and carry q0 through the substitution. This matters, for example, when an absolute pressure and a pressure difference enter different relations.
 
@@ -90,7 +90,7 @@ Use an existing result when it resolves the mismatch at the required strength. A
 
 #### PHY.1:4.6 - Use the comparison and follow a changed question
 
-Translate the obtained result into the original quantity, position and time. State the physical conditions on which that translation depends. A short derivation can supply the whole explanation; give another contributor the settings, correspondence and any unresolved premises their use depends on.
+Translate only the result the comparison supports. For a matched field, locate the required point and instant in the original scales (§4.3). Use the same scaled coordinates to locate the corresponding reading in the comparison. Convert that reading to its scaled value and apply the original reference magnitude and offset to recover the required quantity. State the physical conditions on which that translation depends. A short derivation can supply the whole explanation; give another contributor the settings, correspondence and any unresolved premises their use depends on.
 
 If a material experiment performs the comparison, include the effects of preparing, driving and reading it where they affect the inference. C.29.3 supplies this connection when the physical evolution performs a computation. A numerical solution has its own discretization and calculation errors under C.29.2. Keep those errors separate from a changed physical mechanism.
 
@@ -199,7 +199,7 @@ The worked comparisons need the physical laws and the algebra that relates the t
 | Match one familiar number while another relevant effect changes. | Recover the physical terms behind the requested output and solve their conditions together. |
 | Treat all mathematically adjustable properties as independent apparatus settings. | Use the properties of an available material or arrangement, including changes induced by the same control. |
 | Transfer an entire field from a comparison designed for one total. | Retain the output-specific result and reconstruct the comparison for the newly requested field or location. |
-| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term changes the decision. |
+| Drop a small term without following its effect to the output. | Examine the relevant limit, interval and sensitivity; keep a bound or a more detailed account where that term could affect the required result or its use. |
 
 ### PHY.1:9 - Consequences
 

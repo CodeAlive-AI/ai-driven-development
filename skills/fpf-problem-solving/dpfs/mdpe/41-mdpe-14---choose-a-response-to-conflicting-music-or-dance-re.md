@@ -143,7 +143,7 @@ A comparison may expose another affected participant or result. Add it if it cha
 
 #### MDPE.14:3.1 - Bound the situation and the question
 
-Identify the details the question requires.
+If only the gain is visible, follow the change into the next action and into the work of others using the same space, time or signal. Check what they still need. A larger turn may read well on camera and use the space another pair needs to finish. Find out whether both demands can arise there together. Identify the details the question requires.
 
 - the representative performance, work or proposed conditions,
 - the performers and the organization of the performing whole,
@@ -172,7 +172,7 @@ Establish what each account concerns. A question about one phrase can sometimes 
 | Which work overlapped or would have to overlap? | Identify the occurrences or proposed tasks, their common interval, participants, equipment and outcomes that must coexist. |
 | Which further ordering, if any, matters? | Name the variable, the comparison and its grounds. |
 | Which slower arrangement constrains current Work? | Name the judging, teaching, platform, repertoire, event, or institutional relation and the current Work it constrains. |
-| How does the representation affect the inquiry or choice? | Identify the subject represented, distinctions available or hidden and the use to which the representation was or will be put. |
+| How does the representation affect the inquiry or choice? | Try changing what the partner feels while keeping the filmed steps the same. Trace what the camera or other record shows back to the action. Compare what a viewer can judge with what the intended use requires (MDPE.12 §2.4). |
 
 Distinguish an observed difference, a design hypothesis, an association and a causal contribution. A structural
 relation can explain why two results must be considered together while leaving open the cause of a reported change.
@@ -181,7 +181,7 @@ If none of these relations matters to the question, use ordinary comparison.
 
 #### MDPE.14:3.3 - Use the residual frame when the conflict crosses declared scopes
 
-Use `C.30.ILC` when the conflict is an architecture residual across named composition scales or declared scopes of the described whole or whole family, and a selected structure carries or relates those scopes. After that residual is recovered, use `C.32.MLAO` if residual-reducing architecture candidates are needed. In that branch:
+Use `C.30.ILC` when the way parts, resources or decisions fit together links the demands across scales of composition or other specified scopes of a whole or family. Trace each demand to the shared choice or limit. Check whether one feasible arrangement can meet them together. If a conflict remains and alternative designs are needed, use `C.32.MLAO` to change the connection that forces the loss. In that branch:
 
 - identify the remaining conflict and the affected holons or declared scopes,
 - name the selected structures and architecture characteristics,
@@ -207,7 +207,7 @@ Use the general FPF or direct domain result when it already answers the question
 
 #### MDPE.14:3.4 - Identify or develop responses with different consequences
 
-When a recommendation or decision calls for comparing responses, use the available responses, develop another if needed and identify which relations or burdens differ. Possible responses include
+When a recommendation or decision calls for comparing responses, use the available responses, develop another if needed and identify which relations or burdens differ. To find one, try changing what makes the two demands compete. Give the cue earlier, for example, to free the hand when it is needed for the stroke. Work through both demands again, including any new clash during preparation. Possible responses include
 
 - change the local movement, articulation, fingering, actuation, phrase, or control relation;
 - change the interface between partners, ensemble members, robot and instrument, performer and cue, or performer
@@ -253,7 +253,7 @@ For past work establish the conflict or response in question. Before recommendin
 | --- | --- |
 | **selected change** | Select a change on sufficient grounds. Identify capability, permission, resources, protected conditions and how to reverse it where possible. Include a representative inquiry only when its attainable value or an applicable obligation warrants it. |
 | **deliberately preserved tension** | Keep the arrangement when the tension is useful or the feasible changes impose a greater burden. State the operating limits and what would warrant reconsidering this choice. |
-| **split use** | Choose different variants or arrangements for uses that have different requirements. |
+| **split use** | Try one arrangement across the intended uses. If adapting it for one use would sacrifice something worth keeping in another, consider separate versions. Check whether the available people, time and resources can support them together. |
 | **next discriminating observation** | Choose an obtainable observation that could improve the grounds for the choice enough to warrant its burden, or that satisfies an applicable requirement. Name its subject, conditions, expected differences, full burden and stopping condition. |
 | **reject current set** | Decline the proposed use if every available response fails a binding condition. Include keeping the arrangement and splitting its uses among the options. If the decision requires permission or confirmation by a deadline and none of the responses can obtain it in time, withhold the use for that occasion. Identify the missing ground and preserve independently supported uses. |
 
@@ -440,14 +440,14 @@ Assure the result by checking that:
 
 | Failure | Repair |
 | --- | --- |
-| “These are the levels of Dance or Music.” | Name the subjects and relations; keep Method, Work, System, representation, capability, and cultural views distinct. |
+| “These are the levels of Dance or Music.” | Take one action. Ask how it is done, who can do it, when it occurred, how it was recorded or how others came to use it. For a part and a whole, show which larger method, performance or system actually includes the part. |
 | “They overlap, so one is part of or above the other.” | State overlap, parthood, and scale independently. |
-| “First train, then perform, so training is the lower level.” | Keep capability-development Work and later performance separate; inspect obtained capability during performance only when it changes the conflict. |
+| “First train, then perform, so training is the lower level.” | Distinguish training from later performance. If the finding or proposed response depends on what the performer can do, check the required action under the conditions of that performance. Use suitable existing evidence where it suffices. |
 | “The metric improved, so the practice improved.” | Identify the protected result and burdens on others. Use suitable existing observations and identify any outcome they leave open. Obtain further evidence when its attainable contribution warrants the burden or an applicable requirement calls for it. |
-| “The camera shows the whole conflict.” | State the represented subject, preserved and hidden distinctions, and receiving use. |
+| “The camera shows the whole conflict.” | Locate the action in the shot. Try changing contact or effort without changing the visible path. For a judgement that depends on either, check what else the viewer can use or seek evidence from the performer. |
 | “The judging categories are explicit, so agreement and cultural fit will improve.” | Compare available evidence about judge agreement by criterion. For cultural fit, consider the relevant practitioners, format, improvisation and continuation. A proposed test is appropriate when a feasible comparison could resolve a material question at a justified cost or an applicable obligation requires it. |
 | “The platform spread the clip, so it transmitted the Dance.” | Separate discovery, attribution, lesson structure, receiving enactment, transfer, and later continuation. |
-| “We generated options, so the problem is solved.” | Compare the options, including retention and split use. Select a supported response. Decline the current use when each option fails a binding condition, including when required confirmation cannot be obtained in time. If the evidence leaves a consequential question open, consider an obtainable observation that could affect the decision. |
+| “We generated options, so the problem is solved.” | Compare the options, including retention and split use. Select a supported response. Decline the current use when each option fails a binding condition, including when required confirmation cannot be obtained in time. Carry out required checks or identify the obstacle. For a remaining question, consider whether an attainable observation could improve the finding or decision enough to justify the work. |
 | “The best weighted score wins.” | Preserve vetoes, incomparability, uncertainty, and non-compensable harms. |
 | “The trial worked, so the culture improved.” | Keep local observation separate from later recognition, selection, transmission, and retention. |
 
@@ -459,7 +459,7 @@ A practitioner can use the result in several ways.
 - identify the part–whole, duration, extent, overlap, constraint or representation relation that changes an explanation or decision,
 - choose separate variants where a compromise would damage both uses,
 - account for distinctions lost by a representation or metric, and
-- coordinate artistic, bodily, technical, event, platform and cultural requirements through the methods suited to
+- coordinate artistic aims with what performers can do, what the equipment supports, what the event or platform permits and what the communities involved value, drawing on the methods participants use for
   their respective work.
 
 Costs and limits:
@@ -500,7 +500,7 @@ details can explain a conflict or discriminate between retaining, changing or sp
 | Coralie Lessard and Ariane Demain Gan, [“Vers un ‘Breaking fédéral et olympique’...”](https://doi.org/10.1080/07053436.2024.2368674), 2024 | A 2019–2023 field inquiry reports partial non-adherence to Olympic breaking and preservation concerns. This adds practitioner, institutionalization, format, and cultural-continuity relations to the judging decision. | The French field case does not represent every breaking population or establish that one arrangement caused a cultural change. Reopen when a direct population or event result changes the response. |
 | Taylor, [“Algorithms, affordances and the ambiguity of credit on TikTok”](https://doi.org/10.1080/10304312.2025.2518971), 2025 | Separates recommendation feed, sound, and caption affordances and shows how informal Dance-credit practices can succeed or fail. This makes attribution and platform relations separate from discovery. | One digital ethnography and challenge case do not establish the origin of every Dance, the causal effect of recommendation, or learning transfer. Reopen when a platform or creator result changes attribution choices. |
 | Blanchet et al., [“Enhancing the Educational Potential of Online Movement Videos”](https://doi.org/10.1145/3706598.3714062), 2025 | Supplies a preview–part practice–fading–integration construction; Study 1's skeleton bundle improves immediate similarity, while its sheet bundle does not. | Study 1 obscures emojis; Study 2's component effects are not significant. Bundle results and preferences establish neither isolated emoji benefit nor durable or partner-Dance transfer. |
-| Timing examples in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Distinguishes continuous contributions, articulation, timing centres and representation choices. For pulse-and-accent work, MDPE.11:4.5.2 develops a common coordination Method through different Music and Dance realizations. | The shared construction informs corresponding practice; it does not make the physical techniques, feedback or acquired skills identical. Each receiving use retains its own requirements and transfer evidence. |
+| Timing examples in the [Dance profile](08-mdpe-reference-7---music-dance-and-overlapping-use-profiles.md#mdpereference72---dance-making-movement-usable-for-its-participants) and the local Balboa cases | Distinguishes continuous contributions, articulation, timing centres and representation choices. For pulse-and-accent work, MDPE.11:4.5.2 develops a common coordination Method through different Music and Dance realizations. | The shared construction informs corresponding practice; it does not make the physical techniques, feedback or acquired skills identical. For each new use, identify what the performer must coordinate and look for evidence of that coordination with the support available there. |
 | [Shimon project](https://gtcmt.gatech.edu/shimon), [mechatronic expressivity study](https://arxiv.org/abs/2007.14850), and [social-gesture study](https://doi.org/10.3389/frobt.2024.1461615) | The sources identify version-specific actuation, gesture, timing, attention, noise and musical-plausibility questions for robotic performance. | Compare configurations and tasks before using findings together. The human researchers in these studies selected the design and experiments. An observed performance by the robot is a different contribution. |
 
 

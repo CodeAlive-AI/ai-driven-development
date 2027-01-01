@@ -6,7 +6,7 @@
 
 ### MA.4:0 - Use this when
 
-Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Begin with the difference that changes a decision or interpretation.
+Use this pattern when the same work seems to produce incompatible profit, inventory or cash results in different accounts. Start with the figures that seem to disagree and what each is meant to tell you. If you already know which difference matters to a decision or interpretation, start there.
 
 The pattern governs an explanation connecting the relevant accounts while retaining each account's purpose and rules. Its result is a reconciled difference, or a located discrepancy requiring correction or specialist interpretation.
 
@@ -52,7 +52,7 @@ A sufficient source account can supply aggregate movements. Reconstruct individu
 
 Use each account's recognition and valuation rules to fill the terms. Physical production can be the same in two views while the cost admitted to inventory differs. Carry opening inventory on the corresponding view's basis and apply its rule for identifying the cost released when goods are sold. Purchases, consumption and payment are separate events; equating them would erase the difference being explained.
 
-Extend the movement account when other events occur. A write-down changes inventory without buying or selling units. A customer advance may create a liability before revenue is earned. An equipment purchase, depreciation or financing transaction needs its own balance and flow treatment. Obtain that treatment from the responsible reporting or financial practice. Locate an unexplained residual in the missing event, valuation, period or scope; an invented balancing entry cannot explain it.
+Extend the movement account when other events occur. A write-down changes inventory without buying or selling units. A customer advance may create a liability before revenue is earned. An equipment purchase, depreciation or financing transaction needs its own balance and flow treatment. Obtain that treatment from the responsible reporting or financial practice. If a gap remains, compare the opening amounts and movements by kind against the source records. Follow a difference down to the transaction and check its date, scope and valuation under each policy. Leave an unexplained amount open.
 
 #### MA.4:4.3 - Derive the connection between the views
 
@@ -80,9 +80,9 @@ Supply the required monetary basis to the receiving operating or financial metho
 
 #### MA.4:5.1 - One period with zero opening balances
 
-Follow one period’s production, sales and payments to see how operating work, reported profit and cash flows can give three different amounts for the same business.
+Follow one period’s production, sales and payments to see why the internal result, reported profit and net cash movement differ.
 
-A constructed service-manufacturing account starts with zero inventory, receivables and payables and includes only the transactions described below. During the period it produces 100 units, spending 200 on materials and 300 on production-resource supply. All 500 is paid in the period. It sells 60 units at 10, recognizes revenue of 600 under the supplied policy and receives 400; the remaining 200 is receivable.
+In this example a manufacturer starts the period with no inventory, receivables or payables. Consider only the transactions described here. The manufacturer produces 100 units at a total cost of 500. During the period it pays 200 for materials and 300 for production resources. It sells 60 units at 10 each and recognizes revenue of 600 under the supplied policy. Customers pay 400 during the period and still owe 200 at the end.
 
 Under the example's supplied full-production-cost policy, eligible cost is 500, or 5 per unit. Cost of the 60 units sold is 300, closing inventory is 200 and the reported result is **600 − 300 = 300**. The cash movement is **400 − 500 = −100**.
 

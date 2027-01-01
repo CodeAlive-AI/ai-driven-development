@@ -24,7 +24,7 @@ YAML frontmatter schema for `SKILL.md` across the [Agent Skills standard](https:
 | `metadata` | Optional (key-value string map) | Ignored safely | Optional | Optional | Optional (`string -> string`) |
 | `allowed-tools` | Optional (experimental) | Ignored safely | Space-separated or YAML list | Ignored safely | Ignored safely |
 | `disable-model-invocation` | Supported (`true` = explicit only) | Supported (`true` excludes from startup catalog; callable via `/name`) | Supported (`true` excludes from catalog, blocks subagent preload; `/name` works) | Ignored in `SKILL.md`; use `agents/openai.yaml` (`policy.allow_implicit_invocation: false`, `$name` works) | Ignored in `SKILL.md`; use `permission.skill.<name>: "ask"\|"deny"` in `opencode.json` |
-| CC-only extensions (`when_to_use`, `argument-hint`, `arguments`, `user-invocable`, `model`, `effort`, `context`, `agent`, `hooks`, `paths`, `shell`) | Ignored | `user-invocable` / `argument-hint` partially adopted in some runtimes; do not rely on CC-specific fields for cross-agent skills | Full support | Ignored | Ignored |
+| CC-only extensions (`when_to_use`, `argument-hint`, `arguments`, `user-invocable`, `disallowed-tools`, `model`, `effort`, `context`, `agent`, `background`, `hooks`, `paths`, `shell`) | Ignored | `user-invocable` / `argument-hint` partially adopted in some runtimes; do not rely on CC-specific fields for cross-agent skills | Full support | Ignored | Ignored |
 
 For maximum portability across Antigravity, Claude Code, Codex, Cursor, and OpenCode, keep required fields strictly to `name` (matching directory) and `description` (what + when + negative triggers).
 
@@ -53,10 +53,12 @@ Constraints:
 | `disable-model-invocation` | `true` = only the user can invoke (`/name`); Claude will not auto-load it and blocks subagent preload. Default: `false`. |
 | `user-invocable` | `false` = hide from `/` menu (background knowledge skills). Default: `true`. |
 | `allowed-tools` | Tools Claude can use without a permission prompt while the skill is active. Does NOT restrict tools — use permission settings to deny. |
-| `model` | Model alias (`sonnet`, `opus`, `haiku`, `inherit`) or full model ID. Applies to current turn only. |
+| `disallowed-tools` | Tools denied while the skill is active, for the rest of that turn (string or YAML list). |
+| `model` | Model alias (`sonnet`, `opus`, `haiku`, `inherit`) or full model ID. Applies to the turn when the user runs `/name`; when Claude runs the skill, the session keeps its model. |
 | `effort` | Reasoning effort: `low`, `medium`, `high`, `xhigh`, `max`. Inherits session level if absent. |
 | `context` | `fork` to run in a forked subagent with isolated context. |
 | `agent` | Subagent type when `context: fork` (`Explore`, `Plan`, `general-purpose`, or custom `.claude/agents/*`). |
+| `background` | With `context: fork`: `false` waits for the result in the same turn. Default: `true`. |
 | `hooks` | Hooks scoped to this skill's lifecycle. |
 | `paths` | Glob patterns limiting auto-activation (comma-separated string or YAML list). |
 | `shell` | `bash` (default) or `powershell` for `` !`command` `` and ` ```! ` blocks. |
@@ -74,7 +76,7 @@ Claude Code string substitutions inside `SKILL.md`:
 | Variable | Description |
 |---|---|
 | `$ARGUMENTS` | All arguments passed when invoking the skill (appended as `ARGUMENTS: <value>` if absent) |
-| `$ARGUMENTS[N]` / `$N` | 0-based positional argument (`$0`, `$1`, ...) |
+| `$ARGUMENTS[N]` / `$N` | 0-based positional argument (`$0`, `$1`, ...). `$N` is a single digit; use `$ARGUMENTS[10]` beyond 9 |
 | `$name` | Named argument declared in `arguments` frontmatter |
 | `${CLAUDE_SESSION_ID}` | Current Claude Code session ID |
 | `${CLAUDE_SKILL_DIR}` | Directory containing the skill's `SKILL.md` |

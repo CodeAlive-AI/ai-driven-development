@@ -60,7 +60,7 @@ When practice is wanted, start with a short passage whose movement the pair can 
 | Movement ended, but a handhold drew the partner back or kept them waiting. | Practice ending the contact and making departure available. Distinguish a courteous optional offer from a continued demand. | Include release and each person's onward action in the next complete attempt. |
 | Both were ready to leave, but the arrangement blocked the exit. | Use a suitable available route. If another provision is needed, use MDPE.5 to arrange it with whoever can change the floor or exit. | Establish whether the route is usable in representative traffic, using adequate existing evidence or a suitable trial. |
 
-Give feedback on the specific action that needs practice, then let learners use it in the whole passage. If the intended use changes the music, request time, partner or exit, use an adequate existing observation or try that condition when needed. Use a participant’s account to report what they perceived. Compare it with their action when the connection between perception and action matters. To establish that a dancer’s own cue was usable, distinguish it from a teacher’s gesture that the partner may have followed.
+Give feedback on the specific action that needs practice, then let learners use it in the whole passage. If the intended use changes the music, request time, partner or exit, use an adequate existing observation or try that condition when needed. Use a participant’s account to report what they perceived. Compare it with their action when the connection between perception and action matters. To check whether the dancer’s cue was usable, establish whether the partner could recognise it in time to stop offering movement. To find out what guided the stop, look for an ending the dancer chose without the teacher signalling it too. In agreed practice, leave the moment to the dancer and ask the partner afterwards what they noticed. Either can still stop at any time.
 
 ### MDPE.27:5 - Archetypal Grounding
 
@@ -86,12 +86,12 @@ To assess the learner’s own cue or stop, distinguish what the learner supplied
 
 ### MDPE.27:8 - Common Anti-Patterns and How to Avoid Them
 
-| Misreading | Consequence and repair |
+| Question | What to check or do |
 | --- | --- |
-| Finish the phrase before honouring a stop. | Honour the present choice immediately and use the stopping action available. |
-| Release every contact instantly, whatever its role. | A lift or dependent lean needs its practiced disengagement. Obtain the technique before attempting the action if the pair lacks it. |
-| A good final shape proves the encounter ended. | Check whether the demand ceased, unwanted contact ended and each person had an onward choice. |
-| Rehearse the participant when the exit is missing. | Identify a usable route or have the responsible organizer address the obstacle. |
+| May I finish the phrase if my partner asks to stop now? | No. Honour the request immediately and use the stopping action available. |
+| Should all contact end at once? | Release unwanted contact as soon as bodily support permits. A lift or dependent lean needs its practised disengagement. Obtain the technique before attempting the action if the pair lacks it. |
+| Does a good final shape show that the encounter ended? | Not by itself. Check whether the demand ceased and unwanted contact ended. Separately, could each person move on as they wished? |
+| Can more rehearsal clear a blocked exit? | No. If a way out is needed, identify a usable route or have the responsible organizer address the obstacle. |
 
 ### MDPE.27:9 - Consequences
 

@@ -85,8 +85,8 @@ The PatternIDs RMP.1–RMP.12 give the methods stable addresses. The § column s
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 8 | [RMP.7 - Synthesize a Research Evidence Corpus](38-rmp-7---synthesize-a-research-evidence-corpus.md) |  Stable  | What does this body of evidence establish? Where do shared evidence, different targets or missing material limit the conclusion? | a compatible question, synthesis design, operations and actual history, relevant returns to RMP.1–RMP.6, and RMP.8 when another claim or use depends on the result |
-| 9 | [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](39-rmp-8---use-research-results-to-retain-or-revise-an-episteme.md) | Stable | Which claim or part of a model can we keep or revise? What evidence and limits does its user need? | analysis, criticism or synthesis from RMP.5–RMP.7 or another source, FPF accounts of epistemes and affected uses, and the criteria and authority for the intended use |
+| 8 | [RMP.7 - Synthesize a Research Evidence Corpus](38-rmp-7---synthesize-a-research-evidence-corpus.md) |  Stable  | What does this body of evidence establish? Where do shared evidence, different targets or missing material limit the conclusion? How many of the same people remain after selection? What can a count tell us without names? When would another study add enough precision (§4.4)? | a compatible question, synthesis design, operations and actual history, relevant returns to RMP.1–RMP.6, and RMP.8 when another claim or use depends on the result |
+| 9 | [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](39-rmp-8---use-research-results-to-retain-or-revise-an-episteme.md) | Stable | Which claim or part of a model can we keep or revise? Did the error also decide what got observed (§4.3)? What evidence and limits does the user need? | analysis, criticism or synthesis from RMP.5–RMP.7 or another source, FPF accounts of epistemes and affected uses, and the criteria and authority for the intended use |
 
 **Part V - Improve and Refresh Research Methods and Practice**
 
@@ -110,6 +110,8 @@ Start with the question that matters to the inquiry and the evidence you have. A
 If your task is to frame an inquiry yourself, begin here before reading a worked case. Start from an observation to explain or a decision in your own work. What could a different finding change in the explanation, in the decision or in how a recipient uses the result? Choose what to investigate, how far the evidence must reach and what it must distinguish. Work out how you could obtain or recover that evidence. Keep an earlier attempt if it shows those choices. Could the material you plan to collect fit two situations that require different answers? Would the observation be more likely in one than the other? If you already have a proposed answer, consider what evidence could defeat it. Use the methods below to repair a missing connection or explain why the original design suffices. A supplied question, unit or comparison remains available when the work is to apply or criticize it.
 
 **Could several studies agree for the wrong reason?** Before committing the first, try to explain how the same mistake could survive them all. [RMP.12](33-rmp-12---design-studies-that-can-challenge-one-another.md) helps you decide what to keep comparable and where the mistake would reveal itself. If the results are already in, [RMP.6 §4.6.1](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md#rmp6461---what-explains-agreement-or-disagreement) asks what the same analysis on different material, or different analyses on the same material, could establish.
+
+**Did both studies find this in the same people?** Ask who could enter each comparison. [What can a count of people hide](38-rmp-7---synthesize-a-research-evidence-corpus.md#rmp742---recover-distinct-contributions-before-counting-support)? If the question has changed, [reconsider the overlap after selection](38-rmp-7---synthesize-a-research-evidence-corpus.md#rmp744---perform-the-synthesis-the-question-permits). You may be able to answer without identifying anyone.
 
 If the available results leave part of the research question open, use FPF B.5, **Choose the Next Reasoning Contribution**, to identify what another contribution would add. [RMP.Reference:6](07-rmp-reference-6---pattern-relations-do-not-prescribe-a-resea.md) explains how to connect the research methods and when a change warrants revisiting earlier work.
 
@@ -146,7 +148,7 @@ A supplied result can support analysis, a credibility comparison or synthesis di
 - **Start with:** RMP.1 if monitoring and research remain confused. With a selected field design, start at RMP.3; with inherited material, start at RMP.4.
 - **Stop or return:** Report the supported observations and explain the limit on attribution. Use a qualified measurement result from the laboratory or another competent provider. Site access, use of community data and decisions about the environmental response depend on their respective permissions and responsibilities.
 
-1. **Check what the monitoring rule answers.** In the [ResidentStream-S17 application](44-rmp-application-2---app-rmp-02-residentstream-s17-salinity-a.md), sampling under an established threshold and response rule can finish with the requested monitoring result. If the question concerns the cause, ask what would distinguish road-salt transport, seasonality and sensor drift. The question and the work establish whether this is research, whoever performs it.
+1. **Check what the monitoring rule answers.** In the [ResidentStream-S17 application](44-rmp-application-2---app-rmp-02-residentstream-s17-salinity-a.md), sampling under an established threshold and response rule can finish with the requested monitoring result. For a possible cause, trace each account to what the residents would observe at a particular time and place. If only the instrument drifted, a suitable independent measurement of the same water could expose the discrepancy. To distinguish road-salt transport from a seasonal change, look for a comparable reach outside the proposed route and compare the changes during the same thaw. Check what else differs before attributing the contrast. The question and the work establish whether this is research, whoever performs it.
 2. **Relate the measurements to the design.** Given qualified measurement, safe access and suitable comparison periods, use RMP.3 to specify the site, period, hydrological conditions, sample and procedure. A laboratory can supply the measured value. The residents can then connect it to their site-period comparison.
 3. **Account for the missing thaw observation.** Suppose the reference reach becomes inaccessible during the informative thaw and observations downstream continue. Use RMP.4 to record the downstream observations, the missing site-period and why it was missed. A later dry-weather reference reading concerns different conditions. If the design needs the paired thaw observation, return that loss to RMP.2. Use the surviving record for any narrower claim it supports.
 4. **Report the pattern and the limit on its explanation.** With RMP.5, the residents may be able to describe the downstream pattern while its source remains open. They can finish with that finding. If a later matched observation could answer a remaining question, use RMP.6 to assess whether it is feasible and worth obtaining.
@@ -157,10 +159,10 @@ In the [historical application](45-rmp-application-3---app-rmp-03-factory-closur
 ### RMP-CORRECTION — Repair an analysis and return its consequence without discarding a suitable method
 
 - **Situation:** A completed analysis contains a calculation defect, and a later change in the observations may also challenge the method's fit.
-- **Question:** Is the defect in the computation or the method? Under what conditions would a comparison of methods answer a further question?
+- **Question:** Is the defect in the computation or the method? If the team now wants to estimate a different quantity, how can it decide whether to compare methods?
 - **First useful result or blocker:** A verified correction and any resulting change in the analysis or claim its users rely on. Under different conditions, the researcher may be able to select a method or explain which question about its suitability remains open.
-- **Start with:** [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md), using the actual difficulty and receiving conditions.
-- **Stop or return:** Keep the suitable method after repairing the computation. If conditions have changed, report a proposed comparison as a plan until results are available.
+- **Start with:** [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md), starting with the suspected error, the observations available and the quantity the result is meant to estimate.
+- **Stop or return:** Keep the suitable method after repairing the computation. If a new target or a change in the observations calls the method’s fit into question, report any proposed comparison as a plan until results are available.
 
 1. **Locate the calculation error.** In the [calculation application](46-rmp-application-4---app-rmp-04-retain-the-method-and-correct.md), the method for the independent observations 2, 4, 6 and 8 specifies sample variance with denominator `n−1`. The mean is 5 and the sum of squared deviations is 20. Dividing by `n` gives the reported 5. The specified denominator gives `20/3`. With RMP.4 the researcher can trace the computation and find the analyses that used it.
 2. **Correct and verify the affected result.** Use RMP.9 to repair the denominator and retain the method. With RMP.5, recalculate the affected analysis. With RMP.8, return any changed uncertainty or conclusion to those who relied on it. Inspect the corrected divisor. The known-answer check confirms the result on these data. Earlier analyses that did not use the faulty calculation retain their support.
@@ -185,7 +187,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [RMP.Reference:7 - Use question qualification and design selection together](08-rmp-reference-7---use-question-qualification-and-design-sele.md) (16 lines)
 - [RMP.Reference:8 - Connect operationalization and actual trace](09-rmp-reference-8---connect-operationalization-and-actual-trac.md) (12 lines)
 - [RMP.Reference:9 - Connect analysis and the credibility choice](10-rmp-reference-9---connect-analysis-and-the-credibility-choic.md) (8 lines)
-- [RMP.Reference:10 - Connect corpus synthesis and exact revision](11-rmp-reference-10---connect-corpus-synthesis-and-exact-revisi.md) (12 lines)
+- [RMP.Reference:10 - Connect corpus synthesis and exact revision](11-rmp-reference-10---connect-corpus-synthesis-and-exact-revisi.md) (14 lines)
 - [RMP.Reference:11 - Connect Method improvement and research consequences](12-rmp-reference-11---connect-method-improvement-and-research-c.md) (10 lines)
 - [RMP.Reference:12 - Conditions for a usable combined result](13-rmp-reference-12---conditions-for-a-usable-combined-result.md) (14 lines)
 - [RMP.Reference:13 - Architectural Rationale](14-rmp-reference-13---architectural-rationale.md) (19 lines)
@@ -209,27 +211,27 @@ Generated by the skill's splitter: one file per section, in reading order.
 ### Part I - Qualify the Question and Choose a Design or Stop
 
 - [RMP.1 — Decide Whether a Question Needs Research and When to Stop](31-rmp-1-decide-whether-a-question-needs-research-and-when-to-s.md) (388 lines)
-- [RMP.2 — Choose a Criticism-Bearing Research Design or Stop](32-rmp-2-choose-a-criticism-bearing-research-design-or-stop.md) (385 lines)
-- [RMP.12 - Design Studies That Can Challenge One Another](33-rmp-12---design-studies-that-can-challenge-one-another.md) (155 lines)
+- [RMP.2 — Choose a Criticism-Bearing Research Design or Stop](32-rmp-2-choose-a-criticism-bearing-research-design-or-stop.md) (397 lines)
+- [RMP.12 - Design Studies That Can Challenge One Another](33-rmp-12---design-studies-that-can-challenge-one-another.md) (187 lines)
 
 ### Part II - Operationalization and Research Trace
 
 - [RMP.3 - Operationalize the Research Design without Replacing the Question](34-rmp-3---operationalize-the-research-design-without-replacing.md) (244 lines)
-- [RMP.4 - Preserve a Criticism-Ready Research Trace](35-rmp-4---preserve-a-criticism-ready-research-trace.md) (278 lines)
+- [RMP.4 - Preserve a Criticism-Ready Research Trace](35-rmp-4---preserve-a-criticism-ready-research-trace.md) (280 lines)
 
 ### Part III - Analyze Claims and Choose Credibility Work
 
-- [RMP.5 - Analyze and Criticize the Research Claim under Its Method](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md) (265 lines)
-- [RMP.6 - Choose a Credibility Test That Bears on the Research Claim, or Answer without New Testing](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md) (289 lines)
+- [RMP.5 - Analyze and Criticize the Research Claim under Its Method](36-rmp-5---analyze-and-criticize-the-research-claim-under-its-m.md) (285 lines)
+- [RMP.6 - Choose a Credibility Test That Bears on the Research Claim, or Answer without New Testing](37-rmp-6---choose-a-credibility-test-that-bears-on-the-research.md) (291 lines)
 
 ### Part IV - Synthesize Evidence and Revise the Exact Contribution
 
-- [RMP.7 - Synthesize a Research Evidence Corpus](38-rmp-7---synthesize-a-research-evidence-corpus.md) (215 lines)
-- [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](39-rmp-8---use-research-results-to-retain-or-revise-an-episteme.md) (274 lines)
+- [RMP.7 - Synthesize a Research Evidence Corpus](38-rmp-7---synthesize-a-research-evidence-corpus.md) (296 lines)
+- [RMP.8 - Use Research Results to Retain or Revise an Episteme's Claims and Return Bounded Evidence](39-rmp-8---use-research-results-to-retain-or-revise-an-episteme.md) (302 lines)
 
 ### Part V - Improve and Refresh Research Methods and Practice
 
-- [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md) (236 lines)
+- [RMP.9 — Decide Whether and How to Improve Research Methods and Practice](40-rmp-9-decide-whether-and-how-to-improve-research-methods-and.md) (248 lines)
 
 ### Part VI - Reconstruct Practice and Explain Method History
 
@@ -243,7 +245,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [RMP.Application:3 - APP-RMP-03 — Factory-closure historical transfer probe](45-rmp-application-3---app-rmp-03-factory-closure-historical-tr.md) (15 lines)
 - [RMP.Application:4 - APP-RMP-04 — Retain the Method and correct its research consequence](46-rmp-application-4---app-rmp-04-retain-the-method-and-correct.md) (13 lines)
 - [RMP.Application:5 - APP-RMP-05 — Should a second approver reduce customer waiting?](47-rmp-application-5---app-rmp-05-should-a-second-approver-redu.md) (147 lines)
-- [RMP.Application:6 - Restore a service while investigating an unresolved mechanism](48-rmp-application-6---restore-a-service-while-investigating-an.md) (16 lines)
+- [RMP.Application:6 - Restore a service while investigating an unresolved mechanism](48-rmp-application-6---restore-a-service-while-investigating-an.md) (18 lines)
 - [RMP.Application:End](49-rmp-application-end.md) (2 lines)
 
 ### Research Method Practice Principles Framework Sources and Edition Notes

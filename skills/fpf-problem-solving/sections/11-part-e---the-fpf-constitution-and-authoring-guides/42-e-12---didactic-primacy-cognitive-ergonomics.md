@@ -44,7 +44,7 @@ Every key assurance episteme or publication, such as an assurance case or proof 
 *   **Content:** It **MUST** answer: *"How does this level of formal assurance help the agent understand the problem better or make a more reliable decision?"*
 *   **Purpose:** The author explains what the formal assurance helps the user understand or decide. An empty or perfunctory rationale indicates that the assurance work may be an exercise in formalism for its own sake.
 
-Name the decision the assurance makes possible. To claim that the work now takes less effort, compare the work required at comparable correctness, including preparation or help that the job calls for.
+Name the question or decision the assurance helps with. Trace the argument back to assumptions the user can check or state as conditions for this job. Set aside the support whose value is in question. What can the user still justify by other means? Show what becomes possible or more reliable with this support, even when the eventual choice stays the same. To claim that the work now takes less effort, compare the work required at comparable correctness, including preparation or help that the job calls for.
 
 > **The "So What?" Test for Managers**
 >
@@ -56,7 +56,7 @@ Name the decision the assurance makes possible. To claim that the work now takes
 
 Use this inquiry when the working result gives reason to examine what a passage or workflow asks of its intended reader. Difficulty can be visible as delay, an unsuccessful attempt, excessive work or a fluent answer to a different question. A workload report or a smooth performance can justify looking closer. Establish what the reader was actually doing before attributing a cause.
 
-1. **Recover the working question.** Read the recipient's commission beside the task they actually received. Identify who had to decide or explain what, which objects and conditions mattered, and which choices the instructions or ordinary help already supplied. Follow the difference to its consequence for the intended work.
+1. **Recover the working question.** Read the recipient's commission beside the task they actually received. Identify who had to decide or explain what, which objects and conditions mattered, and which choices the instructions or ordinary help already supplied. Follow the difference to its consequence for the intended work. If the author used a model, work back from a claim or choice the reader must justify. What distinction in the work could change it or its grounds? Follow that feature through the modelling assumptions and the author’s explanation. Check related features together where the conclusion depends on their combination. Read that explanation back, using only what readers can identify, measure or do in their own situation. Compare each step with the intended method. Where the original derivation is unknown, distinguish a possible interpretation from what the source establishes.
 
    Preserve the relevant assurance and control conditions. If the suspected demand cannot change a worthwhile result, C.11.DUA can justify stopping the inquiry at that limit.
 2. **Inspect the initial attempt before explaining.** Retain what the reader understood and did with the published passage, task inputs and ordinary permitted support. Include a successful answer to a different task when it helps locate the change of question.
@@ -64,7 +64,7 @@ Use this inquiry when the working result gives reason to examine what a passage 
    Distinguish an implicit condition, a missing stated prerequisite and an unavoidable subject question.
 
    Choose the inquirer for this question; profession, competence, assignment and amendment authority remain distinct.
-3. **Compare an alternative for the original use.** Make a condition explicit, remove an unnecessary demand or restore the decision the reader was commissioned to make. Distinguish a change to the wording or help from a change to the work assigned.
+3. **Compare an alternative for the original use.** Look for an operation the reader already uses on this material. What does it let the reader establish or change? Try to reach the required inference through that operation (EXD.3 §4.1.1). If a new operation is necessary, show how to perform it and when to use it. Make a hidden condition explicit, remove an unnecessary demand or restore a choice the reader was commissioned to make. What could the recipient conclude or do on the earlier grounds? Which of those choices can the new grounds rule out, and which new choices do they justify? Distinguish a change to the wording or help from a change to the work assigned.
 
    Keep the commissioned task, ordinary prerequisites and assurance requirements constant when comparing expressions. If the previous assignment asked for a different result, record that difference and judge the repaired assignment against the original commission. Use F.19 on the connected passage. When considering a shorter entry to a pattern or Reference, compare what the same kind of reader can find, justify and adapt by each route. Include the effort of retrieving a missing explanation. For independent use after instruction, observe a later attempt with the aids the work permits. Leave the choice of method open when selecting it is part of the claim.
 
@@ -116,7 +116,7 @@ A second attempt after explaining the list can support only a qualified assisted
 | **Supports FPF's Core Mission:** The Rationale Mandate and HF-Loop give authors and reviewers ways to challenge formalism that does not help users reason. | **Introduces "Softer" Concepts:** Cognitive load and rationale quality are less quantifiable than formal proofs. *Mitigation:* choose a method appropriate to the actual inquiry and report only what its observations/comparison support; the HF-Loop label supplies no psychometric or causal result. |
 | **Makes inquiry responsibility explicit:** Name the reader's question, a competent reviewer and the applicable amendment authority separately. Naming a profession as an example grants no formal decision-making authority. | - |
 | **Supports Early Correction:** An HF-Loop review can identify excessive complexity and propose corrections before users become frustrated and abandon the framework. | - |
-| **Supports bounded correction:** Inquiry can yield a repair, no change or a precise evidence limit. | A reading comparison costs reader time; select it only where its attainable result can improve the receiving use. |
+| **Supports bounded correction:** Inquiry can yield a repair, no change or a precise evidence limit. | A reading comparison costs reader time; allow for it when a reading comparison is required. For an optional comparison, ask what it could improve in the receiving work. |
 
 ### E.12:8 - **Rationale**
 

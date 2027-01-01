@@ -159,7 +159,7 @@ The candidate pattern use, the earlier result episteme, a later reliance relatio
 
 #### E.11.PUR:4.3 - Coordination without forced order
 
-For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Two uses in the right order can concern different versions of the object. The order answers the sequencing question. Version compatibility can decide whether the resulting conclusion is usable. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
+For a question about sequence, state the candidates, whether they are unordered, partially ordered or totally ordered, the reason for any precedence, and the stop boundary. For a question about their joint use, follow each required contribution into the same decision or work and check that the contributions can serve together under its conditions. Match the subject, version, conditions and time of each result to the next use. Could producing one input consume a resource or alter the evidence needed for another? Work back from when each contribution is needed. Try fitting the operations into the participants’ available time together, counting any shared capacity only once. For a choice due before a reply, work back from each possible answer to the preparations that could still support it. Include silence where possible. For a guarantee, try eliminating preparations that fail under any of those possibilities. Find one that leaves a feasible continuation throughout. Check each later choice with the information available to whoever must make it (E.11.FIND §4.5). For a claim about completed work, check which contributions the participants actually used together. Two uses in the right order can still concern incompatible versions. Retain the rationale and any established ordering relations in an addressable account when a later use needs them.
 
 ```text
 PatternUseOrderingModeValue = unordered | partialOrder | totalOrder
@@ -243,16 +243,16 @@ A changed closure can change readiness without changing the prospective dependen
 3. Inspect all five fit aspects. In ordinary use, keep them in one compact rationale. Under `relianceBearing`, materialize five separate findings and one applicability finding.
 4. Establish the aggregate applicability under `4.1`. A known `misfit` ends the applicability inquiry for that candidate under the inspected conditions.
 
-   If the aggregate is `insufficientBasis`, obtain missing information only when an attainable answer can change a worthwhile continuation; otherwise return the missing-basis boundary.
+   If the aggregate is `insufficientBasis`, make any required checks. For further inquiry, weigh what an attainable answer could add to the finding, its grounds or the decision against the full cost. State what remains unresolved.
 
    State the aggregate separately when the current question needs it. If step 5 supports a recommendation, include it there; when a reliance-bearing applicability finding exists, the two result values agree.
-5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the receiving decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
+5. Compare continuing with the available results, a sufficient single use and any feasible combination that could make a difference to the required finding or decision. For advice about the whole undertaking, compare the value and burden of each complete way. Use C.11.DUA when the comparison is unclear. If continuing as at present serves best, finish without a positive recommendation. An expected result still has to be obtained.
 6. Check whether each contribution is available or still to be obtained.
 7. Establish the ordering the receiving work needs under §4.4. When the commission concerns a combined result, use the rationale to explain how the contributions fit that result, including any joint condition the ordering leaves open. Retain the rationale and ordering relations in addressable form where needed.
 
    For prerequisiteResult, name exact required content, the selected supplier-use basis and its expectation.
 
-   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result before requiring another use.
+   Assess readiness separately from precedence. When a continuation depends on a prerequisite result, check whether an actual result and its basis satisfy the receiving conditions. Reuse an adequate earlier result where it suffices. Check separately any fresh or independent work owed (§4.2.1).
 8. Return the applicability judgement, recommendation, reused result or coordination to its intended recipient in a form that recipient can use. When that is what the recipient asked for, the work can finish here. If a wider commission remains, apply the result in that work and obtain the remaining contributions. When a premise is missing, distinguish the work it prevents from work that can proceed.
 
    If proceeding without a new use serves best, existing obligations remain in force. A separate refusal document is unnecessary.
@@ -289,7 +289,7 @@ Separate G.11 assertions state edition, telemetry, currentness-window, and decay
 
 A team considering a high-cost pump test is asked whether its causal model gives it grounds to expect the proposed intervention to work. C.28 can supply that assessment. A separate decision concerns Friday's use of the rig. A.21 can assess the test against an applicable gate profile. Permission to use the rig depends on the governing rule, who is authorized and when the permission is effective. The causal question can arise before anyone has established an actual C.22.PFR Problem.
 
-For advice on the model, recommend C.28 and give its qualified result. For a decision about running the test, even a favourable model assessment and a passed gate are compatible with the operator's permission taking effect on Thursday or only on Monday. Establish the assessment and permission required for the same test and whether each will apply when the test runs on Friday. A standing rule may already authorize the operator without a separate gate. If an authority must decide and can check the test arrangements while the model is being assessed, the inquiries can overlap. If the decision requires the assessment, allow time to act on it.
+For advice on the model, recommend C.28 and give its qualified result. For a decision about running the test, even a favourable model assessment and a passed gate are compatible with the operator's permission taking effect on Thursday or only on Monday. Establish the assessment and permission required for the same test and whether each will apply when the test runs on Friday. A standing rule may already authorize the operator without a separate gate. If an authority must decide and can check the test arrangements while the model is being assessed, the inquiries can overlap. If the decision requires the assessment, allow time to act on it. If the rig must be booked before the answer, check what reservation would still allow the test on Friday if approved and what to do if approval is refused or delayed.
 
 For a local, reversible recommendation with no later reliance, the team can explain the fit and its decision in the working conversation. A recommendation to obtain both results gives the team a way to proceed. The decision to run the test depends on the results it actually obtains.
 
@@ -392,7 +392,7 @@ The score rose while the time to a useful result worsened. Keep the historical s
 
 | Misuse | Why it fails | Repair |
 | --- | --- | --- |
-| Recommend before aggregating fit | A partial match is overread as selection. | Apply the aggregate rule in `4.1`: a known `misfit` settles inapplicability even when another aspect is unresolved. Obtain missing information only when its answer can change a worthwhile continuation. |
+| Recommend before aggregating fit | A partial match is overread as selection. | Apply the aggregate rule in `4.1`: a known `misfit` settles inapplicability even when another aspect is unresolved. Complete any checks still due. For optional inquiry, try using what you have. Where would you have to guess? Compare what one check or several together could establish with what they would cost. If you cannot yet say what to check, consider a short investigation of that gap (C.11.DUA §4.2). |
 | Rank every candidate | A scalar order hides complements and incomparable results. | Use unordered or partial coordination when that matches the current relation. |
 | Use sequence as WorkPlan | Pattern-use relations acquire dates, resources, and work authority that no such relation establishes. | Create an A.15.2 WorkPlan only when intended work is current. |
 | Confuse dependency with readiness | A known unmet prerequisite is denied as a dependency, or an expectation is treated as achieved. | Establish the prospective directed constraint under §4.4. For the separate readiness claim, identify the actual result and its basis. Reuse an adequate earlier result before repeating work. |
@@ -414,7 +414,7 @@ A set of candidate pattern uses can be unordered, partially ordered, or totally 
 
 A prerequisite-result edge can be established from the required content and selected supplier basis before the result exists. The actual result and its category-correct basis are required for current readiness, including through a reusable earlier result. A PUA closure finding makes that basis addressable when a named later reliance needs it.
 
-The alternative enabled-only edge would leave the known planning dependency unstated. This preserves graph structure without turning every explanation into a chain or minting a generic result relation.
+When one use requires a result from another, show that dependency as soon as you can justify it under §4.4. Waiting until the dependent work could start would hide the need to arrange the first contribution. For instance, planners can allow time for the test that must supply a finding, even while the result is unknown. Uses with no such order can remain unordered.
 
 Result reuse answers another question: whether an already obtained answer still serves the present concern. The direct result pattern supplies that comparison; A.10 supplies any later reliance account; and G.11 supplies currentness when it matters. Keeping those contributions separate avoids both duplicate work and a generic reuse relation that would hide why the result remains applicable.
 

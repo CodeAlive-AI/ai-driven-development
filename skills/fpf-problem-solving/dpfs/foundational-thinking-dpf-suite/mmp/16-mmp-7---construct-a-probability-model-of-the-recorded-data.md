@@ -16,7 +16,7 @@ You need conditional probability and sums over alternatives; continuous cases al
 
 ### MMP.7:2 - Problem
 
-The distribution of a subject property and the distribution of its records can differ. Selection changes which cases appear. Coarsening combines several possible values into one report. A common influence makes observations dependent. These transformations remain part of the inference even when a dataset presents every row in the same format.
+The distribution of a subject property and the distribution of its records can differ. Selection changes which cases appear. Coarsening combines several possible values into one report. Observations can be independent at each fixed value of a shared influence and dependent when that influence varies between groups of observations. These transformations remain part of the inference even when a dataset presents every row in the same format.
 
 A formula such as independent errors around a predicted value makes assumptions about those transformations. If those assumptions remain implicit, more data and more accurate computation can reinforce a mistaken interpretation.
 
@@ -28,7 +28,7 @@ The difficulty is to construct the law of the observations from the modeled subj
 | --- | --- |
 | Target population and included cases | A result about reported cases may require a selection model before it describes the target population. |
 | Retain or remove unobserved quantities | Keeping them can clarify construction; summing or integrating them out can simplify computation. |
-| Separate and shared influences | Conditional independence can hold while observations remain dependent after a shared influence is removed. |
+| Separate and shared influences | Averaging a joint law over one shared quantity can induce dependence even when the conditional law factors. |
 | Rich observation model and obtainable information | Extra parameters can represent real effects while leaving the desired answer less identifiable. |
 | Probabilistic answer and sufficient conditional answer | A likelihood can be useful before choosing an estimator or a prior. A bound may settle the action. |
 
@@ -42,7 +42,7 @@ State what the answer concerns: a rate in a population, a property before measur
 
 Describe one complete outcome of the observing procedure. It may contain a value and an inclusion flag, a duration and a timeout flag, or several related readings. The mathematical outcome space must distinguish every report the procedure can produce that affects the inference.
 
-State what the observation plan fixes. Following a known cohort produces information about excluded cases that a sample drawn only from submitted reports may lack. Stopping after a specified time, after a specified number of records, or after an event can produce different data laws. Recover the plan that produced the records before treating any count as fixed.
+State what the observation plan fixes. Following a known cohort produces information about excluded cases that a sample drawn only from submitted reports may lack. Stopping after a specified time, after a specified number of records, or after an event can produce different data laws. Trace a candidate case from eligibility through selection to what would be recorded. For a proposed plan, try histories on which different stopping rules would stop at different points. For an existing file, check the stopping instruction against the run history or other evidence of how the run ended. If several plans fit, carry their differences into the calculation before treating any count as fixed.
 
 #### MMP.7:4.2 - Construct the joint law from the modeled dependencies
 
@@ -50,9 +50,9 @@ Introduce variables for the quantities used by that procedure. Explain their dom
 
 `p_theta(z,o) = p_theta(z) k_theta(o given z).`
 
-Each factor needs an interpretation. The first describes variation in the subject under the stated conditions; the second describes how the procedure records it. A deterministic recorder assigns probability one to its specified output and zero to the other outputs. This accommodates rounding and threshold reports as well as random response or selection.
+Each factor needs an interpretation. The first describes variation in the subject under the stated conditions; the second describes how the procedure records it. For a deterministic recorder, fix all its inputs. It then assigns probability one to its specified output and zero to the others. If z leaves an input open, average over that input given z when its law is available (§4.3), or keep it explicit. This accommodates rounding and threshold reports as well as random response or selection.
 
-Use a sequence of conditional laws when more stages matter. Multiplication follows the chain rule. Omitting a variable from a conditional law asserts that, given the retained variables, it does not change that law. Make that assumption from the modeled relation; separate rows in a file provide no independence argument.
+Use a sequence of conditional laws when more stages matter. Multiplication follows the chain rule. If you use **the same law** after dropping a conditioning variable, show why it is unchanged across the values of that variable still possible. Otherwise derive the new law by averaging over those values given the information retained (§4.3). Separate rows in a file give no grounds for independence.
 
 Keep an unknown fixed parameter as unknown. Give it a probability distribution only when that additional modeling choice is justified for the intended inference. A shared but unknown calibration offset can remain a parameter in a joint likelihood. A distribution over possible offsets supports a different, explicitly extended model.
 
@@ -62,33 +62,47 @@ The general operation averages the chance of an observed event over the underlyi
 
 `P_theta(O in B) = integral K_theta(B given z) P_theta(dz).`
 
-Here P_theta(dz) means averaging with the probability law of Z: a weighted sum for discrete cases or an integral for continuous ones. A deterministic recorder O=g(Z) has K equal to one when g(z) lies in B and zero otherwise. This constructs its output law even when the joint pair (Z,O) has no ordinary joint density, as with O=Z for a continuously varying Z.
+To average over the law P_theta of Z, use a weighted sum for discrete cases or an integral for continuous ones. A deterministic recorder O=g(Z) has K equal to one when g(z) lies in B and zero otherwise. This constructs its output law even when the joint pair (Z,O) has no ordinary joint density (§5).
 
 When the masses or densities used in :4.2 are available, the same averaging operation gives the mass or density for an individual report. For discrete unobserved alternatives, sum:
 
 `p_theta(o) = sum_z p_theta(z) k_theta(o given z).`
 
-For continuous alternatives, integrate the product of the subject density and the recording factor. A report produced exactly when Z lies in a fixed set A has recording factor one inside A and zero outside; its probability reduces to the integral of the density over A. If the procedure chooses which set to report, retain that choice in k_theta(A given z).
-
-For example, let Z be equally likely to be 0 or 1. A truthful recorder reports {0,1} always when Z=0 and with probability 1/2 when Z=1; otherwise it reports {1}. The probability of receiving {0,1} is `1/2 + (1/2)(1/2) = 3/4`, although the probability that Z lies in {0,1} is one. The recording factor makes the difference.
+For continuous alternatives, integrate the product of the subject density and the recording factor. A report produced exactly when Z lies in a fixed set A has recording factor one inside A and zero outside. Its probability reduces to the integral of the density over A. If the procedure chooses which set to report, retain that choice in k_theta(A given z). Merely checking that A contains z can overlook the other truthful reports the procedure could have chosen (§5).
 
 For an individually observed continuous value, use a density with respect to the stated measurement convention. A point density and the probability of an interval have different meanings.
 
-When inclusion in the dataset is itself a condition of sampling, retain its normalization. If Z has density or mass p_theta(z), and s_theta(z) is its probability of inclusion, the included-case law is:
+**Which quantity was selected, and which did you see?** If sampling supplies an included case, let S=1 denote inclusion. For a subject value Z with probability mass or density p_theta(z) and inclusion probability s_theta(z) given z, its law among included cases is
 
 `p_theta(z given included) = p_theta(z) s_theta(z) / P_theta(included).`
 
-The denominator is obtained by summing or integrating the numerator over all admitted z and must be positive. If it depends on theta, dropping it changes the inference. The number included can itself inform theta. Condition on that count when the design fixes it or when justified for the intended inference. When the counts or identities of excluded cases are also observed, include that information in the joint outcome instead of silently discarding it by conditioning. Section :5.1 shows the change.
+The denominator sums or integrates the numerator over z and must be positive. Divide by it even when it is constant in theta. The conditional law then has total probability one. For likelihood ratios at a fixed record, a positive factor common to the parameter values compared can cancel (§4.4). If the record instead gives a noisy reading Y, derive the joint law of **that reading and inclusion**. For a density or mass use
 
-Keep shared influences shared during elimination. For observations conditionally independent given an unknown B, integrating one joint product over B generally differs from multiplying separately integrated factors. The latter construction assigns a fresh B to each observation. Use it only when that is the observing arrangement.
+`p_theta(y given S=1) = p_theta(y,S=1) / P_theta(S=1).`
+
+Start with the unselected joint contribution `p_theta(z) p_theta(y given z)`. Multiply by the probability of inclusion given both z and y, then sum or integrate over hidden z to get the numerator. If inclusion is independent of Y given z, the multiplier is s_theta(z). If the instrument selects exactly when Y lies in a set A, the multiplier is one for y in A and zero elsewhere. Applying s_theta(z) as well would count selection twice.
+
+Recover what the sampling plan fixed (§4.1). A given number of independent draws from included cases yields the product of their conditional laws. For a known cohort or observed stopping history, first model the joint report, including the flags, counts or identities that were observed. Conditioning away a random count can lose evidence about theta (§5.1).
+
+**What varies together?** For any shared fixed parameter, use a single value throughout the joint law. If the model instead draws one B for a group and the readings are independent given B, multiply their conditional factors first. Average the product once over the law of B for that group. Multiplying the averages would model fresh independent draws. For a contrast, first check whether the shared term cancels in the quantity requested. For a prediction, establish whether the next reading shares the earlier offset. For a shared random B, average the next reading's conditional law over the distribution of B given the earlier records. For an independent recalibration, use the new offset law.
 
 #### MMP.7:4.4 - Connect the law to inference and prediction
 
-When the observation laws have a common probability-mass or density representation, insert the recorded outcome o into p_theta(o). As a function of theta, this gives a likelihood, up to a factor independent of theta. It need not sum or integrate to one over theta. Estimation or a posterior distribution requires the chosen inferential method and its assumptions; the observation law is the input to that work.
+When the observation laws have a common probability-mass or density representation, insert the recorded outcome o into p_theta(o). As a function of theta, this gives a likelihood, up to a positive factor independent of theta. It need not sum or integrate to one over theta. Estimation or a posterior distribution requires the chosen inferential method and its assumptions (MMP.13). The observation law is the input to that work.
 
-Before drawing an inference, check whether the recording rule admits the received report for any parameter value. A continuous reading can be admitted even though its single-point probability is zero; determine admissibility from the modeled observation mechanism and the cases it permits. If no admitted case produces the report, return the conflict and locate which assumptions or recording steps need reconsideration, using C.16.IR:4.4. For example, a fixed signal with one fixed additive offset and one unchanged threshold must produce identical bits on repetition. A mixed sequence contradicts that joint account. It cannot be repaired by fitting a different signal within the same family.
+**Can you omit the recording mechanism for this inference?** Compare the likelihood of the actual record, including the pattern of missing values, with the proposed shorter likelihood. To preserve all likelihood ratios, check that the shorter likelihood is a positive constant times the full one across the parameter values compared. This includes agreement on which values give zero.
+
+One sufficient case is *realised missing at random* with distinct parameters. For the observed missingness pattern and the values actually seen, suppose every possible completion gives that pattern the same probability at each fixed recording parameter. Then this factor comes outside the sum or integral over completions. If the recording and subject parameters can vary independently and the factor is positive, it cancels in ratios comparing subject parameters at that recording parameter. If this argument fails, check the joint likelihood directly. Even when the ratios agree, prediction of the next pattern or repeated-sampling performance can require the recording law.
+
+Before drawing an inference, check whether the recording rule admits the entire received report for at least one parameter value and one compatible history. A continuous reading can be admitted even though its single-point probability is zero. Determine admissibility from the modeled observation mechanism and the cases it permits. If no admitted case produces the report, return the conflict and locate which assumptions or recording steps need reconsideration, using C.16.IR:4.4. A deterministic rule gives the same output whenever all its inputs repeat. Different outputs then rule out a model that requires those inputs to be identical on every repetition (§5).
 
 Identify how the requested quantity depends on theta or on a future outcome. Two parameter settings can induce the same law for every possible record while assigning different values to the target. Constructing such a pair shows that this observation model cannot identify that distinction. C.16.IR supplies the corresponding compatible-case reasoning; numerical fitting alone cannot resolve it.
+
+**What can still be decided?** With a known law of the records, consider the target over **all** joint laws that produce it under the stated assumptions. For finite cases, give each allowed subject–report pair a nonnegative probability. Sum over subject cases for each report and equate the sum to that report's probability. Impose the recording rule and any other restrictions, including common parameters across reports. No solution means the assumptions conflict. With solutions, minimize and maximize the target over them or bound it in the direction that matters. To claim endpoint values, exhibit laws that attain them. Keep track of excluded endpoints when the decision uses equality.
+
+For a binary result that is either reported truthfully or missing, add the probability of a reported success to the probability of a missing result multiplied by the success rate among missing cases. This gives the overall success rate. Use zero for the missing contribution if none are missing. Without further restrictions, assigning all missing cases to failure or all to success attains both limits. If the procedure or the subject law restricts the assignments, rederive the limits. When the question compares two actions, use the same law for both. A bound on their difference across admissible laws can settle the choice even when their separate ranges overlap or neither total is known (MMP.22 §4.5).
+
+A finite sample usually leaves the record law itself uncertain. Use MMP.13 to account for sampling when drawing population conclusions. A known count in a fixed cohort can settle a question about that cohort directly.
 
 For a future record, specify whether its recording procedure is the same. For the underlying population quantity, return through the subject law rather than interpreting a selected-case rate as the population rate. A proposed intervention requires its changed relations under C.28; changing a predictor value in a fitted association is insufficient when the intervention changes how the data arise.
 
@@ -101,6 +115,12 @@ When the inclusion rule, timeout, shared calibration or receiving question chang
 A simulation can check whether the formula reproduces the behavior of the recorder under the model. An available observation can challenge those assumptions; selected domain assurance determines which empirical comparison is worth performing. C.11.DUA helps choose between further observation, a conditional answer and acting with remaining uncertainty. Preserve a sufficient result without demanding another dataset merely because an influence remains unknown.
 
 ### MMP.7:5 - Archetypal Grounding
+
+**Which reports can the recorder produce?** If a device copies a continuous value Z exactly, the pair (Z,O) lies on the diagonal O=Z. That line has zero area, so the pair has no ordinary two-dimensional density. Section 4.3 still gives the probability of any report set B. It is the probability that Z lies in B.
+
+Now let Z be equally likely to be 0 or 1. A truthful recorder always reports {0,1} for Z=0. For Z=1 it reports {0,1} half the time and {1} otherwise. The chance of receiving {0,1} is `1/2 + (1/2)(1/2) = 3/4`, although the chance that Z lies in {0,1} is one. The choice of report matters.
+
+**When do two different bits contradict a model?** Suppose a device compares the same fixed signal plus a constant offset directly with an unchanged threshold. It uses a fixed rule at equality and there is no other source of variation. Every choice of the signal and offset gives a constant sequence, so mixed bits exclude the entire family (§4.4). If each reading also has independent noise of either sign, a signal plus offset at the threshold can give both bits. Check what enters the comparison before ruling out the signal.
 
 #### MMP.7:5.1 - Infer a success rate from a selectively submitted log
 
@@ -116,11 +136,13 @@ The event variable Y is success or failure. The recording flag R says whether th
 
 The included-case success probability is `q = p / [p + (1-p)/4] = 4p/(1+3p)`. If the observed fraction of successes is 1/2, the likelihood estimate of q is 1/2, and transforming it gives `p_hat = q_hat/(4-3q_hat) = 1/5`. Sampling uncertainty remains; this calculation corrects which rate is being estimated.
 
-Exactly half of the sampled entries report success. Under this sampling and reporting model, that fraction estimates the success probability among logged attempts. The corresponding estimate among all attempts is one fifth. If the failure-reporting probability is unknown, several combinations of that probability and p can produce the same q. The log alone then leaves the population rate unresolved.
+Suppose instead that a failure is logged with an unknown probability `0 < r ≤ 1`. Then `q=p/[p+r(1-p)]`. If we knew the **law** gave q=1/2, solving for p would give `p=r/(1+r)`. Every rate in `(0,1/2]` is possible, and none outside that interval. Observing half successes in a finite sample does not impose this upper bound. Even at p=3/4 and r=1, a sample of two has a positive chance of one success.
 
-Now the procedure changes: a register names a fixed cohort of N attempts and links each submitted report to its attempt. Model those attempts as independent, each with the same success probability p, retaining the stated reporting rule. Since every success is reported, an unreported attempt is a failure. If there are k success reports, the likelihood for p is proportional to `p^k (1-p)^(N-k)`; the failure-reporting factors do not depend on p. For a nonempty registered cohort, k/N is the exact fraction of successful attempts. It is also the likelihood estimate of the common success probability p. Conditioning only on reported entries would throw away information the revised procedure provides.
+Now a register names a fixed cohort of N independent attempts, each with the same success probability p, and links every submitted report to its attempt. Since every success is logged, each unreported attempt is a failure. For N positive, k success reports give the cohort's success fraction k/N exactly.
 
-This is a change in the team's observing method. A.3.2.DE explains the changed recording rule; C.32.MWA.PP connects that contribution to the performers and support available to carry it out. To decide whether to introduce the register, consider what knowing the cohort fraction and improving the estimate of p would change in the team's work.
+With the original failure-reporting probability 1/4, the likelihood for p is proportional to `p^k (1-p)^(N-k)`. Its maximum is at k/N for `0 ≤ p ≤ 1`. If failures are logged independently with probability r(p) depending on p, include `r(p)^j (1-r(p))^(N-k-j)` for j logged failures. This can move the maximum while leaving the cohort fraction unchanged. Analyzing just the submitted entries loses the information in the register.
+
+This is a change in the team's observing method. Use A.3.2.DE to describe the proposed rule for the people who must decide whether to introduce it. Show how to match each report to a single attempt in the register and count each success once. Could an attempt succeed without leaving a matching report? Check how the procedure ensures coverage or compare the log with an independent account of outcomes for the cohort. Where coverage is uncertain, qualify the inference from missing reports. Use C.32.MWA.PP to compare who can carry out and support the two recording procedures. To decide whether to introduce the register, consider what knowing the cohort fraction and any gain in estimating p would change in the team's work.
 
 #### MMP.7:5.2 - Preserve a common influence across readings
 
@@ -128,7 +150,7 @@ Two sensors measure quantities x1 and x2 with one shared calibration offset b. T
 
 For the difference, `Y1-Y2=x1-x2+E1-E2`: the offset cancels. Its error variance is `2 sigma^2`. A measurement of the difference can therefore be useful while either absolute value remains uncertain.
 
-For repeated measurements of one x, suppose an additional justified model describes the common offset as a zero-mean random variable B with variance tau squared, independent of the errors. The average of n readings has variance `tau^2 + sigma^2/n`. Integrating a separate offset for every reading would incorrectly produce `(tau^2+sigma^2)/n`. Repetition reduces independent noise but leaves this common calibration contribution.
+For repeated measurements of one x, suppose a common random offset B has mean zero and variance `tau^2` and is independent of the errors. Each pair of distinct readings has covariance `tau^2` because only the offset varies in common. The average still contains B once, while its independent noise has variance `sigma^2/n`. Its total variance is therefore `tau^2 + sigma^2/n`. Drawing a fresh independent offset for each reading would give `(tau^2+sigma^2)/n`.
 
 If the instrument is independently recalibrated before every reading, the arrangement changes. A separate-offset model can then be appropriate. The governing operation is to trace which influences are shared and preserve that sharing in the probability construction.
 
@@ -140,7 +162,7 @@ An event at time t before c contributes the density `lambda exp(-lambda t)`. A t
 
 With completions at times 1 and 2 and one timeout at 4, `S=7` and `m=2`. Maximizing this illustrative likelihood gives `lambda_hat=2/7`. Treating the timeout as a third event instead gives 3/7; dropping it gives 2/3. The flag determines which operation is correct.
 
-If only completed trials enter a database and neither the number nor identities of timed-out trials are available, the time of a sampled completion has a conditional density. For a fixed number of such independent observations, divide the event density by `1-exp(-lambda c)` on the interval before c. For counts recorded over a fixed period, check what their law contributes too. A changed recording rule changes the model even when the stored times look the same. The exponential assumption is dispensable: a different duration law supplies its own event density and tail probability.
+If the sample consists of a fixed number of independent draws from completed trials, use the density before c divided by `1-exp(-lambda*c)`. For the two times 1 and 2 with c=4, the derivative of the log likelihood is `2/lambda - 3 - 8/(exp(4*lambda)-1)`. It is negative at 2/3. Even under this changed design, merely deleting the timeout from the first calculation misses the estimate. If the count over a fixed period is also known, check what its law contributes. Another duration law supplies its own event density and tail probability.
 
 ### MMP.7:6 - Bias-Annotation
 
@@ -150,18 +172,20 @@ The visible dataset invites treating its rows as the whole observation procedure
 
 - Can a reader identify the unit and scope of the target, how the observing procedure turns those units into records, and every distinction between reports that can affect this inference?
 - Do the subject and recording factors describe the stated procedure, including what it fixes and what it reveals?
-- Are unobserved alternatives removed by a justified sum, integral or conditioning operation?
-- Does the joint law preserve common influences and any information about excluded cases?
-- Is the first result interpreted as a likelihood, estimate, prediction, bound or unresolved distinction with its respective conditions?
+- How did you account for unobserved alternatives? Justify the sum, integral or conditioning step you used.
+- Was selection based on a hidden value, a noisy reading or both? Does the law normalize the reports actually sampled? Why would omitting a recording factor preserve the inference?
+- Which influences stay fixed or vary together? Does a future reading share them? What do the records tell you about excluded cases?
+- Does the conclusion concern a particular sample, the law of reports or the underlying population? If several laws fit, do their differences change the decision?
+- What can you return under which assumptions? Distinguish a likelihood, an estimate, a prediction, a bound and a distinction the records leave open.
 - Can the formulation be changed when the observing procedure or receiving question changes?
 
 ### MMP.7:8 - Common Anti-Patterns and How to Avoid Them
 
 | Failure in this work | Repair |
 | --- | --- |
-| Reported-case frequency is substituted for population frequency despite selective reporting. | Derive the included-case law and the relation to the target rate. |
+| Reported-case frequency is substituted for population frequency despite selective reporting. | Derive the included-case law and relate it to the population rate under the recording assumptions. A one-sided bound can settle a threshold question. Find the full range when required. Account separately for sampling uncertainty. |
 | An interval report is replaced by an event at its endpoint. | Sum or integrate the joint subject-and-recording law over the underlying values that can produce the report. |
-| A common influence is independently removed from every observation. | Keep it in the joint law before elimination. |
+| A shared influence is averaged out independently for each reading. | Keep a fixed parameter common to all affected readings. For a shared random influence, check whether it cancels in the requested contrast. Otherwise average their joint law over the same draw. |
 | A likelihood is read as a probability distribution over the unknown parameter. | Supply the inferential method that turns it into the requested result. |
 | A fitted model is trusted because its simulator reproduces its own assumptions. | Separate computational agreement from the subject comparison needed for the use. |
 
@@ -179,16 +203,20 @@ This method uses C.16's measurement and resolvability work while supplying the p
 
 ### MMP.7:11 - SoTA-Echoing
 
-[Gelman, Vehtari and McElreath, Statistical Workflow (2025), sections 1.1-1.7](https://sites.stat.columbia.edu/gelman/research/published/Statistical_Workflow_article.pdf), emphasize measurement, assumptions, shared information and the distinction between model parameters and inferential targets. Adopt the connection of those decisions to model construction and revision. Their comparison of Bayesian and other workflows supports an explicit choice of inference method.
+[Gelman, Vehtari and McElreath, Statistical Workflow (2025), sections 1.1-1.7](https://sites.stat.columbia.edu/gelman/research/published/Statistical_Workflow_article.pdf), emphasize measurement, assumptions, shared information and the distinction between model parameters and inferential targets. **Adopt** this link between the question and the model. When the target changes, check whether the same observations and assumptions still support the new inference (§4.5). Retain the law if it suffices, or revise the affected relations before choosing how to infer the target (MMP.13).
 
-[Rubin, Inference and missing data (1976)](https://doi.org/10.1093/biomet/63.3.581), is a historical foundation for specifying when a missing-data mechanism can be ignored. Adopt the requirement to establish the applicable conditions rather than assuming that absence is harmless. Its qualifications depend on the inferential method. In §5 we derive the recording laws directly.
+[Manski, *Partial identification with missing data: concepts and findings*](https://doi.org/10.1016/j.ijar.2004.10.006) motivates retaining the range of answers allowed by the data law and assumptions. **Adapt** that question to §4.4. The two extremes for a missing binary result follow by allocating the unobserved probability mass. A narrower range needs grounds for excluding allocations.
 
-The [Stan User's Guide 2.39 treatment of truncation and censoring](https://mc-stan.org/docs/stan-users-guide/truncation-censoring.html) provides executable constructions for restricted observations and tail reports. Adapt those probability operations to :4.3 and :5.3. The guide's programming and inference conventions are useful implementations, not prerequisites of the method. A direct finite calculation or another suitable implementation can supply the same law.
+[Rubin, *Inference and missing data* (1976), §7](https://doi.org/10.1093/biomet/63.3.581) and [Seaman, Galati, Jackson and Carlin, *What is meant by “missing at random”?*, equation (7)](https://arxiv.org/pdf/1306.2812#page=7) give the basis for the sufficient likelihood argument in §4.4. **Adopt** the distinction between conditions at the observed record and claims about other possible samples. A mechanism may be irrelevant to this likelihood ratio and still matter for another question.
+
+[Mandel, Farr and Gair, *Extracting distribution parameters from multiple uncertain observations with selection biases*](https://arxiv.org/pdf/1809.02063#page=3) derive selection using noisy data. **Adapt** the conditioning to what selected each report (§4.3). If selection acts on the reading, use the inclusion chance given that reading and the underlying case. When only the underlying case matters, its inclusion chance suffices. For the law of included readings, divide the joint contribution of the reading and inclusion by the probability of inclusion. At a fixed record, a shorter likelihood gives the same likelihood ratios if it passes the proportionality test in §4.4. Return to the joint law when the sampling plan or the observed counts can change the ratios.
+
+The [Stan User's Guide 2.39, *Truncation and censoring*](https://mc-stan.org/docs/2_39/stan-users-guide/truncation-censoring.html) gives the single-observation tail probability and code using `N_cens * normal_lccdf` for independent upper-censored observations with a common normal law and limit. **Adapt** the product of tail probabilities in §5.3 to the specified duration law. For a fixed number of independent draws from completed trials, normalize over the retained range. If the report instead gives the number completed out of a known number of attempts along with their completion times, use the joint law of the count and those times. Check which factors cancel for the inference you need. Both laws can also be computed directly without Stan.
 
 
 
 ### MMP.7:12 - Relations
 
-C.16.MR constructs the relation from a sought property to its indication; this pattern makes its probability law usable for inference. C.16.IR identifies what the resulting observations can resolve. C.29.2 constructs a computation for marginalization, estimation or prediction when needed, and C.29.3 addresses its realization. C.28 governs a causal use of the result. MMP.8 uses the observation model to determine the information available to a decision. B.5.MPC.R coordinates a repair spanning subject interpretation, mathematical formulation and computation. MMP.22 uses a mathematical transformation to construct a changed observing rule; C.32.MWA.PP compares its practical conditions and A.3.1.MV retains a consequential Method variant.
+C.16.MR constructs the relation from a sought property to its indication. MMP.7 constructs the law of the records. C.16.IR identifies what the resulting observations can resolve. MMP.13 uses the law and the inferential assumptions to estimate the target or make a prediction. C.29.2 constructs a computation for marginalization, estimation or prediction when needed, and C.29.3 addresses its realization. C.28 governs a causal use of the result. MMP.8 uses the observation model to determine the information available to a decision. B.5.MPC.R coordinates a repair spanning subject interpretation, mathematical formulation and computation. MMP.22 uses a mathematical transformation to construct a changed observing rule. C.32.MWA.PP compares its practical conditions and A.3.1.MV retains a consequential Method variant.
 
 ### MMP.7:End

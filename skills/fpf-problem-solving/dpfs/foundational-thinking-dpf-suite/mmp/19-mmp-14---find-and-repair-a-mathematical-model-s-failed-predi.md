@@ -41,20 +41,20 @@ The working problem is to construct a comparison that can expose the relevant mi
 
 #### MMP.14:4.1 - Choose the prediction and the discrepancy together
 
-State the receiving quantity and conditions: a response at specified inputs, a probability of exceeding a limit, a distribution of recorded counts, or a forecast for a given horizon and group. Name the relevant observational unit. A message, a batch of messages and a whole operating period support different comparisons.
+Use the specified prediction target, horizon and circumstances when these are given. To find them, trace how the recipient would use the forecast. Vary the load, timing or mix of cases. Trace how the change could affect what the recipient does or what they can conclude from the forecast. Identify what they need to predict for that use and how far ahead. Distinguish the unit observed from the unit to which the forecast or a decision applies. A prediction for one member of a group can require different evidence from a prediction about the whole group (§5.1).
 
 Recover the model and its observation law. Retain units, inputs, initial conditions, exposure, recording rules and material dependence. Separate unknown parameters from assumptions such as constant response, independent errors or complete recording.
 
-Choose a discrepancy $D$ that responds to a failure relevant to this use. For example:
+Choose a discrepancy $D$ that can reveal the failure that matters for this use.
 
 - Conditional bias can be exposed by mean residuals within relevant input ranges, rather than a mean over all inputs.
 - A tail count $D(y)=\sum_i 1\lbrace y_i>u\rbrace$ asks whether the model accounts for excursions beyond the consequential level $u$.
 - A run length or $D(r)=\sum_{i=2}^n r_i r_{i-1}$, with residuals in observation order, can expose dependence hidden by a histogram.
 - A distribution of recorded categories can reveal that predictions concern unfiltered events while observations concern selected records.
 
-A conditional plot, a few statistics or a direct bound can suffice. Explain which repair would change the feature. A statistic that fitting nearly forces to agree, such as the mean in a fitted constant-mean model, usually contributes little to detecting omitted structure.
+Compare the information the prediction needs with the summary used in fitting. Vary a feature absent from that summary, compensating elsewhere to keep the summary fixed if necessary. For a fitted overall mean, try exchanging a timely outcome in one group for a late one in another while keeping the total and group sizes fixed. Calculate how the observed group rates would differ. Use a conditional plot, statistic or bound sensitive to that variation. A statistic that fitting nearly forces to agree has little power to expose the omitted structure. Identify which repair could change the chosen feature.
 
-The user needs the target, conditional distributions or bounds, and the comparison's construction. If you need help with the calculation, a mathematically qualified collaborator can construct a record generator or derive the discrepancy’s reference distribution. Before using the result, establish its subject assumptions and interpretation.
+If the calculation needs specialist help, ask for a way to generate comparable records or derive the reference distribution. Before relying on it, recover the target, the assumptions and the interpretation of the conditional distributions or bounds.
 
 #### MMP.14:4.2 - Generate the comparison the question requires
 
@@ -71,7 +71,9 @@ Decide what repeats. When continuing a dependent series, condition the new obser
 
 A **non-Bayesian comparison** can use a specified parameter value, an exact conditional reference distribution that eliminates a nuisance parameter, or a fitted-model simulation. State which is used. When the reference concerns a statistic of a fitted procedure, reproduce the fitting step on each simulated dataset; a simulation that holds its fitted coefficients fixed generally answers a different question. A parametric bootstrap can give an approximate reference distribution.
 
-For a **held-out comparison**, construct the forecast without using the records being predicted to fit, tune or select that forecast. Keep preprocessing inside the corresponding training operation. Choose the withheld unit and allowed information for the receiving prediction: new observations in an existing group, a whole new group, or a future block with a specified horizon. A convenient random split does not by itself establish future or new-group performance. An alternative split needs an argument that its bias and variability suffice for the intended conclusion.
+For an exact conditional comparison on discrete records, factor the record probabilities. Collect the counts, sums or other features that enter the factors involving the unknown parameter. Try them as a summary. Within each group with that summary the probabilities must be known nonnegative weights times one common factor containing the unknown parameter. Condition on that summary when it has positive probability. Divide each weight by the sum of the weights in the group. The common factor cancels. Check whether the discrepancy can still vary within the group. Conditioning away the difference under investigation leaves the comparison powerless to detect it.
+
+For a **held-out comparison**, match the information available when predicting. Withhold new observations within a known group, a whole group for prediction in a new group, or future records beyond each forecast date, as appropriate. Keep the records being predicted out of preprocessing, fitting, tuning and selection. To use a more convenient partition, show why its bias and variability allow the intended conclusion.
 
 Write a held-out predictive law as $Q_M(y_H\mid y_T,x)$, where $T$ is the available training information and $H$ the withheld portion. Compare the models on the same $H$, target and scoring convention. Use a joint block prediction when the question depends on within-block dependence. Pointwise scores can still answer a declared marginal prediction question; they do not test all joint behavior.
 
@@ -106,7 +108,7 @@ The same symptom can have several explanations. Do not delete observations or in
 
 Use MMP.11 to preserve support, constraints and known relations when extending the family. Use MMP.13 to infer the revised unknowns; MMP.12 supplies a justified restriction when added flexibility makes recovery unstable. Changed priors, constraints or noise laws can change the answer without adding information to the records.
 
-If the remaining difference is worth a new observation, return the distinguishing prediction and feasible-design question to the applicable observation-design and subject methods. A predictive repair does not identify an intervention effect; obtain the required causal assumptions and identification separately when that is the receiving question. A narrower supported use can finish without either continuation.
+If a new observation is worthwhile, use MMP.16 to find a feasible way to distinguish the accounts. A predictive repair does not identify an intervention effect. For that question use MMP.15. Obtain the subject assumptions and practical means each inquiry needs. A narrower supported use can finish without either continuation.
 
 #### MMP.14:4.5 - Recalculate the consequence and examine the repair
 
@@ -114,7 +116,9 @@ Recalculate the original discrepancy and the receiving quantity under the revisi
 
 Compare the revised consequence with the previous one on the same relevant basis. Compare another available model or a narrower use when it can change the choice of repair. A simpler model can be preferable when its retained result suffices and the added component contributes only estimation noise or cost. A better average score can coexist with a worse consequential tail or subgroup prediction; inspect that conflict directly.
 
-Distinguish **repair construction** from **assessment of the repaired prediction**. Reproducing the data that motivated the revision shows what the revision accommodates. An untouched set of suitable existing records can assess a forecast fixed before those records are inspected. When repeated tuning consumes that set, it becomes part of development. If the needed performance claim concerns the whole adaptive procedure, its assessment must include that adaptation, for example through a suitable outer split; it is not a test of one retrospectively selected fit.
+**What did we assess?** The data that prompted a repair show what it accommodates. To assess a fixed forecast, apply it to suitable records untouched during development. Once you tune on them, they belong to development too.
+
+To assess the whole procedure, make the split of §4.2 before choosing the repair. Within each training portion repeat diagnosis, selection and fitting, including any internal comparisons. Score the resulting predictions on the corresponding withheld portion. For a procedure that learns during use, predict and score in order. Release each outcome for later updates only when it would have been available. Compare the resulting scores at the scale and with the weights of the intended use (§5.1).
 
 You can recalculate with available held-out records, derive the affected consequence, retain a conditional result or restrict use. C.11.DUA determines whether resolving the remaining limitation is worth its cost. If a claim depends on a comparison that has yet to be made, leave that claim open.
 
@@ -171,6 +175,8 @@ $$
 $$
 Thus $M_1$ gains $3.85490$ on these constructed records. This paired difference for the fixed forecasts gives neither a future guarantee nor a parameter-uncertainty interval. We used the diagnostic records to propose the repair and excluded them from the assessment.
 
+Suppose the team had compared both forecasts on these last 20 records to choose the better. The scores would still describe those predictions. Reporting the winner’s score as an independent assessment of that selection procedure would reuse the evidence that picked it. To assess the procedure, set aside a further batch before comparing these two, then score the chosen forecast there (§4.5).
+
 For three future independent A messages under the same regime, the point forecast of at least one late delivery changes from $1-0.5^3=0.875$ to $1-0.8^3=0.488$. If uncertainty about the probabilities matters, propagate it into that forecast (MMP.13).
 
 **Changed condition.** The supplied operating condition now specifies high load. Before any refitting, a supplied high-load batch has 5/10 timely outcomes on each route. The ordinary-load forecasts give
@@ -224,7 +230,7 @@ Preserve the intended use, the role of each data portion and the compatible alte
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Fit the overall mean and infer adequacy for every conditional forecast | Compare the feature on which the receiving use depends. |
+| Fit the overall mean and infer adequacy for every conditional forecast | Which conditions define the requested forecast? What could vary enough to affect its use while the overall mean stays fixed? Compare that feature in predicted and observed records under those conditions, allowing for the expected variation (§§4.1–4.3). |
 | Call every residual an error in the model | Compare with the model's permitted variation and relevant numerical or recording error. |
 | Simulate latent states and compare them with selected records | Pass replications through the recording law that produced the observations. |
 | Treat a predictive tail fraction as the probability that the model is wrong | Retain the reference distribution and the probability statement it supports. |
@@ -254,10 +260,10 @@ A discrepancy alone leaves its cause open. Compare the conditional predictions, 
 **Selected line.** Combine discrepancy-directed predictive criticism with evaluation appropriate to the intended prediction. Use an exact conditional comparison, fitted simulation, posterior replication or held-out prediction according to the claim.
 
 - Gelman, Vehtari and McElreath, [*Statistical Workflow*](https://sites.stat.columbia.edu/gelman/research/published/Statistical_Workflow_article.pdf), §§1.7–1.8 and 1.10–1.11. The cited text is the author manuscript dated 5 December 2025 for the 2026 article. Its operative contributions here are localizing misfit through predictive comparisons, understanding changes through related models, and separating computational calibration from subject adequacy. Adopt those in :4.3–:4.5. Adapt the wider workflow to a consequential local question; fitting increasingly flexible models until no anomaly remains can absorb legitimate rare patterns.
-- [Stan User's Guide 2.39, “Posterior and Prior Predictive Checks”](https://mc-stan.org/docs/stan-users-guide/posterior-predictive-checks.html), posterior checks, discrepancy statistics and mixed hierarchical replication. Adopt the explicit replicated-data construction and the choice of what is regenerated in :4.2. Retain the limitation that a posterior predictive tail fraction is not generally a classically calibrated p-value. A statistic largely determined by fitting can miss the omitted structure. The Bayesian construction is one available comparison, not a requirement to replace an exact conditional or sufficient deterministic argument.
-- Aki Vehtari, [*Cross-validation FAQ*](https://avehtari.github.io/modelselection/CV-FAQ.html), online version consulted 16 September 2026, §§3, 5 and 7–11. Adopt its separation of the prediction task, partition and loss in :4.2/:4.5, and its treatment of selection-induced bias. The closest task-matching split is a useful starting point, not an unconditional optimum: alternative partitions can trade bias for variance. Held-out performance can compare predictions without identifying the component that needs revision.
+- [Stan User's Guide 2.39](https://mc-stan.org/docs/2_39/stan-users-guide/posterior-predictive-checks.html), [“Posterior and Prior Predictive Checks”](https://mc-stan.org/docs/stan-users-guide/posterior-predictive-checks.html). **Adopt** the replicated-data construction and the choice of effects to retain or regenerate in §4.2. The posterior tail fraction need not be classically calibrated. Fitting may already force the statistic to agree. Use an exact conditional comparison or a deterministic bound when it answers the question directly.
+- Aki Vehtari, [*Cross-validation FAQ*](https://avehtari.github.io/modelselection/CV-FAQ.html), §§3, 5 and 7–11. **Adapt** the separation of prediction task, partition and loss in §§4.2 and 4.5. Repeating selection inside the training portion costs extra fits. It keeps the evidence used for choosing the winner out of its assessment. Alternative partitions can trade bias for variance. Comparing scores alone need not locate the component to repair.
 
-**Serious alternatives on the same question.** In :5.1, optimizing and checking the pooled fit costs less and answers the expected-total question. It fails to expose the conditional discrepancy relevant to forecasting an A message. On the stipulated assessment records the paired log scores rank the fixed forecasts. That ranking alone leaves the relation to change open. The chosen construction adds the route contrast and a conditional reference, then compares the explicit repair on that same predictive question. It costs an additional fitted probability and leaves uncertainty and regime transfer unresolved; it is not superior for a target already supplied by the pooled expectation.
+**When would the simpler method suffice?** The pooled fit in §5.1 costs less and suffices for the expected total under the stipulated mixture. It can conceal errors in opposite directions within groups. Compare a feature that separates the predictions, then assess the repair on the intended use. Here this costs an extra fitted probability and leaves uncertainty and transfer to another regime open.
 
 Reopen the choice when the target becomes a new group, a different horizon, a tail or an intervention; when dependence or selection changes; or when the error requirement makes an approximate comparison insufficient.
 
@@ -268,7 +274,7 @@ Reopen the choice when the target becomes a new group, a different horizon, a ta
 - **MMP.11 / MMP.10:** supply admissible model families and constraint formulations when the failed prediction requires a changed relation.
 - **MMP.13 / MMP.12 / C.16.IR:** supply inference, regularized recovery and the limits of what records resolve; a repaired fit does not remove those limits.
 - **CMP.8 / CMP.9 / MATH.20:** obtain predictions and discrepancy calculations with the relevant numerical error or bound.
-- **Causal-identification and observation-design methods:** receive the unresolved causal effect or distinguishing-observation question when it matters. Obtain these contributions from a suitable subject source or collaborator.
+- **MMP.15** asks which intervention effect follows from the available laws and causal assumptions. **MMP.16** designs distinguishing observations. Obtain the subject premises and means of observing from a suitable source or collaborator.
 - **C.11.DUA and the subject method:** select worthwhile checking and establish the subject meaning of a repair. The receiving practice uses the revised prediction or restriction.
 
 ### MMP.14:End

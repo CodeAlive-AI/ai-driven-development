@@ -9,7 +9,7 @@ The methods address different breaks in the relationship between participants, p
 | Parties' proposed contributions or terms cannot coexist. | A feasible whole accepted by those whose agreement is required, or a precise impasse. | LDR.2. |
 | The parties need to act on an examinable proposal. | For a launch, an effective decision and a supported start. For delivery, the authorized contribution reaches its receiver. | LDR.4. |
 | A person cannot connect their chosen purpose, actual action and further development. | An attainable personal continuation or a reason to change the undertaking. | Reference:1.6 connects the choice to STR.5/.6, the complete HCD.2/.15 methods and the actual work conditions. |
-| Participants cannot obtain a justified subject answer. | A connected answer with its grounds and limits. | FPF B.5.SD and the relevant professional method. |
+| Participants cannot obtain a justified subject answer. | A connected answer with its grounds and limits. | The relevant professional method. Use FPF B.5.SD if participants need to build the answer together. |
 
 For example, a designer and service staff can begin from unlike accounts of recurring user difficulty. LDR.5 helps them form a common question and undertake its investigation; the domain method supplies the explanation. If the result supports an improvement but the necessary service hours conflict with existing obligations, LDR.2 obtains compatible contributions. If the proposal still needs a permitted first use, LDR.4 obtains the decisions and follows the use. LDR.1 can supply capable help at any of these points. An already warranted and accepted routine action enters directly at its remaining work.
 

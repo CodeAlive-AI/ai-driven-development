@@ -26,7 +26,7 @@ Use this pattern especially when:
 
 **Not this pattern when.**
 
-- If the graph path, `PathSlice`, or flow valuation is already current as graph structure, use `E.18` directly.
+- For a path, `PathSlice` or valuation in a transformation-flow structure, use `E.18` directly. For a question about the graph alone, use the applicable graph rules.
 - If the evidence-use or status-use classification of an episteme is already the question, use `A.2.4`. Use `A.10` when source recovery, provenance, currentness or bounded reliance must remain replayable.
 - If the publication face or source-use relation is already current, use `E.17`, `E.17.EFP`, `C.2.P`, or the direct publication pattern.
 - If the current claim concerns a semantic way of doing, use `A.3.1`; if it concerns the description of that way, use `A.3.2`.
@@ -40,7 +40,7 @@ A graph can itself be the object under inspection, or a drawing can represent a 
 
 The recurring failure is an unsupported shift from appearance to operational effect. For example, an arrow in a graph can represent a relation without prescribing an action or proving that it occurred.
 
-This pattern repairs that shift. It does not build a general theory of representation. It only restores the exact FPF-governed object, relation, or claim and its subject pattern when declarative-looking wording is overread as imperative or operational.
+This pattern repairs that shift. It does not build a general theory of representation. It only restores the exact FPF-governed object, relation, or claim and its subject pattern when someone infers a classification or operational effect from form alone.
 
 ### C.2.P.DR:2 - Problem
 
@@ -65,14 +65,16 @@ Without this repair:
 
 ### C.2.P.DR:4 - Solution
 
-**What are you looking at? What does it say? What, if anything, does it represent? What conclusion would someone act on?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
+**What are you looking at? What does it say? What, if anything, does it represent? What conclusion is being drawn?** For example, reading a query plan and establishing what ran are different jobs (§5.3).
 
-1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings would lead to different actions, find the deciding convention or keep the question open.
+1. Read the marks under the conventions that give them meaning. Recover relevant column definitions, bindings, units or interpretations. If two readings could change the conclusion, its grounds or the action, find the deciding convention or keep the question open.
 2. Identify the object or relation at issue, such as a graph path, an evidence relation or a reported value. Where that object itself answers the question, use it directly. For a separate representation claim, identify the relation and its target. Recover any source or publication relation and its participants when they matter.
-3. State the disputed inference. Is someone classifying, planning, authorizing or reporting an action? Apply the rule for that claim (§4.2). Keep the supported use. A graph can settle a comparison while permission remains unknown. Distinguish missing evidence from an actual prohibition.
+3. Work back from the proposed conclusion. Which relations would have to hold, between whom or what, and when? Apply the rule for that claim (§4.2). Hold fixed what the expression and its sources establish. Where production matters, recover what you can of how the expression was produced. Otherwise use the applicable conventions directly. Trace the conclusion to a fact it needs. Try changing that fact without contradicting the evidence. Where two accounts still fit, check the conclusion under each. For example, a report might be accurate even if a planned operation never took place. Compare what the alternatives imply for the work and seek evidence at the first difference. Check separately whether the same action is justified either way. An applicable prohibition settles a different question from lack of evidence.
 4. Stop when the repaired statement suffices or you have located the remaining question in its subject pattern. Reopen an inference if the source, correspondence or intended use changes in a way that can invalidate it.
 
-**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Could the same record survive a change in any of those answers? Find the earliest choice the developer must be able to vary. Can the developer reach it, obtain the alternatives and check a different result (§§4.5, 5.6)?
+**What did issuing the statement do?** Identify the act, its author, the recipients and the rule or practice in force at the time. Under what conditions does issuing or accepting it create an undertaking, confer permission or start work? Establish which conditions held. Separately trace what anyone had already done in reliance on the message. A proposal can be withdrawn while a commitment made in response still binds. To revise the plan, return those consequences to whoever can still change it ([C.43 §4.1.1](146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality)).
+
+**When another developer wants to change the method**, locate the operation that made the disputed choice. Who specified the alternatives, selected one, executed it and used the result? Hold the task and input fixed when comparing ways of doing the same work. Find the earliest choice the developer must be able to vary. Can they still generate an alternative, select it and check what follows? A decision to exclude alternatives can depend both on a limit on what they could achieve and on the continued availability of something at least as good. Recheck both grounds under the proposed change. To find any one optimum, a retained option matching the bound can let you skip that branch. To keep all optima, check for ties ([C.18 §4.4.4](34-c-18---open-ended-search-archive-and-front-stewardship.md#c18444---what-if-the-next-developer-changes-the-preference), §5.6).
 
 #### C.2.P.DR:4.1 - DeclarativeRepresentationRepair note
 
@@ -107,7 +109,7 @@ For a question about format, inspect the formation rules used for the constraint
 
 | If recovery shows... | Use this subject pattern | Keep this boundary |
 | --- | --- | --- |
-| graph object, graph path, `PathSlice`, crossing, flow valuation, transformation-flow structure relation, or graph expression over that structure | `E.18`, `E.18.2`, or `E.18.1` when P2W carry-through is current | Graph structure or path structure is not work route, method narrative, evidence result, or pattern dispatch by layout. |
+| a transformation-flow structure, its graph, path, `PathSlice`, crossing, valuation or constituent relation, or a graph expression over that structure | Use `E.18` for the structure or path and `E.18.2` for its mathematical description. Use `E.18.1` when an accepted claim about the problem affects how a linked record is used. | To infer a work sequence, method, evidence result or choice of pattern, identify the additional grounds for that claim. |
 | evidence use or provenance for a claim, effect, or reliance use | `A.2.4` for an episteme's evidence use; the direct pattern for the claim or relation; `A.10` when the source-to-use account must remain replayable | Evidence path is not approval, permission, gate passage, release, safety, work occurrence, or assurance by itself. |
 | state, status value, readiness, validity, or predicate-like value whose bearer and value frame is hidden | `A.19.SPR` or the direct status-value or state-value pattern | A predicate or state-like value is not a workflow, gate, or proof unless the subject pattern says so. |
 | publication face, source expression, generated explanation, dashboard face, publication unit, or source-chain relation | `E.17`, `E.17.EFP`, `C.2.P`, `A.15.4`, or source-use pattern named by value | Publication and source visibility do not create work, evidence, authority, release, or gate passage. |
@@ -126,9 +128,9 @@ For a question about format, inspect the formation rules used for the constraint
 
 **Dated Work: admission, representation and attribution.**
 
-Recover every actual performer and its obtaining A.2.1 system-role assignment through A.13, then let `A.15.1 U.Work` independently identify the dated occurrence, enacted Method, time, and containing System.
+For every System credited at the scale of the performance claim, establish its contribution and the applicable A.2.1 system-role assignment through A.13, then let `A.15.1 U.Work` independently identify the dated occurrence, enacted Method, time, and containing System.
 
-A representation claiming the exact Work keeps every actual performer named or recoverable. Keep the underlying assignment facts recoverable; include an assignment identifier in the representation only when the receiving use needs it.
+A representation claiming the exact Work keeps each performer at that scale named or recoverable (A.15.1 §4.0). Keep the underlying assignment facts recoverable; include an assignment identifier in the representation only when the receiving use needs it.
 
 Add an F.6 relation through that same obtaining assignment only when the representation or receiving use expressly represents precise assignment-bound attribution. Missing or failed F.6 attribution alone leaves the Work intact while its independent A.13/A.15.1 grounds still hold and blocks only that attribution.
 
@@ -149,13 +151,13 @@ For a route or unfolding expression, identify the object before selecting its ru
 | work plan, work readiness, or performed work | A.15 family |
 | evidence, assurance, gate, decision, architecture, publication, or currentness-refresh claim | the subject pattern for that claim |
 
-Recover the relation the route expression conveys. Direct inspection of a graph object needs no separate represented target or lens account. If a representation or selected structure supports an inference, establish its target and the preservation or loss relevant to that inference under its subject pattern. Use C.29 for a separate mathematical representation or transfer issue; adequate local mathematics or an unambiguous rendering can suffice without a C.29 record.
+Recover the relation the route expression conveys. Direct inspection of a graph object needs no separate represented target or lens account. If the team relies on a path to plan work, recover what supplied each link. Check the construction rule for generated links and the source information or authorship where reliance depends on it. Does it show a reference between records, a supply the next job needs or an order someone prescribed? Compare it with the instructions in force and the supplies people can actually obtain. More generally trace each link you rely on to its intended subject. Use the subject pattern to check what the representation conveys and what it leaves open. Use C.29 for a separate mathematical representation or transfer issue; adequate local mathematics or an unambiguous rendering can suffice without a C.29 record.
 
 #### C.2.P.DR:4.4 - Method, algorithm, mechanism, plan, and work settlement
 
 For method-like wording, recover the repeatable way of doing and distinguish it from the plan for a particular job and the Work that occurred. A rule for ordering jobs can be applied to many queues. Tomorrow’s selected order can form part of a plan, and the execution record can show a different order. When two expressions serve as models, compare them for the same inquiry under B.5.MR. A change of notation can preserve every admissible answer. A newly chosen method can change the way work is done without establishing refinement between any two models.
 
-**Method-description membership.** First identify the claim-bearing episteme under C.2.1. Use A.3.2 to determine whether that same individual is a `U.MethodDescription`. Positive membership requires one admitted `U.Method` as its exact `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. Such a claim can state its transformation or enactment concern, applicability, precondition, intended effect or preserved condition, bound, generic participant meaning, or internal composition.
+**Method-description membership.** First identify the claim-bearing episteme under C.2.1. Use A.3.2 to determine whether that same individual is a `U.MethodDescription`. Positive membership requires one admitted `U.Method` as its exact `EntityOfConcern` and at least one substantive claim about that Method as a way of doing. Such a claim can state its transformation or enactment concern, applicability, precondition, intended effect, bound, generic participant meaning or internal composition. It can also specify a service or property to maintain when following the Method under stated conditions. A statement that a particular service continues or that a specific relation still holds when the Method is used under stated conditions also counts. A rule for accepting a result may leave the way of obtaining it open.
 
 When either condition is false, membership fails; when the available basis does not settle them, leave membership unresolved. Representation form, execution or approval alone does not supply these conditions. Keep any independently established representation, publication, plan, Work, result, formal declaration or evidence use under its own pattern.
 
@@ -168,7 +170,7 @@ Recover what the source is about and what it asserts:
 | context-local semantic way of doing a transformation or enactment | `A.3.1 U.Method` |
 | transformation or enactment kind stated inside a current method claim | keep it as one method-identity field or claim content under A.3.1; it is not a peer `U.Method` |
 | independently grounded actual bounded change | `A.3.4 U.Transformation` |
-| possible, required, desired, intended, planned, predicted, modeled, or asserted change | keep it as claim content under the exact requirement, architecture, capability-gap, functional-view, method, work-plan, dynamics-model, publication, or other subject pattern; wording alone admits no `U.Transformation` |
+| possible, required, desired, intended, planned, predicted, modeled, or asserted change | recover what is sought in use, proposed, prescribed or asserted (E.10 §0.2b.1). Keep that claim under the pattern for the actual subject, such as architecture, a capability gap, a functional view, a Method, a work plan, a dynamics model or a publication; wording alone admits no `U.Transformation` |
 | a question about whether one identified episteme substantively describes an admitted Method, or about using those method claims | `A.3.2 U.MethodDescription` |
 | formal substrate, signature, postulates, laws, or mathematical declaration | `A.6.0`; use `C.29` when a separate mathematical-representation choice, transfer or reliance question remains |
 | reusable operation declaration, or a neighboring realization, transport, audit or governing-definition-assignment question | `A.6.1` for declaration content; the direct pattern for the neighboring relation; `E.20` when an FPF introduction or revision triggers its protocol |
@@ -177,7 +179,7 @@ Recover what the source is about and what it asserts:
 | evidence-use or provenance question for a claim | `A.2.4` for an episteme's evidence use; the direct pattern for a provenance relation; `A.10` when source-to-use recovery or reliance must remain replayable |
 | wording quoted from source with no FPF-governed use | quote-only source wording |
 
-**Cooling contrast.** A reusable cooling procedure can be `U.Method` only after the context-local way of doing, its transformation or enactment kind, transformed referent or structure, preconditions, and intended effects are recovered. “Required cooling effect” alone is claim content, not a method. If a later cooling episode changes the governed loop state, that occurrence remains a separate A.3.4 `U.Transformation` and needs its own changed referent, boundary, conditions, facts, and continuity or reidentification basis.
+What does the statement say about how to bring about the desired change? Look for instructions or examples showing what someone does to what and under which conditions. Use A.3.1 to identify the way of doing, the kind of transformation or enactment, its preconditions and intended effects. If only the desired effect is given, recover a possible method from observed attempts (A.3.1.MR) or develop a proposal (C.39) when that is the assignment. Neither establishes what the author intended. To establish a particular transformation, identify what changed, its boundary, the conditions and facts of the change and the grounds for tracing or reidentifying the subject through it (A.3.4). One can specify the desired effect while the way of obtaining it is still open.
 
 When the source label hides method, mechanism, formal-substrate, work, evidence, gate, result, or temporal claims, use `E.10.ARCH:3.1` to state the project concern in ordinary words, then identify each exact object and claim separately. Use this pattern to repair only the representation overread and name the subject pattern for the current claim; linked values remain under their own subject patterns rather than becoming one representation-repair claim.
 
@@ -194,7 +196,7 @@ The source distinctions below help identify what an expression is being used to 
 
 Use the distinction relevant to the case to recover the object or claim, then apply its subject pattern.
 
-If the issue is a *paradigm of thinking*, recover the choices open to the agent before the answer was known. What did the agent try to construct, and what grounds led them to accept it or to look elsewhere? The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
+If the issue is a *paradigm of thinking*, recover the choices open to the agent before the answer was known. Check the inputs the agent then had, intermediate attempts, rejected variants and reasons given at the time. What did the agent try to construct? What led them to accept it or try a different approach? A new derivation of the same answer can leave the original choice unknown. The semantics of the language can establish what the expression means. A claim about how the agent came to choose the method calls for evidence of the work. Use C.39:4.3.4 to compare ways of generating and justifying methods and A.6.3.RT.OE:4.1 to find which cases share a choice in an expression.
 
 ### C.2.P.DR:5 - Worked slices
 
@@ -202,19 +204,19 @@ If the issue is a *paradigm of thinking*, recover the choices open to the agent 
 
 Wording: "The P2W path routes the team from principle to work."
 
-What would the team need the highlighted path to establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. To decide who should act next, check which sequence or next choices the applicable instruction or plan permits, under whose authority and who is assigned. The task order can change even while the same record links stay highlighted. The repair records the first use:
+What does the highlighted path itself establish? To inspect which records connect a principle to work, follow the represented links and check what each link relates. If the team used a first principle, which distinction about the problem made it relevant? How did it affect the question or the answer? To decide who should act next, check which sequence or next choices the applicable instruction or plan permits, under whose authority and who is assigned. The task order can change even while the same record links stay highlighted. The team records what the path shows about the links.
 
 ```text
 DeclarativeRepresentationRepair:
   VisibleExpressionOrArtifact: P2W graph expression with a highlighted path or path slice
-  CurrentDirectObjectOrRelation: exact E.18 `PathSlice` and E.18.1 carry-through relation among the named records when those objects are current
+  CurrentDirectObjectOrRelation: the selected E.18 `PathSlice` and the links actually represented between the records
   RepresentationOrCorrespondenceUse: highlighted nodes and edges render the selected E.18 `PathSlice`; the highlight adds no work ordering
   SourceOrPublicationRelation: none
   DisputedInference: ordered work route for the team
-  RecoveredGoverningPattern: E.18.1, with A.15.2 or A.15.1 only if planned or dated work is current
-  RetainedUse: selected graph path and carry-through relation for inspection
+  RecoveredGoverningPattern: E.18 for the path. Use E.18.1 to examine how an accepted claim about the problem affects the use of a linked record. Use A.15.2 for planned work and A.15.1 for dated work.
+  RetainedUse: inspect the selected graph path and what each link connects
   ConclusionAndGrounds: no work route or prescribed workflow by path shape alone
-  StopOrReopenCondition: stop at inspection of the selected path and carry-through relation; use A.15.2 for a prescribed work sequence. If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
+  StopOrReopenCondition: stop there for a question about the links alone. For an order of work, check the instruction or plan that would prescribe it (A.15.2 for the plan). If a separate mathematical transfer is proposed, establish its C.29 correspondence and limits before relying on that transfer. Reopen when the selected graph, source or intended work relation changes
 ```
 
 #### C.2.P.DR:5.2 - Evidence path near release
@@ -259,7 +261,7 @@ Return to the wording. The pruning argument supplies a law. For a `U.Mechanism`,
 
 Wording: "The preserved heat-flow path authorizes the valve change."
 
-What can the highlighted path settle? In any diagram-based decision, identify the relation its marks describe. From the proposed conclusion work back to any further relation it would require. A route drawn on a site plan can show where a passage is represented. To say who approved using it, find the applicable decision or rule. The distinction also determines what can be returned from this graph.
+What does the highlight tell us about the flow? Which decision or rule, if any, permits the operator to act?
 
 Repair:
 

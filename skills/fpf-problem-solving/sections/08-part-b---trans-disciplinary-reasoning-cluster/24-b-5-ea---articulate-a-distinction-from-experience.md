@@ -6,7 +6,7 @@
 
 ### B.5.EA:1 - Problem frame
 
-Use this pattern when a familiar phrase keeps replacing the point you are trying to make about your experience. You can return to an episode, an impression of the work or a partly expressed concern.
+Use this pattern when you sense something about your experience that matters to the work, even before you can put it into words. Sometimes a familiar phrase keeps replacing the point you are trying to make. You can return to an episode, an impression of the work or a partly expressed concern.
 
 Work alone or with a listener towards a distinction, relation or question you can use and correct. A listener, including an AI assistant, needs access to your corrections.
 
@@ -16,7 +16,7 @@ Use an adequate answer. If the relevant contrast is expressible and a model is n
 
 A practitioner says that a meeting was “unproductive”, a movement felt “blocked” or a construction was “wrong”. The usual meaning of the word invites a familiar remedy, but the practitioner cannot yet explain why that remedy misses the difficulty.
 
-Asking immediately for a definition can repeat the same label. Asking only for justification can suppress the still-forming contribution. Yet leaving the concern as an unexplained feeling gives other participants little they can work with. They need a way to develop its meaning and then decide what follows.
+Asking immediately for a definition can bring back the same label. Asking for justification can interrupt a thought just taking shape. Yet you may need to say what troubles you before you can decide what to examine or try. If someone else is to act on it, what will they need to understand?
 
 ### B.5.EA:3 - Forces
 
@@ -30,41 +30,41 @@ Asking immediately for a definition can repeat the same label. Asking only for j
 
 ### B.5.EA:4 - Solution
 
-Alternate between returning to the experience and trying a formulation. Let the person with access to the experience correct the formulation. Continue into modeling or inquiry once the distinction is sufficiently expressed for that use.
+Alternate between returning to the experience and trying a formulation. Let the person with access to the experience correct the formulation. A question you can now ask or a difference you can demonstrate may be enough. Continue into modeling or inquiry when you need what follows from it.
 
 #### B.5.EA:4.1 - Recover a place from which the participant can speak
 
-Ask for an occasion connected with the concern: where the person was, what they were doing and which moment now matters. Begin with a fragment when a whole account is unavailable. A gesture, sketch, sound or rough phrase may help them return to it.
+Choose an occasion connected with the concern. Where were you, what were you doing and which moment now matters? Begin with a fragment when a whole account is unavailable. A gesture, sketch, sound or rough phrase may help you return to it.
 
 For human first-person work, allow time to attend to the experience before asking for an interpretation. Ask what comes back at the moment and how it changes. Preserve an uncertainty such as “I remember the pause, but not which sentence preceded it.” An imagined reconstruction remains a reconstruction.
 
-A listener may repeat the participant's phrase and ask what needs to be retained. Ask a question whose answer can develop the concern, rather than supply a diagnosis for agreement. “What happened just before that pause?” leaves a different opening from “Were you afraid to disagree?”
+As a listener, repeat the participant's words when that helps them return to the moment. If they need a question, direct attention to what happened just before or after it. Leave them free to say what, if anything, mattered there. Ask about the moment without supplying a diagnosis.
 
 #### B.5.EA:4.2 - Develop what the familiar wording leaves unsaid
 
-Try expressing the point without the word that keeps ending the explanation. A sentence, comparison or demonstration may work where a single term does not. Ask which part of the expression helps the participant continue and which part misleads them.
+Try a word, image or movement. Return to the experience. What fits? Where do you want to correct it or go on? If one word keeps ending the explanation, try saying or showing the point without it. Keep the part that helps you continue.
 
-Keep a productive tension long enough to unfold it. “I was invited to choose, but I could not choose” might concern incompatible options, lack of information, an unaccepted responsibility or something else. Ask the participant to describe the occasion; do not decide among these meanings from the phrase alone.
+If two things you want to say seem to contradict each other, keep both in view. Return to the occasion. What were you able to do? What did you expect that action to change? Where did the connection break, if anywhere? The wording alone may leave several readings open.
 
-First give the participant room to develop their own expression. A listener can then offer a tentative reformulation when it helps, making it easy to reject, amend or leave unfinished. If agreement merely repeats the listener's words, ask what the participant can add or correct. Return to their words and the occasion when the suggestion prevents that contribution.
+When the participant is developing their own thought, hold back your suggestions while they do so. If it matters what they could distinguish unaided, preserve what they said or showed before even a question pointed them to it. When you both want to find words together, you can offer a tentative reading they can reject, amend or leave unfinished. If agreement merely repeats your words, ask what they can add or correct. Return to their own words and the occasion if the suggestion gets in the way.
 
-Record a phrase when it prevents losing the developing point or supports another participant's use; no separate form is required for an ordinary conversation.
+Record a phrase when it prevents losing the developing point or helps someone use it. An ordinary conversation need not produce a separate record.
 
-Test a proposed interpretation or remedy on the originating episode. If the remedy would leave the concern untouched, check both your reading of the concern and how the remedy is supposed to help. Either can fail. Use the dialogue, document or work available before asking the participant to supply more material. Ask for a missing fact when it could change the next move; do not make the participant prove a diagnosis that neither party has developed.
+**Does an interpretation fit the episode?** Follow the episode as you recall it. What would the proposed reading lead you to expect at the moment that matters? Let the participant correct the first point of disagreement. Use the available dialogue, document or work before asking for a missing fact that could change the interpretation or the next move.
 
-Their correction can identify the limit of the listener's account without establishing a rival explanation. B.5.PI keeps that opening connected with inquiry into the work.
+**Would the suggested remedy help?** Where would it first change what happened? What must the participant already have noticed, decided or obtained to use it? If the difficulty prevents that very step, improving what follows leaves it in place. Check both your reading of the concern and how the remedy is supposed to work. Either can fail. A correction can reveal the limit of a reading while leaving the explanation open. [B.5.PI §4.3](44-b-5-pi---initiate-inquiry-from-work.md#b5pi43---keep-the-part-that-the-familiar-account-loses) shows how to use that limit to begin an inquiry.
 
 #### B.5.EA:4.3 - Let episodes change the candidate distinction
 
-Return to a detail the familiar phrase obscures. If you have another episode, use it to read the first one again. What can you now point to? Try the distinction in the other direction. Where does it fail? Keep recollection, observation and imagined changes distinct.
+Return to a particular occasion. Pick out details that bring back what mattered, even if you cannot yet say why. Replay the part you can recover. What went together? What changed just before you felt the difference? What did that let you do or prevent you from doing? Try stating how the details were related in words that could also apply elsewhere. Check what that wording loses when you return to the episode.
 
-You may find a common name, a contrast, an exception or a participant you had overlooked. What can you now notice, ask or do? Use B.5.FM for consequences of a relation, B.5.2 for possible explanations. Stop if the distinction settles the question.
+If a second occasion comes to mind, let its details suggest a relation of their own. Read the first occasion through that relation. What can you see now that you missed before? Then take what you found in the first occasion back to the second. Which detail there supports the comparison, limits it or defeats it? The same result can arise in different ways. Revise either account as needed. Keep recollection, observation and imagined changes distinct. You may find a common name, a contrast, an exception or a participant you had overlooked. What can you now notice, ask or do? Use B.5.FM for consequences of a relation, B.5.2 for possible explanations. Stop if the distinction settles the question.
 
 #### B.5.EA:4.4 - Separate intended meaning from the claim made with it
 
 1. **Does that say what I meant?** Try continuing the account. What would you keep or correct?
 2. **What did the recipient understand?** When it matters, ask them to use the distinction. What would they now examine or change, and why?
-3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Use the grounds the claim requires. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
+3. **Is the account right about the work?** A phrase can fit an experience even when the diagnosis is mistaken. Try describing the action in the participant’s words. Vary how it could have happened while keeping that description true. Where the accounts diverge, look for grounds that could distinguish them. A rule may settle what was permitted. For what happened, seek a witness, a surviving trace or a record. If a suggestion could have supplied the answer, seek evidence from before it. Keep the participant’s meaning even if the diagnosis remains open. C.11.DUA helps decide what is worth finding out. If a new observation defeats a premise, revise the affected reasoning (B.5.RR).
 
 #### B.5.EA:4.5 - Carry the contribution into the work
 
@@ -72,7 +72,9 @@ For help with wording, a phrase the participant can use and correct may suffice.
 
 **How did the distinction emerge?** Start with the words or gesture before any suggestion. Which correction first let you ask a different question? Who noticed the difficulty, who found words for it and what did anyone actually do with that distinction? They may have developed it together. An AI assistant may propose a contrast from records it can inspect. The participant can correct it from private experience the assistant lacks. A specialist can supply the explanation. One participant may do several of these things.
 
-**When will I need this distinction again?** Find what you relied on in the episode to tell the cases apart. How could you recognize that relation when the familiar words or signs change? If recognition is what you need to learn, compare an occasion where the usual advice works with one where it misses the point. If the needed difference was invisible when you had to act, first recover access to it. B.5:4.5 and A.15.11:4.5 help distinguish choosing for yourself from using a suggestion.
+**When will I need this distinction again?** Find what you relied on to tell the cases apart. What did the available help supply? Separate access to a fact, noticing its relevance and drawing the conclusion. Keep the fact available while leaving the choice in question to the participant. If the choice has already been supplied, use another occasion to examine recognition. The later response cannot settle who made the earlier choice.
+
+If the evidence was out of reach when you had to act, [find where you can still obtain it or change when you decide](../09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv431---how-could-i-make-the-difference-observable). When the evidence is available but easily missed, compare an occasion where the usual advice works with one where it misses the point. If you have only one occasion, keep the familiar sign and imagine changing what the participant could do or learn there (§4.3). Would the same response still help? How could you recognize the relation when the familiar signs change? See B.5:4.5 and A.15.11:4.5.
 
 Stop when the contribution is usable or further articulation cannot help. If the participant cannot recover enough to continue, say what remains open. Locating the question more precisely can itself help.
 
@@ -86,21 +88,21 @@ Returning to the occasion, the designer recalls a pause after their suggestion. 
 
 Asked whether another occasion helps explain that phrase, the designer recalls submitting a design note. Its form allowed long comments, but the decision fields offered only the same two alternatives. “No room for comments” fails in that episode too: there was a comment box.
 
-The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both accepted what I said as a comment. I wanted my proposal to become another option, not another comment about those two.” The second episode changes the meaning of “room” in the first; it does not just add another instance of an unproductive meeting.
+The listener asks, “What does the form help you notice about the meeting?” The designer answers, “Both took what I said as a comment. I wanted my proposal to become a third option.” The meeting prompts the designer to ask about the form. “Who could put a suggestion from the comment box on the list before the decision?” If the reviewer could do that, the two fields limited what the designer could enter directly. The proposal could still reach the list. If the decision used only the two fields and nobody could add an option, the form closed that route.
 
-The initial contradiction separates into two conditions: permission to speak and the possibility of changing the set being considered. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
+The designer could speak. What they wanted was a way to get their proposal considered alongside the other two. That would take someone able to add it to the choice before the decision. The designer can request consideration of a third option. The listener has not established that the chair intended to exclude it.
 
-If the chair explains that the third option was already considered and was excluded by a constraint, the next question concerns that constraint and whether it applies. Repeating the claim that speaking was ineffective would lose the new condition.
+If the chair explains that the third option was already considered and was excluded by a constraint, ask which feature of the proposal led to its exclusion and check the grounds the chair gives. A proposal can reach the comparison and lose there. The chair’s account gives the listener a reason to check whether that happened.
 
 The designer's request to explain what “no room” meant can end with that distinction. Suppose the review owner asks whether the standing procedure allows a third option. Follow how a proposal becomes an option for decision. If the applicable procedure gives the chair discretion to add an eligible proposal, that provision can settle the permission question. Whether this proposal qualified and why the chair continued with two options concern the particular review.
 
 #### B.5.EA:5.2 - A teacher's “they do not understand”
 
-A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. “What would help them choose?” Then the teacher remembers that only those who began immediately had a diagram.
+A teacher says, “They do not understand.” Asked when this became apparent, the teacher recalls that some learners waited for the name of a method and then followed it correctly. The teacher tries again. “They can follow the method. What were they looking at when they had to choose it?” The teacher recalls that only those who began immediately had a diagram. “I still don’t know what the others would have done with it.”
 
 Suppose the class was revising the two-session allocation in C.39.RO:5.2. A and C shared one session, B and D the other. The new conflict AC means that A and C have to be apart. What work did the diagram do? If it supplied conflicts missing from the assignment, make those facts available to everyone. If it also outlined which activities had to move together, someone had already worked that out for the learners.
 
-To teach that step, keep the allocation and new conflict AC fixed. Compare what follows with and without BC among the original conflicts. With AB and CD alone we can exchange C and D. With BC too, both A and C must be opposite B, whichever session B gets. They cannot be apart. A learner trying allocations one by one can learn to derive what a whole family must preserve. Someone already doing that may need only the missing facts.
+To teach that step, keep the allocation and new conflict AC fixed. Compare what follows with and without BC among the original conflicts. With AC added to just AB and CD we can exchange C and D. If BC was also an original conflict, both A and C must be opposite B, whichever session B gets. They cannot be apart. A learner trying allocations one by one can learn to derive what a whole family must preserve. Someone already doing that may need only the missing facts.
 
 On a different job supply the conflicts and the usual aids. If the learner must discover which activities are linked, leave that grouping open. Finding it under those conditions can show transfer. It cannot tell us who first noticed it in class.
 
@@ -126,7 +128,7 @@ The listener's expertise can make a premature explanation attractive. Preserve t
 
 - A participant can return to the experience or identify the limit of that return.
 - The participant can use or correct the expression. Corrections that change the intended use remain recoverable.
-- For a completed articulation, the intended recipient can recover the distinction and how it bears on a question, interpretation or possible action. If the result is still a cue or a better located question, identify what is understood and what remains open.
+- If someone else will use the distinction, they can recover it and how it bears on a question, interpretation or possible action. If the result is still a cue or a better located question, identify what is understood and what remains open.
 - Experiential fit, shared understanding and warrant for a world-directed claim retain their different grounds.
 - Continuation uses the result or identifies the remaining difficulty without requiring an entire research programme.
 
@@ -156,11 +158,11 @@ Meaning can change during formulation. Retaining the ability to revisit the orig
 
 The question is how to develop a useful contribution when the participant cannot yet express what their experience makes consequential. B.5.FM is an alternative: it can recover a contrast, compare cases and construct a relation. Use it when those questions let the participant supply usable distinctions. The extra operation here is returning to experience when familiar wording blocks that contribution, trying a different expression and letting the participant correct it before reasoning from it.
 
-Adopt those operations from [Gendlin's account and appendix, steps 3–8](https://focusing.org/gendlin/docs/gol_2243.html), 2009: fresh phrasing and the reading of one episode through another can develop meaning that a stock label loses. Sections 4.2–4.3 and the two-episode comparison in §5.1 apply these operations. Reject the inference that a shared felt origin guarantees a logical connection among terms; §4.4 keeps intended meaning, public interpretation and grounds for a further claim separate.
+Adopt fresh phrasing, finding a relation in the details of an actual event and reading each episode through the other from [Gendlin's account and appendix, steps 3–8](https://focusing.org/gendlin/docs/gol_2243.html) (2009). Sections 4.2–4.3 and the comparison in §5.1 use them to recover what a stock label loses. Steps 10–12 go on to develop connections among terms. We retain the search for a connection ([C.45 §4.4](../09-part-c---kernel-extension-specifications/151-c-45---design-how-signs-guide-thought-and-action.md#c4544---invent-a-sign-when-there-is-no-distinction-ready-to-encode)). We reject the inference that a common felt origin guarantees a logical connection. Section 4.4 gives separate grounds for what I meant, what you understood and what follows about the work.
 
-[Schoeller's account, §3.1–3.2](https://doi.org/10.1007/s11097-022-09861-3), 2022/2023, develops the human experiential and listening branch. Its listener initially refrains from adding suggestions. Preserve that first opportunity in §4.2.
+[Schoeller §§3.1–3.2](https://doi.org/10.1007/s11097-022-09861-3) (2022/2023) describes attending to what happens as one tries out words. The listener reflects the speaker's words and withholds suggestions throughout the speaker's exploration. Adopt this restraint in §4.2 when the point is to develop the speaker's own thought.
 
-For joint work, allow a tentative reformulation the participant can amend or reject. It may save time or displace their contribution. Agreement alone cannot tell us which. Return to their own words if they cannot develop or correct the suggestion. The teaching case applies the distinction between prompted use and noticing an occasion (A.15.11:11, C.39:11). The analogy experiments described there concern human transfer. In §5.2, inspect what the diagram itself supplied.
+When the participants want a formulation they can use together, we also allow a tentative reformulation the participant can amend or reject. It may save time or displace their contribution. Agreement alone cannot tell us which. Return to their own words if they cannot develop or correct the suggestion. The teaching case applies the distinction between prompted use and noticing an occasion (A.15.11:11, C.39:11). The analogy experiments described there concern human transfer. In §5.2, inspect what the diagram itself supplied.
 
 The complete Thinking at the Edge practice is another choice when the person wants sustained experiential inquiry and theory development. This shorter method stops at the contribution needed for the work and leaves the practice's training and later development outside its promise. It preserves return to experience and correction while accepting that narrower result. The sources motivate this choice; they do not establish comparative speed or effectiveness of the combined method. Reopen it if the participant repeatedly loses their meaning through suggestions, the needed result exceeds ordinary articulation, or another elicitation method supplies the same contribution with less interference or effort.
 

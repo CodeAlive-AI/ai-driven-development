@@ -10,7 +10,7 @@ Use this pattern when you want to understand or investigate a physical situation
 
 Here the **target** is the situation about which you want to learn. The **source** is the physical arrangement whose behavior supplies the analogy. The source may first be a thought construction: interacting bodies, material, fields or devices whose behavior can be reasoned about. It can then be expressed mathematically, simulated or built, according to the contribution the work needs.
 
-Start with one target behavior and ask what physical interaction could produce it in a source. If two target parts affect one another, for example, ask what connection in the proposed source transmits that influence. The first result is a source construction, a consequence obtained from it, and an account of what that consequence permits you to infer or try in the target.
+Pick one change in the target. Trace what must move, accumulate or pass between parts to produce it. Look for a familiar process that could do that work in the source (§4.2). The first result is a source construction, a consequence obtained from it, and an account of what that consequence permits you to infer or try in the target.
 
 You need the physical laws and the mathematical or qualitative reasoning the proposed construction requires. You can supply these contributions or use applicable results from other sources. A ready analogue with a sufficient explanation of its use can be used directly. PHY.1 helps when the remaining difficulty is constructing conditions for a change of scale. C.29.1 helps when the physical constructions are available and the unresolved work is the correspondence between their mathematical descriptions.
 
@@ -44,7 +44,9 @@ Keep the first construction as small as that question permits. For a question ab
 
 #### PHY.2:4.2 - Propose mechanisms by the physical effect they supply
 
-Ask which physical effects the source must supply. It might, for example, retain or transfer a quantity, oppose or amplify a response, or constrain a motion. Then choose physical processes that can perform those contributions under known laws.
+Trace how the target responds to a change of input. If the response persists after the input stops, try a process that stores something or sustains motion. If changing one part affects another, try a transfer or a shared constraint. In a known balance, pair the changing quantity in the target with one in a familiar law. Pair their rates of change next. Use the signs and units to work out what could supply, oppose or amplify the change.
+
+**What must the connection do?** Express the target law in the proposed source quantities, including the conversion of time. Substitute the contributions already realised. In a balance, move them to the other side to expose the missing term. Recover its required signs and sizes at both ends of the connection. If the term depends on earlier motion, derive how it must change and what initial value it needs. Which available process stores such a quantity and changes it in response to those inputs? Substitute its law back into both balances. Matching one end can leave an unintended load on the other.
 
 For example, a mass retains motion while a force changes it; a deformable body stores energy under loading; a capacitor accumulates charge while current flows; a dissipative interaction converts organized motion into less accessible energy. A driven body can maintain motion by drawing on an energy supply. A stochastic transition account can express unresolved switching between physically different states. Choose among such mechanisms from the target relation and the proposed source conditions.
 
@@ -78,13 +80,13 @@ Manipulate the source according to its proposed laws. Start with a small input, 
 
 Trace the obtained consequence back through its physical and mathematical premises. A computation can determine a property of the proposed source model. Interpreting an apparatus reading adds the account of the apparatus. Applying either result to a physical target adds the target correspondence and the physical premises used there. An existing explanation can supply the required premises.
 
-If the target mechanism remains proposed, use the result as a consequence of that hypothesis. Ask what change would make competing mechanisms disagree. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
+If the target mechanism remains proposed, use the result as a consequence of that hypothesis. If you need to distinguish competing mechanisms, trace how each could produce the response. Try varying an input on which the responses depend differently, or compare them before a delayed step can act (PHY.10 §4.2). Work out the consequences for each mechanism. This can reveal a useful intervention, a different observation interval or a parameter relation to examine. MMP.7 helps when the proposed distinction must be expressed through recorded data; C.11.DUA determines whether obtaining that distinction is worth the effort.
 
-Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. G.5 distinguishes alternatives retained for later choice, non-dominated candidates and a set whose members contribute together. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
+Different sources can contribute complementary results. One may expose an invariant or a bound, another the effect of noise or a difficult regime. Compare them for the usefulness, range and cost of the required contribution. C.18 §4.4 checks which candidates are non-dominated under the declared comparison. Use G.5 to state whether the retained members are alternatives for later choice or all included for a named use. E.23 supports repeated improvement when a stated evaluation can judge the changed source.
 
 #### PHY.2:4.6 - Return to the target and change the useful part
 
-Use the result in the target work: choose a preparation, interpret an observation, propose a mechanism, reject a construction, or change the design of an experiment. Explain the physical route that makes the result relevant. EXD.3, in Explanation Design DPF, helps coordinate the words, diagram and equations another participant needs to recover that reasoning. C.2.8 characterizes the structure a recipient can extract with their available preparation and effort.
+Use the result in the target work: choose a preparation, interpret an observation, propose a mechanism, reject a construction, or change the design of an experiment. Explain the physical route that makes the result relevant. EXD.3, in Explanation Design DPF, helps coordinate the words, diagram and equations another participant needs to recover that reasoning. If you need to establish which relations a reader can recover from the explanation with the preparation, access and time available, use C.2.8. For instance, let a colleague set up the source after a change in the target preparation. Check how they derived the settings and which parts of the explanation they used.
 
 When a consequence fails or the question changes, locate the affected connection. Did the chosen source law fail, did connection change the source behavior, did computation or observation distort the result, or did the target correspondence omit an important difference? B.5.MPC.R supports this diagnosis. Revise the physical mechanism, state, preparation or correspondence that the failure implicates and retain the contributions that still work.
 
@@ -140,7 +142,7 @@ The motion supplies a useful qualitative consequence. Starting at x=0, a shuttle
 
 Release all the shuttles at the origin on an unbounded line, equally likely to start in either direction. The mean position stays zero. Let X be a shuttle’s position, S its direction (+1 or −1), and M(t) its mean squared displacement. Between reversals the shuttle moves at `dX/dt=u*S`. Thus `M′=2*u*E[X*S]`: spreading depends on how far the shuttles have gone and which way they now travel.
 
-Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the density and current from the same motion.
+Between reversals `X*S` increases at rate u. A reversal leaves X in place and changes `X*S` to `−X*S`. With reversals at rate lambda, `dE[X*S]/dt=u−2*lambda*E[X*S]`. Substitution gives the following equation and solution for M. To track the full position distribution, PHY.8:5.3 derives the evolution equations for the density and current from the same motion.
 
 ~~~text
 M''(t) + 2*lambda*M'(t) = 2*u^2
@@ -182,7 +184,7 @@ A familiar source can be easier to imagine than a suitable one. Follow the behav
 
 ### PHY.2:9 - Consequences
 
-The method can create a useful source where retrieval of a ready analogy fails. Construction exposes missing interactions, incompatible physical requirements and consequences that were difficult to see in the target. Those discoveries can refine both the source and the question.
+The method can create a useful source where retrieval of a ready analogy fails. Construction exposes missing interactions, effects that the proposed connections cannot produce together and consequences that were difficult to see in the target. Those discoveries can refine both the source and the question.
 
 Its cost is reasoning about two physical situations and their connection. An elaborate apparatus or simulation can be unnecessary when a short construction answers the question. The source can also become misleading if its convenient mechanism is carried into the target beyond the inference it supports.
 

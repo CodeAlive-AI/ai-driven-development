@@ -48,11 +48,11 @@ $$
 
 Here $u^a_k$ is the input applied during the update, which can differ from the requested command. Specify state or output constraints, input limits and the duration for which they must hold. The discrete guarantee covers sample instants; physical constraints between samples require a qualified intersample model and bound. A tracking problem can use deviation coordinates about a known reference; changes of that reference must remain in the model.
 
-For the direct construction below, $A,B,W,X_0$ are known, $W$ and $X_0$ are bounded, and the executed input is available to the estimator. Known actuator queues can first be included in the plant state. Unknown actuation error must be bounded and included in the model; an unbounded discrepancy between requested and applied input defeats the stated guarantee.
+For the direct construction below, $A,B,W,X_0$ are known, $W$ and $X_0$ are bounded, and the executed input is available to the estimator. Known actuator queues can first be included in the plant state. Account for actuation error wherever it affects a constraint, a state update or the observations used for control. If the discrepancy is unbounded, show that its relevant effects remain bounded before relying on the bounds below.
 
 State what is available **before** selecting $u_k$. A packet that arrives after that selection cannot support that action. Include sampling phase, transmission, computation and actuation timing in this account. Where the control argument relies on fresh updates, establish the maximum usable observation age and the gap between required samples. Delivery delay alone leaves the sampling interval open.
 
-Ask which situations remain possible given the observations and executed commands in this history. The controller must issue the same command in situations it still treats alike. The task determines which distinctions to preserve: suppressing a difference is safe for this decision when a command remains admissible throughout the set and supports any required continuation. An incompatible pair suffices to rule out a common action at that history. Section :4.6 tests the whole set and the reach of an impossibility claim.
+Ask which situations remain possible given the observations and executed commands in this history. The controller must issue the same command in situations it still treats alike. If the task is to find one command, a difference can be left unresolved when one command works throughout the set and supports the required continuation. If a planner must retain [the full choice](13-cad-3---construct-a-jointly-admissible-command-domain.md#cad344---construct-a-continuation-not-only-one-permitted-command), a difference matters as soon as it changes which commands can be used. An incompatible pair suffices to rule out a common action at that history. Section :4.6 tests the whole set and the reach of an impossibility claim.
 
 Begin with the least elaborate plausible arrangement. Include a qualified current sensor, a fixed observer meeting the task, or no observation of a harmless stable component. Any of these can be the selected arrangement if it meets the task.
 
@@ -72,7 +72,7 @@ $$
 
 A quantized symbol instead denotes its whole quantizer cell, including the noise bound. A saturated extreme cell may be unbounded; do not replace it with a small symmetric error interval. For adaptive thresholds, retain or communicate the thresholds used for that sample.
 
-For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. State which loss and delay combinations are allowed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
+For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. Trace a sample from acquisition to use under that load. From the sampling rule, queue service and loss policy, determine which combinations of gaps, delays and losses are allowed. An observed maximum alone describes the runs observed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
 
 A rapid narrow channel, a slow complete channel and their combination are useful candidates when the problem suggests them. Future-disturbance preview is different from a delayed observation of the current plant; give it its own prediction model rather than treating its timestamp as negative measurement delay.
 
@@ -95,7 +95,7 @@ T(\xi_k,u^a_k,w_k)
  =(A x_k+B u^a_k+w_k,\mspace{5mu}x_k,\ldots,x_{k-D+1}).
 $$
 
-For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. The projection onto the first component gives the possible current states $X_k=\pi_0\Xi_k$.
+For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. If delivery carries information, retain histories that could also produce the observed arrival pattern, including silence by the decision time. A missing report can rule out a threshold crossing only if the crossing would have triggered a report that had to arrive by then. Project the updated set onto its first component to obtain $X_{k+1}=\pi_0\Xi_{k+1}$.
 
 This construction gives a sufficient internal state. It preserves the correlation between a past observation and the present through intervening dynamics and actions. A smaller representation may also suffice. Separate marginal intervals need not preserve that correlation; using them as a Cartesian outer approximation is safe only when the ensuing larger uncertainty is carried into control.
 
@@ -113,7 +113,7 @@ Once no future packet can refer to a state older than $D$, project it out if the
 
 If the compatible set becomes empty, the current model, bounds, packet, timestamp or executed-input record is inconsistent. A reset to an arbitrary point would discard the inconsistency. Use a separately qualified fallback, obtain a new trusted initialization, or declare the demanded continuation unsupported. Packet loss or delay outside the allowed family likewise invalidates the relevant bound until a qualified recovery applies.
 
-Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, the admissible future disturbances, errors and packet arrivals can be determined from the retained state and history, and the control law and constrained quantities depend only on $s$. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
+Reduce the internal representation when its update and control use remain sufficient. One exact reduction is available when $s=T_rx$ has closed dynamics $T_rA=A_rT_r$, the needed observations factor as $C_j=C_{rj}T_r$, the admissible future disturbances, errors and packet arrivals can be determined from the retained state and history, and the control law and constrained quantities depend only on $s$. To construct $T_r$ for linear observations, constrained outputs and feedback, start with a basis of their combined row space. Multiply those rows by $A$ and add a basis for the new directions. Repeat until the span stops growing. Express the products in that basis to obtain $A_r$. Check the dependence of errors, disturbances and arrivals separately. Then use $s^+=A_rs+T_rB u^a+T_rw$ and the corresponding observation sets. If an omitted component influences a required future quantity, its influence must instead be retained or bounded.
 
 Thus two histories may be merged only when the merged representation still supports every required future update and action under the allowed future observations and disturbances. Equal current estimates are not enough. A.3.3.PI develops this general sufficiency test; here the joint-state construction provides a control-specific realization.
 
@@ -148,7 +148,7 @@ $$
 n_i=C_i\sum_{s=k-L}^{\tau_i-1}A^{\tau_i-1-s}w_s+v_i.
 $$
 
-Obtain $N$ by applying these linear maps to the allowed joint disturbance and measurement-error set; separate component bounds give a conservative enclosure if the joint set is unavailable. Retain shared disturbances when practical. If $O$ has full column rank, choose a left inverse $J$, $JO=I$, and form
+Obtain $N$ by applying these linear maps to the allowed joint disturbance and measurement-error set; separate component bounds give a conservative enclosure if the joint set is unavailable. Retain shared disturbances when practical. If $O$ has full column rank, choose a left inverse $J$, $JO=I$. For example, select independent rows with a matrix $S$ until $SO$ is square and use $J=(SO)^{-1}S$. Other choices may amplify noise less. Form
 
 $$
 \hat x_k=A^LJr+\sum_{s=k-L}^{k-1}A^{k-1-s}B u^a_s.
@@ -167,7 +167,7 @@ Full-state observability is sufficient for this construction, not necessary for 
 
 #### CAD.5:4.6 - Establish control under that information
 
-First establish that the observations and earlier executed inputs admit at least one history. Inconsistent observations call for checking the information model. Choose one action using the information available now and test it over all compatible possibilities. Include any bounded execution discrepancy in the disturbance or augmented state. When any $x\in X_k$ can occur with any $w\in W$, the robust inputs for the next-state requirement $R_{\mathrm{next}}$ are
+First establish that the observations and earlier executed inputs admit at least one history. Inconsistent observations call for checking the information model. Choose one action using the information available now and test it over all compatible possibilities. Check whether the limits apply to requests, applied inputs or both. For example, suppose a request $u$ results in $u^a=u+d$ with $d\in D$. For a limit $U_a$ on applied input, require $u+d\in U_a$ for every possible execution. In the tests below use $U$ for the requests satisfying that condition and any separate request limits. Include the effect $Bd$ in the disturbance as well. If every disturbance can occur with every execution error, replace the original $W$ by $W\oplus BD$. For coupled effects use the admitted joint possibilities or a conservative enclosure. Include persistent actuator state in the model when needed. Meeting the next-state constraint alone does not establish the applied-input limit. When any $x\in X_k$ can occur with any $w\in W$, the robust inputs for the next-state requirement $R_{\mathrm{next}}$ are
 
 $$
 \mathcal U(X_k)=
@@ -196,7 +196,7 @@ F R\oplus\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta\subseteq R,
 K(R\oplus(-V_\eta))\oplus\lbrace g\rbrace\subseteq U.
 $$
 
-Together with a valid uniform error bound, these conditions prove state and input admissibility by induction. For a stable $F$, one constructive candidate is the reachable sum of the forcing set $D_f=\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta$:
+With the applicable input and execution conditions included as above and a valid uniform error bound, these conditions prove state and input admissibility by induction. For a stable $F$, one constructive candidate is the reachable sum of the forcing set $D_f=\lbrace Bg\rbrace\oplus W\oplus(-BK)V_\eta$:
 
 $$
 R_\infty=\bigoplus_{i=0}^{\infty}F^i D_f.
@@ -208,7 +208,7 @@ These are sufficient conditions, not a universal synthesis algorithm. A stable h
 
 For a feasible observation history, intersect the admissible action sets for all histories still indistinguishable at the time of choice. An empty intersection rules out a guaranteed next action at that point. Pairwise checks can miss this failure. Suppose an unobserved planar integrator $x^+=x+u$ can start at any vertex of an equilateral triangle of side 2, and its next state must lie in the unit disk. A translation can place any two vertices at opposite ends of a diameter. The smallest circle containing all three has radius $2/\sqrt{3}>1$, so no translation meets the requirement for the full set.
 
-To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. To separate their signs, subtract a value strictly between 1 and 3. Choosing their midpoint gives command $-2$ and states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
+To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. For a sufficient obstruction start with possible histories giving the same initial information. For each common command still allowed, carry forward possible continuations giving the same next information. If every permitted choice can be met by such a continuation up to a decision where no command serves the remaining histories together, no rule using those observations can guarantee success. Keep the histories consistent with the whole command sequence. A conflict after just one earlier choice can rule out that choice alone. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. To separate their signs, subtract a value strictly between 1 and 3. Choosing their midpoint gives command $-2$ and states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
 
 #### CAD.5:4.7 - Connect the information result to a layered control construction
 
@@ -226,7 +226,7 @@ $$
 
 where $F=A+BK$, $H=AP+BQ-PA_p$, and $G=BR-PB_p$. The additional forcing $-BK\eta$ is the effect of acting on the estimate.
 
-Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. To certify the constraints using separate bounds, check every allowed nominal state and command for $\lbrace Pz\rbrace\oplus E\subseteq X$, and
+Use the effective disturbance set $W\oplus(-BK)V_\eta$ in CAD.3's invariant-error construction. Take $W$ and $U$ as in §4.6, including any execution error in both affected tests. To certify the constraints using separate bounds, check every allowed nominal state and command for $\lbrace Pz\rbrace\oplus E\subseteq X$, and
 
 $$
 \lbrace Qz+Rv\rbrace\oplus K E\oplus(-K)V_\eta\subseteq U.
@@ -234,7 +234,7 @@ $$
 
 These sums are conservative enclosures, not assertions that tracking and estimation errors are independent. A joint set can retain their correlation when the separate bounds are too costly.
 
-CAD.4 then compares whole arrangements using the estimator's memory, communication, worst-case completion time, admissible packet timing and resulting error set. A new sensor changes $V_\eta$, which can change the tracking-error set $E$, the allowed nominal motion and the value of the whole architecture. A larger planner can also increase sensing or estimation latency through a shared resource, requiring the same calculation in reverse.
+CAD.4 compares the memory, communication and worst-case completion time each estimator needs, the packet timing it tolerates and the error bound it guarantees at each decision. After a sensor change or extra load on a shared processor, check the samples actually available, their errors, ages and gaps against the estimator’s assumptions. A replacement sensor or even an increase in age within the established limits can leave $V_\eta$ valid while changing the cost or time left to act. If the guarantee no longer applies, derive a new error set. Check what this changes in $E$, the input margin and the nominal motion the planner can request. Consider a tighter joint set when separate bounds would exclude a useful option.
 
 The added result is the construction of observation availability, internal information state and estimation uncertainty. Use CAD.1–4 for decomposition, operational interfaces, tracking bounds and the whole architectural comparison.
 

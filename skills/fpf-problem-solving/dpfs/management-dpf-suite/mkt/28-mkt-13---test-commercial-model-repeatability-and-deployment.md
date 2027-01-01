@@ -7,7 +7,7 @@
 
 Use this pattern when deciding which part of a commercial way of working can be repeated or expanded, and which part still needs discovery, repair or a bounded trial. Typical situations include a successful founder-led sale, a pilot dependent on unusual help, a new channel with uncertain purchasing behaviour, or a proposed expansion whose receipts arrive after the next acquisition payments.
 
-The result is a bounded deployment decision: what can be offered, to whom, through which means and at what volume under supported delivery and economic conditions. If a significant premise remains unresolved, identify what could settle it and whether to investigate, change the model or stop.
+Establish what the team could offer, to whom, through which means and at what volume. Distinguish how much work customers are likely to order from how much the team can deliver and finance. If a significant premise remains unresolved, identify what could settle it and whether to investigate, change the model or stop.
 
 The intended reader can describe the customer contribution and coordinate customer inquiry, delivery and economic analysis. An established arrangement continuing within unchanged supported limits need not repeat discovery. A small viable business need not seek rapid growth; repeatability is useful whenever recurring promises depend on ordinary provision, including deliberately limited volume.
 
@@ -33,21 +33,21 @@ Treat the model as connected claims about obtaining customers, supplying a usefu
 
 Explain the proposed customer contribution, alternatives available to the customer, audience, way of reaching and acquiring customers, customer work, provision, support and exchange. [MKT.1](16-mkt-1---qualify-a-market-problem-and-differences-between-cus.md) and [MKT.2](17-mkt-2---construct-and-test-an-offer-and-its-positioning.md) supply the qualified problem and offer. Include partners, specialised work and later obligations when they are needed for the result.
 
-State the deployment decision: repeat the present service next month, employ another team, enter another segment, use a new channel, or increase volume. Define the proposed period and service conditions. Without these, a model can be called repeatable while every repetition changes the essential offer or consumes exceptional help.
+What would you repeat or change? You might continue the present service next month, employ another team, enter another segment, use a new channel or increase volume. Define the proposed period and service conditions. Without these, a model can be called repeatable while every repetition changes the essential offer or consumes exceptional help.
 
-Distinguish the claims and their present support. A working artifact may support technical feasibility; a customer conversation may clarify a problem; an actual choice may support willingness to obtain a specified contribution on particular terms. None alone establishes the full combination of acquisition, delivery, benefit and sustained economics. Keep uncertainties connected to their consequence rather than treating every box in a business-model diagram as equally urgent.
+Distinguish the claims and their present support. A working artifact may support technical feasibility; a customer conversation may clarify a problem; an actual choice may support willingness to obtain a specified contribution on particular terms. None alone establishes the full combination of acquisition, delivery, benefit and sustained economics. Which uncertainty could change the finding, its grounds or the decision?
 
-Use [Relate Capabilities, Dependencies, Business Models and Initiatives (STR.8)](../str/26-str-8---relate-capabilities-dependencies-business-models-and.md) to explain how the contribution would be obtained and sustained. Its result exposes a missing method, capability, access, arrangement or funding condition at the right subject. A market problem need not be repaired with a product feature, nor an access gap with another interview.
+Use [Relate Capabilities, Dependencies, Business Models and Initiatives (STR.8)](../str/26-str-8---relate-capabilities-dependencies-business-models-and.md) to explain how the contribution would be obtained and sustained. Find whose participation, method, capability, access or funding is missing. That can change which part of the proposition you revise.
 
 For a distribution arrangement, recover the exchanges and observations separately. A merchant's order can support an upstream purchasing claim while leaving downstream acquisition and use unknown. Include stock or reserved capacity, replenishment, returns, partner support and their cash timing where they determine repetition. Use the distribution arrangement established through MKT.11 to explain these dependencies. A growing upstream count can coexist with unsold stock or unresolved access, so choose the evidence needed for this deployment instead of treating all channel activity as final demand.
 
-#### MKT.13:4.2 - Select the uncertainty that can change the next commitment
+#### MKT.13:4.2 - “Select the uncertainty that can change the next commitment”?
 
-Ask which unsupported claim could defeat the proposed deployment and what alternative explanation fits the evidence. Customers may like the demonstration but lack a usable purchase route. The channel may reach interested users but no payer. A price may cover visible execution while omitting preparation and support. A pilot may work only because the founder silently completes customers' work.
+Consider the grounds for repeatability even if the commitment is settled. Ask which unsupported claim puts repetition or the proposed deployment in doubt and what alternative explanation fits the evidence. Customers may like the demonstration but lack a usable purchase route. The channel may reach interested users but no payer. A price may cover visible execution while omitting preparation and support. A pilot may work only because the founder silently completes customers' work.
 
-Choose the next inquiry or trial by its ability to distinguish the consequential possibilities at reasonable cost. State what would make the proposed commitment acceptable, smaller, different or unavailable. A fixed number of interviews, a minimum conversion percentage or a prototype milestone is useful only when justified for this decision.
+Use sufficient existing evidence. Carry out required checks or report what prevents them. Which further inquiry or trial could distinguish the possibilities? Choose an optional one only if what it could add to the finding, decision or their grounds warrants the full cost. If a commitment is at issue, state what would make it acceptable, smaller, different or unavailable. Use a fixed number of interviews, a minimum conversion percentage or a prototype milestone only when justified for that question.
 
-If the issue is the meaning of the customer's situation, use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md). If it is a concrete choice and transition, use MKT.4 with real conditions. If a decision or claim needs an estimate of an intervention’s effect, use [MKT.10](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md). If the missing contribution is the service itself, request the relevant engineering result through MKT.9 and MKT.11. Keep these different questions distinct even when one trial informs several of them.
+If the issue is the meaning of the customer's situation, use [MKT.12](27-mkt-12---investigate-a-customer-or-market-question-for-a-dec.md). If it is a concrete choice and transition, use MKT.4 with real conditions. If a decision or claim needs an estimate of an intervention’s effect, use [MKT.10](25-mkt-10---evaluate-the-contribution-and-cost-of-a-marketing-i.md). If the service is missing, use MKT.9 and MKT.11 to find out what it would take to supply it. Involve the engineers where the service needs a new design. One trial can inform several of these decisions.
 
 For the same answer, prefer the inquiry with less total burden. A sample output, terms of a limited service or a manual trial may answer a purchasing or use question more directly than a finished product. Conversely, a simulation that conceals the crucial operational difficulty may be inadequate. Judge the artifact by the evidence it can supply for the question.
 
@@ -59,15 +59,17 @@ Compare feasible ways to answer the selected question, such as a bounded effort 
 
 Give those conducting the inquiry a way to report contrary evidence to whoever can revise or stop the proposal. A team measured only by immediate sales may conceal evidence that the offer is unsuitable. A search team rewarded only for prototypes may leave acquisition and ordinary delivery unexplored. Judge the inquiry by the question it must answer, its costs and commitments, and who is accountable for the resulting decision.
 
-Name the receiving work before the trial finishes. The operating team needs more than a favourable presentation: it needs a usable offer, performance conditions, remaining exceptions, training or access, and the support obligations it would inherit. The search can produce a useful negative answer or a smaller complete service; neither should be converted into a promise of the original scale.
+Name the receiving work before the trial finishes. Identify what the operating team will inherit, including a usable offer, performance conditions, remaining exceptions, training or access, and support obligations. A finding against deployment may stop the proposal. A smaller complete service may be worth offering on its own terms.
 
 #### MKT.13:4.4 - Establish what happened and what can be repeated
 
 For a claim about an actual attempt, trace it far enough to establish the result commissioned, from selection and terms through use or support where these matter. For a proposed repeatable service, identify what makes each required contribution available under the ordinary terms and variations. A binding restriction can already exclude the proposal, and an existing qualification can establish fitness under the conditions it covers. An expressly ordered new trial calls for that performance.
 
-Record material assistance and deviations. Identify whether the founder supplied a personal introduction, unusual discount, manual repair, omitted invoice or unplanned night work. These can be legitimate ways to learn; their cost and availability must enter the proposed repeatable arrangement if it still depends on them. Remove the dependency before claiming ordinary provision without it.
+To investigate a past attempt, compare what the customer first supplied with what staff actually used. Trace how contact was made, the terms, work and payments through the available records or participants’ accounts. Look for a founder’s personal introduction, unusual discount, manual repair, omitted invoice or night work. Record material assistance and deviations. Reconstruct the terms and the work as they actually were. For each contribution still needed, establish who can supply it and at what cost on the proposed terms. To offer the service without that help, show how the team can do without it.
 
-Examine differences that could change provision. For uncertain routes, compare attempts under the affected teams, customers or channels. Preserve their refusals, assistance and eligibility. A rule common to those routes can establish the relevant conclusion across them. Show how its premises hold wherever the offer is intended to apply.
+Examine differences that could change provision. For uncertain routes, compare attempts across the teams, customers or channels concerned. Include who qualified, who declined and what help each received. A rule common to those routes can establish the relevant conclusion across them. Show how its premises hold wherever the offer is intended to apply.
+
+If you rely on repeat purchases, look at the work customers have left to do. What would give them a reason to order again? A successful service can remove the need. If purchases are occasional, establish when each customer next had a chance to buy. A quiet period can mean that a customer is between purchases or has left. Compare customers at similar stages under comparable terms. Where the histories permit, test the forecast on later periods left out of the estimate. Check whether it still works for buyers reached through a different channel.
 
 Return the observed result and its limit. Distinguish “this attempt succeeded”, “the ordinary team repeated this bounded service under these conditions”, and “the proposed larger deployment is supported”. A few successful attempts can justify a limited next commitment under uncertainty. A population rate or a larger deployment needs evidence appropriate to that claim.
 
@@ -75,7 +77,13 @@ Return the observed result and its limit. Distinguish “this attempt succeeded�
 
 Join the customer result to acquisition, complete provision, continued use where relevant, and the means of funding the next period. Use [Account for Customer and Product Economics Over Time (MA.8)](../ma/_index.md) for the population, dated flows, future obligations and prospective alternatives. Account for the help that each arrangement would actually use. In describing the pilot, include the founder’s time on the stated basis. For a replacement arrangement, price the replacement and any genuine overlap during transition.
 
-If continuation depends on a growing base, use STR.8's period account: define who is active, reconcile entries and exits, explain the source and delay of the next contributions, and locate the receipts that could fund them. Repeated visits are not new customers; referrals are not acquisitions until the relevant condition is met. A lifetime contribution forecast and a count of invitations do not finance next month's work.
+**Where will the next orders come from?** Even at unchanged volume a waiting list can run out. Start with work already ordered for the period, including what continues under existing agreements. Allow for the rights to change or cancel it. If those orders settle the demand question for this commitment, turn to provision and funding.
+
+For the rest, distinguish further purchases by existing customers (§4.4) from orders by newcomers. Use MKT.1 to find who still has the problem and can be reached in time. Trace the route through MKT.4 and MKT.11 from first contact to an order on the proposed terms. How many distinct opportunities remain after earlier sales, refusals and overlaps between channels? Who could complete the purchase in time? Count introductions separately from orders. If even all the possible orders together would fall short, you already have a reason to revise the plan.
+
+For a forecast, group earlier opportunities by the stage reached and the time left to order. Of those in a comparable position, how many led to orders by the deadline and how many orders did they bring? Include unsuccessful attempts. Apply those rates to the remaining opportunities only while the terms, assistance and buying conditions support that comparison. Where that evidence is missing, test the route or limit what you commit before orders arrive. Keep the estimate separate from work already secured.
+
+Where the customer base matters, use [STR.8 §4.1](../str/26-str-8---relate-capabilities-dependencies-business-models-and.md#str841---explain-how-the-contribution-would-be-provided-and-sustained) to define who is active and reconcile entries and exits for each period. One customer can place several orders or visit repeatedly. Trace how the next customers would arrive and when their payments could fund further work. If demand falls short or orders arrive later, which payments could you still make? Compare waiting for orders with testing another route or serving a smaller group. Recheck the offer and the cost of reaching and serving the people each route brings.
 
 Check shared capacity at the proposed volume. Preparation may be reusable while qualification, adaptation, support or exception handling still grows with each customer. Several individually feasible promises can jointly exceed a specialist's available hours. Compare retaining the current volume, narrowing the service, pacing entry, adding supported capacity or obtaining a contribution externally. A sufficient total of hours does not resolve an impossible simultaneous assignment.
 
@@ -83,11 +91,11 @@ Separate an economically attractive model from a currently feasible commitment. 
 
 #### MKT.13:4.6 - Decide what to deploy and what to learn next
 
-Return one coherent decision: continue the bounded arrangement, expand a supported part, revise a consequential claim, perform another discriminating attempt, pause the dependent commitment or stop. Identify the customer and offer scope, channel, volume, support, economic conditions and receiving team that qualify the decision.
+Report what can be repeated, under which conditions and what remains open. If a choice is due, recommend a course to the responsible party or decide within your authority. You can continue the bounded arrangement, expand a supported part, revise a consequential claim, perform another discriminating attempt, pause the dependent commitment or stop. Identify the customer and offer scope, channel, volume, support, economic conditions and receiving team on which the answer depends.
 
 Keep any unresolved part separate from the supported offer. A file-based supported trial can be offered while continuous integration remains an engineering question, provided the offer makes the difference clear. A new segment reopens the affected assumptions; it does not erase evidence about the old one.
 
-Arrange observation and response at the limits that matter. New exceptions, acquisition costs, delayed payment, support queues or changed customer work can invalidate the next repetition. Return to the responsible method with that change. Stable adequate provision can continue without performing the whole discovery sequence again.
+Arrange observation and response at the limits that matter. Fewer reachable buyers, new exceptions, acquisition costs, delayed payment, support queues or changed customer work can invalidate the next repetition. Return to the responsible method with that change. Stable adequate provision can continue without performing the whole discovery sequence again.
 
 ### MKT.13:5 - Archetypal Grounding
 
@@ -111,17 +119,19 @@ For the next month, the analyst's supported envelope is 48 hours. Current commit
 | Trial execution and ordinary trial support | 4 × 6 = 24 hours | 5 × 6 = 30 hours |
 | Total against the 48-hour envelope | 48 hours | 54 hours |
 
-Four trials fit this local burden comparison; a fifth exceeds the envelope by six hours. In this constructed case, the other contributors, calendar compatibility and cash conditions have separately adequate supply answers. Their unlike resources are not added to the analyst's hours. The responsible decision maker therefore permits at most four compatible trials with explicit review of exceptions. Four is a planning limit. A guaranteed date also needs provision for overruns. Two trials leave performance at larger scale open.
+Four trials fit the analyst’s 48 hours. A fifth would require six more hours. The other contributors are available, the assignments fit the calendar and the team has the cash it needs. The manager permits at most four compatible trials and will review exceptions. Four is a planning limit. A guaranteed date also needs provision for overruns. Two completed trials leave performance at larger scale open.
 
-If shared trial preparation increases by three hours in total, four trials would require 51 hours. Three would require 45 while preserving the protected four hours. The team must reduce or reschedule the new work, or obtain additional supported capacity, before promising the fourth trial. Broad promotion waits because it could create unsupported integration expectations and exceed the receiving team's capacity.
+How many of those four places might fill? Suppose the two customers have finished their one-off analyses. The other four organisations still cannot use the offer. A partner and a salesperson each report two prospects for next month. One organisation appears on both lists with the same request. That leaves three distinct prospects, each considering one trial. One cannot get purchasing approval until the following month. The two others could fill at most two places in time. The team can offer the trials and defer spending that requires four sales. If four compatible orders were already binding for that month, the team could plan to fulfil them without estimating sales from the lists.
+
+Return to the four-trial plan. If shared trial preparation increases by three hours in total, four trials would require 51 hours. Three would require 45 while preserving the protected four hours. The team must reduce or reschedule the new work, or obtain additional supported capacity, before promising the fourth trial. Broad promotion waits because it could create unsupported integration expectations and exceed the receiving team's capacity.
 
 When a new customer needs a different input repair, the team does not restore hidden founder work. It either obtains that service contribution and its cost, changes the offer, or declines the incompatible trial. The original batch-file result remains valid within its conditions.
 
 #### MKT.13:5.2 - Positive future contribution arrives too late
 
-For an independent constructed expansion, acquiring and beginning service for each of 100 customers requires 12 monetary units now. A qualified forecast gives 15 units per customer of receipts net of later provision and support payments, collected after 60 days. The first group has separate funding. A proposed second group would begin after 30 days using only the first group's receipts, with no other available cash after existing obligations.
+For an independent constructed expansion, acquiring and beginning service for each of 100 customers requires 12 monetary units now. A qualified forecast gives 15 units per customer of receipts net of later provision and support payments, collected after 60 days. The first group has separate funding. A second group of 100 would start on the same terms after 30 days using only the first group's receipts, with no other available cash after existing obligations.
 
-The prospective three-unit contribution per customer does not fund the second group at day 30. The team compares a later start, a feasible change in payment terms and separately obtained funding. Each alternative must preserve the offer, customer feasibility and current obligations. Until one is supported, deployment stays within the first group's funded limit. Another enthusiastic interview cannot settle this timing gap.
+The prospective undiscounted three-unit contribution per customer does not fund the second group at day 30. The team compares a later start, a feasible change in payment terms and separately obtained funding. Each alternative must preserve the offer, customer feasibility and current obligations. Until one is supported, deployment stays within the first group's funded limit. Starting the second group on day 30 would require 1,200 units still to be found.
 
 #### MKT.13:5.3 - A ready artifact changes what remains to be learned
 
@@ -134,18 +144,19 @@ Founder reputation, selective pilot recruitment and hidden exceptional effort fa
 ### MKT.13:7 - Conformance Checklist
 
 - The proposed repetition names the customer contribution, audience, acquisition means, provision, period and volume.
-- Any further inquiry is worth its cost for the commitment or the grounds on which it depends.
+- Which orders are already secured? What supports the forecast of further orders in time, including those needed to maintain volume?
+- Any required trial has been performed or the unmet requirement reported. The gain from further optional inquiry justifies its cost for the finding, the proposed commitment or the grounds for either.
 - Search has adequate support and preserves continuing work and existing promises.
 - Observed attempts retain material assistance, refusals, exceptions and the scope of the conclusions they support.
 - The sustaining account includes complete burden, shared capacity, dated flows and remaining obligations.
-- The decision states what may proceed, any material question still open and which change requires reconsideration.
+- The finding, recommendation or decision makes clear what can proceed under which conditions, any material question still open and which change requires reconsideration.
 
 ### MKT.13:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Correction |
 | --- | --- |
 | Treating a finished prototype as validation of the whole business. | Recover the customer, acquisition, provision and sustaining claims that remain untested. |
-| Counting founder heroics as ordinary delivery. | Make the exceptional contribution explicit and obtain a repeatable provision condition. |
+| Relying on exceptional founder effort to predict ordinary sales or delivery. | Find out how ordinary staff could secure the order and deliver the service without that effort, or arrange and cost the help needed. |
 | Launching more promotion to solve a missing service. | Construct or bound the service before multiplying its promises. |
 | Separating a search team without support or a receiver. | Compare organisational alternatives against the inquiry it needs to conduct, current work and handover. |
 | Financing next month with receipts due later. | Place flows at their dates and obtain a feasible timing or funding arrangement. |
@@ -160,9 +171,11 @@ Repeatability concerns a connected commercial arrangement. Customer inquiry, off
 
 ### MKT.13:11 - SoTA-Echoing
 
-For search before expansion, **adapt** the historical [Blank and Dorf Customer Development Manifesto](https://growthorientedsustainableentrepreneurship.wordpress.com/wp-content/uploads/2016/07/en-customer-development-manifesto.pdf): a consequential business-model assumption needs discriminating evidence, and ordinary repeated acquisition and provision differ from an exceptional sale. The present method bounds deployment without adopting a universal growth requirement or fixed trial quota.
+For search before expansion, **adapt** the historical [Blank and Dorf Customer Development Manifesto](https://growthorientedsustainableentrepreneurship.wordpress.com/wp-content/uploads/2016/07/en-customer-development-manifesto.pdf#page=2), Rule 6, and [Blank on repeatable sales](https://steveblank.com/2009/11/02/). Test the assumption that could change the commitment. A sale through the founder’s contacts leaves open how the next salesperson will find a buyer. Apply the test to provision as well as acquisition, even for a business intending to stay small. Let the decision determine how much evidence to seek.
 
-For changed learning conditions, **adapt** [Blank's 2026 account of AI-generated initial products](https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/): easy artifact production weakens the inference from an artifact to prior learning or competence. Retain the substantive question and choose a means that can answer it. A prototype can help test current use even when its construction supplies little evidence of prior learning.
+For forecasts of repeat purchasing, **adapt** the distinction made by [Fader, Hardie and Shang (2010), pp. 1086–87](https://www.brucehardie.com/papers/020/fader_et_al_mksc_10.pdf#page=1) when purchases occur at discrete opportunities and departures go unobserved. Their model estimates future purchases from earlier activity. If customers acquired at different times behave differently, pooling their histories can mislead. [Gopalakrishnan, Bradlow and Fader (2017)](https://doi.org/10.1287/mksc.2016.1007) estimate shifts across groups acquired in succession. Before paying for the extra modelling, ask whether those shifts could alter the decision, whether the data support the comparison and how much a better forecast would be worth. Either forecast leaves open how to acquire new customers. Section 4.5 combines expected repeat and first orders with confirmed work, checking for overlap and matching receipts to the dates when acquisition and delivery must be paid for.
+
+For changed learning conditions, **adapt** [Blank’s 2026 account of AI-generated initial products](https://steveblank.com/2026/09/25/ai-killed-the-mvp-long-live-the-iup/). Easy artifact production weakens the inference from an artifact to prior learning or competence. Retain the substantive question and choose a means that can answer it. A prototype can help test current use even when its construction supplies little evidence of prior learning.
 
 STR.8, MA.8 and OCE.11 supply developed sustaining, economic and organisational comparisons. Use them where the corresponding condition can change deployment; an adequate existing professional answer can be reused within its scope.
 

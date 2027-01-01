@@ -16,7 +16,7 @@
 
 **Intent.** Give a reader one compact surface for comparing exact source-local claims, optional F.17 cells, and any relations that already obtain between them. The table also shows the stated comparison or receiving use, direction, losses, evidence, and counterexamples. It makes a distributed argument readable without turning row membership into sameness or permission.
 
-**Use this when.** Two or more selected sources must be compared for one named question, teaching contrast, designation choice, or receiving use, and prose alone scatters the relevant distinctions.
+**Use this when.** You need to compare two or more source-local claims for one named question, teaching contrast, designation choice, or receiving use, and prose alone scatters the relevant distinctions.
 
 **Do not use this when.** One local claim is enough, or no receiving comparison is named. A table is optional. It creates no value, kind, relation, classification, assignment, evidence use, reliance, verdict, or authorisation.
 
@@ -46,7 +46,7 @@ A **Concept-Set row** is a didactic grouping for one stated comparison or use. I
 * each local claim, with its F.17 SchemeSenseCell for an F.9 relation or when a durable address helps;
 * every **already obtaining** relation that matters here, with direction and declared loss;
 * the separate conclusion about the named receiving comparison or use;
-* the evidence or direct pattern that supports each substantive claim;
+* the grounds for each substantive claim, including the governing rule and evidence for a stated relation;
 * a counterexample or boundary showing where the comparison stops.
 
 The word *set* names the entries collected for display. It does not assert that they are one value. A row can show a grounded relation, such as identity, overlap, ordering, incompatibility or disjointness. When the comparison asserts no relation, say so. A claim that a particular relation does not hold needs its own grounds.
@@ -65,7 +65,7 @@ Use F.9 only for a relation between distinct local meanings. For every other rel
 
 ### F.7:6 - The table
 
-Choose columns that make the current argument recoverable. Try removing one. Which comparison would the reader lose?
+Take the conclusion the reader needs and trace it back to the claims and conditions used together (§7). Put the distinctions the reader has to compare in adjacent columns, or start with the headings below. Try removing one column and reconstruct the argument from what remains. Restore any lost grounds or link to them where the reader can use them in time.
 
 | Comparison or use | Exact source-local entries | Obtaining relations and direction | Loss and boundary | Basis and evidence | Receiving-use conclusion |
 | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ For a teaching contrast, **none asserted** and **keep distinct** can suffice. Fo
 2. **Relations stay direct.** For each relation, cite the pattern that defines, constrains, or tests it and the evidence supporting the claim.
 3. **Use stays separate.** “These may be compared for this report” is a claim with its own basis, not a property of the row.
 4. **Unknown stays unknown.** A blank or unresolved relation is not an invitation to infer similarity.
-5. **Loss stays visible.** If the limit needs more than one line, link to the underlying relation or evidence rather than compressing it away.
+5. **Loss stays visible.** If the limit needs more than one line, state where the comparison stops and link to the underlying relation or evidence. Include the necessary explanation if the reader must use the table on its own.
 
 
 ### F.7:7 - Conceptual construction
@@ -92,7 +92,7 @@ For a teaching contrast, **none asserted** and **keep distinct** can suffice. Fo
 
 ### F.7:8 - Invariants
 
-1. **Exact entries.** Every filled source-local cell identifies the particular source, edition and claim, or the particular F.17 cell.
+1. **Exact entries.** Every filled source-local cell identifies its source, edition, scheme, expression and claim, directly or through a reference to the exact F.17 cell and its source basis.
 2. **No row-created relation.** Co-placement, matching labels, or a shared FPF designation establishes nothing about the entries.
 3. **Direct relation basis.** Every stated relation cites its direct pattern and available evidence; F.9 is conditional, not universal.
 4. **Separate receiving use.** Any conclusion about comparison, substitution, reporting, or reuse is stated and supported separately.
@@ -104,7 +104,7 @@ For a teaching contrast, **none asserted** and **keep distinct** can suffice. Fo
 
 ### F.7:9 - Micro-illustrations
 
-> The examples show table shapes. To use a row for a particular comparison, supply evidence for each positive relation.
+> The examples show table shapes. To use a row for a particular comparison, recover the source entries and give grounds for each relation you claim holds or fails.
 
 
 
@@ -124,7 +124,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | 180 ms meets 200 ms. For the three requests the same median allows both verdicts. |
+| Does the hour meet its target? | Agreement and monitoring report | Compare the population, start and stop events, hour, statistic and treatment of timeouts. Convert seconds to milliseconds. | A median can conceal long waits. | The agreed mean on the same completed requests | An exact mean of 180 ms meets the 200 ms limit. For the three requests the same median allows both verdicts. |
 
 
 
@@ -133,7 +133,7 @@ Can the service owner use the monitoring report to accept this hour of service? 
 
 | Comparison or use | Exact source-local entries | Obtaining relations | Loss and boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Prevent homonym collapse | BPMN workflow graph; PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Design structure, occurrence, and trajectory are different subjects | F.0.1, F.3, and direct source passages | Keep distinct unless a later question establishes a specific relation. |
+| Prevent homonym collapse | BPMN Process (flow elements describing how activities proceed); PROV time-bounded activity; thermodynamic trajectory | **None asserted by this row** | Process definition, occurrence and trajectory answer different questions | F.0.1, F.3, and direct source passages | Keep distinct. A later claim about their relation needs its own grounds. |
 
 ### F.7:10 - Anti-patterns & remedies
 
@@ -170,11 +170,11 @@ For actual Work and its performer use A.15.1 and A.13. Add F.6 for attribution t
 
 #### F.7:11.3 - Measured value and target
 
-Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, bound the total before deciding. A sample or composite indicator requires separate grounds for the agreed statistic and population.
+Return to the 180 ms mean in §9.2. Another agreement keeps the 200 ms limit and counts each timeout as 2,000 ms. In the same hour, n > 0 chargeable requests completed with that exact 180 ms mean and m timed out. These classes exhaust the chargeable requests without overlap. The agreement's mean is (180n + 2,000m)/(n + m) ms. It meets the limit exactly when n is at least 90m. With a rounded mean, take the range of completion means that could give the displayed value under the rounding rule. Multiply by n and add 2,000m ms. Compare this range with 200(n + m) ms, allowing for which endpoints are included. If both verdicts remain possible, seek more precise data. For n = 90 and m = 1, completion means of 179.9 and 180.1 ms both round to 180 ms to the nearest millisecond. The allowed total is 18,200 ms. The totals of 18,191 and 18,209 ms give opposite answers. A sample or composite indicator requires separate grounds for the agreed statistic and population.
 
 | Comparison or use | Exact entries | Relation | Boundary | Basis | Conclusion |
 | --- | --- | --- | --- | --- | --- |
-| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | With n completions and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Bounds may suffice. |
+| Does the revised agreement pass? | Monitor mean over completions and counts by outcome | Add completed time and timeout charges over the same hour | Disjoint, exhaustive outcomes, same timing rules, exact completion mean 180 ms | The agreed arithmetic mean over all chargeable requests | For n > 0 completions with this exact mean and m timeouts charged at 2,000 ms each, the 200 ms limit holds iff n ≥ 90m. Check bounds if the mean is rounded. |
 
 #### F.7:11.4 - Class inclusion and FCA order
 
@@ -182,7 +182,7 @@ A contrast row may show OWL class inclusion, FPF `U.SubkindOf`, and FCA concept 
 
 #### F.7:11.5 - *Role* trigger word
 
-Show NIST RBAC **role** as a permission grouping. Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
+Use the permission-grouping meaning of **role** in [NISTIR 7316, glossary](https://nvlpubs.nist.gov/nistpubs/legacy/ir/nistir7316.pdf#page=54). Beside it, show the local claim that identifies a system-role kind whose members are Systems. Mark them **distinct subjects**. Use E.10.ROLE to recover other uses such as relation participation or signature position. Shared spelling alone gives no basis for assigning one `senseFamily`.
 
 ### F.7:12 - Reasoning with a comparison row
 
@@ -226,7 +226,7 @@ Show NIST RBAC **role** as a permission grouping. Beside it, show the local clai
 
 * **SCR-F7-S01 (exact entries).** Every local entry identifies an exact claim or F.17 cell and its source and edition.
 * **SCR-F7-S02 (no row-created fact).** No relation or permission is inferred from co-placement, label similarity, or layout.
-* **SCR-F7-S03 (relation basis).** Every positive relation cites the pattern that defines, constrains, or tests it, states direction where relevant, and cites its evidence.
+* **SCR-F7-S03 (relation basis).** Every finding that a relation holds or fails cites its governing rule and evidence, with direction where relevant.
 * **SCR-F7-S04 (receiving use).** The row states the practical use conclusion separately from the relation between the entries and gives the grounds for that use.
 * **SCR-F7-S05 (loss disclosure).** Material limitations and counterexamples remain visible.
 * **SCR-F7-S06 (parsimony).** Every extra entry changes the current comparison or use.

@@ -39,11 +39,11 @@ Establish what the participant wants to do and what conditions affect it. Offer 
 
 #### CB.3:4.1 - Recover where entry becomes difficult
 
-Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they could understand, and where the attempt stopped. Walk through the relevant path with their permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only the parts that can change this participation.
+Ask about one recent or imminent occasion: what brought the person here, what they hoped to obtain or contribute, what they understood or need to know, and where they stopped or expect difficulty. For a first visit, trace how someone could reach the activity from the invitation or other point of entry. Use an existing demonstration where it suffices (§4.3). If a trial is due or a doubt remains that it could settle, walk through the relevant path with the person’s permission. A useful path might run from an invitation to finding a suitable question, preparing permitted material, obtaining help and knowing what to do afterwards. Inspect only what could affect participation or help establish what you need to know about the attempt.
 
 Compare the person's account with the arrangement they actually encounter. A link can work for the organiser and fail for an outside participant. A newcomer can understand the instructions yet expect that a basic question will be mocked. A returning member can have a valid account but no longer have the time required by an old responsibility.
 
-Keep action-changing distinctions visible. Formal membership may permit access to a space; it does not establish that the person identifies with the group, feels welcome, is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
+Keep distinctions that matter to the action or to the finding you owe. Formal membership may permit access to a space; it does not establish that the person identifies with the group, [feels welcome](13-cb-3---make-entry-and-changes-of-participation-workable.md#cb344---provide-support-before-demanding-visible-contribution), is recognised by others or has performed the expected work. Find which of these is the live question before changing an entry condition. Often the useful correction is concrete: provide readable material, explain what question is welcome, obtain a response or clarify permission.
 
 Use OCE.10 when an actual work episode needs comparison of rival explanations—for example, lack of access, unavailable time, uncertain role expectations or a punishing response to questions. Its inquiry and qualified return can prevent the organiser from treating a design defect as an individual attitude.
 
@@ -67,7 +67,7 @@ For each available option, make the requested effort and available response conc
 
 Trace an entry demand to the action it protects. A technical intervention may require demonstrated competence and permission. A private case discussion may require an agreed disclosure boundary. A requirement to publish a long biography before reading an ordinary reference may add no useful protection.
 
-Remove or reduce unnecessary effort. Put the first action near the invitation, explain unfamiliar terms with an example, avoid asking for the same information repeatedly, and let people obtain the relevant material in a usable form. Preserve requirements whose removal would make the contribution unfit or impermissible. If the organiser does not control a needed access condition, obtain a decision from its owner or return the limitation.
+Remove or reduce unnecessary effort. Put the first action near the invitation, explain unfamiliar terms with an example, avoid asking for the same information repeatedly, and let people obtain the relevant material in a usable form. Keep safeguards needed for the work and respect the rules and agreements in force. Trace a restriction on access to what prevents entry or who set the terms. If a change is beyond the organiser’s authority, seek it from those who can make it or explain what still prevents entry.
 
 Establish whether the path works under the participant’s conditions. Can they find the material, understand the first request and reach the promised help? Include the language, device, schedule, physical access or confidentiality condition that caused the difficulty. An existing demonstration may cover the participant’s situation if the relevant access and action are available on the same grounds. Try the participant’s own path when a remaining difference can change the answer, or a trial was commissioned.
 
@@ -83,7 +83,7 @@ Sometimes the obstacle is the person's interpretation of an ordinary transition 
 
 Use such accounts only when the available opportunities support them. If participants ridicule mistakes, correct that practice and its consequences. If no one answers newcomers, obtain the missing response.
 
-Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask where the answer can change the next action, and respect a decision not to participate further.
+Check both the usefulness of the help and its experienced terms. A completed introduction may have felt coercive or consumed more effort than the person could afford. Silence can also mean that quiet use is sufficient. Ask when the answer matters to that judgement or to the next action, and respect a decision not to participate further.
 
 #### CB.3:4.5 - Prepare changes of participation and return
 
@@ -117,7 +117,7 @@ A second repairer wants help but cannot publish the customer's material. A willi
 
 A third newcomer is experienced in diagnosis and offers to lead a discussion. The organiser establishes that the person has not facilitated a case clinic before. They prepare a small session with an experienced host, practise the clarification/advice boundary and agree which work the host will retain. Subject expertise makes a valuable contribution without proving readiness for every organising responsibility.
 
-The repaired entry is a set of relevant choices. The organiser establishes which routes are available. If they promise several people support at once, their separately usable routes must still work together with the help available. Counting three public profiles would conceal the different results.
+The repaired entry is a set of relevant choices. The organiser establishes which routes are available. If they promise several people support at once, place each helper’s preparation and participation on the same timetable (CB.9 §4.2). Check that one host can serve both newcomers if both count on that host. Counting three public profiles would conceal the different results.
 
 #### CB.3:5.2 - A first error can lead to another attempt
 
@@ -127,13 +127,13 @@ In a changed case, an established member has mocked newcomers' mistakes. The hos
 
 #### CB.3:5.3 - Return and handover preserve a choice
 
-A volunteer who used to welcome newcomers returns after three months with less available time. The old role included both introductions and checking unanswered questions. The group now has another person for introductions, while question checking remains unsupported. They agree a smaller fortnightly contribution and revise the advertised response window. The returning volunteer receives only the changed material and current contact details.
+A volunteer who used to welcome newcomers returns after three months with less available time. The old role included both introductions and checking unanswered questions. The group now has another person for introductions, while question checking remains unsupported. They agree a smaller fortnightly contribution and revise the response window for new requests. For outstanding requests, they check what the old terms still require and arrange cover or agree a change. The returning volunteer receives only the changed material and current contact details.
 
 If nobody accepts the remaining work, the organiser reduces the offer or obtains another provider. The previous volunteer's membership does not supply an unlimited continuing commitment.
 
 ### CB.3:6 - Bias-Annotation
 
-A growth-oriented account can treat quiet participants as an unfinished version of active contributors. The method instead starts from the person's wanted use and the arrangement's legitimate requirements. Organisers who know the space well can also underestimate unfamiliarity; checking a real entry from the participant's conditions exposes that difference.
+A growth-oriented account can treat quiet participants as an unfinished version of active contributors. The method instead starts from what the person wants to do, the safeguards that use calls for and the rules and agreements in force (§4.3). Organisers who know the space well can also underestimate unfamiliarity; checking a real entry from the participant's conditions exposes that difference.
 
 ### CB.3:7 - Conformance Checklist
 
@@ -178,7 +178,7 @@ The practical comparison is between a generic induction or escalating participat
 | Spinks, The Business of Belonging (2021), physical PDF 102–118 | Proportion the invitation, make small entries intelligible, support quiet use, and prepare each change of responsibility. | The commitment curve is a heuristic. Increased activity and leadership are optional choices; artificial difficulty is not a reason to restrict useful access. |
 | Self-determination theory; Slemp, Lee & Mossman (2021) | Provide meaningful choices and reasons, attainable action with useful feedback, and an available interpersonal response. | The workplace intervention review supports bounded design proposals; it does not establish their causal effect in every voluntary community. Observe the recipient's experience and the real work conditions. |
 | Walton et al. (2023) | Truthful accounts of ordinary transition difficulties can support a newcomer's interpretation before visible contribution. | The studied student transition and actual opportunities constrain the inference. Use the adapted move only with real help and opportunity; it cannot correct actual rejection by reinterpretation alone. |
-| OCE.10 and OCE.6 | Distinguish action-changing explanations; obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
+| OCE.10 and OCE.6 | Distinguish explanations that change the finding or response. Obtain the specific enabling relation where an organisational responsibility is current. | A community invitation supplies neither an employer's allocation nor a permission held by another owner. |
 
 The accepted cost is deliberate inquiry and support in place of cheap uniform induction. Reconsider the entry when the offered help is unavailable, people experience pressure or exclusion, conditions change, or a simpler route supplies the same wanted result.
 

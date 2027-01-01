@@ -13,7 +13,7 @@ Use C.2.P when an unresolved distinction keeps the reader from selecting or safe
 **First useful move.**
 
 1. Say what the sentence is doing: defining, claiming, instructing, comparing, locating a source, describing a publication, or supporting a project use.
-2. Recover whichever distinctions still affect that use. Resolve dependent ambiguities together.
+2. Try the sentence in the work it guides. Compare what the wording and its source establish with what that work requires. A technician can confirm that an entry matches the report even when the planner still lacks enough information about the pressure rise to decide whether to schedule an inspection (§4.1.3). Resolve dependent ambiguities together.
 3. Rewrite directly or take the remaining claim to the pattern that governs it. Check completion under §4.6.
 
 **Not this pattern when.** If the receiving pattern and its field at issue are already recoverable, apply that pattern directly. A clear ordinary phrase needs no C.2.P record. Use A.6.P for a relation problem whose publication or source-expression side is already clear, F.18 for a stable reusable name, A.7 for EntityOfConcern-description-carrier separation, E.17 for reader-facing publication of an accepted account, and E.24.PUB for publication-occurrence, form, or carrier distinctions.
@@ -138,7 +138,7 @@ When the wording exposes a field defined elsewhere, name the `contributingPatter
 Check the distinctions still blocking use. Resolve dependent ones together.
 
 1. **Name the sentence function.** State what the sentence would let a reader claim or do.
-2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. A missing convention matters if two readings would classify the item differently or change the action. Obtain that convention or the deciding fact, or retain both readings. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
+2. **Recover the blocking distinction.** Read the expression using its governing conventions. In a filled table, use the headings, units and applicable key to recover what one row asserts. If a phrase such as “another check” leaves the choice unclear, look in the procedure or ask its maintainer which checks it allows, what each tests and when a repeat is due. Would the readings call for a repeat measurement, a different procedure or just a fresh calculation? Check what the reader could still report, justify, classify or do. Resolve consequential differences from the source or the decisive facts, or retain the readings still open. A.6.P can resolve a remaining question about the relation. If the assertion answers the reader’s question, stop. When the question concerns what someone checked, use §4.1.3. Use C.2.P.DR when someone infers a further classification, operation or result from how the expression looks.
 3. **Select the next result.** Rewrite directly, write the compact row, perform the full check under its material conditions, or return a non-use result. If another pattern now supplies the needed definition, constraint, or test, name that contribution and stop C.2.P for that distinction (§4.6).
 
 Withhold the affected claim when you cannot recover its kind, relation or use. A technically exact rewrite that loses the reader’s way into the work remains incomplete (§4.6).
@@ -179,9 +179,11 @@ Recover the source expression and the selected episteme. Add the publication occ
 
 **What did “checked against the original” establish?** Start with the premise the recipient needs. What could still be wrong if the reported check succeeded? Recover the actual comparison (A.10 §§4.2–4.3). Whose choices determined the inputs and rule? Who implemented the rule and who ran the comparison (A.15 §4)? From the inputs and operations, did the check cover signs, interpreted quantities or claims? To credit a decision, find what the decision maker used (A.10 §4.6). State just the check you can establish.
 
+**How far back must we go?** Apply the receiving rule under each reading still compatible with what was checked. Compare the readings at the first step that gives different answers or depends on different grounds. For a decision, trace the difference to a condition in the rule and request the missing fact or comparison from the source. For a report, check what the source actually says about the requested fact. For a threshold on a difference, hold the known term fixed and solve the inequality for the missing term. Asking which side it falls on can suffice. If every reading warrants the same action, the ambiguity can remain open for that choice. Reporting the original value or explaining a past choice may still require a return to the source.
+
 For example, suppose a planner schedules a pump inspection when the pressure rise is below 3 bar. A service verified that “4 bar” in an export matches the entry in the pump report. What does the column heading say? Take the pressures as exact for now. If 4 bar was the rise, this rule gives no reason to schedule. If it was the outlet pressure, recover the inlet reading for the same operating point, scale and pressure reference. A 2 bar inlet gives a rise of 2 bar, so the rule calls for inspection. Even if you lose the inlet figure, knowing whether it exceeded 1 bar suffices since `4 − p < 3` exactly when `p > 1` for pressures in bar. To explain a scheduled inspection, establish which result the planner used. For uncertain readings, check which errors affect the rise (C.16.IR §4.3). A new reading under different conditions may answer a new scheduling question.
 
-Back in your own text, follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, identify another way to establish it or limit the conclusion (C.2.1 §§4.0.4, 4.0.11). When the task was only to check the transcription, the match can finish it.
+Follow the unresolved premise to the nearest source that preserved the needed distinction. If the recipient cannot recover it there, seek another observation, derivation or bound applying to the same conditions, or limit the conclusion ([C.2.1 §4.0.4](02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c21404---connect-the-claims-with-their-subject-and-grounds)). When the task was only to check the transcription, the match can finish it.
 
 Reserve `source-return` for going back from a derivative to a named source, for example after a dispute, loss of detail, change in source validity or request for stronger use. In the forward direction name the relation or `source-to-use path`. Treat `source-use` as a cue. Call an endpoint `value` only for a declared value slot. Name a rule-bearing ClaimGraph when later comparison or reuse depends on that rule's identity.
 
@@ -269,7 +271,7 @@ Use `PublicationUnit` when the reader inspects a bounded unit inside a publicati
 Do not use it for UI behavior, carrier behavior, front-end behavior, file identity, dashboard behavior, or export behavior; use `A.7`, specific carrier or front-end wording, or the applicable named FPF pattern instead.
 
 Use the current cluster names directly: `PublicationUnit Stability Discipline`, `Local Head Restoration`, and `PublicationUnit Primary-Subject Discipline`.
-When the current entity is a bounded unit inside a publication, use `PublicationUnit`; when the current entity is authoring or editing work, name that work directly.
+For authoring or editing, name the work directly.
 
 Use `EntityOfConcern` and the applicable `EntityOfConcernRef` for the participant in C.2.1. For the subject of a publication unit apply §4.2.1. If earlier wording uses `publicationUnitPrimaryEntityOfConcern` for a topic, preserve the topic in ordinary words. Recover the claim and subject before treating it as a technical identification.
 
@@ -352,7 +354,7 @@ The wording alone leaves the kind of help open. Here the note appears beside a c
 
 **When a decision is available.** The service may display an authorized board’s `GateDecisionResult GD-17` for candidate R, or the service may itself have applied the gate rule under its mandate and displayed its own result. Cite the decision for its actual disposition, including refusal or conditional passage. A reliable display can supply the needed evidence. Under A.21, establish what passage of this gate authorizes for this candidate, actor and time. A standing rule can make it the final condition for launch. Use E.24.PUB for the occurrence and carrier of publication and E.17 for a reader-facing account when those questions arise.
 
-**When the outcome is open.** A status indicator with no established meaning for launch leaves approval unresolved. Establish its connection to the applicable decision or rule before relying on it to launch. If the question concerns only what appeared on the screen, an adequate observation of the screen can settle it.
+**When the outcome is open.** A status indicator with no established meaning for launch leaves approval unresolved. Ask what sets the indicator. Trace the update to the decision or the service’s application of the rule. Check that it covers this candidate and still applies at launch time. If an earlier approval could still be on screen, obtain the current decision before relying on the display. If the question concerns only what appeared on the screen, an adequate observation of the screen can settle it.
 
 #### C.2.P:5.1 - Boundary and Anti-Cases
 | Boundary case | C.2.P result | Why this protects use |
@@ -401,11 +403,11 @@ For a project reader deciding whether a screen authorizes launch, use the displa
 | `CC-C2P-12` | Source expression, source episteme, publication availability, source-to-use relation, any reverse source-return edge, work-side relation, and physical raw material remain separate. `A.6.P.WMR` or `A.15.4` opens only while its relation or reliance question remains unresolved. |
 
 #### C.2.P:7.1 - Current Scan Boundary
-For FPF-governed wording, use `E.10:0.2`, `E.10:0.2a`, `E.10:0.2b`, `E.10:0.2c`, and `E.10:0.2d` for lexical cues within the connected `F.19` reading.
+Within the connected `F.19` reading, follow §4.2.2 for `E.10` wording cues and selection of the applicable pattern.
 
 The entry condition in §0 also covers unpacking a source before possible FPF transfer.
 
-Do not copy the `E.10` trigger list into this pattern as a second registry. Keep any `E.10` cue or routing result as input and recover source-expression unpacking mode, FPF-governed use mode, current episteme-publication relation set, use disposition, and remaining reader use. Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
+Do not copy the `E.10` trigger list into this pattern as a second registry. Check that the restored distinctions still let the reader proceed or see why the use is blocked (§4.6). Use `A.6.P` only while the remaining direct predicate or participant question is unresolved.
 
 ### C.2.P:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -505,13 +507,13 @@ Use the internal patterns above for the particular claim left unresolved. Under 
 
 Use this section for an E.19 judgment of a pattern edition. Select only the profiles whose triggers hold for that edition and use. For an ordinary sentence repair, :4.6 supplies the completion test.
 
-Run `PCP-TERM` when the repair changes episteme-publication-heavy naming, umbrella words, slash compounds, trigger-word replacements, or relation wording.
+Apply E.19’s `PCP-TERM` trigger to terminology, proposed kinds and governed names or unresolved wording about a kind, claim or use boundary. A slash in an established designation alone need not trigger it (§4.1.1).
 
 Run `PCP-BRIDGE` when the repair imports claims, terms, or norms across contexts, disciplines, or reference planes under E.19.
 
-Run `PCP-ENTRY` only when the repair changes which FPF pattern a working reader should apply in a problem situation. Do not use `PCP-ENTRY` as a substitute for the epistemic precision restoration itself.
+Use E.19’s `PCP-ENTRY` trigger classes to assess changes in how readers recognize a case, compare candidate patterns or find the applicable guidance. Even when the right pattern stays the same, a change in how readers recognize the case can need the core check. A change in punctuation alone with no effect on selection does not. This check does not replace the wording repair.
 
-Run `PCP-PRAG` when the repair changes reader action, practical payoff, or what the working reader can safely do next. A type-correct but inert repair fails this line even when every recovered kind is technically right.
+Use `PCP-PRAG` for normative guidance on practice. Check the effect of the repair on what the reader can do and rely on. A type-correct but inert repair fails this line even when every recovered kind is technically right.
 
 When the repair changes evidence, proof, witness, grounding, explanation, gate, release, or engineering-justification claims, apply the relevant FPF pattern (`A.10`, `E.17.EFP`, `A.20`, `A.21`, `B.3`, or another applicable pattern) and select the current `E.19` profile by the changed claim. Do not mint a local evidence-review profile inside `C.2.P`.
 

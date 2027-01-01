@@ -10,7 +10,7 @@
 
 Use this method to continue an author’s voice, construct a new narrator, or adapt a way of speaking to a changed subject, genre or language. It also helps when viewpoint or personification affects what a passage makes available to infer about knowledge, action or responsibility, or when you need to interpret a reader’s response.
 
-Identify the speaker, intended reader and the relationship the passage should establish. To continue an existing voice, compare the draft with relevant expression from that author. If the voice already works and the question concerns hidden information or attribution, go to §4.6.
+What should the intended reader notice? Whose observations could bring that out? Who should tell the story, and how should the speaker address this reader? To continue an existing voice, compare the draft with relevant expression from that author. If the voice already works and the question concerns hidden information or attribution, go to §4.6.
 
 “Make it lively” may elicit a catchphrase while losing the author’s way of developing a thought. A warmer rewrite might invent a memory, obscure a hard distinction or attribute a decision to whichever object is most prominent. Check the manner of speaking as well as the claims it expresses.
 
@@ -41,7 +41,9 @@ To construct a voice, choose the speaking relationship and write a passage that 
 
 #### NSTD.4:4.1 - Establish the speaker, relationship and comparison basis
 
-Identify the speaker, reader and relationship that matter. An experienced colleague inviting another colleague to inspect a finding, a remote chronicler withholding judgement and a frightened witness addressing a sceptic establish different positions. Choose the distance, shared knowledge and invitation or direction appropriate to the account. A claim about real expertise or authority requires grounds beyond that choice. A later narrator may know the answer to a dispute. To write from a participant’s viewpoint at the time, establish what that person could then see, hear or retrieve. A historian may establish this from later testimony or a delivery record unavailable to the participant. Evidence that a message reached the team’s office may settle a question about delivery. Attribution of a particular member’s judgement needs grounds connecting that member to the message and decision.
+What should this reader be able to notice, and what judgement or feeling should the speaker express or leave to the reader? Work back to a position from which someone could notice those details. Then ask who could tell the reader about them, on what occasion and with what knowledge. One character can supply the perceptions while another voice tells the story. Where the material allows, keep the speaker and let the reader follow another observer. Then keep the observations and try a different voice. What can the reader now anticipate, doubt or discover?
+
+An experienced colleague inviting another colleague to inspect a finding, a remote chronicler withholding judgement and a frightened witness addressing a sceptic establish different positions. Choose the distance, shared knowledge and invitation or direction appropriate to the account. A claim about real expertise or authority requires grounds beyond that choice. A later narrator may know the answer to a dispute. To write from a participant’s viewpoint at the time, establish what that person could then see, hear or retrieve. A historian may establish this from later testimony or a delivery record unavailable to the participant. Evidence that a message reached the team’s office may settle a question about delivery. Attribution of a particular member’s judgement needs grounds connecting that member to the message and decision.
 
 Distinguish the basis of the requested voice:
 
@@ -57,7 +59,7 @@ If suitable material from the intended author is unavailable, identify what can 
 
 Read an example as connected expression. Notice how it brings the reader into a question, develops a distinction, changes pace and closes a thought. Describe each useful property through wording that realizes it. A collegial passage might offer a shared problem for inspection. A restrained narrator might give the decisive detail and leave the judgement to the reader.
 
-Choose properties that can guide the passage, such as address, rhythm, imagery, humour, qualification or the balance of scene and commentary. A short sentence can express discovery, embarrassment, impatience or a direction to act. A technical term can preserve a needed distinction. Identify the contribution before copying the feature.
+Choose properties that can guide the passage, such as address, rhythm, imagery, humour, qualification or the balance of scene and commentary. A short sentence can express discovery, embarrassment, impatience or a direction to act. A technical term can preserve a needed distinction. For a feature whose contribution is unclear, try dropping it or moving it to another point in the passage. Check that the thought still holds. Does the reader still get to make the discovery? Does the speaker’s doubt or instruction still come through? Try a different means of making that move before deciding what to carry over.
 
 Distinguish what appears in this passage, what recurs across relevant examples and what the editor is choosing now. A single accepted passage can be sufficient as the model for this use. A claim about a broader tendency needs evidence across the occasions it claims to cover. Keep working notes when someone will use them again.
 
@@ -67,7 +69,7 @@ To see how a voice can carry across subjects, consider an author who invites the
 
 Write a connected unit such as an exchange, scene or passage. Include its joins to the previous and following thought where they affect its work. The chosen relationship may call for a different order, sentence connection or placement of example and explanation.
 
-Retain the distinctions and intellectual demands appropriate to the reader. Give them the difficulty that makes the next move worth taking. A surprise, image or sharp observation can carry a relation that a flatter summary would lose. Use it when that contribution matters.
+Retain the distinctions and intellectual demands appropriate to the reader. Try doing what the opening seems to invite. Show where it fails or leaves a doubt. If you pose the difficulty as a question, give readers what they need to pursue it or show how the speaker investigates it. Leave room for an intended discovery. A surprise, image or sharp observation can carry a relation that a flatter summary would lose. Use it when that contribution matters.
 
 Ground attributed recollections, observations, uncertainty and judgements. Mark a hypothetical or constructed account when its reader might take it as experience. In fiction, the premises can give a character a memory or feeling. In a factual account, first person can express the author’s own reasoning or documented experience. Use “we” when its intended participants and their relation are clear.
 
@@ -122,7 +124,7 @@ Use the distinctions that affect the claim.
 1. A **narrative function**, such as narrator, protagonist or actant, explains a contribution to the account. “Role” often has this ordinary meaning in a discussion of stories.
 2. For a **real participant**, identify the person, organization or technical system that played the relevant part. If a precise classification matters, `A.2` defines the local system-role kind for `U.System` individuals. Use `A.2.1` for the obtaining `U.SystemRoleAssignment`.
 3. For a **precise agency claim**, use `A.13` to identify the System, applicable local kind and actual assignment. For a claimed dated Work occurrence, apply the independent `A.15.1` conditions. Use ordinary contributor language when the passage makes no such claim.
-4. A **capability or responsibility claim** needs its own grounds. Use `A.2.2` for capability. For responsibility, identify who bears the responsibility for the action and on what basis. A viewpoint can reveal a consequence for a group without qualifying its speaker to state the group’s decision. Use `D.1` through `D.5` for the value, harm or affected-party question.
+4. A **capability or responsibility claim** needs its own grounds. Use `A.2.2` for capability. For responsibility, trace the action to the assignment, agreement or rule in force then. Check whose duty it was and what it covered. A viewpoint can reveal a consequence for a group without qualifying its speaker to state the group’s decision. Use `D.1` through `D.5` for the value, harm or affected-party question.
 5. An **agency measurement or profile** uses the selected characteristic and scale through `A.19.ECS`, `C.16` and `A.13` when that additional claim is needed.
 
 Consider the following questions where the viewpoint could change the reader's understanding or action.
@@ -132,7 +134,7 @@ Consider the following questions where the viewpoint could change the reader's u
 | What becomes visible? | Which events or relations does the viewpoint show or allow a reader to infer from specified starting knowledge? | Add the needed fact, a way to recover it or another viewpoint. |
 | What attribution follows? | Does prominence in the account imply an unsupported action, capability or responsibility? | Retain the narrative function and establish or correct the separate attribution. |
 | Would a literal reading mislead here? | Is there a plausible reading that changes reliance or action? | Clarify that relation or participant. Keep an unambiguous metaphor. |
-| Whose consequence is missing? | Can a reader tell whose experience the source supports, whom else the action may affect and who can speak or decide for the group? | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1`–`D.5` when a value conflict changes the decision. |
+| Whose consequence is missing? | Can a reader tell whose experience the source supports, whom else the action may affect and who can speak or decide for the group? | Attribute the account to its speaker. Explain a supported effect on others and keep their own views open where evidence is missing. Use `D.1` to clarify the value at stake, `D.2` to trace effects and `D.3` to explain any conflict that matters to the account or decision. |
 
 One account can suffice for a story about its speaker. To report a decision by the organization, find the act that settled it and the matters it covered. To say how often the experience recurred, use records that cover the population and period claimed. These sources can support different sentences in the same narrative.
 
@@ -163,7 +165,7 @@ A viewpoint can be retained while clarifying the relation it obscures. Identify 
 NarrativeViewpointRecord@ArchitecturePersonification:
   narrativeRenderingRef: ArchitectureExplanation@v1
   viewpointOrVoiceKind: didactic personification
-  focalizedSourceStructureRef: consistency and latency trade-off across selected architecture structures
+  focalizedSourceStructureRef: when waiting for a replica before confirming a commit makes the caller wait longer
   narrativeFunction: introduce the consistency and response-time trade-off through personification
   hiddenOrWeakenedSourceStructureRefs: commit condition, critical path, decision record and observed timings
   agencyOrResponsibilityRisk: component metaphor may be read as actor agency or authority
@@ -177,7 +179,7 @@ Before:
 
 After:
 
-> This configuration requires acknowledgement from a replica before the database confirms a commit. The requirement protects the stipulated consistency condition. Waiting for acknowledgement increases the service’s response time when that wait extends the critical path to the response. An overlapping, longer operation can hide the delay. For an observed request, consult its timing evidence. For a proposed change, check the configuration decision and who may change it.
+> In this configuration the database waits for a replica to acknowledge the update before confirming the commit. To check what the confirmation tells a client about the update, trace when the replica receives it, stores it and makes it available to readers. Identify which step the replica acknowledges. Check whether that step suffices for the consistency guarantee the client relies on. Waiting for acknowledgement increases the service’s response time when that wait extends the critical path to the response. An overlapping, longer operation can hide the delay. For an observed request, follow its timed calls back from the response. Check whether an earlier acknowledgement could have moved the response forward with the other work unchanged. For a proposed change, check the configuration decision and who may change it.
 
 
 
@@ -191,7 +193,7 @@ An imagined user can describe a possible consequence of a future design. Identif
 ```text
 NarrativeViewpointRecord@FutureUserScenario:
   viewpointOrVoiceKind: prospective scenario voice
-  focalizedSourceStructureRef: expected use situation and system interaction
+  focalizedSourceStructureRef: what a user could still do after sending a request if confirmation never arrived
   narrativeFunction: expose usability and risk questions before design is final
   hiddenOrWeakenedSourceStructureRefs: actual user evidence, policy claim, safety claim
   agencyOrResponsibilityRisk: imagined voice is treated as real stakeholder authority
@@ -237,31 +239,31 @@ Keep a needed clarification close to the disputed phrase. “Under the chosen tr
 
 Change viewpoint when another position can reveal a required relation. A novice’s account may omit the maintainer’s cost of coupling. Following an attacker may hide an off-ball defender or an unresolved ruling. An imagined user can describe a possible experience while the responsible organization supplies the constraints and authority.
 
-These examples use the optional viewpoint note.
+These examples use the optional viewpoint note. For the first, suppose a design decision favours fewer dependencies while keeping related operations together. It exempts one external interface. The teacher says only, “The architecture wants fewer dependencies.” An implementer deciding whether to remove that interface needs the exception.
 
 ```text
 NarrativeViewpointAgencyDiscipline@ArchitecturePersonification:
   viewpointOrVoice: teacher voice using personification
   focalizedObjectRef: selected architecture candidate
-  revealedSourceStructureRefs: coupling pressure; cohesion target; interface exception
-  hiddenOrWeakenedSourceStructureRefs: architect role assignment; decision record; telemetry
+  revealedSourceStructureRefs: preference for fewer dependencies
+  hiddenOrWeakenedSourceStructureRefs: cohesion target and interface exception. The phrase also leaves open who made the decision, whether it was recorded and what happened in use
   narrativeFunctionTerms: "architecture wants" as memory aid
   personificationOrAgencyWording: architecture described as wanting fewer dependencies
   relevantSourcesAndAuthorityIfNeeded: decision about coupling, cohesion and the interface exception. Use suitable design or operating evidence for a claimed effect and the responsible decision holder for a proposed change
-  attributionAtRisk: responsibility for the decision to reduce coupling
-  repairAction: state the structural criterion and identify the decision holder if responsibility is at issue
+  blockedAgencyOverread: the phrase leaves open who chose the trade-off and who can change it
+  repairActionIfNeeded: tell the implementer which interface is exempt. Give the governing criterion and identify the decision holder if responsibility is at issue
 ```
 
 ```text
 NarrativeViewpointAgencyDiscipline@FictionalProtagonistProbe:
   viewpointOrVoice: close protagonist viewpoint for private storycraft testing
   focalizedObjectRef: protagonist function in continuation route
-  revealedSourceStructureRefs: character agency constraint; premise; causal plot support
+  revealedSourceStructureRefs: what the protagonist believes the key will open and why that belief leads to trying it
   hiddenOrWeakenedSourceStructureRefs: alternative viewpoints; broader canon conflicts; publication rights
   narrativeFunctionTerms: protagonist; actant; motivation
   relevantSourcesAndAuthorityIfNeeded: selected canon and premises for the character’s choices, and an applicable licence or rights holder for a proposed publication
   blockedAgencyOverread: protagonist centrality does not create moral permission or canon authority
-  repairAction: establish the character’s possible action under the premises. For proposed publication, use the applicable licence or obtain a determination if permission remains unresolved
+  repairActionIfNeeded: establish the character’s possible action under the premises. For proposed publication, use the applicable licence or obtain a determination if permission remains unresolved
 ```
 
 ```text
@@ -273,7 +275,7 @@ NarrativeViewpointAgencyDiscipline@LiveCommentaryView:
   narrativeFunctionTerms: "forced", "wanted", "could not"
   relevantSourcesAndAuthorityIfNeeded: relevant event record and evidence for the attribution. Consult the responsible source for an official ruling or ethics guidance for a consequential harm question
   blockedAgencyOverread: live focalization is not settled blame or capability assessment
-  repairAction: mark provisional interpretation and later source-return route
+  repairActionIfNeeded: mark provisional interpretation and later source-return route
 ```
 
 Where a figurative phrase leaves consequential agency unclear, identify the acting participant, the decision or the limits of the metaphor. Preserve verbs that accurately describe real actions. Keep a separate record when a later use needs it.
@@ -288,9 +290,9 @@ Mira wants an editor to continue a reflective essay for technically capable read
 
 > I like a difficult detail to earn its place. Show me the detail, and then show me what it changes.
 
-The selected passages present a discrepancy before judging it, follow a concrete detail with a shorter reflective turn and invite the reader to examine its consequence. The editor uses these choices for this continuation. Mira recalls opening the notebook in the first model passage. An unrelated memory would need its own basis.
+In the first passage the warm room narrows the claim. After the dash Mira turns the reader’s attention from the useful result to the reach of the evidence. The second passage asks what difference a detail makes. The editor decides to give the reader the test condition and the operating range before saying what to do about the purchase. Mira recalls opening a notebook in the first passage. A memory of another occasion would need its own basis.
 
-The new report describes three tests at 20 °C, each within 1 °C absolute error. It supplies no results below 5 °C. The proposed cold store operates below 5 °C and requires the same error limit. The essay has introduced the purchase and will now discuss what evidence would support it.
+The new report describes three tests at 20 °C, each within 1 °C absolute error. It supplies no results below 5 °C. The proposed cold store operates below 5 °C. For this purchase, take the same 1 °C limit on absolute error to apply throughout that operating range. The essay has introduced the purchase and will now discuss what evidence would support it.
 
 An initial treatment tries to make the voice warmer:
 
@@ -302,27 +304,31 @@ The editor rejects the invented memory and the appeal to a shared judgement befo
 
 Between the purchase proposal and the next paragraph, the passage gives a reason to seek cold-range evidence. The lightly ironic sentence about the colder room belongs to this essay. The final “we” can include the writer and reader in examining a recommendation. Purchase authority belongs to the holder designated for that decision.
 
-In this constructed case the editor judges that the draft preserves the chosen progression and restrained irony. It states the single test temperature and the limit of the available report without inventing a cold-range failure. It also gives a proposed next step. To attribute acceptance to Mira or recognition to a reader, use evidence of that response. A claim of learning needs evidence of the resulting capability and its conditions.
+Try omitting the sentence about the colder room doing the work. The reason to seek more evidence survives, but the wry comment on the purchase goes. The editor keeps it for this essay. The passage states the single test temperature and the limit of the available report without inventing a cold-range failure. To attribute acceptance to Mira or recognition to a reader, use evidence of that response. A claim of learning needs evidence of the resulting capability and its conditions.
 
 Now Mira needs a formal recommendation to a purchasing committee. The intended voice still treats the reader as capable and makes the decisive limitation inspectable, but the committee needs the recommendation immediately. The editor retains that relationship, moves the decision first and drops the reflective joke:
 
 > Defer approval of this sensor until adequate evidence establishes that it meets the 1 °C error limit in the cold store’s operating range. The three reported tests met the limit at 20 °C. This report supplies no results below 5 °C.
 
-This changed occasion alters order, rhythm and address while retaining the evidence-to-judgement relation. Blindly retaining the joke or first-person recollection would have mistaken a local realization for the whole voice. If Mira instead required a deliberately personal public statement, that different choice would reopen the treatment, not the supplied temperature facts.
+This changed occasion alters order, rhythm and address while retaining the evidence-to-judgement relation. If Mira instead required a deliberately personal public statement, the editor could reconsider the voice using the same temperature readings.
 
 In both versions, choose the intended relationship, use the expressions relevant to that occasion and compare manner, meaning and use. For a new narrator, the writer can instead select a relationship and try it directly, as in the next case.
 
 #### NSTD.4:5.6 - Unlike entry: make a new fictional narrator
 
-A writer has no prior voice to imitate. The scene premise is that a novice night guard finds an unexpected key; the writer wants guarded curiosity, with the narrator reluctant to admit fear. Both drafts begin with the discovery. The second lets the guard’s next actions reveal how the discovery feels.
+A writer needs a new voice. A novice night guard finds an unexpected key. The writer wants guarded curiosity, with a narrator reluctant to admit fear. For these trials the writer decides that the guard knows neither where the key came from nor what it opens. The first draft reports the discovery. The second opens with the guard’s next move.
 
 > An unexpected key was discovered at 02:10. Its origin remained unknown.
 
-> I turned the key under the lamp. What did it open? Then I pushed it farther away. There was no reason for that, of course.
+> Under the lamp I turned the key over. What did it open? Then I pushed it farther away. There was no reason for that, of course.
 
-The first trial chooses a distant reporting voice. In the second, examining the key and asking what it opens express curiosity. Pushing it away and denying a reason suggest unease. The writer chooses that combination while preserving the guard’s ignorance of the key’s origin and purpose. A later scene can disclose the origin while the guard still lacks access. Maintain that difference in the account. A particular reader may know it earlier or miss the disclosure.
+The first trial uses a distant reporting voice. In the second, examining the key and asking what it opens express curiosity. Pushing it away and denying a reason suggest unease. How much of that effect depends on what the guard does? Keep those actions and change the voice.
 
-Turning the key and pushing it away are new fictional events introduced by the second trial. NSTD.10 can develop them against the scene’s premises. Unlike Mira’s essay, this task calls for an invented speaker. The speaking relationship and the continuity of the resulting events still have to work in the actual passage.
+> Under the lamp the guard turned the key over. What did it open? Then the guard pushed it farther away.
+
+We still follow the guard’s question. Now try cutting just the last sentence of the second trial. Even in the guard’s own voice the gesture stands unexplained. With “of course” the guard seems to anticipate our suspicion. The writer keeps the denial. A later scene can reveal the key’s origin to the audience while the guard remains unaware. What a particular reader noticed would be a further question.
+
+Turning the key over and pushing it away are new fictional events in the second and third trials. Use NSTD.10 to check how these actions fit the scene and what can follow. The writer can choose the form of address and the guard’s knowledge separately.
 
 ### NSTD.4:6 - Bias-Annotation
 
@@ -350,7 +356,7 @@ A memorable habit can be overgeneralized into an author's whole voice; a fluent 
 | --- | --- | --- |
 | Protagonist as responsible agent | Narrative centrality is used to attribute moral or operational responsibility. | Identify the protagonist’s function in the telling. Use `A.13`, `A.2.1` and the relevant ethics guidance when the corresponding real agency, assignment or responsibility is at issue. |
 | Hidden participant | “The specification decided” obscures who made a consequential decision. | Identify who chose and the applicable authority. Keep ordinary metonymy when the choice and its holder are already clear. |
-| Viewpoint hides an affected party | The account treats one participant’s experience as the group’s judgement or omits a consequence for another participant. | Retain the sourced individual account. Establish the group’s decision if the narrative attributes one, and explain a possible effect on others with its grounds. Use `D.1`–`D.5` when the value conflict needs resolution. |
+| Viewpoint hides an affected party | The account treats one participant’s experience as the group’s judgement or omits a consequence for another participant. | Retain the sourced individual account. Establish the group’s decision if the narrative attributes one, and explain a possible effect on others with its grounds. For a conflict between claims, describe the tension with `D.3`. Use `D.4` to compare responses and `D.5` for a separate fairness audit. |
 | Voice by label | “Warm,” “expert” or a person's name leaves the actual manner undefined. | Use relevant expression or a selected trial to show how the speaker develops a thought with this reader. |
 | Mannerism as preservation | A joke or catchphrase survives while the difficult idea or speaking relationship disappears. | Restore the needed thought and choose the expression for its contribution here. |
 | Invented personal authority | First person turns a constructed scene or editorial inference into apparent experience. | Recover the actual basis or state the construction; preserve legitimate first-person expression. |
@@ -368,15 +374,15 @@ The chosen expression invites inferences about who knows, experiences or acts. O
 
 ### NSTD.4:11 - SoTA-Echoing
 
-Schmid’s [Narratology: An Introduction](https://doi.org/10.1515/9783110226324) and Chihaia’s [survey of introductions](https://www.diegesis.uni-wuppertal.de/index.php/diegesis/article/view/71) locate voice and focalization in their narratological traditions. In Chen and Xu’s [perspective and focalization study](https://pmc.ncbi.nlm.nih.gov/articles/PMC12937883/) (2026), third-person versions of negatively valenced texts took longer to read in two of the measured regions of text. The study found no significant perspective effect on reading times in the internal-focalization condition. Some fNIRS channels differed across conditions. These observations concern those tasks. Nguyen-Trung and Nguyen’s [NITA](https://doi.org/10.1080/14780887.2026.2638348) (2026) assigns interpretation to the qualitative researcher. The distinction between narrative function and real agency here draws on FPF.
+Schmid’s [Narratology: An Introduction](https://doi.org/10.1515/9783110226324) and Chihaia’s [survey of introductions](https://ejournals.bib.uni-wuppertal.de/diegesis/en/article/view/16) locate voice and focalization in their narratological traditions. Chen and Xu’s [perspective and focalization study](https://www.mdpi.com/2076-328X/16/2/190) (2026, experiment 1, Figure 1 and Table 4) reports higher mean reading times for third-person than for first-person narration in all eight regions of the negatively valenced texts. The authors report statistically significant differences in regions 1 and 7. The study found no significant perspective effect on reading times in the internal-focalization condition. In experiment 2 (§3.2.2, Figure 4), the authors report differences by narrative perspective in one fNIRS channel and by text type in two others. To decide whether a reader identified a particular speaker or understood a shift of viewpoint, look for evidence of that reading (§4.5).
 
 For the database case, the short personification may serve an expressive purpose. For latency diagnosis, add the commit prerequisite and determine whether its wait extends the request’s critical path. A timed trace may already supply that answer for the request investigated.
 
-Use narratology for the distinction between voice and focalization, and studies of reading for the responses observed under their conditions. NITA assigns a particular interpretive role to a human qualitative researcher. For a real attribution of role, action or authority, apply the relevant FPF distinction.
+Use narratology for the distinction between voice and focalization, and studies of reading for the responses observed under their conditions. Nguyen-Trung and Nguyen’s [NITA](https://doi.org/10.1080/14780887.2026.2638348) (2026) assigns a particular interpretive role to a human qualitative researcher. For a real attribution of role, action or authority, apply the relevant FPF distinction.
 
-Kumar et al.’s [Whose story is it?](https://aclanthology.org/2025.ijcnlp-long.82/) (2025, §§3–4) ties proposed author tendencies to story excerpts and uses them to tailor generation instructions. An editor can use the connection between a proposed tendency and a passage showing it. The study’s story-generation comparisons do not settle whether a particular new draft preserves its author’s voice in another language or genre.
+Ashok Kumar et al.’s [Whose story is it?](https://aclanthology.org/2025.ijcnlp-long.82/) (2025, §§3–4) ties proposed author tendencies to story excerpts and uses them to tailor generation instructions. Try removing the feature from the passage that suggested it. If the same relationship to the reader survives, look for what else in the passage carries it. This editorial test can change what you ask a writer or a tool to preserve. The study’s story-generation comparisons do not settle whether a particular new draft preserves its author’s voice in another language or genre.
 
-Two 2026 preprints examine related questions. Zhang, Bu and Dhillon’s [Who Owns the Text?](https://arxiv.org/html/2601.10236v1) distinguishes a coaching persona from personalization to a writer’s style. The short tasks and combined design limit claims about each element’s individual effect. Van Nuenen’s [Voice Under Revision](https://arxiv.org/html/2604.22142v1) reports aggregate stylistic shifts in English personal narratives even with preservation instructions. Its measured features can locate changes to inspect. Reader recognition requires evidence of how a reader responded to a particular passage.
+Two 2026 preprints examine related questions. Zhang, Bu and Dhillon’s [Who Owns the Text?](https://arxiv.org/html/2601.10236v1) distinguishes a coaching persona from personalization to a writer’s style. The genre changed with the form of help. A difference in reported ownership between tasks can have either source. Van Nuenen’s [Voice Under Revision](https://arxiv.org/html/2604.22142v1) reports aggregate stylistic shifts in English personal narratives even with preservation instructions. Its measured features can locate changes to inspect. Reader recognition requires evidence of how a reader responded to a particular passage.
 
 For a short continuation, an apt example can preserve a way of speaking that a summary would lose. Working observations can help several contributors, a change of genre or a recurring difficulty. A maintained profile can be worthwhile for repeated work, though it takes time and can overgeneralize the sample. Compare the actual new passage with its material and purpose in all three cases. Section 4 brings continuing voices, stylization and new narrators into one authoring method. The cited studies test particular writing and reading conditions.
 

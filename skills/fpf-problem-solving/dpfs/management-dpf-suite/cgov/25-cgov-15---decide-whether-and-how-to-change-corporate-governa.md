@@ -58,7 +58,7 @@ Use A.3.1.MV, Construct and Maintain a Method Variant, for distinguishing reusab
 
 Work back from when the organ needs the contribution. For a proposal, start with the last chance to challenge or revise it. Try changing when a material premise arrives, who can question it or how the answer returns. Keep adequate operations. For a missing one, examine current practice, another company’s method or a new combination. Establish why it could supply the needed contribution here.
 
-Compare the alternatives in the receiving situation. Ask what information reaches deliberation, which participants can contribute, what conditions are preserved, what result becomes obtainable, and what effort or delay follows. Use CGOV.4–CGOV.10 for the particular contribution, oversight, conflict, information, control or assurance work that an alternative needs.
+Compare the alternatives in the receiving situation. Follow the same matter under each procedure. Reconstruct which information each participant could obtain and use, including during deliberation. Check what they could establish or challenge in time, which rights and duties remain covered and what time and work the result would take. Use CGOV.4–CGOV.10 for the particular contribution, oversight, conflict, information, control or assurance work that an alternative needs.
 
 A method used in another company can supply a construction without supplying authority to perform it here. Recover differences in ownership and control, protected interests, applicable rules and available contributors when they change the operation. Use C.32.MWA.PP, Construct and Compare Method Performance and Provision Arrangements, when alternatives connect these contributions differently or move material burden between participants.
 
@@ -70,7 +70,7 @@ Use existing cases, observations and source explanations that bear on the propos
 
 An assumption missing from the papers may have reached directors another way. Check what they knew before the vote. A rehearsal can show how a revised preparation step brings the assumption into discussion. Improved investment returns would require separate evidence.
 
-Obtain another inquiry or trial when its attainable answer can change the choice enough to justify the whole burden, or when an applicable duty requires it. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
+Arrange any inquiry or trial the applicable rules require. For optional work, identify what remains uncertain about the proposed operation. Could a timely result change the choice of method, its justification or what the evidence shows about how participants used it? Proceed when that gain warrants the whole burden. C.11.DUA governs that decision. A method can be selected with acknowledged uncertainty; mandatory rights, participation or approval conditions still have to be satisfied for the acts performed.
 
 Return a practical disposition: retain the existing method, use an available alternative, introduce a bounded change, or obtain the contribution that is missing. State a stop or reconsideration condition where it changes use.
 

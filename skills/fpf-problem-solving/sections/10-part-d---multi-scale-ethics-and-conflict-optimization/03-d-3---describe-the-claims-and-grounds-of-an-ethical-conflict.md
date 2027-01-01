@@ -4,7 +4,7 @@
 > **Status:** Stable
 
 
-**Use this when.** A decision puts ethical claims about affected parties, activities or uses in tension and their incompatibility, trade-off or unresolved priority needs explaining. The claims can concern different constituents, overlapping populations or different uses of the same arrangement. State each concern in ordinary language.
+**Use this when.** You need to explain why meeting one ethical claim could put another at risk or why their priority remains unsettled. The claims can concern different constituents, overlapping populations or different uses of the same arrangement. State each concern in ordinary language.
 
 **Not this pattern when.** If only the ethical value frame is missing, use `D.1`. If only entry recognition is needed, use `D.2`. If D.3 has already described the conflict and the question is mediation or decision use, use `D.4`. If the question is bias, fairness, impact audit, causal-fairness audit consumption, or ethical assurance, use `D.5`. To decide which aim and arrangement to support before any conflict has been identified, use `D.6`.
 
@@ -32,25 +32,25 @@ An ethical conflict is often argued before it is described. The affected objects
 | Different grounds for a consequence | Recover the relevant relations and scopes from the case; give grounds for any priority assigned to a claim. |
 | Conflict vs. description | A narrative, table, graph, or formal expression can describe the conflict but is not the situation, claims, harms, or relations it describes. |
 | First result vs. reusable precision | The first result needs connected sides and a tension statement; later reuse may need an identified episteme and typed supporting relations. |
-| Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. Responsibility needs its direct predicate and participants; no score, label, collection name, or assignment supplies it. |
+| Agency evidence vs. responsibility | Evidence may support an agency characteristic or threshold. To hold someone responsible, say for what and on what grounds. A score, label, collection name or assignment alone cannot establish that claim. |
 | Architecture residual vs. ethical conflict | A cross-scope structure can be architectural, ethical, or both. `C.30.ILC` triages the architecture residual; D.3 describes the ethical conflict. |
 
 ### D.3:2 - Solution
 
 #### D.3:2.1 - First result
 
-Identify the sides needed to explain the conflict. At least two claims are involved; include more when the tension depends on their combination. For each side, write:
+Start from a concern or an apparent clash. Take one claim. If nobody has suggested a way to meet it, trace the result it calls for back to what someone could provide. Follow what this would require, rule out or expose, even for the person it would help. Include others reached through each contribution. To find a claim nobody has voiced, look for a reason to protect one of those affected (D.1 §2, D.2). Try meeting that claim in turn. A difficulty with one proposal can bring a tension to light even if a different proposal would meet both claims. At least two claims are involved; include more when the tension depends on their combination. For each side, write:
 
 1. the ethical claim that states the concern in ordinary language;
 2. the affected entity;
-3. how the proposed action reaches that entity. Where one capability can produce both benefit and harm, ask what would preserve the benefit without that exposure. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
+3. how the proposed action reaches that entity. Where one capability can produce both benefit and harm, trace how each could come about. If the harm requires a step the benefit does not, try leaving it out. If both depend on the same step, trace what it supplies for the beneficiary and try supplying that another way (D.4 §2.1.1). Check both the help still available and any remaining way for the harm to occur. Identify the whole and constituent if composition matters, which parties or work are covered if their extent matters, and the conditions on which this side’s claim relies;
 4. the value premise under which the consequence matters, with a frame-edition reference when the reasoning uses one;
 5. the expected benefit, harm, or constraint and its consequence horizon; and
 6. the evidence use or uncertainty only when the side relies on it.
 
 **When the conflict crosses scales.** How does the achievement of a part impair something worth protecting in the whole, or the reverse? Give the connection, including what happens when others follow suit and how the changed conditions affect the parts in turn (D.6:4.2). The same fact can support a local claim of improvement and a wider objection. State the grounds for both, even when one side has no spokesperson. A shortfall in a required contribution establishes a practical difficulty. To call it an ethical conflict, show what justifies the competing claims. A clash under this arrangement may disappear under another.
 
-An analyst can describe a concern under an explicit value premise. Report a representative’s act with its mandate and its effect for the represented party. To attribute words, personal endorsement or an act reserved to the affected party, establish that party’s own contribution. Explain which claims can hold together and what makes them incompatible or leaves the answer open. When several arrangements meet the constraints, explain what each would preserve or sacrifice under the competing value premises, or why their priority remains unsettled. Three claims can be jointly incompatible although each pair can be met. For one agreed combination, a feasible arrangement can establish compatibility. If the parties retain choices about future work, identify who decides, what each can know in time and which combinations the arrangement must accommodate. A plan for one combination establishes that combination. A constraint covering every permitted arrangement can establish impossibility. Give the conclusion this supports for the original decision and the alternatives that still matter.
+An analyst can describe a concern under an explicit value premise. Report a representative’s act with its mandate and its effect for the represented party. To attribute words, personal endorsement or an act reserved to the affected party, establish that party’s own contribution. Explain which claims can hold together and what makes them incompatible or leaves the answer open. When several arrangements meet the constraints, compare what the affected parties could do, receive or lose under each. Explain how each value premise bears on those differences and where their priority remains unsettled. Three claims can be jointly incompatible although each pair can be met. For one agreed combination, a feasible arrangement can establish compatibility. If the parties retain choices about future work, identify who decides, what each can know in time and which combinations the arrangement must accommodate. Where the arrangement must work before the parties reveal their choices, seek a first step that still permits completion for every combination they may choose. Test each later choice the same way, grouping the situations the chooser still cannot distinguish, including any in which a party need never answer. Separate plans that assume advance notice can fail this test (C.43 §§4.2–4.3). A plan for one combination establishes that combination. A constraint covering every permitted arrangement can establish impossibility. Give the conclusion this supports for the original decision and the alternatives that still matter.
 
 A short working note can be sufficient. Develop a more elaborate description only when its intended use requires the additional content.
 
@@ -64,7 +64,7 @@ Apply the C.2.1 identity test:
 - **ClaimGraph:** the claims about the affected entities, the conflicting sides and their tension, and the question for the next use. Where the description limits the cases to which those claims apply, identify its ClaimScope.
 - **effective ReferenceScheme:** the designation, interpretation, measurement, comparison, and evaluation rules needed to read those claims.
 
-Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Say that a later description revises or supersedes an earlier one only when a C.2.1 `EpistemeEditionRelation` is asserted. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
+Changed claim content, EntityOfConcern, or effective ReferenceScheme identifies another episteme. Use `EpistemeEditionRelation` (C.2.1 §4.5) to establish that a later description continues the earlier one as an edition. To establish which description now governs a particular use, check the applicable rule or decision. A changed narrative, table layout, publication form, carrier, or publication occurrence does not by itself change the episteme.
 
 Use this content shape when a reusable record helps:
 
@@ -100,7 +100,7 @@ When a restriction on the whole description matters, `descriptionClaimScopeRef` 
 
 For another setting, carry over the reasoning that connects the action to a consequence under a value premise. Check whether the same dependency, value premise and relevant constraints apply there. One affected party may belong to several groups. Count distinct people once for a headcount. For a claim about burdens, establish whether the same party bears one burden reported twice or several distinct burdens. State what can be concluded about the whole under the relevant counting or composition rule.
 
-The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. Give positive grounds for parity if you claim it. An unsettled preference can leave the ordering unknown. In an ordinary case the description carries the claim. If a receiving use relies on a separately obtaining direct relation, cite the relation definition and occurrence with its participants, applicability, and identity. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
+The `plainStatement` must name the incompatibility, trade-off, parity, or other tension claimed among the sides. If you claim two options are on a par, explain what gives sufficient reason for each, why they bear comparison on the matter at hand and why neither superiority nor equal worth describes their relation. Missing information alone leaves the comparison open. In an ordinary case the description carries the claim. If the present account or a later use depends on a relation actually holding, such as one party being entitled to speak for another, establish it for that use and period. Cite the definition of that relation and identify the occurrence, its participants and the circumstances in which it holds. If no adequate governor exists, record the `A.6.RCD` missing-governor result. Merely filling a reference field never makes a direct relation obtain.
 
 #### D.3:2.3 - Add detail only when it changes the conflict or its next use
 
@@ -112,10 +112,10 @@ The `plainStatement` must name the incompatibility, trade-off, parity, or other 
 | Role wording or classification needs clarification. | use E.10.ROLE to recover the meaning; when System classification is claimed, identify the local kind and the separate C.2.1 classification assertion under C.3.2 with its candidate-admissibility basis | ordinary wording, classification, assignment, and the acting System from one another |
 | Evidence changes a side or its uncertainty. | identify the supporting content and the grounds for this use; apply A.10 when the source-to-use relation is implicit or must be replayable | available or stored evidence from what it warrants for this side |
 | A change affects who may benefit or be harmed. | identify the proposed change and its supported possible consequences; when an actual transformation is claimed, identify its occurrence and affected participants under A.3.4 | a possible or described change from an obtaining transformation |
-| Membership or part-whole structure matters. | the applicable collection-membership or part-whole predicate and its supported claim or unresolved condition; an affirmative occurrence claim needs its obtaining basis | a plural name from an acting or responsible System |
+| Membership or part-whole structure matters. | say which member belongs to which collection or which whole includes which part. Give grounds for the claim, including actual membership or inclusion when asserted, or say what is still unknown | a plural name from an acting or responsible System |
 | Agency is disputed. | identify the agency claim and its supporting basis; use A.13 for an FPF agency claim, adding a Characteristic, Scale or threshold only when the claim or criterion requires it | an agency claim from responsibility |
-| Responsibility, permission, authority, commitment, or participation is claimed. | the applicable direct predicate, participants and supported affirmative, negative or modal claim, or the unresolved condition; an affirmative occurrence claim needs its obtaining basis, and a separate occurrence reference is added when its identity is used | the relation family from an occurrence; the occurrence from evidence for it |
-| A calculation or formal comparison changes the tension. | retain the calculation's subject correspondence, applicable assumptions and operation; use C.29 when the representation's choice, transfer or supported use remains unresolved | a formula or score from the ethical conflict or decision |
+| Responsibility, permission, authority, commitment, or participation is claimed. | say which relation you claim, between whom, for what act and when. Distinguish who could act, who was entitled or bound to act, who actually took part and who would answer for the result. Give grounds for that specific claim, its denial or what remains open. Show what established an actual right, duty or participation when claimed. Cite the particular occurrence separately if the next use needs to identify it | the relation family from an occurrence; the occurrence from evidence for it |
+| A calculation or formal comparison changes the tension. | show how to get each quantity or comparison from this case, what counts as the same person, burden or event where that matters, which operation to perform and how its result supports the claim under its assumptions. Use C.29 if the choice, transfer or use of the representation still needs justification | a formula or score from the ethical conflict or decision |
 | Publication or audience use changes the ethical claim. | recover the claims made available, audience and bounded use under E.24.PUB, including the expression, carrier, form or occurrence identity that changes this judgement; use E.17 when a readable face of an accepted account must be produced | the published episteme from its expression, form, carrier, publishing Work, and availability relation |
 | A harm or benefit depends on causality, assurance, or architecture. | only the affected C.28, B.3, D.5, or C.30.ILC return | the conflict description from causal proof, assurance, or architecture selection |
 
@@ -140,19 +140,19 @@ For a claim involving an episteme, trace how its claims, its use of sources, its
 
 ### D.3:5 - Archetypal Grounding (Worked Slices)
 
-**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness.
+**First engineering description.** A consultant is asked to improve a surveillance project's effectiveness. Suppose the client has undertaken to reach people who request help.
 
 ```text
 Case: whether to accept the named consulting plan
 Scope: the proposed consulting work and the intended deployment it would enable
-Side A: the design could help the client project locate more of the intended population
-        value frame: client delivery edition 3;
+Side A: locating more of those who requested help could enable the client to serve them.
+        value premise (client delivery edition 3): each requester has a claim to the help the client undertook to deliver.
         consequence and horizon: greater reach during operation under the proposed design.
 Side B: the same capability risks disclosing the whereabouts of people who need protection
-        affected entity: the named affected population; value frame: project ethics edition 2;
+        value premise (project ethics edition 2): people at risk have a claim against revealing their location to those who could harm them.
         consequence and horizon: risk to rights and safety over the service life.
-Tension: wider coverage helps the client find people and can expose them to others. Who would learn the protected locations? Could the client retain the required coverage without that disclosure?
-Next use: D.4 refusal or conditions; C.28 first if the harm claim needs causal support.
+Tension: the capability that helps the client reach more requesters could also reveal protected locations. Trace who would receive each location or could infer it from the request or records. Try limiting disclosure to the responder on the call. Compare the people still reachable with those the client undertook to reach. Check who could still learn a location. If that disclosure itself poses the risk, could the responder reach the requester another way?
+Use D.4 to compare declining the work with limiting whom the service locates or who learns each location. Use C.28 first if the harm claim needs causal support.
 ```
 
 This description lets the parties begin mediation under D.4. If another reader must cite or revise the note, identify the `EthicalConflictDescription` and the decision it concerns, whether to undertake the proposed work in this setting. Cite the proposal for the terms it supplies. The proposal itself becomes the EntityOfConcern when the question is what work it offers or what its terms would require if accepted. For a claim about an existing obligation, establish which terms took effect.
@@ -163,11 +163,11 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 
 **Joint incompatibility.** Three neighborhoods each have a claim to a separate hour-long visit from the same mobile clinic at their own site, under a stated equal-access rule. One crew has 150 minutes, including travel and setup. Each two-site itinerary needs at most 30 minutes for travel and setup, so the crew can serve any pair. The three visits alone require 180 minutes. No itinerary can provide them all within the window. Choosing which visit to defer needs an ethical and decision basis. If a common session is proposed, establish whether it would count under the rule and whether residents from the affected sites could use it.
 
-**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Add the exact fleet-membership relation because it locates the subfleet. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
+**Conditional collection record.** A fleet-wide maintenance change lowers cost but may raise failure risk for a small subfleet operating in harsh conditions. The description has a fleet-cost side and a harsh-service safety side, each with its affected entity, scope, value premise and any frame edition used, consequence, and horizon. Identify which vehicles belong to the fleet and which operate under those conditions during the period in question. For a proposed deployment, state what use you assume. Identify the reliability evidence and its grounds for this safety claim; use A.10 if the source-to-use relation is implicit or needs a replayable account. Return the causal question to C.28 if the risk claim depends on the proposed change.
 
 
 
-**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. One side claims lower integration cost; the other claims unjust exclusion of affected suppliers under a named value-frame edition and horizon. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
+**Episteme record.** A published architecture description normalizes an interface assumption that excludes an alternative implementation. The EntityOfConcern of the D.3 description is the exact supplier-selection situation, not the architecture-description file. Suppose the buyer must conserve a limited integration budget and give qualified suppliers a fair opportunity in this tender. A single interface could save integration work but exclude suppliers whose alternatives meet the stated need. To examine the claimed saving, separate the operations that must work together from the details of the single implementation. Compare integration work with and without the restriction, holding the intended operations and the other tender terms fixed. Include adaptation and tests for the buyer and suppliers. Check which suppliers could qualify and whose costs count against the budget. Check separately whether any feasible alternative would save as much as the restricted design. Even a costlier alternative within budget can refute the need for the restriction to meet the budget. Identify any value-frame edition used. Cite the architecture-description episteme and its publication or use only because that use carries the assumption into the decision. Use C.30.AD for description adequacy and E.24.PUB for the publication relation; D.3 records the ethical tension that remains.
 
 ### D.3:5.1 - Bias-Annotation
 
@@ -175,7 +175,7 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 | --- | --- | --- |
 | Debate replaces a connected account | The team argues about values before connecting each claim to an affected entity, scope, frame, consequence, and horizon. | Write the side rows and tension statement before mediation. |
 | Description becomes conflict | A diagram, matrix, or narrative is treated as the ethical conflict. | Identify the description as a C.2.1 episteme and keep its EntityOfConcern and presentation form separate. |
-| Collection name becomes responsibility | Organization, society, public, market, or AI is treated as responsible by label. | Recover the subject and the responsibility predicate used, then establish its case basis or the unresolved question. Add membership, participation, assignment and agency claims only when that inference needs them. |
+| Collection name becomes responsibility | Organization, society, public, market, or AI is treated as responsible by label. | Find out whose action or duty is at issue and what could make that party answerable for it. Establish the grounds in this case or say what remains unsettled. Add membership, participation, assignment and agency claims only when that inference needs them. |
 | Formal completeness displaces use | A large record is filled even though two sides and one tension already answer the question. | Stop at the first adequate description and add only detail consumed by the next use. |
 | Architecture absorbs ethics | Cross-scope residual wording hides value, harm, responsibility, or admissible sacrifice. | Use the applicable architecture pattern for the residual and use D.3 with D.4 for the ethical conflict and its use. |
 
@@ -184,9 +184,9 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 | ID | Requirement | Purpose |
 | --- | --- | --- |
 | CC-D3-1 | A reusable result is one C.2.1 episteme with one exact EntityOfConcern, ClaimGraph, and effective ReferenceScheme. Edition, form, carrier, and publication remain separate. | Makes the reference used by D.4 reidentifiable. |
-| CC-D3-2 | At least two sides each connect one ethical claim, affected entity, relevant relation such as membership, composition or exposure, or the applicable scope, value premise, consequence, and horizon. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
+| CC-D3-2 | Describe every side needed to explain the tension, at least two. Connect its ethical claim to the party affected, the way the effect reaches them, any relevant limits, the value premise and the consequence over the period concerned. Identify a value-frame edition when used; add evidence use and uncertainty when current. | Shows what each claim affects rather than presenting a flat inventory. |
 | CC-D3-3 | Any ClaimScope on the whole description remains separate from side-specific ClaimScopes and Work extents. | Prevents the description's coverage from replacing the scope of a side. |
-| CC-D3-4 | The tension names the sides and explains the incompatibility, trade-off, parity or unresolved tension relevant to the next use. A direct relation claim retains its predicate, participants, polarity or modality, and case basis or unresolved condition. An affirmative occurrence claim needs its obtaining basis; cite occurrence identity only when the receiving use needs it. | Prevents a reference field from manufacturing a fact in the situation. |
+| CC-D3-4 | The tension names the sides and explains the incompatibility, trade-off, parity or unresolved tension relevant to the next use. For a direct relation, state the predicate in the terms of the case, for instance ‘represents’ in ‘A represents B in this negotiation’. Identify the participants and say whether it holds, does not hold, might hold or is required, and under what circumstances. Give its grounds, including what made it hold if asserted as a fact, or the condition still in doubt. Cite the particular occurrence separately only when the receiving use needs it. | Prevents a reference field from manufacturing a fact in the situation. |
 | CC-D3-5 | Classification assertion, Method, Work, relation definition, relation occurrence, evidence episteme, evidence use, publication, form, and carrier remain separately typed when used. | Prevents the conflict description from absorbing neighboring objects. |
 | CC-D3-6 | The first result is readable without the optional enriched branches, and every added branch changes the conflict or its next use. | Keeps D.3 affordable in ordinary project work. |
 | CC-D3-7 | The next-use statement names D.4, D.5, C.28, C.30.ILC, evidence, assurance, or another receiving pattern by value. | Keeps mapping separate from mediation, decision, proof, and assurance. |
@@ -197,7 +197,7 @@ If the consulting agreement explicitly excludes deployment decisions, it grants 
 | --- | --- | --- |
 | Political label as structure | The conflict is named by a slogan such as society versus innovation. | Write the sides, affected entities, scopes, value frames, consequences, and horizon. |
 | Flat inventory | The map lists values, entities, evidence, and relations without showing which belong together. | Use side rows and one tension statement. |
-| Actor by plural noun | A collection is made responsible because its name is plural or institutional. | Recover the subject and the responsibility predicate with the basis for the claim; retain a negative result or unresolved condition when warranted. |
+| Actor by plural noun | A collection is made responsible because its name is plural or institutional. | Trace the act to its performers and the duty to its bearers. State what would make the named party responsible and what supports, rules out or leaves open that attribution. |
 | Description-only conflict | The case becomes only a wording problem about a report, model, or standard. | Keep episteme identity and publication with their patterns while D.3 describes the affected systems, decisions, and ethical tension. |
 | Mediation inside map | The description chooses the compromise. | Stop at the tension and next-use question; use D.4 for mediation or decision use. |
 | Ontology as prose tax | Every simple concern is expanded into specialist relation language. | State the ordinary side first; add a formal identity only when another use relies on the distinction. |
@@ -228,7 +228,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** ISO/IEC/IEEE 24748-7000:2022, Edition 1, published 2022-11, *Standard model process for addressing ethical concerns during system design* (`https://www.iso.org/standard/84893.html`; IEEE 7000-2021 remains the earlier lineage edition).
 
-**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. Its full life-cycle process and organizational apparatus are much heavier than one D.3 map, and official status does not make it the default method.
+**Selected contribution and limit.** The standard traces elicited values through operational concepts, value propositions, requirements, and ethical risk-based design. For a single conflict, an existing link between a value and the design choice it affects can suffice. Establish separately which processes the project must follow.
 
 **Decision, receiving locus, and reopen.** **Adapt** traceability from each value-frame claim to the affected design move and receiving decision in D.3:2.2-2.3; **reject** compulsory transfer of the full process. Reopen on a new edition or evidence that a lighter method gives better traceability.
 
@@ -236,7 +236,7 @@ The comparison below selects contributions from the named sources and editions f
 
 **Source and status.** Atay Kozlovski, “Parity and the Resolution of Value Conflicts in Design,” *Science and Engineering Ethics* 28, 22 (2022), DOI `10.1007/s11948-022-00375-4`.
 
-**Selected contribution and limit.** The paper compares three VSD conflict approaches and argues that incommensurable values may stand in parity rather than in a better, worse, or equal ordering. It is a proposed repair, not a universal conflict-resolution procedure.
+**Selected contribution and limit.** The paper compares three VSD approaches to conflict and considers how qualitatively different designs favoured on different grounds can be on a par. Treat this as a proposal whose applicability needs an argument in the case at hand.
 
 **Decision, receiving locus, and reopen.** **Adapt** the explicit tension branch and the rule against forcing all values onto one scale of evaluation in D.3:2.1-2.2; send mediation to D.4. Reopen when stronger applied evidence changes how parity helps design decisions.
 

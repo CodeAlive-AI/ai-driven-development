@@ -6,7 +6,7 @@ Follow a teacher, fiction author, mathematical expositor or live commentator thr
 
 ### NSTD.Reference:7.1 - Case A - FPF Learning Route Probe With Seminar Carrier
 
-A seminar author wants learners to decide which claim a record supports. A shift log says a pump stopped at 10:12. When did the pump stop according to the log? What caused it? The timestamp answers the first question. Several faults could have produced that entry. Show how to compare the recorded fact with each proposed claim. Give learners another entry and let them decide which claim it supports before naming the distinction for them. The author must decide how much help to give at each step.
+A seminar author wants learners to decide which claim a record supports. A shift log says a pump stopped at 10:12. When did the pump stop according to the log? What caused it? The timestamp answers the first question. Several faults could have produced that entry. To teach the comparison, keep the entry fixed and ask what else could have happened. Could a proposed claim then be false? Let learners try the comparison on another entry. If you want to find out whether they notice the distinction unaided, give them an entry and the claims to assess before you name the distinction, show the comparison or suggest what to vary. The author must decide how much help to give at each step.
 
 Learners need to recognize what a pattern concerns, when and how to apply it, how it connects to other methods, when to consult a source, and how to assess or improve the result.
 
@@ -17,9 +17,9 @@ Order the teaching by the prerequisites learners need at each task. The sequence
 One possible construction follows.
 
 1. With NSTD.1, select content for the learner’s task. A first-use lesson may need the recognizable difficulty, the first operation and its result. Introduce another method when the result needs further work.
-2. With NSTD.2, place the necessary distinctions before an exercise relies on them, or provide the reference the learner is expected to use. Keep a usable return to source conditions omitted from the lesson.
-3. Use NSTD.3 to identify the connections learners need. When the session teaches application, have them use a pattern on a working question and produce the answer, recommendation or other result that question requires.
-4. Use NSTD.5 to choose an example or expression that draws attention to that connection. Preserve any source return needed for the task.
+2. With NSTD.2, work back from the first inference the exercise requires. Supply what the learner needs by then, including any reference they are expected to use. If they must find a distinction themselves, let them try with that evidence before you name the distinction. Keep a usable return to source conditions omitted from the lesson.
+3. Use NSTD.3 to identify the connections learners need. When the session teaches application, take a question from the work they are learning to do. Give them the material they would have before answering it. Leave the choice of pattern to them if that is part of the task. Have them apply its instructions to that material and use what they obtain to answer the question, give advice or supply the other result the task calls for.
+4. Use NSTD.5 to choose an example or expression that draws attention to that connection. If noticing the connection is part of the task, save the cue for after the attempt. Preserve any source return needed for the task.
 5. Use NSTD.8 to design a short sequence around a recurring case, the application task and any reconstruction it requires, and the support required at that point. While drafting a slide, check whether its task uses a term or distinction before the lesson has made it available. An existing trial can supply separate evidence about what a learner encountered. Try the sequence where the learning question warrants it. Keep the route accessible when others need it for teaching or revision.
 6. With NSTD.6, assess whether the result answers the learner’s working question, and which parts of the work the learner did with the permitted help. To assess reconstruction as a separate objective, examine the connections the learner recovered. If an essential relation is missing, inspect the source selection, expression and return to the source.
 
@@ -33,7 +33,7 @@ A learner may enjoy the session and accurately explain how a pattern works. For 
 
 ### NSTD.Reference:7.2 - Case B - Franchise Continuation Storycraft
 
-An author plans a continuation of an existing fictional world, such as a space opera. The case concerns the story. Determine publication rights if the work will be released under conditions that require them.
+An author plans a continuation of an existing fictional world, such as a space opera. The case concerns the story. If publication is contemplated, establish separately what rights the proposed use calls for and whether they are available.
 
 The example uses NSTD.1–NSTD.6. NSTD.10 can supply missing events and NSTD.7 applies when a generator drafts part of the work.
 
@@ -51,7 +51,7 @@ For a proposed plot, the author might proceed as follows.
 4. With NSTD.4, choose the viewpoint and establish what the protagonist contributes. Clarify an attribution or an omitted perspective where it affects the intended account.
 5. With NSTD.5, consider stakes, curiosity, identification or an allusion for the intended reader experience. Keep the device where it serves the aim at acceptable cost and preserves the story constraints.
 6. If a generator supplies a candidate, use NSTD.7 to compare it with the selected premise and continuity. Keep, revise or reject the passage for the intended use.
-7. Use NSTD.6 to assess continuity, the characters’ actions and knowledge, the events’ causal support, and the viewpoint. Where the question is what structure a reader can recover, use NarrativeRenderingEpiplexity under the relevant conditions. Repair a failed connection when the brief requires a usable continuation.
+7. Use NSTD.6 to assess continuity, the characters’ actions and knowledge, the events’ causal support, and the viewpoint. To assess what readers can reconstruct (NarrativeRenderingEpiplexity), try placing the transfer relative to the unlocking using only what they have at the passage in question. Check whether the story supports that order or only the need for earlier access. Repair a failed connection when the brief requires a usable continuation.
 
 This case uses only the canon relevant to the proposed scene. Questions about production rights, permission to publish or other parts of the canon can be taken up when the project needs them.
 
@@ -63,7 +63,7 @@ If the continuation contradicts canon, revisit the relevant premise or event. If
 
 ### NSTD.Reference:7.3 - Case C - Homotopy Theory Explanation
 
-An expositor wants learners to distinguish a drawing of two paths from a homotopy between them. In the plane, draw the paths (t, 0) and (t, t(1 − t)) for 0 ≤ t ≤ 1. They start and end together. How could one path deform continuously into the other while keeping both endpoints fixed? Introduce a second parameter s and take H(t, s) = (t, s t(1 − t)). Increasing s from 0 to 1 supplies the intermediate paths. Continuity and the values at t = 0 and t = 1 justify the claim. The drawing can motivate the choice before the learner reads the definition. If the paths must stay in a smaller region, the same formula requires checking where its intermediate points lie.
+An expositor wants learners to distinguish a drawing of two paths from a homotopy between them. In the plane, draw the paths (t, 0) and (t, t(1 − t)) for 0 ≤ t ≤ 1. They start and end together. How could one path deform continuously into the other while keeping both endpoints fixed? Match points at the same t. To move between them, keep the first coordinate and take a fraction s of the change in height. This gives H(t, s) = (t, s t(1 − t)). Increasing s from 0 to 1 supplies the intermediate paths. Continuity and the values at t = 0 and t = 1 justify the claim. The drawing can motivate the choice before the learner reads the definition. If the paths must stay in a smaller region, the same formula requires checking where its intermediate points lie.
 
 The case uses NSTD.1, NSTD.2, NSTD.3, NSTD.5 and NSTD.6. NSTD.8 helps arrange the content when a series of lessons is needed.
 

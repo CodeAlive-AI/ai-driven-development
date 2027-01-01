@@ -8,8 +8,8 @@ Use this pattern when an engineering decision concerns alternatives for an actua
 
 A new operating condition, an effect on another System, a supplier limit, a technology or new evidence can invalidate the old problem–solution pair even while its backlog closes.
 
-Begin with one observation or claim that can change the current engineering decision. Put the selected problem
-record beside the System option it currently constrains. State the receiving decision and the claim within it that
+Begin with an observation or claim that could matter to the family. If the problem or the option is missing, trace what the new condition could change in use and try varying the contribution at that point (§§4.1.1–4.1.2). Put the selected problem
+record beside the System option it constrains, where both are available. Identify any missing connection. State the receiving decision and the claim within it that
 would change—for example, an admission rule, comparison coordinate, affected-System consequence, evidence need,
 or choice. If none changes, keep the observation without reopening this decision.
 
@@ -51,10 +51,7 @@ a changed Method may require Method Engineering.
 
 ### SYSE.22:1 - Problem Frame
 
-Engineering problems and System concepts develop together. For example, an architecture can expose a
-manufacturing constraint; a prototype can change what users consider possible; an operating failure can reveal
-an affected System absent from the original scope; a new component can make a previously unaffordable option
-feasible.
+Design work can change the engineering problem itself. What did the proposed architecture reveal about manufacture? Which uses became conceivable after trying a prototype? What did a failure in service reveal about systems left out of the design? Which earlier designs could serve a changed use? Could a new component bring a previously unaffordable design within reach?
 
 Five recurring confusions make that mutual development hard to manage:
 
@@ -97,7 +94,7 @@ and currentness conditions for individual claims so it can revise a problem with
 
 What have you learned about the use that would change the design? What have you learned about a design that would change your account of the problem? Start with the answer you have. Trace the proposed behaviour to its effect on the user and on other affected Systems. Ask which alternatives could change that effect and which would still qualify for the decision at hand.
 
-**How far does a finding on one member carry?** Identify the feature or connection on which the finding depends. Where else does the family use it, with which loads, interfaces and operating arrangements? A failure can rule out every variant that needs that feature to do the same job under the circumstances that cause the failure. A successful test can settle that part of the case for variants whose loads, interfaces and operation the test covers. Check what else each variant needs before extending the conclusion to its use as a whole.
+**How far does a finding on one member carry?** Follow the effect back through the tested configuration. Try varying a component, connection or operating condition that could explain it. Use the mechanism, a contrasting trial or a bound to establish how far the finding depends on it. Where else does the family use it, with which loads, interfaces and operating arrangements? A failure can rule out every variant that needs that feature to do the same job under the circumstances that cause the failure. A successful test can settle that part of the case for variants whose loads, interfaces and operation the test covers. Check what else each variant needs before extending the conclusion to its use as a whole.
 
 Keep the problems that merit attention now in a finite portfolio and the System-family options under consideration in a separate set. Show how each finding connects a problem to an option and how it bears on the choice. Preserve earlier alternatives, their origins and the grounds for revisiting them. A supported comparison can still settle the choice after its source document ages. When uncertainty matters, decide whether it is worth investigating before choosing.
 
@@ -134,20 +131,14 @@ the following sections explain how the project can develop them. The intended pr
 operating and configuration records and obtain the needed domain, production, service, and assurance judgements.
 For a needed compressor model, safety limit or manufacturing process, use the result from the practice that establishes it.
 
-Start at the observation that made the old pair doubtful. Recover the earlier use claim and the System concept
+Start with what you learned about the use, the design or the means of building it. Recover any earlier use claim and the System concept
 that was supposed to support it. For one consequential operating situation, follow what happens from the
 triggering event through the proposed behaviour to the effect on the user or another affected System. Use
 `SYSE.2:4.3–4.6` for that linked construction; use an adequate existing result directly. The return needed here
-is a use–concept pair, its conditions, any material uncertainty and the connection that is supported or has failed. Include any commitments that limit which changes the team can make.
+is a use–concept pair, its conditions, any material uncertainty and what the evidence establishes, rules out or leaves open about the connection. Include any commitments that limit which changes the team can make.
 
 
-Find out which prediction the observation puts in doubt. Did the proposed System deliver its contribution? If it did, did the recipient benefit? A newly observed circumstance can defeat the design while leaving the purpose intact. A change in what the recipient values can make a working design less useful. Identify what the user wants to improve, which outcomes would rule a proposal out and which means the team is free to replace.
-
-For example, take “minimize purchased peak power using cloud forecasts.” The building owner wants to reduce peak demand. The operator has agreed to keep occupied rooms within a specified temperature range. The engineers proposed cloud forecasts as a way to reduce the peak. During a network outage, the controller loses its forecast. Check what it can still do locally. If it can protect the rooms only by abandoning the reduction, compare ways to reduce the peak during an outage while keeping the agreed temperature range. The outage gives a reason to question reliance on the network. The operator's undertaking still applies.
-
-An available means can also prompt the inquiry. For example, a new local controller may make coordinated short reductions possible where only fixed schedules were previously affordable. Ask who would benefit, how the change in behaviour would help and when it could fail. Retain an interesting possibility in the archive until there is a reason to spend project resources on it.
-`C.40.CD:4.1–4.5` supplies this general reciprocal development of a problem and a way; here the returned
-question must bind an engineering use, family configurations and realization conditions.
+Which prediction, if any, does this finding challenge? [Test the proposed contribution and the effect in use](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). A failed design can leave the purpose intact. A change in what the recipient values can make a working design less useful. When a new means becomes available, what could the family now do, for whom and under which conditions? Keep the possibility in the archive until there is reason to develop it. In both directions ask what outcome to improve, which outcomes would rule out an option and which means you can replace. Apply [C.40.CD](../../../sections/09-part-c---kernel-extension-specifications/123-c-40-cd---develop-problems-and-ways-of-solving-them-together.md#c40cd41---recover-what-is-being-sought-and-what-can-already-be-done) to this use, the configurations that could support it and the means of producing them (§5.1).
 
 For each revision, say what changed and on whose evidence. Correct a mistaken account of use when the observations warrant it. If the parties have stipulated a particular means or result, establish who can agree to a substitution. A trial with a relaxed limit can help locate a difficulty. To rely on its result for the original use, show how the original limit would be met. Take disputed aims or authority to the participants entitled to settle them before scoring the designs.
 
@@ -157,7 +148,7 @@ That relation tells later engineers which earlier evidence still applies.
 
 ##### SYSE.22:4.1.2 - Construct family alternatives with a feasible common basis
 
-Develop alternatives around the disputed connection. Change the allocation of behaviour, the physical or
+Develop alternatives around the connection the new question turns on. Change the allocation of behaviour, the physical or
 computational means, the interface, or the operating arrangement when that could answer the revised question.
 An alternative can retain the incumbent, vary a current member, add a family branch, change the shared
 architecture, replace a previously assumed means, or stop pursuing this use. Creativity need not come from
@@ -169,12 +160,7 @@ architectural commitments, permitted differences and dependencies between differ
 for variant, unit, configuration and effectivity identity. It supplies the distinctions and supported mappings;
 the engineering work here determines which proposed combinations can meet this problem.
 
-For example, local fallback, a different compressor, a larger processor and a network gateway are four design
-choices, not four independent switches. The new compressor may require a different output board; the fallback
-algorithm may fit only the larger processor; that board may lack an applicable test result. Build a candidate
-by carrying these dependencies together. Reject an incompatible combination, retain a conditional
-combination for inquiry, or propose the missing interface or realization change. Do not count the Cartesian
-product of independently feasible features as reachable family variants.
+**Where do the feasible designs overlap?** If you still need combinations, ask what each design discipline and the means of manufacture allow. Keep dependencies within each answer. Express the limits on the same parts and interfaces. Try a choice for a shared part. Keep each discipline’s allowable completions for that choice, then match them on the next shared interface. Repeat until you can describe and check a whole configuration or must revisit an earlier choice. To exclude the design, rule out every allowed completion. An empty intersection can point to a connection worth changing. Check the grounds for each exclusion. A combination that lacks a test result may be worth testing. Before fixing a shared design, establish that the variations you intend to offer are still possible. Tell the designers and builders which limits their subsequent choices must respect.
 
 Retain more than one alternative when they answer materially different conditions or preserve a useful future
 choice. Ask which differences change admission, value, burden or later reuse; do not expand every possible
@@ -189,9 +175,9 @@ new actual Systems or establish that current installed units realize the specifi
 
 Start from the choice. To eliminate a variant, one established failure of an applicable admission rule can suffice. To include it, check how it would meet each applicable rule in the configurations for which you propose it. For a comparison of benefits or burdens, take each difference that could change the choice and follow it through the alternatives it affects. Look for a common cause when several claims rely on the same means. A result for that means can settle several comparisons together.
 
-For each such problem–option pair, connect the intended effect to the proposed behaviour, the configuration that could supply it and the means of obtaining that configuration. Identify what the existing evidence establishes about this connection. Use the applicable results from `SYSE.3:4.2–4.4` for realization, `SYSE.12:4.1` for a platform contribution and `SYSE.10` for the evidence. Start further inquiry where a missing result could change the decision.
+For each such problem–option pair, connect the intended effect to the proposed behaviour, the configuration that could supply it and the means of obtaining that configuration. Identify what the existing evidence establishes about this connection. Use the applicable results from `SYSE.3:4.2–4.4` for realization, `SYSE.12:4.1` for a platform contribution and `SYSE.10` for the evidence. Check what evidence or test work is due. For additional inquiry, consider what could change the choice or the grounds required for it (§4.1.5).
 
-Check whether the claims hold together. For example, evidence for one board and a service procedure for another support the proposed configuration only if both apply to it. When several proposals rely on one resource, compare the capacity and timing each needs with what is available to them together. Use `SYSE.20` for the feasibility of concurrent work or the acceptance of a partial result.
+Can the proposed configuration meet the conditions of all the claims together? If it relies on evidence or a service procedure from another variant, justify each transfer. When several proposals rely on one resource, compare the capacity and timing each needs with what is available to them together. Use `SYSE.20` for the feasibility of concurrent work or the acceptance of a partial result.
 
 Before booking a shared test, ask which results would apply to every proposed configuration and which depend on a particular combination of parts. Then check what each recipient is owed. Would one run provide the agreed evidence for every recipient? Has the provider promised a separate run for each configuration or for a particular recipient? Allow for changing and checking the configuration between runs. Compare what the alternative tests could settle in the time available. A decisive result can save a further investigation. A promised test remains due unless the terms allow a substitute or the parties authorized to change them agree otherwise (`C.11.DUA:4.2`).
 
@@ -204,7 +190,7 @@ reject the set or seek an authorized reformulation; ranking failed options canno
 
 ##### SYSE.22:4.1.4 - Let one side revise the other without losing the original need
 
-Run the candidate forward far enough to reveal the consequential mismatch. A model, an existing comparable
+Follow the proposed design into use. What would it make possible? Where, if anywhere, would it fall short? A model, an existing comparable
 case, a supplier answer or a performed trial can supply that result at its own evidential strength. Relate it
 back to the problem before generating another variant.
 
@@ -220,9 +206,9 @@ The examples below show how the same inquiry can lead to a different design, a r
 
 A better means may change which problem is worth current attention. Conversely, a revised problem may change which retained design is useful. Preserve the reason for that movement. A previously rejected design can become useful when its grounds change.
 
-**What would let another engineer resume work on an excluded design?** Start with the use that made it worth reconsidering. Which member failed which check? Did that finding rule out this member, a proposed combination or one way of providing it? Try the revised requirement on the observations that still apply. If the engineer needs to change the design, recover the version they can change and the means to test that change (FPF C.40 §4.2). Before giving up a trial slot or discarding observations, ask when the engineer must commit to a particular build or test. With the report and any other evidence they can use by then, which build or test could they still choose? A missing distinction can call for an earlier finding, a different test or preparation that leaves several tests possible. If the old rule stopped development of the entire family, try applying the new requirement to individual members before deciding which ones to modify. What could the team build anyway? What difference does knowing the reason for rejection make to the choice of what to build?
+**Can you return to a design you set aside?** Start with the use that made it worth reconsidering. Look for the decision and the test, resource limit or earlier preference it relied on. Trace a failed check to the member, combination or means of supply it ruled out. If the reason cannot be recovered, assess the available design against the present need and leave the historical judgement open. Compare the configuration and operating conditions behind each observation with those proposed now. Establish what it still tells you about the effect in use. Apply the current admission rules and compare preferences separately (§4.1.3). If a test is needed, [work it out from the intended use](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) or use an existing test that covers it. To change the design, [recover the version you can modify and the means to test the change](../../../sections/09-part-c---kernel-extension-specifications/122-c-40---develop-branching-search-from-reusable-material.md#c4042---continue-without-losing-the-question-or-the-material). Before giving up a trial slot or discarding observations, ask when you or a successor must commit to a particular build or test. What must still be known by then to choose it? A missing distinction can call for an earlier finding, a different test or preparation that leaves several tests possible. If the old rule stopped development of the entire family, test its grounds against the options you are considering now. Distinguish what you can offer unchanged, what remains excluded and what you still need to establish. To rule out the family, show why the exclusion covers every member. If the original reason for stopping no longer applies, try constructing a design it previously ruled out.
 
-**Can the family serve the proposed range of uses?** For each use, find which variants could serve it. Then work back to the point when someone must select or configure a variant. What can that participant tell about the use by then? If the available information still fits several uses, look for one variant that would work whichever use arises or a design that leaves the choice open long enough. Check the time, resources and authority needed to make the later change. If the selection depends on knowing something that only operation will reveal, consider earlier observation or a different division between what is common and what can vary.
+**Can the family serve the proposed range of uses?** For each use, find which variants could serve it. Then work back to the point when someone must select or configure a variant. What can that participant tell about the use by then? If the available information still fits several uses, look for one variant that would work whichever use arises or a design that leaves the choice open long enough. For each later choice, [apply the evidence that covers the selected configuration](38-syse-13---establish-configuration-identity-variants-and-effe.md#syse1341---perform-the-move). What remains to be checked once the choice is known? Allow time, means and authority to configure, check and put the result into use. Earlier evidence can settle the technical question even when a separate run is still owed. If others can choose independently, cover [the combinations they can produce](27-syse-6---decide-and-reopen-the-engineering-architecture.md#syse641---perform-the-move). If the selection depends on knowing something that only operation will reveal, consider earlier observation or a different division between what is common and what can vary.
 
 ##### SYSE.22:4.1.5 - Compare complete alternatives and stop at a useful decision
 
@@ -236,7 +222,7 @@ can create conflicts. Do not claim family superiority from two separate local wi
 
 Identify the chooser and the alternatives that party can decide between. For a team allocating an experiment, a trial can itself be the selected option. For a product owner comparing designs, the same trial can supply grounds for a later choice.
 For a discretionary probe, ask what you would do on the present evidence. Which obtainable finding would change the choice or settle a question on which the recipient needs assurance? Consider the chance of obtaining that finding in time, the difference it would make and the full cost of finding out. A cheaper observation may settle the question, or a first failure may make the rest of the trial unnecessary. A commissioned test or explanation has its own terms of completion. Stop with the comparison if that answers the question. State where a narrower finding applies.
-Use `C.11` for each choice. Before acting on it, establish who may authorize the work and whether the performers, means and permissions are available together. If a condition fails, reconsider the affected options.
+Use `C.11` when the chooser needs to compare available options. Before acting on a choice, establish who may authorize the work and whether the performers, means and permissions are available together. If a condition fails, reconsider the affected options.
 
 ##### SYSE.22:4.1.6 - Pass the unresolved engineering question at its actual scope
 
@@ -343,13 +329,13 @@ The old reporting service identified the configuration and the workload at noon.
 
 What has to arrive earlier? The bench team could send the identifier of the failing run first. Do the developers receive it in time to match the run to its configuration and workload and choose the build by 14:00? If so, the full analysis can follow. If the run cannot be matched to the build and workload, the identifier alone will not do. Check that the developers can prepare the build in time and reproduce the relevant load. A peak reading locates the failed check. Establishing the cause and checking a proposed correction require further work.
 
-**A change in the offer.** Return to the two original runs and consider a different use of the one remaining test. Suppose the owner would now consider either configuration on its own. The 68% result can settle the load check for that member if it still applies. Check its other requirements. The earlier verdict on the pair stands.
+**A change in the offer.** Return to the two original runs and consider a different use of the one remaining test. Suppose the owner would now consider either configuration on its own. The 68% result can settle the load check for that member if it still applies. Check whether the evidence for that member also covers continuity, safety, occupied temperatures and recovery under the proposed use. Apply the owner’s other admission rules as well. The earlier verdict on the pair stands.
 
-Now add a requirement for a local record of network outages. Neither build records them. The old build script skips both configurations once the pair has failed. The new team can change the script to build either member separately. They have both source versions, a recorder they can add to either and time to build and test one variant. With those same means and permissions, what difference would the earlier findings make?
+Now suppose the owner will consider a configuration only if it records network outages locally. Neither build records them. The old build script skips both configurations once the pair has failed. The new team can change the script to build either member separately. They have both source versions, a recorder they can add to either and time to build and test one variant. With those same means and permissions, what difference would the earlier findings make?
 
 Before choosing, suppose the engineers know that under the same workload the recorder can increase peak load by at most one percentage point and cannot reduce it. With the joint verdict alone and no other load evidence they cannot tell which modified build will stay below 70%. If they can match the peaks to the configurations by 14:00, the ranges are 68–69% for one and 72–73% for the other. Choose the first. If the breakdown arrives at 15:00, it can guide a later trial.
 
-Now add the recorder to the selected configuration, build it and replay the network loss and recovery on the bench. Check the record against the events introduced and measure peak load again. If the peak falls outside 68–69%, revisit the estimate and check whether the workloads really matched. Check the remaining requirements before accepting the modified design.
+Now add the recorder to the selected configuration, build it and replay the network loss and recovery on the bench. Check the record against the events introduced and measure peak load again. If the peak falls outside 68–69%, revisit the estimate and check whether the workloads really matched. Before accepting the modified design, check which earlier findings still apply with the recorder fitted. Trace any new effects to the operations they could disrupt. Check what remains open under the admission rules, including any new checks the change calls for. A separately promised trial is still due.
 
 Changing the script lets the team generate a variant that the old procedure skipped. Restoring the individual findings guides the use of the one test. To find out what the team actually tried, look at the builds and runs it made. The earlier records contain no test of the recorder.
 
@@ -363,7 +349,7 @@ qualification with the comparison for later users. The project adopted its own t
 
 #### SYSE.22:5.1 - Construct the family account behind the probe and use its return
 
-How did the engineers obtain the alternatives in §5? Following `SYSE.2:4.3`, they trace the forecast through the connection, controller and compressor to the occupied rooms. Losing the forecast breaks the proposed means of reducing demand. They retain the peak-reduction objective and the operator's undertaking to protect occupied rooms. They add the outage to the situations to be covered and establish with the owner how quickly normal heating is to resume.
+How did the engineers obtain the alternatives in §5? Following `SYSE.2:4.3`, they trace the forecast through the connection, controller and compressor to the occupied rooms. Losing the forecast breaks the proposed means of reducing demand. They retain the peak-reduction objective and the operator's undertaking to protect occupied rooms. They add the outage to the situations to be covered and establish with the owner how quickly normal heating is to resume. In the other direction, the availability of a new local controller suggests coordinating short reductions where only fixed schedules had been affordable. That is a reason to investigate the peak and recovery together, even in buildings that have never lost a forecast.
 
 They then vary the means at the failed connection. One proposal adds an independently functioning local mode;
 another changes compressor control while retaining the existing local protection. The cloud-only proposal is
@@ -375,6 +361,8 @@ and that the variable-speed compressor needs its matching output board. The opti
 name those combinations and the effectivity proposal; they do not offer every feature on every installed unit.
 The larger processor makes local fallback plausible. Apply the one-minute bound from §5 to see what the pilot could settle. If the evidence puts recovery for the tested configuration between 17 and 18 minutes, the other takes at most 19 minutes. Both pass the timing check. If the evidence instead puts recovery between 18 and 19 minutes inclusive, the bound for the other configuration reaches 20 minutes. Exactly 20 minutes would fail. The tested configuration passes. The bound alone leaves the other result open. An established failure of either excludes the joint proposal. Retain any result that still applies to a narrower offer.
 
+Suppose the installer can choose either configuration tomorrow but cannot run another pilot by then. With all other checks satisfied, the first result lets the installer choose either configuration on timing grounds. The second supports only the tested one. To keep both options, the engineers need a tighter bound or a further result before the choice takes effect. If obtaining it would delay the choice, could they still fit and check the selected controller in time?
+
 Take the first timing result. Suppose the authorized trial also settles the outstanding load checks in favour of both configurations with the larger processor and the earlier findings still hold. Local fallback now qualifies for the development comparison there. Both also have the output board for variable-speed control.
 
 **Which alternatives should stay under consideration?** In this example, separate estimates for the same building and operating profile show that local fallback reduces the peak further, while variable-speed control calls for less service work. Each has an advantage on one of the eight agreed characteristics. Neither can dominate the other on the eight characteristics. Both remain on the Front for this two-option comparison. The trial settled eligibility. The estimates supplied the two advantages.
@@ -385,10 +373,10 @@ Before releasing any unit to service, apply `SYSE.14` to its configuration and i
 
 A separate supplier-change inquiry reveals that producing and assuring more combinations with rig `R4` calls for repeated interface work. Which changes to the controller, rig and evidence would reduce that work while preserving the comfort and configuration limits? In the investment example in `SYSE.23:5`, the manufacturer expects to qualify a second supplier even if it keeps the current type of compressor. The fallback trial can inform claims about the two configurations tested. Identify which of those claims depend on the interface before extending them to the new supplier.
 
-**Changed condition.** Suppose a later building requires the smaller processor, on which the fallback algorithm
+**A different installation.** Suppose the team is assessing local fallback at a later site with the smaller processor already in place. On that processor the fallback algorithm
 would exceed the same load limit. The passed trial remains valid for its two configurations. The revised family
 account keeps the supported larger-processor member where applicable. The same fallback specification fails
-the smaller-processor condition and is excluded for that use; it is not merely awaiting more evidence.
+the load limit on the smaller processor. This rules it out for that use.
 Incumbent local control can retain its previously supported use while a different algorithm or board is
 considered for the unmet demand. The owner compares a separate branch's supply, configuration and service
 burden with replacing the small board. Reclassifying the small-board building as “not a customer” would change
@@ -432,7 +420,7 @@ Watch for these six recurring biases:
 | Candidate specification equals future System | Keep the specification possible-future; state realization and later-test Work. |
 | *Addresses problem* fills every correspondence cell | Show which admission, comparison or action changes, why it holds in the new conditions, or what consequential question the evidence leaves open. |
 | Archive equals Front | Preserve archive membership under its retention rule and Front membership under its comparator. |
-| A changed Front is presented as improvement on the old Front | Identify both bases and make any cross-basis claim separately. |
+| A changed Front is presented as improvement on the old Front | For a claim about better designs, apply one justified set of admission and comparison rules to the old and new candidates under the same use conditions. Check which differences persist and limit the conclusion to the evidence available. Report any change in the question separately. |
 | A probe choice is presented as family adoption | Identify later planning, authorization, Work, evidence, and adoption decision. |
 | Every new source restarts the project | Find which assumptions or alternatives changed and reopen dependent results, including earlier selections. |
 
@@ -477,9 +465,9 @@ require a different family option, problem formulation or current commitment.
 | Source | Retained contribution | Use boundary |
 | --- | --- | --- |
 | Dorst and Cross (2001), [*Creativity in the design process: co-evolution of problem–solution*](https://doi.org/10.1016/S0142-694X(01)00009-6) | Mutual development of problem and solution spaces in protocol studies of experienced industrial designers. | Use as bounded design-process evidence; establish the current System family and configuration separately. |
-| Liker et al. (1996) and Sobek, Ward, and Liker (1999) on set-based concurrent engineering | Communication about design sets, delayed commitment, feasibility, and narrowing in automotive product development. | Transfer the set-based moves only where the receiving profile's constraints and evidence support them. |
+| Liker et al. (1996) and [Sobek, Ward and Liker (1999)](https://shop.sloanreview.mit.edu/store/toyotas-principles-of-set-based-concurrent-engineering) on set-based concurrent engineering | §§4.1.2–4.1.4 combine the limits from design and manufacturing before committing to family features. | The automotive studies support the search for feasible sets. How late a choice can stay open also depends on which checks will still be possible (§5.1). |
 | Castle, Stock, and Gorochowski (2024), [*Engineering is evolution*](https://doi.org/10.1038/s41467-024-48000-1) | Variation, expression, evaluation, selection, exploration, and exploitation as an engineering perspective. | Use the evolutionary analogy as a hypothesis source; ground the current engineering Method and cultural claims separately. |
-| Zhang et al. (2025), [*Darwin Gödel Machine*](https://arxiv.org/abs/2505.22954) | An AI-engineering case retaining a lineage-bearing archive of coding-agent variants for later improvement. | Treat coding benchmarks as one application case; test transfer to physical Systems and causal claims separately. |
+| Zhang et al. (2025), [*Darwin Gödel Machine*](https://arxiv.org/abs/2505.22954) | In §4.1.4 recover an earlier design, its evaluation and a way to branch from it. The authors select earlier coding agents and use their trial logs in making a further variant. | Treat coding benchmarks as one application case; test transfer to physical Systems and causal claims separately. |
 
 Reconsider how you use a source when changed evidence alters its practical contribution or the scope of the conclusions you can draw from it.
 
@@ -497,7 +485,7 @@ Reconsider how you use a source when changed evidence alters its practical contr
   use-qualified currentness. `SYSE.19` and `SYSE.23` retain changed-premise and claim-specific receiving rules.
 - `C.11.CRC` governs finite configuration-relative contribution comparisons and `C.11` the bounded choice.
 - Supply the project focus, selected problem portfolio, System-family options, correspondences, unresolved mismatches and any `ChoiceResult` to the Agent using `SYSE.23`. Identify what depends on a choice still to be made.
-- Feedback reopens `SYSE.2`, `SYSE.6`, or `SYSE.13` only when the changed result crosses their stated reopen
+- Feedback reopens `SYSE.2`, `SYSE.6`, or `SYSE.13` when it calls a premise of the affected decision into question or meets a stated review
   condition.
 - Decision Design, Strategy, Method Engineering, and Operations Management retain their
   domain Methods even when their Work uses the same archives or decisions.

@@ -12,6 +12,6 @@ Use the distinctions below to interpret an observation or choose further work.
 
 An effort can occur without being noticed. If an involuntary response affects the movement, include it in the account. Noticing it does not establish that the performer can regulate it. Work on regulation when the intended action requires that change.
 
-A supported account can show which condition matters or identify a correction worth trying. Weigh the attainable learning or evidence against learner and instructor time, attention and physical demands. When the movement already meets its requirements, refine the bodily account only if the question warrants it.
+A supported account can show which condition matters or identify a correction worth trying. Weigh the attainable learning or evidence against learner and instructor time, attention and physical demands. If the performer and any partner can already do what they intend and the result serves its recipient, add detail only where it would help answer a remaining question. Check any separately prescribed technique on its own terms.
 
 Begin within familiar technique and suitable physical limits, or obtain competent instruction. Stop an attempt that produces pain, dizziness or unfamiliar loss of control. Somatic vocabulary does not resolve an injury or establish that a new exercise is suitable.

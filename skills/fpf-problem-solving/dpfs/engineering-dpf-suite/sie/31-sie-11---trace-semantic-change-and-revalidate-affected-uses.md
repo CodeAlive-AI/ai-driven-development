@@ -34,23 +34,27 @@ Indiscriminate revalidation consumes work without settling those differences. An
 
 ### SIE.11:4 - Solution
 
-Follow the changed proposition through semantic dependencies to the results and receiving uses it can alter. Complete supported branches at their proper scope. Assemble a wider account only for a receiver that needs it.
+*Which answer could change, for whom and since when? Can we still answer the same question? Which uses depend on this distinction? Where can we keep the earlier evidence?*
 
 #### SIE.11:4.1 - Pattern-Use Unfolding
 
-1. **Compare the relied-on meaning.** Identify what the receiving question depended on in the earlier source or premise and what the later content says. Include changed applicability, subject grain, interval, assumptions, or limits where relevant. A notice from the definition owner can establish the continued meaning and applicability of a specified clause when accepted for this use. If the available evidence still permits different answers, identify the unresolved premise.
+1. **Compare the relied-on meaning.** Identify what the receiving question depended on in the earlier source or premise and what the later content says. Include changed applicability, subject grain, interval, assumptions or limits where relevant. If the difference is unclear, hold a displayed value fixed and try accounting for it under each rule. Then hold the underlying events fixed and compare what the two rules would report (§5.2). A notice from the definition owner can establish the continued meaning and applicability of a specified clause when accepted for this use. If the available evidence still permits different answers, identify the unresolved premise.
 2. **Finish a compatible repair when sufficient.** If the meaning and applicability remain adequate, retain the supported use. For a request to repair a reference or supply the new text, also establish that the intended reader can open the requested material under the relevant permissions. A version or URL change alone does not require every downstream Method to run again.
 3. **Find affected uses when their scope is unsettled.** Apply A.10.1 to discover which uses rely on the changed premise within the question's scope, using source-side and receiver-side evidence or an index that adequately covers both. Distinguish a material dependency from a mention. Retain coverage gaps that limit the intended conclusion.
-4. **Select the integration result that the change can alter.** Use the domain returns below. Follow a further consumer only when the changed result can alter its required result or use. The physical proximity of files is not a dependency rule.
+4. **Select the integration result that the change can alter.** Use the domain returns below. Follow a further consumer when the changed premise could affect its result, required grounds, obligation to act or ability to use the result. A number can stay the same while the old justification fails. The physical proximity of files is not a dependency rule.
 5. **Repair or revalidate that result.** Apply its defining Method to the changed premise. Reuse earlier evidence whose conditions still match. Return a supported continuation, repair, permitted narrower use, or scoped gap. Source truth, master identity, product release, and application decisions go to the owners of those decisions.
 6. **Return the completed branch.** Give the receiver the result it needs, with the changed premise and remaining limits where those affect reliance. A completed direct result is sufficient for its own receiving question.
 7. **Combine results when a receiver needs the wider answer.** State the covered uses, their relevant results, unresolved uses or discovery gaps, and the continuation that those results support. A broader no-impact conclusion requires the corresponding coverage; completed local branches cannot supply unexamined ones.
 
+**When does the change apply?** Establish which definition governs each observation. One query may return earlier rows under one definition and later rows under another. Before comparing across the change, hold the receiving question fixed. Recover a common measure from each side where the evidence permits. If some records are missing, consider all assignments of meanings and values that fit together. Establish that at least one fits. A conclusion that holds throughout can survive even when no exact conversion is possible. Otherwise seek the distinction that changes it or qualify the comparison (§5.2).
+
 **A correction can affect an entry that nobody edited.** When two records competed for the same place, changing one entry can free that place for the other. Follow each reassignment that could affect the answer. Include shared assumptions about coverage, timing and repeated entries. Recompute the result the recipient uses. A new pairing can become possible without changing a total, or a count for one group can lose its support even though the overall count stays the same. [SIE.5 §4.1.1](25-sie-5---resolve-cross-source-identity-without-erasing-identi.md#sie5411---what-can-the-records-establish-together) shows how to test this.
+
+**What did we leave out?** Follow the earlier selection rule back to the population it examined. Could the changed premise have excluded a record, suppressed a warning or made a search appear complete? Use the retained inputs or recover the affected part of the source. If the old output is all that remains, establish [what it still rules out](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1347---reopen-changed-reliance-and-reconnect-the-result). Trace the correction through stored results and notices to decisions already made and those still open. Compare the arrival and access times for each version with the earlier decision time. For a claim about actual use, inspect the basis of that decision. For a correction now, check who can still revise the action and when the change could take effect.
 
 A correction can also leave the result of a calculation intact and change who owes a response. Where the use depends on who may or must act, [check the party, the grounds and the choices still available](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie13421---who-can-act-if-the-answer-is-clear-but-the-match-is-uncertain) before returning an unchanged answer for use.
 
-When additional evidence is being considered, apply `C.11.DUA` to compare its attainable contribution to the receiving decision with its cost, delay, downside, and displaced work. A gap can remain a qualified gap when further inquiry cannot support a worthwhile next action; that limitation does not warrant a stronger claim.
+Perform the checks the receiving use requires. For optional inquiry, use `C.11.DUA` to weigh what it could establish for the finding, decision or grounds for reliance against its cost, delay, downside and displaced work. If further inquiry would not justify that burden, state what remains unresolved and what the available evidence still supports.
 
 #### SIE.11:4.2 - Domain Returns
 
@@ -60,7 +64,7 @@ When additional evidence is being considered, apply `C.11.DUA` to compare its at
 | Identifier assignment, formation or resolution rule, entity grain or interval | Follow the changed premise to its direct users. Reassignment may affect one entry. A general rule may change the entries SIE.2 can resolve or the requests SIE.9 accepts and the SIE.10 tests for those requests. Reopen a SIE.5 identity disposition and its dependent uses when the changed premise supported that disposition. |
 | Source-claim scope or interpretation | SIE.6 composition, conflict, or non-comparability result. |
 | A transformation premise | SIE.7 mapping and its affected outputs. |
-| Availability, permissions, freshness or service conditions | SIE.1 if requirements change, then the affected SIE.8 realization or SIE.9 receiving interface. |
+| Availability, permissions, freshness or service conditions | Revisit the test in SIE.1 if the intended use or promise changes. Check the affected SIE.8 realization or SIE.9 interface against the applicable test through SIE.10 even when the promise stands. |
 | Receiving meaning or acceptance condition | SIE.1 receiving contract, affected semantic premises, SIE.9 interface and SIE.10 validation. |
 
 This table locates the defining result; the dependency determines which returns are needed and their useful order.
@@ -87,7 +91,7 @@ The maintainer can say which interface meaning changed, which mapping or identit
 
 #### SIE.11:5.1 - Compatible Reference Repair
 
-A publisher moves a vocabulary definition to a new documentation address. The integrator can access both the relied-on content and its new location. The definition, applicability, and access needed by the mapping remain compatible.
+A publisher moves a vocabulary definition to a new documentation address. The integrator can compare both texts and the intended reader can open the new one. The definition, applicability, and access needed by the mapping remain compatible.
 
 The integrator updates the reference used by that mapping. Its existing qualification still answers the unchanged question. That completes the reference-maintenance request.
 
@@ -95,7 +99,7 @@ Suppose the engineer cannot open the new definition, but an authoritative notice
 
 #### SIE.11:5.2 - Changed Promise Horizon
 
-A provider changes `availableToPromise` from the reservation meaning used for present availability to a promise for a future horizon. The API field and its numeric type stay the same. The semantic-integration maintainer compares the two meanings and inspects how the consumers use the quantity.
+A provider changes `availableToPromise` from the quantity it can offer for immediate dispatch after allowing for reservations to the quantity it can offer for dispatch on a future date. The provider can make either offer now. The API field and its numeric type stay the same. The semantic-integration maintainer compares the two meanings and inspects how the consumers use the quantity.
 
 | Use | Reliance and result |
 | --- | --- |
@@ -105,6 +109,10 @@ A provider changes `availableToPromise` from the reservation meaning used for pr
 | A consumer with unavailable interpretation | The maintainer cannot determine how it uses the quantity. Return that scoped uncertainty; the other completed branches retain their own results. |
 
 If the service owner needs an integration-wide continuation decision, the account combines those results and the remaining uncertainty. It does not state that all uses are unaffected. The provider controls its source definition; the integrator controls the supplied semantic interface; each application owner determines whether the qualified answer is adequate for its decision.
+
+**Which date changed the answer?** In the [Shopify inventory reports](https://changelog.shopify.com/posts/inventory-reports-now-show-on-hand-quantity) covered by the change of 1 October 2026, earlier dates retain available quantity. Later dates, starting on the 1st, show quantity on hand. Take a constructed comparison for the same active item and location. The report shows 8 for 30 September and 10 for 1 October. Did the quantity available for sale rise?
+
+Under [these inventory states](https://help.shopify.com/en/manual/inventory-and-locations/fundamentals/inventory-states), subtract the units committed or unavailable on 1 October from 10. Fewer than two such units means a rise, two a tie, more than two a fall. For the question about a rise it suffices to learn whether there were fewer than two. Test with one and with two. The same reported quantities require different answers (§4.1). Ask instead about physical stock. If the earlier 8 excluded three such units, stock fell from 11 to 10. If they excluded none, it rose from 8 to 10. The missing distinction has moved to the earlier date.
 
 ### SIE.11:6 - Bias-Annotation
 
@@ -147,20 +155,13 @@ The changed proposition, rather than the changed carrier, determines semantic im
 
 ### SIE.11:11 - SoTA-Echoing
 
-The practice question is which receiving uses must change when one semantic premise has changed and the affected scope is still unsettled. In §5.2, both the present-availability endpoint and other consumers exist; knowing the changed field alone does not settle their reliance. The selected line combines A.10/A.10.1's premise comparison and scoped discovery with the integration-specific returns in §4.2.
+Which uses must change when one premise changes? **Adopt** A.10 and A.10.1 for comparison and discovery. **Adapt** the [Shopify reporting change](https://changelog.shopify.com/posts/inventory-reports-now-show-on-hand-quantity) as a test of §4.1. Applying today’s definition to the whole history could reverse a trend (§5.2). This notice establishes the split for the affected reports. Inspect the actual coverage and any restatement before applying it to an export.
 
-The serious alternative is a bounded full regression: identify the same receiving scope, update the tests to the new source meaning, and revalidate every registered use in it. This can be preferable when the suite is small and inexpensive or a reliable dependency analysis would cost more. It is not merely rerunning old tests against an unchanged schema.
+**Check selectively or rerun the suite?** In either case establish the receiving scope and update the tests for the use under the changed definition. In §4.1 steps 3–7 investigate dependence when that saves enough work or lets an independent use continue sooner. In §5.2 the catalogue can continue as soon as we establish its independence. Checking every identified use can cost less for a small suite or give better evidence when dependencies are hard to trace. Include the work of establishing independence in the comparison. Neither route clears an unidentified consumer. One known use can finish on its own grounds (§1).
 
-| Answer to the same multi-use horizon change | Work and evidence at the same scope | Selection and accepted trade-off |
-| --- | --- | --- |
-| Discover changed reliance and revalidate affected results | Compare the two meanings, inspect source-side and receiver-side dependencies, qualify coverage, and retest results that rely on the changed horizon. Keep applicable evidence for the independent catalogue. | **Adopt** A.10/A.10.1 in §4.1.1–3/5–7; **adapt** §4.2 and §5.2 to semantic model, mapping, interface, and validation results. This avoids repeating the catalogue's unrelated checks and lets supported branches finish. It spends effort establishing dependencies and leaves an inaccessible consumer unresolved. |
-| Revalidate every identified use in the same receiving scope | Make the same meaning and coverage comparison, then execute the appropriate receiving-use checks for every member, including those ultimately found independent. | Retain this alternative when those checks are cheaper or more dependable than selective impact analysis. It may reduce reliance on a detailed dependency model, but can repeat unaffected checks and delay a common release. It still cannot clear an unknown consumer or infer meaning from schema compatibility. |
+**Adapt** [LOT4KG](https://lot.linkeddata.es/LOT4KG/), *Knowledge Graph Update*, in §§4.1–4.2. From an ontology or source change follow the affected mappings, graph content, constraints and validation. A graph update still leaves the applications’ reliance to establish. In other realizations follow the corresponding semantic dependencies. **Reject** a version change alone as evidence of failure and an unchanged carrier as evidence of continued fitness.
 
-For the worked horizon case, the established catalogue independence and separable endpoint results justify selective revalidation. The accepted trade-off is the work needed to establish that independence and the explicit limit on the unknown consumer. §4.1.7 prevents local completions from being mistaken for a wider no-impact result. For one already known use, the direct domain result remains sufficient under §1.
-
-[LOT4KG](https://lot.linkeddata.es/LOT4KG/) supplies a current candidate line for changes that propagate between an ontology, mappings, graph content, constraints, and validation. **Adapt** those relationships in §4.1.4–5 and §4.2 when a KG realization is selected. They help locate which integration result needs work; they do not choose source truth, application action, or a universal regression policy. For other realizations, the same return question is answered from their semantic dependencies. **Reject** a changed version alone as evidence that every use failed, and an unchanged carrier alone as evidence that every use passed.
-
-Reopen this comparison when an affected use was missed, when a dependency or coverage claim is defeated, or when the cost of qualifying selective impact exceeds the available full receiving-use regression. Reconsider only the affected discovery and checking choice in §4.1.3–5. Changed results still require their domain evidence whichever strategy is selected.
+Reopen the choice in §4.1 when a missed use, a faulty dependence claim or a change in cost could reverse it. Each changed result still needs the evidence for its use.
 
 ### SIE.11:12 - Relations
 

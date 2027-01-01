@@ -53,7 +53,7 @@ observed signal → recognition or decision
 
 The signal may be a description, measured output, recommendation or observed behavior. The grant may be admission to a catalogue, execution by an agent, access to a shared resource or repeated recommendation.
 
-For each arrow, ask what makes it operate. Distinguish an automatic controller from a person's judgement and from a standing allocation rule. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
+Take one case of support being granted. Use observations or a reliable account to work back to the signal available in time and the rule or judgement used. Then follow the grant to what the performer could actually use and what the recipient got. Where only the order of events is known, treat the proposed influence as a hypothesis. Distinguish an automatic controller from a person's judgement and from a standing allocation rule. C.30.LCA supplies the control description when layered feedback matters; do not invent a controller where a simple institutional rule explains the relation.
 
 #### DTM.7:4.3 - Locate the mismatch and the continuation feedback
 
@@ -74,6 +74,8 @@ Only the first warrants the diversion account as stated. The others can still re
 #### DTM.7:4.4 - Compare a causal change with a serious alternative
 
 Choose a feasible comparison that changes the suspected relation while preserving enough of the work to interpret the result. Examples include checking the work result independently of the familiar description or testing whether recommendations still differ when subject performance is comparable.
+
+Define eligible occasions before the support or selection you are comparing can change inclusion. Follow them over comparable intervals, including those that never reach the report. Check what the missing outcomes could change in the comparison. For a share of cases resolved, use each group’s full eligible count as the denominator when known and positive. For a lower bound suppose none of the missing outcomes was a resolution. For an upper bound suppose they all were. Compare the lower share for one group with the upper share for the other. If those bounds leave the order open, check which results can occur together before claiming that a reversal is possible. A difference among reported successes alone cannot answer that question.
 
 Observe the activity in conditions where the signal actually governs support, and check the work result independently. If a separate test removes the relevant incentive or opportunity, good performance there does not by itself establish that the ordinary support relation is sound. Retain that difference in the comparison instead of inferring a permanent disposition of the agent.
 

@@ -36,17 +36,17 @@ Classifying the whole situation as “parasitism” conceals which of these mech
 
 Choose the unit whose continuation is in question. For a working practice, distinguish the method used, a description of it, its competent execution and the participants capable of teaching it. For a device or program, distinguish installed instances from the design and its revisions.
 
-State the criterion by which a later occurrence counts as continuation or a changed variant. A short operational distinction may suffice: “a report prepared with this procedure and checked against independent measurements,” rather than “the same culture.” Where learning changes the method, retain that change for DTM.2.
+To decide what counts as continuing the practice, take the work someone will rely on. Could they get the same output while skipping a step they must perform or learn? Include that step in deciding which later attempts count. For a question about circulation of a text, use the text itself. A short operational distinction may suffice: “a report prepared with this procedure and checked against independent measurements,” rather than “the same culture.” Where learning changes the method, retain that change for DTM.2.
 
 Who performs the work? What lets them continue? Trace how the provider, allocated time, communication channel or archive contributes where it matters.
 
 #### DTM.1:4.2 - Recover the enabling relation
 
-Ask what contribution would be absent if the supporting participant or resource were unavailable. Describe the resulting loss and whether another available contribution could replace it. Distinguish dependence on one supplier from dependence on the kind of contribution.
+Follow the recipient’s work with the available inputs, leaving the disputed support out. At the first step that could no longer proceed, trace what it used back to the source. Consider other ways to finish the work too. Describe the resulting loss and whether another available contribution could replace it. Distinguish dependence on one supplier from dependence on the kind of contribution.
 
 For example, the practice may need an external solver, without needing this particular solver. Alternatively, its records may be readable only by the present service. These relations call for different continuations: obtaining a substitute, making the representation portable, changing the practice, or accepting the dependence for the intended work.
 
-When withdrawal would disrupt the work, ask what follows from the terms, capacities and alternatives already established. A binding access condition can settle what would become unavailable on withdrawal. For a result that already reached its recipient, ask whether the proposed change could still affect its use. Where the model leaves consequential alternatives open, use a justified comparison, narrow the conclusion or state the remaining uncertainty. A conclusion about dependence under withdrawal and a claim of harm during supported use have different premises.
+When withdrawal would disrupt the work, ask what follows from the terms, capacities and alternatives already established. Check which uses the terms would still permit after withdrawal and which the recipient could actually carry out with the resources left. For a result that already reached its recipient, ask whether the proposed change could still affect its use. Where the model leaves consequential alternatives open, use a justified comparison, narrow the conclusion or state the remaining uncertainty. A conclusion about dependence under withdrawal and a claim of harm during supported use have different premises.
 
 #### DTM.1:4.3 - Compare results for the affected participants
 
@@ -56,7 +56,9 @@ Choose a feasible comparison: continuing the present arrangement, using an avail
 
 A difference is meaningful only against that comparison. If a provider bears a conversion cost in one arrangement and the customer bears it in another, keep both allocations visible. Do not place the cost in an unnamed total and then attribute the resulting advantage to each participant.
 
-When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. A new investigation is useful only if its result could improve the receiving decision enough to warrant its cost.
+For a claim about use, start from the occasions on which the practice could make a difference. For a mean per occasion, divide the occasions into disjoint groups that together cover them all. Weight each group's mean by its share of the occasions (DTM.3 §4.4). A change in the mix can alter the result even when each group's mean stays fixed. Include occasions where a missing partner prevents use.
+
+When consequences remain unknown, identify the missing relation that changes the conclusion. It may be sufficient to proceed under two conditional accounts. Complete any required check. For optional investigation, weigh what it could add to the finding or decision against its cost.
 
 #### DTM.1:4.4 - Relate continuation to consequences
 
@@ -85,7 +87,7 @@ If the comparison removes the alleged harm, stop the harmful-variant branch. If 
 
 Consider a hypothetical team whose old process yields 10 acceptable analyses per week. With a service it yields 14 at an additional cost affordable for the work. During an outage of that service, the old process could still deliver 10 under the stated conditions. The new process delivers 4 without a substitute. A tested substitute can deliver 9.
 
-The method produces three separate comparisons. Current supported output improved by 4. Current outage exposure is larger than before. Replaceability would reduce that exposure, but would not preserve all normal output. None of these differences alone proves exploitation. The next action depends on the required continuity, supplier conditions and cost of the substitute.
+The method produces three separate comparisons. Current supported output improved by 4. Current outage exposure is larger than before. Replaceability would reduce that exposure, but would not preserve all normal output. None of these differences alone proves exploitation. Trace which of the recipients’ tasks could still proceed with four analyses a week and which with nine. Check the deadlines, any service commitments, the terms of supply and the cost of substitution before recommending a change.
 
 If the supplier benefits from continued use, that fact also does not settle parasitism: both parties may benefit. Evidence that a supplier deliberately obstructs portability would introduce a further causal claim, not retroactively change these numerical comparisons.
 

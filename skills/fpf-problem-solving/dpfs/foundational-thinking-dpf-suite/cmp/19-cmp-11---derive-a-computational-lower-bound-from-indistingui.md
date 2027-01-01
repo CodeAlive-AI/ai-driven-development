@@ -29,7 +29,7 @@ An algorithm can make adaptive choices, preprocess data, exploit a promise or us
 | Strong answer and affordable observation | Exact identification can cost more than approximation or a promise-restricted decision. |
 | Worst-case and expected cost | A hard input for each deterministic rule need not be one hard input distribution for randomization. |
 | Preprocessing and online response | A cheap query can hide information acquired earlier. |
-| Useful restriction and impossible-demand rhetoric | A bound should change construction or expectation, not merely declare the task hard. |
+| Usefulness and scope of a lower bound | A bound can settle what is impossible under given assumptions while leaving other models or guarantees open. Which demand does it rule out? |
 
 ### CMP.11:4 - Solution
 
@@ -89,7 +89,7 @@ Fixing random choices gives a deterministic procedure, but its hard input may de
 
 One route chooses a distribution on inputs before the random choices. If every deterministic procedure within the allowed budget has error greater than δ under that distribution, averaging gives the same obstruction for any mixture of them. A randomized algorithm with error at most δ on every input would contradict it. Use the matching cost convention; a worst-case budget argument does not automatically establish a claim about expected budgets.
 
-Another route couples runs on two inputs using the same random choices and bounds how often they see different observations. Section :5.1 applies this directly. A statistical or information inequality can supply a broader version when observation distributions overlap instead of agreeing exactly.
+Couple two terminating runs on different inputs using the same random choices. Until observations differ, a procedure with access only through these observations makes the same choices in both runs. If the allowed answers are disjoint, on every run with identical observations at least one answer is wrong. The probability of seeing no difference is therefore at most the sum of the two error probabilities. This gives the probability of distinguishing the inputs that the access budget must allow. Apply the requirement to every competing input against one fixed input. Charge each query for the alternatives it can distinguish (§5.1). Overlapping observation laws can require a statistical bound.
 
 Keep quantum queries or stronger observation primitives outside a classical-query conclusion unless the proof covers them. Their admissibility is a model choice, not an implementation detail that can be ignored.
 
@@ -97,9 +97,9 @@ Keep quantum queries or stronger observation primitives outside a classical-quer
 
 State the bound, input family, access, error and cost conditions together. Indicate whether it rules out the requested budget, establishes optimality within an order, or leaves a gap.
 
-Identify a consequential escape: restrict the input by a defensible promise, allow a weaker answer or error probability, acquire an additional observation, preprocess and retain information, use a stronger primitive, or change the representation. Determine which premise of the lower-bound argument that change removes, then construct the new procedure.
+Which premise forces the bound? If it rests on inputs that the procedure cannot tell apart, keep those inputs. For an exact value, trace the difference in values to the input facts that determine them. If each input admits a choice but no output works throughout, trace each candidate’s failure to an input that excludes it (§4.2). Look for a stage that can still inspect those facts. Try retaining their contribution there, changing the representation or supplying a further observation. To consider a different form of answer, follow the distinctions the procedure misses into the recipient’s work. Try reporting only what they use, such as whether a value exceeds a threshold. Check the proposed answer against that use and any limits on error. To guarantee a correct reply at that point, one answer must serve throughout the group. Before adopting a change to the agreed task, obtain the consent of those entitled to change it. For a limit on what one step can reveal, derive the split a stronger test would have to make (§4.3). [Connect a reachable intermediate result to a way of finishing](../../../sections/09-part-c---kernel-extension-specifications/106-c-39-inv---invent-a-method.md#c39inv441---what-would-a-new-operation-have-to-do) with the proposed change. Justify any restriction on inputs or relaxation of accuracy or error probability. Account for preparation, storage and access under the new cost model. Losing the old argument for a bound leaves the attainable cost open.
 
-Use C.11.DUA to decide whether proving a tighter bound or obtaining additional information would change the next move. A sufficient lower bound can justify changing the task.
+A sufficient lower bound can settle the question or justify changing the task. Supply any further argument the task requires. For an optional tighter bound or an extra observation, weigh what it could change in the conclusion or the design against its cost (C.11.DUA §4.2).
 
 ### CMP.11:5 - Archetypal Grounding
 
@@ -145,7 +145,7 @@ Suppose instead that the initial report already tells you which pair contains th
 
 ### CMP.11:6 - Bias-Annotation
 
-**Which restriction did the proof use?** Change it and try constructing a procedure with the new access. To transfer an algorithmic limit, establish how the computed objects and permitted operations correspond to the subject and the physical means.
+**Which restriction did the proof use?** Change it and try constructing a procedure with the new access. Match the model’s inputs and permitted operations to the subject and the means available. In a service, trace what its device can read in one operation, including any index it has already built. For a time bound, find which steps must run in sequence or how many can run at once. Add lower bounds on the durations of successive steps that cannot overlap. If at most k steps can run at once, with k positive, dividing a lower bound on total processing time by k also gives a lower bound on elapsed time.
 
 ### CMP.11:7 - Conformance Checklist
 
@@ -158,13 +158,13 @@ Suppose instead that the initial report already tells you which pair contains th
 
 ### CMP.11:8 - Common Anti-Patterns and How to Avoid Them
 
-| Tempting move | Failure | Useful repair |
+| Question | Risk | Useful repair |
 | --- | --- | --- |
-| Generalize from a slow implementation | Another algorithm may avoid its work. | For a worst-case lower bound, find a costly input for each admitted procedure. |
-| Count distinct inputs or check only pairs with a common choice | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
-| Supply an inconsistent adversary | No admitted input could produce its replies. | Retain a nonempty compatible input family. |
-| Fix randomness, then choose a different hard input for each seed | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
-| Ignore input-dependent preprocessing or stronger access | The algorithm already acquired the supposedly missing information. | Charge or expose that resource and restate the model. |
+| Does one slow implementation establish a lower bound for all algorithms? | Another algorithm may avoid its work. | Fix the cost measure and proposed worst-case bound. For each admitted correct procedure, show that some input requires at least that cost. For a deterministic guarantee, try varying unseen inputs while keeping a possible history of observations fixed. Can you rule out a common answer until the bound is reached (§§4.1–4.3)? |
+| Can we just count inputs or check that each pair has an answer in common? | Several inputs may share an output, and different pairs may rely on different outputs. | Test whether the whole group can accept one answer. Use counting when the required outputs really are distinct. |
+| Can an adversary give replies that rule out every admissible input? | That would leave no actual problem instance to support the argument. | Retain a nonempty compatible input family. |
+| Can we fix the random choices and then pick a different hard input for each seed? | This can miss a successful randomized algorithm. | Use one prior input distribution or a valid coupled argument. |
+| Can we ignore input-dependent preprocessing or stronger access? | The algorithm may already have access to the supposedly missing information. | Charge or expose that resource and restate the model. |
 
 ### CMP.11:9 - Consequences
 
@@ -195,6 +195,6 @@ The same course's [communication-complexity treatment](https://cs.uwaterloo.ca/~
 - **CMP.9:** constructs random operations and their probability qualifications.
 - **CMP.10:** changes representation, access and preprocessing while retaining the required answers.
 - **C.29.2:** states the computational problem and cost model; **C.29.3 and PHY.3** address physical realization and physical limits separately.
-- **C.11.DUA and C.40:** support choosing further argument, another resource or a changed problem when the bound changes the development direction.
+- **C.11.DUA §4.2 and C.40:** consider what further evidence could establish and when to seek another resource or revise the problem.
 
 ### CMP.11:End

@@ -66,7 +66,7 @@ A preservation project can spend its budget on the surviving trace while the nec
 | Fidelity and change | Identify the distinctions needed for continuity and the changes of performer, body, instrument, material or setting that the practice can accommodate. |
 | Excellence and replacement | One outstanding performer may keep the work available. Determine whether anyone else can supply the required contribution when replacement matters. |
 | Documentation and embodiment | Records can support reconstruction. Timing, touch, attention, interaction or correction may still be missing. |
-| Support and independence | For a claim about the intended use, preserve its requirements for the partner, score, cue, controller, venue or teacher. For a past performance, establish which permitted help was used. For a proposed arrangement, establish what support it requires and whether that support will be available. A separate question about dependence may require a comparison under changed support. |
+| Support and independence | Establish what the performer must do and which support belongs to that use. A partner, score, cue, controller, venue or teacher may be part of the task, a replaceable source of help or unavailable on the next occasion. For a past performance, establish which permitted help was used. For a proposed arrangement, establish what support it requires and whether that support will be available. A separate question about dependence may require a comparison under changed support. |
 | Urgency and evidence | Waiting can lose a bearer or instrument, while premature intervention can freeze or misrepresent the practice. |
 | Continuation and opportunity cost | Maintaining one arrangement uses teaching time, venues, money, tools, and attention that could support other practices. |
 | Stewardship and authority | An archive, school, festival, platform, or state body may provide support without having authority to define a community's practice. |
@@ -75,7 +75,7 @@ A preservation project can spend its budget on the surviving trace while the nec
 
 Identify the practice, period and conditions in question. Describe the arrangement that sustained or could sustain representative work. Use existing records, observations and resource evidence to return the bounded history, present dependence, prospective feasibility or choice they support. If a question remains, weigh the likely contribution of a test against design, performer and observer time, resources, delay and displaced work. Use the appropriate domain method for a chosen change. For a tested replacement or renewed reproduction, establish what was actually performed under the new conditions. For a claim about an effect of the change, use the corresponding `C.28` grounds.
 
-For example, organizers can change rehearsal support while observing a performer’s development. Establish each result from the work that bears on it.
+When rehearsal support and the performer’s skill may both have changed, establish each result from the work that bears on it.
 
 #### MDPE.19:3.1 - Identify the subject and period of continuation
 
@@ -87,13 +87,19 @@ Identify what reproduction would require, or whether it occurred, for whom, wher
 - the relations that must persist and the variations that still count, and
 - any change of personnel, resources or setting that the question specifically requires.
 
-Use a criterion that lets a reader tell what would satisfy or defeat the claim. For example, a Tarraxo school may promise that during the next season at least two teacher-organizer pairs can run social practice with varied partners and music in the lead teacher’s absence. For that promise, establish that at least two distinct pairs can do the work under the stated conditions. A supported lower bound can answer the question before the pairs are named. If the school promises that either of two specified pairs can take over, establish the organizing work, correction and support available to each. If two sessions can be owed at once, check whether both can run with the teachers, rooms and partners available at the same time. In either case the session must support the specified timing, partner response and improvisation. A request to name one available substitute can finish once one suitable pair is established.
+Choose a criterion that shows what would satisfy or defeat the claim.
+
+**What substitution does continuity require?** A request for one name can end with one available substitute who can take over. For a required number of distinct substitutes who qualify and can serve on the promised terms, a reliable lower bound reaching that number can suffice before anyone is named. A reliable upper bound below the minimum rules the promise out. For named alternatives, establish the work, correction and support available to each. When considering a loss, rule out any arrangement that still needs a contribution lost with it. Who then has the time, partners and permission to take over? For an early commitment, start with the absences the school has undertaken or proposes to cover. Within that range, try one set of reservations for the cases still indistinguishable at commitment. Group later cases by what the scheduler will know in time and try completing one schedule per group with those reservations. Include the possibility of no report in time wherever that can happen. Change a reservation only when the terms and information then available permit it (MDPE.24 §2).
+
+For simultaneous sessions, try staffing the session with the fewest options first. Try one complete team, reserve its people, partners, place and time, including preparation, and check what work they would leave. Continue with the remaining sessions. If one is left without cover, go back and try a different assignment, including a different division of duties where allowed. One workable schedule can establish feasibility for those conditions. To rule it out, show a shortage common to every allowed arrangement or account for all the alternatives.
+
+Count alternative pairs separately when either can cover the work. For simultaneous use check which duties the pairs share. Could one person actually serve both? If a session moves, check who can still attend and allow time to travel (§4.1).
 
 If the question cannot be answered until the representative work or criterion of continuity is identified, obtain that distinction from `MDPE.1`, `MDPE.18` or the relevant music or dance practice.
 
 #### MDPE.19:3.2 - Describe the arrangement that supports reproduction
 
-Identify the contributors and relations that matter to the claim about this period. For a past occurrence, establish which contributions the evidence documents. If the question concerns dependence, distinguish what was required from what happened to be available or used.
+Identify the contributors and relations that matter to the claim about this period. For a past occurrence, establish which contributions the evidence documents. To test dependence, take a performance back through the preparations that enabled it. Try planning the next one without the performer, organiser or support in question and without what would disappear with them. Look for a replacement at the point where the plan stops. Using one provider does not establish dependence on them.
 
 | Concern | Ask about the actual case |
 | --- | --- |
@@ -115,11 +121,15 @@ Use evidence of the features that make the occasion an instance of the practice 
 
 One successful occurrence can establish enactment then. A recorded second performance may establish a recurrence. Replacement capacity, transmission, population prevalence and continuation throughout a longer period each require grounds covering that claim.
 
+**What kept it going?** Trace a feature that distinguishes the practice through successive occasions. Who had access to which performance or teaching? What did they take from it, recover from a recording, change or devise independently? Who was available to play or dance with them? Which version could they pass on? What would a rival explanation lead you to expect? A musician already playing the variant before the lesson could have learnt something else there. Look for a detail that changed after the lesson. To distinguish transmission from independent invention, look for a choice the source could have informed in time and evidence that the recipients drew on it ([MDPE.17 §3.5](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md#mdpe1735---establish-what-the-receiver-did)). A recording may have let other participants reconstruct the passage after a gap. For uninterrupted practice establish what happened in between.
+
+A change in partners can also change which variants get performed even when everyone retains the same skills. [Compare who could meet and how each combination could work](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---intervention-card). Did the same pairs start using the variant more often on comparable occasions? Or did pairs already using it get more chances to dance? Try keeping each pair’s earlier rate of use and applying it to the new number of encounters. Where a new pair has no earlier rate, allow for the range its performance could cover ([MDPE.12 §2.6](33-mdpe-12---observe-and-compare-music-or-dance-performance-and.md#mdpe1226---compare-without-inventing-one-universal-score)). If several histories fit, keep the result they share. To forecast the next season, follow each surviving explanation through the next selection of examples and partners ([MDPE.20 §3.4](45-mdpe-20---forecast-how-a-music-or-dance-practice-may-develop.md#mdpe2034---develop-trajectories-from-plausible-mechanisms)).
+
 If the practice cannot be tried now, use the evidence for the question actually asked. A record of earlier performances can establish their occurrence. Surviving instructions can support a restoration proposal. Records of staffing and resources can establish a present dependency or feasibility limit. A record of cessation can establish which provision stopped. For a claim of deliberate retirement, establish the decision and its scope. Use `MDPE.18` or a specialist method when a historical or reconstruction question remains and further work is worthwhile.
 
 #### MDPE.19:3.4 - Assess the evidence for a change and decide whether a test is needed
 
-For a question about a change, first examine the existing observations and known constraints. They may already establish continuation, successful or failed replacement, a constraint that rules a replacement out, or a dependence that remains unresolved. If a new test could distinguish relevant possibilities, weigh its full cost and delay. If a new test is warranted, choose a variation that represents the claim, such as
+For a question about a change, first examine the existing observations and known constraints. They may already establish continuation, successful or failed replacement, a constraint that rules a replacement out, or a dependence that remains unresolved. Carry out any required test or report what prevents it. For an optional test, weigh what it could distinguish against its full cost and delay. For either kind, choose a variation that represents the claim, such as
 
 - another teacher, performer, partner, organizer, venue, instrument, controller, or software version;
 - a delay before the next occurrence;
@@ -161,12 +171,12 @@ Return the conclusion about the specified practice, conditions and period. If fu
 | A suitable `C.28` comparison supports a causal contribution | Identify the change, supported effect, scope, comparison, alternatives, uncertainty and any burden moved elsewhere. The finding may itself answer the question. |
 | Reproduction failed, but conditions for a restoration trial are available | Report the failed attempt. If restoration is in question, describe the feasible trial and compare its likely contribution and full cost. Identify the direct method, performer, sources, support, permission and stop condition for a warranted proposal or authorized trial. |
 | One provider has withdrawn | Establish just what stopped, when and for whom. Another provider or a continuing group may already sustain the same class or practice. A decision to retire a provider’s own remaining arrangement belongs to the holder with authority over it. |
-| Observation supports absence in a stated population, place and period | Would observers have detected the practice under another local name or in less public settings? Limit the absence claim to what they could detect. A claim of loss also needs evidence of earlier presence and the subsequent change. State when the conclusion would need reconsideration and identify any uncertainty about whether, when or why loss occurred. |
-| The evidence does not distinguish remaining explanations | Report what the explanations share and which further conclusion remains open. Seek another observation if its attainable contribution to the question warrants its burden. |
+| Observation supports absence in a stated population, place and period | Trace occasions when the practice could have taken place to what observers would have seen, asked or recorded. Check terms with participants and compare coverage of public and less public settings. Limit the absence claim to what they could detect. A claim of loss also needs evidence of earlier presence and the subsequent change. State when the conclusion would need reconsideration and identify any uncertainty about whether, when or why loss occurred. |
+| The evidence does not distinguish remaining explanations | Report what the explanations share and which further conclusion remains open. Obtain any evidence due or explain the obstacle. Add an optional observation if its contribution warrants its burden. |
 
-For example, the school deciding how to cover an absence might report the following.
+What should the next organiser retain, prepare or test? Consider retaining support that has worked. Will it still be available and meet the need? What would keeping it displace? Give the grounds for each change (§4.1).
 
-> The lead teacher-organizer has supplied the organizing work so far. In the first trial, with the lead observing silently, one assistant selected the material and supplied the needed correction, but neither completed the organizing work needed to hold the social session. The school has yet to establish cover for the combined work. The school will retain that corrector, prepare the other assistant for organizing Work over the next six sessions, and then try the combined arrangement with varied partners and music. The gap concerns provision in this arrangement; it does not require both assistants to become complete replacement teachers. Relevant earlier work and confirmed provision could already establish that the team can cover the absence. To report that the team actually held the session without the lead, the school needs evidence of that session.
+State separately what the arrangement allows and what the group has actually performed. Earlier work together with confirmed provision may already answer the first question.
 
 Include the decision holder, authority, affected participants, cost and grounds for reconsideration where these matter to the use. For an account of a past decision, establish whose authority and resource commitments applied at the time.
 
@@ -195,6 +205,10 @@ The school compares three ways to cover the lead teacher’s absence next term. 
 
 The school can choose targeted preparation from the existing evidence of correction, staff time and the agreed use. It has yet to see the changed arrangement produce the class and social session.
 
+**What can the school report at this point (§3.6)?**
+
+> We can retain the assistant who chose the material and corrected the dancers. With the lead teacher watching silently, neither assistant completed the organising work. We will prepare the other assistant for organising work over the next six sessions and then try the combined arrangement with varied partners and music. We still need evidence from a session without the lead teacher to say the assistants actually held one.
+
 The school retains the assistant who can correct partner response and uses six
 guided sessions to prepare the other for room booking, communication, admission
 and running the event. The two assistants then run another representative class
@@ -213,6 +227,8 @@ The school can keep and monitor the arrangement on the strength of the observed 
 may later need to decide which
 costly element to retain. For that decision it can compare the elements through `C.28`. Until such a comparison
 is available, the school can report what followed the change and leave its cause open.
+
+**What if the school needs two alternatives next season (§3.1)?** Suppose at least two teacher–organiser pairs must be able to run social practice with varied partners and music in the lead teacher’s absence. Check both teaching and organisation, including timing, partner response and improvisation. Two teachers each qualified to work with the same organiser can give two pairs. If both sessions must run at once and each needs its own organiser throughout, one organiser leaves a gap. If either session can move, check who can still attend and whether the organiser can get from one to the other in time.
 
 #### MDPE.19:4.2 - Ensemble: one scheduled concert and a five-year repertoire commitment
 

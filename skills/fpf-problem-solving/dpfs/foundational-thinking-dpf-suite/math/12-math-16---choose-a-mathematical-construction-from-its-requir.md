@@ -35,13 +35,13 @@ The problem is to turn the intended use into a mathematical specification, const
 
 ### MATH.16:4 - Solution
 
-**Local mantra:** start from the use; choose maps and laws; construct the object; derive its uses; revise the changed requirement.
+**Local mantra:** start from the use; choose maps and laws; construct the object; derive its uses; when the use changes, revisit the maps and laws it relied on.
 
 #### MATH.16:4.1 - Express the needed use as maps and equations
 
 Describe what a user of the mathematical object will put in and obtain. Introduce symbols after those meanings are clear. A function `f:X -> A` takes an input in X and returns one element of A. Its direction matters: receiving an A and returning an X is another operation.
 
-Ask what the data must determine. A product, for instance, must assemble the component maps into exactly one map with the given projections. If several outputs are acceptable and the user only needs one, find a suitable output or selection rule. Claim uniqueness only when the specification calls for it. Where another participant makes an independent choice, include its possibilities in the domain of the promised result.
+Hold the supplied data fixed and try varying a proposed result. Where there is a next operation, try each alternative there and compare the results. Check separately which alternatives the problem admits. If the alternatives lead to different consequences that matter to the user, or the problem admits only some of them, look for the input or rule that settles the difference. Keep the admissible possibilities open where the data do not decide between them. A product, for instance, must assemble the component maps into exactly one map with the given projections. If several outputs are acceptable and the user only needs one, find a suitable output or selection rule. If uniqueness matters, show why no other result can satisfy the same conditions. Where another participant makes an independent choice, include its possibilities in the domain of the promised result.
 
 These examples show how the required use determines which maps to seek.
 
@@ -59,14 +59,14 @@ Choose the mathematical setting along with the maps. In the main route, the obje
 
 #### MATH.16:4.2 - State the universal property before choosing an encoding
 
-Turn the use into a requirement by comparing the proposed object with arbitrary permitted ways of supplying or processing its data:
+To find the maps and equations that express the intended use, compare the proposed object with every permitted way of supplying or processing its data.
 
 1. Fix the objects already given by the question, together with their maps and laws. They remain the same throughout this comparison.
 2. Introduce a variable object X for a possible source of data, or Z for a possible destination. Describe the maps and equations that make it an allowed instance of the needed use. Consider every permitted instance. For example, a source of two components supplies functions from X to each fixed component set.
 3. Seek an object P with the maps through which it will be used. Ask how an allowed instance should relate to P: should its data assemble into P, or should processing extend from P to a destination? Draw that comparison map in the corresponding direction.
 4. Combine the comparison map with P's use maps in the order their domains require, and equate the resulting routes with the original maps. Require a comparison map for every allowed instance, and uniqueness when the supplied data should determine it completely.
 
-This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. The prepared-function case in :5.4 follows these steps for a use beyond pairing or tagging.
+This specifies the behavior a construction must realize. If the intended use leaves the maps or agreements undecided, return to that choice before asking for a universal object. Section 4.3 derives the prepared function from its later use. Section 5.4 shows how to apply it.
 
 Suppose the question requires two recoverable components in A and B, and those components must determine the entire result. A and B are fixed; a trial source X supplies maps to both. Seek an object P with projections `pA:P -> A` and `pB:P -> B`.
 
@@ -110,6 +110,10 @@ For a coproduct of sets, distinguish the two input branches with tags 0 and 1:
 
 The injections are `iA(a)=(0,a)` and `iB(b)=(1,b)`. Define `[f,g](0,a)=f(a)` and `[f,g](1,b)=g(b)`. Every element has one of these forms, which establishes existence and forces the rule uniquely. Even when A and B are the same set, the tags keep the two branches distinct. For `A=B={0}`, handlers `f(0)=0` and `g(0)=1` therefore extend to a function taking `(0,0)` to 0 and `(1,0)` to 1.
 
+**How do I construct an object I can apply later?** In sets, suppose a setting x in X and an input a in A give the result `eX(x,a)` in B. After receiving x we want to pass on the prepared operation. Two operations count as the same here when they give the same result on every input. This tells us what to retain for x, namely the function taking a to `eX(x,a)`.
+
+Take `E=B^A`, the set of all functions from A to B, and define evaluation by `ev(k,a)=k(a)`. For every `eX:X × A → B`, set `h(x)(a)=eX(x,a)`. Then `ev(h(x),a)=eX(x,a)`. This equation specifies the value at every argument, so h is unique. This conversion is called **currying**. If cost or the manner of obtaining an answer matters, recover that part of the procedure separately (MATH.17, CMP.12).
+
 **Additional structure -- groups and topology.** Establish that the object and maps have the chosen structure. For groups, define product multiplication componentwise. If f and g preserve multiplication, then their paired map does too, because each coordinate does. For a pullback of group homomorphisms, the compatibility equation is preserved by multiplication and inverses. A construction with continuous maps requires the appropriate topology and continuity arguments.
 
 Use a known applicable construction when available. For quotient and generator questions, MATH.2 and MATH.5 provide the detailed operations. If the required object cannot yet be constructed, identify the unresolved existence or construction question. An existence theorem may supply a result for reasoning while leaving an effective way to obtain its elements for further work.
@@ -126,7 +130,7 @@ A new operation on the components needs a compatibility test. Here take Q to be 
 
 `s(u(a))=t(v(b))` whenever `s(a)=t(b)`.
 
-The original agreement does not settle the changed one. A failed pair identifies which update or agreement condition must change. This gives a way to work on operations themselves while keeping their required uses visible.
+The original agreement does not ensure agreement after the update. For a failing pair, compare the two proposed images in C. If `u` is fixed, collect `s(u(a))` for all `a` paired with a given `b`. Two different values exclude any single choice for `v(b)`. For one value, look for an allowed `v(b)` that `t` sends to it. Reverse the roles when `v` is fixed. Check whether one pair of allowed update functions can satisfy the equation for every pair in Q. If none can, report the conflict before proposing any change to the shared relation. This gives a way to work on operations themselves while keeping their required uses visible.
 
 **Additional structure -- groups.** When the update must also be a homomorphism, establish preservation of the group operation. Agreement of the updated components alone establishes only a function on the set of compatible pairs.
 
@@ -136,7 +140,7 @@ Return the construction with the maps and conditions needed by its consumer. A n
 
 For a mathematical question, stop with the required map, equality, usable construction or demonstrated obstruction. For computation, obtain the procedure and resources needed for the chosen representation through C.29.2. To finish listing a pullback by exhaustive pair testing, obtain finite lists covering the candidates, computable images and a terminating equality test. Finitely many matches alone give no stopping point.
 
-For an application to another subject, C.29 supplies the correspondence that gives the mathematical objects and equations their subject meaning. A compatibility equation must represent the agreement the work requires. A pairing of functions on one input describes a different operation from two executions that modify a shared input. For the latter use, first specify which values each step reads and changes, and which intervening steps are permitted. Use that account to decide whether a function construction represents the work; the pairing alone leaves those interactions unspecified.
+For an application to another subject, C.29 supplies the correspondence that gives the mathematical objects and equations their subject meaning. To write a compatibility equation, express the shared quantity on both sides using the same reference, units and occasion. Derive the relation from the connection itself (§5.3). Check what each measurement can establish about those values. A pairing of functions on one input describes a different operation from two executions that modify a shared input. For the latter use, first specify which values each step reads and changes, and which intervening steps are permitted. Use that account to decide whether a function construction represents the work; the pairing alone leaves those interactions unspecified.
 
 When the question changes, return to the affected mapping requirement. Adding agreement can turn a product question into a pullback question. Needing to accept either input can call for a coproduct. Needing only selected answers can call for a quotient. Retain the earlier construction while it still serves its question.
 
@@ -176,21 +180,11 @@ Let A and B be the sets of possible states of two component models. Each state s
 
 The product `A × B` contains every pair. The pullback consists of the pairs `(a,b)` for which `u(a)=v(b)`. The projections return the complete states a and b, leaving their other quantities available to the next calculation.
 
-If the connection imposes a 2 V drop from the first terminal to the second, a pair with readings 5 V and 3 V now meets the condition. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
+If the connection imposes a 2 V drop from the first terminal to the second, model potentials of 5 V and 3 V now meet the condition. To use meter readings, account for reference levels and measurement error before inferring a drop. Use the maps `a ↦ u(a)−2 V` and `b ↦ v(b)` to select the new pairs. A drop that varies with current calls for its own voltage–current relation.
 
 #### MATH.16:5.4 - Construct an object that can itself be applied
 
-A function can be prepared by supplying a setting, then used with different inputs. We want a mathematical object representing the prepared function. Fix the input set A and output set B. A possible set of settings X supplies behavior `eX:X x A -> B`: it returns an output for a setting x and input a. Different X and eX describe different ways to prepare such behavior.
-
-Seek a set E of prepared functions and an evaluation rule `ev:E x A -> B` for applying them. Preparing from a setting should give a map `h:X -> E`. To retain the original behavior, require:
-
-`ev(h(x),a)=eX(x,a)` for every x and a.
-
-Here prepared functions are equal when they give the same answer for every input. Thus the behavior specified by eX should determine h completely. Require a unique such h for every X and eX.
-
-Construct `E=B^A`, the set of all functions from A to B. Define `ev(k,a)=k(a)`, and let `h(x)` be the function sending a to `eX(x,a)`. The required equation follows by evaluation. Any other proposed value for `h(x)` must give that same answer at every a, so it is the same function. This proves uniqueness.
-
-For example, take A, B and X to be the integers and `eX(n,a)=n+a`. Then `h(3)` is the function that adds 3; `ev(h(3),6)=9`. The construction allows us to pass, apply and compare that function as an object. The conversion from a two-input function to a function returning a function is called **currying**. Distinguishing procedures with the same answers but different costs requires a further computational description of those procedures.
+Take integers for X, A and B. For `eX(n,a)=n+a`, preparing at `n=3` gives `h(3)`, the function that adds 3. The recipient can use it at any input. Applying the evaluation rule of §4.3 gives `ev(h(3),6)=9`. A table could supply the same answers on a restricted domain. A finite table by itself leaves its values at other integers open.
 
 ### MATH.16:6 - Bias-Annotation
 

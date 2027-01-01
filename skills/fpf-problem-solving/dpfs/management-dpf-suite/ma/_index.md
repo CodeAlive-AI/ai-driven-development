@@ -6,7 +6,7 @@
 
 **Author:** Anatoly Levenchuk, with AI-assisted development and review
 
-Management Accounting develops and uses economic knowledge of an organization's activity: what its results require, whom its resource use and commitments affect, and how different arrangements can sustain the intended work. It helps a controller, accountant or manager explain what happened, anticipate consequences, construct economically supportable changes, and arrange the use of information in decisions. A small account can be sufficient. A cost ceiling defines a condition; participants still need a feasible way of doing the work.
+Management Accounting develops and uses economic knowledge of an organization's activity: what its results require, whom its resource use and commitments affect, and how different arrangements can sustain the intended work. It helps a controller, accountant or manager explain what happened, anticipate consequences, construct economically supportable changes, and arrange the use of information in decisions. A small account can be sufficient. A cost ceiling can express what the activity may cost at a proposed price and margin. A spending limit can come from a funding decision. In either case participants still need a way to do the work within the limit.
 
 # Table of Contents
 
@@ -30,22 +30,34 @@ Management Accounting develops and uses economic knowledge of an organization's 
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | --- | --- | --- | --- | --- |
-| 1 | [MA.1 - Build the Resource-Consumption and Cost Model](08-ma-1---build-the-resource-consumption-and-cost-model.md) | Stable | Resource demand; setup; additional order; cost model detail | OPS.14 uses the model; OPS.15 supplies needed account definitions. |
-| 2 | [MA.2 - Explain the Cost and Use of Capacity](09-ma-2---explain-the-cost-and-use-of-capacity.md) | Stable | Paid and usable capacity; reserve; released hours; payment savings | MA.1 for missing demand; OPS for the operating capacity decision. |
-| 3 | [MA.3 - Assign Shared Costs for the Stated Use](10-ma-3---assign-shared-costs-for-the-stated-use.md) | Stable | Shared cost; allocation; segment closure; tracing | MA.1–MA.2 for resource meaning; OPS.14 for a closure comparison. |
+| 1 | [MA.1 - Build the Resource-Consumption and Cost Model](08-ma-1---build-the-resource-consumption-and-cost-model.md) | Stable | Resource demand; setup; additional order; cost model detail. How do we find the driver and value what a job uses? | OPS.14 uses the model; OPS.15 supplies needed account definitions. |
+| 2 | [MA.2 - Explain the Cost and Use of Capacity](09-ma-2---explain-the-cost-and-use-of-capacity.md) | Stable | Paid and usable capacity; reserve; released hours; payment savings. How many blocks must we keep (§4.3)? Which hours should carry the cost (§4.4)? How much more can we promise before we know demand (§4.2)? | MA.1 for missing demand; OPS for the operating capacity decision. |
+| 3 | [MA.3 - Assign Shared Costs for the Stated Use](10-ma-3---assign-shared-costs-for-the-stated-use.md) | Stable | Shared cost; allocation; segment closure; tracing. How does the charge affect orders? Who could save by leaving together? | MA.1–MA.2 for resource meaning; OPS.14 for a closure comparison. |
 | 4 | [MA.4 - Reconcile Operating, Reporting and Cash Accounts](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md) | Stable | Profit versus cash; opening and closing balances; inventory; reporting bridge | MA.1–MA.3 and OPS.15; applicable reporting rules. |
-| 5 | [MA.5 - Construct and Update an Operating Forecast](12-ma-5---construct-and-update-an-operating-forecast.md) | Stable | Booked and residual demand; scenarios; supply threshold; forecast update | MA.1–MA.4 for assumptions; MA.6 for conflicting number uses. |
-| 6 | [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) | Stable | Expected, targeted, requested and authorized; budget bias | MA.5 for the expectation; MA.1–MA.2 for resource conversion. |
+| 5 | [MA.5 - Construct and Update an Operating Forecast](12-ma-5---construct-and-update-an-operating-forecast.md) | Stable | Booked and residual demand; scenarios; supply threshold; forecast update. What can a late change still save? | MA.1–MA.4 for assumptions; MA.6 for conflicting number uses. |
+| 6 | [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) | Stable | Expected, targeted, requested and authorized; budget bias. How much authority does the buyer need? | MA.5 for the expectation; MA.1–MA.2 for resource conversion. |
 | 7 | [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) | Stable | Variance; intermediate accounts; mix; volume; usage; price; causal explanation | MA.1–MA.4 for comparable meanings; the relevant response method. |
 | 8 | [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) | Stable | Cohort age; calendar time; acquisition; product life; later obligations; future difference | MA.1–MA.5; FDM for missing financial terms; finance for valuation. |
 | 9 | [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) | Stable | Decision information; shared consequences; reporting timing; unit-cost target; incentive | MA.1–MA.8 for consequences; OCE for a wider organizational change. |
-| 10 | [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment; whole-life consequence | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
+| 10 | [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) | Stable | Target cost; economic feasibility; offer and process redesign; funded service; work to reduce for a new commitment under changing demand (§4.2.1); whole-life consequence. What can we spend on a redesign or a booking? | Relevant MA accounts; MKT.2; SYSE.2 and SYSE.8; ECO.2–ECO.4; OPS.14 and OPS.19; FIN.2 and FIN.6. |
+
+## Links from earlier editions
+
+### “MA.10 - Develop an Activity Design from an Economic Requirement”
+
+In this edition, [work back from a spending limit or target margin to a feasible way of doing the work](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md).
+
+### “MA-E5 — The required economics has no supported design”
+
+In this edition, [look for a way to do the work within budget or at an acceptable margin](_index.md#ma-e5--can-we-afford-to-deliver-what-we-propose).
 
 # Management Accounting Readme
 
 ## Practical entries
 
 Begin with the work that needs to become understandable or possible. You may need an explanation of cost, an outlook, an economically supportable product or service arrangement, or information that helps participants coordinate their decisions. These questions lead to different combinations of methods. Management Accounting connects the intended results, work, resource provision, monetary consequences and use of information; the responsible operating, engineering, financial and organizational practices contribute their own constructions and decisions.
+
+**The same work now costs more per job.** Did it consume more, did the supplier change its price, or are fewer jobs carrying the same bill? Reconstruct what drives use in [MA.1 §4.2](08-ma-1---build-the-resource-consumption-and-cost-model.md#ma142---recover-outputs-and-resource-dependencies). Price a unit of capacity and account for the unused part in [MA.2 §4.4](09-ma-2---explain-the-cost-and-use-of-capacity.md#ma244---return-the-capacity-and-monetary-account). If an internal charge makes it cheaper for a department to decline useful work, try another basis in [MA.3 §4.3](10-ma-3---assign-shared-costs-for-the-stated-use.md#ma343---make-a-necessary-convention-explicit) and examine the effect through MA.9.
 
 These are selected connected examples. Enter where the explanation is missing; reuse an adequate model or account. The [Table of Contents](_index.md#table-of-contents) gives direct access to the methods, and the [Architectural Reference](_index.md#management-accounting-principles-framework-architectural-reference) explains the repertoire. A service with the needed access and capability can reconcile accounts or apply an agreed charging rule. If the question concerns a proposed price or rule, distinguish the contribution of whoever devised it from the decision required to adopt it. Ask for an explanation of the calculation when its grounds are in doubt. In MA.4:5, 4 identifies the pattern and 5 its section.
 
@@ -73,7 +85,7 @@ The calculations below are constructed cases under supplied operating, contractu
 - **Stop or return:** A sufficient reconciliation can finish the request. A funding decision needs the whole timed cash position; changing rewards or authority needs the responsible organizational decision.
 
 1. **Reconcile accounts for the same events.** In [MA.4 §5.1](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md#ma451---one-period-with-zero-opening-balances), full costing puts 120 more into closing inventory than the internal account does. That explains the higher profit.
-2. **Explain the cash movement.** Deduct the increases in inventory and receivables. Both accounts give −100. Obtain disputed event facts from OPS.15 and policy judgements from the responsible reporting practice.
+2. **Explain the cash movement.** Here payables are unchanged. From each profit deduct the increase in inventory valued on the same basis and the 200 increase in receivables. Full costing gives 300 − 200 − 200 = −100. The internal account gives 180 − 80 − 200 = −100. Obtain disputed event facts from OPS.15 and policy judgements from the responsible reporting practice.
 3. **Examine the incentive.** With the same 300 resource payment and sales of sixty, producing 120 units in place of 100 lowers unit cost from five to 4.5. At two per unit, the extra material paid for now uses forty more cash. All twenty additional units remain unsold. MA.9 asks whether this incentive, anticipated demand or something else actually drove production.
 4. **Change the use when warranted.** A manager can judge output against demand, inventory and resource use while keeping the reporting policy. If the basis of measurement or allocation changed, use MA.4 or MA.3 before [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) to obtain comparable amounts.
 5. **Carry balances forward.** [MA.4 §5.2](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md#ma452---continue-through-the-next-period) shows why releasing earlier inventory cost can reverse the difference between results.
@@ -87,9 +99,9 @@ The calculations below are constructed cases under supplied operating, contractu
 - **Stop or return:** Keep an adequate expectation visible. A resource request, its authorization and usable provision remain different results.
 
 1. **Recover the use of each number.** Which provision was requested? Which was approved? In [MA.6 §5](13-ma-6---separate-forecasts-targets-and-resource-requests.md#ma65---archetypal-grounding) the approved provision supports 110, even though the request covers 130.
-2. **Locate the unresolved choice.** Use a supported forecast or estimate demand beyond existing bookings (MA.5:5.1). Where needed, MA.1 and MA.2 yield resource requirements and payments. If the comparison lacks a defensible aim, use [OPS.21](../ops/55-ops-21---choose-operating-aims-targets-and-comparisons.md). The responsible manager can now consider changes in provision, scope or ambition. Keep proposed resources in the scenario where they are obtained.
-3. **Update the outlook.** When mean demand rises to 115 the difference from authorized capability is five units. For expected unserved demand, first find the shortfall in each situation, then weight those counts (MA.6:4.3). Target, authorization and fixed payment terms stand until changed.
-4. **Use later results without rewriting the earlier prediction.** Retain its premises. MA.7:5.2 separates the mix effect from the net usage variance. Allow for action prompted by the forecast itself. If negotiation or reward suppresses unwelcome expectations, examine that use through MA.9. For a performance judgement use [OPS.22](../ops/56-ops-22---interpret-operating-performance-and-decide-the-resp.md) and take any proposed response to whoever can decide. The [repair cooperative case (Engineering.Reference:7)](../../engineering-dpf-suite/suite-reference/09-engineering-reference-7---how-should-we-set-a-target-and-jud.md) shows how to revise the review rule.
+2. **Locate the unresolved choice.** Use a supported forecast or estimate demand beyond existing bookings (MA.5:5.1). Where needed, MA.1 and MA.2 yield resource requirements and payments. If the comparison lacks a defensible aim, use [OPS.21](../ops/56-ops-21---choose-operating-aims-targets-and-comparisons.md). The responsible manager can now consider changes in provision, scope or ambition. Keep proposed resources in the scenario where they are obtained.
+3. **Update the outlook.** When mean demand rises to 115 the difference from authorized capability is five units. For expected unserved demand, first find the shortfall in each situation, then weight those counts (MA.6:4.3). Target, authorization and fixed payment terms stand until changed. What would it cost to cover all 130 before the orders arrive? Follow the request through approval, booking and use in MA.6 §5.
+4. **Use later results without rewriting the earlier prediction.** Retain its premises. MA.7:5.2 separates the mix effect from the net usage variance. Allow for action prompted by the forecast itself. If negotiation or reward suppresses unwelcome expectations, examine that use through MA.9. For a performance judgement use [OPS.22](../ops/57-ops-22---interpret-operating-performance-and-decide-the-resp.md) and take any proposed response to whoever can decide. The [repair cooperative case (Engineering.Reference:7)](../../engineering-dpf-suite/suite-reference/09-engineering-reference-7---how-should-we-set-a-target-and-jud.md) shows how to revise the review rule.
 
 ### MA-E4 — Two customer cohorts share one paid service team
 
@@ -101,7 +113,7 @@ The calculations below are constructed cases under supplied operating, contractu
 
 1. **Put both populations into the same calendar.** In this teaching case, the supplied active-customer quantities for months 2–4 are 80, 60 and 45 for the existing cohort, and 40, 20 and 10 for the proposed cohort. Treat these quantities as conditional. MA.8 explains how to obtain the calendar quantities from cohort age when they are missing.
 
-2. **Construct the shared resource demand.** Each cohort requires two setup hours per month plus 0.25 qualified service hour per active customer. The cohorts share 26 usable hours for an unchanged monthly payment of 240. One further nine-hour block can be obtained in each month for 180, paid at that month's start. Scheduling is supplied as feasible whenever the demands fit those quantities.
+2. **Construct the shared resource demand.** Each cohort requires two setup hours per month plus 0.25 qualified service hour per active customer. The cohorts share 26 usable hours for an unchanged monthly payment of 240. The buyer has authority to secure one further nine-hour block in each month for 180, paid at that month's start. The supplier guarantees a block if booked by the agreed cutoff. Scheduling is supplied as feasible whenever the demands fit those quantities.
 
    | Calendar month | Existing cohort hours | Proposed cohort hours | Joint demand | Additional block needed |
    | --- | ---: | ---: | ---: | --- |
@@ -131,19 +143,19 @@ The calculations below are constructed cases under supplied operating, contractu
 
 5. **Reopen only the changed condition and its consequences.** Suppose evidence now bounds service effort for each active customer between 0.25 and 0.30 hour, without establishing one common rate for all customers. Add these individual bounds while keeping both setups. Joint demand is **34–40**, **24–28** and **17.75–20.5** hours. Month 2 may exceed the maximum supplied 35; month 3 may need the extra block above 26; month 4 fits.
 
-   Obtain only the aggregate information that can resolve those thresholds, or a feasible revised operating arrangement. Precise measurement of every customer's effort is unnecessary if a supported aggregate bound settles the question. For a feasible month-2 branch, the future difference remains **60** when month 3 fits the basic supply, or becomes **−120** when month 3 also needs its 180 block. The month-2 receipts remain conditional while service feasibility is unresolved. Do not invent a second block or promise unchanged receipts for work that cannot be performed.
+   Find out whether month 2 can be kept within 35 hours. A reliable bound on the total suffices. While that remains open, the receipts are conditional. If 35 hours will not suffice, find another way to do the work before counting on those receipts. Cost any revised plan afresh. If month 2 is feasible on the original terms, must we pay another 180 at the start of month 3? If we can establish in time that the work fits 26 hours and avoid the charge, the difference remains **+60**. With the charge it becomes **−120**.
 
-The combined capacity, dates and remaining uncertainty determine whether the whole account can be used, even when every local multiplication is correct.
+   Suppose both 24 and 28 hours remain possible when we must book the month-3 block, and we cannot cancel or recover the charge. To guarantee service we must cover 28. Even if the work takes only 24 hours we pay the 180. The balance at the start of month 3 falls from 540 to 360 and the closing balance from 960 to 780. If reliable information arrives **before booking** and establishes that 26 hours suffice, we can avoid that 180. A later report can explain the unused hours. Apply [MA.5 §4.3](12-ma-5---construct-and-update-an-operating-forecast.md#ma543---carry-the-outlook-through-work-and-monetary-accounts) and check both the authority to book (MA.6) and the supplier’s ability to deliver when we act.
 
-### MA-E5 — The required economics has no supported design
+### MA-E5 — Can we afford to deliver what we propose?
 
-- **Situation:** A product has a credible price and required margin, or a service has a funding ceiling, but no supported arrangement yet delivers the required result within those conditions.
+- **Situation:** We have yet to find a workable way to supply a product at a margin worth pursuing or run a service within its funding. The selling price and likely orders may still be open.
 - **Question:** Which changes in the offer, work and provision could produce an economically supportable arrangement?
-- **First useful result or blocker:** Joint activity-design alternatives with their whole consequences and remaining conditions, or a supported conflict between the required result and available means.
-- **Start with:** [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md). It connects the requirement to changeable dependencies and helps the responsible participants construct and examine alternatives.
-- **Stop or return:** If supported alternatives already exist, use the adequate account and receiving comparison directly. Return an unresolved technical, market, resource or funding condition to the practice that can establish it.
+- **First useful result or blocker:** Joint activity-design alternatives with their whole consequences and remaining conditions, or grounds for concluding that the result is out of reach with the means available.
+- **Start with:** [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md). Work out what we can spend under the proposed terms. Trace any excess to the work or terms that cause it and test changes with those who could make them.
+- **Stop or return:** If supported alternatives already exist, use the adequate account and receiving comparison directly. For an unresolved premise, seek the evidence from those who can establish technical feasibility, likely orders and prices, available resources or funding. Take any change in funding authority to those entitled to decide.
 
-MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes. A specialist’s schedule shows when we can take another order without reducing the total hours needed for the same output.
+MA.10:5 contrasts a product and support redesign with a funded service whose access and qualified capacity constrain the possible changes. A specialist’s schedule shows when we can take another order without reducing the total hours needed for the same output. Could shortening later work free an earlier hour? [Try rearranging the work and compare the cost of any help still needed with what the order can cover](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma10421---which-work-would-we-have-to-cut-to-take-another-order). See [MA.10 §5.3](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma1053---which-day-needs-the-hour) when a customer can name the day later and [§5.4](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md#ma1054---does-sharing-a-preparation-save-money) when a change in preparation also changes pay.
 
 ### MA-E6 — Information needed before a joint commitment
 
@@ -162,30 +174,30 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### Management Accounting Principles Framework Architectural Reference
 
-- [MA.Reference:1 - The working problem](01-ma-reference-1---the-working-problem.md) (46 lines)
-- [MA.Reference:2 - How the methods connect](02-ma-reference-2---how-the-methods-connect.md) (26 lines)
-- [MA.Reference:3 - A model that changes the next decision](03-ma-reference-3---a-model-that-changes-the-next-decision.md) (8 lines)
+- [MA.Reference:1 - The working problem](01-ma-reference-1---the-working-problem.md) (52 lines)
+- [MA.Reference:2 - How the methods connect](02-ma-reference-2---how-the-methods-connect.md) (28 lines)
+- [MA.Reference:3 - A model that changes the next decision](03-ma-reference-3---a-model-that-changes-the-next-decision.md) (10 lines)
 - [MA.Reference:4 - Correct use, evidence and effort](04-ma-reference-4---correct-use-evidence-and-effort.md) (10 lines)
 - [MA.Reference:5 - Why this organization of methods](05-ma-reference-5---why-this-organization-of-methods.md) (12 lines)
-- [MA.Reference:6 - Sources, qualifications and changed conditions](06-ma-reference-6---sources-qualifications-and-changed-conditio.md) (14 lines)
+- [MA.Reference:6 - Sources, qualifications and changed conditions](06-ma-reference-6---sources-qualifications-and-changed-conditio.md) (16 lines)
 - [MA.Reference:End](07-ma-reference-end.md) (2 lines)
 
 ### Patterns
 
-- [MA.1 - Build the Resource-Consumption and Cost Model](08-ma-1---build-the-resource-consumption-and-cost-model.md) (203 lines)
-- [MA.2 - Explain the Cost and Use of Capacity](09-ma-2---explain-the-cost-and-use-of-capacity.md) (116 lines)
-- [MA.3 - Assign Shared Costs for the Stated Use](10-ma-3---assign-shared-costs-for-the-stated-use.md) (116 lines)
+- [MA.1 - Build the Resource-Consumption and Cost Model](08-ma-1---build-the-resource-consumption-and-cost-model.md) (227 lines)
+- [MA.2 - Explain the Cost and Use of Capacity](09-ma-2---explain-the-cost-and-use-of-capacity.md) (158 lines)
+- [MA.3 - Assign Shared Costs for the Stated Use](10-ma-3---assign-shared-costs-for-the-stated-use.md) (136 lines)
 - [MA.4 - Reconcile Operating, Reporting and Cash Accounts](11-ma-4---reconcile-operating-reporting-and-cash-accounts.md) (176 lines)
-- [MA.5 - Construct and Update an Operating Forecast](12-ma-5---construct-and-update-an-operating-forecast.md) (166 lines)
-- [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) (127 lines)
+- [MA.5 - Construct and Update an Operating Forecast](12-ma-5---construct-and-update-an-operating-forecast.md) (174 lines)
+- [MA.6 - Separate Forecasts, Targets and Resource Requests](13-ma-6---separate-forecasts-targets-and-resource-requests.md) (133 lines)
 - [MA.7 - Explain a Cost or Margin Difference](14-ma-7---explain-a-cost-or-margin-difference.md) (152 lines)
 - [MA.8 - Account for Customer and Product Economics Over Time](15-ma-8---account-for-customer-and-product-economics-over-time.md) (176 lines)
-- [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) (156 lines)
-- [MA.10 - Develop an Activity Design from an Economic Requirement](17-ma-10---develop-an-activity-design-from-an-economic-requirem.md) (181 lines)
+- [MA.9 - Design and Examine the Use of Management Accounting Information](16-ma-9---design-and-examine-the-use-of-management-accounting-i.md) (158 lines)
+- [MA.10 - Work Back from Economic Limits and Targets to a Feasible Design](17-ma-10---work-back-from-economic-limits-and-targets-to-a-feas.md) (249 lines)
 
 ### Management Accounting Principles Framework Sources and Edition Notes
 
 - [Management Accounting Principles Framework Sources and Edition Notes](18-management-accounting-principles-framework-sources-and-editi.md) (6 lines)
 - [MA.Sources:1 - Edition record](19-ma-sources-1---edition-record.md) (9 lines)
-- [MA.Sources:2 - Source locators](20-ma-sources-2---source-locators.md) (45 lines)
+- [MA.Sources:2 - Source locators](20-ma-sources-2---source-locators.md) (49 lines)
 - [MA.Sources:End](21-ma-sources-end.md) (1 lines)

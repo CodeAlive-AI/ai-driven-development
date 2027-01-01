@@ -5,7 +5,7 @@
 
 ### SOM.4:1 - Problem frame
 
-Use this Method when the performer can make the necessary bodily changes separately but checking them one by one disrupts an action that requires them together. The aim is a coordination the performer can recall as it unfolds.
+Use this Method to combine bodily changes the performer can make separately or to recall the combination in motion. Checking each part in turn may interrupt the action. The aim is a coordination the performer can recall as it unfolds.
 
 An ensemble is the combination of bodily changes the task requires. Its contributing regions may be separate, including regions that are not anatomically adjacent. Judge the combined change by its result in the receiving movement under the conditions examined.
 
@@ -25,19 +25,19 @@ Detailed observation helps the performer build a coordination but takes attentio
 
 Identify the actions that must occur together in the chosen interval. Use SOM.1 if the relevant relation is unclear. A writer might need to guide the pen while maintaining contact. A dancer might need to balance, step and keep the relation to a partner.
 
-Start with the action or judgement the recipient needs to make, whether it concerns a finished mark or the next movement. Which actions could each succeed on its own yet interfere when performed together? Follow that connection. A partner who must wait for the turn to finish may need its timing while the writer who receives a finished drawing may need only an unbroken line. Choose the detail that lets that particular recipient act or that lets the performer explain the requested coordination.
+Start with the action or judgement the recipient needs to make, whether it concerns a finished mark or the next movement. Trace the actions that contribute to that result as they unfold. Look where one begins before another ends or they both need the same support or attention. Compare what the performer can do separately with what happens when the actions overlap. A partner who must wait for the turn to finish may need its timing while the writer who receives a finished drawing may need only an unbroken line. Choose the detail that lets that particular recipient act or that lets the performer explain the requested coordination.
 
 A cue about the movement’s effect may already give the required action. Use it when it works, or try a suitable cue if its contribution is open. If it leaves the coordination unresolved, examine the uncertain parts in the conditions in which they must work together. Use SOM.2 for a missing distinction and SOM.3 for missing regulation. Success with each part under different conditions leaves their combination to be established.
 
 #### SOM.4:4.2 - Assemble from a workable portion
 
-If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. Reduce irrelevant demands while preserving what needs to be learned. In writing, shorten the drawing if that helps, but keep the support transition when the failure occurs there.
+If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. If adding the change interferes with the movement, locate the interference. To simplify practice, remove a competing demand or shorten the movement only where the performer will still have to coordinate the actions being learnt. In writing, shorten the drawing if that helps, but keep the support transition when the failure occurs there.
 
 If checking every part during one movement interrupts it, distribute observations over comparable attempts. Attend to a bodily relation in one attempt and observe a concurrent contribution or movement result in another. Retain differences between attempts and identify any help received from an observer.
 
-Use these accounts to guide preparation. To accept a combined action in one attempt, an unbroken trace of the whole effect may suffice. To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
+Use these accounts to guide preparation. An unbroken trace of the effect can establish the combination in one attempt if it shows that the required actions occurred together. Could the same trace have been produced with one of them missing? To establish that a particular felt adjustment occurred during that same effect, also connect the performer's report to that attempt. Two otherwise comparable attempts could each contain only one of the required actions.
 
-When an added change disrupts the combination, locate the failure before adding another. Prepare the missing relation, adjust support within the practice’s limits or obtain a demonstration that makes the change available to investigate. Recall practice starts once the performer can produce a workable combination.
+When an added change disrupts the combination, locate the failure before adding another. Watch how one action affects the next at that point. Try the two together over a shorter interval, adjust support within the practice’s limits or obtain a demonstration to find how to coordinate them. Recall practice starts once the performer can produce a workable combination.
 
 #### SOM.4:4.3 - Learn and recall the development
 
@@ -67,7 +67,7 @@ A clear description can coexist with unreliable coordination. A familiar feeling
 
 ### SOM.4:7 - Conformance Checklist
 
-Identify the concurrent requirements and any available portion or missing construction. For learning, distinguish detailed preparation from recall of the developing movement. If the performer is to construct a coordination, establish which parts and relations they chose and which the teacher or demonstration supplied. Check how an added or changed contribution affects the others. For a claim about the whole action, use evidence under its conditions. An intended pause or permitted aid can be part of the required performance. Successful endpoints alone leave the intervening coordination open.
+Identify which actions have to continue while the performer makes the adjustment. Show where they already work together and where the performer still needs to combine them. For learning, distinguish detailed preparation from recall of the developing movement. If the performer is to construct a coordination, establish which parts and relations they chose and which the teacher or demonstration supplied. Check how an added or changed contribution affects the others. For a claim about the whole action, use evidence under its conditions. An intended pause or permitted aid can be part of the required performance. Successful endpoints alone leave the intervening coordination open.
 
 ### SOM.4:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -77,7 +77,7 @@ Identify the concurrent requirements and any available portion or missing constr
 
 ### SOM.4:9 - Consequences
 
-Recall may make a combined bodily action available while leaving more attention for other requirements. Establish any amount of attention saved from observations. If a new contribution disrupts the combination, rebuilding it takes additional work.
+Recall may make a combined bodily action available while leaving more attention for what the performer has to notice and do at the same time. For a claim that the performer can now attend to a partner as well, check the response to the partner during the movement. To estimate how much attention recall freed, justify a measure, such as the time needed to notice a second cue at a given accuracy, compare like performances with and without recall and account for other changes such as familiarity with the sequence. A completed figure alone tells us little about the size of any saving. If a new contribution disrupts the combination, rebuilding it takes additional work.
 
 ### SOM.4:10 - Architectural Rationale
 
@@ -95,6 +95,6 @@ Assembly and recall offer a way to try the coordination. Preparation and any rel
 
 ### SOM.4:12 - Relations
 
-Use SOM.1 to identify the combination needed for the movement, SOM.2 and SOM.3 for missing distinctions or regulation, and SOM.5 when changed conditions alter their relation. Use HCD.6 to retain the relevant relation to the whole task during preparation. HCD.10 supports varying or progressing practice towards the conditions of use. FPF B.1.5.EW relates work occurring together, such as maintaining balance while performing a turn with a partner. Use movement knowledge to identify the bodily contributions involved.
+Use SOM.1 to identify the combination needed for the movement, SOM.2 and SOM.3 for missing distinctions or regulation, and SOM.5 when changed conditions alter their relation. Use HCD.6 to design preparation that preserves the coordination to be learnt, including how to manage any interference between the actions. HCD.10 supports varying or progressing practice towards the conditions of use. FPF B.1.5.EW relates work occurring together, such as maintaining balance while performing a turn with a partner. Use movement knowledge to identify the bodily contributions involved.
 
 ### SOM.4:End

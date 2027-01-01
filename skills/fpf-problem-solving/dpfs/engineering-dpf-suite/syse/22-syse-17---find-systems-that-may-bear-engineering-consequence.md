@@ -4,77 +4,34 @@
 
 ### SYSE.17:0 - Use This When
 
-Use this pattern when a decision about a proposed System, configuration, or use change names some
-participants—for example, users, owners, operators, or interacting Systems—but may omit bearers of
-consequences. Their states or decision-relevant characteristics could change through Work or events such as
-realization, operation, maintenance, misuse, failure, recovery, retirement, or later modification. Retain existing
-bearers even when their identities are only partly known. Qualify not-yet-present bearers as intended System
-referents in modal claims.
+**What could the new layout obstruct? Who could be affected by a change in operation?** Use this when someone may have been left out of the design or its tests. Start from what changes, including changes for those who neither ordered the system nor use it.
 
-Begin with the engineering decision. Does the team need one reason to keep another design available, the identity of every System meeting an agreed criterion, or assurance about a property of the configuration in use? Establish which uses, intervals and changes matter to that decision. Reuse a sufficient account. Where its coverage is in question, follow what the proposal changes. What else depends on the same supply, space or service? Who could lose access when the project takes it up, or gain access when the project frees it? Follow such dependencies across contractual, organizational and interface boundaries. Distinguish observed relations and changes, possible effects, value judgements and specialist decisions. When the missing result is a participant’s preference, an agreement, or an account of how a proposed
-operation would work, use a corresponding elicitation or scenario result, or return that missing input to the
-decision. Tracing consequences alone cannot supply it.
+One credible consequence can be enough to retain another design. A complete list of affected systems needs a reason why none could be missing. A decision about the design may instead call for a test that protects a whole class without naming its members.
 
-The first useful result is a **bounded engineering consequence account**. It identifies material consequence
-bearers as far as the evidence permits, preserves unresolved identity or existence questions, qualifies each
-consequence, and connects it to an action or unresolved need in the receiving decision—for example, a constraint,
-alternative, probe, safeguard, specialist question, monitoring condition, or explicit gap. The account is an
-episteme; the Systems and changes it describes remain world-side. Add a value or representation claim only when
-the receiving decision uses it and its own grounding is available.
-`A.1.CSD` supplies the general discovery move. This pattern specializes it for engineering choices: start from a
-proposed System, configuration, or use change and connect qualified consequences to the named engineering
-decision.
-Use `C.28` when one identified causal claim is the whole question. Obtain a result from the applicable
-specialist practice whenever the decision relies on authority outside Systems Engineering.
+Use an adequate account directly. Where it may miss someone, [trace the consequences](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd41---perform-the-move). Here, work back from a possible effect to the feature that could cause it. The first result can be a condition on the design, a test or a question that must stay open while the choice can still change. Keep the evidence and its limits with that result.
+
+Use [C.28](../../../sections/09-part-c---kernel-extension-specifications/56-c-28---causaluse-cal-causal-use-questions-identification-and.md#c284---solution) for a question of causation alone. If the missing answer is what someone wants, how the parties intend to work or who may agree to a change, establish that with them or obtain the appropriate specialist result.
 
 #### SYSE.17:0.1 - Terms and Distinctions
 
 | Name in this pattern | What it denotes |
 | --- | --- |
-| focus of inquiry | A proposed engineering alternative or change, together with the actual System or intended System referent and configuration to which it applies. If an observed result prompts the inquiry, use it as evidence for a newly stated change question. |
-| consequence-bearing System | An actual System whose state or decision-relevant characteristic may change under the proposed alternative or change. Its identity may be only partly known. A not-yet-present bearer remains an intended System referent inside a modal claim. |
-| unresolved bearer reference | A reference whose identity, boundary, or existence is not established to the extent needed by the decision. State which question is unknown. Unknown personal identity does not erase evidence that someone was present. |
-| supported obtaining relation occurrence | An actual relation occurrence under stated conditions, supported by evidence about its participants and predicate. Preserve any limits on participant identification: an observed encounter can be supported while personal identities remain unknown. A line in a diagram is only a representation. |
-| modal consequence-path claim | An episteme describing relations and changes that may connect the proposed alternative or change to a bearer, with candidate participants, conditions, evidence, uncertainty, and the limit that matters to the receiving decision. Support each relation claimed to have occurred with evidence of that occurrence. |
-| consequence claim | A claim about a possible or observed change, bearer, conditions, direction, time, evidence, uncertainty, and causal status. The claim and its world-side change have separate identities. |
-| value-qualified consequence claim | A descriptive consequence plus a stated value judgement—for example, benefit, harm, burden, or opportunity—under a named value frame, bearer, scope, and evidence. |
-| affected-System claim | A consequence claim that identifies the System bearing the possible or observed change. It supports that bearer–consequence statement; establish any project assignment, authority, or other relation separately when the decision needs it. |
-| unresolved decision need | An episteme naming a result or relation that the receiving decision needs but does not yet have—for example, additional evidence, a specialist result, an authority relation, an authorized representative, or a safeguard. |
-| engineering consequence account | The episteme returned here: focus, examined situations, bearer references, supported obtaining relations, modal path claims, consequence claims, evidence, uncertainty, decision contributions, unresolved needs, and reopen conditions. |
-
-Test System identity when the claim relies on treating a bearer as one System—for example, when attributing a
-consequence to a population as a whole. Candidate bearers include people, organizations, technical Systems, and
-ecological Systems. Preserve evidence of an actual bearer even when its name or full boundary is unknown. Use an
-intended System referent for a not-yet-present bearer, and state when the bearer’s existence is
-unestablished. A project assignment or decision authority requires its own grounding.
+| focus of inquiry | The proposed change, the system and configuration concerned and the choice still open. An observation can prompt that inquiry. |
+| consequence-bearing System | A system whose state or relevant characteristic could change. Someone observed but unidentified was there. A system yet to be built figures in a prediction. Where even existence is uncertain, say so. |
+| unresolved bearer reference | What we do not yet know about the identity, boundary or existence of an affected system. To treat a population as one system, establish what makes it a whole. |
+| supported obtaining relation occurrence | An interaction or other relation for which we can establish what actually held between which parties, to the stated precision. |
+| modal consequence-path claim | How a change could reach another system, under which conditions. A line on a drawing can suggest such a path. |
+| consequence claim | What changed or could change, for whom, when and on what grounds. An affected-System claim identifies the system bearing that consequence. |
+| value-qualified consequence claim | How someone judges that change, for whom and by what criterion. |
+| engineering consequence account | What we can say about the consequences for this choice, with any unresolved decision need: the missing result or relation that could affect it. |
 
 ### SYSE.17:1 - Problem Frame
 
-Engineering decisions and descriptions guide realization, operation, maintenance, and modernization Work. The
-resulting changes can reach Systems outside the project's influence and formal organization—for example, a
-downstream resident, future operator, maintenance provider, ecological System, supplier, bystander, competing
-resource user, or later user. Discover such a bearer from the consequence claim rather than from a stakeholder
-label.
-
-The engineering problem is to discover enough consequence-bearing Systems, qualify the claims about them, and
-return unresolved consequences while the receiving engineering decision can still be altered.
+A system can work as intended and still take away space, access or a signal another system depends on. Building, testing or servicing it can do the same. The engineer may have to commit to a layout before the first effect can be observed. Which alternatives should remain open, and what could we learn in time to choose?
 
 ### SYSE.17:2 - Problem
 
-Stakeholder lists are commonly built from cues such as visibility, power, contracts, interfaces, or organization
-charts. Those cues can miss, for example, quiet, weakly represented, future, indirect, non-human, or cross-boundary
-consequence bearers.
-The opposite error is to call every mentioned party affected without naming a change, evidence basis, or decision
-use.
-
-A plausible arrow from a proposed change to a possible bearer can be mistaken for an actual relation or
-causal effect. Treat the arrow as a representation and ground the represented relation's participants and predicate
-separately. Scale words such as *person*, *team*, *organization*, *society*, and *ecosystem* provide candidate
-scopes; recover actual Systems, whole–part relations, causal relations, and observed changes from their own
-evidence.
-
-Too little discovery can leave material cost or harm outside the decision. Unbounded inquiry can consume the
-resources needed to act, especially when possible consequences are treated as equally established.
+The work to be improved often determines whom we consult and what we observe. Yet the design can also change **who gets to take part**. A trial limited to successful entrants can hide the very people the change excludes. Conversely, a list of everyone nearby gives little guidance on what to change. We need to find the connection and show what difference the design could make.
 
 ### SYSE.17:3 - Forces
 
@@ -92,90 +49,56 @@ Recurring tensions include:
 
 ### SYSE.17:4 - Solution
 
-**Who or what could be affected, and through which change?** What could change in the System itself? Follow each change across its boundary. Which other Systems would receive something different or lose something they use? Follow the consequences of that difference, including the effects of a response meant to protect the first System. Check shared resources as well as direct transfers. Two Systems can compete for the same provision without exchanging anything with each other.
+Start with a design choice still open. If its intended use succeeds, **where else would conditions change?** Follow the change in both directions. From the proposed configuration find the systems it could affect. From what must remain possible for each, find the configurations to rule out or test. Apply the same reasoning to the means of building, checking and maintaining the system.
 
-Use the available account where it answers the engineering question. If a missing consequence or bearer could change the choice, apply the steps below (`A.1.CSD`). If the choice depends on how somebody values a change, who can represent them, what the parties have agreed or how they would operate the System, seek evidence for that particular claim. Use an existing result or weigh the usefulness and cost of obtaining it in step 8. State which decision still depends on a missing answer.
-
-Retain consequence claims that support, change or hold open the named engineering decision, and state what supports each.
-Use the decision's acceptance rule to establish whether the remaining uncertainty permits the proposed choice. A design may enter a trial with an unresolved consequence when the trial is authorised on those terms. A claim that the consequence cannot occur needs grounds for exclusion.
-Identify the last point at which the design can still change. Work back from it to decide which observations could inform that choice. Where an effect will become observable only later, ask what can remain adjustable and who could act on the finding.
+Use [A.1.CSD §4.1](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd41---perform-the-move) to find who could be missing, trace direct effects and competition for a shared provision, and decide how far to investigate. Reuse the supported results. The engineering question is how they change the [acceptance tests](23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd) and the design.
 
 #### SYSE.17:4.1 - Perform the Move
 
-1. **Name the focus and receiving decision.** State the proposed alternative or change, the actual System or
-   intended System referent and configuration to which it applies, the use situation, relevant scope and horizon,
-   and the engineering decision that can use the result. Establish what qualifies a System for inclusion, which scope choices belong to the engineer, and the configuration for comparison if the decision depends on a difference. Use the same horizon and comparable external conditions while allowing the proposed change to alter its own demands.
-2. **Generate consequence-producing situations.** Consider Work and events that may expose the alternative's
-   consequences—for example, realization, intended use, maintenance, plausible misuse, failure, recovery,
-   retirement, or later modification. Retain situations whose consequences bear on the receiving decision. Follow the relation by which the proposed change could alter something a recipient relies on. Hold fixed what the current description says and vary an admitted use, connection or interpretation. For a whole described by a total, different distributions among users or times can matter. For a changed interface, identify which receiving Systems depend on the feature or meaning that changed. Keep the distinction needed for the engineering choice, or establish a sufficient conclusion across the alternatives. A System outside the project can bear a consequence.
+1. **Find what the design could disturb.** Compare the arrangements over the same period under comparable outside conditions. Include how each is made, installed, used, repaired and taken out of use. What would enter, leave or no longer reach the places and interfaces involved? Try failure, misuse, restoration and later modification. Include the effects of any proposed protection.
 
-3. **Trace each change to the System that could experience it.** What crosses the boundary, who receives it and what could change there? Follow effects that pass through other Systems. Include those who depend on what would no longer arrive. For example, trace a transfer of material, energy or information, exposure, access, resource use or an economic or institutional relationship. For each link, identify what already occurs and what the proposal could bring about, under what circumstances, with what evidence and uncertainty. Record what this changes for the choice. Decide separately whether to investigate further.
-4. **Identify the bearer to the extent needed by the claim.** Keep an observed participant actual even if its
-   name or full identity is unknown; refer to the observation, place, and time that support the claim. Keep a
-   not-yet-present bearer as an intended System referent in a modal claim. If existence itself is uncertain,
-   retain that uncertainty. Test System identity and boundary when the consequence claim depends on that
-   classification, especially for a collection treated as one whole. A role label or an appointment to represent a group
-   does not establish the group’s identity or boundary. Return any unresolved recognition question that matters to the decision.
+   Look from the receiving side. What depends on the space, supply, signal or opportunity to act that would change? Try the work or check with those doing it. What could prevent or restore it? Let the design change the demands and responses it generates. To check a changed interface, find who relies on the particular feature or meaning that could change, including those outside the project.
 
-   For a complete list, show why tracing the effects across these places and times would reveal every qualifying System, including indirect recipients. Compare with independent evidence, resolve omissions and check each entry. Where coverage remains open, identify the list as partial. A named register needs recoverable identities. For an authorised group notice, establish reach and delivery.
+2. **Which cases would the trial omit?** Start before the designs could change who appears. Trace which uses each admits, displaces or creates. Could either version record the same use more reliably or filter it out? Check the selection rule in both versions. For a new response, mark each request that qualifies under the new rule given the inputs and state at that instant. In the control do this without changing the reply (**counterfactual logging**). In the new version check actual delivery against the marks. Keep qualifying requests even when delivery fails. Could the design have altered or prevented the request? Even for an identical request, could it have changed the state used to decide eligibility? If so, the mark tells you only how the rule applies to the observed request and state. [Compare from the earlier need](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1752---observed-pedestrians-and-a-not-yet-installed-locker) or limit the claim.
 
-   **Which question would an empty list answer?** For example, if the list is to include Systems that would lose access, a design that preserves everyone’s existing access leaves it empty. If the question is which Systems would lack access, check who already lacks it and would still do so. Use the comparison with the previous arrangement for a claim about change. Check the proposed arrangement itself for a claim about the resulting state.
-5. **Qualify the consequence.** State the characteristic or condition that may change, bearer, configuration,
-   conditions, direction or magnitude cue when known, interval, and uncertainty. Distinguish an observed occurrence
-   from a modal claim. State the evidence basis—for example, observation, measurement, simulation, model-based
-   prediction, or a bounded expert estimate—and its limits. Use `C.28` when reliance depends on a causal,
-   intervention, or counterfactual claim.
+   For effects on users, first check that the version could not already have affected who qualified or when. If it could, compare from before that influence or limit the result to a description of the observed groups. With a common basis for selection, compare versions among users with a marked request, starting at their first such request. Compare versions again among the rest. An effect there challenges a claim to cover everyone affected. In a randomised trial, if the selected group unexpectedly departs from the planned split, check the selection before interpreting the difference. Could the experiment itself affect both versions? Compare the instrumented control with ordinary operation untouched by the experiment, using outcomes visible in both. What could go undetected, including effects on those absent from both records? For a loss, establish what the same party could have done without the change. For an absolute condition, test the proposed arrangement itself. A claim about **every** use needs evidence covering even those that leave no trace. A count or mean can hide a change of recipients. For a complete list, a register, a group notice or an inference from silence, [check the evidence for that claim (A.1.CSD §4.1, step 7)](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd41---perform-the-move). State whom you observed, who is still to come and whose identity or presence remains open.
 
-   To report that a material effect is absent, name the property being protected, the criterion defining the change and the evidence excluding it over the relevant configurations in use. For a numerical threshold, place the equality case on the correct side. A bound on the mean and protection for every individual use can lead to different design decisions. A negative log can exclude a past occurrence when every such occurrence would have left a recognisable signal and the record rules those signals out. Where detection is imperfect, use any justified bound or risk estimate at its stated scope.
-6. **Add value and specialist claims only when needed.** Name the bearer and value frame for a value-qualified
-   consequence—for example, a claimed benefit, harm, burden, opportunity, or accepted loss. Preserve conflicts and
-   distributions. Select any specialist acquisition through A.15.9 and C.11.DUA before sending the question with
-   its System, claim, evidence, and receiving decision; keep the returned authority boundary visible.
-7. **Connect consequences to the engineering choice.** Add or revise a decision contribution—for example, a constraint, alternative,
-   probe, safeguard, monitoring condition, reversible step, refusal, or escalation. When that contribution relies
-   on permission, authority, responsibility, or representation, establish the required relation separately.
+3. **Find a trial that could change the design.** From the use that could be lost or gained, identify the effect to secure or prevent and for whom. Distinguish a proposed protection from any applicable rule or agreement. Specify the circumstances the protection must cover, where and when to observe the effect and whether equality at a limit is acceptable. On paper, try to meet every existing test and still miss the intended effect or produce the harm. Trace that possibility back to a feature you can alter. Could another placement, connection or way of making the system prevent it? For a choice of position, [work back from the uses to preserve](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse17411---where-can-we-put-the-equipment-and-keep-access). [Test the alternatives](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). When the proposed protection can itself exclude a use, repeat the inquiry for that change.
 
-   **When several uses depend on the same provision**, establish when their demands can coincide or accumulate. Which resource, service or feature of the whole connects their consequences? Determine whether it can meet the joint demand. A bound for the whole can settle that question even if some users are unnamed. Apply each forecast to the situation it describes. Separate peak demands may occur at different times.
+   Keep evidence of the occurrence, the prediction and the [claim about its cause](../../../sections/09-part-c---kernel-extension-specifications/56-c-28---causaluse-cal-causal-use-questions-identification-and.md#c284---solution) distinct. For a benefit or loss judgement ask whose criterion applies and to whom. Keep differences between affected parties visible before combining any results. Establish separately who can speak or decide for them.
 
-   **When the proposal promises a response**, identify at least one operating situation the offer covers. Who could notice the change, and what would reach the operator in time to act? Try two situations that the operator could still confuse. A failure in one can rule out a proposed response. To promise an outcome, find a response the operator can choose and carry out for **all** situations still possible on the information available. Before committing, check what the response itself would change, what the operator could learn next and whether there would still be time and authority to protect each promised result (`C.43:4.2` and `C.43:4.3`). A different response can be used once the operator can tell the situations apart. Ruling out the guarantee altogether calls for grounds covering every available way of responding.
-8. **Finish with the useful answer and its material uncertainty.** A qualified consequence account, constraint,
-   alternative, or explicit unknown can complete this use. Retain any inspection already owed. Select additional discretionary inquiry through C.11.DUA
-   only when its obtainable contribution warrants the full preparation, access, performer, interpretation,
-   delay, displacement, and downside. Compare what each proposed observation and the combined inquiry could contribute with the resources they would require in the available decision window. Retain the residual and reopen condition that matter to the receiver.
-   Reopen the account when a new bearer, changed use or configuration, conflicting value judgement, or failed assumption could alter the decision. Revisit any action that depends on authority if you learn that the authority is missing or has changed. If the intended use, the needs of those affected or their entitlements remain unclear, decide whether a broader inquiry or a more developed operating scenario could settle the outstanding question.
+4. **Can the design support the response it relies on?** Establish at least one situation in scope. For each situation try the change and the response together. Check the means of detecting it, conveying the finding and completing the intervention in time. What else must still work during and after it? [Would a warning suffice?](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1753---whose-movement-does-an-exit-warning-protect) On [what can be known in time](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4342---build-the-account-of-the-situation-needed-for-the-choice), [find an authorised response](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4343---construct-possible-continuations-including-conditional-future-actions) common to situations the decision maker cannot yet distinguish, with a way to finish as events unfold.
 
-Discovery, design, trial, specialist inquiry, and consequence observation can overlap and reopen one another.
-A receiving decision needs the claims and evidence on which it relies. An observed encounter can support an
-account before personal identities are known; a claimed future consequence remains conditional on its path and
-conditions. Select any further inquiry separately from identifying that possible consequence.
+   If work competes for capacity, [check what can be done together](../../management-dpf-suite/ops/40-ops-10---qualify-operating-capacity-under-variability.md#ops1043---choose-the-smallest-adequate-service-analysis). For the design, reproduce the combinations the installation must withstand. A permitted case can defeat a prescribed response. To rule out a guarantee, account for every allowed response rule. If success turns on a distinction unavailable in time, compare changing the means of detection with removing the need to choose ([§5.1](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1751---quiet-consequence-bearers-of-a-heat-pump-upgrade)).
+
+5. **Which choice can still change?** Work back from the last time the finding could affect it. Retain any inspection already owed. Compare [what further inquiries could establish together and at what cost](../../../sections/09-part-c---kernel-extension-specifications/24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua42---compare-attainable-inquiry-with-its-receiving-value). Obtain any needed specialist judgement [within its authority](../../../sections/07-cluster-a-v---constitutional-principles-of-the-kernel/25-a-15-9---use-or-request-a-bounded-result-from-another-practi.md#a1594---solution). Where an effect will appear only later, what can we still leave adjustable? Specify what to observe in service, who could act then and how to test the remedy. If no effective remedy could remain, resolve the matter before commitment or return the risk to those entitled to decide.
+
+   Stop with the answer or the uncertainty that bears on the choice. Apply the decision rule for the step in question. Permission to try an alternative with a known uncertainty leaves the effect open. Revisit the affected choices if a new use, a newly identified party, a changed design, a conflict of interests or a failed premise about the effect or authority could change them.
+
+##### SYSE.17:4.1.1 - Where can we put the equipment and keep access?
+
+Find the space each affected operation needs. Include the full movement, what the equipment carries and the clearance to be kept. Where contact is forbidden, **find all placements that would bring any point of the equipment into that space**. For a fixed orientation mark a reference point on the equipment. For every point at offset *a* from the mark and every protected point *b*, exclude position *b − a* of the mark. Placing it there would put the two points together. Conversely every contact gives such a pair. Repeat for each orientation under consideration.
+
+Test the space that must be free **at the same time**. For a fixed installation combine the exclusions over the entire operation. For moving equipment compare positions at the same instant on the same possible course. Overlap between the spaces swept out at different times need not prevent either movement. Include what can happen between observations. An enclosing shape can rule out contact when it stays clear. Overlap of the enclosures alone calls for a closer check.
+
+**Which placements would take away the use?** Before adding the equipment, trace the people, vehicles or loads from the required starting positions to the places they must reach. Use the layout and limits on movement to try routes, including approaches from another side. Keep those feasible under the other conditions. To rule out access, account for every permitted way. Take each way in turn and mark the placements that would obstruct it.
+
+- If the performer must remain free to use **any** of these ways, exclude a placement marked even once.
+- If **one** way will do and the performer can select it in time, exclude a placement only where all the ways are blocked. At every other position at least one way is left. If there was no way to start with, a duty to provide access requires a new one.
+
+Exclude the resulting positions for **each** protected use. The remainder passes this test if clearance alone decides access, the alternatives cover the permitted ways and the selections can be made together. Where ways interfere, take each combination of choices that the participants must remain free to make. Can the others still finish together? Could they tell in time which way to proceed? Where the choice must precede that information, look for a way that works across the situations still indistinguishable. For later choices use [§4.1, step 4](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1741---perform-the-move). If moving the equipment changes the operation itself, determine the paths and occupied space afresh ([§5.2](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1752---observed-pedestrians-and-a-not-yet-installed-locker)).
 
 #### SYSE.17:4.2 - Record the Result
 
-| Field | What the decision depends on |
-| --- | --- |
-| focus and receiver | Proposed alternative or change; actual System or intended System referent and configuration to which it applies; use, scope, horizon, and receiving engineering decision. |
-| examined situations | The uses and events relevant to the decision and the grounds for any claim of complete coverage. For combined effects, identify the shared constraint or property, timing and applicable rule. For a choice during operation, identify who could detect the change, what each decision maker would know by the time they had to act and what they could still do. |
-| bearer references | Actual bearers with the evidence and limits of identification; intended System referents for not-yet-present bearers; explicit unknowns where identity, boundary, or existence remains unresolved. Include a System-recognition basis when the consequence claim relies on that classification. |
-| relations and modal paths | Supported obtaining relation occurrences; separately stated modal consequence-path claims; conditions, evidence, uncertainty, any selected probes, and missing-relation blockers. |
-| consequence claims | Changed characteristic or condition, bearer, configuration, time, direction or magnitude cue, observed-or-modal status, evidence basis, uncertainty, and causal status. |
-| value and specialist results | When the decision uses a value judgement, state the grounds for the judgement, the value frame and its source, and any conflict. When it needs a specialist result, give that result and the limits of the specialist’s authority, or identify what is missing. |
-| engineering decision contribution | What supports, changes or holds open the receiving decision—for example, a constraint, alternative, probe, safeguard, monitoring condition, reversible step, refusal, escalation, an authorized representative or the need for one, or protection result. |
-| residual and reopen | Missing bearer references or modal paths and the concrete change that matters to a later receiving use. Include a discretionary further action only when its obtainable contribution warrants the complete inquiry burden. |
+Keep the [consequence account](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd43---make-the-account-recoverable-for-use) with the design choice it informs. Which configuration and use did you examine? What change or uncertainty matters to which system? What supports the claim, what else could be true and how could we tell? Include the grounds for any claim of complete coverage. Keep conflicting judgements and the scope of specialist advice visible.
 
-An initial account can contain one qualified consequence and one named uncertainty—for example, an
-unidentified bearer, unsupported relation, or missing specialist result—when they matter to the choice.
-A bounded expert estimate can be usable when better evidence is not affordable, provided it meets the receiving
-decision’s criteria for admissible evidence. Label it as judgement with its basis and uncertainty rather than measurement
-or prevalence evidence.
+Keep the condition on the design with the test or other evidence it needs. What can you decide now? What would reopen the choice? One qualified effect with a named uncertainty can suffice. A bounded expert estimate can guide a choice whose rules allow it. Give the grounds and limits of the estimate. It is neither a measurement nor an observed frequency.
 
 #### SYSE.17:4.3 - What Changes in Practice
 
-Visibility, influence, contracts and project roles can help identify possible bearers. When the decision may omit a material consequence, engineers trace the proposed
-alternative or change to the Systems that bear or could bear it, including bearers the existing list overlooks. They retain supported occurrences even when identities remain
-partly unknown. They distinguish obtaining relations from modal path claims and feed uncertain but material
-consequences back into decisions while change remains affordable.
+Engineers can discover a lost use before fixing the design. The discovery can change what they test, where they put equipment or which alternatives they keep open. A record of those who used the new arrangement may never reveal who could no longer reach it.
 
-### SYSE.17:5 - Worked Cases
+### SYSE.17:5 - Archetypal Grounding
 
 #### SYSE.17:5.1 - Quiet Consequence Bearers of a Heat-Pump Upgrade
 
@@ -184,7 +107,7 @@ This example shows how one intervention can protect one System and change the se
 | Possible bearer and change | Claim and evidence status | Engineering decision contribution |
 | --- | --- | --- |
 | Heat-pump plant: increased compressor cycling and wear | The current command relation obtains. Manufacturer data support a conditional wear estimate; the proposed configuration has not run for a heating season. | Compare the predicted wear with the service life sought. If it puts that life at risk, compare limiting the cycle rate with changing control or maintenance. Check that any monitoring service can be provided before relying on it. |
-| Maintenance provider `HeatCare-7` could spend more time on inspections and have less time for recovery work | Service records identify the work it performs. Its undertaking to supply the pre-decision inspection result covers that inspection. The extra service is still a proposal. | Establish whether extra calls would compete with existing recovery work. Use `SYSE.8` or `SYSE.24` to compare ways of obtaining any additional service and determine who can provide it and what they will undertake. |
+| Maintenance provider `HeatCare-7` could spend more time on inspections and have less time for recovery work | Service records identify the work it performs. Its undertaking to supply the pre-decision inspection result covers that inspection. The extra service is still a proposal. | Establish whether extra calls would compete with existing recovery work. Compare ways to obtain the additional service using `C.38`. Use `SYSE.8` to develop the offer, and `SYSE.24` if the choice turns on how to obtain an engineering contribution. Check what each provider can and will undertake. |
 | Maintenance technician: reduced cabinet clearance and greater exposure during inspection | Current geometry is described by drawings; the reduction under the proposed cabinet position remains unmeasured. | Determine the working space needed for safe inspection. If the drawings cannot resolve the margin, verify the available space on site. Obtain the specialist assessment needed for this choice. |
 | Individual residents in a nearby building could experience more low-frequency noise at night | An acoustic model predicts a possible increase. Nighttime exposure at individual dwellings remains unmeasured. | Keep a quieter alternative available. Find out what evidence of exposure the choice still needs. Obtain separate judgements on compliance or acceptability where the decision calls for them. |
 | Occupants could experience temperatures outside the chosen range during load reduction | A room may cool sooner than the building average suggests. The engineers still need the sensor delay, occupants’ possible interventions and how quickly each exposed room could leave the range. | Compare the time available with the time to detect the change, decide on an override and restore effective heating. Identify what that override would do to electrical load during the same request. |
@@ -194,7 +117,7 @@ Now consider the last two rows together. Suppose the operator sees the same aver
 
 For the separate cabinet decision, suppose a site measurement and specialist interpretation together could rule out a position before the team commits to it. Work back from the choice through the time needed to interpret and pass on the measurement (`SYSE.16:5`). If the result will be usable in time and avoiding a costly change warrants the effort, arrange the assessment. Retain any inspection already agreed. A seasonal noise study cannot finish by then. Keep the low-noise alternative available and the noise prediction conditional. Check which findings and permissions the release decision will need.
 
-An action that protects one System can change what another receives. Follow that response to the other Systems before relying on it. Separate choices can proceed on different evidence and dates wherever the design still allows the results to be combined.
+Now test the proposed protection. Would a second heat source let the room stay warm without the control having to predict which morning it is? Try it under the same cold conditions. Measure the building’s draw with both sources connected. If the second draws electricity behind the same meter, it can undo the reduction ([§4.1, steps 3–4](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1741---perform-the-move)).
 
 #### SYSE.17:5.2 - Observed Pedestrians and a Not-Yet-Installed Locker
 
@@ -213,18 +136,24 @@ deferring the irreversible geometry choice; operating approval remains a separat
 Suppose the only qualified engineer has 45 minutes before the decision. A proposed 30-minute geometry walkthrough
 is attainable only if access, preparation, and interpretation also fit that window. If entry requires a
 70-minute induction, withdraw that proposal and return the qualified account already available. A larger inquiry
-is warranted only when it can help settle the choice. If access priority is unsettled, identify who can decide it and for which periods. Develop the scenario if replenishment and crossing arrangements are still to be
+can be worth doing if it can improve the choice or its grounds in time. Retain any inquiry owed separately. If access priority is unsettled, identify who can decide it and for which periods. Develop the scenario if replenishment and crossing arrangements are still to be
 defined. These inquiries may change which layouts the team considers. To settle clearance, obtain the
 missing physical evidence. If an existing qualified geometry and access account settles the
 narrow choice, use it directly.
 
-For a separate example of a shared limit, suppose two departments may each submit a request to one reception desk at opening. Each request needs eight minutes of the sole clerk’s undivided attention. They share no work and are due fifteen minutes after opening. Either request fits on its own. Both together take sixteen minutes. No order of service can guarantee both deadlines in that permitted case. If the offer instead covers at most one request at opening and the clerk is available for eight consecutive minutes before the deadline, the desk can meet it. A record of a particular day would answer which requests actually arrived and when they finished.
+**Where could the locker go?** Suppose a survey later establishes that two approaches to the loading bay need clear strips along a wall, from 3 to 4 m and from 5 to 6 m. These include the required clearance. Each approach would work on its own. Consider obstruction by the locker alone. It extends 2 m to the right from its left edge. Touching a strip is forbidden.
 
-In consequence discovery, follow the change to the uses that can compete. Then check whether the work or space they need together is available when they can actually coincide.
+Apply [§4.1.1](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse17411---where-can-we-put-the-equipment-and-keep-access). To reach the first strip the right edge must reach 3 m and the left edge must be at or before 4 m. Thus a left edge anywhere from 1 to 4 m blocks it. The second excludes 3 to 6 m. To leave the driver both approaches, avoid **1 to 6 m**. If the driver can see the installation and either approach suffices, avoid **3 to 4 m**. Include the endpoints in each exclusion. With the edge at 2 m only the second approach remains. If the van must tow a trailer which needs the first approach, that position fails.
 
-**When the full pattern is unnecessary.** If the available account answers the decision at its required
-scope and strength, return that answer. If one identified causal claim about one identified System is
-the whole question, use `C.28` and the direct subject pattern.
+**Who disappeared from the count?** A camera at the bay might show every arriving van unloading. Watching the approach could reveal vans turning back. For each existing booking, would the assigned vehicle get through with the locker’s left edge at 2 m? Mark those that would not, leaving the bookings unchanged. But a carrier who knows the new layout might decline a trip with a trailer before it is booked. Start with the need for delivery before either layout affects the order or the offer. Could another vehicle make the same delivery? Which deliveries could go ahead under the old layout but not the new one? For a claim about all deliveries, include those that neither layout admits. Check separately whether waiting carts could block the footpath. Where a van and a pedestrian must both get through, try their movements together at the same locker position. The two strips settle only the stated question about the van.
+
+Now place the left edge beyond 6 m to leave the driver both approaches. A waiting cart can pull into one of two recesses, leaving one approach clear. Suppose each recess blocks a different approach. With early notice of the driver’s choice the cart can leave that approach clear. If it has to settle first and cannot move again, neither recess protects the free choice. Could we set one recess back far enough to clear both?
+
+#### SYSE.17:5.3 - Whose movement does an exit warning protect?
+
+[Waymo describes](https://waymo.com/blog/2023/05/keeping-riders-and-other-road-users/) audible and visible alerts for passengers about to get out as another road user approaches. It reports studying the feature with riders. [Tesla’s Model 3 manual](https://www.tesla.com/ownersmanual/model3/en_eu/GUID-ADA05DFF-963D-477D-9A51-FA8C8F6429F1.html) describes a response that can also inhibit opening on the first press. It describes an override and warns against assuming the door will stay locked.
+
+Consider a design trial, not a result reported by either company. Work back from the cyclist’s passage. In simulation, vary the approach and the passenger’s attempt to get out. When would the door first enter the space the cyclist needs? Could the passenger notice the warning and still arrest the movement in time? For a system that can delay release, try another press. Check the cyclist’s passage and the passenger’s ability to get out, including when the detection is wrong. Changing how the door moves can change the space to check. The same alert test can pass throughout ([§4.1](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1741---perform-the-move)).
 
 ### SYSE.17:6 - Bias Annotation
 
@@ -251,8 +180,9 @@ consequence can change the decision. For a decision requiring specialist authori
 - [ ] Every material claim states bearer, changed characteristic or condition, configuration, time, evidence,
       uncertainty, and causal status.
 - [ ] Every value-qualified consequence names its bearer and value frame, and any conflict remains explicit.
-- [ ] Each retained consequence supports, changes or holds open an engineering choice through a named decision contribution.
-- [ ] Any complete, negative or combined finding supplies coverage for the criterion, Systems and configurations actually claimed. Where a response is promised, the account explains how the operator can choose it in time across the situations covered, or identifies the unresolved cases. The result states which action, if any, the decision rule permits under the remaining uncertainty and what would reopen it. A discretionary further inquiry earns its place by its attainable contribution and whole burden.
+- [ ] Each material consequence informs a named engineering choice. Could every existing test pass and still miss this effect? Where access matters, is it the result or the choice of how to obtain it that must be preserved?
+- [ ] The claim about absence, coverage or joint effects has grounds at the stated scope. Could the change itself hide someone? If the design relies on a response, can those responsible act in time?
+- [ ] The account states what can be done under remaining uncertainty, what further inquiry is warranted and what would reopen the choice.
 
 ### SYSE.17:8 - Common Failures and Repairs
 
@@ -263,7 +193,7 @@ These recurring failures hide a bearer, relation, claim status, or decision cont
 | Only purchasers, owners, formal roles, or influential participants appear | Trace the proposed alternative or change outward and challenge the current boundary. |
 | An affected-System claim is read as a project role | State the System and consequence; add a role or assignment only when that separate relation obtains. |
 | A System is ignored because it cannot object | Discover bearers from possible consequences, whether or not they can object or are represented in project governance. |
-| A diagram arrow becomes an actual relation | Keep the represented relation conditional until its occurrences and conditions are supported. |
+| A diagram arrow becomes an actual relation | For an indicated transfer, find the corresponding dispatch and receipt. Match what was sent, where and when, and check that it arrived. Keep unverified connections conditional. |
 | Scale labels become a System hierarchy | Recover actual Systems and the relations used to organize them; a scale label is only a search cue. |
 | Every mentioned party is called affected | Require a decision-relevant possible or observed change under stated conditions. |
 | Consequence list becomes an ethical verdict | Refer a consequential value conflict to those whose judgement or decision the undertaking requires. Establish their authority under the applicable arrangements. |
@@ -282,58 +212,23 @@ Retain a bearer or possible path if its consequence supports or could change the
 
 ### SYSE.17:10 - Rationale
 
-`A.1.CSD` supplies the transdisciplinary discovery action. Systems Engineering adds a recurring subject-specific
-move: start from a proposed System, configuration, or use change, examine physical and operational consequences,
-and connect qualified claims to the engineering decision that can still change the choice.
-
-For a decision reserved to a specialist role, identify who holds that authority for this system and choice.
+The way a system is built and placed determines who can still approach it, what reaches them and what the trial can reveal. A successful trial inside a changed boundary can miss the loss outside. Tracing the change gives us a place to test and, in the other direction, a condition on the design.
 
 ### SYSE.17:11 - SoTA and Source Use
 
-The practice question is how much consequence discovery an engineering choice needs when the visible participant
-list may omit those who bear its effects. Three approaches answer different missing questions:
+**Whose use should change the design?** In §4.1, step 2, adapt [Microsoft’s counterfactual logging and separate unmodified control](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-pre-experiment-stage/) and its [comparison within and outside the selection](https://www.microsoft.com/en-us/research/articles/patterns-of-trustworthy-experimentation-post-experiment-stage/). In the Skype trial the modified version logged calls more reliably. In the [MSN trial](https://www.microsoft.com/en-us/research/articles/diagnosing-sample-ratio-mismatch-in-a-b-testing/), interactions were recorded correctly but a bot filter excluded highly active users, reversing the apparent effect. Reuse adequate evidence and use [A.1.CSD §4.1](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd41---perform-the-move) to decide where further observation is worth its cost.
 
-| Approach | Use when | Result and tradeoff |
-| --- | --- | --- |
-| Use an adequate existing account | Its bearers, configuration, use, horizon, and evidence answer the current decision. | Reuse the qualified answer. Its scope must still fit the choice; a familiar participant list alone is insufficient. |
-| Bounded consequence discovery in this pattern | A possible omitted bearer or consequence could change a named engineering choice, while enough is known about the alternative and use to trace that consequence. | Return supported occurrences, modal paths, and a decision contribution or explicit gap. Accept residual uncertainty without claiming complete preferences, representation, or operating scenarios. |
-| Broader stakeholder elicitation and operational-scenario development | Needs, conflicting expectations, agreement, or the way an operation would work are themselves missing inputs. | Develop those inputs and revisit the consequence account. The broader work can expose alternatives and consequences that a narrow trace misses; its access, participant effort, and delay must be justified for the receiving decision. |
+**When must we ask the people concerned?** Where needs, terms of use or agreement are open, reach beyond the engineering account. [Waymo’s plan for work with wheelchair users](https://waymo.com/community/articles/waymo-teams-up-with-the-northern-california-spinal-cord-injury-foundation-to/) includes the partner providing the vehicle and feedback during and after the journey. Adopt that reach in §4.1. [NASA §§4.1.1.2.1–4](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/) also invite inquiry into affected parties and exceptional situations. We retain those questions without requiring a separate statement of requirements. Compare the effort of a fuller trial with what it could change. Participation alone gives no authority to represent others.
 
-NASA's [Stakeholder Expectations Definition](https://www.nasa.gov/reference/4-1-stakeholder-expectations-definition/),
-especially §§4.1.1.2.1–4.1.1.2.4, connects stakeholder identification and elicitation with expectations, agreement,
-and nominal and off-nominal operational scenarios. Adopt its attention to affected participants and operating
-situations. Adapt that broader practice to the present question: stop with a sufficient bounded answer when it
-settles the engineering use, and request elicitation or scenario development when that is the missing result.
-Consequence tracing cannot establish someone's preference or agreement.
+**Which effects count?** Adapt [Volden and Welde §§2.2–2.3](https://doi.org/10.1016/j.ijproman.2022.06.006): distinguish delivery, outcomes in use and wider effects. Keep conflicting valuations visible. The three public projects in [Williams et al.](https://doi.org/10.1080/09537287.2023.2256287) prompt us to revisit beneficiaries as uses evolve. From [Thabit, Sancino and Mora](https://doi.org/10.1111/puar.13877) adopt the distinction between representation and the distribution of benefits. These contributions inform steps 3 and 5. They supply neither a complete list nor a judgement on this design.
 
-`A.1.CSD` supplies the discovery and claim distinctions: actual occurrences, intended future referents, and
-unresolved recognition questions remain separate from modal consequences. This pattern adapts that move to
-configuration choices and physical and operational situations. `A.15.9` and `C.11.DUA` govern acquiring further
-results: compare attainable decision contributions with the complete burden, including competing use of the
-same resources and decision window.
+**Can protection rely on a warning?** Adapt Levenchuk’s *Systems Engineering* (R8, ch. 8, monitoring) in step 4. Test what can still happen after the signal. The two designs in [§5.3](22-syse-17---find-systems-that-may-bear-engineering-consequence.md#syse1753---whose-movement-does-an-exit-warning-protect) motivate different tests of that response. Neither description establishes the outcome for the passing cyclist.
 
-The research contributions qualify how the account is used. [Volden and Welde](https://doi.org/10.1016/j.ijproman.2022.06.006)
-distinguish delivery performance from outcomes and wider effects, with context-dependent indicators and valuations.
-Carry relevant valuation differences into step 6 before any aggregation selected for the decision.
-[Williams et al.](https://doi.org/10.1080/09537287.2023.2256287) examine changing interpretations and continuing benefits
-in three public projects; use that contribution to reconsider beneficiaries and consequences when use changes,
-without assuming the same evolution in every project. [Thabit, Sancino, and Mora](https://doi.org/10.1111/puar.13877)
-synthesize public-administration work on representation and benefit distribution. Preserve those as distinct
-questions in step 6 and in any later authority claim; that review does not supply a complete engineering-harm
-discovery method.
-
-Apply the comparison at entry and when deciding whether to continue discovery: a sufficient direct account can
-finish the use, a material bearer gap opens bounded discovery, and an unsettled operating situation can require
-broader work. In the cart case, the
-observations already restore omitted access uses; the unavailable walkthrough supplies no further result.
-Reopen only the affected claims when a new bearer, changed use, conflicting concern, required authority, or failed
-premise changes what the decision needs.
+**Where is access still possible?** For a shift without rotation, adopt [LaValle, *Planning Algorithms*, §4.3.2](https://www.lavalle.pl/planning/ch4.pdf#page=18). In §4.1.1 we use the forbidden positions to distinguish preserving a use from preserving a choice of routes. [NVIDIA’s cuRobo](https://nvlabs.github.io/curobo/v0.7.6/get_started/2c_world_collision.html) checks motion between poses and uses geometric approximations. Compare the saving from a simple enclosure with the placements it could needlessly exclude. Recheck coverage when the shape, load or motion changes.
 
 ### SYSE.17:12 - Relations
 
-- `A.1.CSD` supplies the general discovery move and bounded consequence account. This pattern adds engineering
-  alternatives, configuration, physical and operational situations, decision contributions, and specialist
-  interfaces.
+- [A.1.CSD §4.1](../../../sections/05-part-a---kernel-architecture-cluster/06-a-1-csd---discovering-systems-that-may-bear-consequences.md#a1csd41---perform-the-move) supplies discovery. Take the resulting condition on the configuration to [SYSE.2 §4.3](23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together). Check the effect of a changed selection rule on [service evidence](../../../sections/12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/17-f-12-evaluate-promise-fulfilment-from-work-evidence.md#f1261---what-can-we-still-establish-after-changing-which-cases-get-through).
 - `SYSE.1` supplies the System and candidate boundary; `SYSE.16` supplies use structures, other Systems,
   conditions, and unsupported assumptions. Equivalent qualified direct sources can be used without implying a
   temporal order.

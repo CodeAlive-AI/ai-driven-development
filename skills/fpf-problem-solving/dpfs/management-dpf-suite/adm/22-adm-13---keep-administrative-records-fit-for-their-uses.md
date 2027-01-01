@@ -48,7 +48,7 @@ Distinguish a required future use from speculative convenience. If an existing s
 
 #### ADM.13:4.2 - Retain the content and correspondence needed by those uses
 
-Keep the identity and meaning of the source, decision or event, and its effective and recording times where those distinctions change the answer. Identify the material rule or instruction edition used in an earlier decision.
+Keep the identity and meaning of the source, decision or event, and its effective and recording times where those distinctions change the answer. Trace the decision to its grounds, for example the rule cited and the instructions the handler consulted. Identify the edition actually used where that matters, separately from the one then in force.
 
 Separate what the source asserts, what the handler established and what action occurred. For a claim about the effect of an instruction, use evidence of that effect, such as the credit to the beneficiary’s account. A copy of a decision carries the scope supported by the original authority and conditions.
 
@@ -60,7 +60,7 @@ Provide an authorized way for each required reader to retrieve the record and in
 
 Apply the access and disclosure rules for the record. Give a participant the information needed for the legitimate use through an appropriate protected channel. Separate the ability to retain a record from permission to disclose all of its contents.
 
-Where an old format or system is being retired, identify the reading capability, context and identity that must survive. A conversion that preserves visible words but loses the relation between decision, beneficiary and effective date may defeat the needed use. Where conversion or restoration is needed, use a method appropriate to that technical work.
+Before retiring a format or system, try answering each required kind of question with only what the authorised reader will retain. Check the links between entries and the rules for interpreting them. If different histories could now give the same record but require different answers, restore a permitted way to tell them apart. A conversion that preserves visible words but loses the relation between decision, beneficiary and effective date may defeat the needed use. Where conversion or restoration is needed, use a method appropriate to that technical work.
 
 #### ADM.13:4.4 - Correct the right thing
 

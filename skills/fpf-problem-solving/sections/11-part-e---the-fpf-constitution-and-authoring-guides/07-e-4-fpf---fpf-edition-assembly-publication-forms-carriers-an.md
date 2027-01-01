@@ -14,9 +14,9 @@ The rebuildability record names the first-principles scope, selected Core patter
 
 Add a reference identifying the competing reading only when it passes the F.19:4 test: independent local ground, plausibility for the intended reader, a change in truth, understanding, or use, and the smallest clear correction.
 
-Use this pattern when the work changes FPF publication units or forms—such as the public opening, Readme, Architectural Reference, ToC, first-entry view, cards, or split pattern collection—or assembles the exact physical or digital carrier whose actual state or realization yields their particular expression, such as an all-in-one file, site snapshot, volume, or bundle.
+Which unit or form are you assembling or checking (opening, Readme, Architectural Reference, ToC, first-entry view, cards or split pattern collection)? Identify the physical or digital carrier whose actual state or realization gives the reader this expression, such as an all-in-one file, site snapshot, volume or bundle.
 
-Use it also when a skill-pack carrier or an MCP, retrieval, search, or assistant access route exposes the edition. When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
+For a skill pack, MCP, retrieval, search or assistant service, check which edition the intended readers can obtain. When delivery matters, establish what reached them ([E.24.PUB §4.2.1](70-e-24-pub---episteme-publication-availability-form-and-carrie.md#e24pub421---keep-the-granularity-of-the-availability-claim)). When a public presentation carrier is in scope, use `E.11.PFP` for its common reader-facing form and this pattern for FPF-specific source selection and assembly.
 
 Use `E.4.DPF` when the framework is a domain or local framework grounded in FPF. Use `E.4` when the live question is only family placement and routing among framework members.
 
@@ -131,7 +131,7 @@ Four related questions can be recovered without a separate selectable entry for 
 
 `CONSEQUENCE-BEARERS` starts with the bounded consequence account under `A.1.CSD`. Its ordinary explanation retains the boundary challenge, conditional systemhood check, separate obtaining and modal paths, each bearer's changes and uncertainty, and the return when the receiving use changes.
 
-`ACTUAL-TEMPORAL-STRUCTURE` starts with what the temporal claim concerns. Its ordinary explanation distinguishes actual subjects and obtaining relations, a selected structure and its account, and future specifications or representations. A coordination trial follows only when it can change the decision and warrants its burden; otherwise the reader stops at the supported answer or missing basis.
+`ACTUAL-TEMPORAL-STRUCTURE` starts with what the temporal claim concerns. Its ordinary explanation distinguishes actual subjects and obtaining relations, a selected structure and its account, and future specifications or representations. Carry out a fresh coordination trial when required. For an optional trial, compare what the observation could change in the answer, its grounds or the action with what obtaining it would cost, delay or displace. Run it only if the gain warrants that burden and the result can still be used. Otherwise give the supported answer and say what remains unknown.
 
 `PUBLICATION-FORM` and `DPF-SUITE-REFERENCE` point readers to `E.11.PFP` and `E.11.DSG` without adding selected examples. Those patterns supply the detailed content. The Readme carries only the recognition, cross-pattern dependency, and return needed for discoverability.
 
@@ -169,7 +169,7 @@ FPFEditionRebuildabilityRecord:
 
 Use E.24.PUB to distinguish each expression from the reusable form whose rules it follows. Recovering the expression from the independently identified carrier supplies the basis for the expression-bearing claim. A continuing file, an immutable snapshot value and an individual copy have different identity rules. A route or filename alone settles none of them.
 
-A form-mediated expression or bearing claim retains its existential expression witness, and combined availability requires the same witness.
+To show that an edition is expressed in a given form, identify an expression that conveys it and conforms to the form. To show that a carrier bears the form, identify a conforming expression it yields. Availability through that carrier in that form requires the same expression to do both jobs. Check this on each route you rely on. Readers may use different expressions where the job allows it (E.24.PUB §4.2.1).
 
 For assembly or republication, use the steps below to produce the edition and its rebuildability record. For access to an existing edition or an evaluation, take the identity, availability and other facts the commissioned use requires from the edition and its records. Carry out a rebuild when the commission or a missing result requires it.
 
@@ -199,7 +199,7 @@ For assembly or republication, use the steps below to produce the edition and it
 10. When the assembled publication claims accepted-source integration or continuity with its predecessor, use `E.4.PFIP` for that comparison.
 
     For whole-FPF adequacy, use `E.2.DA` over the scoped FPF object and declared use. Use `E.21` for individual pattern bodies, `E.9.DA` for a DRR, and `E.4.DPF.DA` only for DPF or local-framework packages.
-11. For first entry and reader-facing exposure, use `E.11` and `E.17`. Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
+11. For first entry use `E.11`, for a source-backed presentation `E.17`. Can the reader actually get the required expression in time (`E.24.PUB`)? Keep the Readme and ToC concise enough for entry. Develop the Architectural Reference enough to explain the whole and the connections needed to select, combine and adapt its contributions. Definitions and separately selectable Methods retain their subject-pattern owners.
 12. In the FPF Readme, Architectural Reference, and ToC, state the reader and use they serve, which first-principles structures they foreground, what they deliberately coarsen, abstract, omit, or defer, and where the reader returns for subject-pattern detail.
 
     Use `E.11.PFP` for the common publication-form structure. Preserve the product-declared compact opening, put the direct Readme/Architectural Reference route before the logical pattern index, and keep source paths, digests, machine identity blocks, candidate records, and build instructions outside reader front matter.
@@ -220,18 +220,18 @@ Choose the pattern for your question:
 | "How do we author a domain or local framework grounded in FPF?" | `E.4.DPF` |
 | "Is this DPF package good enough for one declared domain or local use?" | `E.4.DPF.DA` |
 | "Is this individual pattern body good enough?" | `E.21` |
-| "How do new users find and read FPF?" | `E.11` and `E.17` |
+| "How do new users find and read FPF?" | `E.11.FIND` for a reader starting with a task. `E.11` for the design of the entry, `E.17` for the presentation, `E.24.PUB` for availability. |
 | "Which changes to Core and its readers' other sources should reach them together?" | [§4.1](07-e-4-fpf---fpf-edition-assembly-publication-forms-carriers-an.md#e4fpf41---which-changes-belong-in-one-fpf-release) |
 
 #### E.4.FPF:4.1 - Which changes belong in one FPF release?
 
-**Start with the last edition the recipient can use.** Follow a question from its entry in Core, a Reference or a domain pattern to the first choice that would change. What must a reader learn together to make and justify that choice? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns) separately from the publication units.
+**What would change for the reader?** Start with the last edition the recipient can use. For a new use, start with the question and the proposed entry. Follow the question through Core, a Reference or a domain pattern to the first difference in what the reader could find, explain, choose or do. What must they learn together to reach and justify that result? Which earlier terms, passages and addresses can still supply it? Derive the [dependencies in the language](22-e-8-ml---construct-a-pattern-language-for-connected-methods.md#e8ml431---can-i-move-an-explanation-out-of-two-patterns) separately from the publication units.
 
 For instance, this pattern directs authors to a way to divide a release. A Reference can point to the same method from the question of moving an explanation. A reader with that entry and an older Core lacking the method needs a compatible Core, an accessible equivalent or a way to recover both from one identified edition. The new Core can serve an author who starts here before the Reference changes. If discovery from the Reference is part of the promise, supply that entry as well.
 
-One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. Check the combinations the access routes actually expose, including retained copies when supported. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Recheck the choice from the affected entry in the resulting edition.
+One assembled Core can carry several independently useful changes. Conversely a Core and a separate Reference published together can reach an agent through different snapshots. From each entry follow the reader’s links and searches. Which edition can they get at each step? Include retained copies where supported. If an update can reach one source first, try the new entry with the old destination and the old entry with the new destination wherever those pairings are possible. Check the combinations the routes can actually supply. Preserve an earlier entry through the transition, identify the compatible sources together or limit the claim to the combinations provided. Check from each affected entry in the resulting edition that the reader can still reach and justify the intended result.
 
-Use [C.32.MWA §4.3.1](../09-part-c---kernel-extension-specifications/84-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
+Use [C.32.MWA §4.3.1](../09-part-c---kernel-extension-specifications/87-c-32-mwa---synthesize-an-architecture-account-of-methods-and.md#c32mwa431---what-can-practitioners-adopt-separately) to compare a staged transition with a joint release. Include the use gained before the next change and the burden of supporting each intermediate edition. Keep a correction urgent for its own readers eligible for early release. The rebuildability record identifies what an edition contains. The reason to issue that much together comes from the use it enables and the alternatives forgone.
 
 ### E.4.FPF:5 - Archetypal Grounding
 
@@ -346,7 +346,7 @@ The current practical-entry declaration and the internal FPF quality, dependency
 - **Builds on:** `E.2` Pillars through `E.2.DA` for whole-FPF adequacy.
 - **Coordinates with:** `E.4.PFR` §3.1 to compare two passages that appear to define the same relation. State the relation directly. Only add a reusable relation, edition, dependency, publication, access, deprecation, or supersession record when a named maintenance task needs one.
 - **Coordinates with:** `E.4.DPF` and `E.4.DPF.DA` as sibling patterns for domain and local frameworks, not as FPF-level substitutes.
-- **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11`, `E.17` for first entry, projection, and publication or access use.
+- **Coordinates with:** `E.11.PFP` for the common framework publication form and with `E.11` for first entry, `E.17` for projection and `E.24.PUB` for publication and access.
 - **Coordinates with:** `G.2`, `G.11`, `C.33`, `C.34`, and `C.35` for source, currentness, structural preservation, and admission of generated or discovered results for architecture use.
 - **Coordinates with:** `E.21`, `E.22`, `E.23`, and `E.9.DA` when individual pattern quality, evaluation framing, improvement loops, or DRR adequacy provide evidence for FPF-level changes.
 

@@ -6,7 +6,7 @@
 
 ### FIN.1:0 - Use this when
 
-A request such as “can we afford this?” or “is this good for the group?” admits several financial answers. Identify the choice the receiver faces, the paying or benefiting corporation, the horizon and the constraints before choosing a calculation. If these are already sufficient, enter the needed financial method directly.
+A request such as “can we afford this?” or “is this good for the group?” admits several financial answers. Identify the finding the recipient needs or the choice they face, the paying or benefiting corporation, the horizon and the constraints before choosing a calculation. If these are already sufficient, enter the needed financial method directly.
 
 ### FIN.1:1 - Problem frame
 
@@ -29,7 +29,7 @@ If the action, alternatives, parties and comparison basis are already adequate, 
 #### FIN.1:4.1 - Turn the request into an answerable choice
 
 
-Begin with the action that someone could take, refuse, change or postpone. “Can we afford the acquisition?” may ask whether its value exceeds the price, whether payment can be made at closing, whether debt service can be sustained afterward, or whether the commitment would crowd out a better use. Those questions need connected answers, but none answers all the others. Recover which choice the receiver faces and what result could change it.
+Start with the requested finding or the action someone could take, refuse, change or postpone. If the request is vague, follow the proposed transaction with the recipient from the first commitment to the last payment. If there is no proposal yet, start with what the recipient wants to do or establish. Trace which payments, claims or opportunities it depends on and when. Identify what they must establish along the way and what would rule out the proposal or change the terms they seek. One binding constraint can rule out a proposal on its present terms. Where several limits apply, check that one and the same alternative meets them together. For instance, “Can we afford the acquisition?” may concern value relative to price, payment at closing, subsequent debt service or a better use the purchase would displace. If the buyer can change the terms, check what changes in each answer the buyer needs.
 
 Identify the alternatives the decision maker can actually choose. Include continuing without the proposal when that course is permitted and workable. A baseline for measuring consequences can describe what would happen without an action even where existing obligations rule out choosing that course. An alternative should describe enough action to have consequences: “build” needs a scope and timing; “wait” needs a way to retain access; “do nothing” may still require maintenance, contractual payments or eventual closure. Do not make the proposed action look attractive by comparing it with a fictitious frozen business. FIN.6 constructs incremental project cash against the feasible baseline; FIN.8 develops decisions that can change after information arrives; FIN.9 compares whole combinations.
 
@@ -101,7 +101,7 @@ A shareholder-value question can omit effects on creditors, employees or counter
 
 ### FIN.1:7 - Conformance Checklist
 
-Can a second practitioner identify the proposed action, receiver, entities, claim perspective, dates, currency, baseline and binding conditions? If an institutional question remains open, is it specific enough to obtain a useful answer? Does the conclusion preserve the difference between advice, decision and performance?
+Who needs the result and for what purpose? Which entities would act and whose interests are being assessed? Can another practitioner identify the proposed action, the relevant claims, dates, currency, baseline and binding conditions? A benchmark can serve to measure a difference even if nobody can choose it. For a choice, which alternatives are attainable and by what criterion will the recipient compare them? Is any unresolved institutional question specific enough to obtain a useful answer? Does the conclusion distinguish advice, decision and performance?
 
 ### FIN.1:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -7,9 +7,9 @@
 
 Use this pattern when participants must coordinate continuing Work but act from stale, partial, conflicting, differently authorized, or differently grained accounts of the same operating subjects. Typical cues are “we need one source of truth”, a control room with no claim provenance, a board that hides field state, a case handoff that loses the next decision, or a dashboard whose users cannot tell what they may change.
 
-The first useful move is to use or repair the account needed by one participant decision:
+Take one decision a participant must make. Establish which jobs and commitments it concerns and which claims they can rely on, for what period and on what evidence (§4.1):
 
-> For subjects `S` and commitments `C`, current claims `Q` at horizons `T` have support `E`, with the provenance and uncertainty needed by this decision. Preserve any consequential disagreement, missing condition, access or decision authority, next action and condition for updating the account.
+> For example, the next shift needs confirmation of rig access for the test we promised today. The owner confirmed the morning booking. If the test slips to the afternoon, check access again before starting. Preserve any consequential disagreement, missing condition, access or decision authority, next action and condition for updating the account.
 
 Participants can coordinate from different screens and can retain a material disagreement. Each needs the subjects, claims, evidence, permissions and next decisions relevant to its Work.
 
@@ -50,7 +50,7 @@ The opposite failure stores every record and overwhelms users. Important gaps, c
 | Force | Tension |
 | --- | --- |
 | Speed | Participants need a quick current view, while rushed aggregation can erase provenance and uncertainty. |
-| Several horizons | Field control, incident response, release, provider change, and finance update at unlike rates. |
+| Planning ahead and revising | A long booking may need immediate revision. A fresh observation can arrive too late to change even the next assignment. |
 | Several participants | Participants need different views and permissions, while divergence can hide conflicting claims. |
 | Continuing Work | Handoffs and interruptions require recoverability, while an account cannot guarantee capability or performance. |
 | Disagreement | Teams want one answer, while preserving a qualified conflict can be safer than premature consensus. |
@@ -69,7 +69,7 @@ Maintain the account each participant needs for the decision at hand. Identify w
 5. **Show material disagreements and gaps.** Where claims conflict, preserve their grounds and the decision they affect. Identify any missing observation or specialist result, stale evidence or uncertainty about authority that limits the decision.
 6. **Recover applicable permissions and authority.** For a restricted access, account change or operating decision, establish who may act, on what and under which conditions. Preserve the existing basis when current. Keep assignment, capability, responsibility, permission and authority separate. A factual observation can support a state claim without itself granting permission to alter that state or a commitment.
 7. **State next decisions and permissible Work.** Name what is enabled, blocked, awaiting evidence, or returned to a specialist; include the condition and participant that can advance it.
-8. **Use a suitable view for each participant.** Use a sufficient current representation or develop the one the action needs. Preserve subject identity and claim correspondence; show what the view omits and where claims conflict, and provide a return to the owning account. Do not require one screen.
+8. **Use a suitable view for each participant.** Start from the decision and try it with what the participant can see. If the same display could call for incompatible actions, work back to the missing information or an available source. Keep an adequate view. Preserve subject identity and claim correspondence; show what the view omits and where claims conflict, and provide a return to the owning account. Do not require one screen.
 9. **Qualify a selected control view.** Relate its depicted observation and intervention to the actual participants, evidence and authority. Obtain stronger control claims, such as stability or rate adequacy, from their direct analysis; the picture cannot supply them.
 10. **Assess interruption and handoff when they matter to the work.** Use `A.15.8` for the general Work or WorkPlan performance-configuration question. Establish whether the next participant can recover the question, current claims and evidence, permissions, next Work and stop from what will be available. A known loss of required information can already rule out a handoff. Reuse an adequate previous performance or arrange a representative handoff when it would settle the open question or is itself due.
 11. **Keep the account current for its use.** Identify the source or event that changes a relied-on claim and how affected participants will receive the update. Specify cadence, expiry, supersession or conflict handling where the claim or its use requires them. Reopen only the affected claim, view or decision.
@@ -106,7 +106,7 @@ The weekly release decision uses a small account rather than one status board:
 | `ProviderChange-P8` changes model-artifact access after the current window. | Contract and technical-access records disagree on effective date. | Resolve the access relation or choose the supported incumbent route. |
 | Weekly evidenced-release commitment is at risk. | Incident, test, provider, and release claims have different horizons and authority. The account displays the relation without collapsing them into one status. | Release, hold, rollback, narrow, or renegotiate only through the corresponding authority and evidence. |
 
-The product-side control view separately represents `FieldTelemetryObserver-O4`, `DeployedController-C17`, plant `FieldPumpInstallation-P4`, `FieldModeSupervisor-S1`, and their direct relations where supported. The operating-supervision view represents reports from `PumpWorks-ControlServiceOps` and constraints returned by `ReleaseSupervisorTeam-S2`. Qualify each timing claim needed for the decision: the rates at issue are sub-second product control, minute-to-hour field observation, daily incident triage, weekly release, and slower provider change.
+The product-side control view separately represents `FieldTelemetryObserver-O4`, `DeployedController-C17`, plant `FieldPumpInstallation-P4`, `FieldModeSupervisor-S1`, and their direct relations where supported. The operating-supervision view represents reports from `PumpWorks-ControlServiceOps` and constraints returned by `ReleaseSupervisorTeam-S2`. For a change of shift, which rig hours are already promised, which instructions can still be acted on and when can the new decision take effect? Give the next dispatcher the basis and timing of each claim. An unreported booking and a planned booking that never took effect call for different actions.
 
 For a shift or model-session handoff, the next participant must recover the operating question, five subject claims above, evidence versions, unresolved conflicts, permissions, next permissible Work, and stop. If recovery requires private memory or an unrecorded chat, `A.15.8` returns the exact missing carrier, update/use relation, cue, or support condition. OPS.4 then repairs the operation-specific account claim or view.
 
@@ -152,8 +152,8 @@ The next coordinator cannot open the raw field source. The handoff therefore inc
 | “Latest update wins.” | Apply claim-specific currentness, source reach, conflict, and supersession rules. |
 | “Make everyone agree.” | Preserve qualified disagreement and name the evidence or authority needed for resolution. |
 | “If it is editable, the team owns it.” | Separate access, permission, responsibility, assignment, and decision authority. |
-| “The control room closes the loop.” | Recover the in-life relation sides and rate claims; treat the display as a representation. |
-| “The handoff failed because attention was low.” | Identify the missing subject claim, carrier, update/use relation, cue, permission, or stop. |
+| “The control room closes the loop.” | Trace a report to the decision it informed and the instruction back to the work. Check how often each can change. The display shows only what it was set up to report. |
+| “The handoff failed because attention was low.” | Try resuming with the next shift’s access. Check what changed, where the update went, what would alert the receiver and whether they could act or know when to stop. |
 
 ### OPS.4:9 - Consequences
 
@@ -171,7 +171,7 @@ The question is whether the next participant can act from a current, qualified o
 
 At PumpWorks, a good incident document can already identify I73, its commander, current actions and next handoff. When that account also distinguishes field-observation time from receipt time, laboratory evidence from current installation state, and release authority from document access, it suffices. Sections 4.1–4.3 ask for those distinctions where a recipient’s action or what the recipient can justify depends on them. The residual in section 5.1 is concrete: an expired field claim cannot supply the current evidence required for a live intervention, yet the laboratory results remain usable. A receiver lacking raw-source access needs an effective confirmation or an explicit blocker, not a second copy labelled current.
 
-The extra work is qualifying the few decision-bearing claims, maintaining their different expiry conditions, and testing that the recipient can recover them. Frequent rechecking can itself consume scarce attention and delay response. Use the shortest refresh and handoff arrangement that preserves the decision, keep a qualified unknown instead of fabricating certainty, and reuse the incumbent's document and roles. If those provisions already exist, adding an OPS template would be pure maintenance burden.
+The extra work is qualifying the claims the recipient needs, maintaining their different expiry conditions, and testing that the recipient can recover them. Frequent rechecking can itself consume scarce attention and delay response. Keep the account current and pass on what each participant needs to act and justify the result. Preserve required handoffs and checks. Among adequate arrangements prefer one that costs participants less. State what remains unknown and reuse existing documents and roles where they suffice. If those provisions already exist, adding an OPS template would be pure maintenance burden.
 
 FPF `C.2.1`, `A.15.8`, `A.10` and `C.27.TA` supply account, recovery, evidence and temporal distinctions. [OCEL](https://www.ocel-standard.org/specification/overview/) and object-centric methods help retain different event-object histories, but the use of a log for a current-state claim depends on its meaning, coverage and time. Control relations matter only for an actual observation-and-intervention question. DORA and agent-runtime sources remain bounded software-use comparisons, not a general theory of attention. Reopen this selection when a stronger existing account gives the same recoverable decisions more cheaply, or a failed handoff exposes an omitted claim, permission or source-access condition.
 

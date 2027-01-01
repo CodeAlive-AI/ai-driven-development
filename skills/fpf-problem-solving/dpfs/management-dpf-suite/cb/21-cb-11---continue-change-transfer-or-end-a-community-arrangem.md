@@ -56,7 +56,7 @@ Use CB.10's current account or a bounded inquiry to identify what is worth conti
 
 Follow one consequential use through the contributions it depends on. Check the others for different dependencies and demands they can place on the same contributors at once. A monthly case discussion can depend on a qualified facilitator, permitted case material, access to the venue and a way to return the result. A public guide can depend on a maintainer and a correction route while requiring no continuing meeting.
 
-Use [C.36.RP (FPF C.36.RP:4)](../../../sections/09-part-c---kernel-extension-specifications/139-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
+Use [C.36.RP (FPF C.36.RP:4)](../../../sections/09-part-c---kernel-extension-specifications/154-c-36-rp---sustain-and-renew-shared-ways-of-working.md#c36rp4---solution) when the missing contribution concerns obtaining and using a shared way of working. It locates the gap and compares access, capable help, learning, tools and method development. Retaining a finished answer can leave its interpretation or adaptation unavailable. Obtain the contribution that the later use needs.
 
 Include relationships whose continuation requires willing participation. Ask who wants to remain in contact and through what arrangement. Preserve an available way to reconnect where people agree; do not treat a copied membership list as a renewed relationship.
 
@@ -64,7 +64,7 @@ Retain a worthwhile but not yet used possibility when there is a reason and prop
 
 #### CB.11:4.3 - Compare feasible continuations and endings
 
-Construct alternatives that answer the change at hand. The following forms have different practical consequences:
+For a new aim, start with what participants would like to do, compare it with what the arrangement already supports and try adapting or adding a contribution (CB.1 §4.3). Take each use from §4.2 that the change puts at risk. Try replacing the contribution it would lose, providing it separately to those who need it, or keeping only the uses that still have support. Check what each proposal leaves to settle. The following forms have different practical consequences:
 
 | Alternative | What must become true for it to work |
 | --- | --- |
@@ -79,9 +79,9 @@ Compare benefit, burden, timing and transition loss with the parties affected. I
 
 Separate a promising alternative from a provided one. A person interested in taking over may still lack time, capability or resource permission. Use CB.7 to develop willing organising work and CB.9 to obtain support. If the needed support ends, revise what you can offer and tell people relying on it. For an existing commitment, establish what the parties can still deliver and use the terms of the agreement to settle any change.
 
-[ECO.9 (ECO.9:4)](../../eco/19-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md#eco94---solution) develops a change to economic rules through the practices people can actually perform, including entry, exit, transition burdens and wider dependencies. Use it when those rules are the obstacle. [OCE.14 (OCE.14:4)](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce144---solution) supplies a needed organisational revision.
+[ECO.9 (ECO.9:4)](../../eco/20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md#eco94---solution) develops a change to economic rules through the practices people can actually perform, including entry, exit, transition burdens and wider dependencies. Use it when those rules are the obstacle. [OCE.14 (OCE.14:4)](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce144---solution) supplies a needed organisational revision.
 
-When the effect is uncertain and reversal is practical, try a bounded continuation before committing the whole arrangement. Name the result and burden that will inform the decision, who can stop the trial and what remains available if it fails. A trial must fit the remaining support period.
+Carry out any required trial on the agreed terms. If reversal is practical, consider a bounded trial before a wider commitment. What could it establish in time, and would that justify its cost? If you proceed, plan the trial with the people affected. Name the result and burden that will inform the decision, who can stop the trial and what remains available if it fails. A trial must fit the remaining support period.
 
 #### CB.11:4.4 - Obtain the decision and prepare its practical consequences
 
@@ -101,7 +101,7 @@ Provide the chosen receiver with the contributions their work requires. This can
 
 For a transfer that takes effect on an agreed act, establish that act and its scope. When the order includes a demonstration of capability or continuing service, follow the receiver’s work under the new conditions. An organiser may run a meeting and respond to an access problem. An independent user may find the guide, apply the instruction and obtain a needed correction.
 
-Check what the attempt establishes. If a permission is missing, obtain an access decision. If the receiver cannot interpret the method, provide the explanation or learning they need. If the method is defective, develop it through Core's Method-development family or the domain practice. After a repair, try the affected use again. Keep other usable contributions available.
+Check what the attempt establishes. If a permission is missing, obtain an access decision. If the receiver cannot interpret the method, provide the explanation or learning they need. If the method is defective, develop it through Core's Method-development family or the domain practice. After a repair, check the affected use. Repeat the attempt when required or when it can resolve a remaining question worth the effort. Keep other usable contributions available.
 
 For a platform move, obtain the applicable export, hosting and access conditions, and inspect what the agreement requires at handover. If it requires a functioning service for users, test the functions they need. A transfer of custody can take effect on confirmed delivery under the agreed terms, before the first external request. Navigation, links, search, contribution permissions and private material can behave differently. The practical test concerns the functions people rely on, not just the number of files copied.
 
@@ -192,7 +192,7 @@ A first use can establish a particular performance. For a transfer of responsibi
 | --- | --- |
 | Keep the founder's preferred format because it once worked | Recover current uses and compare feasible arrangements with affected people. |
 | Claim that relationships will survive loss of the platform | Obtain willing contact and activity arrangements and observe their use. |
-| Name a successor without providing time, access or capability | Establish what the successor needs at the agreed transfer. Try the work when a demonstration is due or an unresolved capability matters to the decision. |
+| Name a successor without providing time, access or capability | Establish what the successor needs at the agreed transfer. Give any required demonstration. If capability is uncertain, consider what a trial could establish (§4.3). |
 | Copy every discussion and contact into a new space | Recover permitted uses and transfer only what the receiving arrangement may use. |
 | Treat separation as failure while keeping an unresolved common resource | Allow different purposes and provide terms for the dependency that remains shared. |
 | Preserve every old document as current guidance | Retain useful explanations with their conditions and distinguish an archive from maintained support. |

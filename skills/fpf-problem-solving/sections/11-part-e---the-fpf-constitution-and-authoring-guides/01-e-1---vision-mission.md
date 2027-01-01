@@ -5,7 +5,7 @@
 
 ### E.1:1 - Problem frame
 
-Use this charter when proposing an FPF rule or artifact and deciding whether it serves the framework's purpose. Identify the work the proposal would affect, show which core invariant the rule supports, and state a measurable stakeholder benefit or justify its omission. Use §4's short route and §5.2's worked decision. When the claim also proposes a material realization or physical intervention, apply the separate feasibility branch in §5.1.
+Use this charter when proposing an FPF rule or artifact and deciding whether it serves the framework's purpose. Identify the work the proposal would affect, show which core invariant the rule supports, and state a measurable stakeholder benefit or justify its omission. Use §4's short route. Section 5.2 illustrates the decision. When the claim also proposes a material realization or physical intervention, apply the separate feasibility branch in §5.1.
 
 Engineers, researchers and learners can use FPF to compare claims, reach a decision or implement a change. An organization may use the same grounds to answer a question or act as a whole. A shared vocabulary is useful only where it helps a named use; the charter does not by itself demonstrate improvement over a domain's existing practice.
 
@@ -44,14 +44,14 @@ FPF expresses these shared grounds and reusable contributions through:
 5. three **core invariants** that every artefact must honour
 
    * **Evolvability** — change is expected and governed;
-   * **Cross‑Scale Coherence** — preserve shared distinctions across scales and qualify each part–whole algebra for its subject and the structure it preserves;
+   * **Cross‑Scale Coherence** — keep the shared distinctions when reasoning about a part and its whole. For each rule of composition, identify the kinds of part and whole, what the parts contribute and how they interact. Derive the property of the whole. Show what someone who knows that result can still tell about the parts and how they interact, and which differences the rule hides;
    * **Didactic Transparency** — each element exposes its reasoning path.
 
 Start with one affected use of a proposed rule or artifact. For a claim across uses, apply E.2 §4 to the other uses and the grounds they share.
 
-1. Identify whose work the proposal would change, the decision or action at issue, and the failure it addresses. If the intended benefit is a capability, say who could then do what, with which support.
+1. Identify whose work the proposal would change, the finding, decision or action at issue, and the difficulty it addresses or the opportunity it opens. What would the practitioner do with the proposal that was previously difficult, unreliable or out of reach? If the intended benefit is a capability, say who could then do what, with which support.
 2. For a normative rule, name at least one core invariant and explain the rule's contribution in that use. A copied invariant label is insufficient; if the contribution is unresolved, retain the proposal and return the missing argument or case before treating it as charter-conformant.
-3. State the artifact's intended measurable benefit, its comparison basis and how it could be checked, or the reason a benefit statement is inapplicable. Distinguish an aim or supported prediction from an observed result. Withdraw an unsupported outcome claim or obtain the evidence needed by that claim; do not substitute conformance for benefit.
+3. State the artifact's intended measurable benefit, its comparison basis and how it could be checked, or the reason a benefit statement is inapplicable. To find a measure, try the work with the proposed rule and with a feasible alternative. Find where they first differ for the intended beneficiary. Follow that difference through to the intended benefit. Try counting, timing or otherwise observing what improves and what it costs. Could the reading improve while the intended result gets worse? Distinguish an aim or supported prediction from an observed result. Withdraw an unsupported outcome claim or obtain the evidence needed by that claim; do not substitute conformance for benefit.
 4. Apply only the additional feasibility and lexical conditions that the claim activates. State any remaining gap and the next useful action. A changed benefit basis or invariant argument reopens the affected claim, not unrelated conclusions.
 
 ### E.1:5 - Conformance Checklist
@@ -76,7 +76,7 @@ An in-principle feasibility claim does not assert that production occurred. Work
 
 #### E.1:5.2 - Decide a proposed reuse rule and its benefit
 
-An engineer proposes instruction R1: “Before reusing a result, compare its subject/edition, question/use, relied sources/dependencies and qualification/currentness with this decision. Reuse only if they still answer the concern; reopen the affected question otherwise.” The artifact is a short instruction with that comparison and a filled case.
+An engineer proposes instruction R1: “Trace the earlier conclusion to the subject or edition examined, the use it supported and the grounds it relied on. Follow those grounds back to their sources and other contributions. Compare the earlier subject and edition, question and use, sources and dependencies, and the evidence of validity and currentness with what this decision requires. Reuse the result for the parts of this decision those grounds still support. Reopen the question where they fail or may no longer hold.” The artifact is a short instruction with that comparison and a filled case.
 
 R1 supports **Didactic Transparency** by making the reason for reuse or reopening inspectable, and **Evolvability** by identifying which changed premise reopens the result. Its intended measurable benefit for the engineer is fewer invalid reuse decisions than the simpler rule “reuse the result with the same label.” The scope of the following evidence is only this stipulated desk comparison:
 

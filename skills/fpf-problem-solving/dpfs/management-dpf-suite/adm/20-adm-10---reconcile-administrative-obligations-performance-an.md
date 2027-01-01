@@ -38,6 +38,8 @@ A handler may treat missing evidence as a reason to repeat a payment. The record
 
 ### ADM.10:4 - Solution
 
+*What was owed, to whom and by when? → Which records concern the same act? → What does that act count for under the agreed terms? → What might already have happened without our knowing? → What could still happen, even after the deadline? → Which correction or further provision is warranted, and who can authorize it? → What would show what the recipient received?*
+
 #### ADM.10:4.1 - Fix the obligation and the question being answered
 
 Identify who owes what to whom, for which subject, quantity or usable condition, purpose and relevant time. Recover the operative agreement, decision or rule and its actual fulfillment condition. Include a change, suspension, allocation or permitted offset only when it matters to this obligation.
@@ -48,15 +50,15 @@ If the fulfillment rule is unavailable or disputed, use a sufficient existing de
 
 #### ADM.10:4.2 - Align the claims before comparing them
 
-Recover what each record asserts and what evidence supports actual performance. Establish event identity and participant correspondence through ADM.4 when needed. Use [SIE.4 through SIE.6][SIE] for an unresolved source-meaning or identity question.
+Recover what each record asserts and what evidence supports actual performance. Establish event identity and participant correspondence through ADM.4 when needed. Use [SIE.2](../../engineering-dpf-suite/sie/22-sie-2---recover-and-qualify-source-semantics-and-authority.md) for an unresolved meaning within a source and [SIE.4](../../engineering-dpf-suite/sie/24-sie-4---judge-cross-source-correspondences-and-their-permitt.md) through [SIE.6](../../engineering-dpf-suite/sie/26-sie-6---fuse-source-qualified-claims-without-erasing-conflic.md) for correspondence, identity or the conclusion the records support together.
 
-Match quantities, units, direction, gross or net basis, allocation, observation time and coverage where those distinctions can change the conclusion. A debit from the payer and a credit to the recipient may be different observations of a transfer. Two identical amounts may instead belong to two different transfers.
+Match quantities, units, direction, gross or net basis, allocation, observation time and coverage where those distinctions can change the conclusion. Could several entries describe one act, or identical entries describe separate acts? Use the evidence that links the entries to those acts. For each matching consistent with the evidence, count each effect once under §4.3. If no matching fits, resolve the conflict before relying on the records. Compare the resulting totals. If they differ, retain a bound respected by every possible matching or seek evidence that rules out the alternatives that matter (§5.2).
 
 [OPS.15][OPS] supplies comparison of observations for matching subjects and bases when that operational comparison is needed. It does not determine the obligation's fulfillment rule. Once the claims are adequately aligned, compare the observations on that basis.
 
 #### ADM.10:4.3 - Apply the fulfillment rule to established performance
 
-Determine which evidenced effects satisfy which part of the obligation under the supplied rule. Keep the actual event, evidence of it and institutional consequence distinct. A later report can improve knowledge of an earlier credit without making the credit occur on the report date.
+Determine which evidenced effects satisfy which part of the obligation under the supplied rule. Establish when performance took place, when it took effect under the rule and when each participant could know of it. Apply the rule first with the evidence available to each participant at the time. Then add later evidence for that same period and report which earlier events you can now establish (§5.1).
 
 Use the following distinctions where they affect the reconciliation or the next action:
 
@@ -74,9 +76,22 @@ A known fulfilled part and an uncertain remainder can coexist. Report each with 
 
 When correction of a recording defect is required and performance is adequately evidenced, use the authorized correction procedure and retain the needed connection to the original event and prior account. Correcting a description does not undo or repeat the historical action. If the governing rule gives a recording act a constitutive effect, apply that rule explicitly.
 
-What remains due at the cutoff? What could existing instructions still deliver? Choose a way to complete performance that neither duplicates nor disrupts their effect. For a divisible payment, deduct possible pending credits from the outstanding amount to find how much is free for a new instruction. Protect it against concurrent approvals. Establish who may act (ADM.8) and how to obtain the result (ADM.9). Permission to edit a case record alone gives no authority to issue payment or amend the obligation.
+What was still due at the cutoff? What could earlier instructions already have delivered without a report? What could they still deliver? Choose a way to complete performance without duplicating or disrupting their effect.
 
-For an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider when that result is missing. Reconcile any effect already obtained. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve that uncertainty. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
+**How much can we add?** Suppose we owe an exact quantity by a deadline, with no excess allowed even later. Count deliveries as nonnegative amounts in the same units that add without reversals. We can deliver one additional amount in full by the deadline without affecting earlier instructions. Under the agreed terms, how much has already counted towards timely fulfillment? For a financial obligation, establish [how much the events discharge](../../fdm/12-fdm-4---establish-what-a-financial-action-changed.md#fdm444---derive-the-effect-and-remaining-position). Deduct the confirmed part once. Call the remainder `R`. Trace each earlier instruction from its issue. Check what the provider could have done between reports and what it can still do under its terms. Combine those possibilities only where the instructions, balances and any shared limits permit them together. In each such history count the other deliveries under earlier instructions, including those that may already have occurred without a report and those still to come, even if assured. Include any excess. Establish that at least one history fits. Adding the most each instruction could deliver can combine incompatible histories.
+
+* **How much is free for a further instruction?** From `R` subtract the greatest possible total of those other deliveries, including late ones. This gives the most we can add without risking an excess. If the result is negative, even adding nothing may leave an excess.
+* **How much do we need in time?** From `R` subtract the least those deliveries can supply by the deadline. Any smaller addition risks a shortfall. Use [the time of the effect, even if the report comes later](../../fdm/12-fdm-4---establish-what-a-financial-action-changed.md#fdm443---establish-what-actually-occurred).
+
+Use [tight bounds](../../../sections/04-first-principles-framework-architectural-reference/16-fpf-reference-16---big-fpf-storylines.md#fpfreference1610---control-as-a-connected-transdisciplinary-construction) if either extreme need not be attained. For **exact fulfillment**, try working back from a proposed addition `x ≥ 0`. The other deliveries must supply exactly `R − x` by the deadline and nothing later. So one addition settles the quantity in every possible history exactly when those deliveries have the same total in all of them, that total is at most `R` and all of it arrives on time. Subtract that common total from `R` to find the addition. We may still be unsure which instruction did the work.
+
+Check that the amount is permitted and deliverable. Reserve it against concurrent approvals. For a service that cannot be divided, check the available whole alternatives. Establish who may act (ADM.8) and how to obtain the result (ADM.9). Permission to edit a case record alone gives no authority to issue payment or amend the obligation.
+
+**Would confirmation help?** First test each history on its own. A positive amount arriving late makes the addition needed by the deadline too large for the final balance, even with perfect information (§5.1). Could we bring the delivery forward, stop it or replace the instruction? Establish the effect of any change before counting on it. Where deliveries can be reversed or the new action affects earlier ones, follow each proposed course through the deadline and any later effects.
+
+If each history permits one exact addition, who must fix the amount? Use what that party can learn by the time it must choose. Include the possibility of no reply. Histories still possible together must require the same amount. Otherwise one decision would have to supply two amounts. Agreement suffices if the party can choose and deliver that amount in time. If the issuer can authorize a provider to decide, check the mandate on what the issuer knows and the amount on what the provider will know. Check earlier reservations, instructions and approvals together across the outcomes they must serve. See [C.43 §4.2](../../../sections/09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4342---build-the-account-of-the-situation-needed-for-the-choice) when the obligation allows a range.
+
+If the task requires establishing an unknown earlier effect, use applicable evidence about the same attempt or seek it through the provider. Reconcile any effect already established. Hold only the action that could duplicate a pending or uncertain effect. Establish how to resolve any uncertainty that still matters. Once an earlier instruction can no longer take effect, use the authorized continuation for its unfulfilled part.
 
 Resolve a dispute about the obligation or its interpretation from an applicable rule or existing authorized decision when that settles it. Use ADM.6 for the question still requiring a competent decision. The reconciliation cannot settle that dispute by choosing one participant's preferred record.
 
@@ -84,7 +99,7 @@ Resolve a dispute about the obligation or its interpretation from an applicable 
 
 Give the participants the bounded conclusion, material basis and any unresolved difference. Retain each participant's correct account and explain its correspondence where a common event is used.
 
-A small case may finish with a short note: the named obligation was fulfilled by the confirmed effect at the relevant time, and the record has been corrected by the authorized handler. An unresolved case needs the precise missing claim, any source or authority able to resolve it, and the conclusion or action that depends on it.
+When the account is settled, a brief statement can identify the obligation, the effect that fulfilled it, the time and any authorized correction to the record. For an unresolved case state the precise missing claim, any source or authority able to resolve it, and the conclusion or action that depends on it.
 
 Reopen only the affected conclusion when new evidence, a corrected meaning, a valid changed obligation or a relevant effective-time fact arrives.
 
@@ -96,18 +111,25 @@ Organization P owes supplier Q 1,000 units for invoice I. The supplied terms say
 
 Evidence confirms a 600-unit credit to that account. A second instruction for 400 units was issued, but its effect is unknown. The case record says “paid 1,000” because both instructions were sent.
 
-The confirmed 600 discharges that portion under the supplied terms. Issuing the second instruction establishes the attempt. Let the amount actually credited from it be x, from 0 to 400 units. The outstanding amount is 400 − x. A ceiling of 400 is already established. An exact balance or a decision to issue the remainder calls for grounds about x. Closing the case record supplies no such grounds.
+The confirmed 600 discharges that portion under the supplied terms. Issuing the second instruction establishes the attempt. Let the amount actually credited from it be x, from 0 to 400 units. The outstanding amount is 400 − x. A ceiling of 400 is already established. An exact balance at that time calls for grounds about x. To issue the remainder, also establish what the instruction can still deliver. Closing the case record supplies no such grounds.
 
 For the exact balance, establish how much of the second instruction reached the designated account. A qualified statement of credit tied to this attempt can suffice. If that contribution is missing, the handler uses the original reference to ask the provider. The possible returns have different consequences.
 
 | Provider result | Reconciliation and next action |
 | --- | --- |
 | The 400 was credited to Q's designated account | The supplied terms establish full fulfillment. The authorized handler corrects the account or evidence linkage as needed; there is no remaining payment to issue. |
-| The attempt failed without a credit | The available evidence establishes 400 still outstanding under the stated assumptions. The competent participants arrange the properly authorized remaining provision. |
-| Only 150 of the second instruction was credited | At the cutoff 250 remains. Before issuing any of it check what the earlier instruction could still deliver. Prevent concurrent approvals from committing the same remainder. |
+| The attempt failed without a credit and can no longer take effect | The available evidence establishes 400 still outstanding under the stated assumptions. The competent participants arrange the properly authorized remaining provision. |
+| Exactly 150 of the second instruction had been credited by the cutoff | At the cutoff 250 remained. Before issuing any of it, check for credits since then and for any still to come. Prevent concurrent approvals from committing the same remainder. |
 | The effect still cannot be established | Retain the confirmed 600 and the 400-unit uncertainty. Keep any potentially duplicate payment on hold. Pursue the effect inquiry while an authorized, attainable route remains. |
 
-Suppose the confirmed second credit occurred on 10 September but the provider's report arrived on 12 September. The event time remains 10 September. A report made on 11 September with only the earlier evidence should have stated uncertainty. The later evidence supports a better historical account, not a new credit on 12 September.
+Apply §4.3. Suppose the confirmed second credit occurred on 10 September but the provider's report arrived on 12 September. The event time remains 10 September. A report made on 11 September with only the earlier evidence should have stated uncertainty. The handler can now correct the record to show the credit on the 10th.
+
+Return to the partial credit of 150. P must pay exactly by the due date, with no overpayment even later. Credits are final. Treasury can still arrange one authorized payment by the deadline without affecting the earlier instruction. At the cutoff, `R = 1,000 − 600 − 150 = 250`. The provider now promises just one future credit of 100, on time. Has Q received anything between the cutoff and that promise? If another 100 arrived without a report, exactly 50 would settle the invoice. If nothing arrived, it would take 150. While both histories remain possible for treasury, no fixed amount chosen by treasury guarantees settlement (§4.4).
+
+What if the provider accounts for **the entire period after the cutoff**? In each alternative below, treasury knows what the provider guarantees. The guarantee covers every credit under the earlier instruction since the cutoff, including any made before the reply reaches treasury, and any yet to come.
+
+* **One credit of 100 and no other credit.** Adding more than 150 risks an excess. If the 100 is credited by the deadline, adding 150 in time settles the invoice exactly. If it comes later, P needs 250 by the deadline. That would leave 100 extra after the late credit. Finding out the date can settle which problem we have. In the late case we need a different way to complete the payment.
+* **Either 100 by the deadline or nothing at all, with no late credit in either case.** Treasury needs to add 150 or 250 respectively. When could treasury still complete either payment? Could it tell the outcomes apart in time? Use any report together with treasury’s own evidence. Choose a time that leaves both payments possible. If notice of every failure to credit would have reached treasury by then, silence then tells it to add 150. If both outcomes remain possible whenever treasury could still cover the shortfall, adding 150 avoids overpayment but can leave 100 unpaid. No fixed amount chosen by treasury guarantees exact settlement. Could it authorize the provider to settle the shortfall up to 250? If the provider can establish the final outcome in time, that one instruction works with funds and authority in place for either amount (§4.4).
 
 #### ADM.10:5.2 - Compare debit, credit and fee before deciding fulfillment
 
@@ -115,7 +137,7 @@ In a different case, P's account shows a 1,000-unit debit, while Q's account sho
 
 If the supplied terms require a net 1,000 credit to Q, the 990 credit alone does not establish full performance of that condition. If a different applicable term assigns the fee differently, its competent interpretation determines the institutional consequence. The two record totals cannot choose the term.
 
-Likewise, a 1,000-unit receipt allocated to another invoice cannot automatically close I. The handler needs the actual allocation basis and authority before applying the receipt to this obligation.
+A receipt of 1,000 allocated to another invoice cannot by itself close I. Establish the allocation rule and authority. In a separate case two instructions for 100 each concern I and one for 100 concerns J. Each successful transfer credits 100 to the invoice named in the instruction. Two succeeded and one for I failed definitively. Whichever instruction for I succeeded, we can credit 100 to each invoice (§4.2).
 
 ### ADM.10:6 - Bias-Annotation
 

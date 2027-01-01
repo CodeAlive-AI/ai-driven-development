@@ -29,7 +29,7 @@
 Use `A.15.7` first when ongoing Work still needs the next action to be chosen from current facts within a domain Method. Enter `C.24` only after that action is fixed and tool or service calls must be planned. A call plan is neither the situation-responsive decision nor proof that the chosen action was performed.
 
 
-Once the action is fixed, **what will the performer still be able to do after each call?** Plan the Methods, order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). Keep generation, selection among open options, execution and scoring with their own Methods.
+Once the action is fixed, **what can you still do after each call?** Plan the Methods, their order, budget and stopping conditions. Return a `CallPlan` or the result of a route probe (`CheckpointReturn`). If the price of a call changes, [which other routes become possible](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2442---bounded-scout-or-probe-cycle)?
 
 #### C.24:0.1 - What goes wrong if missed
 
@@ -63,7 +63,7 @@ Otherwise work backwards to admitted Methods and their inputs, then forwards to 
 
 #### C.24:0.4 - First output
 
-The first useful output is one of these:
+Give the plan or the result of a bounded probe below. If you cannot yet give either, state what is missing or which decision has reopened (§4.1).
 
 ```text
 CallPlan:
@@ -155,7 +155,7 @@ There is no catch-all `ATC.PolicyRef`. When a constraint branch is current, cite
 
 #### C.24:4.1 - Owned planning operations
 
-C.24 owns only planning and replanning:
+C.24 covers planning and replanning. The signatures below describe successful returns. If no route is established, report the obstacle and its reach (step 4).
 
 ```text
 planCalls(
@@ -184,9 +184,13 @@ To construct the route, use the backward construction and forward check in `OPS.
 3. **Check forwards from the available inputs.** Follow a proposed output to the operation that uses it, and follow jointly required contributions to the condition they establish. Check consequential units, scope, access, timing and other use conditions. Reconcile shared resources and applicable budget. Elapsed time is not the sum of resource expenditure when calls overlap. Reuse established interface and performance bounds where adequate. Check whether the proposed calls and their connections supply the entire result promised to the recipient. If a call only prepares the input for delivery or acceptance, include the work still needed and its time and entry conditions in the plan.
 4. **Return the route or the unresolved question.** Give the order, including safe parallelism, the results needed at each handover, shared resources and stop or replan conditions. If this route fails, try another available source or order. How far does the obstacle reach? Rule out the action only if the grounds cover the alternatives. If the action changes, apply §0.4.
 
+**Who needs to know while the route can still change?** Trace what proposing, reserving and calling would each commit, including capacity other work would lose. Bring the consequences back to the planner and to anyone whose earlier choice is needed ([C.43 §4.1.1](146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality)). If their response changes the route or another commitment, work out the consequences again from what is now committed. Keep this projection available for comparison with what happens. A report of execution needs the grounds in ATC-5.
+
 **Work back through a check.** What will the authorized chooser know before the next commitment? Group cases by that information, including silence or delay. For a guarantee, find a continuation the chooser can select for the whole group. It may branch again when a later observation permits. Test it in the state the check will leave in each case (C.40.JF:4.3–4.4). Repeat at earlier choices with one common preparation until the answers diverge (C.43:4.3). A permitted stop can protect equipment while leaving the order unfilled. If observing or interrupting competes with doing the work, try moving the observation, saving its result or changing who responds (C.44:4.4).
 
-**What must I observe before it is lost?** For example, read a label before a wash removes it. For a finite set of required one-off checks, draw an arrow from each check to every other one that would make it impossible. Include other fixed precedence requirements. Suppose these are the only restrictions, each check stays possible until a blocking action, and the observations remain usable together. Put any check with no incoming arrow next on the plan. Remove it and its arrows and repeat. If checks remain and none can come first, following predecessors must reach a cycle. No order works. Change the tests or means. If the order exists, also check what must survive for delivery. No permutation can deliver an intact specimen after a destructive test on that sole specimen.
+For a serial route with time `T` left, pair the time to get and act on each possible reply with the time its continuation requires. Include review, permission and entry exactly once. Each pair must fit in `T`. A uniform allowance for the check and decision is `T` less a sufficient bound on the remaining work across replies. Exceeding that allowance can still fit when the slower replies leave less work. Use the joint bounds before rejecting the route. If a reply can fail to arrive, derive when to stop waiting from the time needed to act without it.
+
+**What must I observe before it is lost?** For a finite set of required one-off checks, draw an arrow from each check to every other one that would make it impossible. Add fixed precedence requirements. Suppose these are the only restrictions. Each check stays possible until a blocking action and the results remain usable together. Put any check with no incoming arrow next. Remove it and its arrows and repeat. If checks remain but none can come first, following predecessors must reach a cycle. No order works. Change the tests or means. Also check what must survive for delivery. If every permitted order destroys it, change the route or [revisit what was commissioned](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c245---archetypal-grounding).
 
 **How much must be free before the call?** For one stock of interchangeable units, suppose calls run in sequence. A call requires `h` initially free units to cover its peak and leaves `d` unavailable throughout the remaining work, `0 ≤ d ≤ h`. More free units cannot hurt. If the rest needs `k` free units, start with
 
@@ -194,25 +198,31 @@ To construct the route, use the backward construction and forward check in `OPS.
 
 The first term lets the call run. The second leaves at least `k` after release. Work back from the last call, including delivery. For alternative outcomes of one plan take the largest requirement, pairing each outcome's depletion with its own remaining work. Exact needs give a minimum for that plan. Safe upper bounds give sufficient provision. Falling short of a bound can leave feasibility open.
 
-For example, a diagnostic needs eight free blocks and retains one for its report. A smaller diagnostic needs five and retains four. Both give the same usable answer. If a repair needs five more blocks, the routes need eight and nine respectively. With eight free, only the first works. For a repair needing one, the requirements are eight and five. **A lower diagnostic peak can leave less room for repair when more capacity stays occupied.** To compare substitutes across many repairs, use the two extremes in C.25:18.2.
+**Which call leaves room for the next?** A lower peak can cost more overall if more remains in use. Check the two terms above. To compare substitutes over a range of continuations, [find the extremes that can decide the comparison](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c25182---narrow-slice-versus-whole-family). If the peak is manageable but retention rules out the route, [what could we recover later](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2442---bounded-scout-or-probe-cycle)?
 
 **Can you change the order?** If all calls are required, independent and freely reorderable with fixed pairs, put the largest release `h − d` first, then the next largest. To see why, take adjacent calls A and B. Let A release more. Putting A last needs at least both depletions plus A's release. Putting A first needs at most that amount and leaves the same stock afterwards. Swapping inverted neighbours therefore justifies one sort. This shortcut does not apply across dependencies, overlapping calls or changes to the subject that alter later requirements. Reconstruct the feasible continuations there.
 
 
 #### C.24:4.2 - Bounded scout or probe cycle
 
-First try the interface description, provider or existing observations. **Before spending the enactment budget**, compare going ahead with the continuations the scout could actually open (§4.1, C.11:4.2.2). Include obtaining the answer, interpreting it, any adoption decision and what the test consumes or changes. Reserve mandatory checks. For an optional check, specify what finding could change the route and whether that gain warrants the cost and risk (C.11.DUA:4.2). Where testing consumes the last usable specimen, can the operation on the specimen itself supply the reading?
+First try the interface description, provider or existing observations. **Before spending the enactment budget**, compare going ahead with the continuations the probe could open (§4.1, C.11:4.2.2). Include interpretation, adoption and what the probe consumes or changes. Could the operation itself supply the observation? Reserve mandatory checks. For an optional check, what finding could change the route, its warranted use or the grounds you can give for it? Would the gain [justify the cost and risk](24-c-11-dua---make-advice-and-evidence-demands-worth-their-burd.md#c11dua42---compare-attainable-inquiry-with-its-receiving-value)?
 
 - If another probe could still change which option survives the `OptionSet`, the budget remains a C.11 probe budget and planning returns there.
 - If changed live facts or domain-Method limits could change an A.15.7 action, return there instead.
 - If a commission or prescription ceases to apply, establish whether the action still has a sufficient basis. When it reopens, return to its responsible holder before committing further resources.
-- If the action or option remains fixed and only route shape or rollout order is uncertain, the probe uses enactment budget and its checkpoint belongs here.
+- If the action or option remains fixed and the uncertainty concerns the route, rollout order or grounds for using that route, the probe uses enactment budget and its checkpoint belongs here.
 
 A `commitTrigger` names the condition for using a specified plan. If the holder reserved adoption, return the evidence and recommendation for that decision. If the holder adopted a conditional route earlier, check that the decision remains in force and all conditions hold. State which applies. Establish permission at work entry. Apply E.16-S1.A where autonomy limits govern.
 
-**When a call gets cheaper**, price the same routes again. Then ask who could change what gets computed, kept or requested. Suppose the repair in §4.1 needs only the verdict and a full report is due afterwards. If the five-block test keeps one block until the repair frees its five and regeneration then needs five free blocks, six initially free blocks suffice, down from nine. Include the extra cost and delay. Can the performer obtain the inputs, version, state and rights to recover the required content? A fresh run can give a useful new answer while leaving what happened in the original run unknown.
+**When a call gets cheaper**, price the same routes again. Then ask who can change what is requested, computed, retained or repeated. Which possibilities were set aside because the call cost too much? Reconsider them even if the current plan still works. Hold the commissioned result fixed. Take a proposed change to that result back to whoever can authorise it.
 
-If a new Method is needed, return for development and admission (C.40:4.2, A.3.1). Give the developer the rejected route and what ruled it out. Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
+**How cheap would the call have to be?** For a fixed plan and a single price per call, subtract all other costs from the budget on each possible course of execution. Divide the remainder by the number of chargeable calls on that course. For a guarantee meet every such limit. Where no chargeable call is made the other costs must fit on their own. This assumes the price alone changes. With fixed fees, discounts or shared calls, use the actual charge for the whole course. Recheck the other limits ([§5](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c245---archetypal-grounding)).
+
+**Can I defer producing part of the answer?** Separate what the next operation needs from what a later recipient requires. What could I release now and recover after peak demand? Include the inputs, rights, version and state needed for recovery. Compare both orders by [§4.1](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2441---owned-planning-operations), charging the recovery time and cost. A fresh run can give a usable new answer while leaving the original outcome unknown. If the job requires that earlier observation, establish how to recover it.
+
+**When the plan fails, what needs changing?** Recover the instruction and the state reached. Would the intended calls, correctly executed, have supplied what was ordered? Could the performer identify the right operation and inputs at the time? Check what actually ran and whether the result reached its next use (ATC-5). At a departure from the plan, what could the performer recognise and still change? Revise from the state left by the attempt. If repetition could break a commitment, hold the repeat. Use a receipt, a status check tied to that request or evidence of the effect itself to establish what has already taken effect and what the provider could still do. Acceptance alone can leave both open. While the effect remains uncertain, look for a permitted route that works in all remaining cases, including partial completion, a late success or no reply (§4.1).
+
+When no admitted route fits, return the rejected choices and the binding constraint. Did [selection discard a usable route](122-c-40---develop-branching-search-from-reusable-material.md#c404210---where-did-an-option-disappear-and-how-could-we-get-it-back)? If each situation admits a route but you cannot tell which to take, [design a probe that leaves a usable route for each possible reply](106-c-39-inv---invent-a-method.md#c39inv431---how-could-i-make-the-difference-observable). If even full knowledge leaves a situation without a route, [work out what operation could connect a reachable start to a feasible finish](106-c-39-inv---invent-a-method.md#c39inv441---what-would-a-new-operation-have-to-do). Submit any new Method for admission (A.3.1). Reuse recorded answers under a new order where their validity carries over. Obtain missing grounds where the old order stopped early or the new one changes what is observed.
 
 #### C.24:4.3 - Planning laws
 
@@ -230,7 +240,7 @@ If comparable evidence is absent, stop the empirical preference; do not invent a
 
 **ATC-4 — Keep live-pool exploration declared.** Cite a C.19 `PoolPolicyResult` only while treatment of that still-live pool constrains this plan. Cite its exact `EmitterPolicy` only when the plan uses that profile; then record `explore_share`, including `0` when the current profile explicitly plans none. Do not fabricate either ref after the fixed action or option has made pool treatment irrelevant, and do not silently turn illumination or novelty telemetry into a decision criterion.
 
-**ATC-5 — Follow an answer into use.** For a claim of execution establish the dated call, performer, enacted Method, interval and containing System (A.15.1). To establish use, follow the answer. Who chose the test, representation and rule? Who implemented it in the tool? What ran where? Which answer reached the decision in time? Who applied the rule, assigned the action and carried it out? A controller can use a reading and keep its setting. A disconnected input can leave the same setting. Check the active input path and the rule actually applied. For replay retain the relevant plan, budget change, permitted inputs and outputs, description edition and G.6 trace reference. A trace alone cannot establish these facts.
+**ATC-5 — Follow an answer into use.** For a claim of execution establish the dated call, performer, enacted Method, interval and containing System (A.15.1). To establish use, follow the answer. Who chose the test, representation and rule? Who implemented it in the tool? What ran where? Which answer reached the decision in time? Who applied the rule, assigned the action and carried it out? An unchanged output can hide both use and non-use. Check the active input path and the rule applied ([§5](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c245---archetypal-grounding)). For replay retain the relevant plan, budget change, permitted inputs and outputs, description edition and G.6 trace reference. A trace alone cannot establish these facts.
 
 **ATC-6 — Add assurance only for a named use.** When a planning or rollout decision depends on assurance, name the target claim and use, then cite the B.3 result with its basis, disposition, limits, and reopen condition. No policy label or confidence level substitutes for that result.
 
@@ -238,7 +248,7 @@ If comparable evidence is absent, stop the empirical preference; do not invent a
 
 #### C.24:4.4 - Policy and comparison branches
 
-Add only the branch that still constrains this plan:
+Include all and only the constraints still in force. Check that the route can meet them together:
 
 ```text
 CallPlan optional branch fields:
@@ -292,7 +302,19 @@ An existing plan in ordinary prose can suffice. Include material dependencies, c
 
 #### C.24:4.7 - Closure and worked cases
 
-Close as a `CallPlan` when route order and budgeted enactment are the current question. After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+When asked for a plan, return a `CallPlan` with an order and budgeted route that can complete the specified action within its applicable limits, or report what prevents you from offering one (§4.1). After a bounded route probe, state in the `CheckpointReturn` whether to probe again, stop, use a previously adopted route whose conditions now hold, or seek the still-required adoption decision. When the action reopens, return to the commission or the corresponding domain prescription, A.15.7 or C.11 decision. Use the applicable neighbouring pattern when pool treatment, selector declaration, readiness, execution or publication becomes the question.
+
+### C.24:5 - Archetypal Grounding
+
+**What does a cheaper call make possible?** In [C.25 §5](47-c-25---q-bundle-express-a-quality-claim-as-one-characteristi.md#c255---archetypal-grounding) the smaller diagnostic peaks at five blocks and retains four. The repair needs five more. With only six blocks available, retaining the report leaves the team three blocks short even if the provider waives the fee. The other diagnostic peaks at eight blocks and cannot finish within the allowance.
+
+The repair needs only the verdict. The full report is due afterwards. The provider offers a version of the smaller diagnostic that still peaks at five blocks. Assume one block preserves the verdict and all state needed to regenerate the report. The repair releases all five blocks before regeneration, which needs five free blocks. With six, the team can now perform all three operations ([§4.1](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2441---owned-planning-operations)).
+
+Each diagnostic or regeneration costs the same fee. Other costs total one credit and the budget is five. Both calls fit at a fee of at most two credits each. A fall from three to two opens this route if the report still arrives in time and satisfies the order. Merely repricing the old plan would miss it ([§4.2](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2442---bounded-scout-or-probe-cycle)).
+
+**Can the observation wait?** Read a specimen’s label before washing removes it. If a required test consumes the only specimen and delivery calls for that specimen intact, reading first saves the observation but leaves the order impossible by that route.
+
+**Did the reading reach the decision?** A controller keeps its setting both with a reading inside the tolerance and with its input disconnected. For the earlier run, trace which value, if any, reached the active decision rule and when it was sampled. Check whether the comparison with the limit governed the setting. A controller might use a stored reading after disconnection or make that comparison only for a display. Check the active mode and timing. If only the unchanged setting survives, leave both explanations open. A new trial can settle how it responds now ([ATC-5](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2443---planning-laws)).
 
 **Domain-prescribed action before Work.**
 
@@ -336,7 +358,7 @@ CallPlan:
   nextPlannedAction = check_entry_permission_before_inspection
 ```
 
-If the repair agent runs the tests and the maintainer reads the failure and orders a change, establish those contributions separately (ATC-5).
+The agent reports a failed test. If the agent ran the wrong test, check how it matched the intended operation to an entry in the current catalogue. If the intended test ran, did the maintainer see the failure and order a change? Establish each contribution ([ATC-5](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2443---planning-laws)). If the failure reveals an assumption the plan needs, [replan from the changed repository](46-c-24---plan-tool-or-service-calls-for-a-fixed-action.md#c2442---bounded-scout-or-probe-cycle).
 
 
 **Constructing a route from a fixed result.**
@@ -345,9 +367,9 @@ The team has accepted a one-off order to deliver this week's report and obtain t
 
 Work backwards from acceptance. The four calls prepare the report in at most 10 minutes. Their outputs establish that it can be ready to send. The recipient also provides an admitted submission Method. Under its stated conditions it delivers a conforming report and returns the recipient's acceptance within 2 minutes including any preparation and handovers. The intended performer has access, the receiver is available for the full interval, and the prepared report meets its entry conditions. The five-call plan therefore fits the 12-minute budget. The time bound warrants adopting the plan under the stated conditions. To close the actual job by its deadline, establish when this recipient accepted this report. Acceptance after the deadline means the commissioned job finished late. Delivery itself may have been on time. An undated acceptance can establish receipt and acceptance while leaving timeliness open.
 
-If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the team can promise timely submission on that basis. A deadline for recipient acceptance still depends on what happens after queuing.
+If the export already supplies compatible timestamps, the remaining calls fit in 9 minutes. If the submission service promises only to queue the file within 2 minutes, the time budget covers entry into the queue on those terms. Check which event the order counts as delivery. For any later delivery or acceptance, include the remaining steps and their times before promising to meet the deadline.
 
-If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. A changed report requirement returns to the action basis before replanning.
+If the timestamp unit or week boundary is missing, recover that interface or receiving condition from its authoritative source. The magnitude of sample numbers does not establish a unit. If the recipient now needs a different report, check what the order still covers before replanning. A change in the export format alone may call for a different conversion under the same order.
 
 **Unfamiliar route.**
 
@@ -421,19 +443,24 @@ Tool use becomes inspectable before execution: the result shows what fixed the a
 
 ### C.24:10 - Rationale and current practice
 
-The planning comparisons below date from August 2026. Revisit them when evidence changes which route, feedback or replanning work is worthwhile. For the stock calculation, compare the following analytical results.
+A cheaper call can leave the chosen route infeasible yet make a different order feasible. Track what the operation returns and what the next one can still use. An end result can conceal whether the route was adequate, whether the intended call ran and whether anyone could respond to a surprise.
+
+### C.24:11 - SoTA-Echoing
+
+**Which calls can we afford together and what should we change after a failure?**
 
 | Contribution | Adopted, adapted, or rejected move | Boundary and trade-off |
 | --- | --- | --- |
-| [Hoffmann, Das and Weng, resource analysis](https://www.cs.cmu.edu/~janh/papers/HoffmannDW17.pdf#page=5) and [Gottschau et al., budget and return](https://arxiv.org/pdf/1905.13740#page=5) | Adapt sequential composition and ordering to what must remain after a call (§4.1). | The sorting argument here covers freely reorderable calls with nonnegative depletion. The chooser still needs a route compatible with the observations. |
-| ToolPlanner, EMNLP 2024, [ToolPlanner: A Tool Augmented LLM for Multi Granularity Instructions with Path Planning and Feedback](https://aclanthology.org/2024.emnlp-main.1018/) | **Adopt:** keep path planning, feedback, and replanning explicit instead of hiding them inside one call loop. | The gain is replayable route revision; the cost is a plan object. The LLM benchmark does not define universal FPF objects. |
-| PlanningArena, ACL 2025, [PlanningArena: A Modular Benchmark for Multidimensional Evaluation of Planning and Tool Learning](https://aclanthology.org/2025.acl-long.1499/) | **Adapt:** check tool selection, reasoning, user-input interpretation, and execution-relevant constraints separately instead of treating one aggregate score as plan quality. | Its scenarios do not set universal weights or safety limits. C.24 keeps only the dimensions that change this plan or checkpoint. |
-| IBM Research, ECAI 2025, [From Grounding to Planning: Benchmarking Bottlenecks in Web Agents](https://research.ibm.com/publications/from-grounding-to-planning-benchmarking-bottlenecks-in-web-agents) | **Retain:** keep route grounding distinct from plan quality, but reject the claim that planning is always the dominant bottleneck. | This preserves a cheap diagnostic split without hard-coding a web-agent bottleneck order. |
-| Aghzal et al., 2026 preprint, [Why Do LLM-based Web Agents Fail? A Hierarchical Planning Perspective](https://arxiv.org/abs/2603.14248) | **Adopt:** separate high-level planning, low-level execution, and replanning; a sound plan does not excuse failed grounding or adaptive control. | The result makes the IBM split conditional. It does not make every web-agent layer mandatory in a known fixed route. |
-| DeepPlanning, ACL 2026, [DeepPlanning: Benchmarking Long-Horizon Agentic Planning with Verifiable Constraints](https://aclanthology.org/2026.acl-long.335/) | **Adapt:** retain global budgets, dependencies, or safe parallelism when material, and use the bounded scout and checkpoint cycle for information needed before commitment. | Long-horizon benchmarks expose degradation and efficiency trade-offs, but their task schemas do not belong in every ordinary call plan. |
+| [Hoffmann, Das and Weng, operational cost semantics, p. 5](https://www.cs.cmu.edu/~janh/papers/HoffmannDW17.pdf#page=5) and [Gottschau et al., Observation 6](https://arxiv.org/pdf/1905.13740#page=5) | Adapt the peak and release calculation to a call and the work still due (§4.1). | Sorting by release here assumes free order and nonnegative depletion. Recompute for dependencies or competing uses. |
+| [PyTorch, selective activation checkpointing](https://pytorch.org/blog/activation-checkpointing-techniques/) | Adapt the choice between retaining a value and recomputing it. In §4.2 reopen that choice when the price changes. | Reproduction costs time and may depend on state or access no longer available. An order for evidence of a past event may rule it out. |
+| [Wu et al., ToolPlanner](https://aclanthology.org/2024.emnlp-main.1018/), EMNLP 2024 | Adapt the separate checks on task completion and following the instruction (§§4.0–4.2). | Their training feedback leaves open who may adopt a revised plan during work. |
+| [Zheng et al., PlanningArena](https://aclanthology.org/2025.acl-long.1499/), ACL 2025 | Adapt the separation of instruction interpretation, tool selection and reasoning to locate the first failed connection (§4.2). | Simulated applications expose different failures. They supply no priorities for this user. |
+| [IBM Research, From Grounding to Planning](https://research.ibm.com/publications/from-grounding-to-planning-benchmarking-bottlenecks-in-web-agents), ECAI 2025 | In Mind2Web experiments planning was the larger obstacle. Adopt the separate test of what the plan would achieve (§4.2). | Do not assume the same ordering of difficulties on a live service. |
+| [Aghzal et al., Why Do LLM-based Web Agents Fail?](https://arxiv.org/abs/2603.14248), 2026 preprint, §§2–3 | Low-level execution limited their agents on Mind2Web-Live. Check the actual operation and scope for recovery separately (§§4.2–4.3). | Different tasks and interventions leave the cause of a local failure open. |
+| [DeepPlanning](https://aclanthology.org/2026.acl-long.335/), ACL 2026 | Adapt the joint treatment of acquiring information, local constraints and the budget for the whole task. Test what remains possible after a probe (§§4.1–4.2). | Weigh an optional probe’s contribution to the plan or its justification against cost, delay and risk. Keep required checks. |
 | `C.19.1` current scale-comparison sources and method | **Adopt conditionally:** use Bitter-Lesson pressure only with the probe and a named bearer, scale window, evidence, cost, safety, and uncertainty. | Generality is not a winner by label; local policy and waiver stay separate from empirical comparison. |
 
-These contributions distinguish route grounding, plan quality, execution and replanning. Keep only fields that change the route, stop, reliance or replay. Reconsider the plan when new knowledge changes one of those decisions; another benchmark alone need not change an adequate plan.
+Reopen the route when a changed instruction, interface, price, outcome or ability to recover can change the next choice. In the route description, keep only information that affects planning, stopping, reliance or replay.
 
 ### C.24:12 - Relations
 

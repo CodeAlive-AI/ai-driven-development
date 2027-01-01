@@ -29,7 +29,7 @@ To answer the inquiry,
 1. name the question, subject, relevant population, place, period and intended use,
 2. identify the work, methods, participants, artifacts and events that the records concern,
 3. connect each finding to its source and limits,
-4. compare plausible histories where the available evidence permits different explanations that matter,
+4. compare plausible histories where the available evidence permits different explanations that matter (for a shared feature, use §3.4 to check who could have learnt it from whom in time and consider a common source or independent responses to similar constraints),
 5. identify any embodied, performative, technical or present-use evidence still needed, and
 6. return the historical finding or its bearing on the choice in question.
 
@@ -96,7 +96,7 @@ For a broad question such as the history of tango, identify the people, relation
 
 #### MDPE.18:3.2 - Identify source objects and world-side subjects
 
-For every relied-on source, ask:
+Take the passage you rely on. Trace it through any captions, edits and copies to the occasion it claims to document. Look for the programme, recording context, participants’ accounts and terms of use. Where the trail ends, distinguish what the surviving copy shows from what it says about an earlier event. Ask the following about the sources that matter.
 
 - Is the source a recording, testimony, method description, notation, event record, dataset, instrument, publication or another kind of object?
 - Which participant, work, method, performance, artifact, event or population does it concern?
@@ -131,9 +131,9 @@ Identify the aspect of lineage the question concerns. Relevant histories can inc
 - name, institutionalization, or publication line; or
 - population transmission and continuation.
 
-Could the later performer have learnt this feature from the proposed source in time? What traces distinguish borrowing from a shared predecessor or an independent response to the same constraint? Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
+Date the proposed source and the performer’s use of the feature. Trace contact, lessons or circulating copies before that use. Look for earlier versions on both sides. A correction appearing after a shared lesson may point to borrowing. Check whether an earlier teacher already taught it to both or the same physical limit might have prompted each to make it independently. Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
 
-Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question.
+Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question. For an inquiry into how an identified method changed and who took up a feature from whom, use [RMP.11](../rmp/42-rmp-11---explain-method-history-with-discriminating-evidence.md).
 
 #### MDPE.18:3.5 - Establish what surviving sources reveal about the practice
 
@@ -230,7 +230,7 @@ Check the source’s identity, the passage or item used, the conditions under wh
 
 | Failure | Repair |
 | --- | --- |
-| “The video preserves the dance.” | Identify the movement, sound or other relations the recording preserves and the particular claim it still cannot support, if any. |
+| “The video preserves the dance.” | Try reconstructing the passage from this recording. If the same view fits different pressures or cues, look for evidence from those partners at that time, and keep any finding the record already supports (§4.4). |
 | “The score contains the performance Method.” | Identify what the notation prescribes, any account of how to perform it, and, if the question concerns an actual performance, what the evidence shows about how the performer realized that notation. |
 | “The founder's story is the lineage.” | Attribute the account to the founder. Compare other supported relations and traits when they matter to the historical question or subsequent use. |
 | “The archive proves the practice is alive.” | Separate the survival of an archive from the work it documents. Use `MDPE.19` to assess actual reproduction when continuation is the question. |

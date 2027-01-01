@@ -9,4 +9,4 @@ For the combination being used, ask:
 - Do the connected contributions agree on the situation, timing, admissible variation and required consequence?
 - Does a restriction, ambiguity or approximation still permit the proposed use? If the question changes, which part must be reconsidered?
 
-A small use may already have these answers in one body and its worked argument. Carry that answer forward. Seek an additional check or observation when its result can change the decision enough to justify the cost, using C.11.DUA.
+A small use may already have these answers in one body and its worked argument. Carry that answer forward. Carry out any required checks. For an optional observation or check, weigh what it could add to the answer, its grounds or the decision against the work it would take (C.11.DUA §4.2).

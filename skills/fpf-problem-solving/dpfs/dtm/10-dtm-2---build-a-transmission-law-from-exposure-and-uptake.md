@@ -60,6 +60,8 @@ Track those who have yet to adopt. If, in each of n periods, the conditional pro
 
 When uptake needs reinforcement, use the relevant history: distinct supporting neighbours, repeated successful demonstrations, trust, resource availability or a shared commitment. Give repeated and independent sources the effects supported by the case. Repetition may cease to add information, and another contact can discourage uptake.
 
+For a threshold, group the possible histories by whether they reach it. Within each group add the probabilities of mutually exclusive histories, weighting each by the probability of uptake given that history to predict uptake. To predict only whether the threshold is reached, sum the probabilities of the qualifying histories alone. For a fixed number of independent yes-or-no opportunities with equal probability, all sequences with the same count have equal probability. Multiply the probability of one such sequence by the number of ways to place its successes.
+
 For an eligible recipient, the first-use hazard h gives probability approximately hΔt in a short interval Δt. At constant h with no other exit this gives 1−exp(−hΔt). A competing exit shortens the opportunity. With only uptake and one competing exit, constant hazards h and d per unit time and h+d positive, the probability of uptake by t is the probability of leaving eligibility times the share leaving through uptake, `(1−exp(−(h+d)t)) h/(h+d)`.
 
 To construct the population flow, count the eligible recipients once. In an illustrative fixed population of N participants, with fraction f already using the variant, homogeneous mixing may support an eligible recipient's hazard h=βf. Then:
@@ -76,7 +78,7 @@ If competing variants or mechanisms could explain the same uptake, retain those 
 
 #### DTM.2:4.4 - Describe what the recipient obtains
 
-After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Keep the change conditional on the source, receiving conditions and chosen event.
+After determining uptake, specify whether the recipient preserves, reconstructs or combines variants. Compare what reached the recipient with what they took up or could reconstruct on the assumptions of the model. To distinguish two procedures in use, try a task on which they call for different moves. Check what the instructions or a helper supplied before attributing a revision to the learner. State which source, circumstances of reception and event your account of the change covers.
 
 For discrete alternatives let K(i|j) be the probability that uptake from source variant j yields recipient variant i. Include an unclassified outcome whenever it is possible, or restrict both K and the incoming flows to classified uptake. Each source column sums to one. With accepted flows, failure before uptake has already reduced those flows. Include refusal in K only if starting instead from encounters before acceptance.
 
@@ -90,7 +92,7 @@ This does not require copying fidelity or a fixed biological analogue. A revised
 
 #### DTM.2:4.5 - Connect observation and further transmission
 
-State which observed records estimate each event or term. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
+Trace a recorded view or attempt to what triggered the entry. Check who could have made it, whether retries create more entries and which attempts could go unrecorded. State which records support each count or estimate. A download can identify access, a trial can identify attempted execution, and an independently checked result can support a performance claim. None automatically supplies the next event.
 
 If uptake changes the recipient's ability or incentive to transmit, hand that dependence to DTM.3. If recipients stop using the variant, represent that transition separately from failure to adopt. The output is the event account plus the resulting law and its source of uncertainty; it is not a requirement to estimate every possible parameter.
 
@@ -100,9 +102,9 @@ Stop when the law supports the intended comparison. Return to the event path if 
 
 #### DTM.2:5.1 - Transmission can reconstruct the practice
 
-Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Among these first uses, 60% carry A and 40% carry B. The expected flows are 18 and 12.
+Suppose 100 eligible groups face a modeled one-period uptake probability of 0.3. Count one source per first use. Given uptake, suppose the source uses A with probability 0.6 and B with probability 0.4. We expect 30 first uses in all, 18 from A sources and 12 from B sources.
 
-Assume the recipient retains A after an A encounter with probability 0.9, while a B encounter yields A with probability 0.2. The other outcomes yield B. The receiving flows are:
+Among first uses from A, suppose the recipient retains A with probability 0.9. Among first uses from B, the probability of producing A is 0.2. The other outcomes yield B. The receiving flows are:
 
 ~~~text
 A: 0.9 × 18 + 0.2 × 12 = 18.6
@@ -156,7 +158,7 @@ Do not treat every reconstruction as decay. Compare what the new variant enables
 
 **Uptake means copying.** Add the resulting-variant rule after uptake; do not hide it inside a contact count.
 
-**A fitted rate explains the mechanism.** Retain rival mechanisms when they imply different effects of the proposed change.
+**A fitted rate explains the mechanism.** Trace the events behind the rate. Could different chances of reaching each step give the same total (§4.2)? Keep accounts that predict different effects of the proposed change.
 
 ### DTM.2:9 - Consequences
 

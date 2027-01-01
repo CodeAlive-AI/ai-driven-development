@@ -14,7 +14,7 @@ Use this pattern to establish a right under a standing rule or a grant, and to d
 - whether checked actual work supports a `NonViolationFinding@Context`; and
 - whether an incompatible current grant and norm require `PermissionNormConflictFinding@Context`.
 
-**May this beneficiary act here and now?** Identify the rights needed together. A standing rule and the facts it requires can confer a right directly. An existing grant to a class can cover a qualifying member. For a joint right test the parties’ action together (§4.2). Check incompatible norms over the actual overlap, including narrower prohibitions. Use §§4.3–4.6 for findings, grants and their exercise.
+**May this beneficiary act here and now?** Follow the proposed work from preparation through use of the result. Who would do what, where, with whose equipment or material and on whose behalf? Check the rules for each of those actions. Identify the rights needed together. A standing rule and the facts it requires can confer a right directly. An existing grant to a class can cover a qualifying member. For a joint right test the parties’ action together (§4.2). Check incompatible norms over the actual overlap, including narrower prohibitions. Use §§4.3–4.6 for findings, grants and their exercise.
 
 **Not this pattern when.** Use `A.2.8` for one actual bearer's obligation, recommendation-as-duty, or prohibition; `A.2.9` for the communicative work that institutes or revokes a grant; `A.6.B` for L/A/D/E classification; `A.15.5` for work-entry readiness; `A.21` for gate decisions; and `A.15.1` for the identity and result of performed work.
 
@@ -107,7 +107,7 @@ NonViolationFinding@Context <: U.Episteme
   evaluationWorkRef?: WorkRef             # when the account asserts this dated evaluation Work
 ```
 
-For `nonProhibited`, establish that no applicable prohibition bars this use. For `nonViolating`, establish that the Work breached none. Each needs a frame that is current and sufficiently complete for the stated purpose. If coverage is uncertain, the absence finding is `unresolved`. A controlling prohibition can still settle the action. Report an established prohibition or breach under the governing norm. Neither absence finding grants permission.
+For `nonProhibited`, establish that no applicable prohibition bars this use. For `nonViolating`, establish that the Work breached none. Each needs a frame that is current and sufficiently complete for the stated purpose. From the rules governing the participants, action, place and time, trace who could impose restrictions, including temporary ones. Check which sources would show them and whether the sources cover that period, including any amendments. If coverage is uncertain, the absence finding is `unresolved`. A controlling prohibition can still settle the action. Report an established prohibition or breach under the governing norm. Neither absence finding grants permission.
 
 Every `ClaimAddress` in this pattern means the reusable `C.2.1 ClaimAddress`: an exact episteme-edition reference plus an intrinsic claim identity declared by that edition's ClaimGraph. A heading, row number, file location, or printed token is insufficient.
 
@@ -227,7 +227,7 @@ PermissionNormConflictFinding@Context <: U.Episteme
   reopenConditionClaimAddress: ClaimAddress
 ```
 
-Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Permission and an obligation to perform the same action are not automatically in conflict.
+Create the finding only when the grant and current prohibition or commitment concern the same beneficiary/action content, overlapping scope/window, and incompatible practical conclusions. Check that match directly from the two claims and their participants. Identify the step the prohibition bars or the duty the proposed action would prevent the bearer from meeting. If the aim is to finish the job, try another time, location or way of doing that part. Check that the alternative meets the terms of the job and that all necessary rights hold together. It can avoid the conflict while the question about the original action remains open. Permission and an obligation to perform the same action are not automatically in conflict.
 
 An unresolved finding may omit `governingPrecedencePolicyRef` when no governing precedence policy has been identified. Keep the disposition unresolved and retain the missing input and what would reopen the question. A settled finding identifies the governing policy and the applicable rule or independently grounded decision result. For a proposed action, `blockedWorkOrRelianceRef` identifies the action or its WorkPlan under the applicable subject rule; it does not designate a future Work occurrence.
 

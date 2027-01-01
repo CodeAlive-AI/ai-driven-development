@@ -6,15 +6,15 @@
 
 ### NOT.6:1 - Problem frame
 
-**Use this when** different representations support different parts of the work, but a reader cannot reliably combine their results or carry a change between them. A formula can support derivation, a table direct lookup and a diagram recognition of a relationship. Their usefulness together depends on knowing what corresponds and which claims each supplies.
+**Use this when** readers need a reliable way to combine results from several representations or carry changes between them. Use it also when deciding whether keeping several forms in use is worth the work. A formula can support derivation, a table direct lookup and a diagram recognition of a relationship. Their usefulness together depends on knowing what corresponds and which claims each supplies.
 
-Start with one operation that needs contributions from two representations. Identify the objects, quantities or relations those contributions concern. Construct the correspondence, perform the combined operation, then follow one relevant change through it.
+Start with a result that draws on several forms or a change that must carry from one to another. Even if either form can supply the answer, what does each make easier to find or check? Identify the objects, quantities or relations involved. Construct the correspondence, try the combined reading and follow one relevant change through it.
 
 The result is a usable combination: readers can obtain the joined answer, locate a disagreement and update the affected contributions. A discovered incompatibility can instead identify the subject decision that must be made before combining them.
 
 The reader needs the interpretations of the participating representations and the subject relations used to connect them. NOT.2 and NOT.3 supply missing formation and reading rules; NOT.5 supplies a needed translation. A name or explicit correspondence beside the two representations can suffice for a small use.
 
-Keep a single adequate representation when another adds no useful operation. Use NOT.5 for a one-time translation whose target alone supports the remaining work. This method is for continuing joint use, including representations that cannot be fully translated into each other. When different uses of a working method need complementary descriptions, C.37.MP relates the claims those uses require; this construction supplies their notational connections.
+If one form suffices, [weigh what the other saves or helps readers avoid](10-not-1---choose-the-distinctions-and-operations-a-notation-mu.md#not145---compare-the-work-enabled-and-the-work-displaced) against the effort of learning it, switching between forms and keeping them in agreement. Keep just the first form if the gain is too small. Use NOT.5 for a one-time translation whose target alone supports the remaining work. This method is for continuing joint use, including representations that cannot be fully translated into each other. When different uses of a working method need complementary descriptions, C.37.MP relates the claims those uses require; this construction supplies their notational connections.
 
 ### NOT.6:2 - Problem
 
@@ -36,63 +36,69 @@ Forcing all representations into one form can remove the different operations th
 
 ### NOT.6:4 - Solution
 
-**Choose complementary operations → recover referents → construct correspondences → perform a joined reading → propagate the intended change → retain the useful combination.**
+**Decide what each form contributes → recover referents → construct correspondences → perform a joined reading → propagate the intended change → retain the useful combination.**
 
 #### NOT.6:4.1 - Select representations for the operations they support
 
-Name the working question and the contributions needed to answer it. Use each representation for an operation it supports. A table may expose a recorded value, a formula generate values outside the table, and a graph reveal a shape under a declared scale. State what the reader obtains from each.
+Name the working question and the operations required to answer it. For each candidate representation, show what the reader can obtain directly and what they would have to derive. Which of those contributions does the joint task need (§5.1)?
 
-Keep a representation because it adds a needed distinction, constrains a plausible misreading or enables a useful operation. Do not infer a gain merely from using different media. Try the intended combination before expanding it.
+A representation can add a needed distinction, rule out a plausible misreading or make an operation possible. It can also make the same operation easier or more reliable. Try the work with each form alone and with the proposed combination. Which searches, calculations or checks change? Include the work of finding the corresponding entry and keeping it current. A change of medium alone establishes no gain.
 
 The representations can overlap partially. They need not carry every fact or support identical operations. Identify the overlap needed for this use and the information that remains available only in one of them. Use NOT.5's loss and recovery construction when movement between them needs a translation.
 
 #### NOT.6:4.2 - Recover what each sign refers to
 
-For the joined operation, follow the relevant labels, positions and references to their referents. Establish whether two occurrences concern the same thing, different parts or versions of it, or things connected by a model or measurement relation.
+For the joined operation, follow the relevant labels, positions and references back to how they were assigned. Trace a displayed value through its formula to a parameter choice, through a measurement record to the item observed, or through an instruction to the work it prescribes. Establish whether two occurrences concern the same thing, different parts or versions of it, or things connected by a model or measurement relation.
 
 Give the correspondence a form the reader can follow: shared labels with a declared meaning, a small pairing table, a drawn connection or an explicit mapping rule. Use stable identifiers when names or positions can change independently. For a temporary two-item comparison, a direct explanation may be enough.
 
-Include the context that makes the reference determinate. A column named time needs its unit and origin when compared with an axis; a position in a repeated score needs its cycle when several cycles are shown. Distinguish actual, planned and modeled values where they are different claims.
+Include the context that makes a reference determinate. Where a position or value is relative, recover the origin, unit and range in which to read it. To join a table to a plot, match each column to its axis and use the scale and unit on that axis to place or read the point. To match a repeated cue, identify the cycle as well as the position within it. Distinguish actual, planned and modeled values where they make different claims (§§5.2–5.3).
 
 One source item can correspond to several target items, or several items to a summary. Show that multiplicity where it affects the operation. NOT.5 identifies what such a projection loses.
 
 #### NOT.6:4.3 - Construct the relations that let results be combined
 
-Give the reading or construction rule connecting the matched contributions. A formula-to-table relation specifies which inputs generate which cells. A table-to-plot relation specifies axes, units and which cells determine a point. A procedure-to-flow-diagram relation specifies which described actions and conditions each node and connection expresses.
+Give a rule for moving from the contribution in one form to its counterpart in another. Identify the inputs, the relation that supplies the result and the parts of the other form to which it applies. When there is no unique counterpart, keep the possibilities relevant to the next operation (§§5.1–5.3). To use a procedure with a flow diagram, match each instruction to the operation or sequence it describes. Follow inputs and results across the connections, including the conditions on each alternative path. Two uses of the same instruction may consume results from different steps.
 
-Distinguish a derived representation from an independent contribution. Comparing a graph with the table from which it was generated can check the rendering but does not supply an independent observation supporting the table's values. An observed trajectory and a predicted trajectory require the subject correspondence and comparison that relate them; C.29 supplies that modeling use.
+Distinguish a derived representation from an independent contribution. Agreement with its source can test a derivation or rendering. To count it as independent support for the source claim, establish what separate evidence it brings (§5.1). For the correspondence between a prediction and an observation, use C.29.
 
 Decide how a change will be handled. When a value is derived, give its source and transformation. When either side can be edited, give the backward policy or the condition under which a further choice is needed and who can make it. Preserve information that the other representation cannot reconstruct.
 
-For a chain of correspondences, follow the connection through the intermediate representations. If two routes reach what is supposed to be the same result, determine the agreement the work requires. A numerical tolerance can be appropriate for a plot, while an identity-sensitive reference needs the same referent. MATH.18 supplies the mathematical argument when the correspondence compares formal structures.
+For a chain of correspondences, follow the connection through the intermediate representations. If two routes should reach the same result, determine what agreement the work requires. Use the precision available to the next operation. If only a rounded display is available, carry through the values still possible under the rounding rule and the other evidence. Check whether the results agree as closely as that use needs. Where identity matters, follow both routes back to the item and revision (§5.2). MATH.18 supplies the mathematical argument for formal structures.
 
 #### NOT.6:4.4 - Perform the joined operation
 
-Start with the result the recipient needs and trace each required contribution to what it describes. For a lookup this can mean tracing one item through two forms. For an installation plan, a connector drawing may identify a numbered terminal on one unit while a cable schedule identifies a conductor and its two ends. To specify a connection, follow the declared end-to-terminal relation for the compatible unit and cable revisions. A terminal number used on different units can leave the intended end open unless another available reference identifies it. A request for the documented connection can stop at that relation. To report which connection was installed, relate suitable evidence of installation to those same ends. Carry the needed identities and relations across each switch of representation.
+Start with the result the recipient needs. At each change of representation, establish which references identify the same item, which name different items and which relation connects them. Use revisions valid together for this question. If the claim concerns what happened, identify the evidence of work or observation needed in addition to any specification (§5.3).
 
 If the connection exists only in the author's memory, add the missing reference or operation. If the correspondence is clear but the subject inference is missing, obtain that contribution from the subject method or a collaborator.
 
-A contrast can expose an incorrect match. Two rows may share a label while belonging to different batches, units or versions. For a reusable join, establish which identifiers refer to the same thing over the promised range. If a part number is unique only within its batch, use the batch and part number together when those fields have the same meaning on both sides and identify the required part there. If the user needs every part, also establish that the records cover them.
+For a reusable correspondence, vary the context in which each identifier occurs. Can the same label pick out two different items? Find a difference both records supply, such as the unit or production batch. Check that it has the same meaning on both sides or translate between the two conventions. Add it to the label, then check that across the promised range the combined reference picks out the intended item on each side. If no such difference is available, obtain an explicit correspondence or keep the alternatives open. For a required relation between different items, recover that relation separately. Matching names cannot supply it. If every item must be covered, check completeness as well (§5.3).
+
+When matching events, try exchanging the partners in a proposed match. Would the records still fit? Would you change a different item or credit a different action? Look for an identifier, a timing constraint or another participant's record that settles the pairing. Check who can get it before relying on the match. A swap can reveal ambiguity. To rely on an answer, account for every matching still possible and retain what holds across them (§5.4).
 
 For an immediate use, one established match can settle the question when it supplies the only link the recipient still needs. When three or more representations contribute to one result, trace their references to the same item, revision and conditions wherever the inference requires it. Separate successful matches for each pair can concern different items. A shared key with the required scope, or another justified correspondence, can establish all the matches at once. Whether readers can use the arrangement with their usual preparation is a further question for C.2.8.
 
 #### NOT.6:4.5 - Propagate the intended change and expose conflicts
 
-Identify what changed and what the change asks to preserve. Separate an explicit new requirement from values merely retained in an old display. A change to one coefficient can require several table cells to change even if those cells were not directly edited.
+**What did the editor mean to change?** Start from the forms the editor saw, the change they made and any result they requested. An unchanged entry may fix a decision, display a result to recompute or leave a choice open. Which did the editor intend? To find out what turns on the difference, try a revision that would change that entry. Trace the entry to its source. Check what the revised inputs imply and what the editor actually specified. If the scope is still undecided, show how changing just this occurrence and changing its source would affect the other views. The editor may first decide what to keep on seeing the difference. Keep an independent observation as evidence (§§5.1–2).
 
-Follow the affected references and derivations. Recompute dependent contributions or update their correspondence; leave independent information unchanged unless the subject work calls for its revision. If a representation no longer agrees and cannot yet be updated, make that limitation visible before its next joined use.
+The editor may simply have copied the old entry. Try another action that would leave the same display. Where would its consequences differ? Look for evidence at that point in the instruction, the action record or the editor's account (§5.4). A policy may prescribe what to do with an ambiguous edit. To say what the editor intended still takes evidence.
 
-When edits arrive through several representations, combine their requirements and check whether a compatible result exists. The result can be several admissible revisions or a conflict. Do not manufacture a unique update when the supplied constraints leave a choice; use the declared policy or obtain the missing decision.
+Express each established request as conditions on the underlying subject. Keep the revisions that satisfy it, including less preferred ones. If the intent remains open, ask for the missing distinction or take only a step that every remaining reading admits. Check that it leaves the relevant alternatives open. If the same edit could apply to different originals, check that the person making it has an instruction that works for all the originals they cannot distinguish ([C.37.MM §4.4](../../../sections/09-part-c---kernel-extension-specifications/102-c-37-mm---coordinate-related-models-for-use-and-handover.md#c37mm44---reopen-only-the-dependent-conclusions)).
 
-Distinguish changes with the same visible outcome but different meanings. Removing an item from an unfinished-work list can mean completion, cancellation or deletion. The intended action determines which other representations change. A suitable change description can be more informative than comparing two finished displays.
+**Can the edits be made together?** For each view work back to the conditions its request puts on the source (NOT.5 §4.6). Combine those conditions on one source before applying a preference for any single view. Match shared fields by item and revision. A revision must meet them all. A conflict between two preferred updates may disappear if one view admits another update. If the joint conditions are inconsistent and you can decide consistency for each subset, isolate conflicting requirements by testing one requirement at a time and dropping it whenever inconsistency still follows without it. This leaves an irreducible conflict in a finite list of fixed requirements. Other conflicts can involve requirements you set aside. Once removing a requirement would restore consistency, removing it after further deletions would still do so. Before proposing a change, restore the full list. Identify which requests can be revised. Try relaxing one of the conflicting restrictions and check the resulting edit against all the others (§5.1). If another conflict remains, a single change may not suffice. Agree on any amendment with those entitled to make it.
 
-If a model and an observation disagree, return to their governing subject account. Updating the observation to match the model would destroy the independent contribution; changing the model may require a modeling decision. The discrepancy is available if a modeling decision is needed.
+**Apply the choice.** If several joint revisions survive, use the agreed policy or refer the choice to whoever may make it (§4.3). Trace affected references and derivations, revise the correspondence where it has changed and recompute dependent entries. Then read the revised forms together against all the requests. Mark a view that still awaits revision before anyone relies on it. Keep independent contributions unless the subject work warrants their revision.
+
+If a model and an observation disagree, check the object, occasion, conditions and units. Keep the reading and how it was obtained. A new calibration can change the value inferred from it. Return to the subject method to decide what to revise (§5.2).
+
+**Will the next edit still be possible?** Try the next permitted requests from the revised forms. An update that works today can remove a distinction, an editing right or a future choice. For a finite list of choices that can each be reset in any order, one at a time under fixed rules, use [C.37.MM.IE §4.1](../../../sections/09-part-c---kernel-extension-specifications/103-c-37-mm-ie---design-independent-edits-through-related-views.md#c37mmie41---what-must-come-back) to determine which combinations must be reachable, what an updater must know and whether different edit sequences ending at the same settings must restore the same source. If a mark can be rewritten after each edit, [§4.4 of that method](../../../sections/09-part-c---kernel-extension-specifications/103-c-37-mm-ie---design-independent-edits-through-related-views.md#c37mmie44---how-many-values-must-the-editor-remember) shows how to count the values it needs when the editor also knows the current model. For a single reconciliation without that promise, check the present requests against the agreed preservation policy.
 
 #### NOT.6:4.6 - Retain the combination at the needed effort
 
 Keep the participating interpretations, references and change rules available where the joint work happens. For a small construction, shared labels, one mapping rule and a worked change can suffice. Repeated edits or many interdependent elements can justify automated propagation, but the software needs the same declared correspondence and conflict behavior.
 
-Stop when the intended joined operation works and the selected change can be handled or its unresolved decision is located. Remove a representation that adds upkeep without enabling a needed operation. NOT.7 helps redesign a connection that is correct but difficult to use.
+Stop when the intended joined operation works and the selected change can be handled or its unresolved decision is located. Before dropping a form, check that every required use will still be possible, including after the planned changes. If so, drop it when its benefits no longer justify the extra work. NOT.7 helps redesign a connection that is correct but difficult to use.
 
 Reopen the affected correspondence when the subject identity, version, unit, interpretation, reader operation or permitted edit changes. Unaffected representations may remain useful for their own questions even when a particular combined answer is temporarily unavailable.
 
@@ -106,7 +112,11 @@ The formula supports a value outside the table: f(3) = 7. The table supplies dir
 
 Now the user requests f(1) = 4 while keeping the coefficient 2 fixed. The relation `2*1 + b = 4` gives b = 2. Recompute the table as 2, 4, 6 and move the plotted points accordingly; the formula now gives f(3) = 8. The old values at 0 and 2 were earlier derived values, not constraints freezing those points.
 
-If the user also requires f(0) = 1 and f(2) = 5 to remain, the three requested values cannot belong to a line of this form. f(0) fixes b = 1 and hence f(1) = 3. Expose the conflict. Choosing a different model or dropping a requirement changes the mathematical task; silently moving one representation would only hide it.
+If the user also requires f(0) = 1 and f(2) = 5 to remain, the three requests conflict. Try dropping the last. The first sample fixes b = 1 and the middle one requires b = 2. Keep those two as a conflict that neither creates alone. Would relaxing the first sample settle the matter? Return to all three requests. The last sample still forces b = 1. With the slope fixed the user must relax both end values to obtain the new middle value (§4.5).
+
+**Can two views agree even if their first proposals do not?** Start again and now permit the slope to change. The table requires only f(1) = 4. Its editor prefers to keep the slope and proposes 2x + 2. The plot requires only f(2) = 5. Its editor prefers to keep 2x + 1. For a common line ax + b the requirements give a + b = 4 and 2a + b = 5. Hence a = 1 and b = 3. Both displays can use x + 3 if those preferences can yield (§4.5, NOT.5 §4.6).
+
+Suppose the plot's point at (2, 5) instead records an observation. Its presence alone puts no condition on the line. Requiring the new line to pass through it is an additional request. Preserve the point under either decision and label the predicted value separately.
 
 Finally, the three samples alone do not establish the formula for other inputs. Their generating formula is supplied here. If the table instead contains measurements, recover that different status before treating interpolation as a derivation.
 
@@ -118,7 +128,17 @@ The reader can now identify which beam a segment calculation concerns and obtain
 
 An accepted model revision changes B9's adopted length to 2.02 m while keeping twenty equal segments. Update L to 2.02 and recompute the segment length as 0.101 m. The component reference remains B9. A display rounded to hundredths can keep 0.10 if the needed precision remains accessible. Using 0.10 as the segment length in the calculation would still give only 2.00 m.
 
-Suppose instead that 2.02 m is a new observation while the dimension note still describes a nominal 2.00 m design. Those values can coexist. Keep their different meanings and let the modeling work decide whether its adopted L changes. The correspondence does not itself turn an observation into a revised design.
+Suppose instead that 2.02 m is a new measurement of B9. Record the reading and how it was obtained. The nominal length and the length adopted in the model both remain 2.00 m. Each model segment is still 0.100 m. Dividing the measurement by twenty gives 0.101 m, the length a segment would have if the model adopted that measurement. Both results display as 0.10 m to two decimal places. Compare the unrounded lengths. The modeler decides whether to revise L. Keep the original observation in either case.
+
+#### NOT.6:5.3 - Follow a connection across a drawing and a schedule
+
+A connector drawing numbers terminals separately on each unit. Terminal 4 occurs on two units. A cable schedule names both ends of a conductor. A reference to terminal 4 alone still leaves the unit open. The installation plan for the compatible revisions assigns end A of conductor 6 in cable C to terminal 4 on unit U. The drawing and schedule together now identify the requested connection. For a claim about the installation, trace that end on the unit or use an inspection record identifying both the conductor end and the terminal for that installation (§§4.2–4.4). For repeated use include the unit with each terminal number and the cable with each conductor number. If these numbers restart by batch, include the batch on both sides or supply the cross-reference. To check the entire schedule, account for every required end and any conflicting assignment. Finding the one requested end settles only that connection.
+
+#### NOT.6:5.4 - Decide what disappeared from a work list
+
+A job has disappeared from the display of unfinished work. Completion calls for recording the delivered result. Cancellation releases the commitment. Someone could also have deleted the entry in error while the commitment still stands. The display alone settles none of these. Recover the action from the responsible person or a reliable record. Until then the clerk can flag the discrepancy without closing the commitment (§4.5). A log of the deletion establishes which operation removed the row. A signed cancellation instruction tied to that job could establish why it was to be removed. If cancellation was only requested, check whether it took effect before releasing the commitment.
+
+Now two jobs have disappeared. We have one report for each, a completion and a cancellation. Neither carries a job number. Either pairing fits the list. Swapping the reports leaves the count unchanged but changes which customer is due a result. A separate dispatch record tying a delivered result to one job can distinguish the pairings if only the completed job could have generated it. Until then the clerk can report the count of displayed jobs and leave both assignments open.
 
 
 ### NOT.6:6 - Bias-Annotation
@@ -129,15 +149,16 @@ The opposite tendency treats every difference as inconsistency. A nominal dimens
 
 ### NOT.6:7 - Conformance Checklist
 
-When the combination needs checking, ask the questions that can change its use.
+When the combination needs checking, use the questions that bear on the required finding or decision.
 
 - Does each retained representation support a named operation or needed distinction?
 - Can the reader recover the referents and the relation between their occurrences?
 - Are derived values distinguished from independent contributions and different claim kinds?
-- Can the reader obtain the requested result by following the correspondences? For a recurring use, what makes each required match identify the appropriate items, versions and relations throughout its promised range?
+- Can the reader obtain the requested result by following the correspondences? For a recurring use, what makes each required match identify the appropriate items, versions and relations throughout its promised range? Could a different pairing of events fit the records and change the answer?
 - Does a change preserve the requirements of the intended edit rather than every value copied from an earlier display?
-- Are incompatible edits or interpretations exposed at the affected contribution?
-- Can the work stop with the usable combination, without unnecessary synchronized copies?
+- Which evidence distinguishes the intended change from another change with the same appearance? Can the editor select a joint revision and recover the independent observations afterwards?
+- Are incompatible edits or interpretations exposed at the affected contribution? If further edits are promised, are those choices still available?
+- Can the reader stop with the forms that support the work? Which savings or avoided mistakes justify keeping an extra copy in step with the others?
 
 ### NOT.6:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -158,7 +179,7 @@ The connections cost interpretation and upkeep. More automatic propagation can r
 
 ### NOT.6:10 - Architectural Rationale
 
-Complementarity concerns operations, not media count. Two textual forms can support different work, while a text and picture can duplicate the same limited information. The useful whole consists of contributions and the relations through which they can be combined.
+Two textual forms can support different work. A text and a picture can carry the same information yet require different searches for the same answer. The useful whole consists of contributions and the relations through which they can be combined.
 
 Reference and derivation are distinct relations. A variable may represent a quantity of a component; a table value may result from evaluating that variable's formula. Retaining those relations allows a change to reach the right contribution without making the representations or their subjects identical.
 
@@ -168,13 +189,14 @@ Update intention is also content. A finished state can conceal whether an unchan
 
 | Source and contribution | Adoption and limit |
 | --- | --- |
-| Ainsworth, [DeFT: A conceptual framework for considering learning with multiple representations](https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf), 2006, §§3–4 and 7.5 | Use the historical distinction between a representation's task contribution and the effort of relating it to another. It informs :4.1 and :4.4. Linked displays do not by themselves show that a reader has learned the correspondence. |
+| Ainsworth, [DeFT: A conceptual framework for considering learning with multiple representations](https://www.inf.ufpr.br/alexd/REPRESENTACOES_EXTERNAS/Ainsworth_2006.pdf), 2006, §§3–4, 5.1.1 and 7.5 | Use the historical distinction between a representation's task contribution and the effort of relating it to another. Even with the same information, grouping related items can ease a search. In §§4.1 and 4.4 compare that gain with the work of moving between forms. Linked displays do not by themselves show that a reader has learned the correspondence. |
 | Rexigel, Kuhn, Becker and Malone, [The More the Better?](https://link.springer.com/article/10.1007/s10648-024-09958-y), 2024, cognitive-load analysis, discussion and limitations | The synthesis reports benefits in studied STEM settings but also heterogeneous effects, publication-bias concerns and a small underlying basis for some load comparisons. Use this to bound the learning claim in :4.4, not to impose a number of representations or promise a gain for every reader. |
 | Matsuda, Nguyen and Wang, [Lenses for Partially-Specified States](https://link.springer.com/chapter/10.1007/978-3-032-22723-2_2), ESOP 2026, §§1–2 | Adapt their distinction between whole displayed state and update intention into :4.5 and :5.1. Partial constraints can expose a compatible propagation or conflict. Their compositional guarantees depend on the formal construction; the ordinary method here does not confer them on arbitrary manual correspondences. |
+| Daniel Wagner, [Symmetric Edit Lenses](https://www.cis.upenn.edu/~bcpierce/papers/wagner-thesis.pdf#page=166), 2014, discussion of deletion across records | Passing the edit along can preserve information lost in the final displays. In his example even the gesture leaves open how to match the resulting record. In §4.5 use the edit as evidence and distinguish an alignment policy from evidence of intent. |
 
-**Choice of coordination.** A single sufficient representation avoids the effort of maintaining correspondence. Several become useful when their operations contribute to the answer needed. Manual labels and a direct rule can then be enough. Repeated edits across shared information can justify a maintained transformation; the 2026 partial-state approach addresses an important failure of replacing whole views indiscriminately. It also requires a model of update intentions and admissible merging. Choose that added construction when propagation and conflicts matter, rather than adopting it merely because several displays exist.
+**Choice of coordination.** A single sufficient representation avoids the effort of maintaining correspondence. Several can supply different parts of the answer or make a recurring operation easier. Manual labels and a direct rule can then be enough. Repeated edits across shared information can justify a maintained transformation; the 2026 partial-state approach addresses an important failure of replacing whole views indiscriminately. It also requires a model of update intentions and admissible merging. Choose that added construction when propagation and conflicts matter, rather than adopting it merely because several displays exist.
 
-The synthesis retains cognitive and computational contributions at their own scopes: a formally consistent update need not be easy to understand, and an easy comparison need not preserve a user's edit. Reopen the chosen arrangement when a useful operation remains inaccessible, navigation or upkeep outweighs its gain, or a changed edit exposes an inadequate correspondence.
+Check the return in the reader’s hands (§4.4). Formal agreement of the views leaves the work of finding the correspondence, understanding it and using it together. A convenient comparison can still lose an intended edit. Reopen the arrangement if a needed operation is inaccessible, the cost of navigation or upkeep outweighs its gain, or an edit exposes a missing distinction (§4.5).
 
 ### NOT.6:12 - Relations
 

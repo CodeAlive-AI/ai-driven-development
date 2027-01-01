@@ -9,7 +9,7 @@ heuristic, model, simulation result, benchmark result, experiment, prototype tri
 observation, or research paper, but the project has not said what engineering claim the input supports, where
 that support stops, or what the input means for the decision.
 
-What would the project do differently depending on the answer? State the claim it needs about the System, configuration, use and interval. Compare it with what the source established. Which part of the claim does the result support, contradict or leave open? The first useful result is a **bounded engineering claim assessment**. It tells the decision maker how far the project can rely on the result and where a different finding could still affect the choice.
+Trace a proposed action to the conditions it needs. Try allowing one to fail. If that would change what the team could do or justify, state the claim to check about the System, configuration, use and interval. Compare it with what the source established. Which part of the claim does the result support, contradict or leave open? The first useful result is a **bounded engineering claim assessment**. It tells the decision maker how far the project can rely on the result and where a different finding could still affect the choice.
 
 A small reversible choice may need only a sentence linking a claim to its source. A fuller assessment is useful, for example,
 when several evidence bases disagree, the result must survive handoff or delay, automation obscures provenance,
@@ -21,8 +21,8 @@ Use `A.10` directly when ordinary evidence reliance needs no Systems Engineering
 causal, interventional, or counterfactual support; `C.11` when deciding whether one further probe is worth its
 cost before a local choice; and a specialist experimental-design Method for a set or sequence of experiments.
 For an ordinary assessment that must explain an extension or combination, use the inference construction in
-[SYSE.4:4.4](41-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse444---recover-performed-work-direct-results-and-evidence-use) and the combination rules in
-[SYSE.4:4.6](41-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse446---combine-evidence-only-for-the-decision-question), as applied in :4.1.1 below. Their use
+[SYSE.4:4.4](42-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse444---recover-performed-work-direct-results-and-evidence-use) and the combination rules in
+[SYSE.4:4.6](42-syse-4---decide-whether-and-how-to-challenge-an-engineering.md#syse446---combine-evidence-only-for-the-decision-question), as applied in :4.1.1 below. Their use
 here needs no assurance conclusion. Use the wider `SYSE.4` Method when assurance or a release-facing consequence
 is the question. Scientific and specialist practices retain their own research Methods.
 
@@ -35,7 +35,7 @@ relation needed by the engineering claim:
 | --- | --- |
 | research result | An episteme produced or revised by inquiry Work. A paper or another publication carries claims; identify the Agent and inquiry Work separately when their performance matters. |
 | theory, hypothesis, or heuristic | A theory or hypothesis is a claim-bearing episteme proposed for explanation, prediction, or criticism. A heuristic may supply a context-dependent Method or a claim about such a Method for search, diagnosis, or choice. Use either as evidence only through a bounded evidence relation. |
-| model or mathematical lens | A model is a description used for a stated subject, purpose, assumptions, omissions, and validity boundary. A mathematical lens additionally states its correspondence, preserved and lost structure, practical gain, and unsupported inference under `C.29`. The represented subject remains separately identified. |
+| model or mathematical lens | A model is a description used for a stated subject, purpose, assumptions, omissions, and validity boundary. For a mathematical lens (`C.29`), show how a relation in the work is represented and what this lets you derive. Translate the result back to the system. Identify what could differ there without changing the calculation and which inference that leaves open. |
 | simulation | Plain wording that may denote a simulation Method, one dated simulation Work occurrence, or its result. For a relied-on result, identify the Agent, Method, model, Work, inputs, and produced result separately. A simulation result concerns model behavior unless a separate evidence relation supports a physical claim. |
 | experiment, trial, or test | Plain words that may denote reusable Methods or dated evidence-producing Work. An experiment varies selected conditions to distinguish claims; a trial exposes an actual configuration to selected conditions; a test applies a Method and criterion to a named claim. State the Method, Work, and result separately. |
 | verification, validation, or calibration | Plain words that may name a Method, dated Work, comparison, or result claim about a named subject. State that subject, the applied criterion or comparison, and the result. Calibration can improve fit while transfer and future adequacy remain separate questions. |
@@ -53,11 +53,7 @@ Engineering decisions often precede complete knowledge. Models make alternatives
 and trials expose selected parts of reality; operating observations arrive only after use. Each can be valuable
 without supporting the whole decision.
 
-For example, a heat-transfer model can compare storage concepts while saying little about installation error. A
-controller bench can expose timing and interface faults while omitting occupants and seasonal operation. A field
-trial can support one configuration in one environment while leaving rare failures and another variant
-unresolved. A formal proof can establish a property of a formal object while leaving the implementation-to-model
-correspondence unsupported.
+Which uncertainties does each approach leave open? For a decision about a real installation, check how far a formal result applies to the implementation, a simulation represents the installation or a bench test exercises the interactions that matter in service. For field observations, ask which configurations and conditions occurred. Which failures could occur there, and which of them could you detect?
 
 Projects fail in both directions. Scientific or mathematical prestige is promoted to a universal engineering
 law, so “the model says” or “research proves” dictates the design. Or useful partial knowledge is rejected
@@ -66,7 +62,7 @@ current basis, state the material limits on reliance, and show what changes in t
 
 ### SYSE.10:2 - Problem
 
-Use these seven questions to establish what the receiving decision needs from the assessment:
+Follow one claim back to the work that produced its evidence (§4.1). Then trace what that evidence would let the team conclude (§4.1.1). Use these questions to check what the receiving decision still needs.
 
 1. Which decision and alternatives does the assessment inform, and what could its result change or confirm?
 2. What claim about which subject, configuration, environment, use, interval, scale, and criterion is at issue?
@@ -102,9 +98,9 @@ choice.
 
 ### SYSE.10:4 - Solution
 
-Work from the pending decision to the claim that could change it. Then work from the measurements, observations and predictions to the claims they actually support. Where these differ, identify what would connect them. A project can have good grounds for choosing a design while still needing a test on the installed System before it enters service.
+Work from the pending decision to the claim that could change it or its justification. Then work from the measurements, observations and predictions to the claims they actually support. Where these differ, identify what would connect them. A project can have good grounds for choosing a design while still needing a test on the installed System before it enters service.
 
-When considering a further observation, identify what it could settle for that decision. The authorized Agent uses `C.11` to decide whether one more probe is worth pursuing. Use a specialist experimental-design Method to plan a set or sequence of experiments. Assess the findings when they become available.
+When considering a further observation, identify what it could settle for that decision or its justification. Honour any test already required. Where a choice remains, the authorized Agent uses `C.11` to compare available options, including a further probe. Use a specialist experimental-design Method to plan a set or sequence of experiments. Assess the findings when they become available.
 
 #### SYSE.10:4.0.1 - Keep Different Decision Inputs Distinct
 
@@ -117,7 +113,7 @@ separately applies `C.11` and records the choice.
 #### SYSE.10:4.1 - Perform the Move
 
 1. **Name the decision and claim.** State the alternatives, deciding Agent, consequence, needed interval, and
-   claim whose support can change the choice. Bind the claim to a subject, configuration, environment, use,
+   claim whose support can change the choice or its justification. Bind the claim to a subject, configuration, environment, use,
    interval, scale, and criterion.
 2. **Recover the current knowledge basis.** Identify the relevant source epistemes and editions, including
    explanations, hypotheses, heuristics, models, mathematical lenses, observations, accounts of prior Work, and contradictory
@@ -145,7 +141,7 @@ separately applies `C.11` and records the choice.
    affected-System evidence omitted by the original study. Keep an unsupported inference distinct from
    evidence that contradicts the claim.
 8. **Record the assessment and decision effect.** State which claim is supported, contradicted, narrowed or unresolved, how far the project can rely on it and what uncertainty matters. Explain which options this finding rules out, leaves open or makes worth investigating. The deciding Agent uses this assessment with the other grounds for action.
-9. **Decide when to stop or reopen.** State what the current basis settles for this decision and what, if anything, remains unresolved. Record a compatible
+9. **Decide when to stop or reopen.** State what the current basis settles for this decision and what, if anything, remains unresolved. For a prescribed check identify what is required. Where a choice or design is needed, record a compatible
    `C.11` result or specialist experimental-design result when further evidence is chosen. Name the later change
    that would matter, such as a change to a relied-on source, configuration, environment, use, Method, capability,
    observation, or claim.
@@ -162,7 +158,7 @@ do not require the other assurance activities when no assurance claim is being m
 
 **Work backward from the needed claim.** Which conclusion about use does the decision depend on? When a measurement of one part stands for the performance of the whole, ask what could still go wrong for the recipient even if the measured value were ideal. Trace how that property of the part contributes to the result in use. Look for an interaction or operating circumstance that could break it. When an agreement uses the measurement itself for acceptance, apply the agreed rule. A claim about the wider benefit still needs the connection.
 
-Identify which available result addresses each necessary premise or case. For example, an integration decision can depend on both a temperature limit and a limit on compressor restarts. Satisfying one leaves the other to check. When several arguments offer alternative grounds for the same claim, any one sufficient argument can settle it. A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
+Set one source aside. Try to reach the needed claim from what remains. Repeat for each proposed argument, tracing its premises back to any shared observations (§4.6 of SYSE.4). A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
 
 **Follow each contribution forward.** State what its Method and performed Work directly establish under their
 own conditions. Then explain the consequential step to the receiving claim. For a qualified measurement of the
@@ -170,13 +166,9 @@ required quantity under that claim's conditions, comparison with the criterion m
 A sufficient specialist argument can be cited with its applicability and limits; neither a second diagram nor
 a new trial is required.
 
-For an extended claim, establish whether the result applies and explain the grounds or the missing connection. For example, a prediction about an installed controller needs a justified
-correspondence between the model's inputs and the installed configuration. A component limit needs a reason
-that interactions and operating conditions preserve it in the whole System. Follow `A.1.1` for model
-applicability and `C.28` for causal support when those contributions are missing. State which premises have
-support. For a premise used as an assumption, explain why that is allowable here and which inference
-loses support if the assumption is false. An assumption cannot substitute for evidence required by the receiving rule. Unknown units,
-configuration or timing cannot be repaired by relabeling the result.
+**What has to carry over?** For a prediction, compare the inputs, operating conditions and outputs checked against observations with those needed on the installation. What combinations have not been covered? Is the output you rely on the one that was measured? Trace how the remaining differences could affect it. Bound the error they could add, allowing for dependence and counting each source once. Could it put the installation on the other side of the decision limit? If so, seek evidence there, change the model or restrict the claim. For a test with a substitute see [SYSE.11 §4.1.1](34-syse-11---integrate-a-system-for-one-bounded-use.md#syse11411---choose-the-joint-change-and-integration-progression).
+
+When using a component limit, establish what preserves it under the interactions of the whole. Use [A.1.1](../../../sections/05-part-a---kernel-architecture-cluster/04-a-1-1---bounded-model-use-structure-applicability-use-and-ex.md) for model applicability and [C.28](../../../sections/09-part-c---kernel-extension-specifications/56-c-28---causaluse-cal-causal-use-questions-identification-and.md) for causal support. Identify each assumption, why it is admissible here and which inference would fail without it. If acceptance requires evidence of units, timing or configuration, obtain it before relying on the result.
 
 **Explain the join.** Check that the necessary results apply together: the same configuration and operating
 cases, compatible definitions and units, and no omitted interaction on which the conclusion depends. Use the
@@ -192,7 +184,7 @@ Preserve shared premises so that a correction can reach every dependent use.
 
 **Can the project use a narrower result?** A record of past operation can settle what happened then. For future use, identify what the intended installation and operating range have in common with those examined. Which differences could change the outcome? Establish why the result carries over, or limit the conclusion to the cases it covers. If the proposal relies on staying inside a narrower range, how will the participants keep the System there? Where that depends on intervention, check what they could detect in time and whether the System could complete the change before leaving the range (`SYSE.17:4.1`). Check that the recipient can still obtain the intended benefit under the restriction.
 
-Apply the acceptance rule to its subject. For example, a missing certificate at the deadline may permit the recipient to return an offer while the equipment's performance remains unknown. Sections 5.2 and 5.3 show how changing one premise affects the technical conclusion.
+Apply the acceptance rule to what it actually covers. Failure to supply the agreed evidence can settle an acceptance decision while performance remains unknown (§5.3).
 
 #### SYSE.10:4.2 - Record the Result
 
@@ -208,7 +200,7 @@ reliance, record:
 | observations and evidence | Observed occurrence or state, measurement Method and result, uncertainty and interval; the reason it bears on the target claim, consequential extension or joint premises and their grounds; polarity, grounding subject, scope, provenance, relevance window, supported and unsupported use. |
 | criticism | Rival explanations, common assumptions, contradictions, negative results, configuration or implementation mismatch, selection effects, transfer limits, and omitted affected-System evidence. |
 | assessment and decision effect | Supported, contradicted, narrowed, and unresolved claims; reliance limit; any residual uncertainty or material unsupported claims; and what the assessment warrants for the decision, including retaining a sufficient choice. |
-| further evidence and reopen | Stopping reason and later change that reopens the assessment. When further evidence is chosen, the compatible `C.11` or specialist experimental-design result; if that required result is unavailable, name it and the dependent use on hold. |
+| further evidence and reopen | Stopping reason and later change that reopens the assessment. For further evidence, any required check and, where needed, the result of choosing among options (`C.11`) or designing the experiment; if that required result is unavailable, name it and the dependent use on hold. |
 
 The assessment may cite supporting records—for example, model cards, trial reports, measurement records, or
 evidence graphs—instead of copying them. Keep the assessment tied to the receiving decision.
@@ -232,7 +224,7 @@ This example shows how to tell which decision a measurement can support and what
 
 > For the specified controller and plant, will the supply water stay within 40–45 °C and actual compressor restarts remain at least ten minutes apart throughout the selected low-ambient and tariff-response situations?
 
-The project stipulates those criteria for the selected region of the compressor map. To predict room comfort from water temperature the engineers would also need to know how much heat reaches the rooms and how that compares with heat loss. The same water temperature can accompany very different circulation rates. To infer protection from damage they would need evidence that the restart interval is adequate for this compressor and duty. Keep both questions available for the decisions that depend on them.
+The project stipulates those criteria for the selected region of the compressor map. To predict room comfort from water temperature the engineers would also need to know how much heat reaches the rooms and how that compares with heat loss ([SYSE.5 §5](26-syse-5---develop-an-engineered-system-s-functional-organizat.md#syse55---worked-case-heat-pump-plant-control-and-protection)). The same water temperature can accompany very different circulation rates. To infer protection from damage they would need evidence that the restart interval is adequate for this compressor and duty. Keep both questions available for the decisions that depend on them.
 
 The project uses several unlike results:
 
@@ -273,7 +265,9 @@ continuous operating interval without power reset or override of the restart lim
 
 The three timing bounds cover successive intervals from sampling to physical response. They apply together throughout E. Together they limit the age of the state information to **0.9 s** (0.5 + 0.2 + 0.2). This calculation needs no assumption of statistical independence. It meets M17's limit of 1.0 s. With the installation correspondence established, the engineer can use M17's prediction of 40.6–43.6 °C within the 40–45 °C criterion. L4 establishes the ten-minute restart spacing for the same use. The engineer now has grounds for both criteria throughout E.
 
-The engineer can recommend proceeding on these two criteria. If the disputed map region could enter this prediction, resolve the discrepancy or qualify a narrower use before relying on M17. In deciding whether to integrate, the team still has to address the inaccessible recovery action identified by the specialists. If that action is needed in the proposed use, change the access arrangement or show how the plant can recover another way. Keep seasonal reliability, higher storage charge, a different compressor and other installation or maintenance effects open where the decision depends on them. The recommendation relies on the specialist qualifications above. The timing sum answers only the question of state age.
+For a proposed extension of E, suppose the same bounds hold apart from an additional transfer error. There is room for a further fall of 0.6 °C or rise of 1.4 °C, including equality. A bound of ±0.8 °C would settle the upper limit but leave the lower one open. Can a large enough fall coincide with a low enough prediction? Check the joint range before requiring a more accurate model.
+
+For the original envelope E the engineer can recommend proceeding on these two criteria. The proposed extension still needs support. If the disputed map region could enter this prediction, resolve the discrepancy or qualify a narrower use before relying on M17. In deciding whether to integrate, the team still has to address the inaccessible recovery action identified by the specialists. If that action is needed in the proposed use, change the access arrangement or show how the plant can recover another way. Keep seasonal reliability, higher storage charge, a different compressor and other installation or maintenance effects open where the decision depends on them. The recommendation relies on the specialist qualifications above. The timing sum answers only the question of state age.
 
 If an available specialist assessment already supplies this complete inference for the same configuration,
 criteria and E, use that assessment and its limits. Use :4.1.1 for any missing
@@ -332,7 +326,7 @@ the observations that would reopen it.
       affected-System evidence have been sought in proportion to the decision consequence.
 - [ ] The assessment states what is supported, contradicted, narrowed, or unresolved and what that means for the decision;
       it is not treated as authority or acceptance.
-- [ ] The stopping and reopening conditions are stated. If further evidence is chosen, use `C.11` for a local probe
+- [ ] The stopping and reopening conditions are stated. Keep required tests. Where a choice or design remains, use `C.11` to choose a local probe
       or a specialist Method for a set or sequence of experiments.
 
 ### SYSE.10:8 - Common Failures and Repairs
@@ -340,7 +334,7 @@ the observations that would reopen it.
 | Failure | Repair |
 | --- | --- |
 | “Research proves the architecture” | Connect the source claim to the project claim, transfer limits, evidence use, and decision effect; keep the architecture decision separate. |
-| “The model is validated” | State the modeled subject, purpose, configuration, comparison basis, result, uncertainty, unsupported use, and currentness. |
+| “The model is validated” | Compare the intended use and configuration with those checked against observations (§4.1.1). Trace a difference to the quantity the decision needs. Include uncertainty and any change since the check, and state what use remains unsupported. |
 | Treat simulation as physical evidence | Keep model behavior separate from observations of the actual configuration; seek physical evidence only for claims that need it. |
 | Treat test pass as acceptance or release | Separate test Work, criterion result, evidence use, acceptance rule, assurance, permission, and release decision. |
 | Count reports or climb one universal test ladder | Distinguish complementary premises from alternative arguments and copied sources. Explain the joint conditions and domain combination rule; use `C.11` or specialist experimental design only for selected further Work. |
@@ -377,38 +371,14 @@ project, without imposing a temporal sequence.
 
 ### SYSE.10:11 - SoTA and Source Use
 
-**Receiving question.** With the available qualified results in :5, what technical recommendation can the
-engineer return for the two increment criteria, and what changes when the sensor premise changes? Compare a
-specialist assessment centred on credible model prediction with the bounded combination of heterogeneous
-results in :4.1.1. Keep the same configuration, criteria, evidence access and required professional preparation.
+**When does a model prediction suffice?** [Riedmaier, Danquah, Schick and Diermeyer, §§2.5.7–8, 3.3 and 8.1–8.4](https://link.springer.com/article/10.1007/s11831-020-09473-7) distinguish the conditions under which a model was checked from the conditions of application. Use their treatment of interpolation, extrapolation and interacting uncertainties when judging a prediction (§4.1.1).
 
-A serious model-based answer is supplied by Riedmaier, Danquah, Schick and Diermeyer,
-[*Unified Framework and Survey for Model Verification, Validation and Uncertainty Quantification*](https://link.springer.com/article/10.1007/s11831-020-09473-7)
-(published online 2020; journal volume 2021), §§2.5, 3.3 and 8.1–8.4. **Adapt** its use-specific prediction,
-uncertainty treatment and selection among VV&UQ approaches. Validation conditions and application conditions
-may differ; credible prediction must account for that difference. Its approach already has conditional
-applicability and trade-offs. A generic validation label is not the alternative being compared.
-
-| Same receiving conditions | Specialist model-based answer | Assessment through :4.1.1 |
-| --- | --- | --- |
-| An applicable specialist assessment already covers both required criteria and their joint conditions. | Use that complete result and its limits. | Use the same result; another argument or record adds no required contribution. |
-| M17 supplies the temperature prediction while timing, installation and limiter results are separately qualified as in :5.2. | Retain the qualified prediction. The recommendation on both integration criteria also needs the timing and installation evidence and the restart result. A specialist assessment may already supply them. | Reuse those same contributions and construct only the missing join: the 0.9 s bound establishes M17's timing premise, the installation result establishes correspondence, and L4 supplies the result for restart spacing. |
-| The sensor-age premise changes as in :5.3. | Reconsider prediction applicability; the old model result cannot settle the changed claim. | Retain the restart result where its grounds still apply. Give the deciding Agent the unresolved temperature claim and the timing evidence needed to use M17 again. |
-
-**Choice and accepted cost.** Use a sufficient specialist answer directly. Otherwise use this assessment to
-explain the remaining connection between unlike qualified results and the receiving engineering claim. It
-makes a partial technical result, a missing joint premise and their decision effect recoverable without first
-requiring a new model of every contribution. A competent specialist may already provide exactly that argument;
-in that case the answers coincide and a separate account has no demonstrated benefit.
+A specialist assessment may already cover every criterion in the proposed use, including their joint conditions. Use it directly. Otherwise establish which further results the prediction depends on and which claims have independent grounds. A change can invalidate the application of one prediction while leaving the other claim settled (§§5.2–3). This can avoid rebuilding an entire model, but still requires qualified results and a justified way of combining them.
 
 When direct comparative evidence is unavailable and obtaining it would cost more than its value to the decision,
-use qualified expert judgement within the receiving rule. Give its assumptions, status and limits. Retain any unmet evidence requirement.
+use qualified expert judgement within the receiving rule. Give its assumptions, status and limits. Name any claim that still lacks support and limit reliance accordingly. Check the applicable rule or agreement separately for evidence or work still due, even if the judgement settles the choice.
 
-The narrower assessment depends on domain qualification. It does not calculate M17's error
-model, establish the timing bounds or prove L4's behavior. When those results are missing, obtain the applicable
-technical contribution or return the gap. Count its acquisition, specialist access, computation, integration
-and any later maintenance burden whichever assessment form is chosen. The worked comparison explains a
-conditional construction; it supplies no measured project saving or general superiority of one Method.
+Include the costs of obtaining and maintaining the specialist results and of checking the connections. Section 5 assumes qualified prediction, timing and limiter results. It demonstrates the inference, not their qualification or a measured saving in project effort.
 
 Two further source contributions change the stop or the permitted inference:
 
@@ -438,10 +408,10 @@ publication matters when it changes one of these contributions or limits, not me
   Method governs a set or sequence of experiments. An authorized Agent applies the relevant Method in decision
   or experimental-design Work. The Agent assessing available results applies `SYSE.10`. Keep the choice or
   experiment-plan result distinct from the later engineering claim assessment.
-- `A.15.1`, `A.15.2`, `F.6`, and `A.15.PROD` distinguish planned Work, dated Work, performer attribution, and
+- `A.15.2`, `A.13`, `A.15.1`, `F.6` and `A.15.PROD` distinguish planned Work, the actual performer, dated Work, attribution to a particular assignment and
   result production. A procedure, model or status label alone does not establish that Work occurred; use a report only within its supported claims about that occurrence.
-- `C.16`, `C.16.P`, and `A.18` govern measurement, characteristics, scales, units, uncertainty, and admissible
-  operations. `A.10`, `G.6`, and `G.11` govern evidence use, provenance, and currentness; `C.28` governs causal
+- Use `C.16.P` for unclear measurement wording. `A.17`, `A.18` and `C.16` govern characteristics, scales, measurement, units, uncertainty and admissible
+  operations. `A.10` covers evidence use, reliance and provenance, `G.6` citable evidence paths, `B.3.4` currentness and `G.11` refresh. `C.28` governs causal
   and counterfactual support.
 - `SYSE.4:4.4` supplies the explanation of a consequential inference and `SYSE.4:4.6` the distinction among
   joint premises, alternative arguments and shared evidence. This assessment can use those instructions

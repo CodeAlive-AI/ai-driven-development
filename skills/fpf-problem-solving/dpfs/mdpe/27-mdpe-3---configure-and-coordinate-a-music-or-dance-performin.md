@@ -89,7 +89,7 @@ Use the general holon and Systems Engineering criteria when determining whether 
 
 #### MDPE.3:2.3 - Choose views for the performance question
 
-Choose the views that reveal a relation needed to describe, design or assess the configuration.
+Take an action the arrangement needs to support, such as a joint entry. For a new arrangement, start with what the participants need to do together. Where a plan or evidence of a performance exists, trace the action to what it depends on. A cue sheet can say who should look up and when. If a screen could hide the gesture, add positions and sightlines. Choose views that let you settle the missing relation for the action in question.
 
 | Concern | What to make visible |
 | --- | --- |
@@ -101,7 +101,7 @@ Choose the views that reveal a relation needed to describe, design or assess the
 | Participation and decision rights | Who performs, leads, follows, conducts, controls, authorizes, refuses, interrupts, or changes the Method. |
 | Material and description use | How scores, choreography, recordings, prompts, generated material, rule cards, and cue sheets enter Work without becoming performers. |
 
-Where several views concern the same performing arrangement, identify the corresponding participants and relations needed for the question. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
+Where several views concern the same performing arrangement, follow the participants and connections that matter to the question across those views. For an entrance, match the cue and stage positions to the performers’ assignments for the same version and occasion. A substitute may have kept the part and changed seats. One view may organize functions, another physical links or mutual cues. A configuration drawing can settle what it specifies. Use evidence of the actual setup for the claim that the parts and interactions were in place.
 
 #### MDPE.3:2.4 - Name load-bearing relations and interfaces
 
@@ -110,7 +110,7 @@ and consequence. Examples include partner contact and weight exchange, a cue bet
 signal, a control display, an actuator command, a sensing relation, audibility at a particular position
 or access to an emergency stop. Use the observation or design constraint that bears on the actual claim.
 
-When “interface” leaves the needed relation unclear, identify the connector or boundary,
+For a line between components, check the drawing key and trace its ends to the performers, body parts or equipment involved in that action. If “interface” still leaves the relation unclear, identify the connector or boundary,
 functional port, protocol or API description, signal or interaction that is meant. Common
 use of the word does not establish that a diagrammed connection already carries a signal.
 
@@ -128,7 +128,7 @@ change or weight arrival can articulate it. Foot contact, acoustic onset, intend
 and the event a partner can use may occur at different times. In music, a physical attack,
 sound onset, perceived beat centre, gesture and software timestamp may likewise differ.
 
-Select the observation for the timing relation at issue. A waveform with a known time reference can locate an acoustic onset at the recorded point. To establish when a partner could use a weight cue, look for evidence of that cue under the conditions of the interaction.
+Select the observation for the timing relation at issue. A waveform with a known time reference can locate an acoustic onset at the recorded point. To establish when a partner could use a weight cue, check when the change was perceptible to them and how much time they needed to respond (MDPE.10 §4.1). If the sound of a step could also explain their response, compare attempts in which the sound and transfer come apart.
 
 #### MDPE.3:2.6 - Establish coordination and examine an unresolved relation
 
@@ -141,8 +141,13 @@ partnered phrase can test a cue, a rehearsal excerpt can expose latency and reco
 audibility or sightlines, and a robot test can reveal noise or control delay. When an important
 uncertainty cannot be resolved on acceptable terms, state what the design or earlier evidence establishes and where the answer stops.
 
-Where recovery matters, state who or what can detect the deviation, the corrective action and the
-condition for stopping safely. From the joint entry allow each player time to detect a cue or its absence and prepare. Could one miss a sign that commits another? Agree what they can still do together. To report an actual correction or stop, establish that it occurred.
+**Could one performer miss a change that commits another?** Agree what the cue means, including what to do if it fails to arrive. From the entry work back through the preparation still needed and the time to recognise the difference. A missing sign can guide a player only once the wait for it is over. A gesture can begin well before it tells the players which ending to take.
+
+For each player, find the last time they can receive the distinguishing part of the cue and still respond. If each player can take the cue early and wait, and delivery is reliable, subtract an upper bound on the delay to that player. Use the earliest of the resulting deadlines for sending that part of a common cue. Check that the sender can know the choice and signal it then, that each player can pick it up and stay ready, and that they share a means of placing the entry. Allow the sender time to produce the sound or movement. For each player, count only the delays that follow one another on the way to that player’s entry. If adding their upper bounds gives too long a time, check which delays can actually reach their limits together ([RHY.9 §4.3](../rhy/22-rhy-9---arrange-rhythmic-actions-and-timing-cues.md#rhy943---make-the-information-usable-before-the-dependent-action)).
+
+**Find a response each performer can choose.** At each point where a player must commit, group the cases that player still cannot tell apart. Try one action for that group. Do this for each player from their own position. In each possible course of the passage, put the resulting actions together through the next entry. Include each possible pattern of delay or loss, even a sign seen by only some players. Keep the plan for a guaranteed entry only if it works in every required case. If changing an action changes what partners can tell, work through their choices again.
+
+If the responses clash, try another combination, a common preparation that lets the players wait longer, a cue that reaches them in time or an answer that can sound with either accompaniment. Fix the version in advance if the brief permits it. For recovery, agree who or what can detect the deviation, which corrective action is still possible and when to stop safely. A report of an actual correction or stop needs evidence from the performance.
 
 ### MDPE.3:3 - First Useful Result
 
@@ -172,7 +177,7 @@ timing. A pressure or direction change or weight arrival may articulate the time
 response to identify when the weight event was usable. Foot contact or a count can settle the time of a different event.
 
 A suitable record of a partnered phrase can show whether the continuous movement persisted, the partner used the cue and the pair recovered
-after redirection. If this remains an important open question, consider a short trial with the relevant tempo, pair and contact conditions.
+after redirection. For that performance, seek evidence from the occasion or state the limit. To test what the pair can now do, consider a short trial with the relevant partners, tempo and contact conditions.
 
 Where the phrase also needs variable free-foot accents, identify the continuing support, foot articulation and the intended change of supporting leg. Compare pulse regularity, accent placement and readable weight arrival. [MDPE.11:4.5.2](29-mdpe-11---interpret-or-shape-music-or-dance-material-while-p.md#mdpe11452---one-coordinating-method-two-physical-realizations) explains how those contributions work together. For a claim about the actual pair, use evidence of their joint execution.
 
@@ -261,12 +266,9 @@ placement and monitor mix the performers hear the call. The ready sign is visibl
 answers enter on the intended downbeat. In both late cases the acoustic answer enters there, the late
 electronic sound stays muted, the singer retains the scored breathing space and the next call starts together.
 
-The ensemble retains the cue, cutoff, mute, acoustic answer and placement for the next
-rehearsal of this passage. The six observed exchanges also answer the historical
-question of how recovery worked under that setup. For a concert, audibility for the
-audience, the longer set and a new venue remain untested by these six exchanges. Use an existing assessment or obtain the needed evidence through MDPE.5. If
-a player can miss the sign, establish reliable delivery before relying on it or agree in advance that everyone will use the acoustic version with electronics muted. If the clarinettist lacks the
-required technique despite an adequate cue, use MDPE.10 for the capability question.
+The ensemble retains the cue, cutoff, mute, acoustic answer and placement for the next rehearsal of this passage. The six observed exchanges also answer the historical question of how recovery worked under that setup. For a concert, audibility for the audience, the longer set and a new venue remain untested by these six exchanges. Use an existing assessment or obtain the needed evidence through MDPE.5.
+
+Now suppose a screen blocks the clarinettist’s view throughout the call while the cellist can still see the ready sign. Seeing no sign at the cutoff now fits two cases. If none was sent, the player owes the acoustic answer. With the sign hidden, that answer would double the electronics and spoil the exchange. Sending the sign earlier in the call would leave the same uncertainty. Restore the sightline, use a reliable alternative or agree before the call to use the acoustic version and mute the electronics. If the music admits a quiet acoustic opening in both cases, they could agree to have the clarinettist start there and branch on the sound, provided the electronics become distinguishable in time. Rehearse the changed cues with the cellist and the electronics performer. If the clarinettist lacks the required technique despite an adequate cue, use MDPE.10 for the capability question.
 
 ### MDPE.3:5 - Checks and Common Repairs
 

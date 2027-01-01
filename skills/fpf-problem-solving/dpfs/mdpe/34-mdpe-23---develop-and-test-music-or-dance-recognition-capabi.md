@@ -85,7 +85,7 @@ and burden of the available tests. Perception, bodily regulation, memory, intera
 
 #### MDPE.23:2.1 - Name the holder, task, and receiving use
 
-Identify the following as the claim requires.
+If the project has yet to choose the distinction, take an action the performer or listener needs to vary. Work back to what they must tell apart before that action. For an inquiry about perception itself, start with what they are asked to notice. Identify the following as the claim requires.
 
 - The holder of the capability, or the sampled units and population for a distribution of responses.
 - The music or dance activity and the past or intended use in which the distinction matters.
@@ -136,7 +136,7 @@ When development is requested, choose a direct method suited to the target and a
 - singing, clapping, stepping, movement, or partner response tied to the same rhythmic relation;
 - changing tempo, instrument, performer, view, orientation, body, partner, or venue while preserving the target
   difference;
-- moving among notation, syllables, sound, movement, force and geometry using an applicable correspondence; teach or establish it where it is missing;
+- moving among notation, syllables, sound, movement, force and geometry. When the correspondence is missing, start with one event you can mark in both accounts, such as an entry against an audible beat. Move it while keeping the beat to see which signs change. Demonstrate that connection and let the learner try a new passage (§4.3). Some signs may stand for different events (§4.1).
 - fading a teaching demonstration, label, fixed order or costume cue that would disclose the answer under the intended conditions, while keeping authorized support;
 - interleaving neighbouring styles or variants when discrimination is the goal; and
 - training machine recognizers on varied carriers and performers while protecting a held-out transfer set.
@@ -181,7 +181,7 @@ Return the result that answers the question. Possible outcomes include the follo
 > - **Holder and use.** Identify the recognizer, its task and the use in question. For a collective capability, identify the group or system that responds together.
 >   For a distribution of responses, identify the units sampled, the population and how they were selected.
 > - **Recognition task:** [discriminate, identify, locate, predict, recognize applicability, or act].
-> - **Grounded distinction:** [world-side difference; legitimate indications; representation and omissions].
+> - **Grounded distinction:** [what differs in the task, how the recognizer can tell and what a score, recording or other account shows or leaves open].
 > - **Available recognition basis:** [existing observations or selected comparison; relevant cues, help, errors and limits].
 > - **Development, if requested.** Name the direct perceptual, musical, bodily, partner or machine-learning method and its purpose.
 > - **Context comparison, when warranted.** Identify the reference and changed conditions and the responses observed in each. State what changed or remained stable and what the comparison leaves open.
@@ -241,7 +241,7 @@ Test with two unfamiliar partners and previously unheard excerpts. In each block
 
 In the matched second block the partner first presents A and then B in rapid succession before the test cue, keeping the recording and partner fixed. Select the test cue independently of that sequence. The learner identifies seven of twelve. Both partners and music have now been encountered. Report any later change of recording as a different condition.
 
-The learner met the criterion on ordinary presentation of material new at entry.
+The learner met the criterion for the ordinary block with material new at entry. By the second trial with a pairing, the learner has encountered it. To test first encounters with a pairing, use a fresh pairing on each trial. To keep the previous variant from determining the next one, draw the test variant independently each time. Independent draws can give A twice for the same pairing, so they change the balanced test above. Specify what that new test would count as success. If the partner or the excerpt must also be unfamiliar, check each separately.
 The second block fell short. To distinguish the effect of switching from order or fatigue, vary block order across comparable sets.
 Movement fluency, authority to classify styles and selection of either variant by practitioners have separate grounds.
 
@@ -282,7 +282,7 @@ develops this translation and the return to the source rhythm.
 For a claim about recognition across representations, use a suitable existing response or present a new entry with an
 audible or visible cycle reference. For a new observation, ask the learner to locate the onsets and give the other representation. Use an unfamiliar entry when recognition of new material is at issue. Keep any permitted
 assistance and withhold labels that supply the answer being tested. The response can establish what the learner recognized on that
-occasion. If further teaching is requested, examine whether recovering the cycle or applying the correspondence was difficult.
+occasion. For further teaching, first ask the learner to mark the cycle without translating. If they lose it, practise following the reference as the entry moves. If they keep it, match one onset to its place in the beat, name it by the convention in use and let the learner try another entry. Check the full task again.
 
 Correct recognition alone does not establish simultaneous phrase-and-cycle performance. For a construction of that coordination, see
 the worked comparison in

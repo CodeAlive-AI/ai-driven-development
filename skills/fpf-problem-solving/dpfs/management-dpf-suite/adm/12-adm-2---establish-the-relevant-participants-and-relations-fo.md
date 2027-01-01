@@ -43,7 +43,7 @@ If a name, identifier or account may identify a different participant, resolve t
 
 State the relation in ordinary language with its participants: “Mara holds the appointment covered by the archive eligibility rule”, “the archive custodian may grant read access to collection R”, or “Lee may configure the access that the custodian has granted”.
 
-Recover the applicable source and conditions. Ask what establishes the relation, what action or resource it covers, when it applies, and which restrictions or ending conditions govern this use. A supplied current assignment can answer this inquiry directly. OCE.6 provides assignment results for an organizational-change question; reuse one only for the participants and responsibilities it actually establishes.
+Work back from the proposed action to the service terms. Locate the clause or decision that assigns it or sets the eligibility or permission conditions. Match its participants, covered action and resource to this request. Check when it takes effect, what restricts or ends it and whether those conditions apply at the time in question. A supplied current assignment can answer this inquiry directly. OCE.6 provides assignment results for an organizational-change question; reuse one only for the participants and responsibilities it actually establishes.
 
 A.6.REL governs the underlying distinction between a relation obtaining and someone asserting or recording that it obtains. Its ordinary branch permits a readable relation statement. Add an occurrence identifier or a full relation model only when later work needs to distinguish another occurrence of that relation, including a later episode with the same participants.
 

@@ -58,7 +58,7 @@ Provide enough of the proposal and its consequences for people to respond. Ask f
 
 Separate agreement, disagreement and absence of a response. Silence leaves that person’s own position open. A collective decision can nevertheless bind its constituency if its effective rule and procedures give the decision that force. A well-attended discussion supplies useful positions, but its participants do not automatically represent every practitioner in the field.
 
-Investigate differences that could change the request. Some may concern the same aim under different conditions; others involve competing priorities or a cost one group is asked to bear. Preserve the consequential difference in the proposal or in a clearly attributed dissent.
+Investigate differences that could change the request, its grounds or whose views it can represent. Some may concern the same aim under different conditions; others involve competing priorities or a cost one group is asked to bear. Preserve the consequential difference in the proposal or in a clearly attributed dissent.
 
 Agree what may be quoted, summarised or disclosed. A confidential case can inform the question without being identifiable in the public position. Obtain permitted evidence sufficient for the claim, or narrow it to what the participants can support.
 
@@ -70,7 +70,7 @@ Compare materially different options when the choice remains open. Include the u
 
 Make the resource implications visible. State what the community can offer within its actual commitments and what must come from the recipient or another owner. A group of practitioners can propose protected review time; it cannot create that allocation by promising enthusiasm.
 
-Prepare a joint position that can carry meaningful disagreement. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
+Compare what each group can accept with what it needs to keep doing (§4.2). Try attaching a condition that protects a threatened use and check with the affected group whether the revised offer works. Keep any remaining disagreement visible. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
 
 If the contribution is advice, say what it can establish and which decision remains with its receiver. A request to be consulted may be justified by a useful professional contribution; it does not by itself establish an exclusive right to represent the domain.
 
@@ -88,7 +88,7 @@ When a collective mandate cannot be obtained within the decision window, find ou
 
 #### CB.16:4.5 - Engage the recipient and handle a changed proposal
 
-Confirm that the recipient can receive the contribution in time and through a usable route. Present the request with its practical reason, represented constituency and mandate. Provide the evidence needed for the decision at a level the recipient can inspect.
+Check the route and deadline for submission. To influence a choice, allow the recipient time to consider the contribution and act on it. Present the request with its practical reason, represented constituency and mandate. Provide the evidence needed for the decision at a level the recipient can inspect.
 
 Identify the authorized route for submission and the person or body empowered to decide. Receipt at the proper office can complete the representative’s order to file, while a substantive response is pending. If the rule gives an unanswered filing an effect at a deadline, apply its conditions. If no timely route remains, return the limitation to the participants.
 

@@ -92,7 +92,7 @@ First establish what a user of the declaration or suite must be able to obtain a
 Classify each change by its governing definition:
 
 1. **New declared operation family or archetypal grounding.** The `EntityOfConcernRef` names an operation family not previously declared at the selected governing locus.
-2. **New mechanism declaration or semantic edition.** One A.6.1 `U.Mechanism` episteme receives new identity-bearing content or a new effective reference scheme.
+2. **New mechanism declaration or semantic edition.** Identify the resulting A.6.1 declaration from its content, subject and effective reference scheme. For a revision, use the new-declaration criterion below.
 3. **Neighboring mechanism-relation change.** A realization, refinement, conservative extension, equivalence, bridge, evaluation, evidence-use, or publication relation changes while the mechanism content does not.
 4. **Suite change** (membership, conditions, spec pins, or suite protocols).
 5. **Planned-baseline change** (new or revised declaration-local planned-filling rows inside one `U.WorkPlan`, or changes to their pins).
@@ -106,7 +106,7 @@ Classify each change by its governing definition:
 
 An operation index may be derived from the declaration-local `operationDesignator` values; it is not another content group. Each operation's arguments and results remain A.6.1 `ArgumentDeclaration` and `ResultDeclaration` content. A.6.5 SlotSpecs remain exclusive to a `RelationSignature` for an already governed direct relation. Realization, refinement, extension, bridge, evaluation, evidence-use, and publication relations are governed separately.
 
-**New-declaration criterion.** Treat a change as a new declared operation family when `EntityOfConcernRef` changes. Treat changed mechanism content or effective reference scheme as a new semantic edition. A changed neighboring relation alone does not create a new mechanism identity. It may reopen reliance on the current declaration.
+**New-declaration criterion.** A different `EntityOfConcern` gives a different declared operation family here. Resolve a changed `EntityOfConcernRef` before drawing that conclusion. A change to the claim content or effective interpretation gives a distinct declaration. To treat it as [a later edition](../09-part-c---kernel-extension-specifications/02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c2145---relate-distinct-episteme-editions-explicitly), establish that its authoring used the earlier declaration as the source for this revision and that what changed and what stayed fixed meet the applicable continuity rule. A changed neighboring relation alone can reopen reliance while leaving the declaration unchanged.
 
 One MIP-run MAY span several classes. The author SHALL assign each changed item to its governing definition below.
 
@@ -174,7 +174,7 @@ An operation index may be derived from the declaration-local operation designato
 
 Refinement, conservative extension, equivalence, bridge use, mechanism realization, evaluation, evidence use, method use, dated work, description, representation, and publication remain neighboring objects or relation occurrences. A MIP-run names their subject patterns. It does not copy the neighboring objects or relations into the mechanism declaration.
 
-Create a new semantic edition when content, `EntityOfConcernRef`, or effective reference scheme changes. Keep the current edition when only a neighboring relation occurrence or publication changes. Use the current numbered A.6.1 conformance checklist. E.20 has no separate checklist-ID family.
+Identify a distinct episteme when its claim content, EntityOfConcern or effective reference scheme changes. Apply [C.2.1 §4.5](../09-part-c---kernel-extension-specifications/02-c-2-1---u-episteme-constitution-empirical-grounding-and-edit.md#c2145---relate-distinct-episteme-editions-explicitly) to any claim of succession. A change confined to a neighboring relation occurrence or publication preserves that identity. Use the current numbered A.6.1 conformance checklist. E.20 has no separate checklist-ID family.
 
 If a suite or family claims shared operation-member vocabulary across several mechanism declarations, apply E.20:4.5.
 
@@ -207,7 +207,7 @@ If the introduction changes a suite (`MechSuiteDescription` or specialization):
 If the mechanism introduction changes what one `U.WorkPlan` pins, the WorkPlan edition is the identifiable planning object. Examples of pins that may change include selected comparator specifications, method descriptions, a time selector and guard pins.
 
 1. For a future use of an existing declaration member, introduce or revise `SlotFillingsPlanItem` rows as declaration-local ClaimGraph content inside that WorkPlan edition under A.15.3. Use ordinary A.15.2 plan content when only a method or suite choice is being stated.
-2. Give no row an independent kind, record identity, edition, specialization lineage, canonical target, or successor relation. Changing identity-bearing row content changes the WorkPlan's claim content and is handled as a WorkPlan-edition change under C.2.1 and A.15.2.
+2. Give no row an independent kind, record identity, edition, specialization lineage, canonical target, or successor relation. Changing identity-bearing row content changes the WorkPlan's claim content and requires identifying the resulting WorkPlan under A.15.2. Establish edition continuity separately under C.2.1 §4.5.
 3. Keep the declaration-local planned-filling content planning-only:
    * positive intentions for planned values or designations, using the selected member's ValueKind, designation rule and semantic cardinality under A.15.3;
    * no launch values;
@@ -217,14 +217,14 @@ If the mechanism introduction changes what one `U.WorkPlan` pins, the WorkPlan e
 4. Resolve each row through the declaration edition and member selected under A.15.3:4.1–4.4. For an operation argument or expected result, cite the A.6.1 mechanism edition, operation designator and `ArgumentDeclaration` or `ResultDeclaration`; no Description wrapper is required. If the member's meaning or actual-use rule is undefined, return `missing-governor`.
 5. When a receiver needs one row, cite it only through the WorkPlan edition and its stable local-content locator. The locator does not make the row independently resolvable.
 
-The WorkPlan states the planned fillers. Enactment supplies witnesses for the actual runs.
+The WorkPlan states the planned fillers. To compare a run with the plan, identify the operation and its place in the plan, if any. Establish which inputs and results satisfy the declaration’s rules for actual use from observations or records of that run. If the intended operation may have been skipped or replaced, check what ran instead and what would establish the omission. The run can have taken place even if a required witness is unavailable.
 
 #### E.20:4.8 - Step 8: Wiring & SoTA updates (keep method evolution out of kernel)
 
 For a method, comparator, selector or other SoTA-sensitive choice, retain the relevant source contributions and the editions used. A sufficient direct source reference can support the choice.
 
 1. Use a G.2 synthesis pack when the receiving synthesis or Part-G use needs that result. Its handoffs reach the subject definitions used for the choice: G.3 for CHR, G.4 for CAL and G.5 for registry/dispatch. The pack preserves grounds and references; those definitions and admission conditions remain applicable.
-2. If a WorkPlan changes, pin the chosen source or pack refs in that WorkPlan. Use declaration-local rows only for existing members under E.20:4.7; the executing System consumes the values fixed by the plan. Record a change to such a value under the applicable change rule.
+2. If a WorkPlan changes, pin the chosen source or pack refs in that WorkPlan. Use declaration-local rows only for existing members under E.20:4.7; when comparing with execution, establish what the System actually used (§4.7), including any substitute. Keep the plan used for the comparison and record a change under the applicable change rule.
 3. When flow/task binding or dispatch is current, put that logic in wiring modules (`GPatternExtension`) with an explicit `PatternScopeId` and declared subject pattern.
 4. A wiring rule can specify how to bind, select, dispatch or cite a method pack. The executing System can use a value fixed in the plan. When attribution matters, establish who made that choice or which binding rule settled it. The planner may have recorded a choice made by the requester. For a choice left open, identify the alternatives available at the time and which participant or participants selected the method. The wiring rule may not redefine the mechanism's identity-bearing A.6.1 content. When wiring names a bridge, realization, evaluation, evidence-use or publication claim, apply the pattern governing that relation.
 5. If a source update changes the mechanism's signature or laws, the author SHALL change the mechanism-subject pattern under the A.6.1 definition template and SHALL emit the affected RSCR triggers under E.20:4.10.
@@ -305,7 +305,7 @@ A reviewed MIP-run SHALL be closed as one of:
 | **Definition-locus assignment** | Each changed item has one governing definition. Make the change there. | 1) Add the introduced `U.Mechanism` episteme under the mechanism-subject pattern. 2) Add a suite variant under the suite-subject pattern. 3) Pin the variant in one WorkPlan. 4) Wire the variant through a `GPatternExtension`. | 1) Add the new operation-family declaration and archetypal grounding under the subject pattern. 2) Add `A.6.7.<FamilyKey>` describing the suite. 3) State suite-specific planned values inside one WorkPlan. 4) Add SoTA packs and wiring modules. |
 | **Resolvable target first** | No suite treats a dangling designator or reservation stub as an introduced mechanism. | Create the reservation stub or introduced mechanism target first; add only an introduced mechanism to admitted suite membership. | Create each mechanism target first; then publish suite membership by `MechanismDeclarationRef` with resolvable editions. |
 | **Suite discipline** | Suites are descriptive: membership, conditions, pins, protocols; not mechanisms and not gates. | The variant’s `suite_protocols` names the new stage; check that the stage can take the preceding outputs under the selected conditions. Publication and telemetry remain outside the suite. | The new suite defines shared conditions and allowed pipelines and tests the transfers under §4.6 without duplicating mechanism semantics. |
-| **P2W planning-to-work boundary** | One exact WorkPlan is the planning record; §4.7 governs its declaration-local rows, while enactment witnesses actual runs. | The WorkPlan pins the chosen suite variant and any method or specification references; use declaration-local rows only for existing members under A.15.3. No row carries launch values or decision logs. | Declaration-local rows for existing members under A.15.3 state planned fillers and pins that downstream flows cite through the exact WorkPlan edition. |
+| **P2W planning-to-work boundary** | One exact WorkPlan is the planning record; §4.7 governs its declaration-local rows, while the execution evidence may establish some or all of the values actually used. | The WorkPlan pins the chosen suite variant and any method or specification references; use declaration-local rows only for existing members under A.15.3. No row carries launch values or decision logs. | Declaration-local rows for existing members under A.15.3 state planned fillers and pins that downstream flows cite through the exact WorkPlan edition. |
 | **SoTA updates** | A new method need not change the kernel. Who chose it and what remains to be bound? | Here the requester chooses. The plan fixes the scoring method by an edition-pinned reference. The `GPatternExtension` binds that method for execution. The kernel definition still applies. A method change calls for checking both plan and wiring. | The family ships method packs and wiring modules; the identity-bearing content of each introduced `U.Mechanism` remains at its mechanism-subject pattern. |
 
 ### E.20:6 - Bias-Annotation

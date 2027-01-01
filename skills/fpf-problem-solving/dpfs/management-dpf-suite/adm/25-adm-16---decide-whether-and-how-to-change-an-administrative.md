@@ -8,7 +8,7 @@
 
 Use this pattern when you need to assess or decide whether to retain or change an administrative arrangement, or carry out an authorized change, and existing cases, grants, obligations or records could be affected. A new allowance policy, provider or portal can leave earlier requests governed by different conditions.
 
-Start with the change under consideration and any case whose treatment it could affect. An assessment can finish with the treatment an open case would require, the time a change would take or a consequential uncertainty. If a choice is requested, give the supported retention decision, proposed change or authorized transition and its conditions. For implementation, distinguish what has been carried out from what remains.
+Start with the change under consideration and any case whose treatment it could affect. If you have only a reason to reconsider the service, follow the case that raised it or trace a use that could be affected. A duty still owed or a right someone could exercise can show where to start even when no request has arrived (§§4.1–4.2). An assessment can finish with the treatment an open case would require, the time a change would take or a consequential uncertainty. If a choice is requested, give the supported retention decision, proposed change or authorized transition. State when it applies, what it depends on and who may carry it out. For implementation, distinguish what has been carried out from what remains.
 
 Use the current arrangement directly when adequate evidence supports continuation under its applicable authority. For an ordinary request under settled terms, apply the existing handling instruction.
 
@@ -42,15 +42,15 @@ Staff may have received the new instruction even though later handling does not 
 
 Recover the current arrangement, observed consequences, relevant commitments and protected conditions. Use ADM.14–ADM.15 results when they answer the live control or consequence question.
 
-Compare retention with the changes worth considering. Identify any missing condition that prevents a proposed change from being carried out. If the current arrangement already meets the relevant conditions and the proposed gain does not warrant its burden, the authorized decision maker can retain it on adequate existing evidence. Do not commission a new trial merely to justify continuing what is already supported.
+If no change has been proposed, follow an affected case under the current arrangement. Compare what each participant receives and does with what they need or would like to achieve. To explore a difference, trace it back to the rule, handoff or means that could change it and try that change on the case (ADM.11 and ADM.14). Compare retention with the changes worth considering. Trace what could prevent the change to a missing input, permission, action or means of providing the service. If the current arrangement already serves the intended use and meets the applicable rules and commitments and the proposed gain does not warrant its burden, the authorized decision maker can retain it on adequate existing evidence. Do not commission a new trial merely to justify continuing what is already supported.
 
-For a change proposal, identify the object and intended difference: rule, control, provider, instruction, record or software. Use [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/27-a-3-1-mv---construct-and-maintain-a-method-variant.md) only when maintaining an actual method variant or repertoire is the question. Changed wording, technical support or institutional authority does not by itself establish a new method.
+For a change proposal, identify the object and intended difference: rule, control, provider, instruction, record or software. Use [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/28-a-3-1-mv---construct-and-maintain-a-method-variant.md) only when maintaining an actual method variant or repertoire is the question. Changed wording, technical support or institutional authority does not by itself establish a new method.
 
 #### ADM.16:4.2 - Recover affected uses and institutional conditions
 
-Identify the materially different open and foreseeable case groups, active grants, obligations, unresolved effects, disputes and required historical uses. Use evidence about dependencies as well as current traffic. For example, a quiet week may precede an outstanding annual payment.
+Identify the materially different open and foreseeable case groups, active grants, obligations, unresolved effects, disputes and required historical uses. Try withdrawing the old service. Trace each remaining commitment and review right through to the last occasion when someone might exercise it. Look for uses that would then lack a provider, decision or record, including cases outside the active queue. For example, a quiet week may precede an outstanding annual payment.
 
-For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. Before paying, check what the payment would settle, including any election still open. If at least one classification is possible and all justify the same present action, that action can be taken on the common grounds. Retain any separately required classification or record.
+For each group whose treatment or protected conditions may differ, recover the old conditions, intended new result, relevant authority and the fact that will determine its treatment. Preserve an unknown cohort classification when that determining fact is unavailable. Before paying, check what the payment would settle, including any election still open. If at least one classification is possible and all justify the same present action, check that it preserves the participant’s remaining choices and that the required checks are complete. It can then proceed on the common grounds. Retain any separately required classification or record.
 
 Use ADM.2–ADM.3 to establish the relation or its effective conditions when needed and ADM.13 for required record use. An inventory label is not evidence that a grant expired, an obligation ended or a disputed claim was resolved.
 
@@ -64,7 +64,7 @@ Keep a proposal, authorized decision and implementation distinct. Until a valid 
 
 #### ADM.16:4.4 - Make one authorized next increment executable
 
-The service owner arranges the providers, supported instructions and records needed for the selected transition. Name the source and receiving conditions, affected participants, action, required permission, completion evidence and recovery boundary.
+The service owner arranges the providers, supported instructions and records needed for the selected transition. Identify what each provider will hand over, what the next provider or participant needs to continue and which terms apply to that case. Name the affected participants, action, required permission, completion evidence and recovery boundary.
 
 Use [SYSE.29][SYSE] when technical provision changes or is retired. Retaining an old path, restoring an executable, restoring data and repairing forward have different conditions. A rollback option is usable only if it preserves the relevant state and obligations.
 
@@ -80,9 +80,9 @@ For a claim of provision, establish that the receiving participant obtained the 
 
 When the remaining question concerns staff handling the administrative cases independently or retaining that ability later, name the handling practice, staff, applicable rule and interval. State the behavior the evidence must establish: correct ordinary disposition, recognition of the relevant legitimate exception, and a usable return for an unresolved condition, including the competent source where known.
 
-Reuse adequate existing observations within their scope. Seek further evidence at your discretion only if what you could learn warrants its cost for this decision. Publication, attendance and coached performance leave independent later handling and the cause of improvement open.
+Reuse adequate existing observations within their scope. When you have a choice, weigh what further evidence could change in your finding about staff performance or your decision to extend the change against the cost of obtaining it. Publication, attendance and coached performance leave independent later handling and the cause of improvement open.
 
-The instructions for administrative staff adapt the population, interval, independent-use and inquiry conditions of [FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/140-c-36-mc---qualify-and-develop-a-method-culture.md) §§4.1 and 4.4. C.36.MC itself governs Method Engineering practice. Use it directly when the question concerns how method engineers transmit or retain their practice of constructing, checking or revising methods; apply the administrative instruction above to staff handling the cases.
+For the decision about continuing the service, use the evidence above. To establish how staff acquired, changed or passed on a way of handling cases, use [FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/155-c-36-mc---qualify-and-develop-a-method-culture.md) §§4.4–4.6. Two handlers can reach the same decision by learning from one another, following a common instruction or working it out independently. What could each learn from each source before deciding? Compare the attempts you can recover before and after any contact. Trace the step in question into later work, including what reached the next shift. If support changes, ask which decisions it previously supplied. What can staff now decide and what part of the practice can they pass on with the help that will remain?
 
 #### ADM.16:4.6 - Complete the selected scope and state what remains
 
@@ -98,9 +98,9 @@ Return the result for the task. For an assessment, give the consequences or cond
 
 A service owner proposes replacing receipt-by-receipt handling with a travel allowance. The authorized expense-policy owner, using the needed qualified inputs, adopts the following transition for this constructed case:
 
-- Journeys authorized before 1 November retain the earlier receipt-based terms.
+- Journeys authorized before 1 November retain the earlier receipt-based terms unless the traveller makes a valid election under the rule below.
 - Journeys authorized from 1 November use the specified allowance.
-- A pre-November journey may use the allowance only through a recorded election before disbursement, with the confirmation required by the adopted transition rule.
+- For a journey authorized before 1 November, the allowance applies if and only if both conditions are met before disbursement. The traveller’s election must be recorded and the required confirmation obtained.
 - Existing unresolved payment effects and disputed claims retain their applicable recovery and record conditions.
 
 The expense-policy owner’s decision establishes the applicable terms. The service owner now arranges how providers will handle the cases under them.
@@ -109,7 +109,7 @@ The expense-policy owner’s decision establishes the applicable terms. The serv
 | --- | --- |
 | Journey authorized on 28 October, performed on 3 November, claim submitted on 6 November | Use the earlier terms when there was no effective election. Apply the allowance for a valid election. If the election records are unavailable, keep the regimes still possible for this case. The submission date does not select the new regime. |
 | Journey authorized on 2 November | Use the allowance instruction with its applicable eligibility and payment conditions. |
-| Earlier journey with a valid recorded election and required confirmation before disbursement | Apply that authorized variant; it is not an erroneous workaround merely because the ordinary earlier terms differ. |
+| Journey authorized before 1 November, with both the election recorded and the required confirmation obtained before disbursement | Apply the allowance. When reviewing the handling, distinguish this permitted exception from an error in applying the receipt rule. |
 | Authorization date or election basis cannot be established | Check the authorized action, amount, timing and required records under the regimes still possible. If all support the same payment and the terms permit proceeding, provide it. Seek further evidence when the disposition differs or when identifying the governing regime is itself due. |
 | Payment instruction already issued, effect unknown | Recover evidence of that attempt’s effect. Hold a further payment or conversion that could duplicate it while the effect remains unknown. |
 
@@ -121,7 +121,7 @@ A receiving-use trial exercises one old-regime claim, one new-regime claim and t
 
 Suppose adequate current observations show that two handlers apply the adopted authorization-date rule, recognize its permitted election and return an unknown decision to the issuing office without the instruction's author choosing the answer. For continuation with those handlers under the same conditions, the responsible owner can use that evidence and retain the arrangement.
 
-Now a different receiving use requires a new relief handler to work independently. Existing attendance at a presentation does not answer that question. A bounded practice exercise is feasible before the assignment, and its result can change the supported work the handler receives. The maintainer selects an equivalent case that preserves the old/new-regime distinction and the applicable return, and observes the handler's unaided disposition.
+Now a different receiving use requires a new relief handler to work independently. Existing attendance at a presentation does not answer that question. A bounded practice exercise is feasible before the assignment, and its result can change the supported work the handler receives. The maintainer chooses a case where authorization and submission fall on opposite sides of the change date, with the evidence needed to apply the terms or identify the missing decision. Let the handler decide and explain the result with the ordinary instruction before offering any hint.
 
 A correct result supports that observed application with the available instruction and prior preparation. It does not isolate the cause of success or establish long-term retention. Correct the decision if the handler used the submission date in error. Before changing the instruction, support or training, establish which contribution failed. A one-off error can occur even with an adequate rule and a capable handler. A legitimate election under the transition rule must remain distinguishable from that error.
 
@@ -161,9 +161,9 @@ Changes to rules, instructions, providers, records and technical systems have di
 
 The laboratories and ADM source pack distinguish changes to rules, service instructions and performed work. Evaluate the changed service by the work it enables and the burden it places on participants.
 
-This administrative transition draws on the instructions for use, coexistence, receiving results and retirement in [SYSE.29][SYSE], with ADM's explicit grants, obligations, case cohorts and competent transition decision. [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/27-a-3-1-mv---construct-and-maintain-a-method-variant.md) preserves the distinction between a method variant and changes to description, support or other governed objects.
+This administrative transition draws on the instructions for use, coexistence, receiving results and retirement in [SYSE.29][SYSE], with ADM's explicit grants, obligations, case cohorts and competent transition decision. [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/28-a-3-1-mv---construct-and-maintain-a-method-variant.md) preserves the distinction between a method variant and changes to description, support or other governed objects.
 
-[FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/140-c-36-mc---qualify-and-develop-a-method-culture.md) supplies source distinctions about a bounded population and interval, independent-use evidence, sufficient continuation and worthwhile inquiry. Section 4.5 adapts them to administrative case handling under the governing rule; C.36.MC's full method remains a direct return for a Method Engineering practice question. The adaptation preserves the limits on claims of later retention or causal improvement.
+[FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/155-c-36-mc---qualify-and-develop-a-method-culture.md) §§4.1 and 4.4 help establish who can do which work over what interval and with what assistance. ADM.16 §4.5 applies these distinctions to case handling under the governing rule. An account of how the practice spread can need revision even when the service can continue unchanged. When further inquiry is optional, weigh what it could establish for the explanation or decision against its cost (C.36.MC §4.3). Present success can leave later retention and the effect of a change open. Use C.36.MC §§4.5–4.6 to study transmission among administrative staff. The same inquiry applies in Method Engineering when practitioners share ways of constructing, checking and revising methods.
 
 Retaining the arrangement can suffice on adequate current evidence. A technical cutover on one date can support several regimes. Apply the authorized terms separately where authorization dates, valid elections, unresolved effects or record duties distinguish cases, as in §§4.2–4.6.
 
@@ -173,6 +173,6 @@ The historical TameFlow contributions are reused through qualified operations in
 
 ADM.14–ADM.15 supply control and consequence questions; ADM.2–ADM.3 establish relevant participants and effectivity. ADM.5 carries the changed reusable instruction, ADM.11 connects providers, and ADM.13 preserves required record uses. Use ADM.6–ADM.10 to continue individual cases under the terms that govern them.
 
-[SYSE.29][SYSE] governs technical transition and retirement; [SYSE.24][SYSE] answers a still-open complete obtaining choice. [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/27-a-3-1-mv---construct-and-maintain-a-method-variant.md) helps maintain a method variant when the change concerns the method itself. Section 4.5 adapts selected [FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/140-c-36-mc---qualify-and-develop-a-method-culture.md) distinctions to administrative independent handling; direct C.36.MC use concerns Method Engineering practice. These contributions leave the institutional transition decision with its competent owner.
+[SYSE.29][SYSE] governs technical transition and retirement. If alternative providers or arrangements need comparison, use [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md) to compare complete ways to obtain the administrative result (ADM.11 §4.5). Use [SYSE.24][SYSE] for the project’s choice of how to obtain an engineering result. [FPF A.3.1.MV](../../../sections/05-part-a---kernel-architecture-cluster/28-a-3-1-mv---construct-and-maintain-a-method-variant.md) helps maintain a method variant when the change concerns the method itself. Use ADM.16 §4.5 to assess independent handling and [FPF C.36.MC](../../../sections/09-part-c---kernel-extension-specifications/155-c-36-mc---qualify-and-develop-a-method-culture.md) to investigate how a way of working spread or persisted in the practice. These contributions leave the institutional transition decision with its competent owner.
 
 ### ADM.16:End

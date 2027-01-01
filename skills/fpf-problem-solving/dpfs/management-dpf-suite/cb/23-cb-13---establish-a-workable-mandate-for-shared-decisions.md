@@ -13,7 +13,7 @@ The governed object is the arrangement that makes specified shared decisions pos
 
 Start with a concrete decision the participants need to make. Identify whose contributions or rights it could change.
 
-**Ordinary non-use:** independent carriers of a practice can continue using it without a common governing body. A single activity owner may already have adequate authority and consultation arrangements. Keep that basis; use this pattern only for the missing or contested shared decision arrangement. A legally constituted body or regulated decision requires its applicable institutional and professional basis.
+**Ordinary non-use:** independent carriers of a practice can continue using it without a common governing body. A single activity owner may already have adequate authority and consultation arrangements. Keep that basis. To check the current mandate, use §4.2. Design another arrangement only where the existing one falls short. A legally constituted body or regulated decision requires its applicable institutional and professional basis.
 
 ### CB.13:2 - Problem
 
@@ -40,7 +40,7 @@ For a question about a current mandate, apply its governing basis to the subject
 
 #### CB.13:4.1 - Separate the shared questions and affected parties
 
-Name the intended common result and decisions needed to obtain it. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
+Start with the intended common result. Follow the work each group plans to do. Look for a choice that commits another group, uses something both need or speaks for both. Try separate choices to see where they could defeat the joint work. For a joint event, these may concern its programme, common spending and use of a shared name. A local club's recurring schedule can remain outside that common subject.
 
 Identify whose work, resources, access or accepted commitments each decision would change. Include the parties that supply upkeep or bear an effect without attending the central meeting. Ask what their participation can change: providing facts, proposing an option, consenting to use of their resource or making the shared choice.
 
@@ -89,7 +89,7 @@ For local autonomy, state the decisions retained by each group and the specific 
 
 #### CB.13:4.5 - Define a decision and challenge method people can perform
 
-For the named class of decisions, make the following working questions answerable:
+For each kind of decision, take the rights and limits from §4.2 and the proposed division of work from §§4.3–4.4. Walk through an ordinary proposal and a challenge to the person deciding it. Where a step has no one to perform it, seek a willing participant with the time, access and authority it takes, or revise the proposal. Use these questions to check the result:
 
 - Who can propose a matter and receive the relevant information?
 - Who must have a chance to contribute before the choice, and through what accessible route?
@@ -137,7 +137,7 @@ Review the arrangement when the activity, affected parties, resource conditions 
 
 At expiry, obtain renewal, replace the holder, reduce the subject or end the mandate through the applicable arrangement. Settle pending decisions and continuing commitments. Explain which ordinary work can continue under its own conditions and which must wait for a new mandate.
 
-Close with an effective arrangement usable for its declared subjects, or with the specific missing authority question returned to those who can resolve it. Evidence from its later use can justify keeping or revising it; adoption alone establishes no general claim about community trust or effectiveness.
+For an inquiry or design, return the warranted finding or proposal. For implementation, establish an effective arrangement for the declared subjects or return the specific authority or provision still missing to those who can supply it. Evidence from its later use can justify keeping or revising it; adoption alone establishes no general claim about community trust or effectiveness.
 
 ### CB.13:5 - Archetypal Grounding
 
@@ -145,19 +145,25 @@ Close with an effective arrangement usable for its declared subjects, or with th
 
 In a constructed case, three repair clubs want a one-day conference. Each club can commit its own contribution under its existing rules. They agree that local schedules, membership and regular fees remain with the individual clubs.
 
-Six programme and purchasing decisions are expected over the next six weeks. A booking can be held for five days. Each club can run an accessible member ballot within four days, with a volunteer distributing proposals and returning results. Alternatively, each can appoint a representative who has agreed to two hours of weekly preparation and response. For either form the clubs have agreed dates for circulation, response and booking within each five-day hold. The ballot material can reach members at the start, the four-day ballot can finish, and the organiser can book on day five. The representatives have overlapping response windows after circulation, leaving time for all three to consider the proposal and for the organiser to act. The clubs can authorise either form within the same spending limits.
+The clubs expect six programme and purchasing decisions in six weeks. Each booking can be held without commitment until 17:00 on day five. Each club can run an accessible four-day member ballot. A volunteer circulates the proposal as the hold begins and returns the result on the fourth afternoon. Alternatively, each club can appoint a representative who has agreed to two hours of weekly preparation and response. Their schedules overlap so all three can consider each proposal and vote by that afternoon. The clubs can authorise either form within the same spending limits.
 
 Under direct club decisions, each club's eligible members would receive the programme options, costs and explanation, discuss them and return their choice through the club's stated ballot rule. Agreement by at least two clubs on the same option would select it for booking subject to review. Members would retain a binding choice on each question, at the cost of reading and deciding six successive proposals. Under representation, the three delegates would obtain their clubs' initial priorities, compare the proposals and return decisions and reasons. Members would surrender a ballot on each in-scope choice and need to rely on their representative's judgement and reports.
 
-For either form, the clubs agree a reachable contact for challenges to scope or procedure. An experienced organiser from a fourth club accepts that bounded review task. Their agreement empowers this person to suspend or reverse an out-of-scope conference decision and return the new question to the clubs. Circulate the decision immediately. On either route defer binding reservations, payment and public announcements until clearance on day five. A timely challenge suspends all three until resolved, even if the hold expires.
+An experienced organiser from a fourth club agrees to review decisions under either arrangement. The clubs empower the reviewer to withhold clearance, reverse a decision outside the mandate and return the new question to the clubs. For a breach of the voting rule the reviewer can set the result aside and call for a fresh vote.
 
-These response and booking arrangements allow either form to book by day five after an unchallenged majority decision and timely clearance. Weekly preparation hours alone would leave the time of the delegates’ response open. The clubs choose representation because their members prefer to use the repeated decision time to prepare demonstrations, while the willing representatives can sustain the stated weekly work. They accept the loss of a separate member ballot on each programme choice. If representatives cannot obtain affected members' views or return intelligible reasons, the clubs will reconsider the form; direct club ballots remain feasible.
+The event organiser circulates the result, reasons and tally immediately. All three clubs and the reviewer receive them by 17:00 on day four. The reviewer and a designated member of each club have access to the mandate, proposal and voting records. Each of the three members has time to check the scope of the decision, who was entitled to vote and how the votes were counted, and to reach both the reviewer and the organiser with a challenge by 10:00 on day five.
 
-Each club selects its representative and supplies a spending limit. The three clubs adopt the limited arrangement: programme and common purchases require at least two of three votes, with all three given the proposal and a reasonable opportunity to respond. Without a majority the organiser makes no booking. Seek fresh terms if the hold expires. A proposal increasing a club's commitment beyond its agreed limit returns to that club. Each retains its own procedure for replacing its representative. The mandate ends after the conference's accounts and outstanding commitments are settled.
+The organiser needs the reviewer’s clearance before making a binding reservation, paying or announcing the decision publicly. Under the clubs’ agreement, a challenge to scope or procedure received by 10:00 suspends all three actions until resolved, even if the hold expires. After 10:00 the reviewer and organiser check together for challenges before any clearance. In an undisputed case the reviewer can check the mandate and voting procedure and clear a valid majority decision by noon. The organiser can then book before 17:00 and must report the booking to the clubs.
 
-For an ordinary programme question, all three representatives receive two feasible options and their costs. Two vote for an afternoon of case sessions under the agreed rule. The organiser circulates the choice and grounds. The reviewer confirms it is within the mandate. With no challenge, the organiser books the sessions after clearance.
+Either form fits this timetable for uncontested decisions. Weekly preparation hours alone would leave the time of the delegates’ response open. The clubs choose representation because their members prefer to use the repeated decision time to prepare demonstrations, while the willing representatives can sustain the stated weekly work. Members accept the loss of a separate ballot on each programme choice. If representatives cannot obtain affected members' views or return intelligible reasons, the clubs will reconsider the form. Direct club ballots remain feasible.
 
-A sponsor then offers a room on condition that the network endorse its repair product. Two representatives approve the offer as a venue choice. The third club challenges the added endorsement before clearance, so the organiser makes no commitment or announcement. The reviewer obtains the event mandate and proposed announcement, hears the representatives' accounts and finds that the endorsement exceeds the agreed subject. The approval is reversed; the clubs receive the reason and the separate endorsement question. A feasible alternative venue remains available.
+Each club selects its representative and supplies a spending limit. The three clubs adopt the limited arrangement. Programme and common purchases require at least two of three votes for the same option, with all three representatives given the proposal and a reasonable opportunity to respond. Without a majority the organiser makes no booking. If the hold expires, the clubs seek fresh terms. A proposal increasing a club's commitment beyond its agreed limit returns to that club. Each retains its own procedure for replacing its representative. The mandate ends after the conference's accounts and outstanding commitments are settled.
+
+All three representatives receive two feasible programme options and their costs. Two vote for an afternoon of case sessions. The organiser circulates the result, reasons and tally. The reviewer confirms that the vote was valid and the choice within the mandate. With no challenge and clearance at noon, the organiser books the sessions and reports the confirmed booking to the clubs.
+
+Suppose instead that a club challenges the second vote for the sessions at 09:30 on day five. Had the club already recalled that representative when the vote was cast? The dispute remains open at 17:00. The hold expires without a booking, payment or announcement. The reviewer later establishes from the club’s recall decision that the recall took effect before the vote. The reviewer sets the result aside and calls for a fresh vote once the clubs have new terms.
+
+A sponsor offers a room on condition that the network endorse its repair product. Two representatives approve the offer as a venue choice. The third club challenges the added endorsement by the agreed deadline, so the organiser makes no commitment or announcement. The reviewer obtains the event mandate and proposed announcement, hears the representatives' accounts and finds that the endorsement exceeds the agreed subject. The reviewer reverses the approval and returns the reason and the separate endorsement question to the clubs. A feasible alternative venue remains available.
 
 The sponsor can decide whether to provide its room, while the clubs decide whether to grant a new endorsement mandate. If the reviewer becomes unavailable or conflicted, the dependent joint decision waits for the clubs to obtain a replacement under their agreement. Local club meetings continue under their own arrangements.
 
@@ -268,6 +274,6 @@ Reopen when a mandate expires, a common subject or affected constituency changes
 - **CB.4 and CB.5** supply discussion and subject contributions for a decision. Receiving those contributions and authorising the decision remain different acts. The Core Protocols option in CB.13:4.5.1 supplies a particular decision procedure only within an adopted arrangement.
 - [OCE.2:4](../oce/24-oce-2---recover-current-organization-work-and-arrangement.md#oce24---solution) recovers actual work and authority conditions. [OCE.6](../oce/28-oce-6---establish-holder-assignments-and-enabling-relations.md) obtains assignments and enabling relations.
 - [LDR.1:4.4](../ldr/08-ldr-1---obtain-and-continue-the-leadership-contribution-need.md#ldr144---perform-the-smallest-sufficient-working-conversation) supplies a working conversation; [OCE.14:4](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce144---solution) revises an existing organisation under its current decision basis.
-- [ECO.7:4](../../eco/17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution) supplies common-resource rule construction. Corporate or regulated questions return to their applicable governance and professional authorities.
+- [ECO.7:4](../../eco/18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md#eco74---solution) supplies common-resource rule construction. Corporate or regulated questions return to their applicable governance and professional authorities.
 
 ### CB.13:End

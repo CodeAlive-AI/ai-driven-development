@@ -47,20 +47,21 @@ This framework has its own publication in the [FPF Library DPF catalogue](../_in
 | 1 | [ECO.4 - Form Resource Commitments for an Uncertain Venture](14-eco-4---form-resource-commitments-for-an-uncertain-venture.md) | Stable | resource mobilization; uncertainty; complementary commitments. What makes a first action or joint commitment attainable? | A proposed venture; ECO.3 when a new exchange must be found; OPS resources; FIN financing; EXD where understanding is missing. |
 | 2 | [ECO.5 - Choose Exchange Terms for Private Information and Effort](15-eco-5---choose-exchange-terms-for-private-information-and-ef.md) | Stable | private information; effort; incentives; participation. Which terms make the contribution worthwhile and feasible? | Proposed exchange; ECO.4 commitments or ECO.6 dependence where relevant. |
 | 3 | [ECO.6 - Arrange Adaptation in a Dependent Trading Relationship](16-eco-6---arrange-adaptation-in-a-dependent-trading-relationsh.md) | Stable | dependence; dedicated investment; adaptation; outside option. How will the parties handle a consequential change? | ECO.1 grounds; EAM/FIN consequences; OCE/CGOV for a selected organization change. |
+| 4 | [ECO.11 - Set Contributions When Participants Can Leave Together](17-eco-11---set-contributions-when-participants-can-leave-toget.md) | Stable | cost sharing, coalition, core, joint exit. Can we divide the bill so no group can pay less for the same result elsewhere? What will change after a first payment (§4.4)? | ECO.3 for alternative exchanges, ECO.6 for later options, MA.3 for assigned costs. |
 
 ## Part III - Shared and extended coordination
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [ECO.7 - Coordinate Use and Renewal of a Shared Resource](17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) | Stable | shared resource; renewal; access; collective rules. Can separate uses and contributions preserve the resource? | Physical and operating resource account; ECO.8 or ECO.9 when wider coordination or a change of rule is needed. |
-| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](18-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) | Stable | direct cooperation; extended order; contribution to the whole. Which coordination mechanism fits each relation? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
-| 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](19-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; HCD/MDPE capability. |
+| 1 | [ECO.7 - Coordinate Use and Renewal of a Shared Resource](18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) | Stable | shared resource; renewal; access; collective rules. Can separate uses and contributions preserve the resource? | Physical and operating resource account; ECO.8 or ECO.9 when wider coordination or a change of rule is needed. |
+| 2 | [ECO.8 - Join Direct Cooperation with a Wider Economic Order](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) | Stable | direct cooperation; extended order; contribution to the whole. Which coordination mechanism fits each relation? What can each party still rely on (§4.2)? | The actual cooperation and exchange relations; ECO.7 for a shared constraint. |
+| 3 | [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) | Stable | institutional change; cultural evolution; capability. Should this rule be retained or changed, and what working contribution is needed? | Current practice and a question about retaining or changing it; C.36 cultural continuation; IS.2 for barriers to use, HCD.3 for a possible capability gap. |
 
 ## Part IV - Efficiency and demand
 
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
-| 1 | [ECO.10 - Trace Efficiency Savings through Demand Responses (Rebound Effects)](20-eco-10---trace-efficiency-savings-through-demand-responses.md) | Stable | Jevons; rebound; efficiency; demand; counterfactual. Does a unit saving change total resource use? | Unit-resource relation and counterfactual; ECO.2/.3 for changed prices and uses. |
+| 1 | [ECO.10 - Trace Efficiency Savings through Demand Responses (Rebound Effects)](21-eco-10---trace-efficiency-savings-through-demand-responses.md) | Stable | Jevons; rebound; efficiency; demand; counterfactual. Does a unit saving change total resource use? Can we bound the share offset (§4.3)? | Unit-resource relation and counterfactual; ECO.2/.3 for changed prices and uses. |
 
 # Economic Reasoning and Coordination Principles Framework Readme
 
@@ -70,7 +71,7 @@ Use these Methods to examine how a plan can work economically. A price may be op
 
 The following cases connect Methods to address larger questions. For a question one Method can answer, use the Table of Contents.
 
-Start with the decision the economic analysis must support. A buyer may need one payable amount, an undertaking it can offer several customers, or a way to price future orders. Use a reliable answer already available for the use it covers. If the job is to design the arrangement, begin with what its users must be able to decide. Work out which choices belong to them, which conditions you can set and which facts a specialist can supply. A quotation can establish the price at the stated quantity. The decision about which quantities to compare may still be yours. Give the result in the language of the receiving work, with the assumptions on which it depends.
+Start with what the recipient needs to establish, explain or decide. A buyer may need one payable amount, an undertaking it can offer several customers, or a way to price future orders. Use a reliable answer already available for the use it covers. If the job is to design the arrangement, begin with what its users must be able to decide. Work out which choices belong to them, which conditions you can set and which facts a specialist can supply. A quotation can establish the price at the stated quantity. The decision about which quantities to compare may still be yours. Give the result in the language of the receiving work, with the assumptions on which it depends.
 
 ### ECO-VENTURE - Turn a useful idea into a feasible service arrangement
 
@@ -82,8 +83,8 @@ Start with the decision the economic analysis must support. A buyer may need one
 1. Use [ECO.3](13-eco-3---discover-an-exchange-between-different-plans.md) if the exchange that could connect the parties’ plans still needs to be constructed. Establish a customer order from commitment to the terms. Check that the operating contribution needed to use an offered asset is available.
 2. Use [ECO.1](11-eco-1---recover-the-basis-for-an-economic-calculation.md) for a disputed price or alternative-use assumption. Existing MA, FIN and OPS results can already answer the resource and financial questions.
 3. Use [ECO.4](14-eco-4---form-resource-commitments-for-an-uncertain-venture.md) if the commitments depend on one another. Use EXD when a participant lacks an explanation needed to judge the proposal. A participant who understands and declines it may need different terms to participate, or the venture may need another counterparty.
-4. Use [ECO.5](15-eco-5---choose-exchange-terms-for-private-information-and-ef.md) if private quality or later action makes the proposed terms unreliable. Use [ECO.6](16-eco-6---arrange-adaptation-in-a-dependent-trading-relationsh.md) if dedicated investment makes adaptation or exit difficult.
-5. If the undertaking requires implementation, carry the selected combination into the applicable agreements and operating work. Use [ECO.8](18-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) when a rule for internal cooperation has been applied to an external supplier whose terms differ.
+4. Use [ECO.5](15-eco-5---choose-exchange-terms-for-private-information-and-ef.md) if private quality or later action makes the proposed terms unreliable. Use [ECO.6](16-eco-6---arrange-adaptation-in-a-dependent-trading-relationsh.md) if dedicated investment makes adaptation or exit difficult. Where several customers share preparation, could some of them pay less by ordering together elsewhere? Use [ECO.11](17-eco-11---set-contributions-when-participants-can-leave-toget.md) to find terms that cover the bill and keep departure from being cheaper even after customers gain access to the preparation.
+5. If the undertaking requires implementation, carry the selected combination into the applicable agreements and operating work. Use [ECO.8](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) when a rule for internal cooperation has been applied to an external supplier whose terms differ.
 
 Suppose a supplier needs tooling that will lose most of its value if the customer cancels. Compare an adequate volume commitment, staged investment and a less dependent standard process where these are plausible. If the standard process gives the required result at an acceptable total cost, the firm can avoid dedicated tooling. If it cannot, assess who can decide on later adaptations, on what terms and with what contribution.
 
@@ -96,11 +97,11 @@ Now suppose a reusable interface and another qualified supplier become available
 - **Situation:** Several local groups have workable allocations, but their combined use now threatens the resource or excludes other legitimate users.
 - **Question:** Which shared constraint and coordination relation must their local arrangements retain?
 - **First useful result or blocker:** A supported finding about the shared constraint, a feasible allocation with a way to adopt or adapt it, or an incompatibility the current arrangements leave unresolved.
-- **Start with:** Use [ECO.7](17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) to relate withdrawal, renewal and access. Use [ECO.8](18-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) when local arrangements need a wider coordination relation. Use [ECO.9](19-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) if the question is whether to preserve, modify or replace a rule, taking account of the practices and capabilities each option requires.
+- **Start with:** Use [ECO.7](18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) to relate withdrawal, renewal and access. Use [ECO.8](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) when local arrangements need a wider coordination relation. Use [ECO.9](20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) if the question is whether to preserve, modify or replace a rule, taking account of the practices and capabilities each option requires.
 
 For an allocation, start with the use or condition to be protected, where it matters and by when. Trace who can affect it. Determine which actions can be exercised together and what their combination permits at the point of use. For example, for water deliveries to several groups, separate the amount available over the whole period from what can reach the protected user in time. Compare the withdrawals that the rights holders can make in the same resource account, including successive draws from the same stock. A reservation for one group can limit what the others may take. A meter or balance may establish delivery. For actual use, also account for storage, losses and onward transfers. To design a new rule, find a decision within someone's authority that would protect the required use, then check what choices the rule still leaves to others.
 
-In the water example, suppose the supply recovers but some users cannot operate the new digital access procedure. The water calculation still answers its physical question. Investigate the access problem and, if asked to restore access, assess assistance, a different procedure or the capability the users need. HCD and MDPE can help develop the relevant capability or practice. Publishing the digital rule establishes neither access nor ability to use it.
+The calculation can show that the water supply has recovered. Can each household now obtain water through the new digital procedure? Start from the households entitled to use the service, including those with no recorded attempt. Follow the steps from notice to receipt. Compare what each step requires with what people can get in time, and look for where any failed attempt stopped. If a required access code never arrived, that failure tells us nothing about the user’s ability to enter it. Check the conditions of use ([IS.2 §4.2](../is/14-is-2---find-the-implementation-difficulty-and-obtain-the-nex.md#is242---distinguish-explanations-that-matter-to-the-finding-or-response)). To assess ability, check what people can do with the required access and usual help ([HCD.3 §4.2](../human-capability-engineering-dpf-suite/hcd/18-hcd-3-diagnose-whether-a-capability-misconception-or-behavio.md#hcd342---compare-decision-changing-rivals)). To restore access, compare changes to the procedure, assistance and training. Publishing the rule proves neither access nor ability.
 
 - **Stop or return:** Give the supported answer about the allocation or rule. If it remains limited by physical supply, access or capability, identify the missing contribution and obtain it when the task requires it and it is available.
 
@@ -109,7 +110,7 @@ In the water example, suppose the supply recovers but some users cannot operate 
 - **Situation:** A process needs less energy or money per useful result, making several continuations possible.
 - **Question:** How does a unit saving affect total use? If a choice is needed, should it reduce burden, expand valuable activity, retain capacity or help meet a cap?
 - **First useful result or blocker:** Whether total use meets the cap, how it differs under the two arrangements, or what capacity the recipient can use. A break-even output is useful when the comparison turns on how much service will be delivered.
-- **Start with:** Use [ECO.10](20-eco-10---trace-efficiency-savings-through-demand-responses.md) to check a cap or, for a rebound question, separate the technical saving from changes in demand and calculate a threshold when it matters. Use [ECO.2](12-eco-2---reconsider-resource-use-in-response-to-price-signals.md) for a resource response to changed prices and [ECO.3](13-eco-3---discover-an-exchange-between-different-plans.md) when the released means could support another exchange. Use [ECO.7](17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) or [ECO.9](19-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) when shared limits or their rules matter.
+- **Start with:** Use [ECO.10](21-eco-10---trace-efficiency-savings-through-demand-responses.md) to check a cap or, for a rebound question, separate the technical saving from changes in demand and calculate a threshold when it matters. Use [ECO.2](12-eco-2---reconsider-resource-use-in-response-to-price-signals.md) for a resource response to changed prices and [ECO.3](13-eco-3---discover-an-exchange-between-different-plans.md) when the released means could support another exchange. Use [ECO.7](18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) or [ECO.9](20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) when shared limits or their rules matter.
 
 If the improved unit rate is half the former rate and holds throughout the proposed output range, twice the former output uses the same energy, provided setup and other uses within the boundary stay the same. Higher output is then possible on this energy account. Whether it can be produced and will be demanded depends on other constraints, value and the new costs of use. Compare attainable uses when the question calls for a choice.
 
@@ -134,33 +135,34 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [ECO.Reference:1 - Problem frame - Make an economically workable contribution](01-eco-reference-1---problem-frame---make-an-economically-worka.md) (10 lines)
 - [ECO.Reference:2 - Problem and forces - Locally sound contributions can fail together](02-eco-reference-2---problem-and-forces---locally-sound-contrib.md) (10 lines)
-- [ECO.Reference:3 - Solution - Connect calculation, exchange and economic arrangements](03-eco-reference-3---solution---connect-calculation-exchange-an.md) (39 lines)
-- [ECO.Reference:4 - Archetypal grounding - From a proposed service to a viable arrangement](04-eco-reference-4---archetypal-grounding---from-a-proposed-ser.md) (12 lines)
+- [ECO.Reference:3 - Solution - Connect calculation, exchange and economic arrangements](03-eco-reference-3---solution---connect-calculation-exchange-an.md) (41 lines)
+- [ECO.Reference:4 - Archetypal grounding - From a proposed service to a viable arrangement](04-eco-reference-4---archetypal-grounding---from-a-proposed-ser.md) (16 lines)
 - [ECO.Reference:5 - Consequences and limits](05-eco-reference-5---consequences-and-limits.md) (8 lines)
-- [ECO.Reference:6 - Common failures and useful returns](06-eco-reference-6---common-failures-and-useful-returns.md) (13 lines)
+- [ECO.Reference:6 - Common failures and useful returns](06-eco-reference-6---common-failures-and-useful-returns.md) (14 lines)
 - [ECO.Reference:7 - Architectural Rationale](07-eco-reference-7---architectural-rationale.md) (8 lines)
-- [ECO.Reference:8 - Source use and currentness](08-eco-reference-8---source-use-and-currentness.md) (18 lines)
+- [ECO.Reference:8 - Source use and currentness](08-eco-reference-8---source-use-and-currentness.md) (19 lines)
 - [ECO.Reference:9 - External contributions and entry](09-eco-reference-9---external-contributions-and-entry.md) (10 lines)
 - [ECO.Reference:End](10-eco-reference-end.md) (2 lines)
 
 ### Part I - Calculation and discovery
 
-- [ECO.1 - Recover the Basis for an Economic Calculation](11-eco-1---recover-the-basis-for-an-economic-calculation.md) (99 lines)
-- [ECO.2 - Reconsider Resource Use in Response to Price Signals](12-eco-2---reconsider-resource-use-in-response-to-price-signals.md) (89 lines)
-- [ECO.3 - Discover an Exchange between Different Plans](13-eco-3---discover-an-exchange-between-different-plans.md) (91 lines)
+- [ECO.1 - Recover the Basis for an Economic Calculation](11-eco-1---recover-the-basis-for-an-economic-calculation.md) (111 lines)
+- [ECO.2 - Reconsider Resource Use in Response to Price Signals](12-eco-2---reconsider-resource-use-in-response-to-price-signals.md) (95 lines)
+- [ECO.3 - Discover an Exchange between Different Plans](13-eco-3---discover-an-exchange-between-different-plans.md) (97 lines)
 
 ### Part II - Commitments and adaptation
 
-- [ECO.4 - Form Resource Commitments for an Uncertain Venture](14-eco-4---form-resource-commitments-for-an-uncertain-venture.md) (93 lines)
-- [ECO.5 - Choose Exchange Terms for Private Information and Effort](15-eco-5---choose-exchange-terms-for-private-information-and-ef.md) (126 lines)
-- [ECO.6 - Arrange Adaptation in a Dependent Trading Relationship](16-eco-6---arrange-adaptation-in-a-dependent-trading-relationsh.md) (95 lines)
+- [ECO.4 - Form Resource Commitments for an Uncertain Venture](14-eco-4---form-resource-commitments-for-an-uncertain-venture.md) (101 lines)
+- [ECO.5 - Choose Exchange Terms for Private Information and Effort](15-eco-5---choose-exchange-terms-for-private-information-and-ef.md) (136 lines)
+- [ECO.6 - Arrange Adaptation in a Dependent Trading Relationship](16-eco-6---arrange-adaptation-in-a-dependent-trading-relationsh.md) (99 lines)
+- [ECO.11 - Set Contributions When Participants Can Leave Together](17-eco-11---set-contributions-when-participants-can-leave-toget.md) (136 lines)
 
 ### Part III - Shared and extended coordination
 
-- [ECO.7 - Coordinate Use and Renewal of a Shared Resource](17-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) (97 lines)
-- [ECO.8 - Join Direct Cooperation with a Wider Economic Order](18-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) (92 lines)
-- [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](19-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) (97 lines)
+- [ECO.7 - Coordinate Use and Renewal of a Shared Resource](18-eco-7---coordinate-use-and-renewal-of-a-shared-resource.md) (113 lines)
+- [ECO.8 - Join Direct Cooperation with a Wider Economic Order](19-eco-8---join-direct-cooperation-with-a-wider-economic-order.md) (104 lines)
+- [ECO.9 - Decide Whether and How to Change Economic Rules through Their Working Practices](20-eco-9---decide-whether-and-how-to-change-economic-rules-thro.md) (107 lines)
 
 ### Part IV - Efficiency and demand
 
-- [ECO.10 - Trace Efficiency Savings through Demand Responses (Rebound Effects)](20-eco-10---trace-efficiency-savings-through-demand-responses.md) (103 lines)
+- [ECO.10 - Trace Efficiency Savings through Demand Responses (Rebound Effects)](21-eco-10---trace-efficiency-savings-through-demand-responses.md) (123 lines)

@@ -13,7 +13,7 @@ The subject is the arrangement of an interaction: its participants, purpose, mat
 
 The organiser needs a credible purpose and relevant contributions, such as CB.1 and CB.2 supply, and an account of participants' access and preparation. CB.3 helps establish entry conditions. The activity's domain supplies the content and criteria for professional conclusions.
 
-**Ordinary non-use.** Keep an existing interaction that supplies its result at acceptable burden. Use a resource or individual service when it can answer the receiving need without mutual activity. A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
+**Ordinary non-use.** You can keep an interaction that delivers the result at acceptable cost to the participants. If a resource or individual service could meet the need, compare the effort and what participants would lose by working separately (CB.1). A missing professional method, authority or permission requires its direct supplier; choosing a more engaging meeting does not obtain it.
 
 ### CB.4:2 - Problem
 
@@ -64,7 +64,7 @@ A combination is often useful: an advance written question can reduce live expla
 
 Separate timing from medium. Asynchronous contribution can use paper, shared artefacts or messages as well as an online space. A digital channel can support a live conversation or a delayed response. Choose from the work and access conditions, rather than treating online, remote and asynchronous as interchangeable.
 
-Check the attention budget. Add the contributions’ durations in each sequential round. For parallel groups check shared resources and use the latest finish. Allow time for understanding, comparison and closure. If it does not fit, shorten the requested contribution, use advance material, divide work with a meaningful return, select a smaller relevant group or change the scope. Do not merely announce a shorter time while retaining all the work.
+Check the attention budget. For each sequential round add the time for the contributions and any gaps or handovers they require. For parallel groups put shared demands on one timetable and use the latest finish of the groups whose results are needed. Allow time for understanding, comparison and closure. If it does not fit, shorten the requested contribution, use advance material, divide work with a meaningful return, select a smaller relevant group or change the scope. Do not merely announce a shorter time while retaining all the work.
 
 Small size alone establishes neither trust nor confidentiality. Large size alone establishes neither diversity nor useful coverage. Inspect who is present, whose contribution is missing and whether the selected form lets that contribution matter.
 
@@ -98,11 +98,11 @@ Keep the number of spaces proportionate to distinct needs and available support.
 
 For a meeting, make its purpose, preparation and participation understandable before it starts. Provide only material that participants need for the action, and allow enough preparation time. A case may need a short contextual explanation and a relevant diagram; a complete project review needs a larger body of work and inspection time.
 
-Establish the sharing and participation conditions that the material requires. Explain who will be present, what may be retained or shared, whether recording is planned and how to decline a question or stop participation. Use another setting or material when those conditions cannot be met. A promise of a private conversation requires more than a small room or a closed online group.
+Check who may use or share the material under the applicable permissions, rules and agreements. Find out what protection participants need to take part. Explain who will be present, what may be retained or shared, whether recording is planned and how to decline a question or stop participation. Use another setting or material when those conditions cannot be met. A promise of a private conversation requires more than a small room or a closed online group.
 
 #### CB.4:4.5 - Facilitate the work and respond to change
 
-Open by making the purpose, current conditions and next action clear. Give an example when participants cannot cheaply infer how to contribute. Allow a person to pass or take another relevant form of participation where the activity permits it. Do not require personal disclosure or an emotional performance as proof of involvement.
+Open by making the purpose, current conditions and next action clear. Give an example when participants cannot readily tell how to contribute. If they are to devise the approach independently, let them try before showing one. Allow a person to pass or take another relevant form of participation where the activity permits it. Do not require personal disclosure or an emotional performance as proof of involvement.
 
 LDR.1 supplies a developed construction for a brief before work, a short reassessment when the situation changes and a debrief afterwards. Use its relevant contribution: confirm what people will do, make an obstacle or change intelligible, and return the needed adjustment to whoever can authorize or make it.
 

@@ -119,7 +119,7 @@ Examples of observation families include:
 
 #### MDPE.12:2.3 - Choose capable observers, instruments, and direct Methods
 
-For each claim, ask:
+Work back from the difference you need to establish. If a dancer could touch the floor without taking weight, find someone who could tell the two apart from their position, or a measurement responsive to loading. Check what that person or instrument had access to and could distinguish under these conditions. Apply the following questions to the observation you propose.
 
 - Who or what can access the relevant phenomenon?
 - Which capability is needed to discriminate it?
@@ -134,7 +134,7 @@ question? If further evidence is needed, which observation or comparison could s
 
 #### MDPE.12:2.4 - Choose a representation that preserves the needed structure
 
-Representations support different operations and hide different relations:
+**What can you recover from this record?** Take one mark, value or gap. Follow it back through the recording or coding instructions to what was observed and what could have gone unrecorded. To time a transfer, check whether a mark stands for touch, loading or the beat on which both were expected. Choose a record that lets you establish the event or relation your comparison needs.
 
 | Representation | Useful for | Frequent blind spot |
 | --- | --- | --- |
@@ -145,10 +145,11 @@ Representations support different operations and hide different relations:
 | interview, report, rating, or commentary | experienced meaning, control, judgement, recognition, reasons | recall, framing, demand, competence, and population limits |
 | corpus, event record, platform count, or archive | availability, distribution, recurrence, and lineage clues | actual use, recognition, selection, value, and undocumented practice |
 
-Notation, onset lists, interval vectors and geometric diagrams represent selected features of a rhythm.
-For intervals between attacks, an onset sequence can suffice. To study brush continuity, weight arrival
-or a pressure cue a partner can perceive, choose a representation that preserves that relation.
-When the question concerns the notation itself, inspect the relevant marks and their timing rules.
+Before comparing versions, vary a feature the record leaves open. Try to obtain two performances that would give the same record but call for different judgements. For intervals between attacks an onset sequence can suffice. The same pitch at every sample can hide a fresh attack. The same onsets can allow different releases before the next entry. To tell an overlap from a gap, place the onset and end of each relevant sound against a shared reference. Decide what counts as the end for this comparison. Sound can continue after a key is released. Given the duration of the sound under that convention, add it to the onset time to find the end. Check which of these distinctions the notation, interval vector or geometric diagram preserves. When the question concerns the notation itself, inspect the marks and their timing rules.
+
+For continuity, weight arrival or pressure, follow the movement or contact over the interval in question. Could the action have stopped and resumed between observations (§4.1)? To judge whether a cue came in time for a partner, find when that partner could perceive the difference. Is there a time when they could do so and still recognise the cue, prepare and respond within the required interval? Check whether the boundary itself counts. Allow for timing uncertainty in the cue and the response. If no timing fits the evidence, check the time references and report any unresolved conflict. If at least one timing fits and all that fit give the same answer, use it. Otherwise keep the uncertainty or seek a finer observation that could settle the question. To say what the partner followed, examine their response and the other cues available then ([MDPE.15 §4.6](43-mdpe-15---make-and-test-a-local-music-or-dance-practice-chan.md#mdpe1546---examine-or-design-a-representative-trial)).
+
+When a performer chooses which event to align with an accent, keep their intention, the achieved relation and the effect on the other part separate. To compare places for an accent, [find the alternatives in the phrase](../rhy/24-rhy-11---coordinate-simultaneous-rhythmic-layers.md#rhy11441---keep-a-common-time-while-allowing-different-actions). Identify who chose each place and what a listener or partner could distinguish across the versions. A preference for one instruction can guide the next rehearsal while the achieved alignment remains unknown.
 
 For score study and rhythmic-form memory, [Score study and memory with timed vocal groups](33-mdpe-12---observe-and-compare-music-or-dance-performance-and.md#mdpe12431---score-study-and-memory-with-timed-vocal-groups) gives an entry to Makarome's method. It connects cells in a score to a timed spoken stanza, the larger phrase's organization and its use in rehearsal.
 
@@ -157,7 +158,7 @@ where they affect the observation. Could different arrivals give the same indica
 
 #### MDPE.12:2.5 - Obtain observations before interpreting them
 
-Keep enough information to establish the following points where they bear on the claim.
+Your question already guides what you count or mark. Record how you picked an event, especially where another convention would change the count or timing. Keep enough information to establish the following points where they bear on the claim.
 
 - what was observed;
 - by whom or by which instrument;
@@ -175,6 +176,10 @@ Identify the evaluator’s relevant competence and make the evidence available t
 Combine values directly only when the comparison relation is meaningful. Timing error can be compared across
 trials under one definition. Partner readability, performer effort, safety, novelty, access, and cultural value
 usually require several criteria, a trade-off, or a veto rather than one average.
+
+**Who changed between performances?** Divide the number of eligible dancers who used the method by the number eligible, counting each dancer once. For a rate per appearance, count each eligible appearance of each dancer. For use by a pair per dance, count each eligible dance by the pair once. In each case divide the count with use by the corresponding total. To separate changes in use within groups from a change in the mix, [weight the earlier rates by each group’s new share of the denominator](../../library/reference/02-library-reference-1---one-connected-language-several-kinds-o.md#libraryreference1424---cultural-evolution). What further change comes from substituting the new rates? For overlapping groups, form combinations of memberships so that each unit counts once. If counts are incomplete, vary the eligible units and their use in each group as the evidence permits. Match all the totals at once, retaining any known links across performances. For a finite set of possibilities, compare the resulting values or prove what bounds hold and how each extreme can be attained. If only bounds are supported, give those. If none fits, check the counts, groups and periods. Report a rate only for a nonzero total. An absent group has no observed rate for that period. Leave open any conclusion that depends on the missing comparison.
+
+To identify a change by a particular performer or pair, link the observations. With one result per member in each of two rounds and only totals for the same group, see how many successes in the second round could fit among the first round’s successes. Any excess must come from the others. The lower bound is zero if all can fit. At the opposite extreme, assign as many second successes as possible to those others. This bounds the number who succeeded only the second time. Use comparable tasks and help to assess a gain in ability. If the pairs changed, start again with the unit that persisted ([MDPE.Application §1.4](48-mdpe-application-1---a-constructed-social-dance-and-live-mus.md#mdpeapplication14---choose-and-perform-one-local-change)).
 
 Keep differences that change the conclusion or what someone can do with it. Examples include:
 
@@ -245,6 +250,7 @@ The teacher provisionally keeps instruction B for this pair and phrase. Its tria
 the dancer reported effort similar to A and the video showed no larger step.
 Randomizing the trial order addresses one possible order effect. The comparison does not establish whether
 the performers achieved each specified alignment or what caused the difference in reports.
+All three instructions specified a movement event. For a different trial, give the dancers the direction change and the music but leave the alignment open. Ask which event they tried to mark. Did they achieve it, and could the partner read the turn? If the events coincide, the timing alone leaves the choice open.
 
 For the next class the teacher plans to test B with four unfamiliar partners under two music
 conditions. Reconsider
@@ -252,6 +258,8 @@ the choice if the contrast fails with other partners or the audio–weight relat
 another tempo. Long-term learning and recognition of a style require evidence for those claims.
 
 For variable-accent coordination in MDPE.11:4.5.2, identify the selected support events and requested accents, then locate the actual supports and accents against the same reference. Include the support following each accent. A recorded pulse can supply that reference. To establish regularity of the learner’s support, examine the events they produced. Sound can locate a free-foot accent, while visible loading and a receiving partner’s response can inform an assessment of weight arrival and continuation. Compare a changed accent sequence when the claim concerns variation beyond the practised figure. If the question is who chose the accent places, establish what was already scored and which positions the performer chose. An existing receiving performance may provide the needed evidence for MDPE.10:4.6.
+
+Two photographs can show the brush in the same places whether or not the stroke paused in between. To check for a continuous sweep, observe the motion between the accents (§2.4).
 
 #### MDPE.12:4.2 - Direct Dance-observation Methods
 
@@ -351,10 +359,10 @@ comparison through MDPE.12 can help when the remaining question requires connect
 | How does the indication support the judgement? | A raw sensor value is called artistic quality. | Name the indication and conditions, the inference and its evaluator. If a decision uses the result, explain how it bears on the choice. |
 | Who observed and who performed? | A dancer’s report, an instrument trace and a software classification are assigned the same role. | Identify the contribution of each relevant performer, partner, listener, teacher, judge, sensor or processing system. |
 | Direct Methods remain primary | The pattern becomes a universal evaluation Method. | Use Music, Dance, sensing, field, historical, and recognition Methods for their results. |
-| Does the representation preserve the needed structure? | Onset positions are used to infer a continuous gesture or weight arrival. | Identify the feature or relation the operation requires and choose a representation that preserves it. For a timing comparison, specify the event being timed. |
+| Can the record distinguish the performances we need to compare? | Attack times alone can fit both a continuing gesture and one with a pause. | For continuity examine movement between attacks. To time a transfer, trace the mark to what was measured and look for loading if only touch is recorded (§2.4). |
 | Do the values support the proposed comparison? | Ask what the mean is to answer. Two dances can have the same mean panel score and differ on a required timing minimum. | For the mean on an agreed common scale, use the individual scores and the stated weighting. For the timing minimum, compare the timing scores with the threshold. Obtain the scores or scale correspondence that the requested calculation needs. |
 | Does the evidence cover actual use? | Press coverage, a curriculum, attendance or views are taken as prevalence. | Identify the recorded publication, access or performance and its population and period. Give the basis and uncertainty for any broader inference. |
-| Is further evidence worth obtaining for this use? | An estimate is presented as an established fact, or an expensive decision automatically triggers more research. | State what the evidence supports and respect any binding conditions. Obtain further evidence when its attainable contribution warrants its cost and delay. For an action, use a bounded judgement where adequate, narrow the action or stop (`C.11.DUA`). |
+| Is further evidence worth obtaining for this use? | An estimate is presented as an established fact, or an expensive decision automatically triggers more research. | State what the evidence supports. Meet any duties to observe or report and respect limits on access and use. Seek additional evidence at your discretion when what it could establish warrants its cost and delay. For an action, use a bounded judgement where adequate, narrow the action or stop (`C.11.DUA`). |
 | Who may act on the comparison? | An evidential conclusion is treated as authority to act. | Give the findings when they answer the question. Where a decision follows, establish the relevant authority, consent and ethical conditions for the action. |
 
 ### MDPE.12:6 - Sources and Epistemic Boundaries

@@ -50,13 +50,13 @@ In a structural model, write the relevant variables as functions of their parent
 
 For each action a, let Y_a(u) denote the output of the modified model at the same underlying input u. A response-type representation can instead give a joint vector such as (Y_0,Y_1) directly. Its joint distribution states which responses belong to the same modeled unit. Having the two marginal distributions alone does not supply this dependence.
 
-Keep common conditions common, and identify which changes the action itself causes. Two runs with independently drawn U describe different modeled cases. Reusing a random seed is a numerical way to implement a specified coupling; the seed does not justify that coupling in the subject. Repeating work later with changed conditions likewise needs an account of which inputs persist and which are newly drawn.
+Trace each proposed input back to what produced it. Keep a condition of the same case fixed across the alternatives when the subject account warrants this. If the action can change it, model how it arises under each action. In the routing model (§5.1), the same residual latency U is used for both routes. To check that assumption in practice, separate time already spent before routing from any waiting time that the choice of queue could change. Two runs with independently drawn U describe different modeled cases. Reusing a random seed is a numerical way to implement a specified coupling; the seed does not justify that coupling in the subject. Repeating work later with changed conditions likewise needs an account of which inputs persist and which are newly drawn.
 
 Use a model with well-defined responses for the requested inputs. In the finite acyclic case, evaluation in dependency order suffices. Continuous, cyclic or multiple-solution models require their own existence and solution-selection conditions; a solver's returned trace does not settle an unspecified response relation.
 
 #### MMP.19:4.3 - Infer case conditions from the factual observations
 
-Let e denote the available factual record. Use the model and recording procedure that produced it, including the actual action regime. MMP.7 constructs the recording law; MMP.13 supplies the needed conditioning.
+Let e denote the factual record available for this question. An outcome learned later can narrow a retrospective explanation. To assess a choice on the information then available, reconstruct what reached the chooser before acting and condition only on that information. Use the model and recording procedure that produced it, including the actual action regime. MMP.7 constructs the recording law; MMP.13 supplies the needed conditioning.
 
 For a finite supplied input law and record likelihood k(e given u), form
 
@@ -83,23 +83,25 @@ Here the indicator is one when both conditions hold. A single response or expect
 
 For a nested response Y_(a,M_b)(u), first compute the intermediate value M_b(u) under b. In the second model set A to a and M to that computed value for the same u, then evaluate Y. Averaging M_b before this replacement generally changes the target. The construction defines a model consequence even when no available physical procedure can jointly realize every term; C.28:4.5 governs a separate claim about obtaining samples.
 
-For a pathway decomposition, state both component contrasts and verify that their sum is the intended total. Interactions can make another choice of reference mechanism give different components. A component's numerical size does not by itself establish the adequacy of the explanation or the feasibility of a proposed physical intervention.
+To split a total change into two pathway contrasts, insert and subtract the response obtained by changing the action while holding the mediator at its original case value, or change the mediator first if that is the comparison requested. State both contrasts and check their sum against the intended total (§5.4). Interactions can make another choice of reference mechanism give different components. A component's numerical size does not by itself establish the adequacy of the explanation or the feasibility of a proposed physical intervention.
 
 #### MMP.19:4.5 - Determine what the available information fixes
 
-A fully supplied model gives a consequence conditional on that model. Identification asks whether all admissible models agreeing with the available information give the same target. Use MMP.15's distinction between a proof of ambiguity and an unfinished search on the counterfactual construction now specified.
+For each compatible model, first check whether the comparison has an answer. Can both alternatives be evaluated where needed? Does the conditioning event have positive probability, or is there a justified way to condition here (§4.3)? Keep any failure with the model it affects. A calculation within one model gives a consequence conditional on that model. Identification asks whether all admissible models agreeing with the available information give the same target. Use MMP.15's distinction between a proof of ambiguity and an unfinished search on the counterfactual construction now specified.
 
 Two compatible models with different target values prove non-identification under their shared assumptions and available laws. More samples from those same laws cannot distinguish them. A narrower quantity can nevertheless be identified.
 
 For a finite response-type construction, assign a nonnegative mass to each admitted type, with total mass one. Constrain the masses by the known marginal, joint and regime laws, retaining dependencies across responses. Add a structural restriction only when the causal account supports it. Bound the target over compatible masses. For conditional probabilities preserve the conditioning mass. If it varies, bound the ratio with numerator and positive denominator from the same model. A model with zero denominator leaves that conditional undefined. MMP.10 helps formulate the constraints and an appropriate computational method can solve them.
 
-Call the resulting bounds tight only when the construction establishes that no smaller range follows and that its extremes are attainable, or specifies unattained limiting extremes. A numerical search that finds two values supplies witnesses, not necessarily the full range. Uncertainty from estimating an input law with finite data is another layer, handled by MMP.13; it is not the same as ambiguity remaining even when that law is known.
+To justify tight bounds, rule out values beyond them and show how to attain each endpoint or approach it arbitrarily closely. Two different values from a search establish ambiguity. They need not be the extremes. Uncertainty from estimating an input law with finite data is a separate question for MMP.13.
+
+**Can the answer lie between two attainable values?** For a proposed conditional probability `q`, seek compatible masses with numerator `N` and denominator `D` satisfying `N = qD` and `D > 0`. If the two event probabilities are linear in the masses and every mixture of two feasible allocations is allowed, the ratio changes continuously between their values as the mixing fraction varies. The denominator stays positive. Every intermediate value is then attainable. Check whether mixing preserves the subject assumptions. If only particular mechanisms are allowed, a mixture may introduce another. One compatible construction establishes possibility. To exclude the value, rule it out in every permitted family (§§5.2–3). Use [the decision that needs the distinction](20-mmp-15---identify-an-intervention-effect-from-available-data.md#mmp1545---distinguish-a-proof-of-ambiguity-from-an-unfinished-search) to decide how far to go.
 
 #### MMP.19:4.6 - Use a sufficient consequence and reopen the affected assumption
 
 Return the target's meaning, the supported value or range, and the assumptions that determine its use. The calculation can already carry these facts; a separate record is needed only by a receiving use.
 
-First establish that a compatible model exists for which the target is defined. If every compatible answer supports the same sufficient action or explanation, use that result. If the distinction matters, identify what would change it: a defensible restriction on mechanisms, informative existing records, a feasible different observation, or a different question. MMP.16 and C.11.DUA compare the value and burden of obtaining that contribution. Unavailable evidence can leave a bounded answer and a choice under uncertainty.
+First establish that a compatible model exists for which the target is defined. Use a common answer where it suffices. Different answers can also support the same action or explanation. Where the target has no value in a compatible model, a conclusion based on the calculated values covers only the models that supplied them. To recommend an action throughout, give grounds for that case too or narrow the recommendation. If the distinction matters, identify what would change it: a defensible restriction on mechanisms, informative existing records, a feasible different observation, or a different question. MMP.16 and C.11.DUA compare the value and burden of obtaining that contribution. Unavailable evidence can leave a bounded answer and a choice under uncertainty.
 
 A revised recording rule changes the factual conditioning. A revised intervention changes the response functions. A changed criterion can make joint dependence irrelevant. Recalculate the affected contribution while retaining the rest.
 
@@ -130,7 +132,7 @@ Let a randomized binary action A be independent of the response type U=(Y_0,Y_1)
 
 Each action succeeds with probability 1/2 in both models. With a fair random assignment, all four observed (A,Y) combinations have probability 1/4 in each model.
 
-For a case observed with A=1,Y=1, only types (0,1) and (1,1) remain. In S, the probability that it would also succeed under A=0 is (3/8)/(1/2)=3/4. In T it is (1/8)/(1/2)=1/4. Both models fit the supplied observational and intervention laws, so these laws do not identify the answer.
+For a case observed with A=1,Y=1, only types (0,1) and (1,1) remain. In S, the probability that it would also succeed under A=0 is (3/8)/(1/2)=3/4. In T it is (1/8)/(1/2)=1/4. Both models fit the supplied observational and intervention laws, so these laws do not identify the answer. If the only possibilities are S and T, the answer cannot be 1/2. If we also admit every mixture of the two type distributions, equal mixing gives 1/2 and all values from 1/4 to 3/4 become possible (§4.5).
 
 For a future choice scored only by expected success, the actions tie at 1/2 under both models. If A=1 adds a positive cost and no other consequence, A=0 is sufficient for that criterion. Resolving the counterfactual ambiguity would not improve this choice.
 
@@ -143,7 +145,7 @@ P(0,1)=b                 P(1,1)=p1-b
 P(1,0)=p0-p1+b           P(0,0)=1-p0-b.
 ```
 
-Nonnegativity gives max(0,p1-p0) <= b <= min(p1,1-p0), hence 3/10 <= b <= 3/5. At b=3/10 the masses in order (00,01,10,11) are (3/10,3/10,0,2/5); at b=3/5 they are (0,3/5,3/10,1/10). Both attain the supplied marginals, establishing the bounds for this unrestricted response-type class.
+Nonnegativity gives max(0,p1-p0) <= b <= min(p1,1-p0), hence 3/10 <= b <= 3/5. At b=3/10 the masses in order (00,01,10,11) are (3/10,3/10,0,2/5); at b=3/5 they are (0,3/5,3/10,1/10). Both attain the supplied marginals. Substituting any intermediate b also gives nonnegative masses summing to one with those marginals. This whole interval is attainable in the unrestricted class (§4.5).
 
 Now suppose assignment A is independent of the response pair (Y_0,Y_1), P(A=1)>0, and a case is observed with A=1,Y=1. The probability that this case would fail under action 0 is P(Y_0=0 given A=1,Y=1)=b/p1, hence between 3/7 and 6/7. Conditioning retains the types with Y_1=1; the independent assignment probability cancels from numerator and denominator. The same endpoint distributions attain these conditional bounds, since their denominator is the fixed positive p1=7/10.
 
@@ -172,7 +174,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 - Factual conditioning uses the factual mechanism and recording law.
 - Joint or nested responses use the specified common-case dependence.
 - A model-conditional calculation is distinguished from identification across admissible models.
-- An ambiguity or bound is returned at its proved scope, with estimation uncertainty kept distinct.
+- The claim covers the models in which the comparison is defined. Any extension to the remaining cases has its own grounds. Bounds, attainable values and estimation uncertainty are distinguished where they affect use.
 - A sufficient action can finish without recovering an irrelevant joint law.
 
 ### MMP.19:8 - Common Anti-Patterns and How to Avoid Them
@@ -180,7 +182,7 @@ The same-unit relation is part of the model. Its appropriateness in a physical, 
 | Recognizable failure | Repair |
 | --- | --- |
 | Use the population input law after receiving information about the case. | Condition under the factual account before evaluating its alternative response. |
-| Independently simulate two marginals and interpret the pairs as the same units. | Construct or bound the joint response law the interpretation needs. |
+| Independently simulate two marginals and interpret the pairs as the same units. | If the question depends on pairing, use the same underlying input for both actions in the model. Account for any evidence about the case (§§4.2–4.4). Given only the marginals, vary the pairing within those laws and any further restrictions to bound the requested comparison (§4.5). |
 | Replace a nested intermediate value by its population mean. | Compute the intermediate response for each common input before evaluating the outer mechanism. |
 | Report a uniquely identified answer because one chosen model yields a number. | Examine the target across the admissible models, or report the result as conditional on that model. |
 | Demand a benefit probability for a choice determined by expected outcomes. | Recover the criterion and use the sufficient marginal comparison. |
@@ -204,6 +206,8 @@ The same construction supports historical explanation, probabilities of benefit 
 [Mueller and Pearl (2023)](https://ftp.cs.ucla.edu/pub/stat_ser/r513.pdf) separate average effects from probabilities of benefit or harm. [Dawid and Senn (2025, v2)](https://arxiv.org/pdf/2301.11976), §§2–4, supply a serious alternative: intervention distributions suffice for maximizing expected realized outcomes under the stated information and constraints. Adopt the target distinction in :4.1/:4.6. In :5.2 the same two models require a joint account for the historical question but no such recovery for the stated future choice. The changed question justifies the more elaborate construction.
 
 [Raghavan and Bareinboim (2026, preprint)](https://arxiv.org/html/2602.23541v1), §§2 and 4–5, distinguish identification, partial identification and physically realizable counterfactual sampling. Adapt those distinctions in :4.4–:4.5. Their available-action, finite recursive and positivity assumptions limit the algorithmic results. If physical samples from the counterfactual distribution are needed, establish whether the available interventions and observations can produce them.
+
+[Duarte et al., note 2](https://doi.org/10.1080/01621459.2023.2216909) caution that the possible values in a discrete causal problem can form a disconnected set. In §4.5 we ask when mixtures fill the interval and how to test a proposed value directly. The two choices of model family in §5.2 yield different answers even with the same observational and experimental evidence.
 
 Reopen the selected construction when a supported additional mechanism or information source changes the compatible comparisons, or when another method obtains the required answer with less unsupported structure or burden. The worked finite constructions establish their stated mathematical consequences; practical validity still depends on the subject account.
 

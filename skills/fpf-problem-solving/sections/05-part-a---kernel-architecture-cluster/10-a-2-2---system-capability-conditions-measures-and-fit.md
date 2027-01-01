@@ -9,7 +9,7 @@ Capability is a System's ability to perform a work family or produce a result cl
 
 **Working reader.** A practitioner deciding whether a holder can meet a Work, Method-step, service-promise or architecture need.
 
-**First useful move.** What must the recipient obtain, and which part must this particular holder decide or perform? Identify the holder, its conditions of work and the evidence that it can meet the criterion with the help allowed. An existing assessment can settle that question. To assign several contributions, establish how they can be supplied together alongside work already promised. Section 2.1 distinguishes what the holder can do with help from what the helper supplies.
+**First useful move.** Follow the recipient’s intended use to the result it depends on. Include any separately promised work. Identify which decisions or operations fall to the holder being assessed. Compare what the holder has been shown able to do with the work and standard of performance needed in the proposed setting. Count on help only where it will be available and permitted. An existing assessment may already establish the holder’s ability in that setting. To assign several contributions, establish how they can be supplied together alongside work already promised. Section 2.1 distinguishes what the holder can do with help from what the helper supplies.
 
 **What goes wrong if missed.** A practitioner may infer ability from an assignment, a MethodDescription, one successful run or a promise. An expired report can change reliance on the assessment while the holder retains its ability. Individually capable holders can depend on the same help at the same time.
 
@@ -24,7 +24,7 @@ Capability is a System's ability to perform a work family or produce a result cl
 - If the current claim is dated performed work or planned work, use `A.15`, `A.15.1`, or `A.15.2`.
 - If the current claim is a promise to others, use the promise-content and commitment patterns.
 - If the current claim is evidence, source, status, assurance, publication, or description use of an episteme, use the direct episteme-use pattern. Do not make the episteme a capability holder.
-- If the current claim is one measured aspect with a declared scale, use `U.Characteristic` through `C.16.P`, `A.19`, and the applicable characteristic or Scale pattern.
+- If the current claim is one measured aspect with a declared scale, use `U.Characteristic` as defined in `A.17`, the Scale in `A.18` and the measurement in `C.16`. Use `C.16.P` for wording that still obscures these distinctions.
 - If the current claim is a composite quality family such as availability, resilience, security, or maintainability, use `C.25` Q-Bundle.
 - If the current claim is an architecture-characteristic starter head, project criteria row, architecture eval reading, or architecture-description concern, use `C.32.HCS`, `C.32.ACS`, `C.32.ACE`, or `C.30` as applicable.
 
@@ -72,7 +72,7 @@ These distinctions permit ordinary capability use without `U.Capability` as an a
 
 Use this more detailed comparison when a person, machine or composite can produce part of a result, yet it is unclear which operation, distinction or connection of the Method it can use. A correct explanation, a supplied decision and successful execution with help can support different claims. Keep the ordinary ability-and-fit answer in :3 when it already settles the receiving question.
 
-Select the Method organization that can change the decision: its consequential operations, distinctions, conditions and joins. Include recognizing when to select the Method, adapting it or composing it with another Method only when the promised contribution requires that. Choose a grain at which a missing relation changes the next action. Separate success at individual operations from success at their coordination.
+Work back from the result the recipient needs and any contribution specifically promised. At each choice, check whether a helper could have made it for the holder or the task itself could have removed the need to choose. Compare what the holder would have to do with and without that help. Select the Method organization that can change the decision: its consequential operations, distinctions, conditions and joins. Include recognizing when to select the Method, adapting it or composing it with another Method only when the contribution under assessment depends on it. Choose a grain at which a missing relation changes the next action. Separate success at individual operations from success at their coordination.
 
 **Usable Method structure** is the aspect of which selected operations and relations a specified System can bring to bear in named work under stated conditions. As an A.17 relational characteristic it has the ordered bearers `(holder System, Method)`, arity two. The selected structure and granularity, work family, success criteria, relevant time/configuration, ordinary tools, supplied help, execution budget and observation horizon qualify that comparison. A MethodDescription can supply the account or evidence; it does not replace the Method in this pair.
 
@@ -84,7 +84,15 @@ Make assistance part of the claim. If a specialist selects the right variant and
 
 **What else disappears when you remove the help?** A helper can both obtain the evidence and make the choice. To find out whether the holder can make the choice, try to keep the evidence available in time while withholding the helper's conclusion. Check whether the way the evidence is selected or presented still gives away the choice. To find out whether the holder can also obtain the evidence, start earlier, when someone can still arrange to get it. If withdrawing help leaves the holder with identical observations in cases that demand different choices, no rule based on those observations can guarantee success. What the holder could do with adequate evidence remains open (A.15 §4, E.23.CAE §4.2).
 
-For example, suppose a dispatch agent has sent two commands and either may be acknowledged first (A.1.1 §5.1). Can the agent match replies by identifier? Suppose a helper supplies only the match, such as “second command acknowledged”. Disconnecting the helper leaves the agent with only the number of replies. Neither arrangement tests the matching operation. For this test the protocol must allow either assignment of two distinct identifiers to the commands. With either assignment, either command may be acknowledged first. Show the agent the two outgoing commands with their identifiers and the identifier echoed in the sole reply. Withhold the match. Keep the outgoing identifiers fixed and change which one comes back. Then hold the reply fixed and swap the identifiers on the outgoing commands. Either change reverses the correct match. Try both replies with both assignments in an order the agent cannot predict. Check the agent’s first response in each trial before any correction. No fixed rule using just one of the records gives the right match in all four cases. If an identifier is the command’s position in the queue, the swap is inadmissible and the reply alone identifies the command. A failure on the swap would tell you nothing about capability under that protocol. To establish how the agent actually got the match, trace the operation (A.15 §4). If the job includes arranging for identifiers to be sent and echoed, start before the first command leaves. If you supply the identifiers and replies yourself, that part remains untested.
+**Would success require combining the inputs?** Try to find a way to choose correctly in every case without consulting one of the inputs. Consider one decision. Keep the work and available actions fixed. Group the allowed cases by everything the holder could tell in time from the remaining sources. Include clues from the selection and order of cases. If the holder can use earlier attempts, what can still happen next after the *same* history? In each group look for a response that would serve throughout. If every group has one and the choices can be made independently, choosing it on that evidence would suffice in principle. If one rule must link several choices, check that it can make all of them together. Check separately who can carry out that rule.
+
+If a single group has no common response, use it to [design a trial](25-a-3-1-wt---design-and-interpret-a-method-work-trial.md#a31wt412---which-choice-did-the-trial-leave-to-the-performer). Any fixed rule ignoring the input must give the same response throughout that group and so fails somewhere. If each case has one right answer, two cases in the group with different answers suffice. With several acceptable responses, [a larger group may be necessary](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4342---build-the-account-of-the-situation-needed-for-the-choice). If several groups conflict only because the choices are linked, keep those links in the trial. For a small list, try each permitted combination of responses across the groups. To establish that the input is necessary, show why every rule ignoring it fails somewhere. Keep the conflicting cases possible until the input arrives. Group them again with the input restored. Try to assign a suitable response to each new group and check whether the choices fit together. If no permitted rule using those inputs can succeed throughout, the inputs still do not suffice for that guarantee. If a rule exists, the holder’s ability to follow it is a separate question. Repeat for each input whose use matters. A correct answer on one continuation can still be a guess. To establish how an actual performer succeeded, trace the work (A.15 §4).
+
+**What has the trial covered?** Separate the cases needed to rule out a shortcut from those the job requires us to try. Keep a conflicting alternative possible whenever the performer could infer the answer from earlier trials. Repeating cases can preserve that uncertainty. To check coverage, compare the required combinations with those that actually reached the performer and received a check.
+
+For a fixed deterministic response under unchanged conditions, an unchecked input can still conceal a mistake if the rule is free to differ there. A complete comparison must cover it or justify the answer from other grounds. If the response can depend on history, include the history that matters.
+
+If stopping after a fixed number of trials would make the last case predictable, keep the stopping rule from giving that answer away, or run independent trials without access to earlier cases. State separately which cases were covered and what remained open to choice. See [the dispatch trial](10-a-2-2---system-capability-conditions-measures-and-fit.md#a2262---software-service-as-deployed-system).
 
 Current usable structure says what the holder can do now. **Acquired structure** adds a history claim, requiring comparable before/after capability accounts; attribution to a particular intervention needs its own grounds. **Obtainable through learning** concerns a starting holder and a specified acquisition arrangement, including how later learning actions are chosen. Use E.23.CDI for that construction and E.23.CAE when access, expression or changed conditions remain plausible explanations of the observed difference. Those questions do not add an acquisition arrangement as a third bearer of the current characteristic.
 
@@ -92,13 +100,17 @@ Current usable structure says what the holder can do now. **Acquired structure**
 
 1. **Identify the required work and whose ability matters.** Start with the proposed or required result for each recipient. Include any work already promised. Which operations, decisions or performances are entrusted to a particular holder? Which may be supplied by someone else? An organized team or a configured machine can be the holder when the required result depends on its parts working together. A claim about what one participant can do needs grounds for that participant's own part.
 2. **State the qualified ability.** Name the work family, the criterion the holder meets and the configuration, tools, assistance and other conditions on which this depends. A holder can carry out a decision supplied by a helper. To assess whether the holder can choose or adapt the Method, use §2.1. To establish who actually made that choice and how the holder used the help, follow the work (A.15 §4).
-3. **Recover sufficient grounds for this use.** Comparable earlier work, an applicable qualification, or an argument from how the System is organized may already establish what the holder can do. Check its relevance to the required action and the help that will actually be available. A first assignment under permitted supervision can be justified on those terms. Apply the receiving use's evidence and currency requirements. Preserve uncertainty when it could change the result.
-4. **Compare the claim with the demand.** Use A.2.6 to test whether the declared WorkScope covers the proposed `JobSlice` and whether the holder meets the required performance criterion there. Apply any required units, bounds, translations and qualification policy. If the commission ends with this assessment, return the supported fit, the mismatch or the specific question still open.
+3. **Recover sufficient grounds for this use.** Comparable earlier work, an applicable qualification, or an argument from how the System is organized may already establish what the holder can do. Check its relevance to the required action and the help that will actually be available. A first assignment under permitted supervision can be justified on those terms. Check which evidence the applicable rule calls for and whether the support still covers the holder’s configuration, help and work at the time in question. Preserve uncertainty when it could change the result.
+4. **Compare the claim with the demand.** Use A.2.6 to compare the WorkScope and performance with the proposed `JobSlice`, including units, bounds, translations and qualification policy. Return the supported fit, mismatch or open question. If the assessment of fit is all that was asked for, stop here. To find what would have to change, keep the terms of use fixed and work back from the criterion to the range of performance that would suffice.
 5. **Establish what can be assigned together.** Recover the terms for the whole service. A result made once can serve several recipients if each can obtain it in time and the terms permit reuse. Separate performances, independent judgements or continuous coverage require their own provision. If the terms specify a minimum number or share, use the specified population, period and counting rule and preserve any promises to named recipients. A justified bound can settle the threshold.
-6. **Test the arrangement against the conditions the promise covers.** Include existing obligations, shared help and other resources when the same means could be needed more than once. Who may allocate them, what will each decision maker know at the moment of choice, and can the required actions still finish in time? One feasible allocation can settle a choice entrusted to the planner. For a guarantee, establish that the same arrangement covers all combinations of demand, input conditions and availability allowed by the terms, including choices the recipients retain. Use the dependencies that make combinations possible. The arrangement may fix the allocation or choose later from information then available. At each irreversible choice, group the situations by what the decision maker can then distinguish. Find one action for the whole group. Pairwise agreement can leave none. Keep an action only if the later choices can still secure the result using information then available (C.27.RTA §4.4). When several participants decide separately, their choices must also work together using only what each can know. A risk allowance calls for grounds for the specified risk over its stated population and horizon. Use C.32.MWA.PP:4.7 to construct and compare arrangements when that work is needed.
-7. **Return the decision its grounds warrant.** Identify the work the authorized party can assign now, or the conditions on which a later assignment depends. An allowed combination that defeats the proposed arrangement refutes its guarantee. To rule out every permitted arrangement, give grounds covering those alternatives. A shortage of shared provision can leave each holder's qualified ability intact. Use :5 for role, authority and admission, and A.15.1 for a claim about work that actually took place.
+6. **Test the whole promise.** Include existing commitments, shared support and every allowed coincidence of demands and outages. One feasible allocation can settle a choice entrusted to the planner. For a guarantee the plan must work across the permitted cases, including choices left to recipients. At each decision require one authorized action with a feasible continuation for all cases the participant cannot yet distinguish. Pairwise agreement can leave none. Check the participants’ rules together with the information each will have in time (C.27.RTA §4.4). Use C.32.MWA.PP §4.7 to construct the arrangement. For a risk allowance establish the risk over the specified population and horizon.
+7. **What can we undertake now?** State what the authorised party can assign now and on what conditions it could make a later assignment. Where work can accumulate, [compare the load, including unfinished work, with service actually available](../../dpfs/management-dpf-suite/ops/40-ops-10---qualify-operating-capacity-under-variability.md#ops1042---recover-usable-time-and-required-load). An allowed case can defeat one proposal. Ruling out every arrangement calls for a failure for each. A shortage in the joint service can leave each participant’s ability intact (§8). If recovery from a backlog is promised, follow the queue through the promised recovery period. If the evidence runs out first, find what would settle the choice. Apply §5 to admission and A.15.1 to work performed.
 
-One possible statement-and-use record is shown below. It is a way to preserve the claims needed by this use, not a mandatory new entity or classification.
+**What would let us take on the missing work?** Take the same result, conditions and acceptance criterion into design. For each permitted way of working identify which contributions would have to work together, which fall short and which remain in doubt. Which changes would let the whole meet the criterion? One change may remove the need for another. [Design, build, configure and test the chosen provision](07-a-1-stm---connect-project-reasoning.md#a1stm411---develop-a-creator-from-the-use-its-products-must-support). Before relying on it, repeat the comparison with what is now available, allowing for the work of making the change and sustaining the result (§§6.1, 6.3).
+
+For a stable normal production process with positive standard deviation σ and limits L < U, a job may call for a minimum Cpk of k > 0 (§12). The nearer limit must be at least 3kσ from the mean μ on the inside. Thus `Cpk = min(μ − L, U − μ)/(3σ)` meets the target exactly for `L + 3kσ ≤ μ ≤ U − 3kσ`. At fixed spread this range exists exactly when `Cp = (U − L)/(6σ) ≥ k`. If it is empty, adjusting the mean alone cannot work. Otherwise check which means are attainable and whether the adjustment preserves the spread (§6.1). Allow for estimation uncertainty before relying on either bound.
+
+One possible record of the comparison follows.
 
 ```text
 CapabilityStatementRecord:
@@ -193,7 +205,7 @@ SupportAndUseBasis:
 
 The assertion has exact claim content, EntityOfConcern, and effective ReferenceScheme; a ClaimScope, selected slice, interval, or qualification window is stated separately when it changes interpretation or validity. None of those values is another assignment participant. A separate Work or system-locus relation may place intended or performed welding at `AssemblyLine_2026` when that relation obtains.
 
-If a Method step requires an obtaining `WeldingShiftAssignment` whose local kind is `WelderSystemRole` and bead-width tolerance below 0.2 mm, the assignment and capability are both checked. The declared ±0.2 mm bound does not establish the stricter tolerance, so this capability statement alone cannot support admission of the step.
+If a Method step requires an obtaining `WeldingShiftAssignment` whose local kind is `WelderSystemRole` and bead-width tolerance below 0.2 mm, the assignment and capability are both checked. If the job also specifies a production rate, match the output and inspection records for the same runs. Check how long they support the required rate and quality together. An upper limit of 12 seams per minute alone leaves the sustainable rate open. The declared ±0.2 mm bound does not establish the stricter tolerance, so this capability statement alone cannot support admission of the step.
 
 **Example of distinguishing possession from performance.** Here `InspectionReleaseAssignment` is a declared species under `U.SystemRoleAssignment`. Under A.2.1 its signature defines the holder and assigned-kind participant meanings and uses `InspectorSystemRoleKindDomain` as the local assigned-kind domain. Occurrence `TurbineAssignment-7` has `Robot-7` as holder and `InspectorSystemRole` as the assigned-kind value admitted by that domain. This simple species declares no taxonomy, reference-scheme, generic-context, or interval participant. An assertion about the occurrence may cite `MaintenanceRoles-2026`, `Maintenance-Scheme-A`, and the candidate inspection interval as interpretation and description content.
 
@@ -205,11 +217,32 @@ Now suppose a dispatch assigns this inspection to `Robot-7` under `TurbineAssign
 
 The execution log links this run to the instruction that initiated it under `TurbineAssignment-7`. With the same holder and the assignment in force throughout the inspection, this establishes `performedUnderAssignment(TurbineInspectionRun-7, TurbineAssignment-7)` under F.6. Losing only the link to the instruction would leave the independently established Work intact. Its relation to the Method is `enactsMethod(TurbineInspectionRun-7, TurbineInspection@Maintenance-2026)`.
 
+**Adjust the process or change its spread?** A stable normal drilling process has known mean 10.04 mm and standard deviation 0.02 mm. For limits 9.90 and 10.10 mm the width gives Cp ≈ 1.67, but the upper margin is only 0.06 mm and Cpk = 1.00. At the plant’s minimum of 1.33, §3 gives a mean between 9.9798 and 10.0202 mm. Reducing the mean by 0.0198 mm would just suffice at that spread. If the mean must stay at 10.04 mm, the standard deviation must fall to at most 0.06/3.99 mm. Check the adjusted process before assigning the work. A tighter tolerance alone can change fit with the plant unchanged. A calibration change can alter actual performance. Expiry of a qualification affects reliance on its evidence (§7).
+
+```text
+CapabilityStatement:
+  holder: Cell_3
+  canDo: place 12 PCB per minute
+  envelope: feeder, vision, head, controller, and operator conditions
+  measures: placement tolerance, throughput, fault rate
+  actualCondition: the claimed component configuration and calibration state
+  qualificationPolicy: rely on the supporting assessment only within its declared validity
+  dependencyNotes: feeder and vision subsystem conditions
+```
+
+Check `Cell_3` with its feeder, vision system, head, controller and operator working together. See §8 for the test of the whole.
+
 #### A.2.2:6.2 - Software Service as Deployed System
 
 `PlannerService_v4` is a deployed System. In this constructed example, its claimed ability is to return feasible job-shop schedules for 50–500 jobs and 5–40 machines in less than 20 ms in `PlantScheduling_2026`, with makespan at most `1.05 × L_ref`. Makespan is the elapsed time from the common start to the last job completion; `L_ref > 0` is the makespan of the declared feasible reference schedule for the same instance. With `L_ref = 100 min`, 104 min passes this quality bound and 106 min fails. The reference is a comparison baseline, not a proved optimum.
 
 The deployed System is the holder; the algorithm paper and MethodDescription are descriptions. Version, dependencies and input range qualify the ability claim. Measurements can support that claim, and their age can limit current reliance without itself changing the System's ability.
+
+**Did the agent combine the inputs (§2.1)?** A dispatch agent sent two commands. Either may be acknowledged first (A.1.1 §5.1). Can the agent match a reply by identifier? A helper announcing “second command acknowledged” supplies the match. Disconnecting the helper leaves only a count of replies. Neither arrangement tests matching.
+
+Suppose the protocol admits assignments AB and BA of identifiers to the first and second commands. Either identifier may return first. Show the outgoing commands with their identifiers and the echoed identifier. Withhold the match. On AB, changing reply A to B reverses the answer. Keeping A and switching to BA reverses it too. No fixed rule using only one record can pass those three cases. A program that answers “second” on either reply to BA and uses the echoed identifier correctly on AB could still pass all three and fail on BA with reply B.
+
+Try all four combinations, keeping their order unpredictable. Allow repeats and check the first answer before any correction. If the protocol encodes position in the identifier, the swap is inadmissible and the reply alone identifies the command. Failure on the swap says nothing about that job. To test who arranges for identifiers to be sent and echoed, start before the first command leaves (A.1.1 §5.1).
 
 #### A.2.2:6.3 - Organization or Team
 
@@ -219,9 +252,21 @@ The monthly-close service promise is a promise-content claim. The actual close f
 
 Suppose two divisions ask the department to close eight separate entities each in the same five-day period. Its established ability covers eight. If both requests are allowed to fall due together, accepting each on that basis leaves the promise of sixteen open. If the documented ability covers any permitted mix of up to eight, a binding common limit of eight can make a joint promise possible. The allocation must follow an authorized rule and reach the department in time to act. Its staff must be available under the conditions of the assessment. If the evidence covers only the original eight entities, coverage of a different mix remains open. If the divisions instead need copies of the same close for the same eight entities, one close can serve both once the terms permit reuse and each can receive its copy by its deadline.
 
+To cover two simultaneous requests for eight distinct closes each, test the proposed change on that overlap. A second team could still depend on the same approver. If closing once suffices, test delivery to both divisions. These two service designs put different demands on the department (§3).
+
+**What changed (§7)?**
+
+| Change | Result |
+|---|---|
+| A new test supports the same measured performance under the same conditions. | Support changes; no changed ability is inferred. |
+| A holder has supported throughput 10 units/min; demand rises from 8 to 12 under the same conditions. | The earlier demand fits that bound and the later demand does not. The holder's ability claim is unchanged. |
+| Recalibration or configuration changes what precision the holder can attain while its old report remains. | Actual ability may change; reassess the predicate and the report's applicability. Unchanged paperwork does not fix the truth. |
+| A fault makes the named ability predicate false at t1; repair restores it at t2. | State loss and recovery for the same holder under those times and conditions. No capability-individual continuity decision is needed. |
+| RobotArm_A is replaced by RobotArm_B. | The assertion has a different subject; support for A does not automatically establish B's ability. |
+
 #### A.2.2:6.4 - Episteme Anti-Case
 
-"ISO 26262 has safety capability" is not an ability claim about a holder System. The standard is an episteme used as source, requirement, or assurance input. A safety engineering team or toolchain may have a capability to perform safety-case work using that standard within a declared envelope.
+"ISO 26262 has safety capability" is not an ability claim about a holder System. The standard is an episteme that can supply technical guidance, a clause to apply or grounds for assurance. A safety engineering team or toolchain may have a capability to perform safety-case work using that standard within a declared envelope.
 
 #### A.2.2:6.5 - A recovered rule and a usable transition
 
@@ -237,34 +282,17 @@ A digital controller can be compared on the same selected relation using its inp
 
 Reopen the value whose governing conditions changed. A different holder changes the subject. Configuration, calibration, wear, staffing, training or environment may change actual ability; evidence and qualification affect warranted reliance; the receiving demand affects fit. Assignment state and authority can separately defeat Work admission while ability remains.
 
-The following constructed cases keep those changes apart:
-
-| Change | Result |
-|---|---|
-| A new test supports the same measured performance under the same conditions. | Support changes; no changed ability is inferred. |
-| A holder has supported throughput 10 units/min; demand rises from 8 to 12 under the same conditions. | The earlier demand fits that bound and the later demand does not. The holder's ability claim is unchanged. |
-| Recalibration or configuration changes what precision the holder can attain while its old report remains. | Actual ability may change; reassess the predicate and the report's applicability. Unchanged paperwork does not fix the truth. |
-| A fault makes the named ability predicate false at t1; repair restores it at t2. | State loss and recovery for the same holder under those times and conditions. No capability-individual continuity decision is needed. |
-| RobotArm_A is replaced by RobotArm_B. | The assertion has a different subject; support for A does not automatically establish B's ability. |
+Where possible, vary one condition at a time to find what could account for a change in the result. For a guarantee, check all combinations the claim covers, including changes that can be chosen independently and take effect together. See the [process comparison](10-a-2-2---system-capability-conditions-measures-and-fit.md#a2261---manufacturing-cell) and the [changes in §6.3](10-a-2-2---system-capability-conditions-measures-and-fit.md#a2263---organization-or-team).
 
 A qualification window expiring may require new support or narrower reliance. An input outside the declared WorkScope defeats this fit basis. A changed Method can change the required bounds without changing the holder. A development intervention may be performed while its target remains unmet; a later successful comparison alone does not establish which intervention caused improvement. Use E.23.CDI and E.23.CAE for those development and attribution questions.
 
 ### A.2.2:8 - Composite Capability
 
-A composite system may have a capability that none of its parts has alone. Treat the composite as the holder.
+Treat the composite system as the holder when the claim concerns what it can do as a whole. Work back from its result to the contributions, their timing and the conditions of their coordination (§3). A composite can have an ability that no part has alone.
 
-```text
-CapabilityStatement:
-  holder: Cell_3
-  canDo: place 12 PCB per minute
-  envelope: feeder, vision, head, controller, and operator conditions
-  measures: placement tolerance, throughput, fault rate
-  actualCondition: the claimed component configuration and calibration state
-  qualificationPolicy: rely on the supporting assessment only within its declared validity
-  dependencyNotes: feeder and vision subsystem conditions
-```
+**Where could the claim fail even if every part meets its terms?**
 
-The claim is about `Cell_3`. Justify its attained bounds under the stated component and coordination conditions; component claims alone do not establish the composite's ability. A changed dependency can reopen that claim even while each component retains its own qualified ability.
+Trace what each part supplies through the next use. Find any permitted combination that defeats the whole, or show why the contributions suffice together. A changed dependency can reopen that conclusion even when every component retains its qualified ability (§6.1).
 
 ### A.2.2:9 - Checklist
 
@@ -323,13 +351,13 @@ These distinctions let practitioners check authorization, ability, method, and p
 
 **Practice question.** When can measured performance support a new job, and which change calls for reconsidering the holder's ability, the qualification of its assertion, or its fit to that job?
 
-For repeatable production, the strongest answer in this comparison is to retain a condition-bound description of performance and compare it with the receiving specification. The NIST/SEMATECH *e-Handbook of Statistical Methods*, [§3.4.5](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc45.htm), requires stability before this process-capability use. Its [§6.1.6](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) compares specification limits with the process distribution, distinguishes spread-only `Cp` from centering-sensitive `Cpk`, and treats estimation uncertainty and non-normal data separately. These sections supply the substantive practice answer and its limits, not an FPF classification of a capability holder.
+For repeatable production, use the NIST/SEMATECH *e-Handbook of Statistical Methods*, [§3.4.5](https://www.itl.nist.gov/div898/handbook/ppc/section4/ppc45.htm) on stability and [§6.1.6](https://www.itl.nist.gov/div898/handbook/pmc/section1/pmc16.htm) on capability indices, estimation and non-normal data. [Texas Instruments, *Zener Diodes Introduction*, §3.1.2](https://www.ti.com/lit/an/slvag00/slvag00.pdf#page=7) describes monitoring centering and variation and checking Cpk at qualification.
 
-An alternative is a `Cp` width screen: it usefully answers whether the process spread could fit the tolerance if centered. For an actual job, however, the same available mean, spread and limits permit a `Cpk` comparison without another production run. Retaining the mean removes the extra centering assumption. **Adopt** that condition-sensitive comparison; **reject** a spread-only score as sufficient evidence of actual fit when centering is unresolved. This choice costs one additional comparison, while preserving the width screen's useful information.
+Adopt the distinction between potential after centering and fit at the actual mean. The width test alone can pass while one margin is too small. With the same measurements, §3 works back to the adjustments that could suffice. Recheck stability and spread after making one (§6.1).
 
-In a constructed drilling case, take a stable normal diameter distribution with known mean `10.04 mm` and standard deviation `0.02 mm`, and demand `9.90–10.10 mm`. Then `Cp = 1.67`, but `Cpk = 1.00`. A local rule requiring an index of at least `1.33` therefore gives different answers: the width screen passes, while the centering-sensitive fit fails. The threshold is this example's demand, not a universal NIST rule. Real sample estimates would also need the uncertainty treatment required by that rule.
+The operating question can concern a joint service. [Waymo’s outage account](https://waymo.com/blog/2025/12/autonomously-navigating-the-real-world/) reports a surge of confirmation requests and response delays. [Amazon’s analysis of queue recovery](https://aws.amazon.com/builders-library/avoiding-insurmountable-queue-backlogs/) includes work left waiting when service resumes. Adapt both in §3. Test the joint demand and the return to ordinary work where isolated trials could miss a failure. That trial costs more and does not measure how often the disturbance will occur.
 
-**Adapt** this separation in §§2–3: state the holder's attained performance and conditions, retain its support, and compare the particular demand separately. Tightening the diameter tolerance changes fit without physically changing the drill. Changed calibration can change attained performance; an expired qualification assessment instead changes warranted reliance. Those differences determine which §7 question to reopen. This adaptation does not impose normal distributions, statistical stability or capability indices on every human, software or organizational ability.
+Separate attained performance, the grounds for relying on it and fit to the job (§7). Keep the production indices for processes meeting their assumptions. A change in demand can instead require a [new service analysis](../../dpfs/management-dpf-suite/ops/41-ops-10-1---construct-and-compare-operating-capacity-models.md#ops10143---build-the-finite-or-changing-regime-account).
 
 Reopen this selection when instability or a changed distribution defeats the retained measurement model, when the decision needs a different loss or uncertainty criterion, or when a rival method distinguishes the same relevant failures with less required evidence. A changed job specification alone calls for a new fit comparison, not a new ability claim or a new method survey.
 
@@ -351,9 +379,9 @@ Reopen this selection when instability or a changed distribution defeats the ret
 | `A.6.RSIR` | Use it to recover relation, signature, interface, system-role, participation, declaration-position, and slot wording before capability repair when the source sentence is mixed; use E.10.ROLE to select the branch for bare *role*. |
 | `C.27.TA`, `C.27` | Use C.27.TA when a positive temporal aspect of capability—currentness, window, rhythm, or drift—is itself relied on; use C.27 for temporal-claim adequacy. |
 | `C.2.1`, `A.10`, `B.3`, `C.28`, `F.10`, `E.17` | Govern episteme, evidence, assurance, counterfactual, status, and publication-use relations that may justify or qualify a statement or reliance use about a capability claim. |
-| `C.16.P`, `A.19` | Govern characteristic, scale, and characteristic-space recovery when capability measures depend on declared measured aspects. |
+| `A.17`, `A.18`, `C.16`, `C.16.P`, `A.19` | For a capability measure recover the Characteristic, Scale and measurement. Use C.16.P for unresolved wording and A.19 for a characteristic space. |
 | `A.17`, `A.18`, `C.16` | Govern the relational characteristic, a declared coverage scale and an actual measurement of usable Method structure in :2.1. |
-| `C.2.8` | Governs structure recoverable from an expressed account; that recovery can inform a Method-relative profile without establishing enactment capability. |
+| `C.2.8` | Use C.2.8 for what the reader can reconstruct from an account, such as the rule for updating the state through a silent pulse (§6.5). In the holder’s profile, distinguish what the holder can reconstruct unaided from what they can reconstruct with help. Attribute each ability only as far as the evidence warrants. Establish separately whether the holder can perform the operation under the conditions the job requires. |
 | `E.23.CDI`, `E.23.CAE` | E.23.CDI develops the acquisition or provision choice; E.23.CAE distinguishes apparent loss or failed use from a supported capability change. |
 | `C.25` | Governs composite quality families and Q-Bundles that may supply slots for capability-fit checks. |
 | `C.30`, `C.32.HCS`, `C.32.ACS`, `C.32.ACE` | Govern architecture-characteristic material, project criteria rows, and eval readings that may constrain capability use without thereby establishing the holder's ability. |

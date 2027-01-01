@@ -12,23 +12,23 @@
 **Used by.**
 `C.2.LS`, `C.2.3`, `C.2.4`, `C.2.5`, `C.2.6`, `C.2.7`, `A.16.0`, `A.16`, `A.16.1`, `A.16.2`, `B.4.1`, `B.5.2.0`, `F.9.1`, `A.6.P`, `C.16.Q`, `A.6.A`.
 
-**Use this pattern when.** A comparison, routing or publication decision depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
+**Use this pattern when.** You need to assess or compare accounts, route an inquiry or decide what to publish. Your answer depends on what “early”, “ready” or “settled” means. A polished document may leave the claim open. A rough cue may already justify inquiry.
 
-**Which readings change the next action?** Recover the expression, articulation, closure or representation properties it needs, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
+**Which readings could change the finding, the next action or the grounds you need to give?** Recover the relevant expression, articulation, closure or representation properties, their grounds and any separate source or use conditions. If only the earlier decision survives, start at §4.10.
 
 ### C.2.2a:0 - First useful chart
 
 When a chart position is needed, make the following content recoverable; a row is one possible form:
 
 - the episteme publication being positioned;
-- only the facet values or supported sets of possible values relevant to the next action; use intervals where the Scale admits them and mark a decision-relevant unknown as `unknown`;
+- only the facet values or supported sets of possible values needed for the assessment or action. Use intervals where the Scale admits them and mark any consequential unknown as `unknown`;
 - the grounds for those readings, with any source, evidence, access or action conditions on which the next use depends;
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
 **Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
 
-**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the decision needs them. The position informs the decision. Authority to act has its own grounds.
+**When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the assessment, decision or its justification needs them. The position informs the decision. Authority to act has its own grounds.
 
 ### C.2.2a:1 - Problem frame
 Practitioners often need to place a published `U.Episteme` before they know which subject pattern will use it. A disturbance, bodily tension, model output or discrepancy with telemetry can prompt the assessment or supply evidence for it. The question here concerns the episteme.
@@ -63,19 +63,19 @@ The space declaration identifies the chart and makes its basis, optional overlay
 Changing a slot's Characteristic, Scale or position requires a changed space declaration under A.19. Revising a reading changes the position claim and can use the same space. Changing a threshold changes the predicate under A.19:5.1.8. Changing only the form or carrier of these unchanged contents changes neither the space, reading nor predicate.
 
 #### C.2.2a:4.1 - Core use
-Start with the next use. Select the slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
+Try the next task with the account in hand. Try varying what the account states and, separately, how it expresses the same claim. For example, an operator may still acknowledge an alarm after you omit the clue to its cause. Match the distinctions the job needs to the available characteristics (§4.3). Select the relevant slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
 
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
 
-`ValueSet(Scale)` in A.19 is the full Scale domain. Publish each selected slot's reading as one value or as a supported set of remaining possible values within that domain. This set describes incomplete information about the slot's value. Use an interval only where the Scale admits it; state a decision-relevant `unknown` separately when the available information does not determine the needed reading. For closure, `{CD1, CD2}` can report two remaining possible values while the assessment is incomplete. Separate source and use claims follow C.2.6:4.3: two unresolved possible sources differ from an established contribution by both.
+`ValueSet(Scale)` in A.19 is the full Scale domain. Publish each selected slot's reading as one value or as a supported set of remaining possible values within that domain. This set describes incomplete information about the slot's value. Use an interval only where the Scale admits it; state a consequential `unknown` separately when the available information does not determine the needed reading. For closure, `{CD1, CD2}` can report two remaining possible values while the assessment is incomplete. Separate source and use claims follow C.2.6:4.3: two unresolved possible sources differ from an established contribution by both.
 
-When a decision depends on several slots together, retain the dependencies that can change it. A constraint or bound can already decide the question while some joint readings remain unknown. Suppose the grounds leave only `(AE4, CD1)` and `(AE2, CD3)` possible. A rule requiring both `AE4` and `CD3` fails in every remaining case, although each required reading is individually possible. Establish that at least one combination fits. If all remaining combinations give the same decision, the exact position can remain open.
+When several readings matter together, retain the dependencies that can change the answer or its grounds. Establish that at least one combination fits the evidence. A constraint or bound can settle the question without the exact position. Suppose the grounds leave only `(AE4, CD1)` and `(AE2, CD3)` possible. A rule requiring both `AE4` and `CD3` fails in every remaining case, although each required reading is individually possible. This settles that test. To report the exact closure level you still need to distinguish the two cases.
 
 `position` here abbreviates these slot-explicit `A.19` coordinate claims.
 
 #### C.2.2a:4.3 - Facet basis
-The language-state chart is coordinated by explicit facet subject patterns rather than by an informal master progression. Select the Characteristics and Scales needed for the next action from:
+The language-state chart is coordinated by explicit facet subject patterns rather than by an informal master progression. Select the Characteristics and Scales needed for the assessment or action from:
 
 - `C.2.3` for the selected expression properties in a formality assessment, or an explicitly justified local summary;
 - `C.2.4` for articulation explicitness;
@@ -112,7 +112,7 @@ If no Bridge obtains, preserve both local positions. Name the comparison or tran
 
 Apply the receiving rule. Does the position meet the threshold, fail it or leave the answer open? Retain, route or investigate accordingly. An unknown reading blocks only conclusions that need it.
 
-**If all I have is “ready”, what can I still decide?** Recover the old rule and its scope. Did it report the chart test alone, a decision also requiring permission, or a default when information was missing? Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, try to justify the same action throughout that range (C.39 §4.3.4).
+**If all I have is “ready”, what can I still decide?** Ask who issued that verdict. Look for the instructions or program in use then, the cases they covered and any exceptions the issuer could make. For each possible rule, work back from the verdict. Could it indicate the chart test alone, a decision also requiring permission, or a default when information was missing? Include each way the issuer could have produced this verdict. Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
 
 Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
 
@@ -133,7 +133,7 @@ The pattern favors separate facet readings over one stage adjective when a decis
 - `CC-C.2.2a-2` Published positions **SHALL** cite explicit facet subject patterns when those positions matter for movement, routing, or endpoint entry.
 - `CC-C.2.2a-3` Position claims **SHALL** use slot-explicit values, supported sets of remaining possible values, or intervals admitted by the slot's Scale; uncertainty **SHALL NOT** be hidden inside stage words such as `ready`, `early`, or `mature`.
 - `CC-C.2.2a-4` A position claim in the chart **MUST NOT** be conflated with the current ground, witness, publication form (including an MVPK face), or carrier.
-- `CC-C.2.2a-5` Comparison or reuse that depends on distinct local meanings **SHALL** recover the two exact F.17 local senses and test the F.9 predicate. Cite a Bridge only when it obtains; keep the bounded-use claim, reliance, and any optional loss note separate. If it does not obtain, keep the local positions distinct and name the missing comparison or translation governor.
+- `CC-C.2.2a-5` Comparison or reuse that depends on distinct local meanings **SHALL** recover the two exact F.17 local senses and test the F.9 predicate. Cite a Bridge only when it obtains; keep the bounded-use claim, reliance, and any optional loss note separate. If it does not obtain, keep the local positions distinct and use the applicable comparison or translation rule or identify which one is missing.
 - `CC-C.2.2a-6` Corridor and navigation notes **MUST NOT** be read as relocation of facet, seam, bridge, or downstream subject-pattern semantics into the chart subject-pattern set.
 - `CC-C.2.2a-7` If a position claim is used for routing, endpoint entry, or gate-adjacent reasoning, its relied-on threshold **SHALL** remain explicit or recoverable from the cited applicable upstream publication. The positioned episteme publication **SHALL** remain identifiable. Include form, MVPK face or carrier distinctions when they affect interpretation or the next action, as in :4.5.
 

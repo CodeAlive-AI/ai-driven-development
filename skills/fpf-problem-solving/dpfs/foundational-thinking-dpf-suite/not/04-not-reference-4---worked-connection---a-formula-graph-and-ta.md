@@ -4,7 +4,7 @@
 
 A group uses a simple rule, `r(q,b) = q + q + b`, over real numbers. Here q is one supplied input value and b is a shared parameter. The immediate work is to obtain values, inspect dependence on b and change that parameter. Here we stipulate the arithmetic meaning. Applying the rule to a price or a measurement requires a separate subject interpretation.
 
-NOT.1 makes the operations explicit. A list of output values supports lookup at listed inputs. It does not necessarily support changing the rule or obtaining an answer at an unlisted input. NOT.2 fixes the references: both q occurrences use the same supplied value; b denotes the same parameter throughout this use. Parentheses or graph connections determine which operands each addition consumes.
+How should I draw the two occurrences of q? Try changing just one input. If the two places denote successive observations, a change to the second can leave the first intact. Here one supplied value must reach both places. Show the reader which uses a change to that value affects. The same b applies throughout this use of the rule. A list of outputs permits lookup at listed inputs. It can leave open how to change the rule or obtain a value at an unlisted input (NOT.1). Make the references and the grouping of the operands recoverable from parentheses or graph connections (NOT.2).
 
 For an operation graph, connect the input q to both inputs of one addition, then connect its result and b to a second addition. NOT.3 interprets those connections as addition of the supplied real values. With b=1 and q=0, 1 and 2, the outputs are 1, 3 and 5. A reader can obtain them by following the graph without a software implementation.
 
@@ -12,11 +12,11 @@ NOT.4 permits the transformation `q + q + b` to `2*q + b` under that interpretat
 
 ### NOT.Reference:4.2 - Translate only as far as the receiving question allows
 
-NOT.5 translates the rule at b=1 into the table `(0,1), (1,3), (2,5)`. Lookup at those three inputs survives. The table alone does not determine the value at q=3: both `2*q + 1` and `2*q + 1 + q*(q-1)*(q-2)` agree on its rows, but give 7 and 13 respectively at q=3.
+NOT.5 translates the rule at b=1 into the table `(0,1), (1,3), (2,5)`. Lookup at those three inputs survives. To test whether the table determines the value at q=3, change the rule by adding a term that vanishes on its three rows. Use one factor per listed input. For example, both `2*q + 1` and `2*q + 1 + q*(q-1)*(q-2)` agree on its rows, but give 7 and 13 respectively at q=3.
 
 Suppose the team has independently established that at b=1 the output has a constant slope over all the q values under consideration. With exact values, the rise from 1 to 3 between inputs 0 and 1 fixes the slope at 2. The intercept is 1, the third pair fits, and the output at q=3 is 7 for b=1. The table together with that constant-slope premise determines the rule in q at this setting. Joining the points by straight segments supplies no premise about the slope beyond the plotted inputs.
 
-To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. At b=2, the reader can then certify an output of at least 7. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. For a requested setting, check whether the proposed b reaches the requested output under every rule still possible.
+To change b, consider what is known about the new setting. Both `2*q + b` and `2*q + 2*b - 1` give the same values for every q at b=1. Suppose the output at q=3 is known to be nondecreasing in b between 1 and 2. Together with the value 7 established at q=3, b=1, this gives a lower bound of 7 at q=3, b=2. For an exact prediction, check whether the rules still possible agree at the new input. The two rules above give 8 and 9 at q=3, b=2. To find a setting that guarantees a requested output, substitute the specified q in one possible rule and solve for the values of b that meet the request. Only those values remain candidates. For a proposed b, establish that it works under every rule still possible.
 
 For lookup at the three listed inputs, the table alone suffices. When the order calls for the generating rule itself, supply it in the agreed form.
 
@@ -26,7 +26,7 @@ Now a participant asks that the output at q=1 become 4 while the coefficient 2 r
 
 If another participant also requires the old output at q=0 to remain 1, that requirement gives b=1. It conflicts with b=2 under the retained rule. The useful result is the conflicting pair of requirements and the assumption on which it depends. Silently choosing one edit would conceal the decision that the group must make.
 
-An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry.
+An independent measurement record is different again. If its row says that an observed output was 3, a parameter change does not change that past observation. Keep the record and updated prediction separately so that the difference can inform the subject inquiry. Suppose a note at q=1, b=1 says only “3”. The old formula and a reading of 3 could each account for it. Before replacing the entry, find the calculation that produced it or the observation it reports. If its origin remains open, enter the new prediction alongside the note and leave the question of agreement with observation open.
 
 ### NOT.Reference:4.4 - Change the operation and revisit the affected construction
 

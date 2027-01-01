@@ -2,53 +2,55 @@
 
 ## Contents
 
-- [A.7 - Distinction: Repair Conflations of FPF Objects (Clarity Lattice)](01-a-7---distinction-repair-conflations-of-fpf-objects.md) (367 lines) — Use this pattern when one sentence, diagram, card, identifier, file, plan, or run is being read as several nearby FPF objects and you need to recover the relation position before checking the...
+- [A.7 - Distinction: Repair Conflations of FPF Objects (Clarity Lattice)](01-a-7---distinction-repair-conflations-of-fpf-objects.md) (369 lines) — Use this pattern when one sentence, diagram, card, identifier, file, plan, or run is being read as several nearby FPF objects and you need to recover the relation position before checking the...
 - [A.7.1 - Consequence-Guided Ontological Problem Solving](02-a-7-1---consequence-guided-ontological-problem-solving.md) (184 lines) — Type: Architectural (A)
 - [A.7.2 - FPF Ontology-Premise Reconciliation](03-a-7-2---fpf-ontology-premise-reconciliation.md) (239 lines) — Type: Architectural (A)
 - [A.7.CP - Constructive-Premise Compact and Reasoning-Basis Use](04-a-7-cp---constructive-premise-compact-and-reasoning-basis-us.md) (211 lines) — Type: Architectural (A)
-- [A.8 - Universal Core Principle: Test a U-Kind Across Domains](05-a-8---universal-core-principle-test-a-u-kind-across-domains.md) (167 lines) — Type: Kernel admission discipline pattern
-- [A.9 - Choose and Check an Aggregation Law for the Intended Result](06-a-9---choose-and-check-an-aggregation-law-for-the-intended-r.md) (133 lines) — Use this when a receiving decision needs a combined result, but the law that gives the proposed operation its meaning or preserves a needed property is unresolved. The same input values can support...
-- [A.10 - Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph](07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) (422 lines) — Normativity: Normative
-- [A.10.1 - Revalidate Affected Uses When a Relied-on Source Changes](08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md) (348 lines) — Pattern type. Method pattern.
+- [A.8 - Universal Core Principle: Test a U-Kind Across Domains](05-a-8---universal-core-principle-test-a-u-kind-across-domains.md) (171 lines) — Type: Kernel admission discipline pattern
+- [A.9 - Choose and Check an Aggregation Law for the Intended Result](06-a-9---choose-and-check-an-aggregation-law-for-the-intended-r.md) (149 lines) — Use this when a receiving decision needs a combined result, but the law that gives the proposed operation its meaning or preserves a needed property is unresolved. The same input values can support...
+- [A.10 - Evidence Graph Referring: Claim-Bound Evidence and Provenance Graph](07-a-10---evidence-graph-referring-claim-bound-evidence-and-pro.md) (432 lines) — Normativity: Normative
+- [A.10.1 - Revalidate Affected Uses When a Relied-on Source Changes](08-a-10-1---revalidate-affected-uses-when-a-relied-on-source-ch.md) (358 lines) — Pattern type. Method pattern.
 - [A.11 - Ontological Parsimony](09-a-11---ontological-parsimony.md) (165 lines) — Type: Kernel parsimony and admission discipline pattern
 - [A.11.OP - Decision-Relevant Least Action and Operational Parsimony: When to Make a Step Mandatory](10-a-11-op---decision-relevant-least-action-and-operational-par.md) (282 lines) — Type: Part A pragmatic principle pattern
-- [A.12 - Acting-Side Externalization and Reflexive Split: Identify Who Acts on What](11-a-12---acting-side-externalization-and-reflexive-split-ident.md) (328 lines) — Type: Part A architectural ontology pattern
-- [A.13 - The Agential Role & Agency Spectrum](12-a-13---the-agential-role-agency-spectrum.md) (212 lines) — Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? Start with...
-- [A.14 - Mereology: Components, Portions, Aspects & Phases](13-a-14---mereology-components-portions-aspects-phases.md) (384 lines) — Type: Kernel mereology and part-whole relation discipline pattern
-- [A.15 - System-Role–Method–Work Alignment](14-a-15---system-role-method-work-alignment.md) (418 lines) — Type: Architectural (A)
-- [A.15.1 - U.Work: Dated Performed Work Occurrence](15-a-15-1---u-work-dated-performed-work-occurrence.md) (648 lines) — Type: Architectural (A)
-- [A.15.2 - U.WorkPlan: Plan Content for Coordinating Future Work](16-a-15-2---u-workplan-plan-content-for-coordinating-future-wor.md) (316 lines) — Type: Architectural (A)
-- [A.15.3 - SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member](17-a-15-3---slotfillingsplanitem-plan-a-value-for-an-existing-d.md) (333 lines) — Tech-name: SlotFillingsPlanItem
-- [A.15.4 - Work-Relevant Appearance-Based Reliance Repair](18-a-15-4---work-relevant-appearance-based-reliance-repair.md) (455 lines) — Type: Architectural (A)
-- [A.15.5 - Work-Entry Readiness and Full-Kit Preparation](19-a-15-5---work-entry-readiness-and-full-kit-preparation.md) (241 lines) — Type: Architectural (A)
-- [A.15.6 - Recover What Project, Process, or Case Wording Refers To](20-a-15-6---recover-what-project-process-or-case-wording-refers.md) (474 lines) — Type: Architectural (A)
-- [A.15.7 - Situation-Responsive Work Steering and Next-Action Selection](21-a-15-7---situation-responsive-work-steering-and-next-action.md) (262 lines) — Type: Architectural (A)
-- [A.15.8 - Work-Performance Configuration and Recovery Testing](22-a-15-8---work-performance-configuration-and-recovery-testing.md) (346 lines) — Type: Architectural (A)
-- [A.15.8.MS - Configure Methodological Support for Work](23-a-15-8-ms---configure-methodological-support-for-work.md) (370 lines) — Working result: an arrangement shown to support the named users’ tasks under the required conditions. A design can be supported by access rules and resource guarantees. A claim about performance...
-- [A.15.9 - Use or Request a Bounded Result from Another Practice](24-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) (228 lines) — Normativity: Normative unless marked informative
-- [A.15.10 - Resume Work](25-a-15-10---resume-work.md) (187 lines) — Normativity: Normative unless marked informative
-- [A.15.11 - Make Methods Noticeable in Work](26-a-15-11---make-methods-noticeable-in-work.md) (273 lines) — Normativity: Normative unless marked informative
-- [A.15.PROD - Production Work, Entity-Identity Inception, and Production Completion Recovery](27-a-15-prod---production-work-entity-identity-inception-and-pr.md) (610 lines) — Type: Architectural (A)
-- [A.16 - Language-State Moves: Choose the Next Publication and Use of a Cue or Claim](28-a-16---language-state-moves-choose-the-next-publication-and.md) (243 lines) — Type: Architectural (A)
-- [A.16.0 - Keep an Episteme's Language-State and Publication History Recoverable](29-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md) (291 lines) — Type: Architectural (A)
-- [A.16.1 - PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use](30-a-16-1---prearticulationcuepack-preserve-an-early-cue-before.md) (220 lines) — Type: Definitional (D)
-- [A.16.2 - Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication](31-a-16-2---reopen-sketchbackoff-respecify-or-retire-a-language.md) (186 lines) — Type: Architectural (A)
-- [A.17 - Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured](32-a-17---canonical-characteristic-name-what-is-measured.md) (140 lines) — Use this when. A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. First name the Characteristic and its bearer or...
-- [A.18 - CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)](33-a-18---cslc-in-kernel.md) (171 lines) — Use this when. A reported value or proposed calculation leaves its measured aspect, Scale or permissible interpretation unclear. Recover those meanings from an existing adequate measurement template,...
-- [A.19 - CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)](34-a-19---characteristicspace-coordinates-state-predicates-and.md) (410 lines) — Type: Kernel characteristic-space and dynamics-typing pattern
-- [A.19.ECS - CharacteristicSpace Construction: Define What Counts as Better](35-a-19-ecs---characteristicspace-construction-define-what-coun.md) (279 lines) — Normativity: Normative
-- [A.19.SPR - Repair State and Status Wording](36-a-19-spr---repair-state-and-status-wording.md) (253 lines) — Type: State-family precision-restoration pattern
-- [A.19.SOURCE-SET-SPACE-SUBSTRATE - Source-Set and Search/Outcome-Space Substrate](37-a-19-source-set-space-substrate---source-set-and-search-outc.md) (401 lines) — Type: Architectural (A)
-- [A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW - Interpretive Views of Declared Source Sets and Search/Outcome Spaces](38-a-19-declared-substrate-interpretive-view---interpretive-vie.md) (373 lines) — Type: Architectural (A)
-- [A.19.CN - CN-frame: Specify and Maintain Comparability and Normalization](39-a-19-cn---cn-frame-specify-and-maintain-comparability-and-no.md) (405 lines) — Scope. Use a CN-frame to state which values may be compared for the intended use. The specification can apply to one bearer or to members of a named bearer kind; each reading retains the subject or...
-- [A.19.CHR - Shared Rules for Characterization and Selection](40-a-19-chr---shared-rules-for-characterization-and-selection.md) (580 lines) — Type: Architectural (A)
-- [A.19.UNM - Normalize Coordinate Values under Declared Invariants](41-a-19-unm---normalize-coordinate-values-under-declared-invari.md) (458 lines) — Type: Architectural (A)
-- [A.19.UINDM - Indicatorization: Select Indicators Under a Declared Policy](42-a-19-uindm---indicatorization-select-indicators-under-a-decl.md) (290 lines) — Type: Architectural (A)
-- [A.19.USCM - Scoring Mechanism](43-a-19-uscm---scoring-mechanism.md) (309 lines) — Type: Architectural (A)
-- [A.19.ULSAM - Unified Lawful Scale Aggregation Mechanism](44-a-19-ulsam---unified-lawful-scale-aggregation-mechanism.md) (251 lines) — Type: Architectural (A)
-- [A.19.CPM - Compare Admitted Profiles under a Declared Comparator](45-a-19-cpm---compare-admitted-profiles-under-a-declared-compar.md) (310 lines) — Type: Architectural (A)
-- [A.19.SelectorMechanism - Selection Kernel](46-a-19-selectormechanism---selection-kernel.md) (379 lines) — Type: Architectural (A)
-- [A.20 - Constraint Validity for Transformation Steps](47-a-20---constraint-validity-for-transformation-steps.md) (251 lines) — Type: Architectural (A)
-- [A.21 - Gate Decisions from Independent Check Results](48-a-21---gate-decisions-from-independent-check-results.md) (306 lines) — Type: Architectural (A)
-- [A.22 - Structure and Structural Views](49-a-22---structure-and-structural-views.md) (507 lines) — Type: Architectural pattern
-- [A.22.CGUS - Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)](50-a-22-cgus---which-continuations-are-available-constraint-gov.md) (364 lines) — Type: A.22 specialization of U.Structure
+- [A.12 - Acting-Side Externalization and Reflexive Split: Identify Who Acts on What](11-a-12---acting-side-externalization-and-reflexive-split-ident.md) (334 lines) — Type: Part A architectural ontology pattern
+- [A.13 - The Agential Role & Agency Spectrum](12-a-13---the-agential-role-agency-spectrum.md) (225 lines) — Use this pattern when a precise claim of agency matters: which System qualifies for a local goal-directed system-role kind, and which assignment actually holds for the action in question? Start with...
+- [A.13.IP - Infer an Agent’s Policy or Aim from Its Actions](13-a-13-ip---infer-an-agent-s-policy-or-aim-from-its-actions.md) (111 lines) — You have seen an agent act. It may never have said what it was trying to do. You need to anticipate a response to changed circumstances, explain a past choice or decide what to offer.
+- [A.14 - Mereology: Components, Portions, Aspects & Phases](14-a-14---mereology-components-portions-aspects-phases.md) (386 lines) — Type: Kernel mereology and part-whole relation discipline pattern
+- [A.15 - System-Role–Method–Work Alignment](15-a-15---system-role-method-work-alignment.md) (424 lines) — Type: Architectural (A)
+- [A.15.1 - U.Work: Dated Performed Work Occurrence](16-a-15-1---u-work-dated-performed-work-occurrence.md) (648 lines) — Type: Architectural (A)
+- [A.15.2 - U.WorkPlan: Plan Content for Coordinating Future Work](17-a-15-2---u-workplan-plan-content-for-coordinating-future-wor.md) (339 lines) — Type: Architectural (A)
+- [A.15.3 - SlotFillingsPlanItem: Plan a Value for an Existing Declaration Member](18-a-15-3---slotfillingsplanitem-plan-a-value-for-an-existing-d.md) (365 lines) — Tech-name: SlotFillingsPlanItem
+- [A.15.4 - Work-Relevant Appearance-Based Reliance Repair](19-a-15-4---work-relevant-appearance-based-reliance-repair.md) (465 lines) — Type: Architectural (A)
+- [A.15.5 - Work-Entry Readiness and Full-Kit Preparation](20-a-15-5---work-entry-readiness-and-full-kit-preparation.md) (255 lines) — Type: Architectural (A)
+- [A.15.6 - Recover What Project, Process, or Case Wording Refers To](21-a-15-6---recover-what-project-process-or-case-wording-refers.md) (474 lines) — Type: Architectural (A)
+- [A.15.7 - Situation-Responsive Work Steering and Next-Action Selection](22-a-15-7---situation-responsive-work-steering-and-next-action.md) (276 lines) — Type: Architectural (A)
+- [A.15.8 - Work-Performance Configuration and Recovery Testing](23-a-15-8---work-performance-configuration-and-recovery-testing.md) (366 lines) — Type: Architectural (A)
+- [A.15.8.MS - Configure Methodological Support for Work](24-a-15-8-ms---configure-methodological-support-for-work.md) (394 lines) — Working result: an arrangement shown to support the named users’ tasks under the required conditions. A design can be supported by access rules and resource guarantees. A claim about performance...
+- [A.15.9 - Use or Request a Bounded Result from Another Practice](25-a-15-9---use-or-request-a-bounded-result-from-another-practi.md) (240 lines) — Normativity: Normative unless marked informative
+- [A.15.10 - Resume Work](26-a-15-10---resume-work.md) (199 lines) — Normativity: Normative unless marked informative
+- [A.15.11 - Make Methods Noticeable in Work](27-a-15-11---make-methods-noticeable-in-work.md) (285 lines) — Normativity: Normative unless marked informative
+- [A.15.PROD - Production Work, Entity-Identity Inception, and Production Completion Recovery](28-a-15-prod---production-work-entity-identity-inception-and-pr.md) (610 lines) — Type: Architectural (A)
+- [A.16 - Language-State Moves: Choose the Next Publication and Use of a Cue or Claim](29-a-16---language-state-moves-choose-the-next-publication-and.md) (247 lines) — Type: Architectural (A)
+- [A.16.0 - Keep an Episteme's Language-State and Publication History Recoverable](30-a-16-0---keep-an-episteme-s-language-state-and-publication-h.md) (291 lines) — Type: Architectural (A)
+- [A.16.1 - PreArticulationCuePack: Preserve an Early Cue Before Choosing Its Use](31-a-16-1---prearticulationcuepack-preserve-an-early-cue-before.md) (222 lines) — Type: Definitional (D)
+- [A.16.2 - Reopen, SketchBackoff, Respecify, or Retire a Language-State Publication](32-a-16-2---reopen-sketchbackoff-respecify-or-retire-a-language.md) (186 lines) — Type: Architectural (A)
+- [A.17 - Canonical “Characteristic” (A.CHR-NORM): Name What Is Measured](33-a-17---canonical-characteristic-name-what-is-measured.md) (144 lines) — Use this when. A measurement description leaves unclear what aspect is measured, which entities it concerns, or how its value differs from a Score. Use §4 to identify the Characteristic and its...
+- [A.18 - CSLC in Kernel (Characteristic ⟷ Scale ⟷ Level ⟷ Coordinate) (A.CSLC‑KERNEL)](34-a-18---cslc-in-kernel.md) (175 lines) — Use this when. A reported value or proposed calculation leaves its measured aspect, Scale or permissible interpretation unclear. Recover those meanings from an existing adequate measurement template,...
+- [A.19 - CharacteristicSpace: Coordinates, State Predicates and Dynamics Hook (A.CHR‑SPACE)](35-a-19---characteristicspace-coordinates-state-predicates-and.md) (418 lines) — Type: Kernel characteristic-space and dynamics-typing pattern
+- [A.19.ECS - CharacteristicSpace Construction: Define What Counts as Better](36-a-19-ecs---characteristicspace-construction-define-what-coun.md) (281 lines) — Normativity: Normative
+- [A.19.SPR - Repair State and Status Wording](37-a-19-spr---repair-state-and-status-wording.md) (253 lines) — Type: State-family precision-restoration pattern
+- [A.19.SOURCE-SET-SPACE-SUBSTRATE - Source-Set and Search/Outcome-Space Substrate](38-a-19-source-set-space-substrate---source-set-and-search-outc.md) (405 lines) — Type: Architectural (A)
+- [A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW - Interpretive Views of Declared Source Sets and Search/Outcome Spaces](39-a-19-declared-substrate-interpretive-view---interpretive-vie.md) (373 lines) — Type: Architectural (A)
+- [A.19.CN - CN-frame: Specify and Maintain Comparability and Normalization](40-a-19-cn---cn-frame-specify-and-maintain-comparability-and-no.md) (409 lines) — Scope. Use a CN-frame to state which values may be compared for the intended use. The specification can apply to one bearer or to members of a named bearer kind; each reading retains the subject or...
+- [A.19.CHR - Shared Rules for Characterization and Selection](41-a-19-chr---shared-rules-for-characterization-and-selection.md) (580 lines) — Type: Architectural (A)
+- [A.19.UNM - Normalize Coordinate Values under Declared Invariants](42-a-19-unm---normalize-coordinate-values-under-declared-invari.md) (464 lines) — Type: Architectural (A)
+- [A.19.UINDM - Indicatorization: Select Indicators Under a Declared Policy](43-a-19-uindm---indicatorization-select-indicators-under-a-decl.md) (290 lines) — Type: Architectural (A)
+- [A.19.USCM - Scoring Mechanism](44-a-19-uscm---scoring-mechanism.md) (309 lines) — Type: Architectural (A)
+- [A.19.ULSAM - Unified Lawful Scale Aggregation Mechanism](45-a-19-ulsam---unified-lawful-scale-aggregation-mechanism.md) (251 lines) — Type: Architectural (A)
+- [A.19.CPM - Compare Admitted Profiles under a Declared Comparator](46-a-19-cpm---compare-admitted-profiles-under-a-declared-compar.md) (314 lines) — Type: Architectural (A)
+- [A.19.SelectorMechanism - Selection Kernel](47-a-19-selectormechanism---selection-kernel.md) (381 lines) — Type: Architectural (A)
+- [A.20 - Constraint Validity for Transformation Steps](48-a-20---constraint-validity-for-transformation-steps.md) (255 lines) — Type: Architectural (A)
+- [A.21 - Gate Decisions from Independent Check Results](49-a-21---gate-decisions-from-independent-check-results.md) (311 lines) — Type: Architectural (A)
+- [A.21.AU - Put Authority Checks Where They Can Still Govern Action](50-a-21-au---put-authority-checks-where-they-can-still-govern-a.md) (83 lines) — Use this when deciding where to check authority, how long a finding can be relied on and what must happen if the basis changes. Start from the first act a change could affect.
+- [A.22 - Structure and Structural Views](51-a-22---structure-and-structural-views.md) (509 lines) — Type: Architectural pattern
+- [A.22.CGUS - Which Continuations Are Available? — Constraint-Governed Unfolding Structure (CGUS)](52-a-22-cgus---which-continuations-are-available-constraint-gov.md) (366 lines) — Type: A.22 specialization of U.Structure

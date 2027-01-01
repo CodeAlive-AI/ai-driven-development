@@ -7,7 +7,7 @@
 
 Use this pattern when a learner needs to explain a relation or when the task is to establish what the learner contributed to an earlier explanation. A learner might connect a worked step to a principle, explain an error, map a diagram or show how an operation follows. Use the verbal, visual or enacted response that bears on the question.
 
-Identify the relation and what would count as showing it. Examine an existing response with the help available, supplied and used. To develop the learner’s explanation, give a focused prompt with appropriate assistance. The result can be the learner’s own account, what they explained with assistance, a supported correction or a limit on what the available response establishes.
+Identify the relation and what would count as showing it. Examine an existing response with the help available, supplied and used. If you need to know whether the learner can find the relation, look for an attempt before any hint. If there is time for a new attempt, leave the choice open and give any help due in time. A focused prompt can then help them explain it. The result can be the learner’s own account, what they explained with assistance, a supported correction or a limit on what the available response establishes.
 
 Someone who needs a fact or the grounds for advice can use a sufficient answer directly. When the recipient’s own contribution matters, use a sufficient existing response or ask for an explanation appropriate to the task.
 
@@ -28,37 +28,45 @@ Specify what the learner’s response should show. Keep the initial response whe
 
 ### EXD.5:4 - Solution
 
+*What should the learner explain? What could they already do? Which part did I supply? Where does their reasoning first lead elsewhere? What could they try again and what should I leave open this time?*
+
 #### EXD.5:4.1 - Select the target and the product
 
 What must the answer explain? Start with the subject relation and the question as the learner receives it. Look for it in a worked step, a labelled diagram, a correspondence or a demonstration whose actions have an interpretation. Could the learner satisfy the task by explaining just one outcome? If the question concerns different outcomes from the same starting point, ask what accounts for the difference. A general argument or an explanation of what changes under admissible conditions can show the relation. The grounds for a single outcome can suffice for its history.
 
-Judge a learning response by the intended learning. For an earlier explanation recover who supplied which part and what help was available. A learner given a partition can explain what the denominator counts and recover each group’s sum. To see who chooses the unit and handles shared membership, give the purpose and records first. Credit the choice, treatment of overlaps and judgement of sufficiency that the learner justifies. To practise calculation, a supplied denominator can help.
+Choose what to supply by working back from the learner’s first intended decision. What can they take as given? At which step would a supplied classification, pairing or operation settle the very question they need to learn to answer? Keep the evidence accessible. Leave that step for them. If the goal is to practise a later operation, supplying the earlier result can help (§5). For an earlier explanation recover who supplied each part and what help was available.
+
+When the learner must decide what counts, let them identify the units, check for repeated or missing contributions and say whether the evidence suffices. Giving them a grouping can settle that choice before they see it. Assess how they handled any overlap and what grounds they had for proceeding or stopping.
 
 Use [EXD.2](10-exd-2---build-and-bound-an-explanatory-example.md) when the instance and contrast need construction. Keep legitimate tools available when the intended performance allows them.
 
 #### EXD.5:4.2 - Give a focused prompt and preserve the first response
 
-What can the learner do already? Match a worked example, partial diagram, cue or open prompt to the needed step. If independent performance matters, find an earlier response under those conditions or obtain one before intervening. For an earlier attempt establish what help was available and used.
+What can the learner do already? If independent work matters, use an earlier attempt under the intended conditions or observe a new one before prompting if time allows. Give any help due on time. Where they can state the pieces but lose a connection, ask them to show how the pieces go together. When they can name a rule but its use is unclear, let them carry out the operation and explain what changed. Accept the explanation in any form that shows the required relation unless the form itself matters (§5).
 
-“What does your denominator count, and what should it count here?” can elicit an explanation of that step. It also selects the relation. To study [how learners find what to question](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning), let them work from the request and records before pointing to the denominator. A supplied form may still leave the inference open. If choosing the form matters, leave that choice open too.
+A focused prompt can select the relation while leaving its justification open. To study [how learners find what to question](../../library/reference/10-library-reference-9---open-ended-development-belongs-across.md#libraryreference9322---learning-to-choose-and-pass-on-a-way-of-reasoning), start earlier. Give them the request and access to the ordinary sources. Check whether your selection of material has already directed them to the discrepancy. To see who chose the form of the explanation, leave that choice open too ([B.5.WN:4.6](../../sections/08-part-b---trans-disciplinary-reasoning-cluster/25-b-5-wn---develop-lines-of-thought-with-notes.md#b5wn46---compose-an-argument-for-a-recipient)).
 
-Supply a missing component where feasible. Identify the help given. For broader decisions about human learning tasks, assistance or progression use Human Capability Development.
+When support is needed, locate the first step the learner cannot yet justify. Supply enough for them to attempt it, then let them complete the reasoning. If the connection itself is missing, show it and ask for a consequence. Identify the help given. For broader decisions about human learning tasks, assistance or progression use Human Capability Development.
 
 #### EXD.5:4.3 - Locate the error and support its correction
 
-Compare the response with the criterion for the question actually asked. A wrong relation, an unavailable prerequisite, an unclear expression and a changed question can produce similar answers. For example, a learner who gives branches equal weight may be answering a request about the average branch. If the task was about the average visitor, return to the choice of unit before correcting the calculation. Use [EXD.1](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) or [EXD.4](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) when a change of question or a response in the exchange needs interpretation.
+Compare the response with the criterion for the question actually asked. A wrong relation, an unavailable prerequisite, an unclear expression and a changed question can produce similar answers. Ask what the learner thought would settle the question. Would the answer be warranted for that purpose? Return to the disputed choice before correcting a later operation (§5). Use [EXD.1](09-exd-1---establish-and-revise-what-a-recipient-needs-explaine.md) or [EXD.4](12-exd-4---co-construct-and-repair-an-explanation-in-dialogue.md) when a change of question or a response in the exchange needs interpretation.
 
 Judge the reader’s response separately from the outcome of the underlying work. A reader may understand the explanation and correctly defer an action while an authorization, resource or other condition is missing. Change the explanation when the needed relation was missing or misleading. When the reader already understood it, locate what the commissioned work now requires of its participants. If the task itself permitted an answer to a different question, repair the task.
 
-When correction is the learning task, help the learner identify the wrong relation, explain why it fails in this case, construct the corrected relation and explain how to use it. Give feedback tied to the criterion. For example, “Your denominator counts two groups, but this question asks about eight individuals.” If the learner also needs the mean-to-sum relation, supply the necessary ground.
+When correction is the learning task, ask the learner to locate the wrong relation, explain why it fails, construct a correction and show how to use it. Compare the grounds for that step with the subject criterion. If the learner cannot locate the mismatch, show where their reasoning departs from the criterion and let them try that step again. If they lack a prerequisite, supply or teach it. Return to the first consequence of the correction (§5).
 
 Retain the original response if available and identify what the correction supplied. State what the learner explained under those conditions and identify any contribution that remains unclear.
 
 #### EXD.5:4.4 - Ask for the affected use again
 
-For practising a rule, try different values. To see how the learner chooses, look for another rule that would have given the same answer so far. Ask where the answers would differ or use that difference to select the next problem (§5). Use a suitable recorded response if available. To judge the next attempt after feedback, obtain that attempt or its record and identify the available help. An earlier response may give a starting point. For historical attribution stay within its evidence.
+For practice with the same operation, change its inputs. To investigate how the learner chooses, look for another rule that would account for the answers so far. [Find a case where the rules disagree](10-exd-2---build-and-bound-an-explanatory-example.md#exd241---select-the-relation-and-a-discriminating-instance). If every permitted case gives the same answer, look for a difference in the grounds or the steps. If devising the test is itself the skill in question, let the learner propose one before suggesting yours (§5).
+
+Use a suitable recorded response if available. A new attempt can show what the learner does after feedback. Establishing what happened earlier requires evidence of the earlier attempt and the help then available.
 
 If the difficulty persists, revisit the explanation and support. Stop immediate correction when the response meets the criterion. For independent selection, return after intervening work. Give a fresh request and the usual sources. Where would the learner start? What do they need to find out and why? Follow their search to a warranted answer. Naming the concept can leave its use to them. Picking the documents can leave them to interpret the evidence. Leave both choices open to see whether they can do both (HCD.10:4.4, HCD.12).
+
+Could the learner pass every task by repeating the last method, switching every time or [following another cue in the sequence](../nstd/23-nstd-8---design-a-narrative-learning-route-for-reconstructio.md#nstd841---check-what-the-learner-must-do-next-and-what-help-is-available)? Try predicting the next choice from the sequence alone. Include a plausible occasion for another method and vary its position so that following the cue would sometimes give the wrong choice. Change a condition that matters to the choice and leave the learner to discover its consequence. If both methods work, ask what would make one preferable here. Accept an equally good alternative on its merits.
 
 ### EXD.5:5 - Archetypal Grounding
 
@@ -66,17 +74,23 @@ From the learner’s written average, ask what they weighted equally. Use their 
 
 The fixed task asks for the mean across eight different people. Two people in group A have mean 3. The other six people, in group B, have mean 8. The learner's first product is “(3 + 8) / 2 = 5.5, because there are two averages.”
 
-Keep the first response. Ask, “Which things receive equal weight in this calculation?” In this example the learner answers, “The two groups.” Ask which things the question weights equally. If the learner identifies the individuals, show how the denominator of two reflects the grouping while the task concerns eight people.
+Keep the first response. Could the learner be treating this as a question about the average branch (§4.3)? Ask what the answer is supposed to describe. Suppose the learner says “the average for a person”. Now ask “What does your denominator count, and what should it count here?” The learner answers “Two groups. It should count eight people.” That prompt picked out the denominator for them (§4.2). If the learner cannot locate the mismatch, try “Your denominator counts two groups, but the question asks about eight individuals.” Which step can the learner now explain?
 
-One adequate explanation is “Each group mean summarizes a different number of people. Multiply each mean by its count to obtain the group sums, 2 × 3 = 6 and 6 × 8 = 48. Divide their combined sum of 54 by the number of people, 2 + 6 = 8. The mean is 6.75.” If the learner needs help recovering the group sums, supply the relation between a mean, count and sum and record that help.
+One adequate explanation is “Each group mean summarizes a different number of people. Multiply each mean by its count to obtain the group sums, 2 × 3 = 6 and 6 × 8 = 48. Divide their combined sum of 54 by the number of people, 2 + 6 = 8. The mean is 6.75.”
+
+If the learner needs help recovering the sums, draw one place per person. Which value could we write in every place in a group without changing its total? By the definition of the mean, sharing the total equally gives each person the group mean. Write 3 in each of two places and 8 in each of six. Adding these eight entries recovers the original total. What did the learner supply after seeing the places, and what did you have to show them?
+
+Change the task (§4.1). Ask for the mean per distinct person represented by the eight entries. Leave the number of people for the learner to determine. Keep the counts and means, allow the individual scores to vary and withhold the assurance that the groups are disjoint. Give the learner both lists with personal numbers that identify people uniquely across the two lists. What did they check before adding? With names alone, two people who share a name could look like one.
+
+Suppose exactly one person appears on both lists with the same score of 4. This is possible if the other score in A is 2 and the other five scores in B sum to 44. The equal shares we drew recover group totals. They need not give that person’s score. For a mean over distinct people, remove the actual repeated contribution once. The mean is now (54 − 4)/7 = 50/7. Knowing only that one person appears twice settles the count. Without that person’s score or a way to derive it, the two group totals can still leave the mean open.
 
 For a further attempt, divide twelve different people into two groups, three with mean 4 and nine with mean 8. Ask for the pooled mean and the meaning of its denominator. Here (3 × 4 + 9 × 8) / 12 = 7. A response that uses the total count and reconstructs both sums meets the criterion under the assistance available. Establish independent use after a delay from a performance under those conditions.
 
 For equal influence of the two group means, the answer is (4 + 8) / 2 = 6. Ask the learner to explain the change of target when distinguishing the weighting rules is part of the task.
 
-**Which explanation did the examples leave open?** In the first problem the first group had 2 of 8 people. In the second it has 3 of 12. Someone who always gives the first mean a quarter of the weight gets both pooled means right. The explanation of how to recover and combine the group sums already tells us more. If the choice still matters, what would settle it?
+**Which explanation did the examples leave open?** Take just the two correct pooled means for disjoint groups, 6.75 and 7. The first group had 2 of 8 people in one case and 3 of 12 in the other. Someone who always gives the first mean a quarter of the weight gets both pooled means right. The explanation of how to recover and combine the group sums already tells us more. If the choice still matters, what would settle it?
 
-For group means $a,b$ and first group share $p$, using a quarter instead changes the pooled mean by $(1/4-p)(a-b)$. So vary the **share** and keep the means **unequal**. Exchange the group sizes in the second problem, keeping their means. The new answer is $(9 × 4 + 3 × 8)/12 = 5$. The shortcut still gives 7. To see whether the learner can devise such a test, let them propose and justify a revealing change before suggesting the exchange.
+For group means $a,b$ and first group share $p$, using a quarter instead changes the pooled mean by $(1/4-p)(a-b)$. So vary the **share** and keep the means **unequal**. Exchange the group sizes in the second problem, keeping their means. The new answer is $(9 × 4 + 3 × 8)/12 = 5$. The shortcut still gives 7. To see whether the learner can devise such a test, let them propose and justify a revealing change before suggesting the exchange. Changing only the means while keeping that quarter share would have left the shortcut untested (§4.4).
 
 The prompts and criteria are constructed. Use the evidence of a particular learner’s response and conditions when deciding what assistance or further practice is warranted.
 
@@ -88,7 +102,7 @@ Judge the response by how it shows the required relation. A brief diagram or dem
 
 Use a learner’s response when it can show how the learner understands or uses a relation, or when constructing the response can help them develop that understanding.
 
-Check the relation, answer criterion and conditions of the response being assessed. Identify the learner’s own contribution and any help supplied or used. For instruction, judge the fit of the prompt and correction to the difficulty and use a further attempt when needed. Qualify immediate supported performance, independent use and retention by the evidence for each. If two explanations still fit the answers, can the learner show where they would disagree? Ask for that construction when it is the intended contribution.
+Check the relation, answer criterion and conditions of the response. What did the learner have a chance to discover before any hint? Identify their own contribution and any help supplied or used. For instruction, judge the fit of the prompt and correction to the difficulty and use a further attempt when needed. Qualify immediate supported performance, independent selection, execution and retention by the evidence for each. Could the learner have chosen by repetition, alternation or another cue in the order of tasks (§4.4)? If two explanations still fit the answers, can the learner show where they would disagree? Ask for that construction when it is the intended contribution.
 
 ### EXD.5:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -110,11 +124,11 @@ For instruction, choose a prompt and product for the relation to be explained. A
 
 ### EXD.5:11 - SoTA-Echoing
 
-[Fiorella, 2023](https://link.springer.com/article/10.1007/s10648-023-09769-7) distinguishes explaining, visualizing and enacting as sense-making activities with different guidance needs. Select prompts, partial support or feedback for the relation and task. A learning claim requires evidence of what changed in the learner’s performance.
+[Fiorella, 2023](https://link.springer.com/article/10.1007/s10648-023-09769-7) distinguishes explaining, visualizing and enacting as sense-making activities with different guidance needs. We adapt that distinction in §4.2 to elicit the missing connection. Repeating a rule and explaining its effect during an operation can reveal different difficulties. A learning claim requires evidence of what changed in the learner’s performance.
 
-[Zhang and Fiorella, 2024](https://doi.org/10.1016/j.cedpsych.2024.102326) examined guidance for learners to identify a wrong relation, explain the error and explain how to use the corrected relation. Experiment 2 analyzed 73 students who had made errors. The evidence supported correction and near transfer in that study. A far-transfer advantage was not established.
+[Zhang and Fiorella, 2024](https://doi.org/10.1016/j.cedpsych.2024.102326) (§§4.1–4.3, 5.2) began Experiment 2 with 110 undergraduates solving physics problems. They excluded 21 who made no practice errors and 16 who failed to acknowledge an error when shown their answer beside the correct one. Among the remaining 73, students given structured prompts to explain specific errors and how to correct them did better on correction and near transfer than those given ordinary self-explanation prompts or feedback alone. The study found no significant advantage on far transfer. We adapt the prompts in §4.3. To find out whether someone can spot an error unaided, look at their work before showing them the answer or pointing out the discrepancy (§4.2).
 
-[Tetzlaff et al., 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) examine how prior knowledge and conditions affect the usefulness of assistance. Use the learner’s task and preparation to decide whether to retain, change or fade support. In this example, a prompt about what the denominator counts targets the identified error more closely than a general invitation to explain. Change the support when the learner’s response shows a different difficulty.
+[Tetzlaff et al., 2025](https://doi.org/10.1016/j.learninstruc.2025.102142) examine how prior knowledge and conditions affect the usefulness of assistance. Use the learner’s task, preparation and response in §§4.1–4.4 to decide whether to retain, change or fade support. A prompt that helps explain a particular step may conceal how that step was selected (§5). Reconsider the support at the first change in what the learner must do independently.
 
 ### EXD.5:12 - Relations
 

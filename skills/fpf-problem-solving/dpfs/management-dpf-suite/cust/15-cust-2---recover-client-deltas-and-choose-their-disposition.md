@@ -5,9 +5,9 @@
 
 ### CUST.2:1 - Problem frame
 
-Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. You need a supported basis, an intended or observed customer result, and access to participants or material that can reveal the consequential work.
+Use this method when “the customer needs customization” conceals several different changes, or when a completed deployment contains unexplained local work. Use a supported comparison where one exists or construct a provisional one (§4.1). Start with an intended or observed customer result and access to participants or material that can reveal the consequential work.
 
-The first useful move is to compare the result and the conditions for obtaining it with the supported offering. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
+The first useful move is to compare what the customer needs and what it would take to supply it with the result and means available under the supported offering or envisaged in the proposal. The output is an account of the differences that change the customer’s result or its provision, with compatible decisions about what to do with them.
 
 If an established configuration already explains the case and its obligations, use that configuration. A label such as “enterprise” or “special customer” is not a reason to reconstruct all its details.
 
@@ -19,7 +19,7 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 
 | Tension | Practical consequence |
 | --- | --- |
-| Enough detail and decision cost | Split differences only when a decision, dependency, performer or qualification changes. |
+| Enough detail and decision cost | Split differences where they affect the answer, its grounds, a decision, a dependency, the performer or the qualification needed. |
 | Local meaning and familiar vocabulary | Preserve the meaning needed for the customer's decision before translating it into provider terms. |
 | Distinct changes and coupled effects | Keep a report, input repair and support obligation separate while preserving their dependence. |
 | Known work and unknown causes | Keep the observed extra action distinct from its possible explanations. |
@@ -30,36 +30,29 @@ Artifact comparison misses work that leaves no code change: interpretation, data
 
 Name the supported offering or method from which this case differs. Include the version or effective conditions when they change use. Recover the conditions ordinary delivery relies on for inputs, participants, skills, access, timing, acceptance and support. A marketing description can locate the offering but may not expose its operating basis.
 
-Describe the customer's intended result in their work. Separate what is explicitly required from your inference and from a proposed solution. “Needs a custom dashboard” might mean a decision-maker needs a monthly eligibility answer, or that an operator needs continuous intervention.
+Describe the customer's intended result in their work. Separate what participants have asked for, what the parties have agreed, what you infer and what you propose. Trace how the customer would use the result and how long it must remain available (CUST.1 §4.1). Could the same request serve uses needing different provision ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding))?
 
-When there is no supported predecessor, state the proposed basis clearly enough to compare alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
+When there is no supported predecessor, start with what the customer needs to receive and any agreed acceptance test. Look for work that already supplies the same kind of result. Compare its output with what the customer needs and try changing the step that would have to produce any missing feature. If there is no comparable work, take a property the result must have. Look for a way of producing it with the available means. Try that step on paper or ask a practitioner to show how it could be done and checked. Work back to the inputs each step needs, who could supply them and on what terms. Use that proposal as the basis for comparing alternatives. Identify differences from it as prospective. A claim that an actual case departed from an established standard requires evidence of that standard and the case.
 
 #### CUST.2:4.2 - Recover changes backward and forward
 
-Work backward from the agreed use and acceptance. Identify the operations and conditions whose differences would change the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, the agreed requirements and a design for the proposed work may establish what it needs before it has ever been performed. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
+Work back from the intended use and how the participants would recognise a satisfactory result. Keep any agreed basis for acceptance. Identify the operations and conditions whose differences could change the answer, its grounds or the choice of provision. For an existing operation, trace relevant executions and their records to recover interpretation, help, waits, overrides and continuing obligations. For a first order, rehearse the proposed work with the inputs, access and help the parties could supply. Compare what would reach the user with what they could use and with any terms already agreed. This can reveal a dependency before anyone has performed the work. Retain a distinct annual or exceptional operation if omitting it would give the wrong answer for the promised period.
 
-For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. “An expert recoded thirty records” is an observation; “the product lacks a general mapping function” is one possible explanation. A legitimate difference in meaning might make general recoding inappropriate.
+For each consequential difference, state the basis, the changed condition or action and the consequence. Distinguish observation from explanation. Compare what the worker received, what the rule required and what the available procedure could handle. Try explaining the intervention first by a difference in the input or rule, then by a limitation of the procedure (§5). For a remedy alone, one that works across the remaining possibilities can suffice. If the remedy depends on the cause or the assignment calls for an explanation, seek evidence that distinguishes the causes and report what remains open ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
 
 Inspect meaning where a mismatch changes the answer. [SIE.1 — Bound the Receiving Use and Semantic Contract](../../engineering-dpf-suite/sie/21-sie-1---bound-the-receiving-use-and-semantic-contract.md) supplies a bounded semantic-use question; [SIE.4 — Judge Cross-Source Correspondences and Their Permitted Uses](../../engineering-dpf-suite/sie/24-sie-4---judge-cross-source-correspondences-and-their-permitt.md) qualifies cross-source correspondences and their permitted uses. Receive what can be mapped, under which interpretation and with what loss or restriction. Use that result to change the delta and the proposed action. A matching field name is insufficient.
 
 #### CUST.2:4.3 - Divide by independently different decisions
 
-Split a difference when its continuation can change independently. The same customer may need a supported SSO configuration, a new meaning of “active,” a local report and an exceptional response time. They have different grounds and recipients.
+Split a difference when the decision about one part can change while the decision about another stands. Who could accept each change, and on what grounds?
 
-Keep coupled effects visible. Private hosting may alter monitoring, upgrades and support access together. Group the linked consequences of the hosting change and preserve each separate decision.
+Keep coupled effects visible. Follow a changed condition through all the operations that rely on it. Where several decisions depend on the same continuing condition, establish how it can be met for all of them together.
 
-Use ordinary material already needed for the work. The table illustrates the facts worth keeping.
+Apply each still admissible interpretation to the current order. If the required answers and their grounds agree, that can finish this order. Before reusing the rule, look for an input one interpretation excludes, a condition only one requires or a quantity they compute differently. Vary that part of a permitted order, taking linked conditions with it. Where a threshold applies, try values close to it. Follow each interpretation through to the answer and its grounds. Take any consequential difference to whoever can settle the rule. To rely on agreement throughout the promised range, establish why no permitted order can reveal such a difference. If different rules agree on the present order but require different preparation, the choice can wait only as long as one preparation still lets you fulfil either rule. If the order itself requires participants to settle the rule, agreement on the answer leaves that task open.
 
-| Recoverable fact | Example |
-| --- | --- |
-| Supported basis | The service counts active accounts from the monthly batch under the provider's definition. |
-| Customer difference | The customer excludes suspended accounts. The proposed local interpretation also includes pending renewals. |
-| Evidence and uncertainty | The operating policy establishes the exclusion. The person authorized to decide the treatment of pending renewals has yet to confirm it. |
-| Consequence for the work | Compare the answers under both treatments of renewals. They can give the same count for a particular month, even when choosing a rule for future months still matters. |
-| Linked obligation | The customer must supply the status information each month. |
-| Next useful result | Return the current count when it is determined. To deliver a reusable mapping for months in which treatments differ, obtain the authorized decision and qualify that mapping. |
+Use the material already needed for the work. Keep the evidence for each difference, what remains uncertain, whom it commits and what would let the parties decide ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
 
-Remove incidental details that cannot change the decision. Keep an apparently small distinction when it changes acceptance, permission, work or liability.
+Omit details immaterial to the answer, its grounds and the decisions at hand. Keep an apparently small distinction when it changes acceptance, permission, work or liability.
 
 #### CUST.2:4.4 - Choose disposition on separate axes
 
@@ -71,13 +64,13 @@ Then distinguish three choices:
 - How will the contribution be realized and provided? Consider configuration, code, hardware, a procedure, training or an assisted service, and whether a partner should supply it.
 - What is promised, to whom, for how long and with which support?
 
-These choices can coexist. A common adapter does not remove a local operating change; a repeatable service can include specialist help; a partner can deliver either a common or bespoke contribution.
+Combine the answers explicitly. Follow an order from preparation through support. Where the common provision stops short, allow for the work left at each site and check who can do it each time. To change providers, compare what the replacement needs and supplies at each handover (§4.5).
 
 For a candidate common change, identify the property or operation expected to transfer and the difference that could defeat it. Send that question to CUST.3 with the recovered cases and their limits. For a known permitted variation, send the fit question to CUST.4. For an unresolved causal or transfer question, ask CUST.5 for a discriminating answer.
 
 #### CUST.2:4.5 - Recombine the decisions around the customer result
 
-Follow the proposed dispositions together. Does the new semantic mapping still fit the standard interface? Does the common adapter require access forbidden in the private environment? Does the local report create a new monthly obligation? Can the same specialist provide both the new support and existing commitments?
+Follow the proposed dispositions together. Check each input against the new way of supplying it, each required action against the permissions now in force and each recurring duty against the resources still available when it falls due. Include existing duties competing for the same resources. Which combinations leave a feasible way to finish ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding))?
 
 Resolve these interactions before promising the combination. CUST.7 supplies the complete burden comparison; CUST.8 supplies the effect on existing consumers. A qualified engineering result can settle technical feasibility while the commercial or operating choice remains open.
 
@@ -85,23 +78,36 @@ Identify the actual decision holder and enabling conditions for consequential ch
 
 #### CUST.2:4.6 - Return an actionable result
 
-Deliver the explained differences with their compatible dispositions, unresolved question and next recipient. Preserve the basis so a later case can be compared meaningfully. A short answer can suffice: “The interface is unchanged; only status meaning and the customer's monthly input responsibility differ. Resolve those before configuring the standard service.”
+Deliver the explained differences with their compatible dispositions, unresolved question and next recipient. Preserve the basis so a later case can be compared meaningfully. Say how far one can proceed without the outstanding decision and who can still make it in time.
 
-Reopen only the affected differences when new evidence changes a premise. A new legal-use restriction can alter material transfer without invalidating a permitted local calculation. An unexpected manual intervention may reopen the delivery method without changing the customer's desired result.
+Reopen the differences that relied on a changed premise. Follow their dependencies through the delivery and shared development decisions. Retain independently established results within their supported uses ([§5](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust25---archetypal-grounding)).
 
 ### CUST.2:5 - Archetypal Grounding
 
-In the analytical-service case, an initial request lists five features. For each request, establish what differs and how to handle it:
+“We need a custom dashboard.” Under [§4.1](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust241---choose-a-real-comparison-basis), a monthly eligibility decision and continuous intervention could require very different services. The customer confirms the monthly decision. Compare the five requests for that service with its supported form:
 
 | Request wording | Recovered difference | Disposition and join |
 | --- | --- | --- |
 | “Use our login” | Existing identity interface, customer-specific credentials and access conditions. | Supported configuration, after access is supplied. |
-| “Use our active-account count” | Renewals may count differently. | Agree the mapping when the answer depends on it or a repeatable rule is due. |
+| “Use our active-account count” | Renewals may count differently. | Establish the mapping if it is due in its own right or the required answer or justification depends on it. |
 | “Run inside our network” | Hosting, monitoring and upgrade access differ together. | Investigate access, manual corrections and recurring support separately. |
 | “Add our report” | A local output with monthly preparation. | Funded local service; no automatic common feature. |
 | “Respond immediately” | A new service obligation using scarce capacity. | Accept only a feasible response arrangement, otherwise narrow it. |
 
-Treating all five as feature requests would miss the status decision and continuing service obligations. Keep the supported identity path and local report. Only hosting needs the field attempt here. Resolve status and the required support response time as well.
+**Which differences change this order?** An expert recoded thirty records. Under [§4.2](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust242---recover-changes-backward-and-forward), that observation leaves open whether a general mapping function is missing or a local rule requires different treatment.
+
+| Recoverable fact | Example |
+| --- | --- |
+| Supported basis | The service counts active accounts from the monthly batch under the provider's definition. |
+| Customer difference | The customer excludes suspended accounts. The proposed local interpretation also includes pending renewals. |
+| Evidence and uncertainty | The operating policy establishes the exclusion. The person authorized to decide the treatment of pending renewals has yet to confirm it. |
+| Consequence for the work | Compare the answers under both treatments of renewals. They can give the same count for a particular month, even when choosing a rule for future months still matters. |
+| Linked obligation | The customer must supply the status information each month. |
+| Next useful result | Return the current count when it is determined. To deliver a reusable mapping for months in which treatments differ, obtain the authorized decision and qualify that mapping. |
+
+Suppose the mapping is settled in all other respects and this month’s complete records show no pending renewals. The lead can give this month’s count. A subsequent month with one otherwise eligible renewal separates the two rules ([§4.3](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust243---divide-by-independently-different-decisions)). For the count alone the lead can say, “The interface is unchanged. Only the meaning of status and the customer's monthly input duty differ. Settle those before configuring recurring delivery.”
+
+Treating all five as feature requests would miss the status decision and continuing service obligations. Keep the supported identity path and local report. Only hosting needs the field attempt here. Resolve status and the required support response time as well. Does the agreed mapping fit the interface? Can the common adapter run with the permitted private access? Who prepares the report each month? Can the same specialist cover existing customers and this support window? If material may no longer pass to a partner, reconsider the partner’s part in delivery. A permitted local count can stand ([§§4.5–6](15-cust-2---recover-client-deltas-and-choose-their-disposition.md#cust245---recombine-the-decisions-around-the-customer-result)).
 
 Change the setting to a public literacy service. “Translate the course” can hide language, reading ability, device access and facilitator help. Translation alone cannot repair missing devices or different prior capability. The same delta recovery separates the contributions while preserving the participant's intended activity.
 
@@ -134,7 +140,7 @@ A provider's standard is only the chosen comparison basis, not a judgement that 
 
 The result can reduce unnecessary common changes and expose work that needs separate funding or qualification. It also makes legitimate customer differences harder to dismiss as “nonstandard.”
 
-Recovery takes effort. Use existing adequate evidence and stop when the live disposition can be made.
+Recovery takes effort. Use adequate existing evidence. Stop once you can justify the disposition and have met any further requirements for inquiry or explanation.
 
 ### CUST.2:10 - Architectural Rationale
 
@@ -142,7 +148,7 @@ The method organizes comparison around consequential work rather than artifact s
 
 ### CUST.2:11 - SoTA-Echoing
 
-Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST uses it to inspect requirements, integration, deployment and continuing help.
+Customer-solution research distinguishes the customer's continuing process from a bundle of products. The primary abstract of Tuli, Kohli and Bharadwaj supports that distinction. CUST follows how the parties work out what the customer will use, integrate it into the work, put it into service and obtain continuing help.
 
 A request tracker can record a feature before its meaning or the work needed to supply it is clear. The SIE and Implementation Facilitation methods help resolve these questions before assigning the feature. CUST adopts those results and adds the particular local/shared disposition and recombination. Reopen the recovery method if repeated cases reveal a consequential class of difference it cannot expose.
 

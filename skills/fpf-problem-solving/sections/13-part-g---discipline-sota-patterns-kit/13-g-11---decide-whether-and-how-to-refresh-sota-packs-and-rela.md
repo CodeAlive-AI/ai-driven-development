@@ -18,7 +18,7 @@ Refresh plans and reports cite the trigger meanings in `G.Core` and the governin
 
 ### G.11:0 - Use this when
 
-Use this pattern when a changed premise or condition may alter whether a shipped pack or related result supports its receiving use. The change can concern evidence, source currentness, telemetry, an edition or policy, bridge calibration, a relied-on base relation definition, the named substrate edition or derivation applicability. The affected result can be an evidence set, dashboard, selected set, archive, front, Q-front, term bridge, descriptor set, parity result or use of an `A.6.RCD` definition.
+Use this pattern when a changed premise or condition may alter whether a shipped pack or related result supports its receiving use. To check what earlier evidence still supports, start with [B.3.4 §4.1](../08-part-b---trans-disciplinary-reasoning-cluster/19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3441---locate-the-condition-that-can-change-reliance), even if no update is planned. For the dates that matter and how long the support holds, see [B.3.4 §4.2](../08-part-b---trans-disciplinary-reasoning-cluster/19-b-3-4---can-earlier-evidence-still-support-this-use-evidence.md#b3442---state-what-each-date-bounds). The change can concern evidence, source currentness, telemetry, an edition or policy, bridge calibration, a relied-on base relation definition, the named substrate edition or derivation applicability. The affected result can be an evidence set, dashboard, selected set, archive, front, Q-front, term bridge, descriptor set, parity result or use of an `A.6.RCD` definition.
 
 #### G.11:0.1 - What goes wrong if missed
 
@@ -28,13 +28,13 @@ A team may repeat unrelated work, keep using an unsupported result or report a c
 
 The practitioner first decides what the available support permits for the receiving use. A shared premise can reopen several dependent results while leaving independent results usable. When upkeep is justified, the refresh plan names that scope, its source and policy basis, and the selected actions. The resulting report records the work performed.
 
-When a later or replacement source may change a claim and the receiving uses must first be found and revalidated, use `A.10.1` for the bounded search frame, discovery coverage and gaps, exact-use test, the extent of the claims or actions that may need revision, application of the direct subject guidance, and the independently obtained subject result.
+When a source or a condition of reliance changes and you need to find or revalidate its uses, start with `A.10.1` for the bounded search frame, discovery coverage and gaps, exact-use test, the extent of the claims or actions that may need revision, application of the direct subject guidance, and the independently obtained subject result.
 
-`G.11` continues to govern source currentness, decay, refresh planning, and refresh reporting. Use a separately established currentness result or independently obtained subject result to plan later refresh under its governing pattern.
+Use `B.3.4` to check what earlier evidence still supports. Use `G.11` to decide what needs refreshing and to plan and report that work. A separately established currentness result or subject result can inform that plan.
 
 #### G.11:0.3 - First output
 
-Identify the object whose currentness matters. For example, a change to a benchmark can affect a comparison while leaving a source pack intact. The object may be a source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. When a loop, harness, workflow store or DPF seed uses a structured line, it can state currentness, source decay, edition change, telemetry and scoped refresh refs. The subject pattern determines whether the artifact improved.
+Start with what the recipient wants to rely on now. Trace the grounds for that reliance back to the work, rules or sources that supplied them. If you know only what changed, start there and look for affected uses (§4.3.2). Compare the conditions there with the conditions of the intended use (B.3.4 §4.1). Identify the object whose currentness matters. For example, a change to a benchmark can affect a comparison while leaving a source pack intact. The object may be a source pack, evaluator, benchmark, harness or workflow edition, pattern seed, PFAD/PFR dependency, selected set, archive, front or publication carrier. When a loop, harness, workflow store or DPF seed uses a structured line, it can state currentness, source decay, edition change, telemetry and scoped refresh refs. The subject pattern determines whether the artifact improved.
 
 Check whether the available evidence supports the claim for its intended use. If it does, retain the result. Check separately whether the terms call for another review or a new run. If nothing else is due, reuse by itself calls for no new currentness line, WorkPlan, waiver or certificate explaining why work was skipped.
 
@@ -44,7 +44,7 @@ For an underlying claim about a selected set, archive, culture, bridge, evidence
 
 When a currentness record is needed, include the applicable framework edition pins, source packs, publication-carrier currentness, deprecation, supersession and source-decay conditions.
 
-In that record, cite `E.4` for the affected framework, `E.4.PFR` for a framework relation, `E.4.PFAD` for the framework architecture decision, the exact source contribution and bounded use, including the `G.2` pack when that route was used, and `E.11` for discovery. For publication, cite `E.17` for a source-backed face and return to source and `E.24.PUB` for the occurrence, form, carrier, audience, bounded use, and availability.
+For a framework currentness record, cite the applicable sources, including `E.4` for the affected framework, `E.4.PFR` for a framework relation, `E.4.PFAD` for the framework architecture decision, the exact source contribution and bounded use, including the `G.2` pack when that route was used, and `E.11` for discovery. For publication, cite `E.17` for a source-backed face and return to source and `E.24.PUB` for the occurrence, form, carrier, audience, bounded use, and availability.
 
 ### G.11:1 - Problem frame — Keeping shipped SoTA current without global rebuilds
 
@@ -64,7 +64,7 @@ A refresh loop fails when any of the following happens:
 1. **Unrelated reruns.** Minor edits (e.g., a single Bridge calibration) trigger pack-wide rebuilds without a traceable scope rationale.
 2. **Editionless telemetry.** Telemetry signals are recorded without edition pins, making reruns non-comparable and parity-unreplayable.
 3. **Alias-as-semantics.** Treating local trigger aliases as definitions of trigger meaning fragments refresh semantics across patterns.
-4. **Silent crossings.** Refresh actions implicitly change crossing assumptions (UTS, Path, or policy pins) without a visible CrossingBundle.
+4. **Silent crossings.** A changed correspondence loses its use conditions or a crossing lacks its required `CrossingBundle`.
 5. **Orchestration smuggles semantics.** Refresh introduces new default behaviors (dominance, `PortfolioMode`, or Γ-fold) or coerces partial orders into scalars “for convenience.”
 
 ### G.11:3 - Forces — Minimal recomputation under strict invariants
@@ -150,7 +150,7 @@ Use the following artifacts for refresh planning and reporting. `RefreshPlanId` 
 4. **`DeprecationNotice@Context` and `EditionBumpLog@Context`.**
    Controlled evolution artefacts that preserve ID-continuity:
 
-   * **DeprecationNotice** explains scope, reason class (canonical trigger kind ids), and successor refs.
+   * **DeprecationNotice** explains scope, reason class (canonical trigger kind ids), and which successor applies, or that none is current.
    * **EditionBumpLog** records edition increments and the pins that justify them.
 
    > `G.Core` governs ID continuity and the use of aliases.
@@ -181,31 +181,31 @@ The line states applicability for a use, not that the subject claim is true or a
 
 Use the existing result or publication for a needed currentness conclusion or limitation. Use `RefreshPlan@Context`, `RefreshReport@Context`, `DeprecationNotice@Context` or `EditionBumpLog@Context` when the corresponding plan, performed work, deprecation or edition change occurs; do not add an empty ticket or notice for unchanged applicability.
 
-When the governed object is a reusable `A.6.RCD` predicate definition or an admitted derived relation kind, the currentness line pins the exact base definitions, named substrate and edition, authorized derivation operation, and applicability scope. A change to any of them reopens the affected derivation and its dependent uses under `A.6.RCD`; G.11 schedules the bounded refresh but does not redefine the relation or derivation.
+Take the supply route in A.6.RCD §5.3. Suppose a route must lie within one edition. The first link via the depot holds only in the earlier edition, the second only in the later one. Drawing both links together suggests a route the rule excludes. Recheck both links in the edition needed for the question. For a reusable `A.6.RCD` predicate definition or an admitted derived relation kind, the currentness line pins the exact base definitions, named substrate and edition, authorized derivation operation, and applicability scope. A change to any of them reopens the affected derivation and its dependent uses under `A.6.RCD`; G.11 schedules the bounded refresh but does not redefine the relation or derivation.
 
 #### G.11:4.3 - Orchestration semantics (conceptual; delegating to governing definitions)
 
 
 
-Use `G.11` to plan scoped actions from typed causes; action semantics remain with their subject patterns.
+Identify what changed (G.11:4.3.1). Follow each change to the conclusions, grounds, actions and required checks it could affect (G.11:4.3.2). Plan the work still needed (G.11:4.3.3), then check what was done and what the results support (G.11:4.3.4). Use the applicable subject method for each action.
 
-**4.3.1 Ingestion.**
+##### G.11:4.3.1 - Identify the changes behind each signal
 Consume RSCR triggers from:
 
 * telemetry hooks (e.g., `G.8`, `G.10`, `G.12`),
 * freshness and decay events (`B.3.4`),
 * evidence, bridge, policy, edition, relied-on base-definition, named-substrate-edition, or derivation-applicability edits (from the respective subject patterns' publication faces, forms, or units).
 
-Identify the changes behind each signal. Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
+Follow the signal back through the rule that raised it to the recorded condition or source. Compare what you find with what the earlier result relied on. Check for changes in the work, the way it was observed, the rules for using the result and the alert itself. If a summary leaves the change unclear, compare the possibilities it still allows (A.10.1 §4.4). Record an `RSCRTrigger` with canonical kind, scope and payload pins for each applicable cause and scope. Retain any alias used. A joint change of crossing bundle and penalty policy (`G.11:T4`) requires both kinds.
 
-**4.3.2 Scope closure over the actual dependencies.**
-Start from the changed premise and the receiving question. Establish the minimal dependency closure that includes every dependent use whose claim, action or required check can change. Minimality excludes unrelated uses. A smaller node count or the first slice found can leave a dependent use out. Follow:
+##### G.11:4.3.2 - Trace the affected uses and their dependencies
+Start from the changed premise and the receiving question. At each use try applying the new premise in the earlier reasoning. Include any use whose conclusion, grounds, action or required check can change. Then do the same for the results of those uses. Continue until you can account for every such consequence in scope. Leave out unrelated uses. When all the dependencies in scope are accounted for, this gives the minimal dependency closure. A smaller node count or the first slice found can leave a dependent use out. Follow:
 
 * cited evidence and source relations, using G.6 `PathId` and `PathSliceId` refs where those dependencies are graph-expressed;
 * declared crossings, including G.7 sentinels and required `CrossingBundle` visibility; and
 * pinned editions and policies consumed by the receiving result.
 
-Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions.
+Recover the exact direct use at each step. A common evidence item, causal assumption, calibration or policy can feed several paths and a result that combines them. Include those branches and the combining use before choosing actions. Check their joint effect even if each change alone would leave enough support. If a changed rule once excluded a candidate or study, return to what entered the earlier screening. Look also for people who might now take part and work that can now start (A.10.1 §4.4).
 
 Repeated citations to one basis do not make it independent support. G.6 provides the representation and indexes; A.10.1 supplies source-change discovery, direct-use tests and coverage limits when the existing account is insufficient.
 
@@ -217,9 +217,9 @@ Reconsider the dependent conclusions. Some may still hold. If a required check c
 
 Apply the subject rules with available evidence. An affected branch may retain the same supported conclusion, acquire a narrower use, need refresh or require suspension; an independent result remains reusable on its own qualified basis.
 
-Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the decision, include it before planning the work.
+Use B.3.4 to identify what the trigger changes. When available evidence settles the claim, record the supported answer. Which work, if any, remains due? A date can mark a review, the end of a permission or the last day covered by an assessment. Follow the terms that set the date. Keep any limitation or reason a later recipient needs. If the subject judgement exposes another dependency that can change the conclusion, required grounds, action or check, include it before planning the work.
 
-**4.3.3 Planning (P2W boundary).**
+##### G.11:4.3.3 - Plan the refresh (P2W boundary)
 For a scheduled review or rerun, establish who is responsible, which work counts and when it is due. Check what the applicable rule itself permits and whether any separate exception needed for this case has taken effect. For discretionary inquiries, use C.11.DUA to compare the answer already available with what further work can change, including cost, delay and displaced work. C.11 and C.19.2 support that choice. Keep the applicable evidence and authority conditions in force. Produce `RefreshPlan@Context` only for selected refresh work that needs planning. Select the actions that serve the affected use.
 
 * `RerunHarvest` (delegates to the selected harvesting or SoTA method, such as `G.2`; use `G.1` additionally only when its generator-kit cards or wiring must change)
@@ -232,12 +232,12 @@ For a scheduled review or rerun, establish who is responsible, which work counts
 * `UpdateDashboardSlice` (delegates to `G.12`)
 * `EmitDeprecationNotice` or `EmitEditionBumpLog` (publication units governed by this pattern)
 
-**4.3.4 Execution and audit.**
+##### G.11:4.3.4 - Execution and audit
 When the commission calls for an account of the refresh, record the actual Work or Work-bound audit in `RefreshReport@Context`, with the results and the attribution required for that use. If publication is due, a party authorized to issue the report makes it available to the intended audience under the applicable publication conditions.
 
 Assess the returned subject results for each receiving use, including any result that combines refreshed and retained branches. Reuse sufficient existing observations where applicable; a plan supplies no new observation or performance.
 
-When a gate applies, record its `G.Core` outcome (`pass`, `degrade` or `abstain`) with the policy IDs and cited evidence or source relations.
+For an admissibility or eligibility guard, record its `G.Core` outcome (`pass`, `degrade` or `abstain`), policy IDs and evidence or source relations. When an A.21 gate applies, establish its separate `GateDecisionResult` under the profile, including any `block` and what it prevents.
 
 #### G.11:4.3a - Causal-use refresh sentinels
 
@@ -251,7 +251,7 @@ When a shipped result consumes C.28, inspect the following changes when they can
 | estimate shift | `CausalEstimateResult` | identification or design basis, data, estimator Method, diagnostics, uncertainty, sensitivity, and any live estimation-consistency result |
 | target-trial practice shift | protocol and mapping results | question/estimand, protocol-to-data mapping, assumptions, estimate/precision, sensitivity and reporting source edition |
 | causal-fairness shift | C.28 support result plus D.5 `BiasAuditReport@Context` | fairness estimand, extra counterfactual-identification assumptions, estimate and consistency result when used, support components and result, affected population, audit limits, and decision |
-| causal-representation shift | `CausalVariableRepresentationRecord` | intervention validity, invariance, abstraction fidelity, query preservation, shift and use limits |
+| causal-representation shift | `CausalVariableRepresentationRecord` | intervention validity, invariance, abstraction fidelity, query preservation, shift and use limits. For each claim relied on, check the actions the variables represent and the outcomes they let the recipient infer. Hold the recorded value fixed and vary what it could stand for, for example the allocation of the same total staff time across shifts (C.28 §4.6). Reopen the affected use if that difference could prevent the intervention, change the answer or undermine its grounds. |
 | off-policy or causal-RL shift | `OffPolicyCausalEvaluationResult` | behaviour/evaluation policies, horizon/history, confounding, overlap, endpoints, estimator and uncertainty |
 | simulation-validation shift | `simulationResultRef` in `CausalSupportComponentRefs` | model assumptions, validation, sensitivity, supported model use and unsupported realized/interventional use |
 | transport-endpoint shift | `CausalTransportabilityResult` | source/target population, domain, environment and data-generating regime, assumptions, windows, formula and unresolved limits |
@@ -362,12 +362,12 @@ Scheduling strategies (bandit-style allocation, queueing, cadence policies, earl
 * `RSCRTriggerKindId[]` comes from `G.Core`; scheduling policy does not mint trigger kinds.
 * the plan for refresh is the `U.WorkPlan` locally called `RefreshPlan@Context`; executed refresh is recorded in `RefreshReport@Context` or Work-bound audit.
 
-Use an applicable ordinary queue-order rule when it already settles the scheduling choice. If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it; missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
+Use an applicable ordinary queue-order rule when it already settles the scheduling choice. Where the order is still open, work back from when each affected result is needed. Allow time for review, correction and delivery. A shared step may serve several uses. Try a step that is ready to start. Allow for the resources it would use and check which obligations can still be met. With a short list of possible next steps, try each in turn, including waiting when it can help. For a guarantee, choose one move for all cases the scheduler cannot yet distinguish. Apply the same test after each possible report or delay, checking that all obligations can be met in time (A.10.1 §4.4, C.44 §4.5). If a needed priority or budget rule is missing, resolve that choice under its governing authority before the plan relies on it. Missing required policy pins remain a blocker. A heuristic supplies no policy merely by appearing in a queue.
 
 ### G.11:5 - Archetypal Grounding — System and Episteme (informative)
 
 **`U.System` illustration — Safety-critical maintenance loop (pump and calibration).**
-Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Compare the old and new acceptance clauses under G.4. Where do the changes apply? Plan the reviews and report what was done. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
+Vibration sensors show drift and a new calibration standard appears. Which inspection decisions need review? Check the drift against sensor tolerances and trace the decisions relying on affected readings. Check which acceptance clauses, if any, change under G.4 and where the new standard applies. Which earlier conclusions still hold? Plan any reviews still needed and report what was done when due. The responsible publisher withdraws thresholds only for uses where they have been superseded and issues notices with continuity references.
 
 **`U.Episteme` illustration — Living review and benchmark pack (claims and parity).**
 A claim sheet behind a shipped SoTA pack changes (new evidence, retraction, or revised measurement definition). Calibration evidence changes, potentially affecting a bounded-use claim or a justified loss consequence. The maintainers identify which receiving uses depend on the changed row, retain matching results that remain supported, and use the canonical triggers to plan any needed targeted parity rerun. Re-shipping follows only when the publication needs the resulting change; a CL revision alone grants or withdraws no use.
@@ -386,13 +386,13 @@ Now suppose the maintainers have also agreed to check the source editions each q
 
 **Shared calibration, different branch outcomes.** Continue G.6:5.5's constructed case. A correction to calibration qualification K establishes that its uncertainty statement applies only in the low-vibration condition. P1 and P2 both consume K, and selection S uses their acceptance results; P3 uses another calibration. The complete affected scope includes P1, P2 and S, while P3 retains its independent basis.
 
-The inspection team checks the existing configuration records. The records show that M1 was obtained in the qualified condition, so the applicable measurement and acceptance rules preserve its supported result. M2 was obtained outside that condition; the old uncertainty statement cannot support V2 for the proposed use. Preserve the actual measurement history while returning its changed qualification to C.16 and the acceptance question to G.4.
+The inspection team checks the existing configuration records. The records show that M1 was obtained in the qualified condition, so the cited uncertainty statement still applies to M1. On the unchanged measurement and acceptance rules it still supports V1. M2 was obtained outside that condition; the old uncertainty statement cannot support V2 for the proposed use. Preserve the actual measurement history while returning its changed qualification to C.16 and the acceptance question to G.4.
 
-Reconsider S under G.5 because it used V2. For example, suppose the triage rule keeps all candidates with a supported positive acceptance finding and sets the rest aside. V1 supplies such a finding for the first candidate. Acceptance of the second remains unresolved. Retain the first candidate alone for this use. If the task instead calls for a comparison of both candidates and V2 is indispensable to it, the team cannot return that shortlist. Under G.5 §4.4b, return `AbstainOutcome` for the missing grounds, or `EscalationOutcome` if the case warrants a specified decision or inquiry by another party.
+Reconsider S under G.5 because it used V2. For example, suppose the triage rule keeps all candidates with a supported positive acceptance finding and sets the rest aside. V1 supplies such a finding for the first candidate. Acceptance of the second remains unresolved. Retain the first candidate alone for this use. If the task instead calls for a comparison that requires V2, report what can still be compared and what remains open. If a G.5 selection depends on that missing comparison, the team cannot deliver the triage shortlist in its place. Under G.5 §4.4b, return `AbstainOutcome` for the missing grounds, or `EscalationOutcome` if the case warrants a specified decision or inquiry by another party.
 
 For a later decision that requires V2, the team compares using a qualified independent measurement already available, obtaining a new calibration or measurement, narrowing the planned use and deferring it.
 
-In this case, an available independent measurement covers the required conditions and its assessment fits the decision window; a full repeat campaign would arrive too late and adds no needed coverage. The team selects assessment of that measurement under the subject rules. If the assessment settles acceptance either way, reconsider S with that verdict. If acceptance remains unresolved, keep the shortlist for triage alone and defer or escalate the decision that needs V2. Record a new observation or performed refresh only when it occurs; the plan and the available measurement remain distinct.
+In this case, an available independent measurement covers the required conditions and its assessment fits the decision window; a full repeat campaign would arrive too late and adds no needed coverage. The team selects assessment of that measurement under the subject rules. If the assessment settles acceptance either way, reconsider S with that verdict. If acceptance remains unresolved, keep the shortlist for triage alone. Report what still prevents the decision that requires V2. Defer or escalate only when warranted and permitted. Record a new observation or performed refresh only when it occurs; the plan and the available measurement remain distinct.
 
 ### G.11:6 - Bias-Annotation (informative)
 
@@ -410,12 +410,12 @@ In this case, an available independent measurement covers the required condition
 | **CC‑G11.1 (Slice-scoped planning).** | A `RefreshPlan@Context` **SHALL** give the canonical `RSCRTriggerKindId` for each cause. Include all affected `PathSliceId` and `PatternScopeId` references under §4.3.2. Account for shared premises and combining uses. Justify any larger execution unit separately. | Check both omitted uses and unnecessary work. |
 | **CC‑G11.2 (Edition discipline; QD and OEE wiring).**     | When QD, OEE, or both are active, a conforming `RefreshPlan@Context` and `RefreshReport@Context` **SHALL** satisfy the required pin, edition, and policy wiring of the applicable extension blocks: `G.11:Ext.QDRefreshWiring`, `G.11:Ext.OEERefreshWiring`, or both. **`.edition` SHALL apply only on `…Ref`.** Missing required pins **SHALL** block publication. | Keeps replayability strict while keeping method-specific pin lists inside the applicable extension blocks.                  |
 | **CC‑G11.3 (Telemetry-metric admissibility).** | A refresh **SHALL** retain the metrics and pins required by the applicable subject method and receiving contract. Any Q, D, QD-score, coverage or regret it publishes **SHALL** be published as telemetry metrics, and any published IlluminationSummary as a telemetry summary. These values **SHALL** be excluded from dominance unless a CAL policy explicitly promotes them, and the promoting policy id **SHALL** be recorded in SCR-visible evidence bindings through the cited subject patterns. | Preserves required telemetry and prevents covert scalarisation. |
-| **CC‑G11.4 (Bridge penalties).** | Any refresh reacting to a sense or kind correspondence change or to a change in an independently governed plane relation **SHALL** satisfy `CC‑GCORE‑PEN‑1`. It **SHALL** preserve the obtaining relation under its direct governor, cited calibration basis and losses, and the separate receiving-use and reliance claims consumed by the refreshed result. It **SHALL** publish the `CL`, `CL^k`, `CL^plane` values and policy/model pins required by the actual calibration or receiving use, including any required `Φ`, `Ψ` and `Φ_plane` policy ids. Any numerical assurance penalty **SHALL** satisfy the model applicability and declared-result conditions of `CC‑GCORE‑PEN‑1`. | Keeps the actual relation, calibration and assurance grounds recoverable during refresh. |
+| **CC‑G11.4 (Bridge penalties).** | Any refresh reacting to a sense or kind correspondence change or to a change in an independently governed plane relation **SHALL** satisfy `CC‑GCORE‑PEN‑1`. It **SHALL** check each affected relation under its own governing rule. For each relation relied on, it **SHALL** cite the established relation, any applicable calibration basis and losses, and the separate receiving-use and reliance claims consumed by the refreshed result. It **SHALL** publish the `CL`, `CL^k`, `CL^plane` values and policy/model pins required by the actual calibration or receiving use, including any required `Φ`, `Ψ` and `Φ_plane` policy ids. Any numerical assurance penalty **SHALL** satisfy the model applicability and declared-result conditions of `CC‑GCORE‑PEN‑1`. | Keeps the actual relation, calibration and assurance grounds recoverable during refresh. |
 | **CC‑G11.5 (Selector invariants).** | Re‑selection or a set or archive update **SHALL** satisfy `CC‑GCORE‑SET‑1` and cite its governing definition. For G.5 preserve the declared outcome, including the set kind, handoff, abstention or escalation. If the operation uses a comparator, cite the admitted edition and disclose any change in comparison basis. | Keeps the meaning of the outcome and any ordering. |
 | **CC‑G11.6 (Crossing visibility).** | Refresh actions that touch cross-context reuse **SHALL** satisfy `CC‑GCORE‑CROSS‑1` under the obtaining relation's direct governor, retaining its relation reference and the separate receiving-use and reliance grounds required by that governor. An independently governed E.18 flow crossing or A.21 gate that consumes the refreshed content **SHALL** retain its required harness, pins, lexical constraints and lane checks. Missing required grounds or pins **SHALL** block the affected publication. | Makes reuse and actual flow crossings or gates checkable under their own requirements. |
-| **CC‑G11.7 (Use-qualified currentness).** | A freshness or decay trigger SHALL be interpreted under B.3.4 for the claim, use and affected dependencies. Retain adequate support. The trigger alone imposes no refresh, deprecation, waiver, WorkPlan or omission certificate. Identify what still calls for review or performance under the applicable terms. Verify the authority, scope and effect of an exception before relying on it. A later recipient SHALL receive the minimum action-changing limitation or reason with the result or publication. Publish `DeprecationNotice@Context` only for actual deprecation. | Keeps warnings useful and distinguishes a supported conclusion from fulfilment of a review undertaking. |
+| **CC‑G11.7 (Use-qualified currentness).** | A freshness or decay trigger SHALL be interpreted under B.3.4 for the claim, use and affected dependencies. Retain adequate support. The trigger alone imposes no refresh, deprecation, waiver, WorkPlan or omission certificate. Identify what still calls for review or performance under the applicable terms. Verify the authority, scope and effect of an exception before relying on it. A later recipient SHALL receive the limitations and reasons needed for the conclusion, its justification or the action with the result or publication. Publish `DeprecationNotice@Context` only for actual deprecation. | Keeps warnings useful and distinguishes a supported conclusion from fulfilment of a review undertaking. |
 | **CC‑G11.8 (No default smuggling).**                  | A conforming `G.11` refresh artefact **SHALL NOT** introduce new defaults for `PortfolioMode`, dominance, Γ-fold, or guard behavior. If orchestrated steps rely on defaults, the artefact **SHALL** cite each default's governing definition through `G.Core.DefaultGoverningDefinitionIndex` and the applicable subject patterns rather than restating defaults inside `G.11`.                                                                                                                                            | Protects default definition-citation discipline under orchestration pressure.                                                     |
-| **CC‑G11.9 (Targeted RSCR before republication).** | Before changed refresh content is republished downstream, run or cite the required targeted RSCR or regression check for its affected scope. Keep the reference in the existing result/publication or corresponding `RefreshReport@Context`. Reuse a current matching result for unchanged content; no new execution report is required solely to repeat that reference. A missing required check retains the applicable `degrade` or `abstain` outcome under its governing policy. | Keeps actual republication checks while separating their evidence from unnecessary repeated work. |
+| **CC‑G11.9 (Targeted RSCR before republication).** | Before changed refresh content is republished downstream, run or cite the required targeted RSCR or regression check for its affected scope. Keep the reference in the existing result/publication or corresponding `RefreshReport@Context`. Reuse a current matching result for unchanged content; no new execution report is required solely to repeat that reference. Keep any `degrade` or `abstain` guard outcome for a missing required check. An A.21 gate applies its own profile to the missing check, which may require `block`. Neither outcome supplies the check required for republication. | Keeps actual republication checks while separating their evidence from unnecessary repeated work. |
 | **CC-G11.10 (Causal-use refresh sentinels).**          | When a refreshed publication or output consumes `C.28`, a conforming `RefreshPlan@Context` **SHALL** include causal-use sentinel payload distinctions when sampling, changes in the data, transport endpoints, counterfactual realizability, counterfactual-data identification and bounding, target-trial reporting, causal fairness, causal representation validation, off-policy and causal-RL evaluation, or simulation validation can change supported use, unsupported use, support verdict, assurance, parity, or downstream selection. | Keeps moving causal SoTA from silently invalidating shipped causal-use results while preserving `G.Core` trigger governance. |
 | **CC-G11.11 (Relation-derivation dependency refresh).** | When a reused `A.6.RCD` predicate definition or admitted derived relation kind depends on base definitions, a named substrate edition, an authorized derivation operation, or an applicability scope, the refresh plan **SHALL** pin those dependencies and reopen the affected derivation and dependent uses when one changes. The plan uses existing canonical trigger kinds; it does not mint a relation-specific trigger kind. | Prevents a once-valid derivation from surviving a changed semantic or substrate basis. |
 
@@ -428,7 +428,7 @@ In this case, an available independent measurement covers the required condition
 | **Alias-as-semantics**             | `T*` labels are treated as meaning                                | Trigger meaning fragments; regressions become untestable | Dock aliases through `G.Core.TriggerAliasMap.G11`; record canonical ids               |
 | **Silent crossing during refresh** | Cross-context or plane reuse lacks required relation/use/reliance grounds, or an actual flow crossing or gate lacks required visibility pins. | The reuse or crossing cannot be checked against its governing rule. | Restore the missing grounds; apply E.18/A.21 harnesses to independently governed flow crossings or gates. Block the affected publication when required grounds or pins are missing (CC‑G11.6). |
 | **Default smuggling**              | Refresh introduces “helpful” default dominance or `PortfolioMode` behavior | Competing defaults appear; downstream arguments drift    | Cite governing definitions through `G.Core.DefaultGoverningDefinitionIndex` (CC‑G11.8)                              |
-| **Lost currentness warning** | A later recipient relies beyond the supported condition or window because the changed limitation was omitted. | The old result can no longer support that receiving use. | Keep the minimum useful warning or decision with the existing result; use a deprecation notice only for actual deprecation. An unchanged immediate use needs no skip-refresh record (CC‑G11.7). |
+| **Lost currentness warning** | A later recipient relies beyond the supported condition or window because the changed limitation was omitted. | The old result can no longer support that receiving use. | Keep the warning or reason needed for the later use with the existing result. Issue a deprecation notice only for actual deprecation. An unchanged immediate use needs no skip-refresh record (CC‑G11.7). |
 
 ### G.11:9 - Consequences (informative)
 
@@ -449,11 +449,11 @@ G.6 makes a cited basis and its paths recoverable; G.11 connects the affected re
 
 Each entry follows: **claim → practice → source → alignment → adoption status**.
 
-**0. QD currentness requires visible survey support.**
+**0. Which survey supports a claim about current QD practice?**
    Practice: current QD work is surveyed as approaches, applications, and challenges, with archive, diversity, descriptor, and evaluator-currentness concerns still live.
    Source: `A survey on Quality-Diversity optimization: Approaches, applications, and challenges`, Swarm and Evolutionary Computation 2026, DOI `10.1016/j.swevo.2025.102240`.
    Alignment: `RefreshCurrentnessLine@Context` may name selected set, `Front`, `Q-front`, `ExplorationArchive`, `Archive`, portfolio lineage, descriptor or distance edition, and path-slice scope, while `C.18`, `C.19`, and `G.5` keep archive, pool, and selected-set meanings.
-   Adoption: **Adopt and bound** (survey support changes refresh currentness fields and boundaries; it is not the governing ontology source).
+   Adoption: **Adopt and bound** (cite the survey for the practice claim it supports. Assess a particular archive or comparison under its own rules).
 
 **0a. Open-ended engineering outputs need source and evaluator currentness.**
    Practice: self-improving-agent, AlphaEvolve-style, and DeepEvolve-style lines use generated variants, external knowledge, evaluators, tests, archives, and empirical validation.

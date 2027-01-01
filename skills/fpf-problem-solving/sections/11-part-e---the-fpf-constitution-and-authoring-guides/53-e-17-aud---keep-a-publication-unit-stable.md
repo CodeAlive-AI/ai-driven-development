@@ -71,8 +71,8 @@ Check whether the reader can recover:
 
 If the publication unit changes any of those four without saying so, its interpretation has shifted, however polished the sentences look.
 
-#### E.17.AUD:4.2 - Publication-unit stability vs whole-unit requirement
-**Ordinary result.** Choose one of the following responses.
+#### E.17.AUD:4.2 - When to check the whole publication unit
+**Ordinary result.** Choose a response according to what the reader can establish and what still blocks their use. Check the whole unit when resolving a local phrase still leaves it unclear what the unit is about, what it says or where its use ends.
 - `stable for current use` when this reading settles the interpretation the reader needs,
 - `local lexical-head repair`: apply `E.17.AUD.LHR` to the overloaded head;
 - `whole-unit stabilization`: apply `E.17.AUD.OOTD` to the unit;
@@ -145,7 +145,7 @@ Working rule:
 
 #### E.17.AUD:4.8 - Keep a needed model or rationale visible
 
-If the reading depends on a model or rationale, provide its needed part here or direct the reader to a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
+Follow the reader’s question through the passage. Where a conclusion depends on a model or rationale, look for the premises and the rule that links them to the conclusion. What does each entry describe and what justifies it? For example, a list might give the responses a catalog is permitted to send, those its implementation can send or those recorded in a test. Check the applicable agreement, implementation or test records for the claim at issue. Give the needed model, interpretation and reasoning here or through a source accessible in time. Use a fuller publication or neighboring pattern when the unit cannot carry the explanation.
 
 #### E.17.AUD:4.9 - Keep stronger claims separate
 
@@ -172,7 +172,7 @@ A comparison sheet already keeps one stable primary subject and one clear outsid
 
 #### E.17.AUD:5.4 - Explanation-laundering case
 
-An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when explanation-class ambiguity still changes the next action.
+An onboarding explainer starts from one stable source-pinned note, but then the simplified prose begins to sound like canonical assurance or policy. The publication unit may still be readable, yet its main problem has shifted from unit stability to explanation use. Use `E.17.EFP`'s simpler source-linked boundary sentence first; instantiate `ExplanationFaithfulnessProfile` only when ambiguity about the class still affects what the reader can conclude or do.
 
 #### E.17.AUD:5.5 - Downstream decision and reliance case
 

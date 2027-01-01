@@ -35,9 +35,9 @@ Frame the requested strategic question at the smallest scope that retains the co
 
 #### STR.1:4.1 - Begin with the consequential change
 
-Ask what has become difficult, newly possible or no longer credible. Connect the concern to a result for its beneficiary, such as continuing reliable inspection, entering a new customer relationship, sustaining access to a public service or protecting a person's livelihood while developing a new practice.
+Ask what has become difficult, newly possible or no longer credible. For a broad request, trace the work the participants do now to what they or others obtain from it. Compare that result with what those involved want to secure or improve. If a change has been reported, check how it could help or hinder them. With only a new means, try STR.17 §4.2 to find a possible use. Connect the concern to a result for its beneficiary, such as continuing reliable inspection, entering a new customer relationship, sustaining access to a public service or protecting a person's livelihood while developing a new practice.
 
-Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Preserve the fact while keeping more than one response available.
+Separate the observation from its interpretation. “Our inspection price has fallen” can be a supplied fact. “Therefore we should sell an integrated service” is already a proposed response. Keep the observation. If the direction is still open, what would recipients gain or lose if we continued as we are? Could different support for the present work restore what they need (§4.2)?
 
 Identify the kind of concern. An actual loss of the ability to serve a customer differs from a forecast of that loss or an opportunity to serve a different customer. Where the choice is unresolved, establish whether the difficulty is present or prospective. This distinction determines whether the next answer should address an existing difficulty, a possible future or a newly available contribution.
 
@@ -47,13 +47,13 @@ When a choice is pending, identify the consequence of delaying it. A real deadli
 
 Identify the subject whose contribution or direction is in question. It may be a person, an organization or part of one, a partnership, or a product or platform whose provision may change. If participants use the same word but it is unclear whether their accounts concern the same object, establish what each expression refers to, what identifies that object and what would count as its completion or change before treating their accounts as views of one subject. Resolve the distinction when it affects the answer or the grounds for the choice. A product's design can change while the organization remains able to supply its existing service; conversely, an unchanged product may require a different organization capability.
 
-When considering a next-day repair service, the dispatcher may report a customer visit complete once the journey ends, while the customer needs the equipment restored. Before relying on that completion report, distinguish the journey from the repair and use the result the promised service requires.
+When considering a next-day repair service, the dispatcher may report a customer visit complete once the journey ends, while the customer needs the equipment restored. Check what triggers the entry and what the promised service requires. If the entry marks the end of the journey, look for evidence of restored operation at the customer’s site before reporting a completed repair.
 
 Distinguish that subject from the means and participants whose development it may need. A more changeable product may still wait months for organizational approval; a trained specialist may still lack access or support. Ask which contribution or working condition limits the proposed direction. A small change in support for existing work may be sufficient.
 
-Start from the strategic subject and the decision the recipient has to make. Follow a dependency across the proposed boundary when its conditions could change that decision or its grounds. A supplier can itself depend on another provider, or several branches can rely on one contribution. Follow those relations as far as the question requires. An effective grant or a common constraint may already settle the question. Keep the subject whose direction is at issue distinct from the systems, work and methods on which it depends.
+Start from the strategic subject and the question the recipient needs answered. Follow a dependency across the proposed boundary when its conditions could change the answer, its grounds or the decision. A supplier can itself depend on another provider, or several branches can rely on one contribution. Follow those relations as far as the question requires. An effective grant or a common constraint may already settle the question. Keep the subject whose direction is at issue distinct from the systems, work and methods on which it depends.
 
-At a given composition scale, decide which differences the model must retain to distinguish the available directions and their grounds. Enlarge the inquiry to a whole, its constituents or their interaction when a conclusion depends on how contributions combine. A provider can be outside the enterprise and still determine what the enterprise can deliver. Tracing that dependency does not make the provider a constituent. The same subject can need a different model for another question.
+For the same service, team or undertaking, try two situations the account describes alike. Vary something it leaves out, such as access to the only repair crew. If the choice of direction or its grounds change, retain that difference in the model. Enlarge the inquiry to a whole, its constituents or their interaction when a conclusion depends on how contributions combine. A provider can be outside the enterprise and still determine what the enterprise can deliver. Tracing that dependency does not make the provider a constituent. The same subject can need a different model for another question.
 
 Where System identity or its boundary is unresolved, FPF A.1.SCR supplies the System-question recovery. An organizational chart, a product name or a strategy document is not enough to settle that identity. When the subject is already unambiguous, continue with that identification.
 
@@ -69,7 +69,7 @@ Reuse a sufficient decision-support engagement frame supplied through PSDA.11. S
 
 #### STR.1:4.4 - Fix a useful horizon and boundary
 
-State the horizon over which consequences will be compared and the point by which the next answer is needed. These times can differ. A four-day preparation can serve a twelve-month direction question.
+Use the period the recipient asks about. If it is open, follow the proposed commitments through delivery, recovery and any later cost or benefit that could change the comparison. Agree how far to compare and flag consequences left outside. Work back from expiring options and obligations to find when the next answer is needed. These times can differ. A four-day preparation can serve a twelve-month direction question.
 
 Keep the relevant times in view together: current use, the change being prepared and development of the people or means needed for later changes. They need not occur in sequence. An organization can continue service while improving one enabling condition; the frame should expose the conflict when both require the same performers at the same time.
 
@@ -132,7 +132,7 @@ A completed frame identifies any comparison still needed.
 
 ### STR.1:8 - Common Anti-Patterns and How to Avoid Them
 
-**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. Recover the contribution sought and retain a serious alternative. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
+**The preferred initiative becomes the problem statement.** A team is asked how to launch a service before anyone has compared that direction. If the direction is open, ask what users need to be able to do. Could different support for current work enable that? Keep serious alternatives open and use STR.5 if you need to develop one. If the direction has already been selected on a sufficient basis, state that basis and work on the remaining commitment question.
 
 **The document becomes the strategic subject.** Reorganizing a strategy deck can improve communication while leaving the organizational choice unresolved. Name what will change for the organization or its beneficiaries.
 

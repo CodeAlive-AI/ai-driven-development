@@ -63,15 +63,17 @@ Choose a repair that answers the found gap. An explanation, demonstration, pract
 
 Determine which understanding the corporate participant must retain and which operation can be supplied by others. A director may receive specialist analysis while needing to recognize its assumptions and exercise the judgement assigned to the director. The governing rules determine which contributions may be supplied by others and which participation or decision duties the holder must perform.
 
-Use the relevant capability-development or explanation method when acquisition is needed. Preserve enough of the reasoning and conditions for the receiving use. A participant who must adapt a method needs more than a completed answer to copy.
+Use the relevant capability-development or explanation method when acquisition is needed. Show how to reconstruct the reasoning in the participant’s own work. For a review of advice, work back from the proposed decision to the facts it assumes and show how to check them against the underlying records. If participants must adapt the method, trace a step to the fact, power or contribution it relies on (CGOV.16 §4.4). In a practice case, vary that premise so the step needs fresh grounds or a different course of action. Let participants find what to reconsider before showing them your answer (C.36.RP §4.2).
 
 When the method itself must change, CGOV.15 helps compare and maintain the alternatives. When the governing arrangement must change, use CGOV.14. A known repair within existing powers can proceed without another corporate act. If an act is required, use its applicable procedure.
 
-C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Preserve applicable duties while limiting optional inquiry to the decision it can change.
+C.11.DUA governs additional inquiry. Include the effort of access, confidentiality arrangements, performance, interpretation and displaced corporate work when deciding whether a proposed study is worth doing. Meet applicable duties. For optional inquiry, ask what the answer could change in the account of the practice, the decision or the grounds for either.
 
 #### CGOV.17:4.5 - Carry the contribution into receiving work
 
-For an undertaking to make support available, establish that participants can obtain capable help when needed. For a requested contribution to a particular matter, establish that the agreed analysis, answer or other work reached the recipient as promised. For an assignment to put the practice into use, trace its use in the receiving matter. Give participants the information and participation conditions needed for that work.
+For an undertaking to make support available, establish that participants can obtain capable help when needed. For a requested contribution to a particular matter, establish that the agreed analysis, answer or other work reached the recipient as promised. For an assignment to put the practice into use, trace its use in the receiving matter. Work back from the act to the information, access and eligibility each participant needs by then. Use the permitted routes to supply what is missing or report whose participation remains blocked (CGOV.7–CGOV.8).
+
+As soon as a gap becomes apparent, identify the matters that depend on the missing contribution. Include matters already decided without it. Which contributions can we [secure together by their respective deadlines](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md#cgov543---make-membership-and-support-workable)? If information is missing, who could provide it by [another permitted means](18-cgov-8---provide-corporate-information-under-applicable-righ.md#cgov843---resolve-access-and-confidentiality-together)? [Check what reached each recipient](18-cgov-8---provide-corporate-information-under-applicable-righ.md#cgov844---provide-the-information-and-establish-the-relevant-completion). Establish what remains due in each matter and what the governing rules require if a deadline has passed (§5.2).
 
 Observe the contribution relevant to the original difficulty. Can newcomers recover the assumption and use it in deliberation? Does an exception reach a participant able to respond? Does an eligible participant take part in the collective act? For a claim about the whole course of a matter, link the contributions to that matter. If an authenticated outcome already settles the commission, stop at that outcome.
 
@@ -95,7 +97,7 @@ This is a constructed case. CairnCo appoints three new directors. Its rules requ
 
 The board's guide instructs readers to identify assumptions that could change an investment judgement. An outgoing director usually did this aloud. New directors can repeat the instruction but, in an induction case, do not connect a proposed facility's first deliveries with the expiry of the customer's current contract.
 
-The chair marks the first delivery after the contract expires. Without renewal, which forecast sales would need another buyer? Could losing them change the decision? The directors see how the chair finds the assumption and asks the analyst to estimate its effect. They try that reasoning on a different proposal with the analyst available for calculations.
+The chair starts with the sales used to justify the investment. Matching the planned deliveries to the dates the contract covers, the chair marks the first delivery after expiry. The chair checks which sales depend on renewal and which have other support. Could losing the sales that depend on renewal change the decision? Could other orders replace them in time? The directors see how the chair finds the assumption and asks the analyst to estimate its effect. They try that reasoning on a different proposal with the analyst available for calculations.
 
 In the next board matter, the directors identify that the forecast relies on renewal of an unconfirmed customer contract. They ask for the consequence of non-renewal and use the analyst's answer in deliberation. The board makes its decision under the existing procedure.
 
@@ -133,10 +135,10 @@ Continuity can protect valuable practice or exclusionary habits. Compare whose c
 | Failure in the situation | Repair |
 | --- | --- |
 | Training attendance is used as evidence that directors can use the method. | Examine the operation in the receiving work when that claim matters. |
-| A capability problem is assumed while the necessary information is inaccessible. | Restore the information contribution. |
+| A capability problem is assumed while the necessary information is inaccessible. | Check which matters are at risk, went unheard or were decided without that information. Who can provide timely access or supply the information another permitted way (§4.5)? |
 | A specialist's competent analysis is treated as the director's required judgement. | Preserve the supplied analysis and the director's separate participation. |
 | A code revision is reported as adoption across the profession. | Distinguish publication, distribution and the uses observed. |
-| Every continuity problem starts a whole-company culture programme. | Locate the missing contribution and make the smallest sufficient repair. |
+| Every continuity problem starts a whole-company culture programme. | Find where the practice broke down. Identify the matters already affected. Where you are responsible for restoring the practice, use a sufficient local remedy within your powers if one is available (§§4.3–5). |
 
 ### CGOV.17:9 - Consequences
 

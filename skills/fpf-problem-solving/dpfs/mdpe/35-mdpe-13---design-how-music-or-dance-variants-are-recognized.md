@@ -85,13 +85,13 @@ Specify the details that determine the scope of the answer.
 - the participants and affected parties whose encounter, recognition, choice, safety, access, or later practice matters; and
 - The historical question, practical use or design decision the account or comparison should address.
 
-For example, a festival team may ask how its battle, social floor, workshops and short clips treat the same Urban Kiz variants. A clip can show a large movement clearly while a partner needs to feel the timing of recovery. A comparison can identify which qualities each setting makes available. If the team is choosing a festival design, these findings inform its decision.
+If the question spans several settings, compare the same variants across them. Which qualities can the people in each setting perceive and use? What might a selection in one setting leave out of the others (§4.1)?
 
 If the practice boundary needs clarification, use MDPE.8. If the commission requires new candidate forms, MDPE.9 can help develop them. For existing variants, use the evidence that they were encountered, distinguished or valued when the question makes that claim.
 
 #### MDPE.13:3.2 - Describe the arrangement using the views the question needs
 
-Use the views that bear on the question. One record may suffice for a question about a rule. An explanation of how repeated selection affected teaching may require several perspectives and observations across occasions.
+For a question about selection, follow a variant from the way participants could encounter it, such as an invitation or a public showing, through what each could see, hear or feel to what they could select. Match admission records, recordings and judgements to the same showing where one finding relies on the others. Use the views that bear on the question. One record may suffice for a question about a rule. An explanation of how repeated selection affected teaching may require several perspectives and observations across occasions.
 
 | View | Show | Question answered |
 | --- | --- | --- |
@@ -107,7 +107,7 @@ A scoring rule, syllabus, policy, event page or model can establish what an arra
 
 #### MDPE.13:3.3 - Examine how selection may affect later practice
 
-For a consequential selection or visibility rule, ask what it encourages and what a participant might change in response. Use evidence from the relevant work to establish what changed. To attribute that change to the rule, examine evidence that distinguishes its influence from other plausible causes.
+To suggest how a selection or visibility rule might affect later practice, follow a variant through selection (§3.4). What could a participant learn from the rule or its outcome in time to change their next contribution? Try changing a feature they control and check what the rule would then admit, reward or show. Could the rule alone change what reaches the audience with the same work on offer? Use evidence from the relevant work to establish what changed. To attribute that change to the rule, examine evidence that distinguishes its influence from other plausible causes.
 
 Examples of **feedback hypotheses** include:
 
@@ -121,7 +121,11 @@ For a consequential feedback hypothesis, identify the affected participant, tech
 
 #### MDPE.13:3.4 - Compare existing alternatives or develop a different design
 
-For an existing comparison, establish whether there is a consequential difference in who recognizes or chooses, what evidence matters, how access is allocated, which variants remain available, or how feedback and appeals work. To design another alternative, follow one variant from presentation to selection. Change who encounters it, what they can see or hear, or how their assessment affects the decision.
+For an existing comparison, establish whether there is a consequential difference in who recognizes or chooses, what evidence matters, how access is allocated, which variants remain available, or how feedback and appeals work.
+
+**Which alternatives never reach the chooser?** To design another arrangement, follow a variant from its first possible offer to the choice. Try changing who encounters it, what they can see or hear, or the weight their assessment carries. Who could offer it, gain admission, present the relevant feature and have it considered? Work back from the comparison the chooser needs. Does each route admit a performance in which that difference can be recognised? Find the first condition that can exclude a variant. If admission requires judging a feature that only a performance can reveal, try giving performers a chance to show it before selection. A partner may need to dance with them to judge it. If the variant gets through but disappears from consideration, follow the judgement into the final choice. Check which rules, rights and commitments apply along the changed route, from the first offer through admission, selection and any appeal. Check how the change would affect the other purposes of the selection and whose opportunity it would displace.
+
+**What must survive selection?** To present a single work, one suitable performance can suffice. To teach a choice, identify what the learner must decide. For a choice among interpretations, can the class try different ways of playing the same passage and hear how each shapes the phrase or leaves room for another player? To teach when to change a response, take a passage where it works. Vary the partner’s timing, space or another condition it needs. Try to make the old response fail while another still works. If both passages admit one answer, they may teach that common option. If the lesson requires switching, vary the condition further or try a different passage. Check what the performer can tell before committing (MDPE.3 §2.6). Keep a contrasting passage or arrange for a performer to supply the variation live. Try substituting another selection. What could the next class still decide for itself? If the chosen material will seed later performances, follow what recipients actually see, adopt, alter and in turn offer to others ([MDPE.17 §3.6](37-mdpe-17---design-and-test-transmission-of-a-music-or-dance-m.md#mdpe1736---identify-the-receiving-method-and-its-possible-use)).
 
 Examples of **arrangement families** include:
 
@@ -149,13 +153,13 @@ If the comparison answers the question, report what it establishes, including an
 - Any consequential uncertainty and observations, existing or proposed, that could affect the choice, with the period those observations need to cover.
 - Conditions for implementation, reversal or reconsideration where those actions are at issue.
 
-A historical account is complete when it answers the question about the rules, choices or effects under investigation, or states what the evidence leaves open. A design can be delivered with its requirements, trade-offs and remaining uncertainty. Identify the holder of authority for any decision to adopt it. When implementation is commissioned, use the relevant event, teaching, judging, platform, publication or community practice. Establish actual recognition, selection, transmission, retention or loss with evidence of those outcomes.
+A historical account is complete when it answers the question about the rules, choices or effects under investigation, or states what the evidence leaves open. For a design, explain who would have a chance to present, recognise and select the variants, what participants would have to provide, which rules would apply, the trade-offs and what remains uncertain. Identify the holder of authority for any decision to adopt it. When implementation is commissioned, use the relevant event, teaching, judging, platform, publication or community practice. Establish actual recognition, selection, transmission, retention or loss with evidence of those outcomes.
 
 ### MDPE.13:4 - Worked Cases
 
 #### MDPE.13:4.1 - A social-dance festival separates battle, floor, teaching, and media uses
 
-In this constructed case, a festival's battle jury and short-video publication make large, front-facing distinctions easy to judge. Partners on the social floor need timing, comfortable contact, traffic awareness, consent and recoverability. Teachers also need material that can be taught during a workshop. A battle ranking cannot answer all four uses.
+In this constructed case the festival team follows the same Urban Kiz variants from the battle and social floor to workshops and clips (§3.1). A partner needs to feel the timing of recovery. The festival's battle jury and short-video publication make large, front-facing distinctions easy to judge. Partners on the social floor need timing, comfortable contact, traffic awareness, consent and recoverability. Teachers also need material that can be taught during a workshop. A battle ranking cannot answer all four uses.
 
 For the same festival, the team compares three feasible arrangements:
 
@@ -166,6 +170,8 @@ For the same festival, the team compares three feasible arrangements:
 The director already handles admission, programme fit, conflicts of interest and participant appeals. This first option costs least and can suffice when earlier class observations and partner reports cover the proposed material. Here two unfamiliar variants lack those reports. A third has a slow joint recovery that neither a short battle nor the proposed floor task can show. These gaps justify comparing the other arrangements. Whether any variant merits a place is a separate decision.
 
 The team chooses the third arrangement for this festival. Four experienced partners accept the floor task and briefing, and their teaching duties are scheduled at other times. The twenty-minute task takes time from open social dancing. The ten-minute demonstrations take time from battle finals. The team accepts the thirty-minute displacement to obtain a partner comparison and let people encounter variants the other formats cannot show. Consent and safe participation are required. The non-ranked time offers neither a competition rank nor a teaching qualification.
+
+To allocate places in the floor task, the director accepts requests describing the proposed interaction and the conditions for taking part. The rotating partners can then report on the actual recovery before workshop selection. If admission to the task already required a partner’s report on the variant, neither unfamiliar variant could enter.
 
 Ask which timing and recovery differences the partners could judge beyond the existing evidence. Compare reports, refusals, lost practice time, access and workshop choices. If class reports suffice for partnering, restore twenty minutes of dancing and retain ten for the slow recovery if it still needs showing. If the floor task informs selection but the demonstrations miss that recovery, keep the task and change or drop those places. Attendance alone leaves visibility open. Without the required partners, narrow or defer the comparison.
 
@@ -178,7 +184,7 @@ The team adopts non-exclusive descriptions of use. The dancer can contest a desc
 
 #### MDPE.13:4.2 - An Algorave programme protects live practice from one publication format
 
-The [Algorave guidelines](https://github.com/Algorave/guidelines/blob/master/README_en.md) help an organizer develop a programme and production brief. They cover a dance-event setting, sound, visibility of the algorithmic process, varied technologies, organization without a headliner, affordability, accessibility, conduct and community contact. These choices shape what can be encountered and selected. For a claim about a particular event, audience response or later retention, examine the corresponding evidence.
+The [Algorave guidelines](https://github.com/Algorave/guidelines/blob/24b2ad588f7f0110e8b7d5e3c57736e6056c4270/README_en.md) help an organizer develop a programme and production brief. They cover a dance-event setting, sound, varied technologies, programme diversity, affordability, accessibility, conduct and community contact. They recommend making algorithmic generation visible in most acts, leave room for performances without live coding or screen projection and discourage headliners. These choices shape what can be encountered and selected. For a claim about a particular event, audience response or later retention, examine the corresponding evidence.
 
 In a constructed local example, the organizer expects clips to favour immediately legible interfaces and brief musical events. They compare curator-only programming, a popularity ranking, rotating themes and a mix of curatorial feasibility checks with exploration places for different live-coding methods. They choose the mix for one event. Reserve a place for a live part that develops too slowly for a clip to reveal its form. Check that the venue and schedule can sustain it. In the programme and brief, the organizer specifies venue limits, performer needs, access, conduct, selection authority and how performances will be published. The organizer plans observations of audience discrimination and later changes in performer practice. The contribution here is to compare how the combined rules may affect which variants remain available. Use the event-programming method to produce the programme itself.
 
@@ -213,7 +219,7 @@ An expert estimate can help when direct evidence is unavailable. State who estim
 | --- | --- |
 | “The audience selected this style.” | Name the population, recognition or response task, actual local decision or distributed cultural relation, conditions, and evidence. |
 | “The algorithm decided what is valuable.” | Identify the recommendation system, rule, inputs and resulting order. Establish what, if anything, it could officially select and who set or used those criteria and whose access or opportunities the resulting order affected. A claim of artistic value also needs the relevant grounds. |
-| “The rubric makes the result objective.” | Identify the criteria and representation, the judges’ competence and authority, uncertainty or conflicts, and any qualities the task could not reveal. |
+| “The rubric makes the result objective.” | Take a difference the judges are to assess. Try varying it while holding the submitted view or the score fixed. Check what their criteria and evidence let them distinguish, their competence and authority, and any uncertainty or conflicts. |
 | “We published the variants, so diversity is preserved.” | Separate publication and access from later recognition, use, transmission, and retention. |
 | “The policy exists, so the arrangement is implemented.” | A published policy can establish what it says. To establish that its rule applied, check its authority, version and scope where those are in question. For actual operation, check evidence that the eligible parties, technical systems, access and feedback worked as claimed. |
 | “One committee, founder or platform governs the culture.” | Establish the actual choice and scope of influence. Investigate other arrangements, distributed uptake, contest or exit where the wider claim depends on them. |
@@ -238,7 +244,7 @@ FPF C.36 distinguishes generation, transmission, recognition, selection, retenti
 | A.22, C.30 and C.30.AD | Select the structures relevant to the question and describe the arrangement’s significant organization if an architecture account is needed. | Use evidence about the actual arrangement for a claim that it operated. A description can already settle what was specified. |
 | C.11 and C.28 | Compare formed options for a local choice or establish grounds for a consequential causal claim. | An authorized choice, the work of implementing it and selection across a population have separate evidence. |
 | MDPE.12 and MDPE.23 | Supply applicable observations or an assessment of recognition under the stated conditions. | Establish authority and any actual selection through the arrangement in question. |
-| [Algorave guidelines](https://github.com/Algorave/guidelines/blob/master/README_en.md) (consulted 25 August 2026) | Guide organizers in preparing a programme and brief covering setting, sound, visible processes, programme diversity, affordability, access, conduct and community contact. | Use local evidence for an event’s actual programme, performances or audience response. Later cultural continuation has its own scope. |
+| [Algorave guidelines](https://github.com/Algorave/guidelines/blob/24b2ad588f7f0110e8b7d5e3c57736e6056c4270/README_en.md) (consulted 25 August 2026) | Guide organizers in preparing a programme and brief covering setting, sound, ways to reveal processes, programme diversity, affordability, access, conduct and community contact. | Use local evidence for an event’s actual programme, performances or audience response. Later cultural continuation has its own scope. |
 | [Renata Peçanha on Brazilian Zouk](https://zoukology.com/renata-history/) and [Pavel Sobiray on Street Tango](https://tangonuevo.ru/stc7eng) (consulted 25 August 2026) | Peçanha describes experimentation and criticism in Brazilian Zouk. Sobiray’s programme describes his Street Tango teaching, and the published testimonials report selected participants’ experience and later use. | Attribute the account to its speaker and period. For prevalence, superiority, causal effect or authority beyond that case, obtain the evidence appropriate to that claim. |
 
 When the practice boundary, venue or platform, recognition task, participant population, authority or observed feedback changes, revisit the conclusion that depended on it. An unchanged account of what happened in the earlier period can remain usable.

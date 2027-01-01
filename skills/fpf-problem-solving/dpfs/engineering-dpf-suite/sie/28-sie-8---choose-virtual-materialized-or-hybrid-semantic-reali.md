@@ -35,18 +35,20 @@ When the choice is made from technology labels, these consequences remain hidden
 
 ### SIE.8:4 - Solution
 
-Use a decisive restriction when it settles whether a proposed arrangement can serve the contract. For an order asking for one workable design, establish that the chosen arrangement satisfies the relevant conditions for source access, rule execution, copied state, provenance, currentness, failure, protection, operation, recovery, exit and joint resource demand. When a preference is claimed, compare the serious alternatives on conditions that distinguish them for this use. Return a supported choice, sufficient rejection, worthwhile probe, or missing-input result for the named use.
+*What must reach the receiver, in which state and by when? Which inputs can we obtain then? Which could we prepare earlier? What could change in between? When would we have to stop or switch, and how would we know?*
+
+Use a decisive restriction when it settles whether a proposed arrangement can serve the contract. For an order asking for one workable design, establish that the chosen arrangement satisfies the relevant conditions for source access, rule execution, copied state, provenance, currentness, failure, protection, operation, recovery, exit and joint resource demand. For a claim of preference, compare the serious alternatives for the same use. Trace differences in the answers, delay, risk and burden to those affected. Use the agreed basis for weighing them or, if it is open, establish whose priorities would favour each option. Return a supported choice, sufficient rejection, worthwhile probe, or missing-input result for the named use.
 
 #### SIE.8:4.1 - Pattern-Use Unfolding
 
 1. **Fix the receiving result.** Reference the `SIE.1` answer, `SIE.7` rules, required source/identity/claim branches, and validation conditions that a successful candidate must preserve.
 2. **Apply decisive exclusions.** A known source prohibition or other sufficient condition can defeat an arrangement. Record the condition and evidence needed for that conclusion and stop developing the excluded alternative. If no serious candidate remains, return the bounded rejection or identify the missing result.
-3. **Develop the relevant realization.** For an order for one workable design, follow the virtual, materialized or hybrid branch below that supplies it, then check the complete design. For a comparative order, develop the alternatives needed to establish the claimed preference. For a virtual option, state source access, rule evaluation, pushdown or mediation, credentials, latency/availability behavior, provenance capture, and failure return.
-4. **Describe a serious materialized alternative.** When copying remains a candidate, state copied or derived state, snapshot identity, refresh/invalidation, storage and custody, source deletion/correction behavior, provenance, recovery, and exit.
-5. **Describe a hybrid where warranted.** Identify which permitted subset is materialized and which source-sensitive part remains virtual. State coherence, invalidation, and fallback behavior. Confirm permission for each subset selected for copying.
-6. **Check the chosen arrangement and explain any preference.** Use the conditions that can change the receiving result: freshness, latency, availability, access, protection, source authority, reproducibility, provenance, operability, recovery, cost, and semantic loss. Include concurrent source calls, shared credentials, trace, retries, support, and other demands within each applicable resource envelope. Every pair of contributions may fit a shared limit even when the demands of all the contributions together exceed it.
-7. **Examine relevant failure and change cases.** Use the source outages, corrections, access changes, mapping changes, stale or partial refresh, provenance loss, and recovery cases needed for the proposed conclusion. Earlier sufficient evidence can support a bounded rejection; a positive selection needs its load-bearing conditions.
-8. **Choose or identify worthwhile further work.** Select a supported arrangement, reject it, or return the missing result. Commission a discriminating probe only when its obtainable result can change the decision enough to justify its full burden and displaced work. Keep an unresolved comparison explicit when further inquiry is unavailable or not worthwhile. State the reasons for the disposition that its receiver needs.
+3. **Develop the relevant realization.** For an order for one workable design, follow the virtual, materialized or hybrid branch below that supplies it, then check the complete design. For a comparative order, develop the alternatives needed to establish the claimed preference. To try a virtual option, take one question from the agreed use. Trace what the reply must establish back through the mapping to the inputs still needed at query time. Use the source’s permitted operations to decide what it can select or calculate there and what a mediator must obtain and combine. Trace access, credentials, execution and delivery times, availability, provenance capture and the response to failure.
+4. **Describe a serious materialized alternative.** When copying remains a candidate, state copied or derived state, snapshot identity, refresh/invalidation, storage and custody, source deletion/correction behavior, provenance, recovery, and exit. If an input will arrive too late, work back to a permitted earlier snapshot and the dependencies it needs. What changes could invalidate it before use? Establish continued validity, provide a timely way to detect and handle those changes, or restrict what the recipient may conclude. To rely on a warning, [work back from when a safe alternative could still take effect](../../../sections/09-part-c---kernel-extension-specifications/55-c-27-rta---relate-the-timing-of-work-across-a-system-and-its.md#c27rta441---how-long-can-we-still-wait-for-a-report). Include the time to recognize the change and respond. Would a correction at the boundary still count? Who has to respond? For a guarantee, would the warning reach that person or service in time whenever a different action is required? For a [timeliness target over many requests](21-sie-1---bound-the-receiving-use-and-semantic-contract.md#sie141---pattern-use-unfolding), count the effects of late warnings under the agreed rule. If a change can escape detection, test the use with and without the change using the information available to that participant ([§5](28-sie-8---choose-virtual-materialized-or-hybrid-semantic-reali.md#sie85---archetypal-grounding---provider-availability-without-replication)). Include results already delivered or queued when the source changes. [Which evidence would still reach the desk?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1354---which-receipt-can-we-cite)
+5. **Describe a hybrid where warranted.** Try separating what must be read live from what can be prepared lawfully in advance and kept valid until use. Follow each mixed result back to its versions and effective dates. For example, a current quantity can still concern the wrong product if a stored correspondence expired. State coherence, invalidation, and fallback behavior. Confirm permission for each subset selected for copying.
+6. **Check the chosen arrangement and explain any preference.** Use the conditions that can change the receiving result: freshness, latency, availability, access, protection, source authority, reproducibility, provenance, operability, recovery, cost, and semantic loss. Include concurrent source calls, shared credentials, trace, retries, support, and other demands within each applicable resource envelope. Every pair of contributions may fit a shared limit even when the demands of all the contributions together exceed it. [Which requests count against the limit before the order is known?](33-sie-13---construct-a-semantic-integration-for-a-named-receiv.md#sie1345---compare-the-complete-arrangement-and-its-permitted-branches)
+7. **Examine relevant failure and change cases.** Use the source outages, corrections, access changes, mapping changes, stale or partial refresh, provenance loss, and recovery cases needed for the proposed conclusion. Existing evidence can suffice to exclude a proposal. For a positive choice, try the receiving task through those changes and failures. Check how the arrangement would meet any agreed terms in the cases they cover, including any duty to stop or report an incomplete result.
+8. **Choose or identify worthwhile further work.** Select a supported arrangement, reject it, or return the missing result. Account for any check due in its own right. Commission an optional probe only when what it could establish for the choice or its justification warrants the full burden, including displaced work. Keep an unresolved comparison explicit when further inquiry is unavailable or not worthwhile. State the reasons for the disposition that its receiver needs.
 9. **Name implementation returns for a selected choice.** Identify the Data Engineering, platform, provider, security, legal, finance, or operating results required to realize that choice.
 10. **Return the conditions needed by this result.** For a selected realization or supplied receiving result, give `SIE.9` its service, error, currentness, and fallback meanings. Retain observations that can reopen the conclusion where they change continued reliance.
 
@@ -60,7 +62,7 @@ A sufficient rejection of one proposed arrangement is complete with the receivin
 | Decisive exclusion | A proposed arrangement is rejected on sufficient grounds | The condition that defeats it, the evidence and applicability needed for that condition, and the scope of the rejection. |
 | Candidate arrangements and comparison | The engineer must justify a workable realization or a preference | The relevant conditions for the chosen realization, including required semantic branches, access, state, provenance, timing, protection, operation, failure, recovery, exit and joint demand. A claim of preference also needs a deciding difference from the alternatives. |
 | Failure/change evidence | The supplied conclusion depends on it | Evidence for its load-bearing conditions. One qualified prohibition can suffice for rejection; positive selection needs the relevant failure and change cases for the claimed arrangement. |
-| Further inquiry | A probe is proposed | Obtainability, possible decision contribution, full burden, displaced work, and how its result can change the decision. |
+| Further inquiry | A probe is proposed | What can be established in time, which checks are required and, for a further proposal, how its contribution to the choice or its grounds warrants the effort, delay and displaced work. |
 | Implementation returns | A realization has been selected | Required results from the responsible providers, what is supplied or still missing, and the acceptance evidence needed to realize that choice. |
 | Interface semantics | A selected realization or receiving result needs them | Currentness, source/error, incomplete-result and fallback meanings supplied to SIE.9. |
 | Continued reliance | A condition can materially change the result's use | The observation, source change, or receiving change that reopens the affected decision. |
@@ -69,7 +71,7 @@ A positive choice cannot use the rejection boundary to omit a condition on which
 
 #### SIE.8:4.3 - What Changes in Practice
 
-The team compares ways to supply the same semantic result rather than comparing product categories. A graph store may survive as a materialized candidate, a federation as a virtual candidate, or neither. The selected decision states what still has to be implemented and operated before any service claim is made.
+The team can compare different ways to deliver the same semantic result. It can tell which evidence supports a design choice and what remains to be implemented and operated before relying on the service.
 
 ### SIE.8:5 - Archetypal Grounding - Provider Availability without Replication
 
@@ -87,6 +89,8 @@ When the receiving question also asks which remaining arrangement to use, contin
 
 Suppose the only live source for the required correspondences is unavailable throughout this buyer’s decision window. The rights holder permits a local copy and the maintainer confirms that it covers the requested products through that window. Live values and their trace can arrive in time, and maintaining the copy fits the allowance. The hybrid can serve this order. The fully live route lacks the correspondences at the deadline. If both routes meet the contract under other conditions, an engineer commissioned to provide one workable design may choose either.
 
+Now let one correspondence be revocable while the live source is unavailable. A warning can arrive after the buyer acts. If the same stored mapping would yield an incorrect claim after revocation, the two situations can call for different answers before any warning arrives. To retain the earlier guarantee, secure validity through use or a way to detect the change and correct the answer in time. Otherwise, check whether the buyer accepts a branch that withholds the dependent claim either way ([§4.1, step 4](28-sie-8---choose-virtual-materialized-or-hybrid-semantic-reali.md#sie841---pattern-use-unfolding)).
+
 For the hybrid, obtain credential handling, concurrent calls, timeout behaviour, observability and recovery from the implementation providers. Supply SIE.9 with the separately attributed quantities, timestamps, provider errors and permitted incomplete responses. An operating-service claim needs evidence from the implementation.
 
 ### SIE.8:6 - Bias-Annotation
@@ -96,7 +100,7 @@ For the hybrid, obtain credential handling, concurrent calls, timeout behaviour,
 | Governance | Materialization silently transfers custody, authority, or permission. | Record source rights, retention, correction, and use authority for every copied state. |
 | Architecture | The incumbent platform determines the answer, or every conceivable alternative requires full design. | Use a decisive exclusion when it settles the question. For a feasible design, qualify its complete arrangement. For a preference, also compare the serious alternatives on the receiving basis. |
 | Ontology/Epistemology | A graph or warehouse is treated as the semantic arrangement itself. | Keep mapping premises, claims, provenance, and validation independent of carrier. |
-| Pragmatics | Every unresolved comparison commissions a probe. | Compare obtainable decision benefit with the probe's full burden and displaced work. |
+| Pragmatics | Every unresolved comparison commissions a probe. | Keep required checks. For an optional probe, vary a condition of use, such as concurrent demand or source availability (§4.1, steps 6–8). What could you observe in time that would affect the choice or its grounds? Weigh that gain against the full burden, including displaced work. |
 | Didactics | “Virtual is fresh; materialized is fast” becomes a universal rule. | Show source latency, snapshot reproducibility, invalidation, and failure conditions that reverse the slogan. |
 
 ### SIE.8:7 - Conformance Checklist
@@ -125,9 +129,9 @@ That rejection completes the Method when it answers the requested question. The 
 - [ ] Relevant outage, access, mapping, correction, refresh, provenance-loss, and recovery cases support the proposed conclusion.
 - [ ] For a selected realization, the required implementation and operating results remain with their direct owners, and SIE.9 receives the required currentness, error, incomplete-result, and fallback meanings.
 
-**For a proposed inquiry**
+**For a proposed optional inquiry**
 
-- [ ] Its obtainable decision contribution justifies the full burden and displaced work.
+- [ ] Its attainable contribution to the choice or its grounds justifies the full burden, including displaced work.
 
 ### SIE.8:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -142,7 +146,7 @@ That rejection completes the Method when it answers the requested question. The 
 
 ### SIE.8:9 - Consequences
 
-The bounded realization decision exposes source, semantic, and operating trade-offs and the conditions for reconsidering it. Interface designers receive explicit currentness and error behavior, while implementers receive a clear invariant to preserve.
+The bounded realization decision exposes source, semantic, and operating trade-offs and the conditions for reconsidering it. Interface designers learn when a result may be treated as current and how to handle failure. Implementers can check that the chosen arrangement still returns each claim with its agreed meaning, source, applicable time and any limit on its use.
 
 The cost is comparison beyond the preferred platform and coordination with operational owners. A selected candidate may still stop because access, security, service, provider, or cost evidence is missing.
 
@@ -162,11 +166,13 @@ The best-known line combines declarative mappings, virtual knowledge-graph syste
 | universal canonical graph | reject as default | Materialization is one candidate and cannot transfer source authority or erase incompatibility. |
 | universal live federation | reject as default | Query-time access does not guarantee freshness, availability, permitted disclosure, or reproducibility. |
 
+**Can the copy outlast a change?** In HTTP a change can invalidate cached responses along the path taken by the request ([RFC 9111 §4.4](https://www.rfc-editor.org/rfc/rfc9111.html#section-4.4)). Other caches may miss it. Apply that question to the copies in §5. Compare the cost of checking with the source before use against the cost of securing validity through the decision. When neither is available, test what the buyer could still do in both cases. HTTP cache rules alone cannot settle the validity of a correspondence.
+
 Reopen when source access or replication rights change, measured latency/availability defeats the use, refresh/invalidation fails, mapping or source semantics change, security/provenance conditions change, or a new candidate materially improves the comparison.
 
 ### SIE.8:12 - Relations
 
-- `SIE.1` supplies the invariant result and use-sensitive service and protection conditions.
+- `SIE.1` specifies what the reply must establish, what evidence each recipient needs or is owed, which alternatives are permitted and what service and protection conditions apply.
 - `SIE.7` supplies executable semantic behavior and loss/error branches every candidate must preserve.
 - `SIE.2`, `SIE.5`, and `SIE.6` supply source authority, identity, claim, provenance, and currentness conditions.
 - `SIE.9` consumes the selected realization's currentness, latency, availability, provenance, error, access, and fallback semantics.

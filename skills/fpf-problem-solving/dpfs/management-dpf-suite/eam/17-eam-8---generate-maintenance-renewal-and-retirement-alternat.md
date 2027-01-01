@@ -30,7 +30,7 @@ Recover the required service, asset configuration and horizon. Use the relevant 
 
 Describe each policy over its service horizon. A continued-use policy includes its initial intervention, recurring maintenance, permitted duty, contingency and exit conditions. A renewal policy states what capability or useful life it changes. Replacement includes the new asset's integration and the old asset's disposition. Repurposing names the different receiving use; withdrawal names how a still-required service will be supplied or the decision that ends that requirement.
 
-Lay out the period covered by each technical qualification. An initial repair supported for three years cannot by itself supply a four-year policy. Obtain the further intervention, replacement or service alternative that closes the remaining interval. Where condition determines the next work, state the observation and threshold that trigger it, the time needed to respond and how service remains supported while responding. A conditional forecast retains its duty and mechanism assumptions.
+Lay out the period covered by each technical qualification. An initial repair supported for three years cannot by itself supply a four-year policy. Obtain the further intervention, replacement or service alternative that closes the remaining interval. Where the state of the asset determines when to intervene, use the maintenance assessment to establish how long intervention can wait. Identify what to observe and which finding calls for action, using the relation to service performance or seeking a specialist’s judgement (MNT.4). Allow for inspection intervals, reporting and the time the response will take. Check that the trigger will give enough warning and that service can continue under the agreed terms while the team responds. For a forecast state the assumed duty of the equipment and the process that could impair its performance.
 
 Keep technical eligibility separate from preference. Label an option conditional when a decisive engineering, support or permission result is missing. A proposal can be worth discussing while that result is sought, but it cannot be treated as a feasible immediate act.
 
@@ -50,7 +50,7 @@ A recurring service price may already include maintenance, response or replaceme
 #### EAM.8:4.3 - Reconcile horizon and ending
 
 
-Place the alternatives on a common service and analysis horizon. If their technical lives differ, describe the further work needed to cover that horizon or obtain an applicable value of remaining service. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
+Place the alternatives on a common service and analysis horizon. Where a technical life falls short, establish how service can continue to the required horizon. Where useful life remains, account for it on the applicable ending premise. A repeating replacement chain needs supported availability, duty and cost assumptions; extending an annuity factor cannot supply them.
 
 Distinguish the end of the study from the end of use. If the asset continues beyond the explicit account, account for the remaining value and support on the basis of that continued use. Equal remaining amounts may cancel in a comparison. If their possible difference is too small to alter the choice, a justified bound can settle it. Estimating the remaining value itself requires grounds for the amount requested. [FIN.7](../fin/20-fin-7---value-assets-and-the-corporation.md) develops valuation under a stated continued-use or disposal premise. If the asset will be withdrawn, use realizable proceeds and the dated cost of disconnection, disposal, closure or replacement service as applicable. Book value alone supplies neither answer. Do not add liquidation proceeds for resources whose continuing use is already included in the terminal value.
 
@@ -63,7 +63,7 @@ Use constant prices with a real discount rate, or a consistent current-price bas
 #### EAM.8:4.4 - Return comparable choices and their conditions
 
 
-Compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](19-eam-10---compare-engineered-asset-portfolio-combinations.md) can then combine them without losing a later funding need or counting shared work twice.
+When a comparison is due, compare eligible policies using the applicable criterion in EAM.9. Return their service and configuration, dated work and consequences, ending premise, technical support and material conditions. [EAM.10](19-eam-10---compare-engineered-asset-portfolio-combinations.md) can then combine them without losing a later funding need or counting shared work twice.
 
 Return the alternatives needed for the requested decision. Showing one feasible way requires grounds for that policy. Recommending a best policy requires a comparison or other grounds covering the permitted choices. Obtain more diagnosis or costing when its attainable answer can change eligibility, preference or another part of the commission enough to justify its burden. If EAM.13 reports a change in duty, price or support, revise the affected policies and inform those who use them.
 
@@ -107,7 +107,7 @@ Actual withdrawal at year two is another case. If the authority ends the service
 
 For the constructed D case, both policies supply the same required service for five years under their stated engineering qualifications. Continued use needs €0.50 million initially as operating expenditure and €1.00 million at each year end, with zero terminal value. Replacement needs €3.00 million capital, €0.35 million each year and has €1.20 million terminal value.
 
-At a 3% real rate, the five-year annuity factor is 4.579707 and the terminal factor is 0.862609. The comparable present costs are 0.50 + 1.00 × 4.579707 = 5.079707 and 3.00 + 0.35 × 4.579707 − 1.20 × 0.862609 = 3.567767 million. The comparison therefore favors replacement when both options are eligible and resources are available.
+At a 3% real rate, the five-year annuity factor is 4.579707 and the terminal factor is 0.862609. The comparable present costs are 0.50 + 1.00 × 4.579707 = 5.079707 and 3.00 + 0.35 × 4.579707 − 1.20 × 0.862609 = 3.567767 million. On cost alone, replacement is preferable when both options are eligible and resources are available.
 
 The continued-use policy is supported for the stated horizon; a one-year forecast alone would not justify five-year use. If a new finding invalidates that support, the practitioner marks the policy ineligible before comparing cost. If instead the service is no longer required, withdrawal becomes a new alternative with its own exit consequences. [EAM.10](19-eam-10---compare-engineered-asset-portfolio-combinations.md) examines D's choice together with competing assets.
 

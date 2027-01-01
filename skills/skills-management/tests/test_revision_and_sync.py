@@ -155,6 +155,44 @@ class TopologyAndHygieneTests(unittest.TestCase):
         self.assertGreater(cb["total_chars"], 1600)
         self.assertTrue(any("1536" in w for w in cb["warnings"]))
 
+    def _claude_budget(self, settings: dict | None = None) -> dict:
+        if settings is not None:
+            (self.home / ".claude" / "settings.json").write_text(json.dumps(settings), encoding="utf-8")
+        roots = skill_topology.discover_roots(scope="global", cwd=self.base, home=self.home, agents_filter=["claude-code"])
+        entries, _ = skill_topology.scan_topology(roots, home=self.home, cwd=self.base)
+        return skill_topology.compute_agent_context_budgets(entries, ["claude-code"], home=self.home)["claude-code"]
+
+    def test_claude_listing_budget_is_one_percent_and_honors_fraction(self):
+        for i in range(10):
+            _make_skill(self.home / ".claude" / "skills", f"s-{i}", f"s-{i}", desc="Use when " + "x" * 991)
+        self.assertTrue(any("8000-char" in w for w in self._claude_budget()["warnings"]))
+        self.assertEqual(self._claude_budget({"skillListingBudgetFraction": 0.02})["warnings"], [])
+
+    def test_claude_skill_overrides_change_the_listing(self):
+        for name in ("shown", "name-kept", "user-only", "hidden"):
+            _make_skill(self.home / ".claude" / "skills", name, name, desc="Use when asked.")
+        cb = self._claude_budget(
+            {"skillOverrides": {"name-kept": "name-only", "user-only": "user-invocable-only", "hidden": "off"}}
+        )
+        self.assertEqual((cb["skill_count"], cb["explicit_only_count"]), (2, 1))
+        self.assertEqual(cb["total_chars"], len("shown") + len("Use when asked.") + len("name-kept"))
+
+    def test_codex_omits_descriptions_unless_disabled(self):
+        _make_skill(self.home / ".agents" / "skills", "one", "one", desc="Use when asked.")
+        roots = skill_topology.discover_roots(scope="global", cwd=self.base, home=self.home, agents_filter=["codex"])
+        entries, _ = skill_topology.scan_topology(roots, home=self.home, cwd=self.base)
+
+        def budget() -> dict:
+            return skill_topology.compute_agent_context_budgets(entries, ["codex"], home=self.home)["codex"]
+
+        self.assertEqual(budget()["total_chars"], len("one"))
+        self.assertTrue(budget()["descriptions_omitted"])
+        self.assertTrue(any("omit_skill_descriptions" in w for w in budget()["warnings"]))
+        (self.home / ".codex").mkdir()
+        (self.home / ".codex" / "config.toml").write_text("[features]\nomit_skill_descriptions = false\n", encoding="utf-8")
+        self.assertEqual(budget()["total_chars"], len("one") + len("Use when asked."))
+        self.assertEqual(budget()["warnings"], [])
+
 
 class SyncAndUndoTests(unittest.TestCase):
     def setUp(self):
@@ -640,7 +678,10 @@ class ClaudeSyncedAndStaleAgentTests(unittest.TestCase):
         )
 
         (codex_dir / "config.toml").write_text(
-            f'''[skills]
+            f'''[features]
+omit_skill_descriptions = false
+
+[skills]
 max_context_tokens = 10000
 
 [[skills.config]]

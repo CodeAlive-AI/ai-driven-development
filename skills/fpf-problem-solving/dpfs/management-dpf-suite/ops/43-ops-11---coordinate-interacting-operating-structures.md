@@ -13,7 +13,7 @@ Use OPS.8 for a queue-policy question that does not require wider coordination, 
 
 ### OPS.11:1 - Problem frame
 
-An operation depends on several actual structures. Its resource participation, material transformation, case and commitment relations, information production/use, financial settlement and decisions may be described in different views. Those structures overlap through particular subjects and relations; the views need not be isomorphic.
+An operation depends on several actual structures. Its resource participation, material transformation, case and commitment relations, information production/use, financial settlement and decisions may be described in different views. Different views can group the same work differently. For example, follow one shipment. The warehouse may show several batches, the carrier a single trip and the accounts office separate charges. Match each to the goods and commitments it concerns before combining the reports.
 
 Coordinate the change across the selected operating structures. Use their descriptions to trace the actual relations and establish who can decide each part.
 
@@ -45,9 +45,9 @@ If one direct pattern already settles the decision and its conclusion and condit
 
 #### OPS.11:4.2 - Identify the structures needed for this question
 
-For each selected structure, recover the actual constituents, obtaining relations, applied constraints and use. Say what the current view shows and which material features it omits.
+Follow an order or a continuing service through the change you are considering. For each structure you need, trace which participants and resources are involved, what each step depends on, what could break the connection and what else relies on it. Check the connections against the applicable rules, actual work and commitments. Say what the current view shows and which material features it omits.
 
-Use A.22 for the general structural question. Use E.18 for one transformation-flow structure and E.18.2 for a mathematical description when that lens is useful. Select an E.18.NET network only when at least two transformation-flow structures are independently identified and obtaining cross-flow relations connect their positions under the applicable constraints and use frame.
+Use A.22 for the general structural question. Use E.18 for one transformation-flow structure and E.18.2 for a mathematical description when that lens is useful. For E.18.NET first trace at least two distinct flows of transformations, each in its own right. Then establish the actual link between particular steps or results across them, including its constraints and what it enables or prevents in this use.
 
 A branching process, several views of one flow, and several independently identified flows are different cases. Financial or decision relations need not be reclassified as a transformation flow to be relevant. If a required relation or identity cannot be recovered, retain the proposed description and name the missing basis.
 
@@ -71,7 +71,7 @@ Check that the proposed decisions can coexist. A new release limit can overload 
 
 When the operating model itself needs to be built or reconciled, use OPS.11.1 to connect activities, shared resources, branch joins and completion at the required scales. Reuse an adequate model when the needed couplings are already represented.
 
-Keep modeling assumptions and evidence limits visible. A simulation estimates a consequence for one arrangement or compares several under its assumptions. To rely on the result in operation, establish the relevant correspondence of relations and effects.
+Keep modeling assumptions and evidence limits visible. A simulation estimates a consequence for one arrangement or compares several under its assumptions. Trace the prediction back to the assumptions and interactions that produce it in the simulation. Before relying on it in operation, check that the same dependencies hold there, that any proposed change is feasible and that what the model counts as the result would serve the intended use.
 
 #### OPS.11:4.5 - Obtain or return the coordinated decisions
 
@@ -85,7 +85,7 @@ A coordination result can be a partial agreement plus an exact missing return.
 
 After authorized implementation, inspect the accepted result and the affected coupling assumptions. Reopen the relevant decision when a provider changes access, evidence applies to another configuration, an acceptance condition changes, a resource becomes unavailable or an affected party's commitment changes.
 
-When observation, actuation, supervision or feedback bears on the operating choice or its grounds, recover those relations and their delays through the current FPF control and temporal patterns.
+Where the work depends on coordination, [connect local decisions to changes of plan](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2342---what-can-we-leave-to-local-decisions-between-changes-of-plan). Establish the observation, action, supervision and feedback relations and their delays where the choice relies on them.
 
 An organization-design, capability-realization or product/service-engineering change returns to its owning practice. Keep a bounded operating adjustment local when that larger change is not needed.
 
@@ -128,7 +128,7 @@ The practitioner follows only the relevant couplings: which configuration a test
 
 | Bias | Consequence | Countermeasure |
 | --- | --- | --- |
-| diagram realism | A represented connection is treated as an obtaining relation. | Recover participants, relation basis, constraints and use. |
+| diagram realism | A line on a diagram is taken as evidence of a working connection. | Identify what the line means. For a transfer, check what the sender provided, what the receiver could use, when and on whose authority. For a shared resource, check who needs it and when it can serve them (§4.3). |
 | one-flow reduction | Money, decisions, materials and evidence are merged because all are drawn as arrows. | State each relation and quantity under its own meaning. |
 | department-boundary bias | A provider, customer or neighboring service consequence is omitted. | Select affected participants by the operating consequence. |
 | local optimum confidence | A feasible local plan is treated as a feasible end-to-end plan. | Trace the necessary cross-structure conditions and shared resources. |
@@ -150,8 +150,8 @@ Recognition means spotting a coupling that can change the next action. Assurance
 
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
-| Call every connected diagram a flow network. | Different structures and descriptions are collapsed. | Apply A.22/E.18/E.18.NET only to the object that meets the corresponding conditions. |
-| Optimize material production while ignoring transaction prerequisites. | Product can accumulate without an admissible shipment. | Recover the actual goods-issue and shared-resource coupling. |
+| Call every connected diagram a flow network. | Different structures and descriptions are collapsed. | Trace what changes along each route. Distinguish branches and views of one flow from separate flows with a link you can establish (§4.2, A.22/E.18/E.18.NET). |
+| Optimize material production while ignoring transaction prerequisites. | Product can accumulate without an admissible shipment. | Find which documents must accompany release and what other orders need the same staff to prepare them (§5.2). |
 | Use evidence from the wrong configuration. | A completed test does not support the current release claim. | Bind the result to the exact subject and conditions. |
 | Turn missing information into a negative world claim. | Lack of evidence is mistaken for evidence of absence. | Return the exact unresolved basis and its consequence for use. |
 | Treat a coordinated diagram as permission. | The relevant decision-maker may not have authorized the action. | Establish whether a valid decision already covers the action. If permission is still needed, obtain it from the holder or report the gap. |
@@ -183,6 +183,6 @@ OPS.1–OPS.4 supply the operating focus, relevant views, subject distinctions a
 
 Current FPF A.22, E.18, E.18.2 and E.18.NET govern selected structures and their descriptions; A.6.REL governs direct relation questions. C.11.CRC and C.11 govern finite comparison and choice. B.2.5 and the current control/temporal patterns apply when actual supervision, feedback and response timing affect the choice.
 
-Organization Change Engineering supplies a relevant organization or coexistence Method only at its current scope; a case-specific result still has to exist. Engineering, clinical, safety, labor, legal, financial and other practices retain their direct decisions. OPS.12–OPS.18 provide their own human-condition, service, financial, account, Method-improvement, repertoire and quality Methods. OPS.19 consumes an OPS.11 coupling result only when several otherwise valid operating results conflict across subjects, scales, or horizons. OPS.16 local Method improvement and OPS.20 cultural continuation remain separate questions with their own evidence and authority.
+Organization Change Engineering supplies a relevant organization or coexistence Method only at its current scope; a case-specific result still has to exist. Engineering, clinical, safety, labor, legal, financial and other practices retain their direct decisions. OPS.12–OPS.18 provide their own human-condition, service, financial, account, Method-improvement, repertoire and quality Methods. Use OPS.19 when a dependency found here could make locally sound choices conflict across jobs, parts of the operation or periods. OPS.16 local Method improvement and OPS.20 cultural continuation remain separate questions with their own evidence and authority.
 
 ### OPS.11:End

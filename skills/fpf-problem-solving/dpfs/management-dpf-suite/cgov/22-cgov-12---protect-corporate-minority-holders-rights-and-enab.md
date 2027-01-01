@@ -33,7 +33,7 @@ Name the corporation, transaction or governance change, affected holder or class
 
 Distinguish the holder's economic concern from the right that may address it. An information right, pre-emption right, class consent, voting right, contractual sale right and remedy for abuse can have different holders, triggers and procedures. Identify the applicable source and the participant who owes the corresponding performance.
 
-Where the basis is uncertain, state the bounded question that changes the next action. Obtain qualified corporate-law help when that interpretation is necessary; do not treat a general governance principle as an enforceable remedy.
+Where the basis is uncertain, state which question about the right or its exercise remains open. Obtain qualified corporate-law help when that interpretation is necessary; do not treat a general governance principle as an enforceable remedy.
 
 #### CGOV.12:4.2 - Preserve the choice before it expires
 
@@ -45,7 +45,7 @@ Use CGOV.8 when missing information prevents an informed choice. Provide what th
 
 #### CGOV.12:4.3 - Compare the available protection, contest and exit routes
 
-When asked to identify alternatives or recommend a route, identify the available routes and who can take each action: correct the process, obtain a required consent, exercise a purchase or participation right, negotiate a permitted resolution, use a dispute procedure, or exercise a sale or exit right.
+To identify available routes, start from the rights found in §§4.1–4.2, their effects and deadlines. For a comparison or recommendation, match them to what the holder still wants to obtain or prevent. Trace each possible route to someone entitled and able to act in time. The possibilities may include steps to correct the process, obtain a required consent, exercise a purchase or participation right, negotiate a permitted resolution, use a dispute procedure, or exercise a sale or exit right.
 
 Where the holder asks to exercise a selected right, establish the act its terms require and whether it can be performed in time. For a comparison of routes, judge them by the holder's purpose, attainability, time, total burden and consequences for the company and affected parties. Include preserving the current holding or accepting a legitimate outcome when those are live choices. Distinguish a substantive rights defect, uncertainty about its legal treatment and disagreement about commercial merits.
 
@@ -127,7 +127,7 @@ The method keeps the substantive right and timely performance together. It also 
 
 The practice question is how a holder can obtain useful protection before the available choice or remedy is lost. The [G20/OECD Principles, shareholder rights and equitable treatment](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-5.html) compare preventive rights with redress after infringement and retain litigation and alternative adjudication as possible routes. They also address abuse of minority holders, enforcement cost and delay, and misuse of litigation. These comparative principles guide the questions; the applicable law and corporate instruments establish the available right and procedure.
 
-The selected line combines timely preservation of an available choice with comparison of attainable remedies. Seeking a later adjudicated remedy is an alternative, especially after an act or where voluntary correction cannot secure the right. For the same holder, remaining time and available legal assistance, a feasible correction or timely exercise can preserve a choice that preparation of a complete merits case would allow to expire. Its advantage is retained opportunity at lower immediate burden; its limit is that it may leave compensation or the underlying dispute unresolved. Conversely, an available urgent adjudicative response can be the useful preservation move when correspondence or negotiation cannot prevent the loss.
+The selected line combines timely preservation of an available choice with comparison of attainable remedies. Seeking a later adjudicated remedy is an alternative, especially after an act or where voluntary correction cannot secure the right. For the same holder, remaining time and available legal assistance, a feasible correction or timely exercise can preserve a choice that preparation of a complete merits case would allow to expire. Preserving that choice may itself require immediate payment or other work (§§4.2–3). It can leave compensation or the underlying dispute unresolved. Conversely, an available urgent adjudicative response can be the useful preservation move when correspondence or negotiation cannot prevent the loss.
 
 The method adapts the distinction between prevention and redress by comparing actions that preserve a choice in time with attainable remedies, and by separating exercise, remedy and completed transfer. Preserve an available protective move when waiting for a full dispute analysis would needlessly sacrifice it. Reopen when a right, deadline, available remedy, resource requirement or expected consequence changes.
 

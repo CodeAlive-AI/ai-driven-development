@@ -134,10 +134,9 @@ entries sharing a source repository.
 
 ## Update commands
 
-Treat `npx skills check` as **potentially mutating**. Some Skills CLI versions perform updates
-during `check`, and even `check --help` may enter the update workflow. Do not run it as a
-read-only probe unless mutation is already authorized. Capture the CLI version and observe
-actual behavior; use repository/lock inspection for a read-only freshness check.
+`npx skills check` is documented as read-only (verified for Skills CLI 1.13.1; `--json` is
+available). Older versions could perform updates during `check`, so confirm the CLI version
+first and use repository/lock inspection when it is older.
 
 After a managed update, audit duplicate names again: update tools can recreate removed
 copies or follow a stale lock entry from an archived source.

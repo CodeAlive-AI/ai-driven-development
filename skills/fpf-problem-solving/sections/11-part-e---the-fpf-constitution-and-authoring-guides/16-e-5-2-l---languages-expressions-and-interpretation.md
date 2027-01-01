@@ -5,7 +5,7 @@
 
 ### E.5.2.L:1 - Problem frame
 
-Use this pattern when a decision depends on how someone can form an expression, read it, or use it to identify an entity. An engineer may need to select the notation for a calculation, compare two specifications, or identify equipment from a code. Start with the expression and the decision. When colleagues already understand an ordinary instruction in the same way and can act on it, that reading suffices.
+Use this pattern when the question concerns how someone can form an expression, read it, or use it to identify an entity. An engineer may need to select the notation for a calculation, compare two specifications, or identify equipment from a code. Start with what the recipient needs from the expression and inspect it if you have it. To choose a notation before writing, try a step the recipient needs to perform. Which things must they distinguish or put together? Try expressing that distinction or operation under the candidate conventions (§4.1 and A.6.3.RT.OE). Check how the intended reader could use the result. When colleagues already understand an ordinary instruction in the same way and can act on it, that can suffice for carrying it out. A question about what the issuer meant or which equipment the code designated may still be open.
 
 ### E.5.2.L:2 - Problem
 
@@ -27,7 +27,7 @@ A **representation language** (`RepresentationLanguage`) is a language whose con
 | --- | --- |
 | Can this expression be formed? | Use the identified language, the candidate structure and the applicable formation convention. For a composite, establish that the parts are admissible in the positions they occupy. |
 | Which reading does it admit here? | Use the expression or construction, its representation language and the conditions on which interpretation depends. More than one reading can be admissible. A rule restricted to one document belongs with that document's effective interpretation under C.2.1. |
-| Which entity does this expression pick out here? | Use the expression with its surrounding words, a gesture or the other available indication. When two entities still fit, keep both candidates open. If the choice affects the work, obtain a further indication or ask the speaker. For an issued code, use the language of designations and the binding that applies to this issuer, domain and interval. |
+| Which entity does this expression pick out here? | Use the expression with its surrounding words, a gesture or the other available indication. Keep every candidate that still fits. If the required answer depends on which one was meant, seek a distinguishing indication or ask the speaker. If the evidence falls short, say what remains open. For an issued code, use the language of designations and the binding that applies to this issuer, domain and interval. |
 
 For a rule about admissibility or interpretation, fix the convention, participants and conditions. When an expression refers to an individual, establish what selects it in this use. A pointing gesture or a previous mention can identify it in ordinary conversation. An issued code requires the applicable assignment. A reader's act of interpretation, the act of issuing a code, and a physical change in the object each have their own evidence. Express the needed rule or fact in a claim. A separate relation occurrence needs its own identity and a practical use that depends on referring to it (A.6.RCD, E.24).
 
@@ -71,7 +71,7 @@ The added criteria entail the preceding criteria for the same individual: Refere
 
 ### E.5.2.L:6 - Bias-Annotation
 
-A published grammar makes formal conventions easy to inspect. In a workplace, people can learn a convention through use. Ask which new constructions they accept and how they read them when the answer matters. Shared spelling or agreement on a familiar example can conceal a difference elsewhere.
+A published grammar makes formal conventions easy to inspect. In a workplace, people can learn a convention through use. When the answer matters, ask which new constructions they accept and how they read them. Start with a familiar expression. Try changing a part, moving it or combining it with another expression. If you already suspect a difference in conventions, choose a change they would treat differently. Check formation and reading separately. Shared spelling or agreement on a familiar example can conceal a difference elsewhere.
 
 ### E.5.2.L:7 - Conformance Checklist
 
@@ -82,7 +82,7 @@ A published grammar makes formal conventions easy to inspect. In a workplace, pe
 
 ### E.5.2.L:8 - Common Anti-Patterns and How to Avoid Them
 
-Routing a job because the printed code matches can send it to the wrong equipment. Resolve the designation under the applicable assignment. Treating a more formal wording as a stricter rule can also change a decision without warrant. Apply B.5.MR:4.2 to the rules as models of the same inquiry. Show that at least one performance satisfies the revised rule, that every performance it permits meets the earlier requirements under the same interpretation, and that a formerly possible answer to the question is now excluded.
+Routing a job because the printed code matches can send it to the wrong equipment. Resolve the designation under the applicable assignment. Treating a more formal wording as a stricter rule can also change a decision without warrant. Apply B.5.MR:4.2 to the rules as models of the same inquiry. Show that at least one performance satisfies the revised rule, that every performance it permits also satisfies the earlier rule under the same interpretation, and that a formerly possible answer to the question is now excluded.
 
 ### E.5.2.L:9 - Consequences
 

@@ -77,11 +77,11 @@ Start with the work whose timing matters. For an existing commitment, establish 
 
 #### OPS.7:4.3 - Relate time to the decision-bearing consequences
 
-Identify what bears on this decision or its grounds. Consider the promised service, dependencies, risk, consequences of delay, reversibility, recovery work, affected parties, evidence limits and the basis of comparison. If a proposed inquiry could improve the answer in time to matter, compare that benefit with its cost. Use qualified clinical, safety, legal, security, financial or other specialist results where needed.
+Which consequences bear on the decision or its grounds? To find what delay could change, trace the result to its next use. Compare what the recipient could still accomplish on a later delivery, with any available substitute, against what they could do with timely delivery. If this is unclear, ask how they would manage without the result until then. Consider the promised service, dependencies, risk, consequences of delay, reversibility, recovery work, affected parties, evidence limits and the basis of comparison. If a proposed inquiry could improve the answer in time to matter, compare that benefit with its cost. Use qualified clinical, safety, legal, security, financial or other specialist results where needed.
 
 Relate the remaining useful interval to the whole response: detecting the change, reaching a decision, obtaining any required agreement, and performing or communicating the remedy. Use the supported response account in `OPS.13:4.4`–`OPS.13:4.5`. An alert may arrive after the change was detected. Allow for that delay and the work still needed to respond.
 
-Age alone does not prove urgency. Express urgency as “delay can change `X` for decision `Y` under evidence `Z`”, or leave it unsupported.
+Age alone does not prove urgency. State which choice is urgent, what delay could change and why. For example, the field contact ends at eleven and verification, decision and notification are expected to take forty minutes, so waiting past 10:20 risks missing today’s response (§5.1). If the evidence leaves urgency open, say so.
 
 #### OPS.7:4.4 - Separate priority authority from commitment authority
 
@@ -101,7 +101,7 @@ Use `C.11` only where several real admissible dispositions need comparison. Use 
 
 Return the decision the recipient needs, the period it covers and the grounds on which it can be used. Where coordination work follows, identify the relevant action, parties and conditions for review. Provide required notifications under the applicable arrangement. To report that a notice was received, establish the receipt the terms call for.
 
-Work back from when the remedy must take effect. Find its latest start, then allow for detection, notification and any prior decision. Add successive durations, account for overlap and uncertainty, and distinguish estimates from guaranteed bounds. If no useful interval remains, act or report the obstacle now.
+Work back from when the remedy must take effect. Find when it could still start. Does a start at the limit count (C.27.RTA §4.4.1)? Allow for detection, notification and any prior decision. Add successive durations, account for overlap and uncertainty, and distinguish estimates from guaranteed bounds. If no useful interval remains, act or report the obstacle now.
 
 #### OPS.7:4.7 - Return wider policy and specialist questions
 
@@ -129,7 +129,7 @@ The qualified clinical service uses its clinical evidence and authority to deter
 
 #### OPS.7:5.3 - AI-assisted software issue and service promise
 
-One user issue has an exact age and state, user and service consequence, dependency on tool or model access, current trace and test evidence, integration load, recovery burden, bounded concurrency, and a promised horizon. Assess what further delay would change for the user or service, using the evidence behind any severity score.
+One user issue has an exact age and state, user and service consequence, dependency on tool or model access, current trace and test evidence, integration load, recovery burden, bounded concurrency, and a promised horizon. If the fix misses the next integration, which task, if any, would have to wait? Could the user still complete it another way? Check the consequences for the user and the service against the evidence behind any severity score.
 
 The authorized System may revise the issue's coordination priority or trigger an authorized commitment renegotiation, with an immediate check, integration action, fallback, or stop and next review. Use the evidence and authority for any dependent technical, release or fulfilment claim.
 
@@ -141,7 +141,7 @@ The authorized System may revise the issue's coordination priority or trigger an
 | score reification | A severity or priority number appears to be an objective property. | Recover the comparison basis, intended coordination use, evidence, and authority. |
 | deadline authority | A date is treated as permission to release, treat, spend, or bypass a condition. | Keep commitment horizon, priority, and specialist permission separate. |
 | queue-rank collapse | Current priority becomes one universal queue position. | Bound the disposition and return queue policy to its owner. |
-| commitment-preservation bias | An earlier promise is preserved despite unsupported conditions. | Revalidate parties, content, conditions, horizon, authority, and feasibility evidence. |
+| commitment-preservation bias | An earlier promise is still treated as feasible after the grounds for expecting delivery have failed. | Revalidate parties, content, conditions, horizon, authority, and feasibility evidence. |
 | local-to-system overreach | One reprioritization is reported as a service-wide promise or capacity result. | State the local result and return to `OPS.13` or the wider owner. |
 | intervention-story bias | A change in rate or recovery is attributed to the chosen action without adequate temporal support. | Establish the observed course and what connects the action to the change claimed under `C.27`. |
 
@@ -164,10 +164,10 @@ The authorized System may revise the issue's coordination priority or trigger an
 | Anti-pattern | Failure | Repair |
 | --- | --- | --- |
 | oldest first by nature | Age becomes a universal priority rule. | State the subject, consequence, commitment, comparison basis, and policy owner. |
-| urgency score as fact | A representation hides assumptions, evidence, and receiving use. | Reconstruct the decision-relative claim and uncertainty. |
+| urgency score as fact | A representation hides assumptions, evidence, and receiving use. | Trace the score to its inputs. Compare the consequences of waiting and acting now, including how soon either response could work (§4.3). Identify what is still uncertain. |
 | deadline grants permission | Commitment pressure bypasses clinical, safety, legal, security, or release authority. | Keep horizon, priority, and permission as separate results. |
 | local escalation becomes queue policy | One disposition silently reorders every item. | Bound the coordination result and return the queue decision. |
-| promise by label | A service target or desired date is treated as an obtaining commitment. | Recover parties, content, conditions, authority, and status. |
+| promise by label | A service target or desired date is treated as binding. | Find the terms or act that set it. Check who owes what to whom, under what conditions and authority, and whether those terms still apply. |
 | record change becomes stakeholder agreement | A revised field is treated as renegotiation or receipt. | Use the established commitment and communication relations and preserve evidence of acceptance. |
 | temporal overanalysis | Ordinary age or rate triggers unnecessary dynamics modelling. | Use the dated event or a bound directly when it settles the obligation. Examine the trajectory or the effect of an intervention when the conclusion depends on it. |
 

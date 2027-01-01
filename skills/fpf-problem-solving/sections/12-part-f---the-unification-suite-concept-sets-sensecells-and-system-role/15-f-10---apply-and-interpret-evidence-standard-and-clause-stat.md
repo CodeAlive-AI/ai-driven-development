@@ -20,7 +20,7 @@ Recover the rule application and result when they are used. Identify dated evalu
 
 **What this buys.** You can say how well the evidence supports a claim, which edition a body endorses and whether a particular clause applies or has been met. Each conclusion can change while the others stand. When two groups use the same label differently, you can explain what carries over.
 
-**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `G.11` for currentness; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
+**Not this pattern when.** Use the subject's direct pattern for its target and domain result; `A.2.4` for first evidence/status-use classification; `A.10`/`G.6` for source recovery, provenance, and bounded reliance; `B.3.4` for currentness and `G.11` for refresh; `B.3` for assurance; `C.28` for causal use; `A.21` for a gate; the direct permission, commitment, clause, standard, acceptance, release, or decision pattern for those results; `E.17`/`E.24.PUB` for publication; and `A.15.1`/`A.6.1` for performed evaluation work and actual bindings.
 
 ### F.10:2 - Problem
 
@@ -49,13 +49,13 @@ A compact status label is useful and easy to misread. The same label often hides
 
 ### F.10:4 - Solution
 
-**Start with the decision the status will inform.** Check whether the rule already specifies the subject, the cases to include, the period and the result to use. Where a choice remains, ask what could change the decision while the displayed value stayed the same. Find the rule that connects the result for that subject to the status the recipient wants to use.
+**What must the recipient establish or decide?** Look for the rule that would give the status its effect here, for example in the accepted terms or the procedure for the decision. Check whether it specifies the subject, the cases to include, the period and the result to use. What could change the answer or its grounds while the displayed value stayed the same? Follow the displayed entry to its source and the procedure for assigning it. Compare that procedure with the rule the recipient must use. If you start with the rule, trace its required inputs to the results for this subject.
 
-**Find out how the condition entered the work.** If someone requested a feature, ask what they hope to do with it. What would prevent that use without the feature? What else could serve the purpose? As the intended use changes, check which predictions about the design still hold (E.10:0.2b.1).
+**What would the proposed feature enable?** To establish the proposal’s status, find the rule for assigning that status and check what the relevant source or authority has actually proposed or decided (§4.1). For a claim about its usefulness, identify who would use the feature and what they are trying to achieve (E.10 §0.2b.1). Trace or sketch their work up to the point where the feature could help. Try the step on paper without it. Look for what would fail or cost more. Even if the user succeeds, trace who else would gain or lose from the change. Compare what the step needs with what other means could supply. Check this account with those affected or against evidence of the intended use. If someone requested the feature, compare their request with that account. When designing behaviour, [express the intended use in a test programme](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse24---solution). The test says how the system should respond in the situation you specify. Whether it captures the use is a hypothesis. Revisit the hypothesis when the users’ aims or the circumstances of use change (E.10:0.2b.1).
 
-**What follows if the condition fails?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
+**What follows if the result falls short of what was specified?** Find the rule for the decision at hand. A selection rule can exclude an option. An agreement can use the same test to judge fulfilment. For a claim about a particular duty, establish who owes what, under which agreement or norm and for which cases (A.6.B, A.2.8). If a better design becomes available, check whether the parties agreed on an outcome, a particular way of obtaining it or both. Compare the new design with what they agreed. If adopting it would change the promise, take the proposal to those who can agree to the change.
 
-**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, obtain the missing information about their interaction or observe the whole directly. For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
+**Choose evidence at the scope of the claim.** Use a result about the whole if it settles the question under the rule. To draw that conclusion from results about the constituents, first establish how they jointly produce the outcome. Could changing their arrangement while keeping each reported result fixed change the verdict? If so, establish the missing connection or obtain a direct result for the whole. Leave the dependent verdict open if neither is possible. Check separately for any required observation or record (§4.2). For a claim about one constituent its own result may suffice. Distinguish the result, the status assigned under the rule, the assertion and its display.
 
 #### F.10:4.1 - Three status families
 
@@ -71,7 +71,7 @@ A project may define local sublevels or labels, but each label resolves under on
 
 For an earlier `RequirementStatus` entry, identify the subject, the period and the rule used at the time. Use `ClauseStatus` for a status assigned to an identified clause. If the entry reports what a device can do, keep that engineering result. Check whether anyone also used it to evaluate a clause.
 
-A register headed *requirements* may mix requests, forecasts, physical limits and clauses. For each entry ask which question the recipient can answer from it. A measured limit can settle feasibility. To report a waiver, identify the clause, who could grant the exception, and what the exception covers. The physical limit still constrains the design.
+A register headed *requirements* may mix requests, predictions, tests, physical limits and clauses. Ask separately what behaviour was expected, what anyone undertook to do and what happened. A measured limit can settle feasibility. To report a waiver, identify the clause and establish who could grant the exception, what put it into effect and what it covers. The physical limit still constrains the design.
 
 #### F.10:4.2 - Status value, use occurrence, assertion, and display
 
@@ -121,7 +121,7 @@ A distinct C.2.1 status-assertion episteme states affirmative or negative polari
 
 Use this order:
 
-1. identify what the recipient must decide and use the governing clause or question to select the target and the scope of the assertion;
+1. identify what the recipient must establish or decide and use the governing clause or question to select the target and the scope of the assertion;
 2. recover the target's identity and direct governor;
 3. recover any measurement, formal, causal, conformance, diagnostic, comparison, acceptance, clause evaluation, gate, assurance, permission, or decision result under its own pattern;
 4. identify the C.2.1 episteme that states that result;
@@ -138,7 +138,7 @@ When an A.2.4 first-use classification is current, retain its positions by value
 
 | Position | F.10 use |
 | --- | --- |
-| `StatusBearerSlot` | Bearer from which the status is asserted or read. This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
+| `StatusBearerSlot` | The object whose status is asserted or read. Identify it separately from the display (§4.2). This is not a system-role-holder position and does not by itself make the bearer an assignment holder. The same bearer may separately be admitted as a `U.System` and be the holder in an occurrence of a declared assignment species. |
 | `StatusTargetSlot` | Exact governed target; required when different from the bearer. |
 | `StatusScopeSlot` | Claim, clause, admission, or use scope; not a generic context object. |
 | `StatusValueSlot` | Exact local status-value cell or value governed here or by another direct status pattern. |
@@ -154,10 +154,10 @@ These are relation positions, not system-role-kind qualifier slots, a record sch
 
 1. `Observed` — seen or recorded once under declared observation conditions.
 2. `Measured` — supported by a declared measurement method, model, calibration basis, value, and uncertainty.
-3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Two experts can independently interpret one temperature record. That gives two judgements about one observation.
-4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence. Two modes of one instrument may vary the conditions while retaining the same observer.
+3. `Corroborated` — supported by more than one independent line of evidence under the rule for the particular claim. Trace each conclusion back to the observations it uses. Establish independence at the point where the claim needs it (§5.2).
+4. `Replicated` — repeated by independent work or under varied declared conditions, as the replication claim specifies. To claim independent observations, establish the distinct observation occurrences and the required independence.
 5. `Refuted` — counter-evidence defeats positive evidential standing inside the same scope and window.
-6. `Inconclusive` — available input results and evidence-use relations are insufficient or mixed for the target claim.
+6. `Inconclusive` — available input results and evidence-use relations are insufficient to settle the claim under the applicable rule. Conflicting findings can still be conclusive when the rule resolves the conflict.
 
 These values classify evidential standing; they do not replace the observation, measurement, proof, causal, or other direct result, and `Inconclusive` is not target falsity.
 
@@ -166,7 +166,7 @@ These values classify evidential standing; they do not replace the observation, 
 1. `Candidate` — proposed and not yet normative for the named scheme/use.
 2. `Draft` — worked text or profile, not yet the governing edition.
 3. `Approved` — sanctioned by the exact governing source for the named scheme, edition, scope, window, and use.
-4. `Deprecated` — discouraged, conditionally allowed, or being phased out.
+4. `Deprecated` — discouraged, being phased out or conditionally allowed under a rule that treats the restriction as deprecation.
 5. `Superseded` — replaced by another named edition, profile, or governing source.
 
 To report that someone approved the edition, identify the act and its authority under the applicable rule. Another rule may permit use of every edition that holds `Approved` in its scope. The established status and that rule can settle permission while actual enactment and runtime satisfaction have their own grounds.
@@ -186,7 +186,7 @@ Use the local rule to determine which statuses can coexist and what follows from
 
 Status meanings do not travel by label. When a comparison needs semantic correspondence between different `<ReferenceScheme, LocalSenseClaim>` projections, resolve the exact F.17 cells and test the F.9 predicate. Cite an obtaining Bridge as the semantic premise alongside the separate bounded-use claim and current A.10 or B.3 reliance needed by that use.
 
-A Bridge Card or description is separate and optional. F.9 `CL` is optional evidence-strength shorthand, not a use threshold. The Bridge makes no status-use occurrence obtain and produces no target result.
+A Bridge Card or description is separate and optional. F.9 offers `CL` as shorthand for evidence strength and sets no use threshold. Check any minimum imposed by the receiving policy (G.7 §4.2.1). The Bridge makes no status-use occurrence obtain and produces no target result.
 
 When one status-use occurrence is used to explain or evaluate a status question of another family, scheme, or modality, recover an exact `StatusInterpretationRelation`:
 
@@ -216,7 +216,9 @@ Keep three questions separate:
 
 A standard-approved method description may be admissible for selection under that profile. It does not show that the method was enacted or that a runtime clause was satisfied.
 
-Check which input the evaluation rule calls for. An evaluator can use runtime measurements directly when they provide the specified evidence. When the evaluator relies on a status assigned to that evidence, check the interpretation of the status under §4.6. For approval of a method, passage through a gate or release of a product, consult the rule governing that decision.
+Check which input the evaluation rule calls for. Use runtime measurements directly when they meet the rule. If the evaluator relies on a status, check its interpretation under §4.6.
+
+**What can I infer back from a decision?** Find which results, omissions and exceptions could have led to it under the rule in force. For a claim about what happened, include possible departures from the rule. To suggest one, trace a required input back from the decision. Could the same decision have been made without it or with a result from another case? Look for a record or observation linking that input to this case. Keep only combinations consistent with each other and the evidence. If none fit, investigate the conflict. Otherwise report what follows in every remaining case. Where a required answer or its grounds still depend on the difference, identify the evidence that would distinguish the cases and secure it while available and permitted. For approval, passage through a gate or release, apply the rule governing that decision. To investigate the earlier occasion, check which facts a repeat could establish about it (§5.4). Carry out a separately required new test on its own terms (§8).
 
 ### F.10:5 - Archetypal grounding
 
@@ -232,13 +234,15 @@ For the agreed clause, report `ClauseStatus=Satisfied` for July if the status ru
 
 If the comparison relies on a semantic correspondence between the monitoring and service-management senses, test the F.9 Bridge and the bounded use. If the evaluation draws on the `Measured` status itself, use `StatusInterpretationRelation` to check whether the rule admits that status for the clause question. The measurement, evidence status, bridge, interpretation, evaluation work/result, clause status, dashboard display, gate, assurance, and release decision remain distinct.
 
-For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If those hours coincided the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
+For a different July clause, suppose the service is available exactly when at least one of two channels is available and the promise allows no interruption. Each channel was down for one hour. If the outages overlapped even for part of the hour, the promise was missed. If they were disjoint it was met. Recover the overlap, or a direct service observation that settles it. A question about the recorded downtime of one channel can use that channel’s result directly.
 
 #### F.10:5.2 - Approved method description
 
 One exact safety-controller MethodDescription has `StandardStatus=Approved` under the named standard/profile edition, source relation, scheme, scope, window and selection use. If the effective policy permits use of approved editions, check that this one qualifies. If the policy also calls for a named approver’s signature, check the signature. For a verdict on response time, obtain evidence about the controller’s behaviour. Status presupposes the identified MethodDescription.
 
 For a controller run independently admitted as `U.Work` under A.15.1, keep that occurrence separate from its response-time measurement result. That result and its evidence-use relation can enter direct clause evaluation. A separate clause status may follow from the evaluation; it does not inherit `Approved` by label or family edge.
+
+Suppose two experts independently interpret the same temperature record from the run. They provide two judgements about one observation. Repeating the test in two modes of one instrument may satisfy a request to vary conditions. If the question is whether both readings could share a calibration error, trace their dependence on the same calibration (§4.5).
 
 #### F.10:5.3 - Model card and a fairness clause
 
@@ -249,6 +253,8 @@ The AUC result leaves the clause “demographic parity delta ≤ 0.1” open. Ap
 #### F.10:5.4 - Status display cue
 
 A dashboard shows `Ready` beside lot L. The shift lead wants to know whether its dimensional inspection is complete. The dashboard legend defines `Ready` for that inspection, and the current signed entry identifies lot L, the drawing revision and the completed check. The lead can report completion for that lot and revision. To decide whether it may ship, consult the applicable release rule. If the signed inspection entry itself authorizes shipment under that rule, cite it; if release requires another decision, identify its holder and whether it has been made.
+
+**Could the decision stand even if the test never ran?** A team requires a GitHub Actions job for merging. The job would run the acceptance test, but its condition was false. GitHub treats the skipped job as successful for this check. Passing this check alone would also be consistent with a successful run. The recorded reason for skipping resolves the difference (§4.7). Suppose the team merges with no other attempt. If it promised to run that job’s test on that revision before merging and no exception applied, it missed its commitment. A test afterwards can still tell the team how the revision behaves.
 
 ### F.10:6 - Bias-Annotation
 
@@ -271,12 +277,12 @@ None of those use facts establishes System admission, a local system-role classi
 | `CC-F10-01` Target and direct result | Do the chosen target and scope answer the recipient’s question? Are the identity, governing rule and any domain result used as a premise established for that target? Where a conclusion about the whole depends on the arrangement of parts, do the inputs or a direct result establish what the rule requires? |
 | `CC-F10-02` Local value | Does the status expression resolve to an exact F.17 SchemeSenseCell under an effective ReferenceScheme and to one family/direct status pattern? |
 | `CC-F10-03` Use occurrence | Are bearer, target, value, scheme, scope, window, intended use, and direct obtaining basis explicit? |
-| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and G.11 currentness result recovered when they decide use? |
+| `CC-F10-04` Source | Are source assertion/register, edition/order rule, provenance path, and B.3.4 currentness result recovered when they decide use? |
 | `CC-F10-05` Assessment | Are the required evaluation results and rule applications identified? For independent judgements, distinct observations or a new run, do the actual Works and their conditions establish the particular claim? |
 | `CC-F10-06` Assertion/display | Is the C.2.1 status-assertion episteme distinct from publication occurrence, form, rendering, carrier, row, and dashboard cell? |
 | `CC-F10-07` Grounds | Which claim does the evidence support? Which source establishes the standing of the standard? For a clause, which rule makes it applicable and which result or authorized act supports the status? If you report a failure to fulfil a duty, who owed what under which rule or agreement? |
 | `CC-F10-08` Bridge | When the use needs semantic correspondence between different local-sense projections, are the exact F.9 occurrence, separate bounded-use claim and required reliance recoverable, while Card/description remains separate? |
-| `CC-F10-09` Interpretation | Does cross-family or cross-modality explanation name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
+| `CC-F10-09` Interpretation | Does interpretation across families, schemes or modalities name the exact `StatusInterpretationRelation`, direction, rule, scope/window and use? What warrants the conclusion under that rule? |
 | `CC-F10-10` Design-run | Are standard approval, runtime evidence, clause evaluation, and runtime satisfaction separate? |
 | `CC-F10-11` Receiving use | Is each actual premise/gate/assurance/permission/release/decision use grounded under its direct governor, with dated Work separately admitted only when that occurrence is claimed, rather than inferred from intended use or display? |
 | `CC-F10-12` No creation | Does status neither define/create its target nor turn evidence absence into target falsity? |
@@ -319,17 +325,17 @@ F.17/F.18 govern local sense and designation; F.9 governs cross-local sense brid
 
 | Practice question | Exact source and source-use status | F.10 adoption and rejected overread | Currentness and reopen condition |
 |---|---|---|---|
-| How should a clause status stay attached to an exact clause and evaluation use? | [ISO/IEC/IEEE 29148:2018](https://www.iso.org/standard/72089.html), confirmed current in 2024, is a **current standard reference** for requirements-engineering processes and information items. It does not supply F.10's status algebra. | **Adapt.** `ClauseStatus` concerns one clause. Its applicability follows from the rule and scope, its satisfaction from an evaluation, and its waiver from an authorized exception. Reject *compliant* without the clause, applicable rule, and result; neither a requirement document nor its lifecycle label proves satisfaction or waiver. | Reopen when 29148 is revised or a stronger cross-domain requirements source changes which clause, applicability, evaluation, or result distinctions must remain visible. |
-| How should a standard's edition and lifecycle standing remain distinct from approval of a method or configuration? | ISO's [international harmonized stage codes](https://www.iso.org/stage-codes.html) and [standards-development stages](https://www.iso.org/stages-and-resources-for-standards-development.html) are **current primary ISO process references** for publication, review, confirmation, revision, and withdrawal states. | **Adapt only the separation between an edition and its status.** `StandardStatus` names the exact source edition, target, scheme, window, and use. Reject the inference from a source's publication or confirmation state to enactment, runtime satisfaction, permission, compliance, or project approval. | Reopen when ISO changes the stage model or when another governing source family used by FPF needs a materially different distinction between edition and currentness. |
-| What does provenance establish, and what does it not establish about evidence standing? | W3C [PROV-O](https://www.w3.org/TR/prov-o/) (2013) is a stable Recommendation retained as **provenance lineage and reference**; it distinguishes entities, activities, agents, and qualified provenance relations. | **Adapt the separation, not a truth claim.** Recover the exact observation or result, source, provenance relation, and evidence-use relation before assigning `EvidenceStatus`. Reject provenance presence as target truth, corroboration, assurance, or sufficient evidence by itself. | Reopen if W3C supersedes PROV or a current evidence standard changes the provenance-to-evidence-use boundary consumed by F.10. |
-| How should cross-local status words remain local rather than becoming global synonyms? | [ISO 704:2022](https://www.iso.org/standard/79077.html) is a **current terminology standard** linking objects, concepts, definitions, and designations; F.9 supplies FPF's current relation between exact local senses. | **Adapt.** Recover each local value cell and use the separate interpretation rule for the receiving question; add an obtaining F.9 Bridge, bounded-use claim and current reliance only when that use needs semantic correspondence between different local-sense projections. Reject shared spelling, a family edge, or a mapping card as explanation, evaluation, substitution, or global identity. | Reopen when ISO 704 or the F.9 relation model changes the distinction between designations and concepts or the cross-local mapping used here. |
-| Why are a credential or dashboard view, its status, and a relying decision different objects? | W3C [Verifiable Credentials Data Model v2.0](https://www.w3.org/TR/vc-data-model-2.0/) (2025) is a **current W3C Recommendation** that separates issuer, subject, holder, verifier, credential, presentation, and credential-status information, and leaves authorization decisions outside the data model. | **Adapt.** A visible credential, register row, or dashboard cell is a cue or presentation. Recover the source assertion, target, status value, currentness, and actual receiving use separately. Reject display, verification, or credential status as permission, gate passage, assurance, system-role assignment, or relying decision. | Reopen when the VC Recommendation or its status standards change the boundaries among issuer, status information, presentation, and verifier that this example uses. |
+| Did passing a required check establish that the promised test ran? | [GitHub Actions, job conditions](https://docs.github.com/en/actions/how-tos/write-workflows/choose-when-workflows-run/control-jobs-with-conditions) documents success for a skipped job. [ISO/IEC/IEEE 29148:2018, scope](https://www.iso.org/standard/72089.html) distinguishes processes and their information items. | **Adapt** that distinction to the agreed work and any separate duty to submit its record (§4.2). **Reject** inferring performance or waiver from the decision alone when the same result admits different histories (§§4.7, 5.4). Check applicability, evaluation and authority for an exception separately. | Consult the job history when the distinction matters. Reconsider when the rule, execution evidence or promise changes. |
+| Does confirmation of a standard approve its use here? | ISO's [stage codes](https://www.iso.org/stage-codes.html) and [development stages](https://www.iso.org/stages-and-resources-for-standards-development.html) identify publication, review, confirmation, revision and withdrawal. | **Adapt** the distinction between an edition and its standing (§4.5). Apply the rule that connects the edition to local approval. Even approval leaves enactment and performance to be established (§5.2). | Recheck when a stage changes meaning or the local policy adopts a different edition or gives the stage a different effect. |
+| Do two reports provide independent evidence? | W3C [PROV-O](https://www.w3.org/TR/prov-o/) (2013), `used`, `wasGeneratedBy`, `wasDerivedFrom` and their qualified forms, relates entities and activities. | **Adapt** these relations in §§4.3, 4.5 and 5.2. Trace the agents, observations and judgements behind each report. Counting reports can count the same observation twice. A recorded origin alone establishes neither independence nor truth. | Reopen if further dependencies emerge or the claim needs a different kind of independence. |
+| Can two practices rely on the same status word? | [ISO 704:2022, scope](https://www.iso.org/standard/79077.html) distinguishes objects, concepts, definitions and designations. | **Adapt** this distinction in §§4.2 and 4.6. Resolve each local value. Test the interpretation rule for this use even when a mapping exists. Where meanings must correspond, establish the F.9 Bridge and its present applicability to this inference. | Reopen when the local senses, correspondence or intended inference change. |
+| Does verification authorize action? | W3C [Verifiable Credentials Data Model v2.0](https://www.w3.org/TR/vc-data-model-2.0/) (2025), especially §5.9, distinguishes issuer, subject, holder, verifier, credential, presentation and status information, leaving authorization to further rules. | **Adapt** the separation to a dashboard (§§4.2, 5.4). Recover the source assertion behind the display. To act on it, check what the decision rule permits for that target at that time. | Reopen if a new credential, presentation or status mechanism changes what the recipient can establish, or if the authority or decision rule changes. |
 
 ### F.10:12 - Relations
 
 **Builds on:** `F.17` for exact SchemeSenseCells and local-sense rows; `F.18` for designation NameCards; `F.9` for actual cross-local Bridge occurrences; `A.2.4` for first status-use positions; `C.2.1` for target-result and status-assertion epistemes; `A.15.1`/`A.6.1` for evaluation work and applications; and the exact subject pattern of every target/result used.
 
-**Coordinates with:** `A.10`/`G.6` for provenance and bounded reliance; `G.11` for currentness; `B.3` for assurance-result claims; `C.28` for causal use; `E.17`/`E.24.PUB` and C.29 for publication/representation; and the direct standard, clause, acceptance, gate, permission, commitment, release, and decision patterns for their own results and uses.
+**Coordinates with:** `A.10`/`G.6` for provenance and bounded reliance; `B.3.4` for currentness and `G.11` for refresh; `B.3` for assurance-result claims; `C.28` for causal use; `E.17`/`E.24.PUB` and C.29 for publication/representation; and the direct standard, clause, acceptance, gate, permission, commitment, release, and decision patterns for their own results and uses.
 
 **Precision-restoration exit.** When wording such as *status role*, *approved role*, *validated means compliant*, *green means ready*, or a family arrow hides target, result, value, scheme, window, source, interpretation rule, or actual use, recover those exact objects here and apply the pattern that defines each neighboring claim. Do not repair the phrase by minting a generic status, evidence, or result relation.
 

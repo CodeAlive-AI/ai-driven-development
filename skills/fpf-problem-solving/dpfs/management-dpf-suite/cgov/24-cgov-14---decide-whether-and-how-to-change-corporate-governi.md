@@ -27,7 +27,7 @@ Decision, effectivity and functioning can occur at different times. Some notices
 
 ### CGOV.14:4 - Solution
 
-Connect the desired practical change to its governing basis, the competent acts and how those responsible will use the changed arrangement.
+*What must participants be able to do differently? → What can they already change under today’s rules? → Whose acts will make a new arrangement effective, and when? → How will pending work continue? → What will participants need together? → Did the change solve the problem?*
 
 #### CGOV.14:4.1 - Identify the arrangement and the reason to change it
 
@@ -35,7 +35,7 @@ Describe the current difficulty and the desired difference in action. Specify th
 
 Locate the instrument or act that establishes it. Depending on the corporation, relevant sources can include law, articles, a shareholders' agreement, a board decision, a delegation or a committee charter. Determine how the applicable sources interact.
 
-Check whether the difficulty is already resolvable under the current arrangement. An access-setting failure or conflicting work allocation can need execution repair. For a proposed change in powers or protected conditions, identify the relations that would change.
+Can participants solve the problem by exercising existing powers with the right support? Consider how far a permitted change of access or scheduling would go under the present rule. Identify what would still require a change of powers, duties or protected conditions (§5.2).
 
 #### CGOV.14:4.2 - Recover the current route for changing it
 
@@ -43,19 +43,21 @@ Establish the participants and acts required by the present basis: proposal, dec
 
 Determine which conditions make the change effective and which duties arise after it becomes effective. Include any delayed start, transition condition, restricted amendment power or continuing contractual obligation that changes the route.
 
-The current amendment rules govern adoption. A proposed reduction in the required majority or removal of a consent right has no effect merely because it appears in the new text.
+Use the amendment rules in force at each required act. Work forward from those rules to the first event that changes them. A proposed amendment cannot by itself supply the authority to adopt it (§5.1).
 
 Use a sufficient current answer directly. Where a material rule is ambiguous or disputed, obtain the competent interpretation for that question and retain the resulting limits on action.
 
 #### CGOV.14:4.3 - Choose the response and make any transition workable
 
-Compare the live alternatives at the scope of the difficulty. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. Reuse OCE.14 when its comparison of organizational revisions supplies the needed analysis.
+If a proposal is still missing, start with the power or support that falls short (§4.1). Try changing who can act on that matter, within what limits and with what support (OCE.14 §4.3). Compare the resulting alternatives. Retaining the current arrangement, repairing its operation and adopting a different arrangement can have different costs and consequences. If a binding condition excludes the current arrangement, keep it as the basis for comparison. Use [OCE.14 §4.4](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce1444---compare-complete-options-under-one-current-basis) to compare complete alternatives.
 
-Retaining the arrangement or repairing its operation can resolve a difficulty. If asked to improve it, compare the benefit of changing it with the burden of transition and continued use. Continue below for a selected change.
+Weigh the expected improvement against the burden of transition and continued use. A permitted existing arrangement may already meet the need. If a comparison is due, include what participants could gain or give up by changing it. For a proposed change, test the transition before recommending it.
 
 For the selected change, explain the new powers or contributions, protected conditions, required means and affected pending matters. Determine how current delegations, unfinished decisions and relevant records will be treated. Preserve obligations whose discharge or alteration needs a separate act.
 
-Make the transition feasible: those who will perform the new contribution need to understand it, have the necessary capability and be able to obtain the information and services it requires. A legal power and the ability to exercise it are separate prerequisites. If the intended arrangement cannot yet operate, choose a permitted interim arrangement, delay the change where allowed, or limit its initial use. If several organs may independently call on the same adviser, determine whether their permitted calls can coincide and which require separate work. One joint opinion can serve several decisions when their rules allow it. Distinct hearings can require the adviser’s time separately.
+For each pending matter, follow the next required act through each timing of the change that could affect it, including a failure to obtain approval. Use the terms in force to identify who can receive an objection, obtain the evidence and respond. If people must act before learning whether the change took effect, check for a permitted way to preserve the objection and meet the deadline either way. If no common course works, work back from the deadline through the steps each procedure still needs. Find out whether those who must act can learn which procedure applies in time to complete those steps. Allow time to obtain confirmation and work out what to do if it fails to arrive. Report any unresolved risk to the deadline. Check for a gap in authority when the old assignment ends and for conflicting instructions if both continue. Establish how the successor will learn what has already been done, which findings can still be used and what the new assignment and procedure call for them to repeat. Recheck time, access and independence for that work.
+
+Identify who must understand the new contribution, perform it and obtain its inputs. Establish both the power to act and the ability to exercise it. Which calls on the same people or services can coincide? What can be supplied once for several recipients, and which contributions must be separate ([CGOV.5 §4.3](15-cgov-5---choose-an-arrangement-for-independent-corporate-ove.md#cgov543---make-membership-and-support-workable))? If the arrangement cannot yet operate, choose a permitted interim arrangement, delay the change where allowed or limit its initial use.
 
 #### CGOV.14:4.4 - Obtain the corporate acts and establish effectivity
 
@@ -69,13 +71,13 @@ If a condition remains unsatisfied, return the achieved result and the next need
 
 Provide the operative wording and its practical consequences to those who rely on it. Update the affected instructions, assignments, permissions, services and records. Explain how a pending matter should proceed and who answers a remaining authority question.
 
-Before use, check whether participants can exercise the required capabilities together on the terms promised. A representative trial may settle a remaining doubt. An authoritative record can establish that a corporate act took effect. Trace its constituent operations, such as casting and counting votes, when they are in question or the conclusion depends on them.
+Before use, check whether the participants can exercise the required capabilities together on the terms promised. A trial can settle whether a particular combination of requests was handled. To extend that conclusion, show why the conditions it tested cover the combinations relied on, including simultaneous calls on the same people and means ([CGOV.9 §4.4](19-cgov-9---establish-and-operate-internal-control.md#cgov944---examine-operation-and-interaction)). An authoritative record can establish that a corporate act took effect. Trace its constituent operations when they are in question or the conclusion depends on them ([CGOV.16 §4.3](26-cgov-16---reconcile-constituent-and-encompassing-corporate-g.md#cgov1643---recover-the-constituent-contributions-and-their-availability)).
 
-Correct an operating defect through the appropriate method. Do not treat an unchanged software limit as the law, or a changed software limit as a grant of authority.
+Compare what participants have the right to do with what the operating arrangements allow them to do. Trace each restriction or permission to its source, then correct the discrepancy under the relevant authority. Changing a service setting cannot supply a corporate act that the rule requires separately (§5.1).
 
 #### CGOV.14:4.6 - Follow the consequence that justified the change
 
-Use the relevant consequence and return condition to establish whether the arrangement solves the difficulty. An effective amendment proves a changed rule, not an improvement in corporate performance.
+Return to the difficulty in §4.1. Identify the expected difference in action and the evidence needed to attribute it to the change. To assess a change in oversight, compare similar matters before and after it, including any that should have reached the responsible body but did not. Could the people concerned now question the evidence, get an answer and act in time? What happened in the work the change displaced? Use [OCE.13 §4.4](../oce/35-oce-13---observe-and-compare-organization-change-consequence.md#oce1344---compare-consequences-under-their-supported-basis) to examine other explanations, such as lighter demand or temporary help. Where the evidence establishes only that a rule took effect or that one case was handled, limit the conclusion accordingly.
 
 CGOV.13 supports the governing response to the observed result. Retain, repair or reconsider the arrangement as warranted; a later amendment again uses its then-current authority and protection conditions.
 
@@ -85,19 +87,21 @@ CGOV.13 supports the governing response to the observed result. Retain, repair o
 
 This constructed example uses the following rules. OrisCo has one hundred voting units. Its current amendment rule requires at least seventy-five favourable units and, for a delegation change, consent of at least two-thirds of a thirty-unit class. An adopted amendment takes effect on registration. The current executive commitment limit is fifty. The approved budget covers the proposed seventy-unit commitment; no other spending or consent condition is outstanding.
 
-A proposed amendment raises that limit to eighty and lowers the future amendment majority to sixty. Seventy units support it, including twenty of the protected class. The class condition is met, but the current seventy-five-unit condition is not. The proposed sixty-unit rule cannot authorize its own adoption. The executive limit remains fifty.
+A proposed amendment raises that limit to eighty and lowers the future amendment majority to sixty. Seventy units support it, including twenty of the protected class. The class condition is met, but the current seventy-five-unit condition is not. The proposed sixty-unit rule cannot authorize its own adoption. The executive limit remains fifty. The same issue would arise if this delegation amendment also sought to abolish the protected class’s consent. Under §4.2 apply the current conditions to that change too.
 
 A later properly performed decision receives eighty favourable units, including the same twenty class units. All other stipulated adoption conditions are met. The amendment is approved on Monday and registered on Friday. A commitment of seventy on Thursday remains outside the executive's delegation. It must wait or proceed under another applicable authority, if one exists.
 
-On Friday the amended delegation becomes effective. The purchasing service still rejects commitments above fifty. That is now an operating mismatch with the effective delegation. The authorized administrator changes the service permission under the normal access procedure. The executive then enters the seventy-unit commitment within the amended power and the unchanged budget conditions. Updating the service did not itself confer that power.
+On Friday the amended delegation becomes effective. The purchasing service still rejects commitments above fifty. That is now an operating mismatch with the effective delegation. The authorized administrator changes the service permission under the normal access procedure. The executive then enters the seventy-unit commitment within the amended power and the unchanged budget conditions. Updating the service did not itself confer that power. This time the missing contribution was an operating correction under §4.5. Before Friday that correction alone could have allowed an unauthorized commitment.
 
 #### CGOV.14:5.2 - A committee remit changes without amending the articles
 
 In another constructed case, the current rules let the board establish an advisory committee and amend its remit by board decision, effective immediately. The committee advises on financial reporting. The board wants it also to examine the design of specified nonfinancial controls. No shareholder consent or external filing is required by the supplied rules; appointment and final board decision powers remain unchanged.
 
-The board adopts the expanded remit through its required procedure and communicates the new wording. The amendment is effective. The committee's members lack the relevant control-design competence, so the board also arranges qualified specialist support under its existing powers.
+The board adopts the expanded remit through its required procedure and communicates the new wording. The amendment is effective. Are the same members eligible to examine the new controls? Return to [CGOV.7 §4.2](17-cgov-7---arrange-independent-review-and-a-disinterested-corp.md#cgov742---choose-reviewers-and-eligible-decision-participants) to check their independence on the new matter. Suppose they meet the independence requirement but lack the relevant control-design competence. The board also arranges qualified specialist support under its existing powers.
 
-Once support and information are available, the specialist assesses the control design. Under this advisory remit, the committee must consider that assessment and form the advice it gives the board. If its remit only required forwarding the specialist’s opinion, verified delivery could finish that narrower assignment. The board retains its decision power.
+Once support and information are available, the specialist assesses the control design. Under this advisory remit, the committee must consider that assessment and form the advice it gives the board. If its remit only required forwarding the specialist’s opinion, verified delivery could finish that narrower assignment. The board retains its decision power. If another organ can call for the same specialist, §4.3 sends us back to the promised terms. One joint opinion may answer both questions. A right to a separate confidential hearing can require a second appointment with the specialist. If both can insist on the same hour, obtain a second eligible specialist where substitution is allowed. Otherwise secure an effective change of terms or report which promises cannot be kept.
+
+Suppose the previous reviewer forwards a pending objection to the committee and closes the file as soon as the amendment takes effect. Under the transition terms the committee must advise on this case before the control goes into use. Check whether the committee received the supporting evidence and could still obtain a response before the control went into use. If essential evidence first became available to the committee after that date, it missed the chance to give informed advice in time. Recover any remaining opportunity to correct the control and check other cases that crossed the same date (§§4.3, 4.6).
 
 ### CGOV.14:6 - Bias-Annotation
 
@@ -111,7 +115,7 @@ A dominant participant can describe a rights-reducing change as an efficiency im
 - The present rules supply the amendment powers and cumulative conditions.
 - The proposed text is not used as authority for its own adoption.
 - Approval, effectivity and functioning are distinguished where they occur separately.
-- Continuing obligations and affected pending matters have usable treatment.
+- Continuing obligations and affected pending matters have usable treatment, including a way to resolve outstanding objections.
 - Where operating capability is required, the necessary people, information and services are available for the work the bodies are entitled to call for, including any separate contributions required together.
 - Any claimed improvement is supported by consequences beyond the amendment itself.
 
@@ -139,11 +143,11 @@ OCE.14 supplies the broader method for revising organizational relations from qu
 
 ### CGOV.14:11 - SoTA-Echoing
 
-The [G20/OECD Principles, chapter V](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) call for attention to whether governance remains appropriate as a company and its circumstances change. This pattern adopts that revisability and uses the applicable rules and instruments to establish who can amend the arrangement.
+The [G20/OECD Principles, V.D.3](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-8.html) call for attention to whether governance remains appropriate as a company and its circumstances change. This pattern adopts that revisability and uses the applicable rules and instruments to establish who can amend the arrangement.
 
-[Companies House guidance on constitution changes](https://www.gov.uk/make-changes-to-your-limited-company/constitution-and-articles-of-association) distinguishes adoption and the relevant document-submission duties. Its [event-driven filings guidance, section 6.1](https://www.gov.uk/government/publications/life-of-a-company-event-driven-filings/life-of-a-company-part-2-event-driven-filings#change-of-constitution) specifically makes registration a condition of an objects amendment's effect. Adopt the question about each act's role; do not generalize that condition to every instrument or jurisdiction.
+[Companies House guidance on constitution changes](https://www.gov.uk/make-changes-to-your-limited-company/constitution-and-articles-of-association) distinguishes adoption and the relevant document-submission duties. Its [event-driven filings guidance, section 6.1](https://www.gov.uk/government/publications/life-of-a-company-event-driven-filings/life-of-a-company-part-2-event-driven-filings#change-of-constitution) identifies registration of the form as a condition for a change of company objects to take effect. Section 4.2 asks which event has that role under the instruments at hand.
 
-OCE.14, Decide Whether and How to Revise the Organization from Qualified Results, compares revisions with authority, transition costs and unrealized work retained. Reuse that contribution when a substantive arrangement choice is needed. A known, permitted small amendment may require little comparison; a redistribution of protected powers can require substantially more. Neither effort alone establishes the change's legal effect or practical benefit.
+If the existing remit permits the work, restoring access can save amendment and transition costs. If a protected power must change, giving access first could enable an unauthorized act (§5.1). [OCE.14 §4.4](../oce/36-oce-14---decide-whether-and-how-to-revise-the-organization-f.md#oce1444---compare-complete-options-under-one-current-basis) helps compare the alternatives and the work displaced. Here §§4.3–4.6 also trace each pending act to its governing rule and to someone able to perform it. Reconsider the choice if the effective date moves or a duty goes unattended.
 
 ### CGOV.14:12 - Relations
 
