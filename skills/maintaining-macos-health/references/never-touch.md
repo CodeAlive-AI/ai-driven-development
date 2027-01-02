@@ -176,6 +176,8 @@ For IDEs, only logs, caches, indexes, plugin caches are safe. Never user setting
 ### Crypto wallets / hardware wallet apps
 - **Exodus** — `~/Library/Application Support/Exodus/` holds encrypted seed-derived wallet files. Without the 12-word recovery phrase, deletion = irreversible loss of access to funds.
 - **Electrum** — `~/Library/Application Support/Electrum/wallets/` (per-wallet `.dat` files, encrypted with passphrase).
+- **Nault** (Nano/XNO desktop wallet) — `~/Library/Application Support/nault/` (lower-case folder). The encrypted wallet lives in `Local Storage/leveldb/` inside it, so this is not a browser-style cache. Without the seed, deletion = loss of access to funds.
+- **Nano node** (`nano_node`, Nano/XNO) — `~/Library/Nano/` holds `wallets.ldb` (node wallets and their encrypted seeds), `config-node.toml` and the ledger `data.ldb`. The ledger is large and can be re-synced; `wallets.ldb` cannot be recreated without the seeds.
 - **Ledger Live** (`com.ledger.live-desktop`) — `~/Library/Application Support/Ledger Live/` stores account list + transaction history. Funds are on the hardware device, but recovery phrase is needed to rebuild account state if app data is lost (Ledger support ZD-8490479490533).
 - **Trezor Suite** (`io.trezor.Trezor-Suite`) — `~/Library/Application Support/@trezor/suite-desktop/`.
 - **MetaMask** browser extension state lives inside the browser profile (Chrome/Brave/Arc). Deleting the browser profile = wallet seed loss unless backed up.
@@ -294,6 +296,8 @@ These are inside Application Support but are NOT regenerable. Only the cache-fam
 | OrbStack | `~/Library/Application Support/OrbStack/`, `~/Library/Group Containers/HUAQ24HBR6.dev.orbstack/` | VM disk images + Docker state. Often 10–50 GB but contains the entire dev environment. |
 | Ledger Live | `~/Library/Application Support/Ledger Live/` | Account list + transaction history. Funds safe on device, but recovery phrase required to rebuild app state. |
 | Exodus | `~/Library/Application Support/Exodus/` | Encrypted wallet files. Without seed phrase, deletion = permanent loss of funds. |
+| Nault | `~/Library/Application Support/nault/` | Nano/XNO wallet; encrypted wallet in `Local Storage/leveldb/`. Without seed, deletion = permanent loss of funds. |
+| Nano node | `~/Library/Nano/wallets.ldb` | Nano/XNO node wallets and encrypted seeds. `data.ldb` beside it is the re-syncable ledger; `wallets.ldb` is not. |
 | tmux-resurrect | `~/.tmux/resurrect/` | Plaintext session snapshots + `last` symlink. No restore mechanism after deletion. |
 | Neo4j Desktop | `~/Library/Application Support/Neo4j Desktop/` | Registered DBMSes, graph data, plugins. Often 1–2 GB but holds primary user databases. |
 
