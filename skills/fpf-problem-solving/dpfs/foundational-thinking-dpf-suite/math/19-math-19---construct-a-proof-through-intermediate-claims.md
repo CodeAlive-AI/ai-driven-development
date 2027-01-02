@@ -95,7 +95,7 @@ Inspect any apparent cycle. Induction can justify use of a smaller case under it
 
 For cases, establish the target for every admitted branch. For an implication, discharge its temporary assumption when returning to the outer argument. For a contradiction argument, retain the logical principle that turns the contradiction into the requested conclusion; extracting a witness can remain a further question.
 
-Write enough of the completed argument for another prepared reader to recover the decisive inference. A proof assistant can check a formal derivation and its dependencies when that is useful. Read the checked statement back in the terms of the original problem. Compare the allowed objects, order of choices, assumptions and result. Try a case the work needs but the formal statement might exclude, such as a nonempty accumulator in §5.3 when that generalization is required.
+To decide how much to write at the decisive inference, derive the next claim from what the passage has established and the results and rules the reader can be expected to know. If that requires a new lemma, supply its derivation or point to an accessible proof with the needed hypotheses. A proof assistant can check a formal derivation and its dependencies when that is useful. Read the checked statement back in the terms of the original problem. Compare the allowed objects, order of choices, assumptions and result. Try a case the work needs but the formal statement might exclude, such as a nonempty accumulator in §5.3 when that generalization is required.
 
 #### MATH.19:4.6 - Return the result to its use
 
@@ -193,11 +193,11 @@ For the argument being constructed:
 
 ### MATH.19:8 - Common Anti-Patterns and How to Avoid Them
 
-**Using the desired conclusion inside its supporting lemma.** If the lemma that justifies a rearrangement is proved by assuming that rearrangement, the gap remains. Prove the smaller commuting statement from its own premise, as in :5.2.
+**Using the desired conclusion inside its supporting lemma.** Follow the lemma’s dependencies until you reach established premises. If you meet the desired conclusion again, find an independent argument, or justify the appeal to a smaller case by induction (§4.5). See :5.2 for a separate proof of the auxiliary claim.
 
 **Fixing a parameter that the next step changes.** The empty-accumulator hypothesis in :5.3 cannot be applied to a nonempty accumulator. Generalize the statement and recheck the base and step.
 
-**Silently changing a premise to finish the proof.** Commutation makes the rearrangement in :5.2 valid. If it is absent from the intended use, state the changed theorem or retain the interleaved operation.
+**Silently changing a premise to finish the proof.** Establish the added premise for the intended use, prove the original claim another way, or state which restricted result you have. In :5.2, without commutation you can still calculate in the original order.
 
 **Closing a different composite.** The two inverse identities in :5.1 support different conclusions. Compare the operands and order of the proved statement with the question being answered.
 

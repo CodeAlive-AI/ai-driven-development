@@ -56,11 +56,11 @@ Use [FPF A.10][A10] when the source-to-use account must remain recoverable and c
 
 #### ADM.13:4.3 - Make authorized retrieval and interpretation workable
 
-Provide an authorized way for each required reader to retrieve the record and interpret it for the intended use. Establish that it works from relevant evidence or by trying the retrieval where necessary.
+For each required reader, work back from the answer to the fields, links and interpretation rules they need. Provide an authorised route and show how to locate and combine these in time. For actual operation of the route, use available evidence and try the retrieval if a material uncertainty remains that it can settle.
 
 Apply the access and disclosure rules for the record. Give a participant the information needed for the legitimate use through an appropriate protected channel. Separate the ability to retain a record from permission to disclose all of its contents.
 
-Before retiring a format or system, try answering each required kind of question with only what the authorised reader will retain. Check the links between entries and the rules for interpreting them. If different histories could now give the same record but require different answers, restore a permitted way to tell them apart. A conversion that preserves visible words but loses the relation between decision, beneficiary and effective date may defeat the needed use. Where conversion or restoration is needed, use a method appropriate to that technical work.
+Before retiring a format or system, try answering each required kind of question with only what the authorised reader will retain. Check the links between entries and the rules for interpreting them. Could two histories leave the reader with the same records and other information obtainable in time, yet require different answers? If so, preserve a permitted way to distinguish them or identify the question you can no longer answer. Where only a suitable response is due, one answer justified in every history still possible for that reader can suffice. To reduce retention, keep what the rules require in its own right and try removing other material while repeating this test for all required uses. For the fewest entries from a fixed short list, try groups in order of increasing size (ADM.5 §4.2). A conversion that preserves visible words but loses the relation between decision, beneficiary and effective date may defeat the needed use. Where conversion or restoration is needed, use a method appropriate to that technical work.
 
 #### ADM.13:4.4 - Correct the right thing
 
@@ -68,7 +68,7 @@ Determine whether the defect concerns a description, an absent evidential link, 
 
 For a mistaken description, preserve enough of the original and correction to support the required historical use. State what was corrected and the effective facts the new account describes. A spelling correction does not constitute another appointment or move its effective date.
 
-If the governing rule makes a registration act constitutive, establish whether and when that act took place. If its occurrence remains unknown, retain that limit on the institutional conclusion. If the payment is still outstanding, use ADM.9–ADM.10 to provide or reconcile it.
+If the governing rule makes a registration act constitutive, establish whether and when that act took place. If its occurrence remains unknown, retain that limit on the institutional conclusion. For provision still owed, use ADM.9 and reconcile disputed performance under ADM.10.
 
 A later source may change what can now be established about an earlier event. Preserve both the earlier decision's actual grounds and the later qualified account. The responsible participant applies the case procedure to determine whether revision or a remedy is due.
 
@@ -82,7 +82,7 @@ Apply authorized disposal only to the eligible scope. Retention for one continui
 
 #### ADM.13:4.6 - Establish what the reader can recover
 
-Use an applicable retrieval result, or try the question that made the record necessary. Recover the earlier grounds, establish the effect of a correction or supply a permitted extract, as needed. If a changed identifier, an unavailable reader or a disputed source could defeat that use, check the affected connection.
+Derive the answer to the required question from what the authorised reader can still obtain and interpret (§4.3). Recover the earlier grounds, establish the effect of a correction or supply a permitted extract, as needed. Check affected links after an identifier changes, a reading tool disappears or a source is disputed. If someone else must take over, check their access and means too.
 
 Return the record arrangement and its applicable limits, or the missing capability, source or decision. A representative retrieval establishes the tested use under its conditions.
 
@@ -120,7 +120,7 @@ Records also reflect the perspective of their producer. Preserve participant cor
 
 **Recognition.** The record arrangement names the required use and reader, necessary content and meaning, applicable access, and the distinct correction and retention conditions. Where the sought answer cannot be recovered, it identifies the missing source, access, interpretation or decision. It separates a description from any constituting act or actual provision.
 
-**Assurance for reliance.** To support a claim of retrievability, use an applicable earlier retrieval or check that the intended reader can recover and interpret the answer through the authorized channel. Cover any correction, identity change, hold or reader withdrawal material to that use. If the answer is unavailable, establish the source, access or interpretation limit that prevents retrieval. For disclosure or disposal, establish the authority for that action.
+**Assurance for reliance.** For retrievability, trace each required answer through the retained links and rules to what the intended reader can obtain through the authorised channel (§§4.3, 4.6). Use an earlier retrieval as evidence for the operation it covers. Cover any correction, identity change, hold or reader withdrawal material to that use. If the answer is unavailable, establish the source, access or interpretation limit that prevents retrieval. For disclosure or disposal, establish the authority for that action.
 
 ### ADM.13:8 - Common Anti-Patterns and How to Avoid Them
 

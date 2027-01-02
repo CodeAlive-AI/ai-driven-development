@@ -136,7 +136,7 @@ The word “bound” can also conceal a direction error. A convenient relaxed ca
 | Use a feasible relaxed objective as a minimizing lower bound | It can exceed the original optimum. Obtain an optimum, a dual lower bound or another justified bound. |
 | Return the relaxed point as the original answer | Fractions or forbidden transitions can make it unusable. Construct and check recovery under the original conditions. |
 | Round without examining the constraint | Coverage or capacity can fail. Try each rounding direction. Where would it leave a shortfall or exceed a limit? Look for a compensating change and check the combination (§4.4). |
-| Reuse the old relaxation after adding allowed operations | A former lower bound can become an overestimate, as with diagonal moves. Rebuild the problem comparison. |
+| Reuse the old relaxation after adding allowed operations | Can every newly feasible choice still be represented at no greater cost for minimization, or at no lower value for maximization (§4.2)? Keep the bound if its grounds still hold. Otherwise rederive it before pruning (§5.2). |
 | Tighten a bound after it has answered the only question at issue | What would further work establish for the required finding, its justification or a decision? Complete any required checks. Refine further only if the gain warrants the cost. |
 
 ### CMP.5:9 - Consequences

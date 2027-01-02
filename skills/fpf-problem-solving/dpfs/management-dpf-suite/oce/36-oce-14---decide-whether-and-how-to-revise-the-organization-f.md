@@ -85,7 +85,7 @@ Complete each serious alternative around the result, affected relations, people,
 
 Use OCE.3–OCE.8 when a concept, contribution architecture, continuing position, assignment, paired architecture or whole work arrangement must be designed or compared. Use its result in the revision comparison. A product-side change still needs its product or service owner.
 
-Test reversal against the present world. Are the former holder, access, evidence, provider support and recovery conditions still available and permitted? An earlier chart does not restore them. Keep a qualified alternative with its real cost, or return the precise recovery gap.
+Test reversal against the present work. Which commitments took effect under the new arrangement? What have participants already done in reliance on them? Trace what the previous arrangement would need to honour, revise or settle, including pending work and rights still open to others. Who may change those terms? Are the former holder, access, evidence, provider support and recovery conditions still available and permitted? An earlier chart does not restore them. Keep a qualified alternative with its real cost, or return the precise recovery gap.
 
 #### OCE.14:4.4 - Compare complete options under one current basis
 
@@ -137,7 +137,7 @@ The organization can preserve a demonstrated contribution, repair the relation t
 
 #### OCE.14:5.1 - Repairing PumpWorks support while preserving the release contribution
 
-This constructed case continues only after the separately supplied conditions of limited hybrid use. Safety acceptance and release authority remain separately held; the coordination-responsibility predicate is still missing.
+Suppose the conditions for limited hybrid use have now been met. Safety still decides whether to accept the evidence. The release director decides whether to release. Here the question is who can change the support assignment and when. Establishing a duty to coordinate the evidence would still require the rule or agreement specifying who owes that work to whom (OCE.6 §5).
 
 OCE.13 supplies a bounded comparison: late evidence returns fell from 8/40 to 3/40, while late service follow-ups rose from 2/20 to 6/20 under the same counting rules. Staffing, incident and product mix remain possible explanations. The comparison does not prove that the hybrid arrangement caused either difference.
 
@@ -179,9 +179,7 @@ If a current sufficient middle-row decision arrives before the extra session sta
 
 #### OCE.14:5.2 - A good proposal after an association chair's term
 
-A standards association has evidence that an editorial-return assignment delays member review. The proposed reassignment is reasonable, volunteers are willing and the repository can support it. The current chair's term has nevertheless ended, and the bylaws do not give that former holder the required decision authority.
-
-OCE.14 returns a bounded proposal and the exact current authorization question to the association's governance owner. It can preserve ordinary interim work only to the extent already permitted by the applicable rules. Determine who may authorize the reassignment during the vacancy. An already empowered deputy or governing body may decide. If the bylaws reserve that act to a serving chair, it requires a renewed mandate or an authorized new appointment. Any required employer commitments come from the employers empowered to give them.
+In OCE.11 §5.3, suppose the proposal is now to reassign editorial work to avoid delaying member review. The volunteers agree and the repository can support the change. Apply the same check to the power to reassign the work during the vacancy. Until the authorized party decides, return the proposal and identify what can continue under existing authority. Obtain any required employer commitments from those entitled to make them.
 
 After an authorized decision-maker supplies a current decision, use OCE.6 to establish the specific assignment and access relations where needed. Carry out the later editorial work under those effective conditions. Adopting the standard still requires its own decision.
 

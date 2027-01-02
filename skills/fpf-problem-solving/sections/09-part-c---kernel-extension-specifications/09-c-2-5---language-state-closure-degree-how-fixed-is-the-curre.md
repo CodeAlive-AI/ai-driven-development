@@ -36,7 +36,7 @@ A closure assessment states the fixity and its grounds. Claims about a binding r
 
 #### C.2.5:4.5 - Recover the choice before assigning a level
 
-Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Read what the note or applicable rule permits now. For a claim of narrowing, recover the wider possibilities from the earlier terms or from the options available before applying the restriction. Apply each stated reason for dropping an option. Which options does the account still allow? Check for a selection, its grounds and what would reopen it (§16.2). A newly imagined alternative can challenge the choice without showing what the author considered. If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
+Which choice matters? To establish narrowing, show what reduced a wider field. Two named alternatives alone cannot do that. Read what the note or applicable rule permits now. For a claim of narrowing, recover the wider possibilities from the earlier terms or from the options available before applying the restriction. Match the options by what each would let the practitioner do or explain. Apply each stated reason for dropping an option. Which earlier options remain, and which new ones have become possible? If the new field admits a possibility excluded before, report that gain separately. A shorter list can both drop and add possibilities. To show narrowing under a new rule, hold the starting field fixed and show what that rule alone excludes. Check for a selection, its grounds and what would reopen it (§16.2). A newly imagined alternative can challenge the choice without showing what the author considered. If all explanations call for the same action, the action may be settled while the cause stays open. Before extending the conclusion beyond a list, establish coverage or give an argument that applies to omitted alternatives.
 
 An ordinary answer can suffice. For a comparison, chart position or threshold match the narrowing and reopening conditions to §4.2. Keep uncertain readings open. Greater fixity can help execution and impede inquiry. Retain the alternatives and reasons behind the level.
 
@@ -129,7 +129,7 @@ Suppose the supervisor withdraws Mira’s assignment and leaves the choice open 
 To assign `CD`, ask:
 
 - which choice is being assessed, which alternatives does the account leave open for it, and what sets the bounds of that field?
-- is one route merely preferred, or fixed?
+- what, if anything, narrowed the field (§4.5)? Does the account favour an option, select it subject to routine reconsideration, or restrict how that selection can change (§4.2)?
 - if the closure is binding, what applicable guard, `governingPatternRef`, or `authoritySourceRef` makes it so?
 - what would count as an admissible reopen trigger?
 

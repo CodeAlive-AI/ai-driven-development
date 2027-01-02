@@ -11,7 +11,7 @@ Name the decision or operating claim the account must support. Identify its subj
 
 This pattern governs the construction and maintenance of that account within continuing operations. The responsible practitioner uses the account to make any operating decision required. Use an adequate existing account directly when its meaning and evidence fit. Statistical estimation, causal investigation or a professional acceptance judgment needs its own method when the receiving claim requires it.
 
-For example, suppose the service objective covers all requests due this month. At a cutoff after all forty deadlines, twenty-seven requests had finished on time, three late and ten were still open. Timely service was 27 out of 40, or 67.5%. The 90% figure, 27 out of 30, describes only requests completed by the cutoff. The service question determines which requests count.
+Start with what should count for the operating question. Compare it with what reaches the records (§§4.1–4.3). For the share of eligible requests served on time, use the population the undertaking covers. Separate known late cases from those for which timeliness remains open. Check whether even the most favourable assignment of the latter could meet the target (§§4.5, 5.1–5.2).
 
 ### OPS.15:2 - Problem
 
@@ -75,7 +75,7 @@ Lead with the conclusion supported for the receiving use, then show the observat
 
 Several views can be useful. A coordinator needs current readiness and service risk; a finance practitioner needs accepted service, payable amounts and receipts; a release practitioner needs evidence applicable to a particular configuration. Keep the correspondence between their subjects explicit where the decision crosses views.
 
-A shared table is appropriate when it preserves these meanings. Separate views are appropriate when they answer different questions.
+Try a shared table or separate views. What decision or finding can each participant reach from what they could obtain and use in time (OPS.4 §4.1)? Where a decision uses totals from two accounts, vary how the entries could correspond while keeping both totals fixed. If that changes the conclusion, preserve the needed link or supply the answer from a source that can establish it.
 
 #### OPS.15:4.5 - Stop when the evidence suffices and refresh when its grounds change
 
@@ -171,7 +171,7 @@ A measure already reported can also become the default objective. State the inte
 | Misuse | Working repair |
 | --- | --- |
 | Use completed-only data to describe every due request. | Recover the due population and retain overdue open work in the service denominator. |
-| Join every event to one arbitrary case identifier. | Preserve the actual relationships among requests, attempts, configurations and accepted results. |
+| Join every event to one arbitrary case identifier. | Trace each event to the subjects it concerned and recover the relations in effect at the relevant time (§4.3). |
 | Add a second dashboard to reconcile a definition conflict. | Resolve the differing populations, dates or meanings before choosing a presentation. |
 | Treat a current file as current evidence. | Recover the observation time and the conditions under which it remains applicable. |
 | Collect every unresolved detail before making any decision. | Test whether its possible values can affect the requested conclusion or choice, while preserving other necessary uses. |
@@ -197,7 +197,7 @@ The [SRE Workbook's guidance on service indicators](https://sre.google/workbook/
 
 [Kanban's flow measures](https://kanbanguides.org/the-kanban-guide/2025.5/) make work boundaries and elapsed-time evidence explicit. The account retains their useful defined-population discipline while choosing measures for the receiving question. The due-cohort example uses a service-deadline population that must be defined separately from a completed-item cycle-time population.
 
-The [OCEL 2.0 specification](https://www.ocel-standard.org/2.0/ocel20_specification.pdf), sections 3–4, and [van der Aalst's 2023 account of object-centric process mining](https://www.mdpi.com/2227-7390/11/12/2691) support preserving events' relationships to several objects. Section 4.3 adopts that representation choice where one case identifier would lose the PumpWorks relationships. These sources describe representation and analysis; they do not establish the operating decision or the validity time of every relation. A larger measurement or process-mining system is appropriate when its result could materially improve the claim or decision at a justified cost; the simple account remains preferable where existing observations and a transparent bound suffice.
+The [OCEL 2.0 specification](https://www.ocel-standard.org/2.0/ocel20_specification.pdf), sections 3–4, and [van der Aalst's 2023 account of object-centric process mining](https://www.mdpi.com/2227-7390/11/12/2691) support preserving events' relationships to several objects. Section 4.3 adopts that representation choice where one case identifier would lose a relation needed to interpret an event (§5.3). These sources describe representation and analysis; they do not establish the operating decision or the validity time of every relation. A larger measurement or process-mining system is appropriate when its result could materially improve the claim or decision at a justified cost; the simple account remains preferable where existing observations and a transparent bound suffice.
 
 Use FPF A.11.OP to decide which observations to keep for a reporting, decision, assurance or recovery need. Reconsider the account when its use, population, event meaning, source coverage or observation method changes.
 

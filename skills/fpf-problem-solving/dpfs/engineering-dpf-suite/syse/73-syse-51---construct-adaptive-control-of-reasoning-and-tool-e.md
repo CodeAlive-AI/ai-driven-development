@@ -25,7 +25,7 @@ Additional work can change a decision, strengthen or limit the grounds for it, o
 
 Start from what the recipient needs to decide, do or learn. What can you already give them? Which part still needs work? Identify the effects to preserve or avoid and the means to carry out the chosen action, check its result and report back.
 
-Try finishing with what you have. For each unsupported step, trace the result to its inputs. Vary an unsettled input within the conditions of the work and follow what the recipient could conclude or do. Which answer would change your choice, its justification or what you could tell the recipient? Look for a calculation or observation that could distinguish those answers. If extra work on the same inputs would leave the question open, identify the missing fact or reconsider how to pose the question. A report on why a decision remains open can itself be what the recipient needs.
+Try finishing with what you have. For each unsupported step, trace the result to its inputs. Vary unsettled inputs, including combinations the work permits, and follow what the recipient could conclude or do. Which answer would change your choice, its justification or what you could tell the recipient? Look for a calculation or observation that could distinguish those answers. If extra work on the same inputs would leave the question open, identify the missing fact or reconsider how to pose the question. A report on why a decision remains open can itself be what the recipient needs.
 
 Match each inquiry to the distinction it can reveal. Sampling a model can reveal variation in its answers. To establish which answer agrees with the current service state, obtain evidence of that state. Check access before counting on a tool or a different model.
 
@@ -47,13 +47,13 @@ Work back from completion for each outcome you plan to handle. If an answer woul
 
 At each choice, remove moves that would breach a hard limit. Where completion is required, allow for the work still due. Reserving enough for the most demanding continuation and admitting optional work from the remainder can suffice. If that excludes a useful inquiry, check which costs can occur together, when each reservation is required and what can be released before the next operation. Compare benefit and burden even for moves that fit. Shorten or decline an optional inquiry that would prevent completion. If required work cannot fit, report the conflict and what can still be done.
 
-Stop further reasoning when the supported result suffices for the receiving decision, action or requested finding, when no affordable move could improve the result enough to justify its burden, or when changed conditions defeat the intended task. Stopping that reasoning may lead to execution, a needed observation or a usable partial return; it need not mean that the whole task is complete.
+Stop optional reasoning when the supported result suffices for the receiving decision, action or requested finding, when no affordable move could improve the result enough to justify its burden, or when changed conditions defeat the intended task. If a required step is no longer possible, report what prevents it. Stopping that reasoning may lead to execution, a needed observation or a usable partial return; it need not mean that the whole task is complete.
 
 Use the selected rule in a practicable instruction or runtime control. Use SYSE.47 if the procedure still needs construction. Use SYSE.40's qualified controls for software capacity and retry limits. A written cue can support a person's allocation; it is not a software-enforced bound on mental activity. A learned preference for cheap trajectories supplies no hard-cap guarantee. If a tool's cost is unbounded or completion uncertainty consumes the reserve, obtain a bounded alternative or return the feasibility gap rather than assuming the reserve will suffice.
 
 #### SYSE.51:4.4 - Qualify allocation on complete attempts
 
-Compare adaptive allocation with feasible fixed or manual alternatives for the same intended result, acceptance conditions and resource accounting. When claiming performance beyond the construction and tuning cases, use final tasks from outside that adaptation. Measure receiving success and protected effects alongside total reasoning, evaluation, tool and integration burden in the applicable units; count failed attempts too. For people, record material differences in prior practice, assistance, fatigue and task order; repeated use of an already solved case cannot establish the same fresh-task comparison.
+Compare adaptive allocation with feasible fixed or manual alternatives for the same intended result, acceptance conditions and resource accounting. For a guarantee, give one rule the performer can follow in time with the information available at each choice. Show that the whole attempt then meets the joint limits in every covered case (§4.3). For an empirical estimate on new tasks, use final tasks from outside construction and tuning. In that comparison measure receiving success and protected effects alongside total reasoning, evaluation, tool and integration burden in the applicable units. Count failed attempts too. For people, record material differences in prior practice, assistance, fatigue and task order. Repeated use of an already solved case cannot establish the same fresh-task comparison.
 
 Select tasks that can change the useful allocation: an easy task where early stopping is warranted, a harder task where more work can resolve a material choice or establish when an existing choice is supported, or an unresolvable fact or reduced budget within the supported scope. If the rule uses an intermediate evaluator, test whether it rewards plausible but invalid progress. SYSE.49 can supply those distinctions, and SYSE.46 supplies the final configuration evidence.
 
@@ -71,7 +71,7 @@ Now suppose the current quantity per lot is missing. The clerk needs it before c
 
 In a separate case the other duty is finished, the numbers are available and forty seconds remain. Allowing twenty seconds for the calculator leaves only twenty for the thirty-second check and delivery. Use a checked result already at hand or a supported shorter procedure. If neither is available, say what remains to be done. The check is part of the agreement.
 
-Try the rule on fresh, matched cases with complete and missing inputs, an already sufficient result and a reduced time allowance. Compare it with feasible fixed or manually selected ways, including acquisition, checking and interruption costs. If the supplied bounds fail in actual work, revise the route or reserve. Use a separate assessment of the person’s performance if the question concerns learning arithmetic.
+For these limits, subtract occupied time and required checks before comparing the remaining work with each available interval. To estimate how the rule performs in use, use records or trials on fresh, matched cases with complete and missing inputs, an already sufficient result and a reduced time allowance. Compare it with feasible fixed or manually selected ways, including acquisition, checking and interruption costs. If the supplied bounds fail in actual work, revise the route or reserve. Use a separate assessment of the person’s performance if the question concerns learning arithmetic.
 
 #### SYSE.51:5.2 - Allocate technical reasoning and tool work
 
@@ -96,7 +96,7 @@ A rule trained only on successful trajectories can hide the expenditure and effe
 - For each additional inquiry, show what the performer could learn, which decision or explanation would benefit and when the answer is needed.
 - Actual caps, cost preferences and accounting units are distinct.
 - The allocation rule specifies how an intermediate observation determines whether to continue, stop or change the allocation.
-- Check that the inquiry and the work following each relevant answer can fit together, allowing for uncertainty and time already committed.
+- Check that the inquiry and the work following each relevant answer can fit together, allowing for uncertainty and time already committed. Until the performer can distinguish the answers, can they choose one move that preserves a way to finish in every case covered by the guarantee (§4.3)?
 - Useful early stop and infeasible continuation return usable results or identified gaps.
 - Final whole-trajectory comparison includes feasible fixed or manual alternatives and failed attempts.
 - Heuristic ranking does not become unsupported exclusion.

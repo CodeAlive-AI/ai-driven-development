@@ -26,7 +26,7 @@ When a chart position is needed, make the following content recoverable; a row i
 - any local threshold used by the named next action and whether the readings meet it, fail it, or leave the result undecided;
 - publication form, face, or carrier only when that distinction changes interpretation, preservation, or the next action.
 
-**Example.** Alert `Pump-alert-17` identifies the asset and discrepant reading. Under the local rule these suffice to send it for a diagnostic question. Trace T-17 and operator note N-4 show an incomplete claim, open diagnostic alternatives and a mix of text and telemetry in the operator’s acknowledgement and check procedure. This decision needs no formality grade or carrier details.
+If the task is to refer an unresolved question, check what the receiving procedure needs to take it up. The cause may still be open (§5).
 
 **When to stop.** Use an adequate description, direct reading or existing chart. Declare further slots or evaluate a predicate only where the assessment, decision or its justification needs them. The position informs the decision. Authority to act has its own grounds.
 
@@ -63,7 +63,7 @@ The space declaration identifies the chart and makes its basis, optional overlay
 Changing a slot's Characteristic, Scale or position requires a changed space declaration under A.19. Revising a reading changes the position claim and can use the same space. Changing a threshold changes the predicate under A.19:5.1.8. Changing only the form or carrier of these unchanged contents changes neither the space, reading nor predicate.
 
 #### C.2.2a:4.1 - Core use
-Try the next task with the account in hand. Try varying what the account states and, separately, how it expresses the same claim. For example, an operator may still acknowledge an alarm after you omit the clue to its cause. Match the distinctions the job needs to the available characteristics (§4.3). Select the relevant slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
+Try the next task with the account in hand. Try varying what the account states and, separately, how it expresses the same claim. Match the distinctions the job needs to the available characteristics (§4.3). Select the relevant slots and their interpretation, establish the readings, then apply the local thresholds or comparisons. Can the publication form change without changing the answer?
 
 #### C.2.2a:4.2 - Position reading under `A.19`
 A language-state position is a partial, slot-explicit coordinate claim in the declared language-state `U.CharacteristicSpace`.
@@ -97,7 +97,7 @@ Identify the edition, relevant readings and grounds (§0). Mark a consequential 
 A formality profile contributes one slot per selected Characteristic. A justified local summary can supply a single slot (C.2.3). Name any further reading the action uses. Formality alone settles neither closure nor routing. Assess source and use relations independently of the publication face, and representation factors independently of articulation.
 
 #### C.2.2a:4.7 - Position versus publication form
-Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment table can preserve every reading about the earlier alert. Rewriting the alert can change its articulation even if the assessor uses the same table. Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
+Identify the expression or component whose properties supplied each reading, and the expression in which the assessor reports it. Reformatting the assessment can leave its subject and all readings unchanged. Rewriting the assessed expression can change how explicitly it states its claims even if the assessor uses the same table (§13.2). Check the affected facet on the changed expression. The table can follow a reusable publication form, including an MVPK face, and its carrier can be identified under E.24.PUB. A subsequent publication has to satisfy the conditions of its receiving pattern.
 
 #### C.2.2a:4.8 - Threshold publication discipline
 For a move or endpoint entry, state each chart condition on its slots. Who selected the properties, who set the threshold, who implemented the comparison and who relied on its result? Trace each choice that matters to the change (A.15 §4). A service may have applied a rule its operator cannot change.
@@ -114,7 +114,7 @@ Apply the receiving rule. Does the position meet the threshold, fail it or leave
 
 **If all I have is “ready”, what can I still decide?** Ask who issued that verdict. Look for the instructions or program in use then, the cases they covered and any exceptions the issuer could make. For each possible rule, work back from the verdict. Could it indicate the chart test alone, a decision also requiring permission, or a default when information was missing? Include each way the issuer could have produced this verdict. Hold that report fixed. Which positions and use conditions could have produced it? Establish that some admissible position and conditions fit the report. For a new question, see whether one answer or action, with the required grounds, works throughout that range (C.39 §4.3.4).
 
-Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? For example, suppose a check required the note to state which asset showed which discrepancy. One passing note leaves the cause open. Another names a selected cause. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
+Keep the expression and its assessment conditions fixed. A pass under a stronger condition settles a weaker one. Failing the weaker rules out a pass under the stronger. Does a pass carry over in the other direction? Try satisfying the earlier condition while leaving the new one unmet. Such a case rules out inferring a new pass from the earlier pass alone. Could the earlier pass also occur with the new condition met? If both outcomes fit the evidence, the new verdict is open. If no such joint pass is possible, the new test fails. To know which explanations remain open, recover the alternatives and what settled them (C.2.5 §4.5). Permission to reopen depends on the governing rule.
 
 **What should I ask for while the assessor is available?** For reports on sets of mandatory properties, use C.29.PO §4.2.4 to find which properties still need checking. Seek a distinction the assessor can actually supply. If even the full profile leaves the same difficulty, try holding it fixed and varying access to evidence, tools or an opportunity to act (C.2.6 §4.1.1). To change how the next variant is built and checked, continue with C.2.3 §4.5.
 
@@ -139,7 +139,7 @@ The pattern favors separate facet readings over one stage adjective when a decis
 
 ### C.2.2a:8 - Common Anti-Patterns and How to Avoid Them
 - **Maturity monism.** Replace the needed distinctions with one stage word. Publish the relevant slot values and state any required source or use condition separately.
-- **Formality capture.** Use `F` to stand in for articulation, closure, or source and use conditions. Repair by naming the facet subject pattern.
+- **Formality capture.** Use `F` to stand in for articulation, closure, or source and use conditions. Name the relevant pattern and establish the reading the next task needs (§4.3). Recover the source and conditions of use separately under C.2.6.
 - **Carrier collapse.** Treat a document, cue pack, or routed note as if it were the position itself. Repair by distinguishing the position claim, publication form (including an MVPK face) and carrier.
 - **Threshold folklore.** Hide a relied-on facet threshold behind a readiness label. Repair by making its slot conditions explicit or citing the applicable declaration.
 - **Bridge by vibe.** Similar stage language is treated as equivalence. Recover the two exact F.17 local senses and test F.9; cite a Bridge only when its predicate obtains. Otherwise keep both positions local and route the comparison or translation question.
@@ -181,7 +181,7 @@ Use `Pump-alert-21` from C.2.LS:13.1 to compare the three stated diagnostic alte
 - use condition under C.2.6: the console connects the alert to the operator's acknowledgement and diagnostic-check selection; this is stated beside the coordinates;
 - `RepresentationFactorBundle = {local, sparse, symbolic}` for the alert's indicator-code component only: one of eight named units is active, the fixed decoder gives its report label, and the active fraction `1/8` meets the example's local sparse criterion. C.2.LS:13.1 supplies the unit order, decoder, and criterion.
 
-Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
+Keep `CD1` for the alert. If the revised diagnosis note uses an accepted reference reading of 72 kPa for the same sample t21 to exclude sensor bias under this rule given the prediction for that alternative in C.2.LS §13.1 and retains the other alternatives, assign `CD2` to that note. The question remains fully stated. The code, expression properties and operator-loop connection are unchanged.
 
 Keep the live responses explicit in the route-bearing seam publication. Before publishing an endpoint-subject-qualified work record or reliance record, test the applicable downstream pattern's conditions; these chart readings do not decide that result.
 
@@ -193,7 +193,7 @@ A prose rewrite may look cleaner, more compact, or more manager-readable than th
 
 ### C.2.2a:14 - Position Publication Package Discipline
 
-Make any relied-on freshness or inherited references recoverable. Check the account in §0.
+Make any relied-on freshness or inherited references recoverable. From the published account (§0), accessible sources and the recipient’s stated knowledge, recover the combinations still possible (§4.2). Where a threshold applies, derive the verdict or show what remains open (§4.10). Check the following distinctions along the way.
 
 1. Can the recipient identify the episteme edition through changes of form or carrier and distinguish it from the evidence?
 2. Are the relevant readings, uncertainties and dependencies available together?
@@ -205,6 +205,6 @@ Make any relied-on freshness or inherited references recoverable. Check the acco
 
 After the first position account is understood, the wider `Language-State & Semantic Routing Corridor` can be read as a distributed overlay over `C.2.2a`, `C.2.LS`, `C.2.4`–`C.2.7`, `A.16`, `A.16.0`–`A.16.2`, `B.4.1`, and `B.5.2.0`.
 
-`A.16.1 / PreArticulationCuePack` is the earliest durable seam publication form in that corridor. `B.4.1` is the explicit route-bearing seam after cue preservation, and `B.5.2.0` is typed prompt entry. `C.16.Q`, `A.6.A`, `A.6.P`, `B.5.2`, `A.15`, and `C.25` are downstream subject patterns, not members of the language-state chart. The map explains navigation only; it relocates none of their semantics into C.2.2a.
+The earliest durable form here is `A.16.1`’s `PreArticulationCuePack`. Use it to preserve what stood out and why, even before its use is clear. To publish possible continuations or a reasoned choice from a cue stabilized in this or an equivalent form, use `B.4.1`. When the recipient needs a question for comparing explanations, use `B.5.2.0` to state what needs explaining without presupposing an answer. `C.16.Q`, `A.6.A`, `A.6.P`, `B.5.2`, `A.15`, and `C.25` are downstream subject patterns, not members of the language-state chart. The map explains navigation only; it relocates none of their semantics into C.2.2a.
 
 ### C.2.2a:End

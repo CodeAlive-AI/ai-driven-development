@@ -16,7 +16,7 @@ The primary reader is an author or reviewer who must make one load-bearing const
 
 ### A.7.CP:1 - Problem frame
 
-Dated work applying an FPF method can rely on broad claims such as “a publication does not create world-side obtaining” or “a MethodDescription episteme does not perform Work”. A `U.MethodDescription` episteme may state or cite one of those claims as a declared premise or branch condition for its described `U.Method`.
+Dated work applying an FPF method can rely on broad claims such as “a publication does not make a relation hold merely by reporting it” or “a MethodDescription episteme does not perform Work”. A `U.MethodDescription` episteme may state or cite one of those claims as a declared premise or branch condition for its described `U.Method`.
 
 `ClaimUsedAsReasoningBasisRelation@Context` obtains only when one inference, comparison, or choice in dated Work relies on that claim for the receiving result.
 
@@ -65,7 +65,7 @@ The compact carries these stable claim contents:
 9. **`A7CP-09 Structure and wholeness`.** A description of structure is not the structure; not every construction is mereology, and `C.13` alone defines constructional mereology.
 10. **`A7CP-10 Time, identity, and currentness`.** World-side temporal qualification, occurrence identity, claim/publication currentness, and source supersession are separate questions.
 11. **`A7CP-11 Subject-pattern separation`.** Capability, state, architecture, role, method, work, evidence, permission, and relation families retain their subject patterns even when an ontology method diagnoses a conflict among them.
-12. **`A7CP-12 Formal projection non-reversal`.** With CT2R and formalization, several participants can appear as one. Two different relations can receive the same sign or one can disappear. To find out which you can still tell apart, check how the representation was made. For example, a graph with an edge for each pipe connection can show a connected path even when a closed valve prevents flow. For a claim about flow, take the premises of the flow model, including what drives the flow and which route is open. Check which of these the edges encode and establish the rest for the installation at the time in question. Logical validity or representation form alone establishes no unique world construction.
+12. **`A7CP-12 Formal projection non-reversal`.** With CT2R and formalization, several participants can appear as one. Two different relations can receive the same sign or one can disappear. To find out which you can still tell apart, check how the representation was made. Trace the intended conclusion to its premises. Which must hold whenever this representation is obtained? Vary what the representation leaves open and establish any remaining premises independently for the intended subject. Logical validity or representation form alone establishes no unique world construction.
 
 The twelve IDs form a stable closed compact in this pattern. They are not steps, completeness criteria for every ontology use, or twelve intrinsic premise kinds.
 
@@ -130,17 +130,17 @@ The same claim can have different postures in different Work or for different re
 #### A.7.CP:4.4 - Use the cheapest truthful path
 
 1. Name the reasoning work and each receiving claim, decision, comparison, or other claim-bearing result it is forming.
-2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, check the argument as made at the time or ask the performer how they reached that result. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
+2. For each result, find the steps that support it. Which claims did the performer use to justify those steps? For earlier work, trace the inference in the argument as made at the time. If the evidence still allows different accounts, identify what the accounts would imply for that step. Where the performer could resolve a material difference, ask about it and compare the reply with the earlier work. Match the premises used to the compact claims in the applicable edition. Cite a claim’s ID only if you can establish that the performer relied on that claim for this result. Leave uncertain uses open even if the same claims could justify the result now.
 3. For the same Work, distinguish uses by basis claim and receiving result (including editions), posture, any difference in use scope and maximal continuous interval of reliance.
 4. Name `reasoningUseScope` wherever the scope differs from the receiving claim’s. Add `modelUseStructureRef` only for an independently selected structure that changes interpretation.
 5. Keep evidence, currentness, source use, kind admission, subject construction, work method, and result governance with their subject patterns.
-6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). Do not inspect unused compact entries.
+6. Stop when every load-bearing receiving result points to its premise-use occurrences. If the history cannot be recovered, say which use remains in doubt and what that prevents you from claiming (§4.2). While matching a premise, compare candidate entries by what the inference draws from them. Stop once the reliance is clear or the available evidence gives out. No further survey of the compact is needed.
 
 ### A.7.CP:5 - Archetypal Grounding
 
 **Relation-occurrence inquiry.** Ontology-analysis work returns `SupportOccurrenceInquiryDecision-17`: the receiving claim requires an occurrence distinction, but the applicable subject rule does not yet establish whether removal and reinstallation identify one occurrence or two. The result relies on `A7CP-01` and `A7CP-10` to keep the represented relation, its obtaining, occurrence identity, and currentness separate; it returns the missing subject rule instead of inventing that rule. Two reasoning-basis occurrences name the same work and receiving result but different basis claims. The other ten claims stay latent.
 
-**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Three reliance occurrences connect that decision to `A7CP-01`, `A7CP-03` and `A7CP-05`. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
+**Role/chart reconciliation.** Reconciliation work returns `AssignmentConstitutionDecision-42`, which distinguishes assignment constitution from a chart that evidences the assignment. Suppose the record shows the following reasoning. Publication alone did not institute the assignment (`A7CP-01`). The applicable rule distinguishes the act that institutes it from its description (`A7CP-03`). The chart’s form did not establish that the act occurred (`A7CP-05`). These are three uses for one result. Recover posture, edition and interval for each under §4.4. A further claim about who performed the work could rely on `A7CP-06`. Source-use and evidence relations stay under their subject patterns.
 
 **Same-work selective reopen.** `ReasoningWork-19` returns `WarrantyClaimAnalysis-19` and `AlternativeOntologyComparison-19`. Each has its own relation occurrence to `A7CP-10`.
 
@@ -181,7 +181,7 @@ The main biases are foundation maximalism, premise-kind inflation, and trace-by-
 
 ### A.7.CP:9 - Consequences
 
-The compact makes consequential constructive reliance recoverable from one claim source. Ordinary use requires no traversal of unused claims. For a load-bearing use that another reader must recover, identify the basis claim, Work, receiving result and posture. That account supports reconsidering only results that depend on a changed ground.
+The compact makes consequential constructive reliance recoverable from one claim source. Ordinary use requires no traversal of unused claims. For a load-bearing use that another reader must recover, identify the basis claim, Work, receiving result and posture. To distinguish uses that share all four, compare their scope and the intervals of reliance (§4.2). That account supports reconsidering only results that depend on a changed ground.
 
 ### A.7.CP:10 - Rationale
 

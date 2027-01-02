@@ -27,7 +27,7 @@ How far could the access finding reach? For example, suppose several proposed va
 ### SYSE.Application:2.3 - 3. Separate the designated System, builder arrangement, platform, Method, Work, and culture
 
 Use `SYSE.3`, `SYSE.11`, and `SYSE.12` to identify the realization arrangement, usable increments, and engineering
-platform contribution. Use `SYSE.20` to identify which preparation can begin while another team is still producing an input and when the engineers will need that input. Use `SYSE.15` to check whether the team can distinguish the cases that call for different Methods when it has to choose. Use `SYSE.19` when a source changes. If the question concerns the spread or retention of a practice, trace later occasions for its use in the named population under `SYSE.21`.
+platform contribution. Use `SYSE.20` to identify which preparation can begin while another team is still producing an input and when the engineers will need that input. Use `SYSE.15` §4.1, step 8. Given what the team can establish before dispatch, can one preparation serve every case still possible? Check what the team could then choose on site. Use `SYSE.19` when a source changes. If the question concerns the spread or retention of a practice, trace later occasions for its use in the named population under `SYSE.21`.
 
 A trial can settle whether a location is accessible while the project still has to decide how to support later changes. Use `SYSE.23` to ask what would remain difficult if only the inspection system changed, then if only its builders changed how they worked. Compare both proposals with changing the two together and with continuing as planned.
 

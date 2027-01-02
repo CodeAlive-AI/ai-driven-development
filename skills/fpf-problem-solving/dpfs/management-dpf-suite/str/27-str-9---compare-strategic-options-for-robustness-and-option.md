@@ -39,13 +39,13 @@ Use a qualified PSDA.9 robustness account when it already covers the relevant co
 
 When another participant's response can change the result, use STR.4's qualified response account for each candidate move. A common comparison basis can contain the same conditional response rule applied to different own moves, producing different responses. Compare the induced outcomes, timing, full burden and protected limits. Where the response premise is unresolved, state the conditional result.
 
-In STR.4:5.3 the provider has grounds to restrict the interface after integration under the original arrangement. A qualified prior transfer removes that move for a stated window. An enforceable change in incentives could instead make maintenance preferable while leaving restriction available. Compare outcomes under the arrangement actually assumed. When no other participant’s response affects the question, an ordinary comparison under external conditions is enough.
+For each arrangement, distinguish a response ruled out during the relevant period from one still possible but less attractive. Apply the supported response rule to the choices that remain (STR.4 §5.3). When no other participant’s response affects the question, an ordinary comparison under external conditions is enough.
 
 #### STR.9:4.2 - Choose the criterion for the comparison
 
 Identify the condition, value or protection the comparison addresses. Use the applicable rule or state the results under competing rules if none has been selected. Expected value requires defensible probabilities and a value model suited to the use. Under deep uncertainty, conditional performance, worst-case loss, regret or an acceptable region may answer the question.
 
-These criteria answer different questions. Worst-case comparison emphasizes the largest loss in the declared conditions. Regret compares an option's result with the best available alternative in each condition, under a common justified measure. Apply protected obligations before judging preference by regret.
+These criteria answer different questions. Worst-case comparison emphasizes the largest loss in the declared conditions. To find regret, first establish which options meet the protected obligations. Name the alternatives used for comparison in each condition. Do we compare with the best result we could get if we knew that condition in advance, or only with results of plans eligible for commitment now? A plan that works there alone can enter the first comparison even when we could never promise it now. If no alternative qualifies, report that gap. Otherwise, on a common justified scale for that comparison set, subtract the option’s benefit from the best attainable benefit there, or subtract the least attainable loss from its loss. For minimax regret, first check that a unit of shortfall means the same across the conditions being compared. Otherwise establish how those shortfalls are to be compared before taking the largest. For each eligible option find its largest shortfall on that common basis and favour the smallest of these maxima. State any bounds you use if the extremes are uncertain or not attained.
 
 Keep material value disagreement explicit. A scalar can help only when its trade-offs are warranted for this use. Explicitly assumed probabilities and scales yield a conditional calculation. A claim about expected outcomes under real conditions requires probabilities and scales justified for that use. Identify a changed criterion as a new comparison.
 
@@ -65,9 +65,9 @@ Compare the attainable addition with the current arrangement. Include the cost o
 
 #### STR.9:4.4 - Find holding regions and meaningful reversals
 
-Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter. For a claim about the whole range, state what has to hold throughout, such as meeting a deadline, recovering the cost or retaining an advantage over a rival. Check every case or show why the cases or bounds used cover the rest. Where later action depends on what happens, check that the people responsible can choose in time using what they will then know (STR.4 §4.5). A failure at one permitted combination can defeat the claim even when varying each input alone reveals none.
+Test a decisive assumption when a further test would improve the answer enough to justify its cost. Use the least demanding adequate test. Vary demand, cost, availability, model assumptions or a justified value judgement where those changes can alter the result. Test joint changes when shared causes, thresholds or interactions matter. For a claim about the whole range, state what has to hold throughout, such as meeting a deadline, recovering the cost or retaining an advantage over a rival. Check every case or show why the cases or bounds used cover the rest. Where later action depends on what happens, check that those responsible can act together using only what each can learn in time (STR.4 §4.5). A failure at one permitted combination can defeat the claim even when varying each input alone reveals none.
 
-Separate the uncertain input, such as future demand, from the response created by a particular service or resource arrangement. If a central-input estimate could hide a material nonlinear response, use PSDA.9 section 4.3.1's paired test or reuse a sufficient qualified analysis. Carry back the response values, tested domain, threshold result and limits on extrapolation. Equal weights describe the test. Event probabilities need a separate basis, and two arrangements can respond differently to the same demand.
+Which conditions can we hold fixed across offers? If the offer itself changes what customers request, start with the same customer situation and work out demand for each offer (STR.8 §4.1). For a separate question about serving a given load, hold the load fixed. If a central-input estimate could hide a material nonlinear response, use PSDA.9 section 4.3.1's paired test or reuse a sufficient qualified analysis. Carry back the response values, tested domain, threshold result and limits on extrapolation. Equal weights describe the test. Event probabilities need a separate basis, and two arrangements can respond differently to the same demand.
 
 State where the option is acceptable, where a rival is preferable under the criterion if one is compared, and where the evidence leaves the result open. Include a condition that defeats all present options when one is material. The least bad candidate is not necessarily admissible.
 
@@ -81,7 +81,7 @@ Compare the same preparation with and without the chance to learn, where both ar
 
 Compare the retained flexibility with a serious immediate-commitment or continuation alternative. Include monitoring, coordination, switching and temporary exposure where they matter. An informative signal arriving after a contract becomes irreversible cannot preserve that decision.
 
-When a failure condition suggests narrower exposure, specify what would actually limit the obligation or loss: changed admission terms, available support or a smaller complete service scope. If that arrangement is under consideration, compare it through section 4.3. Identify any claimed protection that still lacks support. A four-day preparation budget limits that preparation, not the service obligations of a later agreement.
+When a failure condition suggests narrower exposure, specify what would actually limit the obligation or loss: changed admission terms, available support or a smaller complete service scope. If that arrangement is under consideration, compare it through section 4.3. Identify any claimed protection that still lacks support. Trace a limit to the work or obligation it governs before relying on it at a later stage (§5.4).
 
 Financial option valuation belongs to its qualified method and inputs. Compare reversibility and future choices in the terms the available evidence supports. A retained archive entry preserves reasoning; maintaining a working fallback can require an additional real contribution.
 
@@ -181,7 +181,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 - The criterion or conditional criteria are explicit. Any probabilities and scalar trade-offs have a suitable basis.
 - A finite change includes interactions, transition, displaced work and protected results.
 - The comparison identifies where the tested conditions hold or fail and any supported reversals or common failures.
-- When the comparison relies on a future choice, it identifies who can exercise it, when, and any cost of carrying or switching.
+- For a choice left until later, show how the participant can act on what they can know in time and account for carrying and switching costs (§4.5).
 - A dominance claim is supported under its stated rule and is not treated as selection.
 - The return states the supported comparison, any justified preference over a serious rival, and the conditions or limits that could change the conclusion.
 
@@ -191,7 +191,7 @@ Flexibility can be overvalued by people who enjoy exploration and undervalued by
 
 **Robust in three versions of the same future.** Repeated similar scenarios supply little challenge. What did all three assume about demand, supply or when you would learn of a change? Try changing one shared assumption on its own where that is possible. Also test combinations the conditions allow. If one change requires another, carry both through the comparison. Where would the option fail or another become preferable (§§4.4–4.5)?
 
-**Free option value.** The fallback requires maintained interfaces and scarce support that the plan omits. Include them or state the option's expiry.
+**Free option value.** What would have to remain available for someone to exercise the fallback in time? Include the work and cost of keeping it available. If support runs out, establish which choices would still be feasible and until when (§4.5).
 
 **A new rule disguised as new evidence.** Changed preferences reverse the ranking, but the report says the old observation was wrong. Preserve both comparison bases.
 

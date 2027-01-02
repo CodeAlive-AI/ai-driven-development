@@ -12,5 +12,5 @@ It helps teams:
 - keep evidence, assurance, decisions, and implementation work visible as different questions;
 - carry architecture work from problem pressure to real structures and feedback instead of stopping at diagrams or decision prose;
 - grow domain or local frameworks from FPF Core without silently changing Core meaning;
-- discover what a reader could take a phrase to mean by trying to do the work it describes, then repair the explanation where the reader would have to guess.
+- trace what readers can infer, devise and revise from an explanation. Restore the connection where they would have to guess what the author meant or supply an operation they came to learn.
 - leave each pass with a useful result: a clearer question, a better name, a comparison note, an evidence gap, a document fit for its intended use, or a reason to inspect a specific pattern.

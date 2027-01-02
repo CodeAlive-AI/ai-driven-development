@@ -54,7 +54,7 @@ Place the alternatives on a common service and analysis horizon. Where a technic
 
 Distinguish the end of the study from the end of use. If the asset continues beyond the explicit account, account for the remaining value and support on the basis of that continued use. Equal remaining amounts may cancel in a comparison. If their possible difference is too small to alter the choice, a justified bound can settle it. Estimating the remaining value itself requires grounds for the amount requested. [FIN.7](../fin/20-fin-7---value-assets-and-the-corporation.md) develops valuation under a stated continued-use or disposal premise. If the asset will be withdrawn, use realizable proceeds and the dated cost of disconnection, disposal, closure or replacement service as applicable. Book value alone supplies neither answer. Do not add liquidation proceeds for resources whose continuing use is already included in the terminal value.
 
-When only the explicit table endpoint moves, reconcile the value at the new endpoint with the same later payments and ending premise. The whole policy's present cost remains the same. If a supplied valuation disagrees, use [FIN.7](../fin/20-fin-7---value-assets-and-the-corporation.md) to identify the changed cash, dates, rights or assumptions before relying on it.
+When only the end of the explicit table moves, value all the cash left outside it, including the original ending consequences, at the new endpoint. Use inflows less outflows for this net value. With the same constant annual rate, discounting a payment back to the endpoint and then to today discounts it for exactly the same number of years as before. With dated discount factors, divide the factor to today for each later payment by the factor to today for the endpoint. Subtract the resulting net value, discounted to today, from the present cost of the explicit part. The whole policy's present cost remains the same. If a supplied valuation disagrees, use [FIN.7](../fin/20-fin-7---value-assets-and-the-corporation.md) to identify the changed cash, dates, rights or assumptions before relying on it.
 
 Use constant prices with a real discount rate, or a consistent current-price basis with its corresponding rate. Changing the required service horizon calls for reconsidering which interventions occur, which support still applies and what ending is being valued. If the service itself ends, reconsider withdrawal and other alternatives.
 
@@ -117,7 +117,7 @@ Retaining an asset can be favored because its purchase cost is remembered; repla
 
 ### EAM.8:7 - Conformance Checklist
 
-Can the practitioner trace each policy from required service through supported intervals, later work and ending? Are its cash dates, unpriced consequences, horizon and valuation premise compatible? Can the recipient distinguish a supported option from a conditional proposal and identify what would change that distinction?
+Trace each policy from the required service through the intervals covered, later work and ending. Are its cash dates, unpriced consequences, horizon and valuation premise compatible? Match each interval to the technical qualification, support and permissions available for it. Which option still depends on a missing result and what would settle it?
 
 ### EAM.8:8 - Common Anti-Patterns and How to Avoid Them
 

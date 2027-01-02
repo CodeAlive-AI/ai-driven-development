@@ -66,9 +66,9 @@ When an option depends on a changed workforce, project the contributions it coul
 
 #### HRM.1:4.4 - Examine the dependencies that can defeat an option
 
-**Whose choice is the plan using?** For each contribution, establish who has undertaken it and who remains free to decline or change it. Try the choices people can exercise together, including any decisions left to customers. If several people may each refuse independently, allow for all of them refusing. Suppose instead that a team has undertaken to send one person and can choose whom to send. For each situation the team must cover, find at least one assignment it can make.
+**Whose choice is the plan using?** For each contribution, establish who has undertaken it and who remains free to decline or change it. Try the choices people can exercise together, including any decisions left to customers. If several people may each refuse independently, allow for all of them refusing. Suppose instead that a team has undertaken to send one person and can choose whom to send. To check whether the team can keep that promise, look for an assignment it can make in time for each situation it must cover. To plan work that depends on whom it sends, allow for every assignment the team remains free to make. If you need a particular skill, establish that it comes with the promise or arrange cover for the choices that leave it out.
 
-For a guarantee, work back to the first booking or assignment that cannot wait. What will the person making it know by then? For possibilities they cannot yet distinguish, find one commitment that leaves a way to cover each. Use only the later changes it permits. Repeat at each decision until all the work has cover or a gap appears. Separate rosters made with hindsight can require incompatible bookings. Before ruling out the offer, check the other possible assignments and bookings. If none works, seek earlier information, more flexible cover or a different undertaking. For an estimate, report the dependence on likely responses and the risk of a gap (§4.3.1).
+For a guarantee, work back to the first booking or assignment that cannot wait. What can the team, scheduler or other decision maker use by then? If several participants must agree, what reaches each of them? For each participant, try the same response in all cases they cannot yet tell apart. What commitment could those responses secure together? Can it cover every case, using only the later changes it permits? At each later decision, bring together all the cases that look alike to the participant making that decision, including a service acting for the team. Include cases an earlier decision maker could tell apart. Try a common response there and check the decisions together through to cover or a gap. Separate rosters made with hindsight can require incompatible bookings. Before ruling out the offer, check the other possible assignments and bookings. If none works, seek earlier information, more flexible cover or a different undertaking. For an estimate, report the dependence on likely responses and the risk of a gap (§4.3.1).
 
 Use the relevant HR Method to substantiate each unresolved professional result. Follow its consequences for the same arrangement.
 
@@ -94,7 +94,7 @@ Use HRM.5 for particular continuation or transition arrangements and HRM.4 for r
 
 #### HRM.1:4.6 - Observe the whole and reopen the defeated premise
 
-Start with duties and opportunities due under the terms, including any with no completion record. Compare the hours and access provided with accounts of the work and what the people involved received. Check whether mentoring occurred in available time, whether the protected schedule was respected, whether the selected person could obtain the promised tools, and whether reward followed the established terms. Satisfaction, retention, absence and output can answer different questions and should not be collapsed into one success score.
+Start with duties and opportunities due under the terms, including any with no completion record. Compare the hours and access provided with accounts of the work and what the people involved received. Follow each promise to the participant who should have benefited. Did they receive the agreed opportunity, tools, protection or reward on the applicable terms and in time? For promised mentoring, establish that it took place within the time available for it. Satisfaction, retention, absence and output can answer different questions and should not be collapsed into one success score.
 
 Compare actual entry, departure, readiness and usable time with the assumptions behind future provision. When those assumptions fail, update the projection for the affected periods. Check how to honour any commitments at risk or obtain an effective change under §4.5. A readiness delay may extend mentoring and temporary cover together; a changed assignment can remove available time while leaving capability intact.
 
@@ -147,7 +147,7 @@ Management records can omit unpaid and invisible work, and silence can reflect a
 - Does the chosen option specify actual work and attainable participation under current commitments?
 - Are the consequential assessment, reward, voice and protection grounds adequate for their uses?
 - Has the construction resolved incompatible time, provision or terms rather than documenting them separately?
-- Which choices can participants exercise together, and can the people who book cover act on what they will know in time?
+- Which choices can participants exercise together, and can those who must commit time or arrange cover do so on what they will know then?
 - Where future provision matters, does each option account for participation, readiness and obtaining effort in every consequential period?
 - Can the authorized acts and promised work become effective together?
 - Does each material change return to its affected grounds while preserving adequate results?

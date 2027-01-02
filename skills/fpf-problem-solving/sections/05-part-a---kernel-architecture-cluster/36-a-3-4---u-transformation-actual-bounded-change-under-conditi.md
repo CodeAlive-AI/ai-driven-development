@@ -91,15 +91,15 @@ Treat a possible, desired, planned, predicted, modeled, asserted, or published c
 2. Work back from the later evidence. Which of those combinations could have led to it? Keep a combination only if the two parts of the history can belong to the same run. If you join them by matching states, include everything that restricts how the run can continue, such as a limit on how many readings can still go missing.
 3. If no combination survives, revisit the observations and assumptions. Otherwise, each survivor belongs to at least one complete history that fits the record. If the account covers what could have happened and the evidence warrants its application here, the facts common to all surviving histories can support the identification in §4.1. Establish only the extent and number of changes those facts distinguish.
 
-**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could any two histories with different answers still give the same report by the deadline, including silence? If so, the test might settle this case, but it cannot guarantee an answer. Otherwise each possible report identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
+**Can you still find out?** Take two surviving histories with different answers. What difference between them could you still observe? You may be able to reveal it by changing the system. Choose a test you can perform in every remaining case. Could two histories with different answers still look the same to the investigator at the deadline? Include the test report or silence and any other evidence then available. If so, the test with that evidence might settle this case, but it cannot guarantee an answer. Otherwise the information available at the deadline identifies the answer. For a sequence of tests, see A.3.1.WT §4.1.1.
+
+In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
 **Example of testing the instrument after a change.** A technician has reconnected the position indicator of a sorting gate. The two leads may be reversed, so the indicator would show A for B and B for A. Assume it works correctly in all other respects. The gate starts in position A. During one cycle it can stay there or move once to B. The indicator reports B at the end of the cycle. With the correct connections the gate moved. With reversed connections it stayed at A.
 
 Leave the leads as they were. For the test, put the same gate at a stop independently known to be A. A reading of A now establishes that the indicator was wired correctly, so the gate moved to B during the earlier cycle. A reading of B establishes that the leads were reversed, so the gate stayed at A during that cycle. The test works even though it can undo the movement under investigation.
 
 Now suppose the technician reconnects the leads correctly before testing, without recording their earlier positions. Both histories give A. To find out whether the gate moved, look for evidence that survived the reconnection. For future cycles, arrange the check before anyone can erase the difference.
-
-In general, ask which part of the arrangement still carries evidence of the past. It may be possible to alter one part to read another. If you also need to establish who issued a command and how it brought about a change, use §4.2.4 and A.3.4.P §4.4.1.
 
 #### A.3.4:4.2 - First-use transformation basis
 
@@ -113,15 +113,15 @@ Use these questions to identify the occurrence and any additional claim the use 
 | What delimits one occurrence? | boundary conditions and continuity or reidentification rule | split or leave identity unresolved when the rule does not cover the gap |
 | Which later claim or use, if any, relies on this change? | name that claim and apply its pattern: for example dated `U.Work`, a safety evaluation, a publication assertion, or no neighboring use | write only the relation needed by that branch; if no later use is being claimed, add nothing |
 
-**Worked first use.** For a reactor cooling loop, identify the cooling loop as the continuing changed subject, the thermal-power step and stabilization interval as the boundary, the measured temperature-profile facts before, during and after it, and the operating conditions that delimit the episode. These facts ground `CoolingLoopTransformation-7 : U.Transformation`. The revised operating method, control-law episteme, measurements, safety evaluation, and release decision remain separate objects. This short case identifies no dated adjustment `U.Work` occurrence.
+**Worked first use.** Suppose the same reactor cooling loop is tracked throughout under stated operating conditions. Count one response from a thermal-power step until the temperature profile first meets the stated stability criterion again, provided no further step intervenes. Suppose the record establishes the initial stable profile, its change and that first return to stability with no intervening step. Call that response `CoolingLoopTransformation-7 : U.Transformation`. The revised operating method, control-law episteme, measurements, safety evaluation, and release decision remain separate objects. This short case identifies no dated adjustment `U.Work` occurrence.
 
-Choose only the next claim that the use needs:
+For each further claim, identify what it says about this occurrence, the participants it needs and what would establish the connection (§§4.3–4.4). For example, the cooling-loop case can lead to any of the following questions.
 
 - **Work.** Establish the A.13 basis and independently admit the dated `U.Work` occurrence under `A.15.1`; use F.6 afterward only for precise attribution to that same assignment. If both work and transformation participants are identified, apply the routes and stops in `4.2.4`. The short reactor case has not identified that work occurrence, so it makes no work-to-change claim.
 - **Safety evaluation.** Use case-local `evaluatesTransformation@PlantSafety-v4(SafetyEvaluation-7, CoolingLoopTransformation-7, CoolingLoopSafetyCriterion-v4)` only when all three participants are identified and the predicate's obtaining conditions hold. Identify a decision separately when one is claimed.
 - **Publication.** Use a C.2.1 assertion whose EntityOfConcern is `CoolingLoopTransformation-7` and identify its E.24.PUB publication occurrence.
 
-If none of these uses is being claimed, keep the identified transformation and add no neighboring relation.
+If you need only to identify the transformation, stop there.
 
 If the result is one identified transformation and the use needs no positive composition or transformation-holon claim, continue at 4.3. Open 4.2.1 and 4.2.3 only for those additional claims.
 
@@ -131,7 +131,7 @@ Use *component change* and *whole-configuration change* for the respective propo
 
 Identify every proposed component change and the proposed whole-configuration change independently. Temporal inclusion, shared subject, neighboring flow positions or parts of a representation establish neither composition nor absence of finer parts.
 
-The neighboring general patterns do not by themselves settle the composition question. `A.22` can identify a selected structure whose relation organization changes; `C.27.TA` can identify temporal aspects; `A.14` and `C.13` define structural mereology and a `Γ_m` construction trace. None of those results by itself says that several actual changes compose one actual change. A materialized `Γ_m.sum` trace is a C.2.1 episteme about identified entity-part relations, assembly, and direct identity or reidentification conditions.
+The neighboring general patterns do not by themselves settle the composition question. To investigate a change of connections, first find the System or collection of parts you can follow across it. Which parts were connected, how and when? Compare the connections that actually held at each stage. A change in the selected relation occurrences can give you two different structures under [A.22 §4.1](../07-cluster-a-v---constitutional-principles-of-the-kernel/51-a-22---structure-and-structural-views.md#a2241---base-ustructure-identity-and-selection) even while the same System continues. Conversely, selecting different connections to examine can change the structure under study while the actual connections stay as they were. `C.27.TA` can identify temporal aspects. `A.14` and `C.13` define structural mereology and a `Γ_m` construction trace. None of those results by itself says that several actual changes compose one actual change. A materialized `Γ_m.sum` trace is a C.2.1 episteme about identified entity-part relations, assembly, and direct identity or reidentification conditions.
 
 A change of a selected configuration can be identified in its own right. If that answers the question, continue at §4.3. For a claim about composition, apply the governing construction to the proposed component changes and the identified change of the whole. Report the composition it establishes, the condition its facts fail or the facts still needed for its test. If the construction rule is missing, keep the independently identified changes and return **missing transformation-composition governor**. A proposed local compound claim also requires an admitted derivation substrate. Return **missing derivation substrate** when that basis is absent. Either gap leaves the composition question open.
 
@@ -159,7 +159,9 @@ Do not infer a work-to-change connection from shared timing, a common affected s
 
 Production is a separate question. For a production claim, test production-work participation, first existence of an entity, and production completion separately. Apply `A.15.PROD` to the work, work part, subject-identity facts, completion criterion, and direct effect facts. A.3.4 contributes only the independently identified transformations.
 
-**When a write establishes the connection.** Use the direct `BuildWorkPopulatedStore@BuildOps-v12(work, transformation)` predicate of `BuildOpsWorkChangeRelations-v12` (A.15.1 §6.7.1, A.6.RCD §4.3 disposition 1). `BuildApplication_12` binds `storeTarget -> ArtifactStorePartition_12` and `builtBinary -> ReleaseBinary_12`. The partition history identifies `ArtifactStorePopulationTransformation_12`. The write record establishes that this `storeWrite` in `ReleaseBinary12_BuildWork_2026-07-21T0900_0912` effected that change. Together these facts support `BuildWorkPopulatedStore-12`. The result binding alone leaves open another writer.
+**Which action took effect?** Trace the change back to the operation that could produce it. Follow the operation in the claimed Work forward to what actually changed. Could a different performer have produced that change while leaving the same recorded result (A.3.4.P §4.4.1)?
+
+For example, to establish which write populated a store, use the direct `BuildWorkPopulatedStore@BuildOps-v12(work, transformation)` predicate of `BuildOpsWorkChangeRelations-v12` (A.15.1 §6.7.1, A.6.RCD §4.3 disposition 1). `BuildApplication_12` binds `storeTarget -> ArtifactStorePartition_12` and `builtBinary -> ReleaseBinary_12`. The partition history identifies `ArtifactStorePopulationTransformation_12`. The write record establishes that this `storeWrite` in `ReleaseBinary12_BuildWork_2026-07-21T0900_0912` effected that change. Together these facts support `BuildWorkPopulatedStore-12`. The result binding alone leaves open another writer.
 
 **Pump 14 — current result and earlier no-governor stage:** A.3.4 identifies `T-P14-PRESSURE-RISE : U.Transformation` as the bounded change of continuing `HydraulicLoop_P14`; the loop's discharge-pressure characteristic is `belowBand` at the opening boundary and `inBand` at the closing boundary. The current case record contains relation-declaration episteme `P14-REL-2026`, owned by `Pump14OperationsRelations`, which declares `AdjustmentWorkCausesPressureRise` for participants `W-P14-ADJUST-1010-1020 : U.Work` and `T-P14-PRESSURE-RISE`; a separately stated case fact satisfies its actual-causation predicate. Therefore write: `W-P14-ADJUST-1010-1020 caused T-P14-PRESSURE-RISE`.
 
@@ -193,7 +195,8 @@ For each neighboring claim, identify the object it needs and state that object's
 | typed operation arguments or results | A.6.1 governs the operation declaration and application binding; these are not generic transformation inputs or outputs |
 | intended work | `A.15.2` governs `U.WorkPlan` |
 | performed work | `A.15.1` governs dated `U.Work` occurrences; for the named work/transformation pair, apply the routes and stops in `4.2.4` |
-| transformation-flow location or composition | `E.18` governs selected `TransformationFlowStructure` |
+| contribution to the functioning of a system | What did the recipient need the system to do or keep in effect? Follow the changed quantity, material or signal to the operation that uses it. Under the conditions of that use, could the change occur and the contribution still fail? Work back from what the recipient needs to the required inputs and connections (A.6.F §4.1). To identify what supplied them on this occasion, trace which system acted and how its action reached the subject (A.12 §4.1, A.3.4.P §4.4). For an allocation still under design, compare candidate bearers under C.30.ASV §4.6. |
+| position or connection in a transformation flow | Use E.18 for one selected `TransformationFlowStructure` or a portion of it. For relations among independently identified flows use E.18.NET. For a claim that several changes compose one change, §4.2.1 identifies the additional grounds needed and what remains open without them. |
 | mathematical expression | Use `C.29` for mathematical representation and `E.18.2` for a transformation-flow structure or network of such structures. |
 | dynamics model | `A.3.3` governs the episteme |
 | evidence, measurement, evaluation, or assurance | apply the measurement, evaluation, evidence, provenance, or assurance pattern that states the support or judgment relation |
@@ -219,13 +222,13 @@ Use the pattern for the represented claim or publication: for example `A.3.2` fo
 
 #### A.3.4:4.7 - Formal Transformation And Project-World Realization
 
-A morphism, constructive proof, or formal state transition can correspond to an actual transformation of a formal object within the selected formal substrate. The formula, morphism, or proof term is its C.29 representation.
+A morphism, constructive proof, or formal state transition can correspond to an actual transformation of a formal object within the selected formal substrate. Identify what the substrate allows and which step was taken (§4.1). The formula, expression for a morphism or proof term can represent that step (C.29).
 
 For a physical, clinical, organizational, architectural, documentary, or epistemic change, a formal expression may specify, predict, constrain, or compare the change. Use the definitions to find what a variable represents. It may describe a whole, a relation between parts or a requested setting. For a command to move a part, check what the part did and how that response was recorded. For an actual change, identify the continuing subject and boundary and establish what held before, during and after it (§4.1). If a later claim says that dated `U.Work` caused, realized, or participated in that transformation, apply the routes and stops in `4.2.4` to the named pair.
 
 #### A.3.4:4.8 - Multi-reading source phrase
 
-Use this example when one phrase seems to name method, mechanism, formal construction, work, evidence, and transformation at once:
+Try each reading as a claim in its own right (A.3.4.P §4). Follow each action or result named in the phrase to its subject. Which claim would still hold if the proposed change never occurred? Check the evidence for each claim under §§4.1–4.4. For example, consider this sentence.
 
 > "The workflow algorithm transforms the emergency-stop specification, and the proof shows the new plant boundary is safe."
 
@@ -255,9 +258,7 @@ The proof can support an assertion only through its evidence or derivation use.
 
 Did revising the operating method stabilise the loop’s temperature profile? Section 4.2 establishes `CoolingLoopTransformation-7`. To attribute the effect to the revision, recover the Work enacting the revised method, connect it to the change (§4.2.4) and justify the comparison with use of the previous method (A.3.4.P §4.4.1, C.28). The observed change alone leaves that question open. A safety decision needs its own grounds.
 
-#### A.3.4:5.2 - Biological editing
-
-A CRISPR project says that an editing protocol changed a DNA target while keeping off-target risk under a bound. **Result:** identify the biological transformation from the continuing DNA referent, edit interval, boundary conditions, and sequence facts. Keep the protocol description, biochemical mechanism, lab `U.Work`, sequence measurement, risk evaluation, acceptance verdict, and publication separate. This sketch names neither a lab-work/transformation pair nor a matching predicate, so it asserts no connection between them; apply `4.2.4` only if that later claim is needed. For phrases such as *edited sequence*, *lab output*, or *accepted result*, name the participant and relation needed by the receiving claim.
+#### A.3.4:5.2 - Spontaneous change
 
 **Spontaneous non-agentive case — result:** `SeedlingFirstLeafUnfolding-B17 : U.Transformation` is an actual first-leaf unfolding without an actor, method, or work claim. The continuing subject is the already existing `Seedling-B17`. Its boundary runs from unfolding onset `t0` to the first stable full-expansion state `t1`; leaf-configuration and exposed-surface facts before, during, and after distinguish the episode under the stated growth conditions. The same-seedling rule permits ordinary cellular turnover and growth but excludes division, grafting, death, or replacement.
 
@@ -312,7 +313,7 @@ A familiar representation can draw attention away from the actual subject and it
 | `CC-A34-3` | Every subject fact uses the pattern that defines its relation or characteristic; no union-valued `transformationRelation` field is used. |
 | `CC-A34-4` | Any additional method, operation, work, flow, representation, evidence, evaluation or publication claim retains its own objects and relations. |
 | `CC-A34-5` | A transformation assertion is a C.2.1 episteme about the actual transformation or base facts. |
-| `CC-A34-6` | Use `C.27.TA` for temporal aspects and `C.27` when an unresolved adequacy question changes the receiving action; neither replaces transformation identity. |
+| `CC-A34-6` | Use `C.27.TA` for temporal aspects and `C.27` when the adequacy of a temporal claim matters to an explanation or a choice; neither replaces transformation identity. |
 | `CC-A34-7` | Use E.18 for the selected flow structure and C.29 for mathematical representation; ground actual transformation and work claims separately through A.3.4 and A.15.1. |
 | `CC-A34-8` | Evidence, assurance, gate, acceptance, and decision authority are not inferred from the transformation or its description. |
 | `CC-A34-9` | `input`, `output`, `result`, `outcome`, `deliverable`, and `handoff` remain wording cues until the reader names the participant and relation being asserted. |
@@ -329,7 +330,7 @@ A familiar representation can draw attention away from the actual subject and it
 | Method name as change | "This method transforms X" is treated as an actual occurrence. | Name the continuing changed subject, boundary, and before/during/after facts; keep the method under A.3.1. |
 | Process diagram as work | A workflow diagram is treated as enacted work. | Recover what the workflow diagram represents; use `E.18` for a claimed transformation-flow structure or `A.3.2` for a MethodDescription claim, and `A.15.1` to establish any claimed dated Work independently. |
 | Dynamics model as permission | A transition law is used to approve action. | Keep `A.3.3` for the model. Determine whether the action is permitted under the applicable rule; obtain evidence or assurance when that rule or the decision requires it. |
-| Temporal trend as intervention | A rate or rhythm trend is treated as proof of changed behavior under an intervention. | Use `C.27.TA` for the temporal aspect and `C.27` when an unresolved adequacy question changes the receiving action. Establish any actual transformation independently. For a link to intervention Work, apply §4.2.4. To judge what difference the intervention made, compare with the alternative action or inaction (C.28.CM §4.1). |
+| Temporal trend as intervention | A rate or rhythm trend is treated as proof of changed behavior under an intervention. | Use `C.27.TA` for the temporal aspect and `C.27` when the adequacy of a temporal claim matters to an explanation or a choice. Establish any actual transformation independently. For a link to intervention Work, apply §4.2.4. To judge what difference the intervention made, compare with the alternative action or inaction (C.28.CM §4.1). |
 | Formal construction as work | A morphism or proof construction is treated as work performed in a project-world object. | Use `C.29` or the direct formal pattern for the mathematical relation; name realization and work separately. |
 | Publication as transformation | A dashboard or report is treated as the changed state. | Use publication or source patterns for that artifact; identify the changed subject separately. |
 | Sliced trajectory as composition | Samples, subintervals, method steps, work parts, concurrent changes, or flow nodes are declared components of one transformation by containment or proximity. | Identify each actual transformation independently and require the governing rule and derivation basis in 4.2.1 for a positive composition claim. Sampling or subdivision also supplies no evidence of indivisibility. |
@@ -372,6 +373,6 @@ The first four sources concern how to identify a change. The last two address wh
 ### A.3.4:12 - Relations
 
 - **Builds on:** `A.1` for the independent holon criterion, `A.6.RCD` for the applicable relation-claim routes and stops, `C.2.1` for blocker and assertion epistemes, and `A.7` for category separation.
-- **Coordinates with:** `A.3` when the use makes an acting-system claim; `A.11` for parsimony; `A.14` and `C.13` for structural mereology without transformation-composition overread; `A.22` for a selected changed structure; `A.3.1`, `A.3.2`, `A.3.3`, `A.6.1`, `A.15.1`, `A.15.2`, and `A.15.PROD` for method, dynamics, operation, work, and production questions; `E.18`, `E.18.1`, `C.32.P2S`, `C.27.TA`, `C.27`, `C.29`, `A.10`, `B.3`, `G.11`, and `B.2`; and the work-to-change, evidence, evaluation, gate, decision, source-use, production, delivery, acceptance, transfer, assurance, and publication patterns for those claims.
+- **Coordinates with:** `A.3` when the use makes an acting-system claim; `A.11` for parsimony; `A.14` and `C.13` for structural mereology without transformation-composition overread; `A.22` to identify the structures selected before and after a change (§4.2.1); `A.3.1`, `A.3.2`, `A.3.3`, `A.6.1`, `A.15.1`, `A.15.2`, and `A.15.PROD` for method, dynamics, operation, work, and production questions; `E.18`, `E.18.1`, `C.32.P2S`, `C.27.TA`, `C.27`, `C.29`, `A.10`, `B.3`, `G.11`, and `B.2`; and the work-to-change, evidence, evaluation, gate, decision, source-use, production, delivery, acceptance, transfer, assurance, and publication patterns for those claims.
 
 ### A.3.4:End

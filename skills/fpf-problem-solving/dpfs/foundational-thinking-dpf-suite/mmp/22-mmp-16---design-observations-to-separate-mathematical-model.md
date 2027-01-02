@@ -64,7 +64,7 @@ For an adaptive design, later observation choices depend on the records already 
 
 #### MMP.16:4.3 - Find what a design can distinguish
 
-For a unique required answer, group the remaining pairs `(h,theta)` by that answer. Take the union of R(h,theta,d) within each group. Disjoint unions allow recovery. A record in two groups leaves the answer open. If several actions are allowed, ask instead which actions work for **all** pairs admitting the record (MMP.8). A common action can make identification unnecessary.
+For a unique required answer, group the remaining pairs `(h,theta)` by that answer. Take the union of R(h,theta,d) within each group. If those unions are pairwise disjoint, each possible record determines its answer. A record in two groups leaves the answer open. To use an actual record, derive the answer from it or find an admissible model and parameter choice that could give that record. Once separation is established, its answer will do. For a complete finite list and a test you can carry out, try each candidate until one fits. Check that you can do this in time. If none fits after an exhaustive search, revisit the model and the observations. Running out of time leaves the search open. If several actions are allowed, ask instead which actions work for **all** pairs admitting the record (MMP.8). A common action can make identification unnecessary.
 
 Equal sets alone do not establish equal statistical information: probability laws can weight the same possible records differently. In a probabilistic model, compare the full record laws or a statistic whose retained information suffices for the requested result. Differences between means are one possible contrast.
 
@@ -102,7 +102,7 @@ The comparison need not be a probability calculation. A guaranteed separation, a
 
 For two attainable closed intervals of readings, with endpoints `L₁(d), U₁(d)` and `L₂(d), U₂(d)`, solve `U₁(d) < L₂(d)` or `U₂(d) < L₁(d)` within the feasible range. Equality admits a shared endpoint. Apply saturation and rounding before this comparison. Disjoint outer bounds suffice. Where the bounds overlap, establish that a common record is attainable before excluding the setting. With a second reading, require the same unknowns to explain both where the preparation preserves them. A change of input can defeat the compensation found in MMP.11:4.5.
 
-**If the purpose is to secure one acceptable action**, include every candidate action in a finite list. For each action derive the records possible when that action would be unavailable or would fail, taking account of what the design itself consumes or changes. Exclude settings where one record belongs to all those sets. At that record every choice could fail. Otherwise each possible record leaves an action that works throughout its compatible cases. Check that the decision maker can implement those choices together. For a statistical objective compare the record laws under §4.4 even when exact separation is impossible.
+**To secure one acceptable action**, look for a choice that remains feasible and succeeds for every case compatible with the record (§4.3). For finitely many actions, try the following construction on the complete list. For each action derive the records possible when that action would be unavailable or would fail, taking account of what the design itself consumes or changes. Exclude settings where one record belongs to all those sets. At that record every choice could fail. Otherwise each possible record leaves an action that works throughout its compatible cases. Check that the decision maker can implement those choices together. For a statistical objective compare the record laws under §4.4 even when exact separation is impossible.
 
 For a small set of designs, calculate the selected criterion directly. For a large set, use the applicable search or numerical method from Computational Thinking. Count the cost of evaluating a design as part of the work. If approximate criteria cannot reliably order close candidates, return that uncertainty, retain several designs, or refine the calculation where a changed ranking matters.
 
@@ -114,7 +114,7 @@ For a sequence of observations, decide whether the immediate comparison represen
 
 An observer chooses tests, sees the readings and sends one reliable message. A recipient acts once, knowing only that message and some local information. The observer may have to report before the recipient knows what to ask for. When can the observer stop testing? What must the recipient be able to do on each message?
 
-We want a guarantee with finitely many possibilities and a bounded number of tests. Suppose the observer retains the private information available at the start, every earlier choice and everything learnt along the way. Include in each reading all the clues the observer can use at the next choice, even a failure to get a reply in time. Two histories the observer could tell apart will then stay distinguishable.
+We want a guarantee with finitely many possibilities and a bounded number of tests. Suppose the observer retains the private information available at the start, every earlier choice and everything learnt along the way. Include in each reading all the clues the observer can use at the next choice, even a failure to get a reply in time. Two histories the observer could tell apart will then stay distinguishable. Assume the observer can combine the choices for these histories in one plan. If both roles depend on a shared setting or the permitted rules restrict which choices go together, compare the available pairs of rules as in the case of forgetting below.
 
 From each possible start follow each feasible test through all its possible outcomes. Include what it costs and what it leaves for action. At each choice group the histories by what the observer knows then. Within each group keep the actual circumstances, remaining means and possible local information together for each history.
 
@@ -226,7 +226,7 @@ A constructed design supports its intended use when:
 - The design states the agreed purpose of the observation and how the resulting records will serve it. For a question about distinguishing alternatives, it identifies the answer that could differ or establishes why the alternatives give the same answer.
 - its predicted records follow from the alternatives and the actual selection and recording procedure;
 - shared unknowns and adaptive choices retain their dependencies;
-- when only a report reaches the person acting, the proposed rule uses only what that person can distinguish and achieves the claimed performance under the stated conditions;
+- when action depends on a report, the rule for acting uses only what the recipient can tell in time from the report and any other available evidence, and the plan for testing, reporting and acting achieves the claimed performance under the stated conditions;
 - the claimed separation, error property or expected improvement follows from a reconstructible comparison;
 - any criterion based on information names the unknown being learned and its receiving use;
 - the proposed design is feasible within the required resources. For a decision about whether to observe, its burden and attainable benefit are compared with using present information;
@@ -238,7 +238,7 @@ These conditions concern the mathematical design and its stated assumptions. The
 
 | Anti-pattern | What goes wrong | Repair |
 | --- | --- | --- |
-| Maximize a difference before deriving the record | Saturation, selection or aggregation can erase it | Compare the obtainable records, as in :5.1 |
+| Maximize a difference before deriving the record | Saturation, selection or aggregation can erase it | Apply the recording procedure to each possible response (§4.2). Compare the resulting sets or laws for the distinction at issue (§4.3). See :5.1 for a contrast lost on recording. |
 | Demand disjoint supports for every useful test | Discards informative but uncertain observations | Where the same record can arise under different hypotheses, try alternative responses to it (§4.4). Trace each error or delay into the recipient’s work. Check the applicable limits for each kind of error, including separate rates where specified. Where expected loss guides the choice, compare the proposed rules by that loss, including the cost of obtaining and using the observation. Include acting without it when allowed. |
 | Average away an unknown without a probability basis | Hides the assumption deciding which design looks best | Retain conditional cases or supply the probability law |
 | Maximize information about every model parameter | Can favor learning that leaves the receiving question unchanged | What must the recipient establish or choose? Group the remaining cases by the answers or actions they allow (§4.1). Which observations could help the recipient tell when a different answer or action is needed (§§4.3–4.5)? |
@@ -252,7 +252,7 @@ The next observation becomes a constructed part of modeling: a specified change 
 
 Good designs depend on assumptions about records and their use. A computed optimum can change when the observer, cost, model family or research horizon changes. For expensive searches, a sufficient feasible design may be more useful than a more precisely optimized proposal.
 
-In methodology, the same construction helps compare alternative accounts of a working method. Choose a case or observation that makes their consequential disagreement visible. The construction applies regardless of who performs the procedure. The subject method supplies what can be changed and observed.
+In methodology, the same construction helps compare alternative accounts of a working method. From the same starting information, derive what each account allows the performer to do and what would follow. Different prescriptions can settle a question about the accounts themselves. To find out what a performer actually does, look for existing records that would distinguish those possibilities before designing a new observation (§§4.1–4.5). The construction applies regardless of who performs the procedure. The subject method supplies what can be changed and observed.
 
 ### MMP.16:10 - Architectural Rationale
 

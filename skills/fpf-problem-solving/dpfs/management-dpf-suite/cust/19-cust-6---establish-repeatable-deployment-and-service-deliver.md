@@ -63,7 +63,7 @@ Supply the means required by that account: accessible tools, permitted templates
 
 | Missing contribution | Constructive response |
 | --- | --- |
-| The performer cannot recognize a valid input | Compare a valid input with one that fails the deciding condition. Supply a decision or escalation for ambiguity. Check recognition on another input. |
+| The performer cannot recognize a valid input | Compare a valid input with one that fails the deciding condition. Show how to decide from what the performer can inspect. Where the same signs fit both, supply the missing evidence, a decision or a way to escalate. To assess the performer’s own recognition, use comparable work (§4.5). |
 | A local choice has no rule | Work back from the intended result. Show what each alternative would achieve, what could defeat it and how the performer could tell in time. Explain which alternatives remain usable on each indication and when to seek a qualified decision. |
 | The procedure assumes unavailable access | Change the delivery method or arrange actual permission and access before promising execution. |
 | An exception requires author rescue | Explain the repair, prepare a qualified helper or exclude the condition from ordinary use. |
@@ -107,9 +107,9 @@ Suppose now that only one branch will need a specialist, for the whole session, 
 
 ### CUST.6:6 - Bias-Annotation
 
-What can be written is easier to package than tacit skill, trust, preparation or continuing support. Examine actual receiving work before deciding the carrier.
+What can be written is easier to package than tacit skill, trust, preparation or continuing support. Work through what the next performer could do with each form of help and the means in §4.1. Use evidence of actual performance for questions about who performed the operation or how they did it (§4.5).
 
-If an operation appears to depend on the original expert, establish why. A skill can be taught, access can be granted and a decision may be reserved to its holder. Use an explanation or practice trial for an unresolved skill question. When the contract calls for approval by a named specialist, using a substitute requires whatever change those terms provide for. Preserve specialist help when it is a suitable way to provide the needed contribution.
+If an operation appears to depend on the original expert, establish why. A skill can be taught, access can be granted and a decision may be reserved to its holder. Trace the decision from what the performer can inspect, using the explanation and the skills the assignment presupposes. If the question is whether this performer has the skill, use comparable work or, where that leaves the question open, a practice trial (§4.5). When the contract calls for approval by a named specialist, using a substitute requires whatever change those terms provide for. Preserve specialist help when it is a suitable way to provide the needed contribution.
 
 ### CUST.6:7 - Conformance Checklist
 

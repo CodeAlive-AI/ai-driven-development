@@ -122,7 +122,7 @@ Use `evidenceReturnLoci[]` to say where later evidence, deduction, probe design,
 
 ### B.5.2:5 - Archetypal Grounding
 
-What makes one conjecture worth pursuing? In §15.1 follow one slow request to see which observed delay the storage and queueing explanations share. In §15.3 compare what the job-mix explanation predicts with the reported change in mean duration.
+**Which findings favour one explanation, and what do they leave open?** Trace the same finding through rival accounts and look for a consequence on which they could differ (§§4.2, 4.4). A shared delay can leave the preference open (§15.1). Following both the effect and the way it was observed can suggest rivals (§15.2). A change in the mix can explain a change in the mean even when a trial shows no change within each class (§15.3).
 
 ### B.5.2:6 - Bias-Annotation
 
@@ -141,16 +141,16 @@ This pattern favors looking for serious alternatives, making plausibility ground
 
 | Anti-pattern | What it looks like | How FPF prevents it |
 |---|---|---|
-| **Authority candidate** | One favored conjecture is advanced without considering serious alternatives or making its plausibility grounds explicit. | `CC-B.5.2-2` and `CC-B.5.2-3` preserve the candidates considered and the grounds for any preference. |
+| **Authority candidate** | One favored conjecture is advanced without considering serious alternatives or making its plausibility grounds explicit. | Try changing an assumption the favoured account needs. Can a change in how the finding was observed or reported explain it too (§4.2)? Compare the implications and retain the grounds and limits of any preference (`CC-B.5.2-2`, `CC-B.5.2-3`). |
 | **Untestable grand conjecture** | The candidate sounds explanatory but has no interpretable implication or discriminating contrast. | Use CC-B.5.2-6 to make its implications clear or refuse that abductive result. Do not confuse absence of a useful implication with temporary unavailability of a meaningful check. |
 | **Prompt amnesia** | A later reader can see the conjecture but not the initiating anomaly, opportunity, or probe pressure. | `CC-B.5.2-1` and `CC-B.5.2-5` keep prompt provenance attached. |
-| **Symptom patching** | The selected candidate only redescribes a visible symptom and leaves the prompt unresolved. | The plausibility filter for explanatory reach forces the candidate to be compared against the whole prompt. |
+| **Symptom patching** | The selected candidate only redescribes a visible symptom and leaves the prompt unresolved. | Trace how the candidate would produce the finding. Which parts of the original question would that explain? Seek a further contribution where it falls short (§§4.2, 4.4). |
 
 ### B.5.2:9 - Consequences
 
 | Benefit | Trade-off / Mitigation |
 |---|---|
-| **Disciplined generativity.** Abduction stays inventive without collapsing into formless conjecturing. | Requires prompt and filter publication; mitigation: the required record can remain lightweight. |
+| **Generating rivals.** Tracing how a finding arose and how it reached the investigator gives two places to vary an explanation and derive a testable difference (§§4.2, 4.4). | Requires prompt and filter publication; mitigation: the required record can remain lightweight. |
 | **Traceable hypothesis origin.** Later review can reconstruct why a conjecture entered the reasoning cycle. | Adds a small provenance-support load; mitigation: reuse prompt and candidate-set notes from adjacent patterns. |
 | **Downstream use.** A hypothesis-bearing episteme gives the receiving question its scope, rivals, support and limitations. | A candidate can remain useful without being confirmed or receiving a universal level; a stronger claim needs its evidence. |
 | **Admissible reopening.** Rival candidates can be revisited when later work undermines the selected prime hypothesis. | Demands editorial discipline so that abandoned rivals remain legible rather than vanishing. |
@@ -251,13 +251,9 @@ Would timing just one more setting help? Suppose stopping after the first extra 
 
 A research group sees an opportunity rather than a failure: a new fabrication method appears to create a micro-structure with useful thermal behavior. In these conditions, what could make specimens with this structure run cooler? This is an `OpportunityCuePrompt`.
 
-Candidate hypotheses include:
+To look for rivals (§4.2), follow the heat from the heated material to the air, then follow the temperature to each instrument. The process might change heat transfer at the surface, heat flow within the material through a change in composition, or only the indication. Suppose we have the following observations.
 
-- the effect is caused by surface geometry,
-- it is caused by composition gradients,
-- or it is an effect of one measurement regime.
-
-In the trial, smooth and ribbed specimens from each of two batches ran at the same heating power and airflow. In both batches the ribbed specimens ran cooler, on the contact sensor as well as the infrared camera. A larger exposed area could account for that ordering across batches and instruments. A difference between batch averages or a camera-only artefact cannot account for it alone. A composition gradient produced by ribbing is still a rival. The group can compare specimens with the same surface geometry and different measured gradients if distinguishing these explanations serves the next research decision.
+Smooth and ribbed specimens from each of two batches ran at the same heating power and airflow. In both batches the ribbed specimens ran cooler, on the contact sensor as well as the infrared camera. A larger exposed area could account for that ordering across batches and instruments. A difference between batch averages or a camera-only artefact cannot account for it alone. A composition gradient produced by ribbing is still a rival. The group can compare specimens with the same surface geometry and different measured gradients if distinguishing these explanations serves the next research decision.
 
 #### B.5.2:15.3 - Probe-driven theory repair
 
@@ -271,7 +267,7 @@ The bookings keep the conjecture live. Use the actual production shares and clas
 
 #### B.5.2:16.1 - For abductive-publication authors
 
-Can the recipient reopen the comparison from §13, including what the preferred hypothesis predicts and permits? If no preference is warranted, give the outcome and grounds under §14.2. Clarify doubtful scope or wording at the prompt.
+Use §14.3 with just the account in §13 and the grounds the recipient can obtain. If you prefer one hypothesis, derive what it predicts and permits. Trace a possible change to the comparison it would reopen. Supply any missing link. If no preference is warranted, give the outcome and grounds under §14.2. Clarify doubtful scope or wording at the prompt.
 
 #### B.5.2:16.2 - For hypothesis reviewers
 

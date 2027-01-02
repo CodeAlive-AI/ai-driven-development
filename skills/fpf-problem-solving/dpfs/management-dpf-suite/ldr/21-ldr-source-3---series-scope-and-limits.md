@@ -7,7 +7,7 @@ Section link from the earlier edition
 - LDR.5:4.1 — [Find the connection and the people who can examine it](https://github.com/ailev/FPF/blob/1e57ccda08ebbb9d49b7b2190bc2740b72075a13/DPFs/Management%20DPF%20Suite/LEADERSHIP-PRINCIPLES-FRAMEWORK.md#ldr541---find-the-connection-and-the-people-who-can-examine-it) → [Identify the connection and those who can examine it](11-ldr-5---develop-joint-direction-and-participation.md#ldr541---identify-the-connection-and-those-who-can-examine-it)
 
 
-The contribution beyond the source organization-change frame is made explicit in the no-common-employer cases, ordinary-work non-use boundaries and qualified-AI alternatives. For each use, establish the authority, consent, capability, resources and evidence its setting requires.
+Beyond an assigned organizational change, participants can work out who is affected, shape a direction together and establish which contributions each can undertake or decline, even without a common employer. Keep adequate ordinary coordination. Reconsider who could do the work when a capable agent could supply a whole contribution. For each use, establish the authority, consent, capability, resources and evidence its setting requires.
 
 The following needs are deliberately not supplied by this framework: choosing an organization's whole strategy or development portfolio; creating every domain's methods; designing human instruction and assessment from scratch; constituting a community; engineering an AI's general competence; making legal or clinical determinations; and proving cultural or causal effects. The dependency returns explain how those results enter the leadership work.
 

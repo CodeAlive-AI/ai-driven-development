@@ -70,7 +70,7 @@ State what is selected, for what purpose and horizon, what resources or conduct 
 
 State the scope in terms the intended recipients can use. If preparation is selected, say what it may obtain and what execution it does not include. If a continuing obligation is created, include its support and exit conditions. Preserve protected current work and the cost of keeping a fallback available.
 
-Use an existing decision account when it carries the needed reasoning. Retain enough detail that a later participant will not infer a larger commitment or stronger evidence than the choice supports.
+Use an existing decision account when it carries the needed reasoning. For each affected participant, use the account and the terms available to them to work out what they may start, decline or count on (§4.3) and on what evidence. Try those readings together. Could each party independently accept work which the decision allows only one of them to accept? Could they still use every combination the decision leaves open to them? Compare the permitted combinations, timing and grounds with the actual decision. Restore a missing condition if the account drops a choice, permits a larger commitment or makes a claim appear stronger.
 
 #### STR.11:4.5 - Make assumptions and reconsideration usable
 
@@ -84,7 +84,7 @@ Where a serious rival was considered, retain the comparison and the grounds for 
 
 Return the recommendation, actual decision or account of its scope under its proper name. Give the comparison basis and conditions. Identify any next contribution permitted or still needed for a proposed larger move, and its provider where known.
 
-The immediate question is complete when the recipient can use the supported recommendation, understand what the decision permits, or recognize the remaining impasse. A bounded preparation or recommendation can leave the long-term strategy open. Reopen a dependent conclusion when a condition could change its basis or scope.
+The immediate question is complete when the grounds available to the recipient support the requested next step, show what the decision permits (§4.4) or identify what prevents further action. A bounded preparation or recommendation can leave the long-term strategy open. Reopen a dependent conclusion when a condition could change its basis or scope.
 
 
 ### STR.11:5 - Archetypal Grounding
@@ -113,7 +113,7 @@ The reconsideration conditions also remain explicit. A sufficient costing result
 
 This filter selects changes to start this quarter. Each must reduce total customer rework on orders handled by the affected process in the first two weeks after the change starts, relative to continuing that process. The reduction must be checkable by the end of those weeks. Each change must avoid irreversible migration for now. Diversion can improve this measure without saving customers any work overall. Eligibility leaves resource commitment to its decision holder.
 
-A reversible correction to error-handling information is proposed for this quarter, has support for reducing rework and can be checked within two weeks. It fits the filter. A branding proposal with no evidence about rework remains unresolved on that condition. A change requiring irreversible migration fails the current filter.
+A reversible correction to error-handling information is proposed for this quarter, has support for reducing rework and can be checked within two weeks. Suppose the filter admits a supported forecast of that reduction and the correction can start as proposed. It then qualifies for consideration. Whether it achieves the reduction remains to be checked. A branding proposal with no evidence about rework remains unresolved on that condition. A change requiring irreversible migration fails the current filter.
 
 The decision holder can now compare the fitting proposal's contribution, whole cost and displaced work. If the holder selects it, identify the bounded work and check which resources the authorized decision allocates.
 
@@ -148,7 +148,7 @@ A single executive view can also hide separate holders of access, service, parti
 
 **Evidence strengthened at approval.** Six interested respondents become reliable forecast revenue. Retain the original claim. A larger commitment that depends on a forecast needs evidence suited to that forecast.
 
-**A conditional approval read as permission.** The team begins customer-data use while the required right remains unresolved. Name the permitted preparation and the stopped dependent branch.
+**A conditional approval read as permission.** Trace each proposed act to the authority it needs. Check which terms are in force and what, if anything, remains to happen before the act is permitted (§4.1). Continue any separately authorized work within its limits.
 
 **A direction as a blank cheque.** An adopted filter authorizes every fitting initiative. For a proposed commitment, establish the allocation and authority its implementation would need.
 
@@ -166,7 +166,7 @@ Explicit assumptions make a choice revisable without making it provisional in ev
 
 ### STR.11:11 - SoTA-Echoing
 
-**How should strategic selection preserve the meaning of its result?** A decision in ordinary prose can suffice if each participant knows what to do, with what authority and on which conditions. If several groups will use the same selection to plan different work, check their readings. One may expect to choose a single proposal while another counts on all of them. Sections 4.1–4.4 use C.11 to choose and G.5 to distinguish alternatives from members included for one joint use. G.5 can communicate an existing choice while authority to commit resources still needs its own grounds.
+**How should strategic selection preserve the meaning of its result?** A decision in ordinary prose can suffice. Derive what each group could plan from it on the terms available to that group (§4.4). Check whether one group may choose a single proposal while another relies on all of them. To establish what the groups actually plan, consult their plans or obtain the missing account. Sections 4.1–4.4 use C.11 to choose and G.5 to distinguish alternatives from members included for one joint use. G.5 can communicate an existing choice while authority to commit resources still needs its own grounds.
 
 For **bounded commitment under uncertainty**, adapt the revisable-action judgement discussed by [Rapp, Olbrich and Packard](https://doi.org/10.1007/s11846-025-00926-6) and the robust/adaptive line in [Lempert and colleagues' 2024 analysis](https://www.frontiersin.org/journals/climate/articles/10.3389/fclim.2024.1380054/full). Sections 4.2 and 4.5 use these contributions to bound the choice and identify the assumptions on which it relies. SensorCo is a constructed use of that reasoning. For a set of permissions (§4.3), a single feasible allocation can leave other promised choices unsupported. The work of checking combinations is needed only to the extent that obligations depend on those choices.
 

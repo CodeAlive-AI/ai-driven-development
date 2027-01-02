@@ -8,7 +8,7 @@ A layered control architecture divides decisions while controlling one connected
 
 The difficult question is therefore not just which operation follows another. It is whether the chosen decomposition, models, command meanings, error bounds, feasible commands and execution arrangement can all be true of the same closed loop. A later result can change an earlier design premise. The four Methods are separately usable because these questions arise independently; their results must still agree wherever one receives another.
 
-A useful control split preserves the whole task by making its lost interactions explicit. The exchanged command and its timing determine the error that the lower behavior must contain; the containment consumes state clearance and actuator authority, so it limits what the upper decision may request. Those limits reshape the useful model, horizon and decomposition, while the resources needed to compute and execute them change timing again. Compare and realize this connected choice under one demand, and return a changed condition to the premise it invalidates.
+To check a proposed split, follow each interaction lost in separating the calculations. Derive the tracking error under the exchanged command, its timing, the loop dynamics and the allowed uncertainties. The state clearance and actuator authority needed to contain that error limit what the upper decision may request. Those limits reshape the useful model, horizon and decomposition, while the resources needed to compute and execute them change timing again. Compare and realize this connected choice under one demand, and return a changed condition to the premise it invalidates.
 
 ### CAD.Reference:4.2 - Why these four contributions belong together
 
@@ -30,7 +30,7 @@ These quantities constrain one another. Enlarging S can enlarge E, which can mak
 
 Thus “more accurate”, “faster” and “more robust” are incomplete comparisons until their quantities and costs are named. A more accurate nominal prediction does not imply a smaller implemented error if it arrives late. A smaller tracking error does not imply a better task result if the permitted command range becomes too small. A feasible computation does not imply safe execution if its output is applied at the wrong instant.
 
-The engineer can change an interface, spend more computation or select another sensor or actuator within the design mandate. A smaller command envelope serves the original mission when every required operation can still be achieved under it. If it changes the promised behavior, give the proposed restriction and its consequences to whoever may revise the mission through SYSE.6. The original requirement remains the basis for comparing the original candidates.
+The engineer can change an interface, spend more computation or select another sensor or actuator within the design mandate. Before narrowing the command envelope, work through the required operations together. Can one permitted policy still deliver the duty on the information available, including each option the planner must retain until a later choice (CAD.3 §4.4)? If the restriction changes the promised behavior, give the proposed restriction and its consequences to whoever may revise the mission through SYSE.6. Compare the candidates against the original mission. A design for fewer commands may reveal what limits the others. Establish separately whether the planner could still do the work with that choice removed.
 
 ### CAD.Reference:4.4 - Reuse the external foundations without losing the subject transition
 
@@ -86,7 +86,7 @@ A whole-use inspection therefore asks whether the selected split has a useful re
 
 ### CAD.Reference:4.8 - Source boundaries, bias and future change
 
-The constructions compared in the patterns answer different quantitative questions. The reader should not assemble their conclusions into a theorem that none states. The cost-elimination branch, sampled linear margins, continuous error-based safety transfer, reference governing and a specific two-layer co-design each retain their own models and qualifications. The direct derivations and explicit returns here make a first use possible without claiming complete coverage of control engineering.
+The constructions compared in the patterns answer different quantitative questions. To combine two results, derive the premises of the receiving calculation from the first result and the other assumptions for this same loop. State any additional premise still needed. The cost-elimination branch, sampled linear margins, continuous error-based safety transfer, reference governing and a specific two-layer co-design each retain their own models and qualifications. The direct derivations and explicit returns here make a first use possible without claiming complete coverage of control engineering.
 
 The running linear case makes computations transparent but can bias intuition toward easy matching, full-state access and deterministic timing. Its general lesson is to derive and reconnect the consequences of a split. Its numerical margins, feasible domain and fallback remain local to the stated model.
 

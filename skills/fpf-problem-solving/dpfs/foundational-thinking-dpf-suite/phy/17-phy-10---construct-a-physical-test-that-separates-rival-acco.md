@@ -14,7 +14,7 @@ The first result is a proposed physical comparison, with the response each accou
 
 You need the physical meaning and applicable laws of the accounts being compared. Mathematical, computational and experimental collaborators can supply particular derivations and implementations. B.5.TC helps align the accounts when their questions or predicted quantities still differ. PHY.9 constructs a missing measuring interaction.
 
-For a choice between the accounts, use an existing discriminating observation or sufficient comparison directly. If a particular team is commissioned to repeat the test on this shift, that performance must take place for the team to report its own test. Leave the difference unresolved when it does not change the intended use, or when acting with the remaining uncertainty is preferable to another test.
+For a choice between the accounts, use an existing discriminating observation or sufficient comparison directly. Leave the difference unresolved when it does not change the intended use, or when acting with the remaining uncertainty is preferable to another test. If the test itself was commissioned, establish who must do what, on which preparation and when. A sufficient calculation or earlier observation can settle the physical question while that work remains due (§4.6).
 
 ### PHY.10:2 - Problem
 
@@ -51,7 +51,7 @@ Identify the auxiliary premises on which the comparison turns. For a driven spec
 
 #### PHY.10:4.2 - Find a physical change that makes the accounts diverge
 
-Trace the disputed difference to an observable consequence. Under what preparation could both accounts produce the same record? Equate their responses, allowing for the effects of the instrument and the parameters still free in each account. Keep the controllable part of the preparation open. Search outside the conditions that permit equality (MMP.16:4.5).
+Trace the disputed difference to an observable consequence. Leave the controllable part of the preparation open. Equate the complete records, allowing for the instrument and the parameters still free in each account. For guaranteed separation, seek one feasible setting at which no common record is possible (MMP.16:4.5). Where the records overlap, look for outcomes only one account permits. For statistical discrimination, compare the probabilities the accounts assign to the same events in the complete record, even if both allow all the same outcomes (§4.4).
 
 When a free coefficient can absorb the difference on one drive, keep that coefficient fixed across the next drive if the physical state permits. What relation between the inputs was needed for the compensation? Preserve one contribution and suppress the other or change their ratio. The compensating value demanded by one part of the record must now serve both. Use §4.4 to check what survives the uncertainty in the whole record.
 
@@ -59,7 +59,7 @@ Choose what to vary from the dependence at issue.
 
 - Change an amplitude, scale or operating regime when the accounts predict different dependence on it.
 - Change the time course of a drive when the earlier input made different response laws coincide.
-- Interrupt, reverse or refocus an interaction when the accounts retain different state or memory.
+- Interrupt, reverse or refocus an interaction when the accounts retain different state or memory. For a response that accumulates over time, try reversing the contribution in a later interval. Choose the two durations so that a persistent unknown contribution would cancel. Work out what the same reversal does to contributions that change between intervals. Check how much of the population the intervention can reach (§5.3).
 - Use a symmetry or balance when one account requires a response to vanish or remain within a bound.
 
 Choose the change from the physical dependence at issue. PHY.4 supplies law constraints, PHY.5 examines a regime change and PHY.6-.8 derive the corresponding evolution or collective response.
@@ -108,7 +108,7 @@ Reuse a result for the preparation, response range and question it supports. A s
 
 Return the interpreted result and the physical reason for the next move. This may be use of a sufficient account, a narrower parameter range, an added interaction, a different preparation or readout, or an unresolved difference that the work can tolerate.
 
-Develop a subsequent test from what remains unresolved. One outcome can identify which regime, hidden state or control error matters next. Sequential design can exploit that information, while a single comparison can suffice for the immediate question.
+Develop a subsequent test from what remains unresolved. One outcome can identify which regime, hidden state or control error matters next. If guaranteed separation takes several tests, can the same specimen and apparatus still supply the next contrast? For one experimenter retaining all the evidence, earlier choices and starting information, group outcomes by what they can tell in time. First assume the plans chosen for distinguishable branches can be combined freely. If the apparatus must follow one of a restricted set of programs, compare those programs across all the branches they can reach. Carry the surviving accounts, common parameters, changed physical states and remaining means of testing into each group. With no further test, separation requires that the accounts still possible there agree on the distinction requested. With up to one more test than you have already considered, keep a feasible test if every resulting group can be resolved with the shorter allowance. Any successful plan either stops on adequate grounds or starts with such a test. For a finite search and for a report to a different experimenter see the Foundational Thinking Suite Reference §7.5. A single comparison can suffice for the immediate question.
 
 When a revision changes the physical account, propagate it to the mathematical formulation, computation and interpretation that depend on it. Use B.5.RR and B.5.MPC.R for the corresponding reasoning and cross-contribution revision.
 
@@ -162,7 +162,7 @@ Apply a refocusing rotation at time tau and read the signal at 2 tau. In the ide
 
 For Gamma=10 s⁻¹ and tau=0.1 s, the predicted refocused signals are 1 and approximately 0.135. The intervention exposes a difference hidden by the equal free decays.
 
-A physical pulse has finite duration, range and accuracy. Use the pulse response and preparation to bound how much signal lies outside the effective frequency band. For the offset distribution in S, integrate the density over the two excluded tails. Their total probability times two bounds the error in the normalized mean if each affected contribution can change from one unit vector to another. Include errors inside the band, other relaxation and readout error as well. For illustration, if their combined effect on each predicted normalized signal is bounded by 0.05, the predicted indication intervals around 1 and 0.135 remain disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
+A physical pulse has finite duration, range and accuracy. Use the pulse response and preparation to bound how much signal lies outside the effective frequency band. For the offset distribution in S, integrate the density over the two excluded tails. Their total probability times two bounds the error in the normalized mean if each affected contribution can change from one unit vector to another. Include errors inside the band, other relaxation and readout error as well. For illustration, suppose the total error in each complex normalized signal, including the tails, has magnitude at most 0.05. Its real part then differs from its prediction by at most 0.05, so the two intervals for the real part around 1 and about 0.135 are disjoint. This bound is a condition of that proposed implementation, not supplied by the ideal calculation.
 
 If the pulse cannot refocus a consequential part of the ensemble, a small return can have that cause as well as irreversible dephasing. Change the pulse or reference comparison, retain its bounded effect, or leave the interpretation conditional. A partial echo can also motivate an account with both static variation and changing noise. If the comparison is performed, its result can guide the choice of hidden dynamics to retain.
 
@@ -186,7 +186,7 @@ A finite candidate set can exclude a useful account before the test begins. A re
 
 | Anti-pattern | What fails | Repair |
 | --- | --- | --- |
-| Better data from an uninformative drive | On the exponential ramp in §5.2, the resistor and capacitor give the same current trace when `C = G tau`. | Change the physical input that made the laws coincide. |
+| Better data from an uninformative drive | On the exponential ramp in §5.2, the resistor and capacitor give the same current trace when `C = G tau`. | Seek an attainable input or an observable natural contrast for which the predicted records differ (§§4.2–4.4). |
 | Nominal curves treated as complete accounts | Adjustable coefficients make the predicted response families overlap. | Compare the responses allowed by the admitted parameter information. |
 | Increase the drive until the curves separate | A new physical regime defeats the retained laws or apparatus. | Derive the changed interactions and check attainable preparation. |
 | Distinct states, identical indications | The detector erases the predicted difference. | Change the measuring interaction or readout. |

@@ -33,7 +33,7 @@ What claim would the recipient put to use? Name the subject, period and any exce
 
 Distinguish what the current question needs. Financial-statement audit, internal audit, a limited assurance engagement and an advisory examination can have different subjects, procedures and conclusions. Select from the applicable professional and institutional basis rather than treating their labels as interchangeable levels of confidence.
 
-Does the board need an account of how management exercised a power, advice on improving a control or an independent conclusion about how the control operated ([CGOV.9 §5.3](19-cgov-9---establish-and-operate-internal-control.md#cgov953---the-supplier-was-paid-was-the-exception-reported))? Ask management for the account it owes. If the board needs assurance independent of management, establish who can examine that account and report directly under an appropriate mandate. The auditor may challenge what management reports. Management remains answerable for its conduct.
+Does the board need an account of how management exercised a power, advice on improving a control or an independent conclusion about how the control operated? To frame that last question, [trace what could escape the control and the evidence of its operation](19-cgov-9---establish-and-operate-internal-control.md#cgov944---examine-operation-and-interaction). [CGOV.9 §5.3](19-cgov-9---establish-and-operate-internal-control.md#cgov953---the-supplier-was-paid-was-the-exception-reported) shows how an unreported exception can escape a review of completed payments. Ask management for the account it owes. If the board needs assurance independent of management, establish who can examine that account and report directly under an appropriate mandate. The auditor may challenge what management reports. Management remains answerable for its conduct.
 
 Recover any mandatory engagement, appointment, qualification, independence or reporting conditions. For discretionary work, identify the attainable contribution before commissioning it. The request “more assurance” is incomplete until the question it could answer is clear.
 
@@ -63,7 +63,7 @@ Recover the opinion’s subject, criteria, period and strength. Distinguish an a
 
 Carry assumptions and limitations into the board paper or other receiving communication. Settle a material ambiguity from the engagement terms, report or competent explanation where those grounds suffice. Seek the provider’s clarification or amended opinion when the question or an applicable duty calls for that provider’s own act. Carry any unresolved limit into the receiving decision. Neither a short summary nor a confidence label should enlarge the report's scope.
 
-**Can we rely on this conclusion for a different question?** Identify the facts and relationships on which the answer depended. State what must still hold or be established separately for the finding to support the new claim. Keeping the opinion and its grounds fixed, ask what could still differ about the new subject, process or period. If a difference could reverse the answer, identify the further evidence needed or narrow the use. Preserve the finding for its original scope. Reopen it too if the new evidence calls its original grounds into question (§§5.1–5.2).
+**Can we rely on this conclusion for a different question?** Identify the facts and relationships on which the answer depended. State what must still hold or be established separately for the finding to support the new claim. Keeping the opinion and its grounds fixed, ask what could still differ about the new subject, process or period. Use what is known about the new work and dates as well. A change can itself settle the new question, even against the proposed use (§5.2). If materially different answers still fit, identify the further evidence needed or narrow the use. Preserve the finding for its original scope. Reopen it too if the new evidence calls its original grounds into question (§§5.1–5.2).
 
 #### CGOV.10:4.5 - Use the result and choose the continuation
 
@@ -101,7 +101,7 @@ An impressive provider or favourable headline can discourage examination of scop
 
 ### CGOV.10:7 - Conformance Checklist
 
-Does the engagement answer the corporation's stated question? Are provider competence, independence and access adequate for it? Can the receiver recover the subject, criteria, period and limitations? Are supported conclusions distinguished from unexamined matters? Would a correction to a shared input affect every finding? Does any further inquiry have an attainable contribution or an applicable requirement?
+Does the engagement answer the corporation's stated question? Are provider competence, independence and access adequate for it? Compare what the recipient can conclude from the material supplied with what the opinion establishes for its subject, criteria, period and limitations (§4.4). Are supported conclusions distinguished from unexamined matters? Would a correction to a shared input affect every finding? Does any further inquiry have an attainable contribution or an applicable requirement?
 
 ### CGOV.10:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -27,8 +27,8 @@ Use the steps that bear on the question.
 
 1. identify the intended use and the work that would represent it,
 2. distinguish the source, its carrier, any provider and the receiver,
-3. for a question about how the work was done, identify the method the evidence supports; for a design, choose or specify the teaching, rehearsal, reconstruction, learning or control work needed,
-4. use observations made under the relevant conditions or design a feasible trial when its expected answer would justify the burden,
+3. trace a needed action back to what reached the receiver or would have to reach them. For an account, identify the method the evidence supports. For a design, choose the teaching, rehearsal, reconstruction, learning or control work that lets the receiver make the choices the intended use leaves to them (§§3.2–4),
+4. for a design, show how the receiver could act from what they will have (§3.2). For a performance claim, use evidence of that performance. If a further trial could answer a remaining question at worthwhile cost, design it and identify what its results could show,
 5. report what is known about source use, performance, transfer, retention and source contribution, and
 6. if a next step is wanted, compare the feasible choices, including keeping an adequate arrangement, changing it, narrowing its use or stopping.
 
@@ -93,7 +93,7 @@ Identify work representative of the use. Use existing evidence of that work for 
 
 #### MDPE.17:3.2 - Name source, provider, receiver, and carrier separately
 
-Pick one action the receiver needs to perform. Follow its preparation back to the cue, information or example they used or would need. For a past use, trace the material that reached the receiver to what they tried. Identify the version and timing where they matter. If the question is what changed after the material arrived, use the receiver’s account or other evidence of their work to compare what they tried before and after. For a design, trace how the receiver could obtain the material in time and try working from it with the support they will have.
+Pick one action the receiver needs to perform. Follow its preparation back to the cue, information or example they used or would need. For a past use, trace the material that reached the receiver to what they tried. Identify the version and timing where they matter. If the question is what changed after the material arrived, use the receiver’s account or other evidence of their work to compare what they tried before and after. For a design, trace how the receiver could obtain the material in time and what they could do with it. Work back from the action through the preparation it needs. When could the receiver choose and still respond in time? Check whether the limit itself counts. Try a time the receiver can use. Starting with what they already know and the help allowed then, show how to read the indication, choose and prepare the action. Keep any choice entrusted to them. If two passages look and sound alike at that point, check the other cues they can use. Where no response fits all the passages still possible, supply the missing distinction earlier or change the preparation (MDPE.3 §2.6).
 
 - What material was available, proposed or used? What establishes how it was used?
 - Who provided or would provide instruction, material or assistance, and how, if a provider is needed?
@@ -119,7 +119,7 @@ State which differences are acceptable, which changes are wanted and which would
 
 #### MDPE.17:3.4 - Design support and context variation for the claim
 
-What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? Where a demonstration hides a choice, show the receiver how to recognise what the next action depends on. Vary the cue so that copying the demonstration could fail. Let the receiver try, compare the response with what the partner or passage needed, and give feedback. To assess unaided recognition, observe a first attempt before pointing out the cue. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Design a trial where the answer warrants the effort or say what remains open.
+What will the receiver need to notice or decide, with the teacher, recording or device available in the intended setting? What must they do on their own? If the receiver must learn to choose, try to find a change of cue for which copying the demonstration would fail. Could some other fixed response still cover the whole exercise (MDPE.13 §3.4)? What in the material and the receiver’s preparation would let them find a suitable response instead (§3.2)? If they are to devise the response, trace a partner’s need back to something they can vary. Show how to work from that need when they require help. Leave them that step in a fresh passage. If they are to teach it, which of those choices will they still leave to their pupil (MDPE.10 §2.4)? For teaching, show how to notice what the next action depends on, let the receiver try and give feedback on how the response served the partner or passage. If you also need evidence of unaided recognition, use work from before the hint or leave the cue for the receiver to find in a fresh passage before explaining it. Keep the help allowed in the intended performance. For earlier work establish what was taught and used. Reuse adequate observations. Check which receiver actually faced each demand. To rely on a group’s coordination at a disruption, look for evidence about that group at the disruption, even if each member has worked with others (§4.1). Design a trial where the answer warrants the effort or say what remains open.
 
 | Claim | Evidence to seek in existing work or obtain in a trial |
 | --- | --- |
@@ -148,7 +148,7 @@ Use the evidence for the part of transmission that the question concerns. The fo
 6. **source contribution** — a suitable comparison supports the causal claim about named content or provider Work; and
 7. **population continuation** — the practice persists in the relevant population, a question addressed by `MDPE.19` and `C.36`.
 
-For example, a recording may establish that a pair performed variant V under conditions K. Say whether there is evidence that they used source S. If use is established but the available evidence leaves its causal contribution open, say so. Report that no test was made only when the evidence establishes that history. If the source was merely present, the finding about the pair’s performance can still stand.
+A performance can be established while source use is unknown. Even known use can leave the effect open. Report that no test took place only when the evidence establishes that history.
 
 Describe an unsuccessful attempt if the evidence establishes it. When a possible method matters but remains unidentified, use the observations for Method recovery.
 
@@ -234,7 +234,7 @@ When the configured system acts as the receiver, examine evidence of its represe
 
 When a technical system contributes under another agent’s control, examine how it is connected and how they interact. Establish whether it is part of the performing whole or supplies it from outside. A constituent can also perform work of its own.
 
-#### MDPE.17:4.4 - Stop when source material does not yet yield a reusable Method
+#### MDPE.17:4.4 - Find out what a project account supplies before planning transmission
 
 For *The Call*, the project team brought together a songbook, exercises, recordings, datasets, choral AI models, an installation and governance experiments. Its project page identifies materials and their roles. For a later choir–model project, identify or use the method its participants need for the work in question.
 
@@ -248,7 +248,7 @@ Loria and colleagues’ [marimba study](https://doi.org/10.1038/s41598-026-43485
 
 Consider a separate constructed lesson. Lea and Ren need a short alternating-mallet phrase for their next supervised ensemble rehearsal. Their teacher has one marimba and one forty-minute lesson. The selected direct teaching Method supplies the phrase, grip and stroke instruction, correction and suitable tempo. The remaining question is how to use the shared instrument. After common preparation the lesson can accommodate fifty short practice trials, changeovers, feedback and a final receiving attempt.
 
-In individual blocks, each learner plays twenty-five trials with teacher feedback while the other can study something else. In alternating five-trial blocks, each plays twenty-five trials and watches the other twenty-five. Both arrangements use fifty instrument trials and the same teacher booking. Alternation requires both learners’ attention throughout practice, adds observation and changes the spacing of their playing. The teacher weighs what watching might teach against the loss of time for unrelated study and the change in spacing.
+In individual blocks, each learner plays twenty-five trials with teacher feedback while the other can study something else. In alternating five-trial blocks, each plays twenty-five trials and watches the other twenty-five. Both arrangements use fifty instrument trials and the same teacher booking. Alternation requires both learners’ attention throughout practice, adds observation and changes the spacing of their playing. The teacher weighs what watching might teach against the loss of time for unrelated study and the change in spacing. For a limit on each learner’s total practice instead, see MDPE.10 §2.5.
 
 Both learners can attend the whole lesson. They have difficulty noticing an off-centre stroke before repeating it. The teacher therefore chooses alternation. The observer follows the score, watches the intended landing area and discusses an error at the block break. The teacher provides technical correction. The ensemble permits the score and metronome, so both remain available. In the final attempt each learner plays alone without teacher corrections.
 
@@ -271,7 +271,7 @@ Select the questions that bear on the design, observation or decision requested.
 - Which method did the receiver use, what difference supports a variant claim, and which features are still proposed or uncertain?
 - For a further decision, what supports retaining, changing, narrowing or stopping the arrangement? What would warrant reconsidering that choice?
 
-Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material. For immediate repetition, use an existing observation or watch the learner repeat the phrase with the stated help. If the learner must choose a response, look for an occasion when the demonstration left that choice to them. A concert recording can document an actual performance. For transfer or retention examine the changed conditions or later occasion. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
+Match the conclusion to its grounds. Attendance or a delivery receipt can show presence or receipt. To establish usable access, check whether the intended receiver could reach the relevant instruction or material in time and read it in the form supplied (§3.2). For immediate repetition, use an existing observation or watch the learner repeat the phrase with the stated help. For a proposed task, check which choices the demonstration leaves open and how the learner could make them. For a claim that the learner chose, look for evidence of that choice in their work. A concert recording can document an actual performance. For transfer or retention examine the changed conditions or later occasion. Human motor studies, robotic learning experiments, practitioner accounts and project pages can supply hypotheses or ways of checking them within their own tasks and populations.
 
 ### MDPE.17:6 - Common Failures and Repairs
 
@@ -280,7 +280,7 @@ Match the conclusion to its grounds. Attendance or a delivery receipt can show p
 | “The lesson was delivered, so the Method was transmitted.” | Establish from available evidence what the teacher provided and what the receiver did. If transmission from that lesson is the claim, examine what supports its contribution to the receiving performance. |
 | “The learner copied the example, so transfer succeeded.” | For a transfer claim, establish what the performer could already do and follow the relevant part of that work under the changed partner, material, cue, tempo, instrument, task or context required by the use. If further evidence is warranted, use a feasible test or identify the limit on the transfer claim. |
 | “The receiver needed support, so transmission failed.” | Establish which support the intended use permits and which support the receiver used. Keep the help permitted in the intended use. If a comparison with less help is needed to assess independence or the contribution of the help, qualify that comparison separately. |
-| “The receiving version differs, so it is wrong.” | Compare the performances under the applicable rule. If the original way permits both, describe the difference in performance and any relevant change in setting or material. Identify a variant when the repeatable way differs, with what is known about its origin and use. |
+| “The receiving version differs, so it is wrong.” | Compare the performances under the applicable rule. If the original way permits both performances, describe the difference and any relevant change in setting or material. Check what happens when a choice left to the receiver comes up again. A routine that always prescribes one of the permitted actions can take away that choice (§3.6). Identify a variant when the repeatable way differs, with what is known about its origin and use. |
 | “The result appeared after teaching, so teaching caused it.” | Report what is known about source use and receiving performance. A source-specific comparison can establish more when cause is the question. |
 | “The model or file was copied, so the practice was learned.” | Identify what was copied and its role in the configuration. For a claim about the receiver, examine evidence of its work with that configuration. |
 | “One receiver succeeded, so the culture retained the practice.” | Report the result for the receiving person, ensemble or other identified agent within its scope. For a question about a population’s continuation, apply `MDPE.19` to evidence about that population. |

@@ -199,7 +199,7 @@ An ideal reference helps bound real proposals when its admitted operations and t
 
 **One occurrence and repeatable performance.** [Marletto, Deutsch and Vedral, Tests of constructor theory (2026), §1.4 and §3.2](https://arxiv.org/html/2606.07352v1) develops the distinction between an allowed evolution and a device able to repeat a specified transformation, including the difference between reversing dynamics and supplying a reusable inverse operation. The pattern adopts that problem distinction. The article's new constructor-theoretic principles are research proposals with their own tests; they are unnecessary premises for the two established arguments above.
 
-The two comparisons use the restrictions supplied by their respective physical theories. Select a comparison suited to the permitted operations and the change in question. A new account of the permitted operations, an omitted resource or a changed performance condition is a reason to revisit the affected argument and its source premises.
+First try a balance over the complete transformation. If another relation matters, choose the comparison that exposes it (§4.3). Compose with an admissible reference to cancel a matched exchange, or compare inputs when one operation must handle them all under a common law. A new account of the permitted operations, an omitted resource or a changed performance condition is a reason to revisit the affected argument and its source premises.
 
 ### PHY.3:12 - Relations
 

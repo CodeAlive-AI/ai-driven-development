@@ -134,7 +134,7 @@ Check the following for the stated use of the boundary.
 
 ### FDM.2:8 - Common Anti-Patterns and How to Avoid Them
 
-**Funding X by summing X and Y.** Identify any relation and event that would make Y’s funds available to X. If none is established, keep their balances separate for X’s payment question.
+**Counting other members’ cash as the debtor’s.** Establish how the debtor can use that money through an authorized route in time to pay. If no such route is established, keep the balances separate for this payment (§§4.3–4.4).
 
 **Reading a guarantee as cash in advance.** Use the actual trigger, beneficiary and payment conditions. The guarantee may answer a recovery question while leaving the immediate funding question open.
 
@@ -150,7 +150,7 @@ Maintain several structures when their different uses justify the work, such as 
 
 The method begins with the consequence because there is no single group boundary that settles every financial question. It retains underlying positions so that aggregation can be interpreted and revised.
 
-A single reporting tree is adequate when its rule and the receiving use match. Separate-entity accounts suffice for an isolated debtor question. Several connected views become useful when support, exposure and reporting differ. Their connection uses SIE's existing identity and composition methods, with the financial relations supplied here.
+A single reporting tree is adequate when its rule and the receiving use match. The debtor’s own accounts can suffice when they establish the facts needed about that debtor. For payment, check what the debtor can use and which instruction it can issue in time (§4.4). Several connected views become useful when support, exposure and reporting differ. Their connection uses SIE's existing identity and composition methods, with the financial relations supplied here.
 
 ### FDM.2:11 - SoTA-Echoing
 
@@ -162,7 +162,7 @@ Which positions use the same limit is itself a question about terms. In the [Sus
 
 [AASB 10 §§5–20 and B86–B88][AASB10] illustrate the reporting operation. A tally of shares can miss a contractual right to direct the relevant activities. For this control test, power, exposure or rights to variable returns, and the ability to affect those returns through that power must coincide in the investor (§4.4). Consolidated statements on that basis require consistent accounting policies and adjustments eliminating intragroup balances. Apply the provisions that govern the report once its boundary is established. A different reporting basis calls for its own treatment.
 
-In the X–Y example, common group membership and an obligation to provide support produce different financial conclusions. Revisit an affected conclusion when membership, support terms, restrictions, reporting basis or the receiving question changes.
+Group membership can explain a shared exposure. For support, distinguish what the debtor can expect, what it can claim and what it can use in time (§§4.3–4.4, §5.1). Revisit an affected conclusion when membership, support terms, restrictions, reporting basis or the receiving question changes.
 
 ### FDM.2:12 - Relations
 

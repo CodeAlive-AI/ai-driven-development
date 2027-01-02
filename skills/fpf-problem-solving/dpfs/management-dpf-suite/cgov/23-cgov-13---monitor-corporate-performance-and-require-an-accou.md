@@ -27,7 +27,7 @@ Results depend on choices, implementation and circumstances beyond the participa
 
 ### CGOV.13:4 - Solution
 
-Start with the duty in question. Receipt of a complete quarterly report by the board on the agreed terms can discharge the reporting duty. Reliable acceptance data in that same report can also establish which sites received service. If a reported total omits outstanding deliveries, recover the comparison the undertaking requires.
+Start with the duty in question. Which comparison is due? Recover the applicable authorization, instruction to management or undertaking towards others. Where several apply, judge performance against each on its own terms. A ceiling can leave room to act without creating an obligation to use it. A complete report may discharge a reporting duty on delivery under the agreed terms. Check separately what its evidence establishes about performance, including any work omitted from the report (§§4.1–4.3, 5.1).
 
 #### CGOV.13:4.1 - Recover what is being followed and who must answer for it
 
@@ -71,7 +71,7 @@ For a discretionary inquiry, ask what its result could change and whether obtain
 
 For an action that still needs assigning, communicate the responsibility, deadline or return condition, and limits through the normal arrangements. Use a standing assignment and review date when they already cover the finding.
 
-Match follow-up to the duty. If it calls for implementation, establish whether the correction happened. If it also calls for evidence of effect, examine what the recipients obtained. A promised correction, a revised procedure and the result of operating under it support different findings. Return an unresolved condition to its responsible holder when escalation is due.
+Match follow-up to the duty. If it calls for implementation, establish whether the correction happened. If it also asks what the recipients obtained, examine the result for them. To establish what difference the correction made, compare it with the course that would otherwise have been followed. Start where the courses could first differ and check what else could account for the result (C.28 §4.3). A promised correction, a revised procedure and the result of operating under it support different findings. Return an unresolved condition to its responsible holder when escalation is due.
 
 Identify which obligation the correction discharges. A late delivery may settle what the recipient is still owed while the original deadline and any consequences of missing it remain in the account. Continue the oversight required by the decision or duty. State what result would resolve any exception that remains open.
 
@@ -118,7 +118,7 @@ Measures can privilege short-term financial results and suppress consequences bo
 | The dashboard removes unfinished work and reports completion. | Recover the population in the undertaking and explain every relevant exclusion. |
 | A loss is treated as proof that the decision-maker breached a duty. | Examine the decision, available knowledge, accepted uncertainty, conduct and applicable duty. |
 | A board requires an operating manager to seek new approval for an already delegated correction. | Use the existing power and reserve governing attention for the unresolved condition. |
-| A promised remedy closes the exception. | Follow whether the remedy operated and whether the required result was achieved. |
+| A reviewer closes an exception as soon as someone promises to correct it. | Identify what would resolve the exception. Establish implementation where owed and examine the effect where the duty or claim calls for it (§4.5). |
 
 ### CGOV.13:9 - Consequences
 

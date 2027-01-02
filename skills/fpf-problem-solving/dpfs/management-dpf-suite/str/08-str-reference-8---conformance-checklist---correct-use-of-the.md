@@ -5,7 +5,7 @@
 - Distinguish the problem still being framed, a proposed direction, an explanation of how to achieve it and material tried out while exploring what to do with it; a sufficient result permits direct entry.
 - A comparison includes the serious feasible alternatives, including continuation or stopping where applicable.
 - Evidence and comparisons concern the same options, configuration and conditions.
-- Further inquiry has an attainable contribution to the requested result or its grounds worth its full burden.
+- Required checks are performed when due. Additional inquiries are justified by what they can establish for the requested result or its grounds, allowing for their full burden.
 - Whole commitments preserve material constraints, affected interests and displaced work.
 - A retained alternative, joint-use selection, recommendation and authorization stay distinct.
 - Claims about capability, permission and financing have appropriate grounds for the particular subject and conditions. Any required permission comes from the party empowered to give it.

@@ -23,11 +23,11 @@ Choose a contrast large enough for the performer to notice and suitable for the 
 
 For a new comparison, choose comfortable conditions that give the performer an opportunity to experience the relevant difference. The performer can make a familiar change themselves, or suitable support or an instructor can supply a change that the performer is being asked to recognize. Vary the support, intended direction or amount as needed to make that contrast accessible. Keep other conditions alike where possible and note any differences that could also explain the observation.
 
-A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Vary the order and ask before naming the change. When the performer initiates it, could they answer from intention alone? Check what the performer actually did. If intention and action always agree, a correct answer alone may still reflect the intention. Look for a familiar attempt in which the movement differed from what the performer intended. Compare the performer’s report before feedback with what they meant to do and what happened. A report that follows the actual change gives a reason to investigate how they noticed it. Check for other clues such as the sound of the stroke. Keep any support that belongs in the task.
+A return to the first variant can help the performer notice a contrast again. Use an existing observation when it answers the question. For an assignment to recognize the change as it occurs, distinguish what the performer felt from what the announced order or the teacher's cue already told them. Before each answer ask yourself what the performer can already tell from the earlier turns and the order you use. If they know both variants will occur once, recognising the first tells them the second even when you shuffle the pair. For an observation of recognition leave the difference open, and ask before naming the change. Keep a stated return when you want to help them feel the contrast (§10). When the performer initiates it, could they answer from intention alone? Check what the performer actually did. If intention and action always agree, a correct answer alone may still reflect the intention. Look for a familiar attempt in which the movement differed from what the performer intended. Compare the performer’s report before feedback with what they meant to do and what happened. A report that follows the actual change gives a reason to investigate how they noticed it. Check for other clues such as the sound of the stroke. Keep any support that belongs in the task.
 
 If the teaching task is to choose a useful comparison, give the performer the movement question and the familiar options available within the practice. Let them decide which conditions to compare and what difference they could notice. If the teacher chooses the contrast, the performer can still learn to distinguish or describe it. Look for evidence of the particular contribution the assignment leaves to them.
 
-In familiar writing, compare the usual pen hold with a slightly lighter hold while the forearm rests in its usual supported position. Return to the usual hold. Do not deliberately increase load to obtain a stronger sensation.
+Do not deliberately increase load to obtain a stronger sensation.
 
 #### SOM.2:4.2 - Locate what is distinguishable
 
@@ -39,15 +39,15 @@ Whether the performer notices an effort and whether it is voluntary are separate
 
 #### SOM.2:4.3 - Connect the contrast to action
 
-To find out whether the performer can still tell the difference while moving, use the variants where the performer needs to act on it. An earlier comparison there under the required conditions can suffice. Relate the performer’s experience to the external result. For a familiar pen stroke, check security, guidance and contact. If a lighter hold changes these together, account for their coordination.
-
-If the lighter hold leaves the pen insecure, restore a secure hold. This limits use of that variant. What change in effort, if any, did the writer notice during the stroke?
+To find out whether the performer can still tell the difference while moving, use the variants where the performer needs to act on it. An earlier comparison there under the required conditions can suffice. Relate the performer’s experience to the external result. If the change disrupts another part of the movement, return to a secure way of performing it. Establish separately what the performer could still distinguish during the movement (§5).
 
 Use SOM.3 to check or develop control of a change the performer can distinguish. If the distinction disappears in the full action, report where it remained available. Use the relevant combination or support transition if the performer needs it in motion. A claim of transfer needs observations in the relevant changed condition.
 
 ### SOM.2:5 - Archetypal Grounding
 
-In the writing comparison, one performer may report a change around the fingers and another a broader change in the hand and forearm. Check whether each can recognize their difference again. When the question concerns choosing or regulating an action, establish what that distinction helps the person do. The appropriate resolution depends on the person and the task.
+For familiar writing, compare the usual pen hold with a slightly lighter hold while the forearm rests in its usual supported position. Return to the usual hold. In the writing comparison, one performer may report a change around the fingers and another a broader change in the hand and forearm. Check whether each can recognize their difference again. When the question concerns choosing or regulating an action, establish what that distinction helps the person do. The appropriate resolution depends on the person and the task.
+
+During the stroke check whether the writer can hold the pen securely, guide it and maintain contact. If the lighter hold leaves the pen insecure, restore a secure hold. What change in effort did the writer notice, if any? If those actions change together, consider how they are coordinated.
 
 Suppose the writer distinguishes the usual and lighter hold while stationary and loses that distinction during the stroke. The writer recognized the change in preparation and missed it during this stroke. How reliably the writer could recognize it in other moving strokes remains open. Another writer might feel the difference while moving and produce the same continuous line with either hold. In that case the mark alone gives no reason to prefer one hold.
 

@@ -35,7 +35,7 @@ Even established convergence can leave a practical question open: which stage su
 
 ### MATH.21:4 - Solution
 
-**Local mantra:** name the limiting object and its next use; construct the approximation family; choose and establish convergence; obtain the object in the admitted space; carry only the justified properties and operations; return a sufficient finite result or the remaining mathematical question.
+Local mantra: name the observation, object or operation you need. Choose how to compare stages and construct them. If a finite stage already settles the question, show why. For a claim about the limit, establish the convergence, existence and any transfer of properties or operations the claim needs.
 
 #### MATH.21:4.1 - State what approximation must preserve
 
@@ -79,7 +79,7 @@ Check the property the next operation needs. A limit of objects in a closed subs
 
 To pass a limit through integration on a finite interval, suppose the functions and their limit are integrable. A uniform bound on the absolute difference bounds the absolute error of the integral by that bound times the interval length. If the bound tends to zero, the integrals converge.
 
-For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Hold that late function fixed and shrink the secant to the point. Since the derivative bound can be made arbitrarily small, the limiting derivative is the limit of the derivatives. Uniform control of values alone leaves this step open (§5.3).
+For differentiable functions on an open interval, pointwise convergence of values and locally uniform convergence of derivatives suffice to differentiate the limit. For real functions, take a closed subinterval around an interior point and apply the mean value theorem to the difference of two late functions. The difference of their secant slopes is bounded by any uniform upper bound on the absolute difference of their derivatives there. Pass one function to the limit at the two endpoints of the secant. The limiting function’s secant slope is now as close to the other function’s slope as the derivative bound allows, uniformly in how short the secant is. Call the point x and the limit of the derivatives g. For any ε > 0 take the functions so late that their derivatives differ from g by less than ε/4 throughout the subinterval. The bound on the difference of secant slopes is then ε/2. Now fix one such function. For all sufficiently short secants from x, its slope differs from its derivative at x by less than ε/4. Adding the three bounds puts the limiting function’s secant slope within ε of g(x). This proves that its derivative exists at x and equals g(x). Uniform control of values alone leaves this step open (§5.3).
 
 When an interchange fails, retain the established limit and repair the affected operation. Strengthen the convergence condition, choose another family, restrict the domain, or calculate that operation by a different argument. Select the repair from the receiver's need.
 
@@ -150,17 +150,17 @@ For the proposed construction:
 - The intended space, approximation family and comparison between their objects are stated.
 - The chosen notion of convergence supports the receiving observation or operation with the input available at the stated time.
 - The general argument covers the stages claimed, including the unresolved tail when it matters.
-- The limit exists in the admitted space, or the required extension is justified.
+- If the answer relies on a limit, its existence in the admitted space or the required extension is justified. Where a finite observation suffices, the construction establishes that observation.
 - Uniqueness and representative independence are established where the subsequent use needs them.
 - Each retained property or limit interchange has its applicable condition.
-- A finite return supplies the requested error or observation; an executable return has an obtaining or stopping rule.
+- A finite result supplies the requested accuracy or observation. For execution, show how to find a suitable stage or how to recognize one and why the procedure will reach it.
 - A failed condition leaves the remaining valid construction and a useful next question identifiable.
 
 ### MATH.21:8 - Common Anti-Patterns and How to Avoid Them
 
 **Small increments used as a tail bound.** The harmonic increments in :4.2 shrink while their sum grows. Derive a remainder estimate before using such an increment to decide that the requested approximation has been reached.
 
-**An absent limit treated as an object of the original space.** The intervals in :5.1 have no rational point in common. Admit the real extension or return a finite rational approximation.
+**An absent limit treated as an object of the original space.** Check that the intended space contains the limit. If it does not, establish what the receiving work allows you to extend or what finite result would still answer it (§4.3). The intervals in §5.1 retain their rational error bounds even though their common point is irrational.
 
 **A property inherited merely because every stage has it.** Each padded word in :5.2 has finitely many ones; its limit does not. Establish preservation for the property.
 

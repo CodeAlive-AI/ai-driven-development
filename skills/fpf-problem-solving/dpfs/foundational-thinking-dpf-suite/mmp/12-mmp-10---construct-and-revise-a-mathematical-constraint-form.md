@@ -58,7 +58,7 @@ For a function or shape over an infinite domain, identify the family selected by
 
 State what a well-formed assignment represents. It may specify one complete candidate or retain properties shared by several. For a finite function with Boolean graph entries `r_ij`, totality and single-valuedness together require exactly one selected entry per row. For a partial function allow zero or one, with zero meaning no output. Injectivity adds at most one per column.
 
-**Can we use both representations together?** Derive a condition that makes them refer to the same object. With output variables and indicators, require `r_ij=1` exactly when the output at i is defined and equals j. Check both directions. Every intended object must still have a joint representation. Every joint representation must give consistent answers for that object under all operations needed. Include the cost of keeping them consistent (§5.1).
+**Can we use both representations together?** Derive a condition that makes them refer to the same object. With output variables and indicators, require `r_ij=1` exactly when the output at i is defined and equals j. To retain the full set of objects, check both directions. Every intended object must still have a joint representation. Every joint representation must give consistent answers for that object under all operations needed. If you deliberately keep only part of the set, establish what the restricted formulation can answer (§§4.2, 4.4). Include the cost of keeping them consistent (§5.1).
 
 Express the original constraints on that same assignment. Use conjunction for simultaneous conditions, disjunction for allowed alternatives and implication when one choice imposes a condition. An implication alone supplies no timing. Use time quantities or a sequence when order matters. Replacing a joint relation by bounds on its separate variables requires showing that the lost dependence cannot change the answer (§5.3).
 
@@ -68,7 +68,7 @@ When a bijection between representations is established, MATH.7 supplies transpo
 
 When counting or sampling objects through a finite collection of records, identify which records decode to each object. Their weights must sum to the weight required for that object, since any one of them returns it. With $m>0$ records for an object of weight $w$, giving each $w/m$ suffices. Use unit object weights for counting. Recheck coverage before weighting. No reweighting supplies a missing object.
 
-Add a derived constraint when its consequence helps the solver. Try to satisfy the original conditions while violating the proposed addition. A solution refutes redundancy. Impossibility proves it. Keep the premises of the proof so that a revision can reopen it (§4.5). Compare the work each formulation requires. Fewer variables or more constraints need not mean a faster solution.
+Add a derived constraint when its consequence helps the solver. Try to satisfy the original conditions while violating the proposed addition. A solution shows that the added constraint rules out an assignment. Impossibility establishes that every old assignment satisfies it. If the aim is to keep every object and you can change its representation, take an arbitrary old object and find at least one record of it that meets the new conditions. To show a loss of objects, find one for which no such record remains. Check the weights again when they matter. Keep the premises of the proof so that a revision can reopen it (§4.5). Compare the work each formulation requires. Fewer variables or more constraints need not mean a faster solution.
 
 #### MMP.10:4.4 - Make the answer correspond to the question
 
@@ -77,7 +77,7 @@ Choose the direction of the correspondence from the conclusion the recipient nee
 Match that reach to the requested result:
 
 - To use a witness, recover the object and show that it meets the restrictions of the original problem.
-- To conclude that no intended object exists from inconsistency of the formulation, every intended object must have a representation in it.
+- To infer impossibility from an inconsistent formulation, show that the existence of a solution to the original problem would imply a satisfying assignment. Start with an arbitrary solution. Represent it directly or show how it would yield a solution within the represented family (§4.2).
 - To infer all possible values, translate the quantity as well as the admissible cases; C.16.IR supplies the projection question.
 - To optimize, translate the objective and preference as well as feasibility. Distinguish a bound from a value attained by an object.
 - To count or sample objects, account for multiple representations of the same object. One representation per object is one solution; weighting or grouping representations can be another.
@@ -138,13 +138,13 @@ For a different target of 50 percent, one dose of each solution works. The volum
 
 ### MMP.10:6 - Bias-Annotation
 
-Tool familiarity can make scalar variables appear inevitable and conceal a different object or useful operation. Before choosing variables, describe a possible object and how to tell whether it would serve the purpose (§4.1). Compare representations when that comparison can change the answer or obtaining effort.
+Tool familiarity can make scalar variables appear inevitable and conceal a different object or useful operation. Before choosing variables, describe what would count as one candidate and how you would check it. If you have yet to find one, start from an operation it must support (§4.1). Compare representations when that comparison can change the answer or obtaining effort.
 
 Compactness can hide duplicate records or omitted possibilities. Judge the representation by the requested result and the work needed to obtain it.
 
 ### MMP.10:7 - Conformance Checklist
 
-- Can the reader identify a candidate object before interpreting the variables, including what is supplied, unknown or selectable?
+- From the original question or the operation the result must support, describe what would count as one candidate before choosing variables. Separate what is supplied, what is to be inferred, what can be chosen and what can vary independently of that choice (§4.1).
 - Do domains, units, shared quantities and definedness express the intended possibilities?
 - Which assignments are meaningful? What objects do they represent? How do the facts, rules or assumptions in the original problem restrict those objects?
 - Do conditions that must hold together refer to the same assignment? Are alternatives and conditional restrictions preserved?

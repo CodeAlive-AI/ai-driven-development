@@ -49,7 +49,7 @@ When the comparison basis is missing or changes silently, these failures can occ
 
 #### A.19.CN:4.1 - The **CN‑Spec** (comparability and normalization specification)
 
-Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Check which requests enter each summary and how it treats missing replies. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
+Start with the two results to compare or the comparison you want to make. Work back to the objects, events and conditions each value must describe. Trace how each value was obtained or would be assigned. For summaries, check which observations enter each one and how missing observations are treated. Where the bases differ, establish a common basis that preserves the distinction you need or keep the results separate. For latency, place both pairs of start and finish events on a request’s path (§8.2). If only one of the two intervals includes the return trip, obtain comparable endpoints or keep the durations separate. Include requests without a reply in this check. For an evaluation use the corresponding assessment rules. A **CN‑frame** is described by a notation-free specification. The specification names the bearer and the boundary within which its readings may be compared:
 
 ```
 CN‑Spec {
@@ -108,7 +108,7 @@ First identify whether the receiving claim or applicable control requires indepe
 
 Recover the relevant holders, Work, edition, grounds and history under A.2.1 and A.2.7. An overlapping appointment can satisfy a non-self-certification rule when different eligible holders did the work. Apply any additional independence rule to the judgement it requires. Who reached it, and could a supplied answer or prior selection have determined it? Grounds and routine calculations may be shared to the extent the rule allows. Separately establish who may issue the disposition and what was actually issued for this edition and scope. An applicable certificate can settle a question about the disposition already issued. A required fact about a participant’s work remains open when the evidence does not establish it.
 
-When no independent-certification claim or control applies, an adequately grounded one-person comparison can remain explicitly uncertified. Its measurement, comparison and reliance requirements still apply.
+When no independent-certification claim or control applies, an adequately grounded comparison made by a single assessor can remain explicitly uncertified. Its measurement, comparison and reliance requirements still apply.
 
 One named registry edition may publish the CN-frame's names, editions, characteristic-space and bearer references, the maintenance assignment, and the deprecation relation. When certification affects the receiving use, it also makes the applicable control, relied-on edition, certification result and supporting references recoverable. Distinguish:
 
@@ -139,7 +139,7 @@ BoundedUseClaim:
   extra_guards?: {additional evidence, required review, or an authorized exception within its applicable scope}
 ```
 
-The Bridge is only the sense relation. The separate C.2.1 claim states whether it suits the named use, direction, rule and tolerated loss. For reliance on an affirmative claim, obtain or reuse the A.10 disposition required by F.9:4.2; a negative or unresolved claim supplies no positive use basis. Add a B.3 result only for a current named assurance claim. Matching names establish no Bridge, and a reverse use needs its own justified direction. B.3 determines any assurance consequence under the selected argument or model; CN-Spec may state additional receiving-use conditions.
+The Bridge is only the sense relation. The separate C.2.1 claim states whether it suits the named use, direction, rule and tolerated loss. For reliance on an affirmative claim, obtain or reuse the A.10 disposition required by F.9:4.2; a negative or unresolved claim supplies no positive use basis. Add a B.3 result only for a current named assurance claim. Matching names establish no Bridge, and a reverse use needs its own justified direction. B.3 determines any assurance consequence under the selected argument or model; CN-Spec may state additional receiving-use conditions. To exhibit one case admitted under both schemes, find a corresponding pair that passes both tests. To carry admission across for every case, establish coverage of the admitted sources in scope and show that the correspondence used cannot take one to a failing target. A missing match leaves that transfer unsupported (§8.4.3).
 
 ### A.19.CN:5 - Conformance Checklist (normative)
 
@@ -178,7 +178,7 @@ The Bridge is only the sense relation. The separate C.2.1 claim states whether i
 | **Auditable comparability**       | Chart and any required normalization expose the basis on which equal numbers may be compared; changes to that basis remain visible.                   |
 | **Safe roll‑ups**                 | Γ-folds preserve only the properties justified by the named quantity, operation and dependency model.                                    |
 | **Pluralism without incoherence** | Obtaining Bridges and separately grounded use claims support the stated cross-local reuse. Retain the observed losses and required reliance; use CL only as optional evidence shorthand. |
-| **RSG‑ready**                     | Admission checklists let **RSG** states reference **CN‑frame‑backed** facts (e.g., *Ready* requires characteristics within bounds). |
+| **RSG‑ready**                     | Check that the readings meet the CN‑frame’s admission conditions. Use the **RSG** rule to decide which readings support a state claim for this assignment and time (§8.4.1). |
 
 ### A.19.CN:7 - Rationale (informative)
 
@@ -328,8 +328,8 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 | Anti‑pattern            | Symptom                                   | Why it hurts                 | Fix (CN‑Spec slot)                           |
 | ----------------------- | ----------------------------------------- | ---------------------------- | --------------------------------------- |
-| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Trace the events timed, the clock and unit used and, for a percentile, the requests and calculation behind it (§8.2). Fill `cs_basis` and `chart` from that evidence or leave the comparison open.                          |
-| **Normalization smuggling**     | Quiet “per‑unit” normalisation mid‑stream | Trend reversal               | Declare UNM normalization references (`NormalizationMethodId` / `NormalizationMethodInstanceId`) + named invariants (see A.19.UNM)        |
+| **Chartless number**    | “Latency = 120”                           | No unit/vantage → untestable | Recover the subject and the procedure or assessment rule that produced the value (§4.1). For latency, trace the events timed, clock, unit and, for a percentile, the requests and calculation (§8.2). Fill `cs_basis` and `chart` from that evidence or leave the comparison open.                          |
+| **Normalization smuggling**     | Quiet “per‑unit” normalisation mid‑stream | An apparent trend can reflect a change of basis | Identify the normalization (`NormalizationMethodId` / `NormalizationMethodInstanceId`) and what it preserves (A.19.UNM). Check whether the earlier readings still establish the trend (§4.1).        |
 | **Bridge-by-name** | Reusing equal labels under different schemes | False comparability | Test the needed F.9 predicate; cite a Bridge only when it obtains, then ground the separate receiving-use claim and reliance. An unsupported required correspondence blocks that use. |
 | **Free-hand averaging** | An arithmetic mean is used without a model for the intended risk result | The number can answer the wrong question | Use A.9 to select a justified law, bound or separate-input result; declare a `Γ_fold` only for the selected fold |
 | **CN‑frame sprawl** | Overlapping definitions obscure which comparison basis to use | Avoidable reconstruction and maintenance | Reuse a sufficient basis and retain differences that change the use. A registry supports maintained editions; use E.9 when a consequential decision needs a DRR. |
@@ -342,7 +342,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 3. **The intended result selects the law.** Use a weakest-part bound only when its declared dependency model justifies it; a safety label alone selects no fold.
 4. **Which state matters for entry?** Apply the assertion and conflict rules for that assignment and window (§8.4.1, A.15.5). Establish actual Work separately under A.15.1.
 5. **Ground the semantic correspondence needed by reuse.** Test the F.9 predicate between local senses; use an obtaining Bridge only through the separate bounded-use claim and required reliance. Retain a false or unresolved result when no positive relation is established.
-6. **When independence is required, check who made the basis.** A later role assignment does not remove self-certification; a sufficient uncertified comparison remains possible when no independent certification is required.
+6. **When independent certification is required, check who wrote or materially selected the basis, including retained earlier work.** A later appointment cannot let them certify their own basis. Check the certifier’s authority, examination and actual disposition (§4.2). A supported comparison can remain uncertified when no such control or claim applies.
 7. **Ground each chart value.** Name the reference state and coordinate patch. For measured values, cite the applicable measurement method and protocol; for evaluated or otherwise ascribed values, cite their rule and basis.
 8. **Make deprecation recoverable.** A maintained edition identifies its retirement conditions and any supported successor relation.
 9. **Keep the characteristics needed by the use.** Start from the inputs the comparison rule uses. Could two admissible profiles agree on the coordinates you would keep yet yield different results or require different grounds? Omit irrelevant coordinates. Keep the distinctions the comparison needs or a way to recover them in time (§§4.1, 13).
@@ -359,7 +359,7 @@ In an ordinary comparison with no independent-certification requirement or claim
 * **SCR‑A19.4‑S03 (Comparability test).** Establish that the basis supports the intended comparisons. Show one coordinatewise or normalization-based comparison with the grounds for its result. Use an Evidence Graph reference when that is how the required basis is represented.
 * **SCR‑A19.4‑S04 (Γ‑fold audit).** When aggregation is used, establish that the declared law and model support the intended result throughout the required domain. Reconstruct the calculation on its inputs. A replay checks the calculation on those inputs.
 * **SCR‑A19.4‑S05 (Required certification).** Identify the receiving claim/control and relied-on CN-Spec edition or admission basis. If independent certification is required, apply the control to the actual participants, their work, the authority to issue and the disposition for this edition. When testing the separation rule itself, try successive same-holder assignments and overlapping different-holder assignments. When neither an independent-certification claim nor a control applies, keep the sufficiently grounded comparison; add a certification status only when it matters to the receiving use.
-* **SCR‑A19.4‑S06 (Bearer and basis recoverable).** For each CN-Spec characteristic used in the worked example, retain its bearer, Characteristic and Scale editions, reference/comparison basis, any qualifying scope/window, and the measurement, evaluation or other value-ascription grounds required for the reading. Shared frame-level values need not be repeated for every characteristic. Use A.10 when provenance or bounded reliance must remain replayable.
+* **SCR‑A19.4‑S06 (Bearer and basis recoverable).** For each CN-Spec characteristic the intended comparison uses, including those in the worked comparison under SCR‑A19.4‑S03, retain its bearer, Characteristic and Scale editions, reference/comparison basis, any qualifying scope/window, and the measurement, evaluation or other value-ascription grounds required for the reading. Shared frame-level values need not be repeated for every characteristic. Use A.10 when provenance or bounded reliance must remain replayable.
 
 #### A.19.CN:11.2 - **RSCR — Regression (on change)**
 
@@ -380,9 +380,9 @@ In an ordinary comparison with no independent-certification requirement or claim
 
 ### A.19.CN:13 - Minimal CN‑Spec template (copy/paste, informational)
 
-Copy the CN‑Spec block in §4.1. Keep the entries your use requires. For example, to compare the two offers in A.19.CHR:4.8.1, identify the characteristic space **and** the description that supplies its basis. For each normalization, recover the configured instance and the time for which it applies. Keep the indicator policy in the specification. Keep the positions actually selected with the result of applying that policy (A.19.UINDM).
+Copy the CN‑Spec block in §4.1. Start with the comparison you need and trace its inputs to their subjects, scales and grounds. Identify the space. Add its defining description when the use requires it, including for normalization or indicator choice (§4.1). For each normalization, recover the configured instance and its validity window. When choosing indicators, keep the policy in the specification and the positions actually selected with the result of applying it (A.19.UINDM). A.19.CHR:4.8.1 shows how both choices enter a comparison of two offers.
 
-To check a shorter account, try changing an omitted fact. Could another calibration reverse the latency ordering (§8.2)? Could a change of the intended comparison require a distinction the chart has lost? If so, keep the fact or a way to recover it.
+To check a shorter account, hold what survives fixed. Vary the omitted facts together over combinations the work permits. Could another calibration reverse the latency ordering (§8.2)? Could another comparison you must still support require a distinction the chart has lost? If so, trace back to what would distinguish those cases and keep enough to recover that difference in time (§4.1).
 
 When producing a `StateAssertion`, an implementation should be able to cite the CN-Spec edition and evidence anchors used, along with any normalization instance and Bridge on which the assertion depends.
 

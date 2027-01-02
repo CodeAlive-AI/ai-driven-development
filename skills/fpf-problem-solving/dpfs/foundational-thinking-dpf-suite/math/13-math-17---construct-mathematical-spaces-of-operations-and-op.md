@@ -31,7 +31,7 @@ To locate the failure, specify the rule's domain, construction and relevant laws
 
 ### MATH.17:4 - Solution
 
-**Local mantra:** state the change to the rule; construct its admissible inputs; establish composition; construct the higher-order operation; derive its consequence; use or revise it.
+**Local mantra:** name the question about the rules → specify the admissible operations → derive the composition or transformation the question needs → establish its law or show where it fails → use the result.
 
 #### MATH.17:4.1 - Specify the operations and the question about them
 
@@ -89,9 +89,9 @@ A different higher-order operation can have a different useful law. Differentiat
 
 #### MATH.17:4.5 - Use the construction to change or compare rules
 
-Compute the proposed changed operation and derive the consequence that motivated it. When comparing “transform each step” with “transform the whole”, keep both expressions until their equality is established or a separating input is found.
+Compute the proposed changed operation and derive the consequence that motivated it. When comparing “transform each step” with “transform the whole”, check their types and domains of definition first (§§4.1–4.2). For equality of functions of the same type on the same domain, compare their values on an arbitrary input. A proof that some input separates them suffices to refute equality (§5.2).
 
-The result consists of the usable construction and the conditions supporting the consequence. For a finite example, a counterexample can settle a failed universal claim. A general preservation claim needs an argument over its stated inputs.
+Return the usable construction and the conditions supporting the consequence. A general preservation claim needs an argument over its stated inputs.
 
 Return to the affected condition when the task changes. A new interaction between entries may invalidate pointwise lifting. A narrower resource budget may invalidate closure. A new question about how the operation was obtained may require retaining the construction that an input-output function discarded.
 
@@ -157,7 +157,7 @@ For the construction being used:
 
 - The operations have recoverable inputs, outputs, equality and admissibility conditions.
 - The required compositions preserve their stated domain, including any restriction on joint inputs. A failed closure claim identifies the obstruction and the uses it leaves open.
-- The higher-order operation has a construction and returns an admissible output.
+- For a proposed higher-order operation, the construction returns an admissible output on every required input, or the obstruction to that claim is established.
 - Each law used to derive the result has the required scope and an argument. A counterexample can refute a universal law. To infer the law from finite tests, cover its stated domain or justify the extension.
 - The resulting comparison or changed rule answers the starting question.
 - A subject or computational application supplies the correspondence or execution account needed by that use.

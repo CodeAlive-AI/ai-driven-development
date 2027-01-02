@@ -9,7 +9,7 @@
 
 A learner becomes able to demonstrate a method only after practice. Growing adoption can overload shared teaching support. An installed standard changes which exchanges need conversion. A model that holds these conditions fixed can therefore predict the wrong continuation even if its separate local descriptions are reasonable.
 
-The first result is a coupled account: which participant state changes which transmission or uptake event, and which population change feeds back to participants. It may be two connected ordinary sentences or a small mathematical model. Use MMP.18 for the general work of reconciling mathematical descriptions once these subject relations have been identified.
+Identify how a change in a participant affects spread, how spread affects participants, or how both effects interact. Trace each effect that matters over the chosen period to the state or event it changes (§§4.1–4.3). The resulting account may be two connected ordinary sentences or a small mathematical model. Use MMP.18 for the general work of reconciling mathematical descriptions once these subject relations have been identified.
 
 If participant change has no material effect on the receiving question over its horizon, retain the simpler transmission model.
 
@@ -36,17 +36,17 @@ Two common reductions erase the relation that drives the result. One treats ever
 
 Start from a receiving event defined by DTM.2. Ask what changes its occurrence or resulting variant: the source's capability, time available to teach, quality of a demonstrated result, retention, equipment compatibility, or the receiver's current preparation, for example.
 
-Keep a state only if it can change the receiving outcome. Recover how that state changes through use, learning, wear, recovery, support or another mechanism of the actual practice. Describe the process before choosing its equation.
+Before dropping a difference in participants’ state, follow it through the proposed changes and the period of interest. Could it alter uptake, what someone could pass on later, or which intervention would be feasible? Two teams may do the same work today while only one could teach it without outside help. Keep the state that matters to this comparison. Recover how that state changes through use, learning, wear, recovery, support or another mechanism of the actual practice. Describe the process before choosing its equation.
 
 A person's ability to coordinate a turn and a robot controller's learned parameters can each affect a demonstration. That does not give them the same learning law. Obtain the internal process from the relevant human-development, movement or engineering methods.
 
 #### DTM.3:4.2 - Convert the state into a transmission contribution
 
-Work back from the question the next model must answer. To estimate how many pupils still need help, compare what each can do with what the next task calls for. A count of correct performances could come from one pupil or from many. Trace each performance to the learner and the help received if those differences matter. To forecast bookings, look at how many pupils sign up among those offered another lesson on comparable terms. Use evidence of need in that forecast if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
+Work back from the question the next model must answer. Could the same count come from one participant or many? For a claim about individual capability, trace performances to the participants and the help they had. To estimate who still needs help, compare what each can do with what their next task requires. For a forecast of uptake from comparable offers, check how many accepted among all those who received such an offer. Use evidence of need if it helps explain uptake. Other contributions to a receiving model include demonstrations per period that meet a performance criterion, an uptake probability conditional on readiness, the composition of reconstructed variants, or the cost of exchange with an adopter.
 
 Preserve the event selected in DTM.2. If each encounter is eligible for a repeatable success, the expected success count is the sum of its event probabilities. With n comparable encounters and common probability p, that count is np; this expectation does not require independence.
 
-First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n periods with the same probability p of first uptake conditional on no earlier success, including those who miss a contact or leave, the probability of uptake is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. Compose those conditional chances along that history; if histories vary, also account for their probabilities. Alternatively, update the eligible recipient set as events occur.
+First uptake by a recipient is different: after it occurs, later encounters cannot create that recipient's first uptake again. For n periods with the same probability p of first uptake conditional on no earlier success, including those who miss a contact or leave, the probability of uptake is 1−(1−p)^n. More generally, let p_k be the chance of first uptake at opportunity k conditional on no earlier uptake and the stated history. For each k, find the probability of reaching that opportunity without earlier uptake. If it is positive, multiply it by the average of p_k over the histories of those who reach it without earlier uptake. Add the contributions across opportunities. Each first use enters once. For discrete histories you can instead multiply the probability of reaching each such history by its p_k and sum. That probability already allows for no earlier uptake. Alternatively, update the eligible recipient set as events occur.
 
 Aggregate first-uptake probabilities over distinct eligible recipients, not encounters. For a continuous-time model, sum their hazards to obtain the population flow as in DTM.2. This preserves the quantity passed to DTM.4.
 
@@ -70,15 +70,15 @@ Choose among individual states, a few relevant classes, a distribution over stat
 
 Choose the population result from the question. For a mean event contribution q(x), average the contributions over the relevant events with their appropriate weights. A total requires their sum. For a practice that two groups must carry out together, establish whether their conditions hold together. Separate averages can describe the groups while leaving their ability to act together open. Weights come from the modeled events: an individual making many demonstrations can contribute more exposure than an individual making none. Population shares alone need not be the weights.
 
-Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---intervention-card)).
+Who counts as a partner? If each exchange can require conversion, group the exchanges by the partners involved and the formats each can use then. Weight by the work at stake. One frequent correspondent can account for most of it. If the team instead pays once to qualify a partner, count the qualifications. To estimate what a proposed change could enable, include the exchanges that could not take place under the old arrangement ([C.36 §4.2](../../sections/09-part-c---kernel-extension-specifications/98-c-36---cultural-evolution-and-cultural-evolution-engineering.md#c3642---how-changing-what-reaches-participants-or-who-works-together-can-change-a-practice)).
 
-To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. For a later lesson, try two classes with the same reported readiness but different numbers of newcomers. Check whether the time needed from the teacher could change what the class can do.
+To predict beyond one step, check whether the summary also determines how the composition changes. A time-since-adoption description is useful when newcomers and experienced users produce materially different events. An average state is more defensible when the effect is approximately linear over the relevant range or when variation is small enough for the decision. Compare the prediction using the summary with that for the different groups. Try two compositions with the same summary. Could they draw on shared resources differently and thereby change the next event?
 
 Return to MMP.18 if shared quantities, units, conservation, state boundaries or incompatible assumptions prevent composition.
 
 #### DTM.3:4.5 - Decide whether a fast process may be reduced
 
-If local adjustment is much faster than changes in adoption, a local equilibrium may provide the needed output. First identify the relaxation time and the population-change time over the conditions being compared. Examine startup and interventions, not only a final stationary point.
+If local adjustment is much faster than changes in adoption, a local equilibrium may provide the needed output. First identify the relaxation time and the population-change time over the conditions being compared. Examine startup and interventions, not only a final stationary point. Starting from admissible initial states, compare or bound the difference in the receiving result with and without the adjustment period. Keep the dynamics if that difference could defeat the conclusion (§5.2).
 
 Retain the local dynamic state when learning delay, fatigue, memory, periodic loading or loss of support changes the prediction. A fast measured response does not establish the absence of slower memory.
 
@@ -94,7 +94,7 @@ Average the probabilities across demonstrators. Mean(x²) = mean(x)² + variance
 
 Here the mean and variance suffice for the next prediction, as does the mean of q. Record readiness instead as z = x² and the same law reads q = z. The information needed depends on what the reported mean averages.
 
-Readiness measurements alone cannot establish the law. To test it, follow demonstrations into first use.
+Readiness measurements alone cannot establish the law. For a claim about actual uptake, look for comparable demonstrations at each readiness level, including those followed by no uptake. Compare the observed proportions of first uses among eligible recipients with the probabilities predicted at those levels. Seek further observations under §4.2 only where the distinction matters.
 
 #### DTM.3:5.2 - Growth can reduce the support available to each learner
 
@@ -107,15 +107,15 @@ x' = α(f)(1−x) − δx
 
 Here f is the share of teams already using the method. Support per user α falls as that share grows, with k describing the load. Readiness decays at rate δ. Revise the law if new users contribute more support than they consume.
 
-Hold f fixed. Setting x′ to zero gives x = α/(α+δ). With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
+Hold f fixed. For α+δ positive, setting x′ to zero gives x = α/(α+δ). The deviation from this value decays by a factor exp(−(α+δ)t) in time t, since its derivative is −(α+δ) times the deviation. With α₀ = 1, δ = 0.25 and k = 3, readiness settles near 0.714 at f = 0.2 and 0.541 at f = 0.8. At these common readiness levels the first-use probabilities in §5.1 are about 0.510 and 0.292.
 
-With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values only if readiness adjusts much faster than adoption. After an influx of beginners use their actual distribution.
+With a fixed population and no departures, the expected increase in the adoption share per period is (1−f) times the mean of q across current users. Adoption changes support, support changes readiness, and demonstrators’ readiness affects further adoption. Use the stationary values when the error they introduce over the period is small enough for the comparison (§4.5). Fast adjustment helps, but check the starting states too. After an influx of beginners use their actual distribution.
 
 A trial to increase adoption might therefore need additional teaching support. The equation does not prove that such support exists or how to teach the missing operation; those are provider questions.
 
 #### DTM.3:5.3 - Spread changes compatibility without changing a learner
 
-Consider a group comparing two exchange standards. Let f be the share of its relevant partners on the new standard. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Its gain from switching is b−c−l(1−f): improvement b, switching cost c and conversion cost l for the remaining old-standard partner share.
+Consider a group comparing two exchange standards. Suppose conversion would cost the same for each relevant partner over the comparison period. Suppose exactly those partners who use the new standard can make the exchanges in question without conversion after the switch. Let f be their share. Over the same horizon, the group compares switching with continuing. Suppose it pays conversion costs while its old-standard partners keep their process unchanged. Let b be the gain over continuing before charging for the switch and for conversion under the new arrangement. With switching cost c and total conversion cost l if all partners stayed on the old standard, the net gain is b−c−l(1−f). For unequal additive costs use shares of conversion cost instead (§4.4).
 
 Here the feedback is through compatible exchanges. No readiness state or training equation is needed. DTM.2 constructs the actual adoption event; the resulting adoption changes f and thus the gain available to later groups. A broadcast announcement is not the same as an authorized, affordable transition.
 

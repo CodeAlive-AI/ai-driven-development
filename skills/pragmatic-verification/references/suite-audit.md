@@ -193,7 +193,7 @@ verifying a finding, not before.
 | O, A: self-confirming and vacuous tests | `test-quality.md`, `case-design.md`, stack traps |
 | M, L: doubles, reality, level | `levels-and-doubles.md`, the defect table in `SKILL.md` |
 | D: duplicates and trivia | `test-quality.md`, `case-design.md` |
-| B, F, H: brittle, flaky, heavy | `flaky-and-brittle.md` |
+| B, F, H: brittle, flaky, heavy | `flaky-and-brittle.md`, `faster-checks.md`; for CI and machines `verification-infrastructure.md` |
 | G: checks that may be off | `test-quality.md`, `flaky-and-brittle.md` |
 | U: UI and e2e hygiene | `ui-automation.md` |
 | Gaps by risk | The size and defect tables in `SKILL.md`, `levels-and-doubles.md` |

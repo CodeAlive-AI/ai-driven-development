@@ -67,7 +67,7 @@ Determine what reducing exposure does. It may stop new task assignments, drain c
 
 Use SYSE.34 for retained data and interface conditions. Returning traffic to an old executable is allowed only while that executable remains compatible with the actual state. Identify effects that persist after routing changes and who can resolve them.
 
-Make the response available to the person or mechanism authorized to stop exposure. If the proposed stop requires unavailable access, an unsupported old runtime or a data restoration that has not been qualified, repair that premise before relying on bounded recovery.
+Who may order a stop and who can carry it out? Before exposing users, make sure each can get the evidence and means they need in time. If they act separately, how will the order reach whoever must act on it? If a service can stop exposure on its own, check what triggers and authorizes that response. If the proposed stop requires unavailable access, an unsupported old runtime or a data restoration that has not been qualified, repair that premise before relying on bounded recovery.
 
 #### SYSE.35:4.5 - Observe, act and retain the limits
 
@@ -104,7 +104,7 @@ In the first constructed interval, nine general application requests reach h2/c2
 | Observation | Exposure conclusion |
 | --- | --- |
 | Nine candidate requests, none exercising the changed form. | Inconclusive for the form change; relevant evidence is missing. |
-| Ten successful platform deployment tasks. | No change to the application conclusion; this is another measured subject. |
+| On ten eligible platform deployment attempts the requested version ran and the developer received its identity and the agreed test result in time. | No change to the application conclusion; this is another measured subject. |
 | One h2/c2 form attempt hides a non-empty tail, although storage is correct. The empty-tail case is still missing. | The engineer stops use of the new form immediately. The comparison across all three cases remains incomplete. |
 | An attempt lacks the version identifier needed for comparison. | The comparison remains open. Apply any independent stop that covers the observed effect, and check whether continued exposure is still permitted. |
 | In a separate exercise all three cases pass with the agreed observations and comparison. | The holder can consider the next step, a trial under ordinary edit load. Starting it needs the corresponding authority. |
@@ -140,7 +140,7 @@ Release pressure can turn every neutral signal into permission to proceed. A con
 | Count all application traffic as evidence for a rare changed task. | Observe the relevant eligible attempts or return insufficient evidence. |
 | Treat platform deployment success as application acceptance. | Measure the application task under its own meaning and configuration. |
 | Stop routing and assume every effect vanished. | Account for in-flight work, retained data and shared dependencies. |
-| Automatically accept missing or empty metric results. | Configure and exercise the intended missing-evidence disposition. |
+| Automatically accept missing or empty metric results. | Look for eligible attempts that went unobserved. Apply any stop rule first and withhold expansion while the comparison is open. Set up and exercise that response (§4.3). |
 
 ### SYSE.35:9 - Consequences
 

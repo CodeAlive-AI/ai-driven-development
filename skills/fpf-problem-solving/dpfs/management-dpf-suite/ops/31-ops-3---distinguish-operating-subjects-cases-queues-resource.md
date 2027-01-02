@@ -7,9 +7,7 @@
 
 Use this pattern when one card, ticket, order, object identifier, case file, event row, or status label is being asked to stand for several different things. Enter when the subject of a measure or the item waiting in a queue is unclear, an incident record is treated as the incident, a resource is treated as its availability, or two views cannot agree because they identify their subjects differently.
 
-Take one claim you would rely on. Identify what it concerns, how to recognise that subject again, when the claim applies and what supports it (§4.1). An existing account or a short explanation can carry this result:
-
-> The signed test report identifies the build by its release number and version. It shows which build was tested and when. An upload time alone would date the message, leaving the test time open. State a formal kind, represented view, governing rule or missing condition when the receiving use depends on it.
+Take one claim you would rely on. Identify what it concerns, how to recognise that subject again, when the claim applies and what supports it (§4.1). Use an existing account or a short explanation. Check which event each recorded time dates. Include the applicable kind, view, rule or missing condition where it matters to the decision (§5).
 
 Repeat for distinctions that can change the decision or the grounds for a conclusion the user needs. Stop with an account of the relevant subjects and their relations.
 
@@ -59,7 +57,7 @@ An unnecessarily broad modeling effort can delay the current decision while stil
 
 ### OPS.3:4 - Solution
 
-Use or develop a small operating-subject account that preserves the identities, relations, times and evidence the decision needs. Identify how each relevant record or view represents its subject. Start from the subjects and views already selected through OPS.1 or OPS.2.
+Use or develop a small operating-subject account that preserves the identities, relations, times and evidence the operating question or decision needs. Identify how each relevant record or view represents its subject. Start from the subjects and views already selected through OPS.1 or OPS.2.
 
 #### OPS.3:4.1 - Pattern-Use Unfolding
 
@@ -71,7 +69,7 @@ Use or develop a small operating-subject account that preserves the identities, 
 6. **Separate events, records, and state claims.** Identify the occurrence or changed subject and the records supporting it. For a consequential time, distinguish occurrence, observation, receipt and later correction; find the step that writes the time, the event that triggers it and the clock it reads. For a manual entry check the instructions and what the recorder actually did. A later upload does not move the occurrence or reset its waiting time. State the supported claim and its uncertainty. Event order alone does not establish performed Work.
 7. **Recover commitments and direct relations.** Use `A.6.REL` or the direct governor for each relied-on relation. Keep promise, obligation, fulfilment, responsibility, authority, assignment, and evidence distinct.
 8. **Distinguish proposed supervision from supervision in use.** If the choice depends on supervision, identify the participants, what the supervisor can learn from the work and how its decision can influence that work (`B.2.5`). In an account of actual work, establish the observation or report and the returned influence or constraint for the same arrangement. Establish which observation informed the returned choice. A standing constraint can govern several decisions. To establish its use, trace its effect on the permitted or chosen action. A question confined to who received the report can be settled from sufficient evidence of receipt.
-9. **Reconcile records by subject and claim, not by row.** When a relation or timestamp is disputed, identify the source that can settle that particular meaning and who or what is authorized to correct the account. Preserve the original observation and explain the correction. Recompute only the state, elapsed time, queue membership or other decision that used the defective relation. Keep an unresolved association unusable for that inference; do not guess a replacement. Retain independently supported claims and ongoing work. A correction to a record does not itself change permission or undo performed Work.
+9. **Reconcile records by subject and claim, not by row.** When a relation or timestamp is disputed, identify the source that can settle that particular meaning and who or what is authorized to correct the account. Preserve the original observation and explain the correction. Recompute only the state, elapsed time, queue membership or other decision that used the defective relation. Keep an unresolved association unusable for that inference; do not guess a replacement. Retain independently supported claims and ongoing work. Check what the authorised entry does under the rule. A correction may report a permission that already held, or the act of making it may alter what the next performer may do. It cannot undo work already performed (OPS.6 §4.6).
 10. **Stop when the account suffices.** Return the subjects, relations, state claims and support needed for that answer, with any unresolved condition. Use OPS.4 when participants need to maintain or share the current account; otherwise the resolved identity or relation can finish this use. Identify revision conditions when the result will be reused. Leave unrelated objects outside.
 
 #### OPS.3:4.2 - Carry the Result
@@ -80,11 +78,11 @@ Preserve the content needed by the selected question. Use the existing record or
 
 | Result position | Content when relevant to the receiving use |
 | --- | --- |
-| use boundary | User, decision, horizon, suspected compression, and useful stop. |
+| use boundary | User, question or decision, horizon, suspected compression, and useful stop. |
 | subjects and identity | Identified primary and related subjects, relevant kinds or predicates, identity conditions and any unresolved referents. |
 | cases and Work | Case subject and closure; actual Work basis; Work-item start/finish, subject/result relation, and receiving use. |
 | queue, buffer, and resource relations | Participants, membership or access interval, purpose/policy, order or extent, direct relation, and evidence. |
-| events and records | Occurrences, claim-bearing records and carriers, source, scope, time, uncertainty, and any inference limits that matter to the decision. |
+| events and records | Occurrences, claim-bearing records and carriers, source, scope, time, uncertainty, and any inference limits that affect the answer or the decision. |
 | state and commitments | Qualified state claims, commitment relations, provenance, any applicable authority, conflicts that matter, and the conditions under which the claims remain current. |
 | control relations, when the control branch is selected | The actual participants and decision-bearing observation, actuation, reference or supervision relations. Omit this row for an account that makes no control claim. |
 | continuation | Any unresolved condition or needed account maintenance; revision conditions for a result that will be reused. |
@@ -137,9 +135,9 @@ When participants need a shared or maintained account, use these subjects, recor
 - [ ] Work items state start, finish, subject/result relation, and receiving use.
 - [ ] Queue, buffer, and resource claims name exact participants, purpose or policy, interval, and obtaining relation.
 - [ ] A relied-on record preserves its source, subject, claim scope, time and uncertainty, and any inference limit material to the receiving use.
-- [ ] Direct relations use current governors; a representation or co-occurrence creates none.
+- [ ] Establish each relation under its governing rule. If making an entry has an effect, identify what gives it that effect. Co-occurrence alone establishes no such relation.
 - [ ] The decision distinguishes designed and operating relations. A claim of actual supervision identifies what the supervisor observed, the influence it returned and how they were coupled.
-- [ ] The result identifies what supports the decision, with any unresolved condition and the revision conditions needed for reuse.
+- [ ] The result identifies what supports the finding or decision, with any unresolved condition and the revision conditions needed for reuse.
 
 ### OPS.3:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -166,9 +164,9 @@ Identify the subjects and relations on which the operating decision or required 
 
 The question is which subjects, relations and times must be recovered before the responsible practitioner can rely on the records for an operating decision. A capable object-centric account already relates events to several objects, retains histories and distinguishes relation meanings. OPS adapts that contribution.
 
-[OCEL](https://www.ocel-standard.org/specification/overview/) supplies an exchange model for that account. The [2026 object-centric process management manifesto](https://publications.rwth-aachen.de/record/1036372/files/1036372.pdf), particularly §2.3 and §3, distinguishes execution data from their representations and identifies changing relations as a limitation of OCEL 2.0. The [2026 object-centric data-quality study](https://link.springer.com/article/10.1007/s44311-026-00043-x), “Relationship-based quality issues” and its practitioner cases, shows why a well-formed multi-object log can still have wrong or insufficiently qualified links and changing timestamp meanings. These findings motivate checking object links and timestamp meanings in steps 6 and 9 of OPS.3:4.1 and in OPS.3:5. Whether the correction improves a particular operating decision requires evidence from its use there.
+[OCEL](https://www.ocel-standard.org/specification/overview/) supplies an exchange model for that account. The [2026 object-centric process management manifesto](https://publications.rwth-aachen.de/record/1036372/files/1036372.pdf), particularly §2.3 and §3, distinguishes execution data from their representations and identifies changing relations as a limitation of OCEL 2.0. The [2026 object-centric data-quality study](https://link.springer.com/article/10.1007/s44311-026-00043-x), “Relationship-based quality issues” and its practitioner cases, shows why a well-formed multi-object log can still have wrong or insufficiently qualified links and changing timestamp meanings. These findings motivate checking object links and timestamp meanings in steps 6 and 9 of OPS.3:4.1 and in OPS.3:5. Apply the operating rule to the original and corrected accounts of the same work. Which decisions now have grounds? To establish what decision was actually made on the correction and what it achieved, trace its use there.
 
-In the L17 choice, a competent data-quality procedure that already checks the build, timestamp meaning, correction provenance and affected consumers is sufficient. Use it unchanged. Where it repairs the log but leaves the operating consequence undecided, OPS adds the narrow return: withdraw the unsupported R42 completion, recompute only dependent membership and age, and retain the independently supported work. The extra cost is consulting the responsible source and following the faulty relation into the decisions that relied on it. Recreating every object or copying all histories into a second account is unnecessary. An unresolved relation can block one inference without blocking the rest of the operation.
+Trace the corrected link or time to every operating claim that relied on it (§4.1, step 9). Reuse a data-quality procedure that already checks the subject, the event dated, the grounds for correction and what the affected users can still rely on. If it stops at the log, withdraw unsupported conclusions and reassess only their dependent uses. Keep independently supported work. In §5 this means revising queue membership and waiting time after withdrawing the claim that R42 was tested. The extra cost is consulting the responsible source and following the faulty relation into the decisions that relied on it. Recreating every object or copying all histories into a second account is unnecessary. An unresolved relation can block one inference without blocking the rest of the operation.
 
 Current FPF `A.6.REL` governs the direct relations relied on; distinguish relation occurrences only when the receiving use must tell repeated occurrences apart. `C.2.1` governs claim-bearing accounts and `B.2.5` the selected two-sided supervision relation. Subject-specific identity and specialist evidence remain with their direct governors. [CMMN 1.1](https://www.omg.org/spec/CMMN/1.1/PDF), [DCR](https://doi.org/10.4204/EPTCS.69.5) and DEMO's bounded commitment/coordination account retain their case-planning and relation contributions; none makes record closure proof of physical completion. Integrated network descriptions can retain unlike coupled relations without identifying their subjects.
 

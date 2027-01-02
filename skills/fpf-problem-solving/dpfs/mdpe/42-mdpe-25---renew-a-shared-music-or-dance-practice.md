@@ -57,16 +57,9 @@ An existing arrangement that meets the requirements can be retained. A failed us
 
 Use an observed episode for a question about what happened. An entry rule or a timetable in force can establish who may join or when the floor is available across the occasions it covers. For a proposed occasion, state the premises. Trace relevant preparation, selection and support before it, then what followed or could follow under the proposed conditions. Determine which contributions and consequences the evidence connects to the episode and where an explanation remains open.
 
-A learner completes a memorized sequence with the instructor, then interrupts an unfamiliar partner who pauses. Perhaps the instructor supplied an unnoticed cue, the lesson rewarded sequence completion, or the contest encouraged practice of a fixed routine. Compare these explanations with limited practice, an unclear signal, an unsuitable track or a partner choosing another activity. Trace when the partner paused, what the learner could sense then, and when the learner committed to continuing. Look for the same task with the instructor’s cue absent or late. To investigate the contest, compare what earned awards with what the learner chose to practise and why.
+Trace the first point where the receiving activity could depend on a contribution made elsewhere. If a skill fails to carry over, compare what the participant could notice before committing, what help was available and what each task rewarded. Look for work where a suspected aid was absent or arrived too late. To investigate an incentive, compare what earned recognition with what participants chose to practise and why. A selection decision can also change access to work. Follow its consequences for the people affected (§§5.1–5.2).
 
-Look for connections that matter to the question. For a proposed repair, identify which can change. For example,
-
-- a classroom result is used as evidence for a different receiving capability;
-- a judge sees amplitude but cannot observe the partner response on which the social use depends;
-- contest recognition controls teaching invitations, so changing the contest can also change someone's livelihood;
-- a long teaching block occupies the only social floor;
-- participants learn from a record that omits the condition under which a movement should be varied or stopped;
-- a retained label groups music, movement and events, and the project mistakenly treats them as one unchanged subject.
+For a repair, find which connection can change. Check what competes for the same time or place, what an observer or record leaves out and whether activities grouped under one name actually call for the same contribution.
 
 Limit the causal claim to what the evidence supports. An association can justify asking how a school or contest contributed to a change in participation. A study of one city and period can suggest what to investigate in another setting.
 
@@ -127,7 +120,7 @@ Offer a way to show an excluded variant without first having to qualify under th
 - the condition described the predecessor too narrowly and should change;
 - the variant serves a different valuable use and should remain a separate branch.
 
-Try the receiving use when the available evidence leaves an important difference unresolved and a feasible trial could resolve it at a justified cost. A spectator, partner and teacher may observe different parts of the response. If their accounts must be combined, use the rule for the particular award. Where two features are required, a confirmed failure of either settles the attempt. If one passes and the other is unknown, the award is still unconfirmed. Conflicting accounts of a single feature can require clarification.
+Try the receiving use when the available evidence leaves an important difference unresolved and a feasible trial could resolve it at a justified cost. A spectator, partner and teacher may observe different parts of the response. If their accounts must be combined, use the rule for the particular award. When both features must occur in one attempt, check which reports can refer to the same performance of that passage by that pair. What distinguishes one take from the next? A confirmed failure of either settles that attempt. Could both features have held together on any eligible attempt? Check the possible matches of the reports together (MDPE.12 §2.6). If some ways of matching them support an award and others do not, leave it unconfirmed. If no matching fits the evidence, resolve the discrepancy first. For an award tied to a particular attempt, a pass on one feature leaves the award unconfirmed while the other is unknown. Conflicting accounts of a single feature can require clarification.
 
 When revising a canon, retain the historical account of the repertoire, its contributors and the achievements the old criteria recognized. Identify the event or practice covered by the new rule. Wider adoption requires evidence at that scope.
 
@@ -149,7 +142,7 @@ Show what each contribution must supply, whether it is obtainable and what follo
 
 This constructed example stipulates the people, resources and observations used to compare arrangements.
 
-Mara organizes a four-hour Friday event. Sol teaches the introductory class, Jules is available to teach the advanced class, and Ren administers its small contest. The same main floor must accommodate a 90-minute class, 90 minutes of contest activity including changes between rounds, and 60 minutes of open social participation. Advanced performers value the contest and the school gains students from it. Newcomers say they have paid for an evening but spend most of it watching or taking instruction.
+Mara organizes a four-hour Friday event. Sol teaches the introductory class, Jules is available to teach the advanced class, and Ren administers its small contest. Suppose the organizers have also authorized Ren to revise the local entry criterion for this challenge. The same main floor must accommodate a 90-minute class, 90 minutes of contest activity including changes between rounds, and 60 minutes of open social participation. Advanced performers value the contest and the school gains students from it. Newcomers say they have paid for an evening but spend most of it watching or taking instruction.
 
 Mara wants at least 150 minutes on the shared social floor and a feasible challenge for experienced performers. A side studio is available for the first 90 minutes within the budget for rooms and instructors. Before selecting the trial, she confirms adequate sound and space for the advanced class.
 
@@ -227,7 +220,7 @@ Combine activities when they can meet the intended requirements together and the
 
 Use the intended occasion to discover how the contributions affect one another. Teaching can change what performers can do, awards can change what they practise, and the timetable can make a room available for them to use what they learned. For a design, check how the contributions would fit at that occasion. For a past event, use evidence of the connections and results in question.
 
-Use an adequate teaching or support repair directly when it supplies what is missing. When several changes depend on each other, establish joint feasibility. Mara can retain open time and the challenge without the side studio if both still fit. Check the advanced class separately. If the rooms or staff cannot supply one, consider another supported arrangement or seek agreement to change the offer. Her choice depends on her event's purposes, staffing, space and cost.
+Use an adequate teaching or support repair directly when it supplies what is missing. When several changes depend on each other, establish joint feasibility. If a contribution becomes unavailable, trace which activities lose it and which opportunities remain. Can the affected participants still take part if you change the schedule, share work or separate activities? Where the original offer can no longer be met, seek agreement to change it (§§4.4, 5.1).
 
 A group that controls a local selection rule can change it and observe the consequences. That authority does not extend automatically to other events or to a cultural population. Keeping this boundary lets a useful local change finish while a broader historical or continuation question remains open.
 
@@ -239,7 +232,7 @@ Jiménez Sedano's 2019 ethnography describes changes to movement through classro
 
 Lisbon Westie Fest's published rules describe random partners, partner changes in preliminary and semi-final rounds, DJ-selected music and teamwork among the criteria. They provide a concrete alternative to a prepared stage display. The effects on participation, longer practice and incentives require evidence of what people did. [Organizer's competition rules](https://lisbonwestiefest.com/competition-rules/).
 
-When responsive partnering is the goal, consider an improvised interaction task or retain an established format that already serves it. Mara's challenge uses timing and a partner's account of comfortable continuation. For an entry eligible under the rules in force that evening, award the challenge when both performance criteria pass. A confirmed failure of either settles that attempt. Missing evidence leaves the award unconfirmed unless a failure already settles it. For the local use, establish whether the existing timetable, access, teaching and award already serve it. Revise those that do not when a change is commissioned.
+To judge whether an award serves the practice, trace what it lets the winner do next. Could someone meet the criteria without being able to do that work? If so, limit that use of the award or assess the missing contribution. For responsive partnering, an improvised interaction can reveal how performers adjust to each other. Check what the observers can establish and where the partner’s account matters. Apply the actual award rule to eligible entries (§4.7). The two criteria in §5.1 belong to that challenge. Retain arrangements that already serve the intended use. Where change is commissioned, follow any remaining difficulty back to the timetable, access, teaching or selection that could account for it.
 
 The studies identify historical connections, the rules specify a contest format and the constructed cases show how to compare locally feasible changes. Claims about which arrangement works better need grounds from the relevant practice. Reconsider a choice when new evidence, an attainable alternative or a changed purpose affects those grounds.
 

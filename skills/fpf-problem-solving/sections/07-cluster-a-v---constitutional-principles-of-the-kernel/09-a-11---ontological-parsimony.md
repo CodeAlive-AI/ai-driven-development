@@ -29,7 +29,7 @@ In this pattern, an **existing governed expression** is an expression whose use 
 
 ### A.11:1 - Problem Frame
 
-FPF needs enough primitives to be useful, but every new primitive creates learning cost, bridge cost, and future repair cost. Ontological parsimony is not anti-growth. It tests whether composition, reuse, dependent-value settlement, and subject patterns can express the action-facing claim without material loss. A positive parsimony finding is necessary for the proposed addition; it does not complete its admission.
+FPF needs enough primitives to be useful, but a new primitive can call for new learning, comparison with local terms and future repair. Ontological parsimony is not anti-growth. It tests whether composition, reuse, dependent-value settlement, and subject patterns can express the action-facing claim without material loss. A positive parsimony finding is necessary for the proposed addition; it does not complete its admission.
 
 When source or draft wording proposes a candidate durable value in `U.*` form, treat that as a proposal requiring an admission decision. Apply A.11 after `E.24.UK` recovers the governed object and before naming patterns choose a public label.
 
@@ -43,7 +43,7 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 | Force | Tension |
 | --- | --- |
-| Expressive reach vs. kind inflation | FPF must name durable objects clearly, but each extra root kind increases learning, checking, and bridge cost. |
+| Expressive reach vs. kind inflation | FPF must name durable objects clearly, but each proposed root kind calls for a comparison with what users would have to learn, check and relate without it. |
 | Local usefulness vs. universal burden | A local project name may be helpful in one context, while a U-kind becomes a cross-corpus obligation. |
 | Composition vs. material loss | Existing slots, relations, and patterns often express the claim, but some candidates preserve a distinction that composition would hide. |
 | Reader clarity vs. ontology compactness | A plain label can help users, but a convenient label must not conceal a relation, slot position, publication form, or mathematical lens. |
@@ -51,13 +51,13 @@ A useful project word, slot-position label, publication form, diagram element, m
 
 ### A.11:2 - Solution
 
-Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary a fact the proposed distinction turns on. Can the reader still tell which claim or action is warranted? Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm45---choose-the-public-owner-by-problem-and-scale). If the existing expression fails, could a different combination repair the loss? Identical descriptions alone cannot justify different answers for two systems. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
+Work back from the required claim or action to the distinctions the expression must carry. To build a first expression, state the conditions that would warrant the claim or action without using the proposed term. Look up how the subject patterns identify the things involved and test those conditions. Try a direct expression first. Where several rules contribute, match the subjects, scope and time their joint use requires. Vary the facts as the rules allow, together where necessary. Seek a claim or action justified under one account but left open or excluded under the other. To establish adequacy, derive the required distinction from the existing expression and available facts for an arbitrary case in scope. If the task includes making a choice, show how to make it from what is available at that point. Where a difference disappears, look for an existing rule or value that carries it. Use the strongest applicable combination you can justify. Show how to use it. If it suffices, the ontology question can stop here unless a complete assessment is required. When deciding how to teach a recurring method built with these terms, [ask whether practitioners need to recognise and select that method as a whole](../11-part-e---the-fpf-constitution-and-authoring-guides/06-e-4-cm---develop-connected-methods-as-framework-contribution.md#e4cm45---choose-the-public-owner-by-problem-and-scale). If the existing expression fails, could a different combination repair the loss? For the same question and rules, two cases cannot be distinguished on the information in identical descriptions alone. If the work needs different answers, identify what else it must distinguish. A limit on one family of descriptions leaves alternatives outside that family open.
 
 For a positive parsimony finding or a complete assessment, apply all four tests to the same candidate, use and facts. Take any admission question to E.24/E.24.UK or the subject-kind governor.
 
 | Gate | Test question | Pass condition |
 | --- | --- | --- |
-| Composition | What necessary claim, boundary or admissible use would be lost? | Show why the loss persists across the compositions under consideration. One way to rule out a family of expressions is to find two cases that require different answers. Show that every expression you can start with gives the same information in both, and that each permitted way of combining expressions uses only that information. Then no number of those combinations can tell the cases apart. Check for rules that can consult additional facts. If coverage is incomplete, limit the finding to the alternatives ruled out. |
+| Composition | What necessary claim, boundary or admissible use would be lost? | Show why the loss persists across the compositions under consideration. One way to rule out a family of expressions is to find two cases that require different answers. Show that every expression you can start with gives the same information in both, and that each permitted way of combining expressions uses only that information. Then no number of those combinations can tell the cases apart. Check for rules that can consult additional facts. If the inputs do distinguish the cases, see whether the permitted operations can express the required distinction (A.6.RCD §4.1, step 7). If coverage is incomplete, limit the finding to the alternatives ruled out. |
 | Non-redundancy | How far does the candidate overlap an existing governed value or relation, and what discriminates the remainder? | Pass only when the bounded remainder changes an admissible claim for the same use. |
 | Action-facing contribution | Which claim or action becomes admissible because this addition exists? | Pass only when that contribution reaches the named use rather than supplying naming comfort or source prestige. |
 | Boundary | What is the one-sentence inclusion test, and which nearest case is excluded? | Pass only when both cases can be distinguished from stated facts without private author intent. |
@@ -92,6 +92,8 @@ Possible continuations of the parsimony finding:
 
 These are continuation alternatives, not a single admission-result vocabulary. A U-kind decision uses E.24.UK:4.1–4.2: `root`, `same-individual-dependent`, `identity-dependent`, `reuse`, `local-kind`, or `reject`. Only the first three are positive admissions after the complete test; the remaining three are non-admission exits.
 
+**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
+
 ### A.11:2.1 - Archetypal Grounding - Maintenance
 
 | Candidate claim | Parsimony result | Why |
@@ -104,8 +106,6 @@ These are continuation alternatives, not a single admission-result vocabulary. A
 **Worked case: retain a local classification.** A maintenance inventory needs to select the installed pumps whose specified function is coolant circulation in Loop-L. The stated project facts admit P-17 as a `U.System` and establish that it is an installed pump with that function. P-18 is also an installed pump, but its only specified function is fuel supply. The project already has a C.3.2 declaration of the local kind `CoolingPumpInLoopL` whose membership rule is the inventory selection condition; its classification admits P-17 and excludes P-18.
 
 The proposal is to add a root `U.CoolingPumpInLoopL` with the same membership rule. The four gates give one result. Composition already expresses the selection without loss; the proposed extension coincides with the local kind; the new root admits no additional claim or maintenance action; and the P-18 boundary is already supplied by the local rule. Retain that local classification. If the proposal is carried into an E.24.UK decision, record `local-kind` through the existing C.3.2 declaration. If later work needs a claim the local classification cannot express, reopen that loss and the applicable admission test; the useful project label remains available in the meantime.
-
-**When would the addition cease to earn its place?** Recover a distinction for which it was retained. Try the best current alternative on the uses that still need the distinction, including combinations of uses. If it now works, check what existing users would have to change to recover the same result. State when to reopen the finding and admission under the governing rule. Reconsider them when an existing expression now suffices, use declines sharply, overlap emerges, a boundary becomes unclear or the wording conceals the claim. Schedule a review only where it could detect such a change.
 
 ### A.11:4 - Bias-Annotation
 
@@ -139,7 +139,7 @@ It also corrects false-parsimony bias. A compact ontology is not achieved by ref
 | --- | --- | --- |
 | Smaller durable vocabulary | Reusing adequate expressions reduces the number of U-kinds that readers must learn and relate across domains. | Show the expression used and what the comparison covers. Keep it recoverable when later use depends on it. |
 | Better U-kind admissions | Complete admission requires the parsimony evidence: material loss, non-redundancy, action-facing contribution, boundary test, and reopen condition; these do not replace the other admission conditions. | Some attractive names remain local or dependent even when they are common in source traditions. |
-| Clearer neighboring-pattern use | Readers know when to use E.24.UK, A.8, C.3, Part F naming, or a subject pattern. | The pattern supplies the parsimony finding; the governing admission test decides admission and Part F chooses the public name. |
+| Clearer neighboring-pattern use | The question selects the rule. Use E.24.UK for U-kind admission, A.8 for kernel placement, C.3 for local kinds, Part F for naming and the subject pattern for the claim itself. | The pattern supplies the parsimony finding; the governing admission test decides admission and Part F chooses the public name. |
 
 ### A.11:7 - Rationale
 

@@ -47,7 +47,7 @@ Recover the initial unfinished work and its remaining service requirements. Pres
 
 For each necessary resource, identify capability, access, calendar, location, configuration and skill conditions. Deduct known unusable intervals only where they actually remove the needed service. Keep uncertainty about outages or absence separate from known deductions.
 
-Follow one order of each kind through the steps the service requires. For each resource count the time each visit would occupy it, allowing for visits several orders could share (OPS.10.1 §4.2). Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. Use unavoidable load to rule out a fit, scenario load for a particular history and expected load for a mean. State which effects are already included in a service-time estimate so they are not counted again as lost capacity. For a change in method or design, start from the [same conditions of use](../../engineering-dpf-suite/syse/02-syse-reference-1---choose-a-useful-result-and-combine-its-ne.md#sysereference12---one-capability-two-decisions). Derive the internal calls for service again. What can now be done locally? Which calls arise together? What [continuing obligations](41-ops-10-1---construct-and-compare-operating-capacity-models.md#ops10142---construct-usable-service-and-a-first-load-bound) will each introduction leave?
+Trace the work each kind of demand calls for. Follow an order through its service steps or a standing duty through the intervals when cover is due, even without an order. For each resource count the time each visit would occupy it, allowing for visits several orders could share (OPS.10.1 §4.2). Include normal setup, joint-resource occupancy, expected or scenario-specific rework, recovery and other consequential load. Use unavoidable load to rule out a fit, scenario load for a particular history and expected load for a mean. State which effects are already included in a service-time estimate so they are not counted again as lost capacity. For a change in method or design, start from the [same conditions of use](../../engineering-dpf-suite/syse/02-syse-reference-1---choose-a-useful-result-and-combine-its-ne.md#sysereference12---one-capability-two-decisions). Derive the internal calls for service again. What can now be done locally? Which calls arise together? What [continuing obligations](41-ops-10-1---construct-and-compare-operating-capacity-models.md#ops10142---construct-usable-service-and-a-first-load-bound) will each introduction leave?
 
 Which resource can perform this work to the same standard? Allow for transfer time and the rate after transfer. Which results would the recipient accept in place of one another? Common units let us add hours or count results. Use the total as an interchangeable supply only to the extent that these substitutions work.
 
@@ -62,7 +62,7 @@ For a given workload to fit, the time it requires from each resource must fit th
 | What happens under a specified disruption or burst? | A trace replay or explicit stress schedule, with actual policy and resources. | A conditional scenario result, not its probability of occurrence. |
 | Does a changing or coupled operation meet a probabilistic service target? | A probability bound, stochastic model or qualified simulation of the relevant inputs and policy, retaining parameter and model uncertainty. | A conditional probability or bound. For actual service establish the input and model basis. |
 
-For a single continuously available compatible server operating first-come, first-served, a finite calculation can be very small. For each job in arrival order, start is the later of its arrival and the previous finish; finish is start plus service time; wait is start minus arrival. This assumes no other setup, interruption, precedence or resource requirement. Add those conditions to the schedule when they apply.
+For a single continuously available compatible server operating first-come, first-served, a finite calculation can be very small. Start with the time the server can take the first job after any earlier work. For simultaneous arrivals use the governing tie rule. If it leaves a choice, vary the order wherever that could change the answer. For each job in the resulting order, start is the later of its arrival and the time the server is free; finish is start plus service time; wait is start minus arrival. This assumes no other setup, interruption, precedence or resource requirement. Add those conditions to the schedule when they apply.
 
 For a finite overload or changing regime, use a model that represents the initial state and the relevant time window. Correlated bursts, feedback, blocking, priorities and skill classes may require a different model. If specialist analysis is needed, supply the operating question and the conditions that analysis must cover.
 
@@ -84,9 +84,9 @@ For a consistently defined population with stable compatible averages, Little's 
 
 If the available basis supports only a load bound, return the bound. If the question also requires a service result the bound cannot establish, identify the missing information. A missing distribution does not prevent a known infeasibility result or a useful conditional stress comparison.
 
-#### OPS.10:4.6 - Return the operating decision and refresh basis
+#### OPS.10:4.6 - Return the capacity result and when to revisit it
 
-Return demand and result units, horizon, usable capacity and load assumptions, the selected analysis, the consequences of any alternatives compared and the supported option, bound or unresolved question, provision/decision authority, residual demand and reopening conditions.
+Return demand and result units, horizon, usable capacity and load assumptions, the selected analysis, the consequences of any alternatives compared and the supported option, bound or unresolved question, and reopening conditions. Identify who can provide resources or take the decision, and what demand remains, where the intended use calls for it.
 
 OPS.5 can use this basis for admission. OPS.8 can use it for release and protection. Use OPS.7 when capacity evidence bears on the feasibility or continued support of an existing commitment. Use OPS.13, or an appropriate method from the responsible service practice, to establish a wider credible service offer; the local capacity result alone does not supply it. If the operation cannot supply the result, identify the missing capability under those conditions. To change the system that must provide it, [specify the expected behaviour as tests](../../engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse240---express-the-behaviour-of-the-black-box-as-acceptance-tests-atdd). Before promising it, check when the changed arrangement can actually take over.
 
@@ -152,9 +152,9 @@ Use the applicable clinical and staffing results to compare arrangements and sta
 4. Does the chosen analysis fit the finite/steady, deterministic/stochastic and dependence conditions?
 5. Are the service criterion, uncertainty and adverse scenarios explicit where they affect the capacity claim or the option comparison?
 6. Does the result distinguish its supported claim from resource provision, authority and a service promise?
-7. Can the receiving admission, queue or commitment decision use the result and identify its reopening condition?
+7. Is the result sufficient for the question asked, or is the precise gap clear? Where a further decision depends on it, can its maker use it and tell when to reconsider it?
 
-The calculation is recognizable when another practitioner can reproduce its inputs and outputs. Assurance requires the empirical and professional basis appropriate to the claimed bound, model or forecast.
+To make the calculation reproducible, trace the inputs to their sources or stated assumptions. Apply the specified rules and check that they give the reported result or, where a choice remains, show how to obtain the reported alternative. Assurance requires the empirical and professional basis appropriate to the claimed bound, model or forecast.
 
 ### OPS.10:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -162,7 +162,7 @@ The calculation is recognizable when another practitioner can reproduce its inpu
 | --- | --- | --- |
 | Total demand is below total hours, so the deadline is safe. | Timing, precedence or incompatible capability can prevent a schedule. | Show how the jobs fit together in the available slots (OPS.10.2). If one arrangement fails, try another. To rule out the date, use a bound or another argument that covers all permitted arrangements. |
 | Use mean utilization as a service guarantee. | The wait distribution and relevant tail remain unknown. | State the intended service criterion and select a suitable analysis. |
-| Treat a scenario as a probability. | No occurrence model or calibrated data supplies that probability. | Label the conditional result and return the missing probabilistic basis. |
+| Treat a scenario as a probability. | Feasibility in one scenario alone does not establish how often the service succeeds. | Give the conditional result. For a target probability check whether a bound already settles it (§4.3). Identify the remaining probability information only where needed. |
 | Treat every person or machine-hour as interchangeable. | Capability, configuration and access differ. | Compare usable service capacity by the relevant class. |
 | Count repeats as additional delivered results. | Attempts and accepted outputs have different identities. | Keep load and result populations separate. |
 | Buy capacity before establishing the limiting mechanism. | The added resource may not change completion. | Use OPS.9 where the treatment basis is unresolved. |

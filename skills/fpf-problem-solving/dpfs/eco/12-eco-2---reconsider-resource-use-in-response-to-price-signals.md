@@ -19,7 +19,7 @@ A price can convey information beyond one participant’s knowledge while omitti
 
 ### ECO.2:4 - Solution
 
-*Which exchange changed? → Which of our purchases does it affect? → What could still do the work? → At what volumes would switching pay? → What would we need to know before committing?*
+*Which exchange changed? → Which uses, purchases or sales could it affect? → What could still do the work? → At what volumes would switching pay? → What would we need to know before committing?*
 
 #### ECO.2:4.1 - Establish the changed exchange
 
@@ -29,13 +29,13 @@ Choose the quantity over which the decision changes expenditure. For a purchase 
 
 #### ECO.2:4.2 - Construct feasible responses
 
-When a response is needed, consider what changes the work permits. Trace the input to the operation that uses it. Try cutting the input or delaying it. What would the operation lose? Look for a way to supply that contribution with less of the input, at another time or with something else the operator or a supplier can provide. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use.
+When a response is needed, consider what changes the work permits. Trace the input to the operation that uses it. Try cutting the input or delaying it. What would the operation lose? Look for a way to supply that contribution with less of the input, at another time or with something else the operator or a supplier can provide. It may be possible to reduce use per result, substitute an input, change timing or output, increase supply or maintain the present use. For additional supply, trace a proposed delivery back to the capacity and inputs it would need and the work it could displace.
 
 For each proposed response, establish the contributions it requires. A substitute may need another tool, skill, inspection or delivery arrangement. Check that it supplies the required function under the conditions of use (§5.1). When that engineering result is missing, use SYSE.9 to obtain and apply it. Use OPS.14 to compare operating alternatives and transition costs, MA.1 for a missing resource account and FIN.6 for an investment comparison if a longer commitment is involved.
 
 Compare the attainable net effects over the relevant period, including transition and forgone uses. Retain differences in performance and affected interests alongside the monetary comparison.
 
-For comparable outputs, subtract the new variable bill from the old one at the same output. Switching costs no more when this saving covers the fixed changeover cost. With a constant positive saving per unit, the saving is proportional to volume. Divide the changeover cost by the unit saving and retain feasible volumes at or above that threshold. For whole units, round up and check which order sizes are available. A lower bound on volumes need not itself be attainable. If rates change, compare whole bills at the applicable tariffs, including any repricing of earlier units. The advantage need not persist at larger orders (§5.1).
+For comparable outputs, subtract the new variable bill from the old one at the same output. Compare that saving with the extra fixed costs of switching over this period. Include changeover, add any new standing charges and subtract the charges that would cease. Keep a charge you are already committed to in both bills if it remains payable. Switching costs no more if the saving covers the net addition. With constant positive savings per unit and a positive net addition, divide that addition by the unit saving and retain feasible volumes at or above that threshold. For whole units, round the threshold up and check which order sizes are available. With unchanged or lower fixed costs and positive unit savings, all feasible volumes pass this cost test. A lower bound on volumes need not itself be attainable. If rates change, compare whole bills at the applicable tariffs, including any repricing of earlier units. The advantage need not persist at larger orders (§5.1).
 
 #### ECO.2:4.3 - Match the response to what remains unknown
 

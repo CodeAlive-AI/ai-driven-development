@@ -66,7 +66,7 @@ Identify the question from what the inquiry asks someone to explain:
 
 Resolve the terms against their intended referents and interpretation. These three elements identify the question together. A change of wording, notation or publication preserves it when those elements retain their meaning. Two questions differ when a change in any element changes what an explanation must answer. A list of rival hypotheses helps compare answers; it need not exhaust the possible answers and does not identify the question by itself.
 
-**What did the report leave unexplained?** Recover the demand from the person or practice commissioning the inquiry. The reporter and the eventual user may be different people. Hold the reported result fixed. Could the underlying work have gone differently? Hold the work fixed. Could selection or measurement have produced a different report? Explanations of the work, of what was reported and of a recurring pattern across occasions can require different grounds.
+**What did the report leave unexplained?** Recover the demand from the commission and the work it serves. Who reported the result? Who will use the explanation? What can each establish from what they receive? Hold the reported result fixed. Could the underlying work have gone differently? Hold the work fixed. Could selection or measurement have produced a different report? Explanations of the work, of what was reported and of a recurring pattern across occasions can require different grounds.
 
 For a forecast, recover the proposal and conditions it concerned. Did reporting it change the plan ([C.43 §4.1.1](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c43411---recover-control-relations-before-judging-their-quality))? A difference between forecast and outcome can arise even if the forecast was sound for the original proposal. Decide whether to explain the predicted consequence, the revision or what actually followed. Keep their connection when that is what the inquiry asks about.
 
@@ -109,7 +109,7 @@ A reason to seek an explanation can be a surprise, a possible improvement or an 
 
 A control observation may raise competing explanations of an apparent response improvement without being framed as an anomaly. The abductive result qualifies those explanations; choosing a discriminating probe is a separate C.11 decision.
 
-Suppose a revised theory appears to account for two previously separate results. An opportunity-style prompt asks what could explain this apparent gain in explanatory reach.
+A revised theory appears to explain two earlier findings by one argument. The apparent gain suggests an `OpportunityCuePrompt`: what could explain this increase in reach? Trace each derivation to the premises and the step the findings now seem to share. If the step is common, what lets it account for both findings under their respective conditions? If only the wording is common, the gain in explanatory reach is still open. Compare the change of question in §13.5.
 
 ### B.5.2.0:6 - Bias-Annotation
 The pattern admits several prompt species while keeping the explanatory question and its motivating grounds explicit.
@@ -124,12 +124,12 @@ The pattern admits several prompt species while keeping the explanatory question
 - `CC-B.5.2.0-7` Before restarting an inquiry, or reusing its prompt after a change in wording, scope or motivating grounds that may affect the question or account, the user **SHALL** apply §4.2.1–4.2.2 to establish the affected continuity and entry conditions. Already established identity and unaffected grounds remain reusable while their basis holds; comparing another rival with an unchanged prompt requires no new continuity assessment.
 
 ### B.5.2.0:8 - Common Anti-Patterns and How to Avoid Them
-- **Prompt equals hypothesis.** Keep the prompt distinct from the abductive output.
+- **Prompt equals hypothesis.** Set aside the proposed explanation. What still needs explaining, for which subjects and under what conditions? Check whether the wording has ruled out a rival without grounds (§§4.2.1, 17).
 - **A choice disguised as abduction.** Recover the explanatory question, if one exists; send the probe, action or acquisition choice to its Method.
-- **Route amnesia.** A cue-derived prompt loses the early route provenance that explains why it entered here.
+- **Route amnesia.** Trace the question back to what prompted it. Which observation, inference or opportunity made it worth asking? Preserve the grounds actually used and what investigators can obtain through a permitted channel (§14.3).
 
 ### B.5.2.0:9 - Consequences
-The benefit is a common entry criterion for cue clarification, abductive comparison and later return to the inquiry. The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
+Investigators can tell when a cue still needs clarification, when there is enough to compare explanations and what to reopen if the grounds change (§§4.2, 16–17). The cost is distinguishing the question from its account when either changes; a new form, file or question identifier is unnecessary when the existing publication makes that distinction recoverable.
 
 ### B.5.2.0:10 - Rationale
 A typed prompt lets a preserved cue contribute its explanatory question to `B.5.2` while retaining the grounds that made the question worth asking.
@@ -200,7 +200,7 @@ A prompt account states what is being asked and why, while leaving the answer op
 The motivating provenance is part of prompt admission. Preserve the cue, witness or route actually used. If access is restricted, a permitted summary or reference can supply the grounds the investigator needs. If the investigator cannot obtain the necessary grounds, state what this prevents. Keep the original account distinct from what the investigator can use now.
 
 #### B.5.2.0:14.4 - Check prompt against silent promotion
-What conclusion would a reader take as settled? Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
+What would have to be true for the question to arise as worded? Separate what the account asserts from what the question takes for granted. If a rival explanation fits the evidence but cannot answer the question because it denies that assumption, establish the assumption or reopen it (§17). Preserve any actual assertion and assess it on its grounds. Where the evidence still leaves rival answers open, state the question separately and retain the grounds for reopening it (§4.2.2).
 
 ### B.5.2.0:15 - Species boundary reminders
 
@@ -216,7 +216,7 @@ Entry into `B.5.2` requires a question explicit enough to compare potential expl
 
 Determine what a missing contrast or witness prevents. If it leaves the explanatory question or other membership conditions unrecoverable, `U.AbductivePrompt` membership is not established. If the account meets those conditions but lacks grounds for entry now, retain the account with that current-use limit under §4.2.2.
 
-A common failure mode is drift from cue -> prompt -> hypothesis without anyone naming the boundary crossings. `B.5.2.0` blocks that drift by keeping the prompt package distinct from both the earlier cue pack and the downstream prime hypothesis.
+To check a proposed transition, recover what raised the question, what remains unexplained and which answer, if any, the author now endorses. Compare the stated grounds with what that endorsement requires. `B.5.2.0` establishes when comparison can begin. For a preference among rival explanations, look for the comparison itself (B.5.2 §§4.2–4.4).
 
 ### B.5.2.0:17 - Scope, rival-set, and comparative-validity discipline
 

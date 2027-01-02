@@ -62,9 +62,9 @@ If provision remains due, the provider performs it under the applicable authoriz
 
 If provision went to the wrong destination, recover the intended recipient, subject and authority independently of the disputed address. Confirm the corrected effect for that recipient. Separately, trace the original delivery or assignment to the other destination. Check what became available there, for how long and, when relevant, whether there is evidence of actual use. Route any remaining consequence to the party able to contain or reverse it. Correcting the address can leave the earlier effect in force.
 
-Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Trace what the recipient would still have to do after the observed step. Check where that could fail for this recipient. Vary the relevant circumstance in a permitted check or use evidence that rules out a difference for the promised use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
+Match the evidence to this beneficiary, resource, amount, configuration and time. Could the observation be the same while the promised use failed? Trace what the recipient would still have to do after the observed step. Check where that could fail for this recipient. From the service rules and the evidence for this delivery, work out whether any of those failures is still possible. Where it matters, seek evidence that distinguishes the possibilities, varying the relevant circumstance in a permitted check if needed. To establish an actual use, look for evidence of that use. If you tested only part of the promise, establish what warrants extending the conclusion to the rest (§5.1).
 
-Keep the result proportionate. An ordinary confirmed delivery need not provoke a new independent test unless the promise or actual uncertainty requires it. An “instruction accepted” response cannot establish a downstream effect that the provider has not yet observed.
+Keep the result proportionate. An ordinary confirmed delivery need not provoke a new independent test unless the promise or actual uncertainty requires it. Could the provider have issued “instruction accepted” without producing the effect? If so, that response alone cannot establish the effect.
 
 #### ADM.9:4.4 - Distinguish failure, partial effect and unknown effect
 
@@ -122,7 +122,7 @@ Provider dashboards favor events inside the provider's control. Recipients may e
 
 **Recognition.** The result names the beneficiary's promised usable condition, what is known about provider action, and the evidence of its effect. For a partial or unknown result, identify what remains and who can act, or the capability still missing.
 
-**Assurance for reliance.** Compare the evidence with the actual recipient, resource and effective conditions. Where repetition could cause harm, use an applicable recovery result for the uncertain or partial effect. If its coverage is insufficient, exercise the unresolved case with a qualified recovery method. Establish that the alternative or retry stays within its permission and does not silently duplicate completed or pending provision.
+**Assurance for reliance.** Compare the evidence with the actual recipient, resource and effective conditions. Where repetition could cause harm, use an applicable recovery result. If it leaves a gap, consider each possible course of the first attempt, including effects still pending. Work out the combined result with the proposed next action in each case (§4.4). Keep only authorised actions that respect the terms in every remaining case, including protection against duplicate provision. If the choice still needs a fact, use a qualified recovery procedure to establish it or report what remains uncertain and which action that blocks.
 
 ### ADM.9:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -41,7 +41,7 @@ Keep the research question and the error the design must expose in view. Establi
 
 #### RMP.3:4.1 - Recover the question and the selected design
 
-Use the qualified question and its current basis from a **ResearchQuestionBrief** or equivalent information already available. Identify the use, population, setting, period or corpus that determines scope. State what the evidence would have to establish and when work can stop even if uncertainty remains. The inquiry may seek to revise an explanation, a model or another claim. Identify the units the claim concerns and the observations or records that support it. Several documents can derive from one inspection. Two visits by the same customer count twice for a question about visits and once for a question about distinct customers. To combine lists, establish how they cover the population named in the question and how overlap affects the answer. A decision about entries may use the recorded counts directly.
+Use the qualified question and its current basis from a **ResearchQuestionBrief** or equivalent information already available. Identify the use, population, setting, period or corpus that determines scope. State what the evidence would have to establish and when work can stop even if uncertainty remains. The inquiry may seek to revise an explanation, a model or another claim. Identify the units the claim concerns and the observations or records that support it. When counting occurrences or their subjects, trace the observations to each and specify when several occurrences count as one subject. To combine lists, establish how they cover the population named in the question and how overlap affects the answer. A decision about entries may use the recorded counts directly.
 
 Use the **ResearchDesignDecision** or an equivalent selected design. Identify the evidence strategy, core contrast, relevant rivals, threats and appropriate criticism. Criticism here means an examination capable of exposing an important error or limiting the answer. Use an experiment or significance test only where it bears on that question.
 
@@ -51,7 +51,7 @@ Trace the proposed comparison back to the observation or source that would make 
 
 > Examining this material in this way could distinguish the relevant alternatives because … . The inference applies under these conditions … .
 
-For the seal inquiry, relate the observation to the possibility that acceleration changes the degradation mechanism. For a historical inquiry, relate an authenticated date to the possibility that a practice preceded the directive. If the required connection is missing, use an available subject account or identify the premise on which selection depends.
+State what each possible finding would support, weaken or leave open for the question at hand. For example, what could an observation establish about a proposed mechanism (§5.1), or which event could a source date and what sequence could it exclude (§4.4)? If the required connection is missing, use an available subject account or identify the premise on which selection depends.
 
 #### RMP.3:4.2 - Connect the question to particular material and actions
 
@@ -60,7 +60,7 @@ Specify the choices on which the inference depends. The table offers questions f
 | Choice to settle | What makes the specification usable |
 | --- | --- |
 | Phenomenon, construct or meaning | State what the inquiry is trying to distinguish and why the proposed observation, source or encounter bears on it. A familiar variable name or cited scale does not establish that relation in the present use. |
-| Units, cases and selection | Identify what is selected, what is changed or exposed, what is measured and what units the inference concerns. For a claim about parts acting together, choose observations that preserve the link the analysis will use. Stage totals from two offices can be compatible with several pairings of requests. A per-request account may need a link between stages or a direct elapsed-time record. For the total over the same requests, the separate sums may already suffice when they cover the whole interval once. Give the source and grounds for choosing the attainable sample or corpus. Repeated readings can supply information about one specimen’s measurement variation. Its independent specimen count remains one. |
+| Units, cases and selection | Identify what is selected, what is changed or exposed, what is measured and what units the inference concerns. For a claim about parts acting together, choose observations that preserve the link the analysis will use. When different matches between parts fit the records, check whether the result is the same under all of them. For an additive total, verify that the contributions cover exactly what is being summed, with each contribution counted once (§5.3). Give the source and grounds for choosing the attainable sample or corpus. Distinguish repeated observations on one unit from observations on independent units (§5.1). |
 | Comparison or interpretive relation | Explain what will be compared, challenged or interpreted, which rival it can expose, and what differences must be controlled, described or acknowledged. |
 | Timing and context | Specify the periods, sequence, exposure or engagement conditions that make the material comparable or interpretable. Retain the conditions that could make a later observation a different case. |
 | Measurement, source or engagement Method | Identify the qualified procedure, source-critical technique, field or interview approach, computation or other operation and the conditions on which its use depends. Name the edition or configuration if it affects what can be done or inferred. |
@@ -71,7 +71,7 @@ For a quantitative inference, establish the applicable basis for sampling or pre
 
 For a historical inquiry, identify relevant source series, dates, authenticity, provenance, transcription and the interpretation of silence where they matter. For qualitative inquiry, consider the theoretical orientation, researcher and participant positions, encounter conditions and how interpretation may develop. Specify the grounds appropriate to each source or encounter.
 
-To choose how much detail to keep, work out what the proposed summary would let you conclude. Try changing an omitted detail within the rules of the process. If the answer could change, keep enough information to settle it or limit the claim. Suppose two consecutive stages exhaust a process. Each takes one or two days. If the governing rule permits only (1, 2) and (2, 1), the process takes three days in either case. Keeping only each stage’s range gives an upper bound of four days. That bound can settle a four-day limit but leaves the three-day limit open. To settle the latter, preserve the pairing, use the rule directly, or obtain a sufficient end-to-end result. If waiting between stages becomes possible, establish its contribution before carrying either bound over. Use an adequate domain procedure directly. Explain its connection to the question and identify changes in application conditions that matter to the result.
+To choose how much detail to keep, work out what the proposed summary would let you conclude. Keep the summary fixed and vary the omitted details together within the constraints the recipient can establish. If the summary and those constraints warrant one answer adequate across all those possibilities, use it. A bound may settle a limit without fixing an exact value. Otherwise preserve the missing relation, supply an adequate result for the whole or limit the claim (§5.3). Use an adequate domain procedure directly. Explain its connection to the question and identify changes in application conditions that matter to the result.
 
 #### RMP.3:4.3 - State the intended use of the material and the records it needs
 
@@ -89,7 +89,7 @@ Preserve the choice, its rationale and its timing relative to data access, expos
 
 Commit in advance when a method or use depends on a choice preceding the evidence. Where the approach permits development during the inquiry, specify the limits of change and how it remains connected to the question. Apply an institutional registration or approval when required, using a valid existing result where it covers the work.
 
-In a reflexive inquiry into former workers’ experiences of a factory closure, an encounter may reveal a meaning that warrants refining the interview prompt. Preserve the starting prompt, the reason for the change and the encounters affected. Estimating the proportion of all former workers who share a view requires a suitable question, population and design. Revising the prompt alone cannot establish that proportion.
+For an inquiry that develops its interpretation through encounters, a new meaning may warrant refining a prompt. Preserve the starting prompt, the reason for the change and the encounters affected. Would the new reading also change whose experience you would seek or which earlier records you would inspect? Before access closes, arrange for any permitted return to those sources that the inquiry needs (RMP.8 §4.3). To estimate how prevalent a view is, justify the population and design for that question. A revised prompt alone cannot establish the proportion.
 
 Other design families require their own operational distinctions:
 
@@ -120,7 +120,7 @@ A calibration value may be needed for a measurement even if every admissible val
 
 #### RMP.3:4.6 - Leave a usable operational result
 
-A **ResearchProtocolAndOperationalizationMap** is usable for its stated purpose when a suitably competent user can recover the following.
+To check a **ResearchProtocolAndOperationalizationMap**, use the procedures its intended user can already apply and the material that user can obtain. Derive the following from them and the protocol. Vary what the protocol leaves open. Can the user still justify what to do at each choice (§§4.2–4.5)?
 
 - the brief and selected design being elaborated;
 - the consequential operational choices and their question-relative reasons;
@@ -163,6 +163,12 @@ The specification identifies the reach and sampling point, the trigger for obser
 
 Suppose the reference reach becomes inaccessible during the informative thaw. Preserve the downstream observations and the reach, period and access conditions they describe. Check whether an adequate observation of the reference reach in that same event is already available. If the pair cannot be recovered, the downstream evidence can still support its own descriptive claim. Reconsider the paired design under RMP.2 if that question remains live. A reference observation in later dry weather concerns different conditions and needs its own justification.
 
+#### RMP.3:5.3 - Which information about the parts must travel with a total?
+
+Stage totals from two offices can be compatible with several pairings of requests. A per-request account may need a link between stages or a direct elapsed-time record. For the total over the same requests, the separate sums may already suffice when they cover the whole interval once.
+
+Suppose two consecutive stages exhaust a process. Each takes one or two days. If the governing rule permits only (1, 2) and (2, 1), the process takes three days in either case. Giving the next investigator only each stage’s range gives an upper bound of four days. That bound can settle a four-day limit but leaves the three-day limit open. To settle the latter, preserve the pairing, make the rule available, or obtain a sufficient end-to-end result. If waiting between stages becomes possible, establish its contribution before carrying either bound over. Match the information to the inference in §4.2.
+
 ### RMP.3:6 - Bias-Annotation
 
 Examine how operational choices affect which cases, phenomena or voices are represented. Convenience sampling, uneven survival of records, access restrictions and exclusions can limit the answer. Documenting a restriction makes it inspectable. Assess its consequences separately.
@@ -175,7 +181,7 @@ Ask whether the finished arrangement could expose the important rival or error, 
 
 Use the questions that apply to the operational specification. Use qualified domain procedures for the observations or actions themselves.
 
-- The practitioner can recover a compatible question, current frame and selected design, with their criticism and useful-stop conditions.
+- From the protocol and sources the practitioner can use, recover the question, current frame, selected design, criticism and useful-stop conditions. Could the same material warrant a different comparison or stop (§§4.1–4.3)?
 - Each consequential operation has a recoverable question-relative reason and the units, context and timing needed to use its material.
 - Identify relevant measurement, source, analysis and operational inputs with their conditions. Distinguish available results and permissions from proposals or unresolved needs.
 - Distinguish planned analysis from work already performed. Identify which records are needed while the relevant information can still be preserved, or which have survived for a historical use.
@@ -184,7 +190,7 @@ Use the questions that apply to the operational specification. Use qualified dom
 - If the selection premise fails, identify its consequence for RMP.2. Qualify a changed question under RMP.1 when needed. For a decision about permission or resources, use the applicable authority or state the limit.
 - State what the protocol supports. Identify any action or inference that remains unsupported and what, if anything, could make it available.
 
-For a disputed or consequential use, trace the evidence needed for the conclusion from its unit and procedure through the proposed comparison. Where several observations must refer to the same request, configuration or period, show how the protocol preserves that relation. Where unresolved inputs interact, check their adverse admissible combinations. A fully populated form can still leave either connection unsupported.
+For a disputed or consequential use, trace the evidence needed for the conclusion from its unit and procedure through the proposed comparison. Where the inference depends on several observations referring to the same subject or occasion, show how the protocol keeps them linked (§4.2). Where unresolved inputs interact, check their adverse admissible combinations. A fully populated form can still leave either connection unsupported.
 
 ### RMP.3:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -23,7 +23,7 @@ Separate contexts can protect attention and allow parallel inquiry, but every bo
 
 #### SYSE.44:4.1 - Select contributions and the receiving result
 
-Start from the result the recipient needs. Try to obtain it from what you already have. For an unsupported step, state what another participant would need to establish or produce and try using the proposed contributions together. Could each contributor answer correctly and still leave you with opposing answers to the original question? Locate what would decide between them. Give someone the means to establish it or keep that work with the person combining the results.
+Start from the result the recipient needs. Try to obtain it from what you already have. For an unsupported step, state what another participant would need to establish or produce and try using the proposed contributions together. Could each contributor answer correctly and still leave you with opposing answers to the original question? Locate what would decide between them. Give a contributor the means to establish it, or check that the participant combining the results can do so with the evidence, time and authority available there.
 
 To choose a common design, ask which options each party can use. Separate assurances that a suitable design exists may concern different designs. Find one acceptable to all and check that they can use it together. To preserve freedom to choose any permitted design, establish the range and ask for grounds covering it. A bound can cover many options. One uncovered option leaves the guarantee open. One counterexample defeats it.
 
@@ -89,9 +89,9 @@ Reconsider only what depends on the change. A description of the monitoring inte
 #### SYSE.44:5.2 - People supply the same joined contributions
 
 
-A contract engineer and a capacity analyst can make the same division. Now let the engineer do the calculation too. Only the laboratory can certify the measured processing rate. The project unit approves the proposal. The unit can use the laboratory’s signed finding if it covers the proposed configuration. If the laboratory tested another one, establish that the bound carries over and that such evidence is admissible, or obtain a finding for this configuration. If the shift changes before approval, can the incoming shift retrieve the signed finding, match it to the calculation and use both in time? Test the handover as well ([SYSE.46:4.1](68-syse-46---test-an-agent-and-its-support-in-representative-wo.md#syse4641---select-the-claim-and-comparison)).
+A contract engineer and a capacity analyst can make the same division. Now let the engineer do the calculation too. Only the laboratory can certify the measured processing rate. The project unit approves the proposal. The unit can use the laboratory’s signed finding if it covers the proposed configuration. If the laboratory tested another one, establish that the bound carries over and that such evidence is admissible, or obtain a finding for this configuration. If the shift changes before approval, trace how the incoming shift can locate the signed finding, match its configuration and rate to the calculation and use both in the time left. Check available handover records and test any required or still doubtful part of that transfer ([SYSE.46:4.1](68-syse-46---test-an-agent-and-its-support-in-representative-wo.md#syse4641---select-the-claim-and-comparison)).
 
-Include availability and coordination time when comparing work by people, and context limits and repeated calls when comparing LLM arrangements. Judge the division by the cost and quality of the answer to the whole question. For a short chain of dependent operations such as 347 × 6, a handover at every digit requires communicating each carry. One performer with a legible layout can cost less.
+For each arrangement include time waiting for contributors, coordination, limits on what they can use at once and repeated work. Where each next step needs the previous result, compare the handovers with keeping that sequence together. Judge the division by the cost and quality of the answer to the whole question.
 
 ### SYSE.44:6 - Bias-Annotation
 
@@ -112,7 +112,7 @@ Benchmarks with easily separable questions can exaggerate the benefit of paralle
 
 **Give every agent the entire history.** Try each participant’s task with the brief and sources they could use in time (§4.2). Would the same information fit cases requiring different contributions? Restore the missing premises or access to their sources. Leave the assigned choices to that participant. Irrelevant repetition can defeat the division of work.
 
-**The integrator smooths over disagreement.** Preserve the incompatible claims and their grounds until the disagreement is resolved.
+**The integrator smooths over disagreement.** Trace the claims to the first difference in use, evidence or assumptions (§4.3). Preserve the grounds on each side. What can the recipient still establish or do while that difference is open?
 
 ### SYSE.44:9 - Consequences
 

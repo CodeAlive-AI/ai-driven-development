@@ -70,9 +70,9 @@ $$
 M(j,\tau,y)=\lbrace x_\tau:y-C_jx_\tau\in V_j\rbrace.
 $$
 
-A quantized symbol instead denotes its whole quantizer cell, including the noise bound. A saturated extreme cell may be unbounded; do not replace it with a small symmetric error interval. For adaptive thresholds, retain or communicate the thresholds used for that sample.
+If the channel quantizes the noisy reading, find the cell of readings that produce this symbol, including its rule at the thresholds. Keep a proposed $x_\tau$ if some error allowed for it puts $C_jx_\tau+v$ in that cell. For a common error set $V_j$, the possible noise-free readings therefore belong to the cell plus $-V_j$. Apply any shared error constraints across packets in §4.3. A saturated extreme cell may be unbounded; do not replace it with a small symmetric error interval. For adaptive thresholds, retain or communicate the thresholds used for that sample.
 
-For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. Trace a sample from acquisition to use under that load. From the sampling rule, queue service and loss policy, determine which combinations of gaps, delays and losses are allowed. An observed maximum alone describes the runs observed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
+What quantity might be worth measuring? Look for a set of still possible histories that no command can serve together (§4.6), or a command the planner could lose by treating them alike. Trace back to a quantity that could differ before the deadline. Try locations and times where it could be measured. Which histories would still give the same report after allowing for sensing error, delay and loss? Where they still conflict, try a second observation or a different earlier action. Check the complete arrangement, since either change can affect what is observed next. For a specified channel and schedule, construct their timing and information conditions directly. For a choice among a finite set, construct the feasible alternatives. A bound valid across a family can settle the comparison for that family. Include the resource coupling that can change their timing: two sensors sharing a bus, for example, need not retain their isolated delivery bounds. Trace a sample from acquisition to use under that load. From the sampling rule, queue service and loss policy, determine which combinations of gaps, delays and losses are allowed. An observed maximum alone describes the runs observed. A fixed periodic schedule or an explicitly bounded family of allowed modes supplies timing conditions for the error calculation. The number of cases and the cost of set propagation still have to fit the design and execution effort. Arbitrary online sensing policies require a separate policy construction.
 
 A rapid narrow channel, a slow complete channel and their combination are useful candidates when the problem suggests them. Future-disturbance preview is different from a delayed observation of the current plant; give it its own prediction model rather than treating its timestamp as negative measurement delay.
 
@@ -95,7 +95,7 @@ T(\xi_k,u^a_k,w_k)
  =(A x_k+B u^a_k+w_k,\mspace{5mu}x_k,\ldots,x_{k-D+1}).
 $$
 
-For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. If delivery carries information, retain histories that could also produce the observed arrival pattern, including silence by the decision time. A missing report can rule out a threshold crossing only if the crossing would have triggered a report that had to arrive by then. Project the updated set onto its first component to obtain $X_{k+1}=\pi_0\Xi_{k+1}$.
+For a packet arriving at the next action time, intersect this predicted set with the measurement constraint on its **historical component** $x_\tau$. With several packets, intersect all their valid constraints. If delivery carries information, retain histories that could also produce the observed arrival pattern, including silence by the decision time. To rule out a threshold crossing from silence, check that every otherwise compatible history with a crossing requires some report to arrive by then. A report triggered by the crossing and guaranteed to arrive is one way to establish this. Project the updated set onto its first component to obtain $X_{k+1}=\pi_0\Xi_{k+1}$.
 
 This construction gives a sufficient internal state. It preserves the correlation between a past observation and the present through intervening dynamics and actions. A smaller representation may also suffice. Separate marginal intervals need not preserve that correlation; using them as a Cartesian outer approximation is safe only when the ensuing larger uncertainty is carried into control.
 
@@ -106,7 +106,7 @@ A practical realization can use a replay buffer, an observer with equivalent suf
 At each action time, use the following causal order:
 
 1. Propagate the previous representation using the executed input and the allowed disturbance.
-2. Incorporate each newly available packet at its sample time, then obtain the current-state projection.
+2. Constrain the retained histories by each new packet at its sample time and by what the arrival pattern, including silence, implies under the delivery rule (§4.3). Then obtain the current-state projection.
 3. Use the projection for a current-state estimate. Choose an action from the full information available by the decision time, including any dependence between past observations and future disturbances. The projection alone suffices when it preserves the admissible actions and continuations needed for the duty. Apply the action by its deadline and retain the executed input for the next update.
 
 Once no future packet can refer to a state older than $D$, project it out if the retained representation still preserves every constraint it places on future disturbances, observations and actions. This is different from throwing away the dependence between retained states. Duplicate packets do not supply additional independent information. In a bounded-set construction, independent noise need not be assumed: common error sources must be represented jointly or enclosed conservatively. With an uncertain timestamp, use the union of the admissible timestamp hypotheses, not their intersection.
@@ -133,7 +133,7 @@ $$
 r(d)=|a|^d\epsilon+q\sum_{i=0}^{d-1}|a|^i.
 $$
 
-The propagated center includes every executed input. The second term is uncertainty about unobserved disturbances; a more accurate old sample does not remove it.
+Propagate the centre through the same updates, adding each executed input’s effect and the centre of the disturbance interval used for the radius $q$. For $|w|\le q$ the latter centre is zero. The second term in the radius covers uncertainty about unobserved disturbances. A more accurate old sample does not remove it.
 
 For a multidimensional plant, a finite-window construction gives a sufficient bound without requiring every sensor to observe every coordinate. Take available samples with times $\tau_i\in[k-L,k]$, subtract their known input responses, and stack them:
 
@@ -161,9 +161,9 @@ V_\eta=\left(\bigoplus_{s=k-L}^{k-1}A^{k-1-s}W\right)
        \oplus(-A^LJ)N.
 $$
 
-The Minkowski sum $\oplus$ adds all allowed elements of its operands. This enclosure may be conservative because the same disturbances occur in both terms; it does not assume their independence. Cover the admissible window and schedule modes by a common bound or by mode, including startup from $X_0$. Poor conditioning of $O$ can make a full-rank window useless for the required control margin.
+The Minkowski sum $\oplus$ adds all allowed elements of its operands. This enclosure may be conservative because the same disturbances occur in both terms; it does not assume their independence. If the extra uncertainty matters, substitute the stacked noise expression into the estimation error. Collect the coefficients of each shared disturbance before bounding the result over the original joint set (§5.5). Cover the admissible window and schedule modes by a common bound or by mode, including startup from $X_0$. Poor conditioning of $O$ can make a full-rank window useless for the required control margin.
 
-Full-state observability is sufficient for this construction, not necessary for the task. A stable hidden component may have a small enough reachable set; a reduced state from :4.4 may suffice. If the window has no left inverse, return to the compatible-set construction and the required actions rather than declaring every such design impossible.
+Check the rank of $O$ for the samples actually available by the deadline. Full column rank gives the left inverse above. Observability with all scheduled samples does not ensure that a shorter or interrupted window has that rank. The task itself may need less. A stable hidden component may have a small enough reachable set; a reduced state from :4.4 may suffice. If the window has no left inverse, return to the compatible-set construction and the required actions rather than declaring every such design impossible.
 
 #### CAD.5:4.6 - Establish control under that information
 
@@ -208,11 +208,11 @@ These are sufficient conditions, not a universal synthesis algorithm. A stable h
 
 For a feasible observation history, intersect the admissible action sets for all histories still indistinguishable at the time of choice. An empty intersection rules out a guaranteed next action at that point. Pairwise checks can miss this failure. Suppose an unobserved planar integrator $x^+=x+u$ can start at any vertex of an equilateral triangle of side 2, and its next state must lie in the unit disk. A translation can place any two vertices at opposite ends of a diameter. The smallest circle containing all three has radius $2/\sqrt{3}>1$, so no translation meets the requirement for the full set.
 
-To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. For a sufficient obstruction start with possible histories giving the same initial information. For each common command still allowed, carry forward possible continuations giving the same next information. If every permitted choice can be met by such a continuation up to a decision where no command serves the remaining histories together, no rule using those observations can guarantee success. Keep the histories consistent with the whole command sequence. A conflict after just one earlier choice can rule out that choice alone. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. To separate their signs, subtract a value strictly between 1 and 3. Choosing their midpoint gives command $-2$ and states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
+To exclude an information arrangement from initialization, show that every permitted causal policy can be forced to fail. Earlier actions can change which observations will be available. For a sufficient obstruction start with possible histories giving the same initial information. For each common command still allowed, carry forward possible continuations giving the same next information. If every permitted choice can be met by such a continuation up to a decision where no command serves the remaining histories together, no rule using those observations can guarantee success. Keep the histories consistent with the whole command sequence. A conflict after just one earlier choice can rule out that choice alone. To look for an earlier command that avoids the conflict, propagate all the histories under a candidate command. Group them by the information that could be available at the next choice, including any possible silence. Check the continuation for each group. The command may separate conflicting histories or make a common continuation feasible. A counterexample shows why that earlier choice matters. In the scalar integrator $x^+=x+u$, let $x_0$ be 1 or 3, observe its sign at each tick, allow $|u|\le3$, and require $x_2=0$. If the first command is 0, both states remain positive and need different final commands. To separate their signs, subtract a value strictly between 1 and 3. Choosing their midpoint gives command $-2$ and states $-1$ and 1 with distinguishable signs. The next command can bring either to zero. In :5.2–:5.3 the adverse disturbance histories remain indistinguishable for any earlier common commands. That is what allows the negative result there to cover the channel arrangement.
 
 #### CAD.5:4.7 - Connect the information result to a layered control construction
 
-The method can be used without a layered architecture. When CAD.2 supplies a nominal state $z$, command $v$, projection $P$ and control interface, replace its exact-state feedback by the implemented estimate:
+The method can be used without a layered architecture. When CAD.2 supplies a nominal state $z$, command $v$, reconstruction $P$ and control interface, replace its exact-state feedback by the implemented estimate:
 
 $$
 u=K(\hat x-Pz)+Qz+Rv,\qquad e=x-Pz,\qquad \eta=x-\hat x.
@@ -240,7 +240,7 @@ The added result is the construction of observation availability, internal infor
 
 #### CAD.5:4.8 - Compare whole alternatives and return to the failed dependence
 
-When comparing channel-and-schedule alternatives, establish for each relevant alternative the information update, its cost and delay, the error bound and the control conclusion. Keep the demanded behavior, initialization and resource accounting on a comparable basis. A bound that excludes a family can settle its part of the comparison. If a sufficient design test fails, determine what remains open about feasibility.
+When comparing channel-and-schedule alternatives, establish for each relevant alternative the information update, its cost and delay, the error bound and the control conclusion. Keep the demanded behavior, initialization and resource accounting on a comparable basis. A bound that excludes a family can settle its part of the comparison. If a sufficient design test fails, determine what remains open about feasibility. To test what a particular realization owes to an internal path, remove that contribution while keeping the rest of the law fixed where this is feasible. To challenge necessity for the task, try a permitted alternative without that path. For example, retune the remaining gains and test the resulting law against the same requirement. A successful alternative refutes necessity for the task it meets. Failure of one alternative leaves the others open (§5.4).
 
 For an order asking for one workable arrangement, give a feasible design, its cost and its margin under the stated conditions. To claim it is the best of a finite family, compare the same objective and rule out improvement by any alternative, through a direct comparison or a bound covering several alternatives. Otherwise return the best qualified member found and the unresolved alternatives. A stochastic design can instead minimize an explicitly selected expected cost, but its covariance or a finite successful simulation is not a deterministic bound for this method's hard constraints.
 
@@ -293,7 +293,7 @@ $$
 \hat x_{2,k}=0.8^2y_{2,k-2}+0.8u_{2,k-2}+u_{2,k-1}.
 $$
 
-The required internal state includes the two applicable input values and the delayed packet's sample time. The uncertainty bound is
+For this implementation, retain the two applicable input values and the delayed packet's sample time. The uncertainty bound is
 
 $$
 r_1=0.01,\qquad
@@ -438,7 +438,7 @@ A compelling biological or organizational analogy can suggest a useful design qu
 | Keeping only an estimate and losing the means to update it | Construct sufficient history or an equivalent recursive state; verify the next update after the proposed reduction. |
 | Turning a smaller covariance or successful simulation into a hard bound | Use the stated stochastic conclusion or derive a separate bounded-set guarantee. |
 | Calling a conservative test failure a physical impossibility | Recover the admissible joint histories. Establish the incompatible actions and which earlier policies can reach or avoid the conflict. |
-| Removing an internal path, keeping all gains, and concluding the path is universally necessary | Retune the competing architecture under the same requirement, or use an information-based impossibility proof. |
+| Removing an internal path, keeping all gains, and concluding the path is universally necessary | To look for a counterexample, try retuning without that path under the same requirement (§5.4). To establish necessity, exclude every permitted alternative without the path (§4.6). |
 | Adding a second sensor without including shared transport and compute load | Recalculate timing and the resulting error under the joint realization. |
 
 ### CAD.5:9 - Consequences
@@ -451,7 +451,7 @@ The cost is explicit modeling and calculation. Exact joint sets can grow too exp
 
 Information matters through distinctions the next action must respect. A measurement can refine an old state while leaving recent disturbances unresolved. Applied-input history makes predictable change available to the controller; it does not create missing information about unpredictable change.
 
-The method therefore joins three constructions: compatible state histories, a sufficient internal update, and a common action with a qualified continuation. The two channels suffice together because the rapid channel restricts a direction whose uncertainty grows too quickly, while the delayed complete channel is sufficient for the slower direction. For the changed task an unobserved direction remains bounded without intervention.
+The method therefore joins three constructions: compatible state histories, a sufficient internal update, and a common action with a qualified continuation. In §5.1 the two channels suffice together because the rapid channel restricts a direction whose uncertainty grows too quickly, while the delayed complete channel is sufficient for the slower direction. Under the relaxed limit in §5.3 the unobserved direction stays within that limit without intervention.
 
 This separates two ideas often discussed together. **Diversity-enabled sweet spots (DeSS)** concern a favorable whole arrangement of components with different limitations under a specified task and resource model. **Internal feedback pathways (IFP)** concern reuse of internal action, prediction or state information in a controller's realization. One does not prove the other; the information and control calculations must establish how the two are connected in the controller under study.
 

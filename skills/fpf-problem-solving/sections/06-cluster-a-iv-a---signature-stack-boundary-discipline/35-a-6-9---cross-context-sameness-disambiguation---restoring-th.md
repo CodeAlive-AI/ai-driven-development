@@ -14,7 +14,7 @@
 
 Use this pattern when umbrella sameness wording could hide which local senses, designation, lane, identifier, scope operation, representation transition, structure relation, or proposed use is current. The trigger starts a dispatch; it does not oblige the author to assert a Bridge or complete a card. Keep wording whose object, meaning and use are already clear.
 
-For a question of correspondence across semantic contexts, test whether a Bridge obtains. To judge its use, ask what must survive in the proposed direction under the stated rule and loss tolerance. Affirm or reject that use when the grounds suffice. Otherwise keep the Bridge and say what remains to establish (F.9 §4.2).
+For a question of correspondence across semantic contexts, test whether a Bridge obtains. If the relation is unresolved, say which meaning or fact is missing. To judge the use of an established Bridge, ask what must survive in the proposed direction under the stated rule and loss tolerance. Affirm or reject that use when the grounds suffice. Otherwise keep the Bridge and say what remains to establish (F.9 §4.2).
 
 ### A.6.9:1 - Problem frame
 
@@ -37,7 +37,7 @@ A.6.9 makes that dispatch visible. It prevents an explanation, mapping witness, 
 
 ### A.6.9:2 - Problem
 
-When an umbrella predicate is used as if it were a complete answer, readers silently choose defaults:
+When an umbrella predicate is offered as a complete answer, check what the context and the applicable rules actually warrant. These further inferences can fail:
 
 * **Symmetry hallucination:** “equivalent” is read as symmetric even when the intended relation is narrower or broader.
 * **Relation-to-use jump:** a true correspondence is treated as sufficient for the requested comparison or substitution.
@@ -53,7 +53,7 @@ These are ontology and inference defects, not merely word-choice defects.
 
 | Force | Pull | Push |
 | --- | --- | --- |
-| Brevity | One word such as “same” is fast. | It hides the object, action, direction, rule, tolerance, and stop. |
+| Brevity | One word such as “same” can refer back to an established match. | Check which object, action, direction, rule, tolerance and stopping point are recoverable in context. |
 | Practical interoperability | Teams want shared labels and reusable mappings. | Shared labels and running code are not semantic identity or proof of a safe use. |
 | Relation versus use | One semantic relation can remain fixed. | Different uses of it can have opposite polarity or different evidence. |
 | Direction | A relation may be symmetric or oriented. | Every proposed use still has its own source-to-receiving direction. |
@@ -83,7 +83,7 @@ For A.6.9, **semantic bounded context** is a Plain practice name for the local i
 
 Open the dispatch when **same**, **identical**, **equivalent**, **align**, **map**, **match**, **correspond**, *treat as*, *reuse*, *share*, *unify*, *canonical source*, *synced*, *normalized*, *one-to-one*, *same ID*, or *mirrors* could hide the current object or action. Apply equivalent triggers in any language.
 
-If the dispatch leaves a semantic-correspondence question, resolve the local senses before deciding whether a Bridge is current. A shared semantic-context projection still exits through ordinary designation. Each candidate endpoint reference must be a `SenseCellAddressRef` resolving one F.17 `SchemeSenseCell`. Keep the cell distinct from each C.2.1 description episteme about it, each F.18 designator, and each address reference. A reference resolves the cell, a designator names it, and a description claims something about it; only the cell fills the Bridge endpoint. A string, system, table, class name, file, context label, card, or identifier may be the source expression or a neighboring evidence object from which that cell is recovered. If a token is metonymic — *the system*, *the model*, *the service*, *that table* — test only governed referents that a plausible intended reader could recover from the local span, then recover the intended local expression and claim. If either endpoint remains unresolved, keep the sentence explanatory and return `unresolved SenseCell endpoint`.
+If the dispatch leaves a semantic-correspondence question, resolve the local senses before deciding whether a Bridge is current. A shared semantic-context projection still exits through ordinary designation. Each candidate endpoint reference must be a `SenseCellAddressRef` resolving one F.17 `SchemeSenseCell`. Keep the cell distinct from each C.2.1 description episteme about it, each F.18 designator, and each address reference. A reference resolves the cell, a designator names it, and a description claims something about it; only the cell fills the Bridge endpoint. A string, system, table, class name, file, context label, card, or identifier may be the source expression or a neighboring evidence object from which that cell is recovered. If a token is metonymic — *the system*, *the model*, *the service*, *that table* — derive the possible referents from the passage and the conventions available to the intended reader. Trace each through its first use (§4). Identify the local expression and claim to the extent those grounds allow. If either endpoint remains unresolved, keep the sentence explanatory and return `unresolved SenseCell endpoint`.
 
 Pin the endpoint reference-scheme and local-sense-claim editions, or an as-of basis, when the correspondence can change with a canon or model edition. `Γ_time` may be used as a compact card label for that basis. It is not a participant. It contributes to profile identity only when it states the profile's applicability or as-of basis.
 
@@ -132,7 +132,7 @@ Only the two endpoint cells fill the direct relation's participant slots. Use co
 
 #### A.6.9:4.3 - Judgement and change
 
-For membership comparisons on a common range, work from the two definitions. Can a case meet both, only the first, only the second? Try satisfying one definition while breaking a condition of the other. To rule a combination out, show why it is impossible throughout that range. Use the actual profile condition for any further claim about meaning. State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
+For a membership comparison, find what each definition classifies. Can both apply to the same subject? Establish the range on which you can test both. If the subjects are merely related, identify that relation before drawing any inference from one classification to the other (§5.1). On a common range, work from the two definitions. Can a case meet both, only the first, only the second? Try satisfying one definition while breaking a condition of the other. To rule a combination out, show why it is impossible throughout that range. Use the actual profile condition for any further claim about meaning. State the F.9 kind warranted by the correspondence or difference at issue: `Equivalence`, `Narrower-than`, `Broader-than`, `Partial-overlap`, `Disjoint`, or one declared cross-family relation kind. The kind settles relation semantics only.
 
 If a Bridge obtains and a use is proposed, judge that use separately:
 
@@ -141,7 +141,7 @@ If a Bridge obtains and a use is proposed, judge that use separately:
 * `Equivalence` is symmetric, but `A -> B` and `B -> A` are different use claims.
 * For inclusion, try two cases the broader rule treats alike. One may meet a narrower condition that the other fails. Membership in the narrower class entails membership in the broader. Established exclusion from the broader excludes from the narrower. Missing evidence establishes neither. Use the direction that preserves the inference the action needs, then check the rule, tolerance and reliance for that use.
 * For a broader-to-narrower use, establish the target conditions required by that use. This may require fresh classification, a bounded use restricted to qualifying cases, or refined cells with a separately tested Bridge. Merely changing a profile cannot make an unsupported use safe.
-* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare acting before and after translating the inputs. For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
+* Type-structure reuse requires a separate claim naming the structural rule and loss tolerance. For each relation you use, check whether its counterpart must hold in the other account. For an operation, compare translating the source result with applying the receiving operation to the translated inputs. Establish that both routes are defined throughout the range claimed. To show that each possible source result remains possible, find a receiving counterpart for each within tolerance. To transfer a guarantee by this comparison, start instead with any result the receiving operation can give. Match it to a covered source result and show that the permitted difference preserves the guarantee. For equivalence of possibilities check both directions. Where a participant must select the result, also show how to secure it on the information available at the choice (§4.1 of A.6.S). For a subtype link, identify what corresponds to each kind and compare the conditions for membership on both sides. Would each instance the receiving subtype admits also meet the receiving supertype's conditions? Check any additional laws that the proposed inference needs. A `CL` number cannot settle this.
 
 `CL` may remain optional evidence shorthand: `0` contradicted, `1` weakly comparable, `2` bounded support with counterexamples, `3` matched stated invariants with no current material counterexample. It is neither profile identity nor a suitability threshold.
 
@@ -166,7 +166,7 @@ When normative or decision-carrying wording leaves its meaning unresolved, expos
 | --- | --- | --- |
 | ordinary same-context designation | “Both expressions designate this local sense.” | Make the common interpretation recoverable; use F.18 only for durable naming. No Bridge is needed. |
 | cross-family semantic interpretation | “Use A to explain B by rule R.” | Test the cross-family Bridge and the separate explanation-use claim. State a non-use restriction only when its independently grounded contrast changes this use. |
-| naming convenience | “Use the label ‘actor’ in this comparison; keep account and customer eligibility distinct.” | Obtaining Bridge plus a C.2.1 claim naming direction, label rule, and zero tolerance for eligibility transfer. |
+| naming convenience | “Use a common heading for the comparison. Keep the original criteria and judgements distinguishable (§5.1).” | For a cross-context semantic use, establish the Bridge and state the direction, label rule and tolerated loss in a C.2.1 claim. |
 | directional substitution | “For calculation X, read A as B by rule R within tolerance T.” | Obtaining Bridge, affirmative claim for `<X,A->B,R,T>`, and current A.10 `pass` or, for a named assurance claim, B.3 `supported-for-use` for X. A proposed reverse use requires its own claim. |
 | type-structure reuse | “Use this row to infer membership of the broader kind only where the receiving rules warrant inclusion and any loss stays within T (§4.3).” | Obtaining Bridge plus a separately warranted structural-use claim. |
 | contrast | “These senses differ in this stated way.” | An obtaining Disjoint or Partial-overlap Bridge can support the contrast. Judge any proposed substitution separately under its rule and tolerance; contrast alone supplies no blanket prohibition. |
@@ -178,7 +178,7 @@ Keep clear same, align or map wording, including in technical prose. Add a non-i
 
 | Trigger | First question | Default route | Stop |
 | --- | --- | --- | --- |
-| “A is the same as B” | Same local sense or relation between distinct senses? | check designation, then F.9 for distinct cross-context senses | no cells or predicate -> explanatory only |
+| “A is the same as B” | What are you identifying or proposing to use in place of what (§4)? | check the relevant identity or designation rule, then use F.9 for a remaining question about distinct cross-context senses | unresolved senses stop that semantic comparison |
 | “Align A and B” | Shared label, comparison, substitution, or structure use? | name the proposed action; test F.9 only if a semantic-correspondence claim remains | mapping score alone establishes neither relation nor use |
 | “Map A to B” | Semantic reading or operational transformation? | operational only: use its defining operation rule, with Work only when performance is claimed; semantic as well: keep code or ETL as potential evidence and test F.9 | code direction is not use suitability |
 | “Same ID/key/one-to-one” | What is equal or one-to-one: identifiers, index targets, a mapping, or local senses? | apply that relation's rule; use A.6.6 when its relation or participants are hidden, and F.9 only for a remaining cross-local semantic claim | collision-free ids do not establish sense identity |
@@ -218,7 +218,7 @@ A selected structure can be described by its four discriminators without inventi
 
 ### A.6.9:5 - Archetypal Grounding
 
-#### A.6.9:5.1 - System archetype: IAM User and CRM Customer
+#### A.6.9:5.1 - Shared heading for IAM User and CRM Customer
 
 The ambiguous sentence is: “An IAM User is the same as a CRM Customer.”
 
@@ -229,7 +229,7 @@ Treat this as a schematic hypothetical illustration. The abbreviated endpoint re
 
 These sketches name the intended scheme editions and sense readings. A full case must still resolve each `<ReferenceScheme by value, LocalExpression, LocalSenseClaim>` value, with `User` and `Customer` as the respective local expressions.
 
-For the illustration, assume that the local meanings share some human cases, while service accounts and prospects provide cases excluded by the opposite reading. These are additional hypothetical premises, not facts recovered from the ambiguous sentence. Profile `P-IAM-CRM-OVERLAP-v2` states the symmetric `Partial-overlap` relation, endpoint readings, overlap and difference conditions, edition basis, truth condition, and required membership evidence. The example additionally stipulates that the profile applies and its predicate is true, and therefore uses `b-iam-crm` as an obtaining Bridge. The profile description lists what a full test needs; it does not supply that test or its evidence.
+First find out what each scheme classifies. If one classifies accounts and the other commercial parties, an account linked to a party does not show common membership. For the heading comparison below, assume both rules classify parties on the same range by eligibility to hold the respective roles. Assume the rules admit some parties under both, some under the first alone and some under the second alone. These premises do not follow from the ambiguous sentence. Profile `P-IAM-CRM-OVERLAP-v2` states the symmetric `Partial-overlap` relation, endpoint readings, overlap and difference conditions, edition basis, truth condition, and required membership evidence. The example additionally stipulates that the profile applies and its predicate is true, and therefore uses `b-iam-crm` as an obtaining Bridge. The profile description lists what a full test needs; it does not supply that test or its evidence.
 
 Now state the use separately. Dashboard team proposes `u-actor-label`: render IAM users as “actors” in a CRM-oriented comparison. Direction `d-iam-crm` is IAM-to-CRM dashboard reading. Rule `r-actor` changes the heading alone. Both eligibility columns keep their own values, including unknowns, and the display still identifies which scheme and criterion each column uses. Tolerance `t-actor` allows the shared label but no eligibility, assignment, workflow, or Work inference. The reader can therefore recover both judgements without inferring either from the other. The C.2.1 claim about `b-iam-crm` is affirmative for `<u-actor-label,d-iam-crm,r-actor,t-actor>`.
 
@@ -239,7 +239,7 @@ An optional actual card may package the Bridge claim, this bounded-use claim, ob
 
 If a later workflow isolates `HumanVerifiedUser` and `VerifiedCustomer`, distinguish a restriction to qualifying cases from a change to the local-sense readings. For a case restriction, retain the existing endpoints and establish the target conditions and bounded-use claim. If a reading changes, identify the changed endpoint and test the resulting Bridge candidate. A stronger use claim over the broad cells cannot make a false relation predicate true or establish an unsupported use.
 
-#### A.6.9:5.2 - Episteme archetype: Person in two knowledge-graph schemes
+#### A.6.9:5.2 - Unresolved inclusion of Person in two knowledge-graph schemes
 
 The sentence is: “Person in KG-A is equivalent to Person in KG-B.” The named readings are `Person-including-fictional` under KG-A v4 and `Person-real-with-external-id` under KG-B v7. Sherlock Holmes illustrates the fictional-person distinction; the external-id rule adds another membership condition. These cues establish neither `Partial-overlap` nor inclusion.
 
@@ -253,7 +253,7 @@ When their basis is supplied, both claims concern the same obtaining Bridge; nei
 
 Consider a hypothetical application with the following independently identified objects. C.2.1 identifies the model episteme edition `NAICS-2022-ClassificationEpisteme` by its ClaimGraph, EntityOfConcern, and effective ReferenceScheme; A.1 independently identifies `IndustryClassificationApplication-7 : U.System`. If availability matters, E.24.PUB separately tests `EpistemePublicationRelation(NAICS-2022-ClassificationEpisteme, ClassificationAudienceDeclaration-2, ClassificationUseDeclaration-5, NAICS-2022-TableExpression, NAICS-2022-PDFCarrier)` together with its expression and expression-bearing occurrences. Identify NAICS-2022-TableExpression independently as the keyed typed classification table, and test its conformance to reusable NAICS-2022-TableForm when that form matters. The episteme, publication occurrence, expression, form, carrier, declarations, and application system keep different identities. Publication establishes availability to the audience and use declarations. Access, adoption, applicability, actual use, performed Work, and any application-side parthood remain claims under their own predicates and facts.
 
-Recover the use branch before selecting structure. The [2022 US NAICS manual](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf#page=21), p. 19, classifies establishments by primary activity. A company can run establishments in different industries. Suppose here that `ClassifiedOrganization-42` is a single establishment. Establish the A.13 basis and independent A.15.1 admission of ClassificationWork-4. This model-use claim additionally consumes assignment-bound attribution: require `HolderSystem(ClassificationAssignment-3)=IndustryClassificationApplication-7`, F.6 `performedUnderAssignment(ClassificationWork-4, ClassificationAssignment-3)`, and the application's actual use of the selected NAICS content during that Work concerning `ClassifiedOrganization-42`; only then may `ModelUseRelation(ClassificationAssignment-3, NAICS-2022-ClassificationEpisteme, ClassificationWork-4, ClassifiedOrganization-42)` obtain. A positive `NAICSClassificationModelUseStructure` additionally requires `ModelApplicabilityRelation(NAICS-2022-ClassificationEpisteme, ClassifiedOrganization-42, ClassificationClaimScope)`, fixed-content coherence with the classification-expression episteme under a declared predicate and ReferenceScheme, applied constraint claims naming the edition and classification distinctions to preserve, and `NAICSClassificationFrame`: “Which NAICS edition and distinctions govern the classification of `ClassifiedOrganization-42` as a complete organization?” Model use comes from the actual-use facts above; any application-system parthood claim requires its own predicate and facts. Without the complete A.1.1/A.22 basis, stop at publication availability or the direct relation that does obtain.
+Recover the use branch before selecting structure. The [2022 US NAICS manual](https://www.census.gov/naics/reference_files_tools/2022_NAICS_Manual.pdf#page=21), p. 19, classifies establishments by primary activity. A company can run establishments in different industries. Suppose here that `ClassifiedOrganization-42` is a single establishment. Establish the A.13 basis and independent A.15.1 admission of ClassificationWork-4. This model-use claim additionally consumes assignment-bound attribution: require `HolderSystem(ClassificationAssignment-3)=IndustryClassificationApplication-7`, F.6 `performedUnderAssignment(ClassificationWork-4, ClassificationAssignment-3)`, and the application's actual use of the selected NAICS content during that Work concerning `ClassifiedOrganization-42`; only then may `ModelUseRelation(ClassificationAssignment-3, NAICS-2022-ClassificationEpisteme, ClassificationWork-4, ClassifiedOrganization-42)` obtain. A positive `NAICSClassificationModelUseStructure` additionally requires `ModelApplicabilityRelation(NAICS-2022-ClassificationEpisteme, ClassifiedOrganization-42, ClassificationClaimScope)`, fixed-content coherence with the classification-expression episteme under a declared predicate and ReferenceScheme, applied constraint claims naming the edition and classification distinctions to preserve, and `NAICSClassificationFrame`: “Which NAICS edition and distinctions govern the classification of `ClassifiedOrganization-42` as a single establishment?” Model use comes from the actual-use facts above; any application-system parthood claim requires its own predicate and facts. Without the complete A.1.1/A.22 basis, stop at publication availability or the direct relation that does obtain.
 
 Treat DDD *Conformist* only as a Plain cue to a proposed directed subject dependency. Preserve the proposed source, target, direction, adoption condition, dependency predicate, update authority, required preserved meaning, permitted loss, claim scope, and standard-edition basis. A positive occurrence would additionally require participant meanings and fillers, its direct relation kind and predicate, obtaining and applicability conditions, occurrence identity and recurrence, all supplied by one compatible direct subject governor. The label, published-language status, table edge, and selected structure may cue or represent the proposal; only a compatible direct subject governor supplies its predicate and occurrence rules. When no such governor is current, return `missing CROSS-LOCALITY-BRIDGE governor`.
 
@@ -263,7 +263,7 @@ An F.9 Bridge may separately obtain between NAICS-side and application-side `Sch
 
 This pattern is biased toward:
 
-* **Explicit action over fluent ambiguity.** It slows only sentences that would otherwise hide what someone will do.
+* **Explicit action over fluent ambiguity.** Expand a phrase where the readings still open lead to different claims, grounds or choices (§4).
 * **Relation-use separation.** One Bridge can support several independently tested uses without becoming a licence.
 * **Locality of meaning.** Scheme and local-sense claims provide the interpretation basis without a reified context bearer.
 * **Evidence humility.** Scores, counterexamples, and invariants inform claims and reliance but do not manufacture relation truth or permission.
@@ -274,7 +274,7 @@ The dispatch stays cheap: same-context designation and other directly governed c
 
 A repaired sentence or boundary statement conforms iff:
 
-1. **Concrete action.** The reader can say what object, comparison, substitution, translation, publication, or other action is at issue.
+1. **Concrete action.** Use the wording and available conventions to identify the object and any intended comparison, substitution, translation, publication or other action. If different readings still fit, check what each warrants at the first use (§4).
 2. **Use the applicable subject rule.** Recover only the reference-scheme, scope, grounding, time, project, viewpoint, representation, structure, subject-relation, identifier, system-role or Work claim actually made. A clear ordinary statement does not require all those neighboring objects.
 3. **Endpoints.** Every Bridge candidate uses two F.17 cell addresses resolving values.
 4. **No context proxy.** Semantic bounded context is the Plain local interpretation basis recovered from the endpoint projection; it is not a project situation, model-use structure, scope, grounding, time, viewpoint, identity, or direct relation participant.
@@ -300,7 +300,7 @@ A repaired sentence or boundary statement conforms iff:
 | --- | --- | --- | --- |
 | `AP-XCTX-1` | Bridge by adjective | *Same* or *aligned* hides relation and action. | Name the action; dispatch it; test F.9 only if semantic correspondence remains. |
 | `AP-XCTX-2` | Scheme difference becomes relation | Two schemes differ, so a Bridge is presumed. | Treat difference as a trigger only; establish the direct predicate. |
-| `AP-XCTX-3` | Profile as use licence | Direction, rule, or tolerated loss is embedded in profile identity. | Move it to the separate C.2.1 bounded-use claim. |
+| `AP-XCTX-3` | Profile as use licence | Use direction, use rule, or tolerated loss is embedded in profile identity. | Move it to the separate C.2.1 bounded-use claim. Keep the relation’s own orientation and truth condition in the profile. |
 | `AP-XCTX-4` | Bridge-alone substitution | An obtaining Bridge is cited as sufficient for a use. | Require the affirmative bounded-use claim and reliance for the same use under §4.2. |
 | `AP-XCTX-5` | Mapping artifact treated as sufficient proof | A lookup, score or successful ETL run is treated as proving the semantic relation or proposed use without the applicable rule. | Assess its content and grounds; test the Bridge predicate and bounded-use claim separately. |
 | `AP-XCTX-6` | String or id becomes endpoint | A word, file, id, or system fills a SenseCell slot. | Resolve the F.17 cell; apply the identifier rule to id claims, using A.6.6 only when the relation or participants remain hidden. |
@@ -328,7 +328,7 @@ A repaired sentence or boundary statement conforms iff:
   * Reviewers must inspect the correspondence rule, tolerated loss, and evidence for the named action.
   * Many “same” claims become only an explanatory comparison or a negative use claim.
 
-**Adoption test (PRAG).** Take one sentence containing *same*, *equivalent*, *align*, or *map*. A practitioner passes when they can name the concrete action and state the truthful result of the selected branch. A non-semantic result uses its concrete predicate or constraint and exits before F.9.
+**Adoption test (PRAG).** Take one sentence containing *same*, *equivalent*, *align*, or *map*. With the recipient’s conventions, trace each supported reading to the action, the applicable branch and the result it warrants. If they differ, retain the distinction or identify the missing grounds. To assess a practitioner’s own use of this method, check their work for that reasoning and result. A non-semantic result uses its concrete predicate or constraint and exits before F.9.
 
 For a semantic-correspondence question, resolve the local senses and decide whether the F.9 branch applies. If it does, recover the cells and profile and say whether the Bridge obtains. Distinguish a false predicate result or an inapplicable case from missing facts or a missing governor. Give separate grounds for each bounded-use claim and any reliance on it. Leave an unsettled proposal open. Name any required authorization or claimed receiving occurrence that remains missing. If the wording prevents recovery, keep it explanatory and name the missing meaning; a complete false test is not missing information.
 

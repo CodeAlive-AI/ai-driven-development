@@ -35,7 +35,7 @@ The comparison must also separate representation from effect. To establish a tra
 
 Establish what each participant needs to know, decide or do. A payer may need to establish whether an obligation is discharged; a recipient may need to allocate a receipt to an invoice. Return the correspondence that answers the question, with its implications for any action the participant must take.
 
-Recover each source statement in its own terms. Check which event leads someone or their system to mark an item “paid”. Compare the stated convention with how this entry arose. An instruction may have been issued, a transfer settled or a particular obligation discharged under an applicable rule. Retain the author, source, intended use and time when those facts affect interpretation. A source's authority matters to the claim for which it is used.
+Recover each source statement in its own terms. Establish what triggers the recorded status under the source convention and what actually triggered this entry (§§5.1–5.2). Retain the author, source, intended use and time when those facts affect interpretation. A source's authority matters to the claim for which it is used.
 
 If a supplied statement is already clear and adequate, use it.
 
@@ -63,7 +63,7 @@ These situations are distinguished by the case facts and meanings, not by a pref
 
 State the subject of each account and, where they concern the same subject, how each account refers to it. Keep the local purpose, participant-relative meaning, effective time and authority or evidence qualification that bears on the required conclusion or action. A short joined explanation can be enough.
 
-For the payer/recipient case, retain that A17 calls transfer T a disbursement by P and B82 calls T a receipt by Q. The shared event description can say that 300 moved from P to Q at the evidenced time. P and Q then apply their supplied conditions to their different administrative decisions.
+Apply each participant’s own rule to the facts the correspondence establishes (§5.1).
 
 Correct a source record only through the source's appropriate authority and procedure. A useful cross-source explanation does not authorize overwriting a participant's account or silently replacing its rule.
 
@@ -71,7 +71,7 @@ Correct a source record only through the source's appropriate authority and proc
 
 If the correspondence and supplied facts answer the receiving question, return the conclusion for that use. Where action follows, use the correspondence under the applicable instruction. Keep the correspondence available for work that depends on it.
 
-When several readings remain possible, work out the answer or permitted actions under each, keeping only combinations consistent with the evidence. Report what all readings support. Where action is needed before clarification, look for a move that works under every remaining reading and protects later obligations (ADM.10 §4.4). If the task still requires an unknown amount, time or effect, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
+For each participant, keep the readings consistent with what they can establish in time. Do the proposed links between records work together? A credit that could answer either of two claims may be assignable to just one. If no account fits, revisit the disputed links, terms and evidence. Otherwise work out the answer or permitted actions under each remaining account. Report what all readings support. Where action is needed before clarification, look for a move that works under every remaining reading and protects later obligations (ADM.10 §4.4). If the task still requires an unknown amount, time or effect, state the exact missing fact and establish it from available evidence or seek it from a source or checker able to supply it. For a disputed institutional condition, apply a governing rule or existing decision that settles it. Return any remaining decision to its competent holder. A technical retry is appropriate only after the state and applicable recovery rule are adequate; a missing settlement confirmation is not a reason to issue a potentially duplicate payment.
 
 The reconciliation can finish with a correspondence plus one bounded unresolved claim.
 
@@ -112,7 +112,7 @@ In another case, two records both show “reference 17”, but the numbers belon
 
 A common representation often adopts the vocabulary of the party that owns the tool. That party's purpose and authority can then appear universal. Ask whose decision each claim supports and which local qualification would be lost by the proposed common wording.
 
-Access can also be asymmetric. One participant may have settlement evidence that another cannot inspect. Preserve the resulting reliance limit and request an adequate permitted source return; apparent silence or lack of access is not itself proof that the event failed.
+Access can also be asymmetric. One participant may have settlement evidence that another cannot inspect. Apply §4.5 to what each party can use. Seek a permitted confirmation if a required conclusion still depends on it. Apparent silence or lack of access is not itself proof that the event failed.
 
 ### ADM.4:7 - Conformance Checklist
 
@@ -122,7 +122,7 @@ For the receiving administrative use, examine whether:
 2. A claimed common identity is supported beyond an ambiguous shared label or reference.
 3. The comparison distinguishes compatible participant-relative meanings, different subjects and incompatible or unresolved claims.
 4. Relevant quantities, times, source meanings and institutional qualifications survive the correspondence.
-5. Each participant can identify what the result supports and what it leaves unresolved.
+5. Applying each participant's rule to the correspondence and evidence available to that participant shows what follows and what remains open.
 6. A needed correction, evidence request or qualified decision reaches the competent source or decision holder.
 
 These questions assess the usable correspondence. A separate claim that an obligation was discharged or an action was permitted still uses its governing conditions.
@@ -145,7 +145,7 @@ The result may remain partial because some meaning, evidence or institutional co
 
 ### ADM.4:10 - Architectural Rationale
 
-The receiving question identifies which correspondence the participants need, whether for a historical account or for an administrative action. Subject identity precedes comparison of participant meanings because a viewpoint label cannot establish that two statements concern the same thing. Institutional consequence follows separately because a common event description cannot determine a rule it does not contain.
+The receiving question identifies which correspondence the participants need, whether for a historical account or for an administrative action. Check which subjects the accounts could concern before treating them as different views of one subject. If identity is still open, compare what follows under each supported reading (§4.5). Institutional consequence follows separately because a common event description cannot determine a rule it does not contain.
 
 Alternatives include full normalization into one account and leaving every source separate. Normalization can be economical when meanings and authority already match. It loses useful content when participant-relative meanings or decision conditions differ. Separate sources can remain adequate when one action needs only one account; a bounded correspondence is worthwhile when a finding or action depends on facts from more than one account.
 

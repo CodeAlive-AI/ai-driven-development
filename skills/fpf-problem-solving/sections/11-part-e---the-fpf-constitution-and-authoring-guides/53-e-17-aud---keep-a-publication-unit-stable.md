@@ -20,7 +20,7 @@ The check helps the team choose one response early: keep the unit as it is, repa
 
 Use `E.17.AUD.LHR` when an overloaded local head is the only defect. A stable unit presenting a bounded comparison calls for `E.17.ID.CR`; an explanation-use problem calls for `E.17.EFP`. If the text is already being used to approve, direct, assign, adjudicate, or support reliance, use the applicable decision, gate, work, evidence, or reliance pattern. In those cases the narrower or neighboring pattern governs the work.
 
-Try the reading in the inference or action the reader needs. Return `stable for current use` when it suffices. Stop the interpretation check there. If a comparison, verification or decision remains due, follow that question. Consult the checks and examples in any useful order.
+Identify the readings supported by the passage and the conventions available to its intended reader. Follow each to the inference or action at issue. Return `stable for current use` when the needed interpretation follows and no supported alternative changes it. Stop the interpretation check there. If a comparison, verification or decision remains due, follow that question. Consult the checks and examples in any useful order.
 
 ### E.17.AUD:2 - Problem
 
@@ -45,7 +45,7 @@ Without a named publication-unit stability discipline:
 
 > Recover the question the unit was meant to answer. Read what it actually asks the reader to understand or do. If the two questions differ, decide what the passage contributes to the original one (C.39.QR:4.1). Name its subject, the move it carries and any boundary that changes the reader’s use. A request confined to identifying what a passage says can end with that reading.
 
-A joint decision may require two subjects and the relation between them. Keep that connection readable. A note assessing agreement between the catalog and checkout must let the reader compare the responses the catalog can return with those checkout can handle. The connected claims can share one short passage or occupy marked sections that the reader can use together. For a scope notice, simply identifying the subjects and the question can suffice.
+For a joint judgement, try answering the reader’s question from the claims about each subject. Could those claims hold and the answer change with how the subjects are related? Where one supplies the other, compare what can reach the recipient with what it can handle in the same circumstances (§4.8). Make the needed relation and its grounds recoverable, or show what is still open. The connected claims can share one short passage or occupy marked sections that the reader can use together. For a scope notice, simply identifying the subjects and the question can suffice.
 
 #### E.17.AUD:4.0 - Plain working terms
 
@@ -102,7 +102,7 @@ Those objects may matter, but mentioning them in the same note, sheet, or screen
 
 **Publication-unit boundary choice.** One subject, one move and a visible boundary with outside work suffice for an ordinary short note. A joint decision can require several subjects and moves in one readable unit. Keep their relation visible in the passage or in marked sections. For example, one section can specify which responses a catalog returns and another can test which of them checkout accepts. Readers need both to judge the interface. Mark the boundary with work, work planning, decisions, gates, reliance claims and neighboring pattern applications. If the unit undertakes one of them, use its governing rule.
 
-Choose the bounded item that carries the claim being made or effect being repaired. Do not choose a smaller boundary merely to hide a downstream overclaim, or a larger one merely to absorb several primary subjects into one unit.
+Start where the reader would use the claim. Work back to what fixes its meaning and force. Which earlier heading, rule, diagram or step supplies a condition? Keep following the reasoning if the reader has to use several sections together. Choose the bounded item that carries the claim being made or effect being repaired. Do not choose a smaller boundary merely to hide a downstream overclaim, or a larger one merely to absorb several primary subjects into one unit.
 
 A table row may be the unit when that row carries the claim; the whole table may be the unit when the table-level caption or comparison frame carries the claim. A dashboard tile, note, card, sheet, or screen block may be the unit only when that bounded item, not the whole carrier or interface, carries the live publication move.
 
@@ -121,13 +121,13 @@ When a wider repair needs these distinctions, use the seven questions to recover
 | 3 | What does the unit assert or ask the reader to do? If it carries linked moves, how do they contribute to the reader’s question? |
 | 4 | What downstream `U.Work`, work planning, decision, gate, or reliance claim remains outside this unit, and is that boundary mainly a neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation? |
 | 5 | Does the present problem call for repair of an overloaded local head, stabilization of the whole unit’s primary subject, bounded comparison, or another neighboring pattern? |
-| 6 | Is the current form label (`note`, `sheet`, `table`, `screen`, and similar ordinary labels) naming only the presentation form, or are readers taking it to change the publication unit under review or the kind of downstream claim or effect they infer? |
+| 6 | What does the form label (`note`, `sheet`, `table`, `screen` or similar) identify under the applicable conventions? Compare the claim and its effect with and without the label. Does a rule attach an effect to issuing that form (§4.6)? |
 | 7 | Does the current interpretation depend on a modeling substrate or rationale to identify the primary subject or carried publication move, and if so is the necessary substrate or rationale published where the reader can recover that subject or move for this unit? |
 
 #### E.17.AUD:4.6 - Choose the next pattern
 
 - If row 5 points to one overloaded local lexical head, apply `Local Head Restoration`.
-- If row 5 shows that readers cannot follow the subjects and moves the unit connects or the boundary with work, planning, decision, gate or reliance, apply `PublicationUnit Primary-Subject Discipline`.
+- If after local repair the unit still leaves open the subjects and moves the unit connects or the boundary with work, planning, decision, gate or reliance, apply `PublicationUnit Primary-Subject Discipline`.
 - If the publication unit is stable enough and its move is bounded comparison over available source publications, apply `E.17.ID.CR ComparativeReviewUnit`.
 - If the main problem is explanation classification over an existing face, apply the neighboring explanation pattern.
 - Check a change of expression, claim content or deliberate coarsening under the applicable `A.6.3` pattern. For retargeting to another EntityOfConcern apply `A.6.4`.
@@ -139,7 +139,7 @@ When a wider repair needs these distinctions, use the seven questions to recover
 Treat ordinary labels such as `note`, `memo`, `sheet`, `table`, `screen`, `review`, and `status` as clues to presentation form. A label alone does not establish the kind of publication unit.
 
 Working rule:
-- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then reread through the next judgement;
+- if one overloaded local lexical head is doing most of the semantic work, repair that local lexical head through `Local Head Restoration`, then follow the meaning through every judgement it affects;
 - if the local lexical head does not explain the instability, keep the publication unit stable in the whole-unit stabilization pattern. Adding another qualifier could hide the shift in interpretation;
 - cleaner or more formal wording cannot make an inadmissible downstream claim, effect, or comparison source relation admissible.
 
@@ -234,9 +234,9 @@ For a manager or operator, this matters in worked slices 5.4 and 5.5: better exp
 
 **Practice, source, alignment, and adoption.** Iba (2021), [How to Write Patterns](https://hillside.net/plop/2021/plopourri/PLoP21_PLOPOURRI_Iba_Methodology4.pdf), and Riehle, Harutyunyan, and Barcomb (2025), [Pattern Discovery and Validation Using Scientific Research Methods](https://doi.org/10.1007/978-3-662-70810-1_6), with the [authors' 2021 preprint](https://arxiv.org/abs/2107.06065), treat pattern writing and validation as requiring recognisable situations, explicit structure, and reviewable reasoning rather than only elegant naming.
 
-`PublicationUnit Stability Discipline` adopts worked slices, recognisable entry cues, and an explicit next-pattern and project-reference boundary, adapts those expectations to publication-unit stability work, and rejects a well-labeled pattern text that offers too little domain content or too little guidance for its reader.
+`PublicationUnit Stability Discipline` asks readers to identify the question, what the passage says about its subject and what follows for that question. Use this to locate the change in meaning before choosing a wording repair, revising the passage or turning to another method (§§4.1–4.6). A well-labelled text can still leave the reader without the reasoning needed to make that choice.
 
-For a reader using the pattern, this matters in the Problem frame and slices 5.1 through 5.5: the pattern should be usable before one has to reconstruct the surrounding rationale from the beginning.
+Try the proposed reading in the inference or action the passage should support. Sections 5.1–5.5 help distinguish a phrase that can be repaired locally from a shift in the question or a claim that needs independent grounds.
 
 **Local stance.** The unit is sufficiently clear for its declared use when readers can recover its primary subject, carried publication move and outside boundary, and apply the neighboring pattern needed by a different problem. This clarity judgement does not itself establish the truth or warrant of its claims.
 
@@ -249,7 +249,7 @@ For a reader using the pattern, this matters in the Problem frame and slices 5.1
 3. **CC-AUD-3 — Outside-work boundary is explicit.**
    The case states what downstream `U.Work`, work planning, decision, gate, or reliance claim remains outside the publication unit under review, including neighboring pattern application, downstream claim or effect, or ongoing engineering-process continuation when that distinction matters.
 4. **CC-AUD-4 — The active repair choice is named.**
-   Try the repaired reading in the reader’s work. Return `stable for current use` if it settles the intended interpretation. Check any further claim on its own grounds. Otherwise identify the remaining problem and the local repair, whole-unit treatment, comparison or other method it calls for.
+   Trace the inference or action under the readings that the repaired text and applicable conventions still allow. Return `stable for current use` if the intended interpretation follows and no supported difference affects that use. Check any further claim on its own grounds. Otherwise identify the remaining problem and the local repair, whole-unit treatment, comparison or other method it calls for.
 5. **CC-AUD-5 - The next pattern and project-reference boundary is explicit.**
    When the problem calls for `Local Head Restoration`, `PublicationUnit Primary-Subject Discipline`, `E.17.ID.CR ComparativeReviewUnit`, an explanation-faithfulness pattern, or a downstream decision, gate, work, or reliance pattern, name the pattern to apply and the exact project object or record when one is needed.
 6. **CC-AUD-6 — Presentation-form labels do not launder publication-unit kind or downstream claim or effect.**

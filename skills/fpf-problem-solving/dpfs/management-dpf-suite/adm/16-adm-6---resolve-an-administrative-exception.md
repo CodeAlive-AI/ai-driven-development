@@ -42,7 +42,7 @@ At the other extreme, every negative answer is sent to a discretionary decision 
 
 State who needed to do what and when. If all you have is a refusal or failed attempt, match the handling steps and their prerequisites to the evidence for this request. Locate the step you cannot yet justify or complete and name the unmet or unresolved condition. Use the existing case facts; reopen ADM.1–ADM.3 only when the requested result, relevant relation or effective time is itself unclear.
 
-Separate what is known from what is missing. “No appointment is effective on this date under the supplied decision” is an established result. “An earlier appointment is claimed but its decision cannot be recovered” is a separate unresolved basis. A provider's failure message may establish that a login attempt failed while leaving institutional permission intact.
+Separate what is known from what is missing. See §5.2. A provider's failure message may establish that a login attempt failed while leaving institutional permission intact.
 
 If the applicable rule already determines the response, apply it. A policy-defined refusal can finish that bounded inquiry and still expose the available correction or challenge route.
 
@@ -62,7 +62,7 @@ Identify the receiving function, the contribution it can supply and the authorit
 
 #### ADM.6:4.3 - Reuse what already resolves the question
 
-First apply a matching rule, adequate evidence or existing authorized decision within its conditions. Confirm the relevant subject, scope and time; a nearby case's answer may concern a different person or action.
+First apply a matching rule, adequate evidence or existing authorized decision within its conditions. Confirm the relevant subject, scope and time; a nearby case's answer may concern a different participant or action.
 
 When more than one legitimate continuation remains, use the applicable decision method to select among them. [OPS.6][OPS] supplies the situated continuation: direct rule or recognition first, a real choice only when alternatives remain, and a bounded probe when the evidence it can provide about the action or its grounds justifies the work.
 
@@ -72,7 +72,7 @@ An authorized exception can permit a bounded action under its actual conditions.
 
 Give the resolver the question, relevant facts, actual conflict or gap, intended use of the answer, and any time condition that changes its usefulness. Use existing evidence references and protect information according to the applicable rules. Avoid forwarding an entire personal file when a narrower account suffices.
 
-State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel. Where delay matters, work back along each route from the result due. Allow time for each successive action and handover. For a reply needed on several routes, find when the reply can still serve them all. Where each route sets a deadline, respect the earliest, checking whether arrival at the limit counts. Check that the people and resources can cover the work together. Check when the reply has to reach the participant, when a permitted fallback would have to start and what to reserve before either choice is due. Agree who will do what if the reply is late or never comes. Check what they will know in time to act. Secure the necessary reservations in time through those who can make them, or report which continuation remains uncertain. Sending alone establishes no commitment.
+State who needs the result and, if further work follows, who is responsible for it. Obtain a usable return arrangement through the existing service channel. Where delay matters, work back along each route from the result due. Allow time for each successive action and handover. For a reply needed on several routes, find when the reply can still serve them all. Where each route sets a deadline, respect the earliest, checking whether arrival at the limit counts. Check that the performers and resources can cover the work together. Check when the reply has to reach the participant, when a permitted fallback would have to start and what to reserve before either choice is due. Agree who will do what if the reply is late or never comes. Check what they will know in time to act. Secure the necessary reservations in time through those who can make them, or report which continuation remains uncertain. Sending alone establishes no commitment.
 
 Independent work can continue when its own permissions and prerequisites hold. A spending-approval question can block booking while a permitted price inquiry proceeds. An unresolved earlier payment effect blocks a potentially duplicate payment, but may leave an evidence inquiry fully permitted.
 
@@ -100,9 +100,7 @@ If the attended route is unavailable too, the handler reports the unavailable ch
 
 #### ADM.6:5.2 - A settled negative and a genuine alternative basis
 
-A request for 25 September cites only an appointment effective on 1 October. The service rule requires an effective appointment at use and prescribes a response explaining the failed condition. ADM.3 supplies the negative temporal result; the handler issues that response. No further eligibility decision is needed for the supplied appointment.
-
-The requester then identifies a different appointment said to begin on 1 September, but the relevant decision and scope are unavailable. The new question goes to its issuing office: does that appointment cover this person, work and requested date? If an adequate existing decision is recovered, use it. If it is not recovered, preserve the gap. The later descriptive record of a valid September appointment would not itself make that appointment begin later.
+Under the rule in ADM.3 §5.1 the October appointment does not cover the September request. Explain that result if the service requires it. A claim about a second appointment needs its own grounds. If the available evidence does not settle it, ask the issuing office to establish the decision, effective date and scope. If the decision cannot be recovered, keep that question open. A later record of an appointment effective in September would not itself make the appointment begin later.
 
 ### ADM.6:6 - Bias-Annotation
 
@@ -112,7 +110,7 @@ A digital route can conceal barriers experienced by people who cannot use that c
 
 ### ADM.6:7 - Conformance Checklist
 
-**Recognition.** The handler can name the blocked action, obstacle, needed contribution and competent destination. A settled result is applied; an unresolved question remains explicit.
+**Recognition.** The handler can name the blocked action, obstacle, needed contribution and either the competent destination or the responsibility still unassigned or unclear. A settled result is applied; an unresolved question remains explicit.
 
 **Assurance for reliance.** Trace the actual response back to its authority or evidence and, where further action follows, to its recipient and prerequisites. Verify that an alternative preserves the relevant conditions, that independent permitted work is not blocked by association, and that a request for resolution has not been reported as the received answer or completed provision.
 

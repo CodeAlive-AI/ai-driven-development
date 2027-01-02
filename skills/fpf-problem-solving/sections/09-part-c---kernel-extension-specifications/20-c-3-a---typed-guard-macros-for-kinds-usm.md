@@ -90,7 +90,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 1. Pin both declaration editions.
 2. Establish output-to-input compatibility in the covariant direction. Use identity or `SubkindOfObtains(k_A, k_B; effectiveReferenceScheme)`. For a bridged flow, establish the §4.1 correspondence from `k_A` to a distinct receiving `k_A'` with its own declaration. Show that the correspondence covers the promised outputs and preserves what B requires of them. Require identity of `k_A'` with `k_B` or `SubkindOfObtains(k_A', k_B; targetReferenceScheme)`.
-3. Require coverage of `TargetSlice`. Intersect essential conditions expressed on that same slice. For successive stages trace what A can deliver from it and check B's conditions on those outcomes ([A.2.6 §7.2](../05-part-a---kernel-architecture-cluster/14-a-2-6---unified-scope-mechanism-test-scope-membership-and-co.md#a2672---serial-composition-intersection)).
+3. Require coverage of `TargetSlice`. Intersect essential conditions expressed on that same slice. For successive stages trace what A can deliver from it and check B's conditions on those outcomes ([A.2.6 §7.2](../05-part-a---kernel-architecture-cluster/14-a-2-6---unified-scope-mechanism-test-scope-membership-and-co.md#a2672---serial-composition--when-to-intersect-and-how-to-trace-successive-stages)).
 4. For each actual output entering B check receiving admissibility. Only if admissible evaluate `J(candidate, k_B, edition_B, receivingSlice)`, using the slice reached at B. Continue only on `true`. Retain the exact refusal ground (§3).
 5. Apply justified bridge consequences to R and check freshness and required policy conditions before allowing use.
 
@@ -98,7 +98,7 @@ When both roles use the same kind and declaration, evaluate once. A record can s
 
 **Could the join lose a result?** A filter can make every forwarded output acceptable by [forwarding nothing](20-c-3-a---typed-guard-macros-for-kinds-usm.md#c3a9---worked-examples-informative) (E3). Start with what is due for each required input. Work back from that result through B to what A must supply and by when. Include rejection, delay and rework. For feasibility exhibit a permitted execution that gets there. For a guarantee, consider each possible outcome at each choice. Which responses can still secure delivery? Where the participant making that choice cannot yet distinguish the outcomes, retain a response available to them that works across those cases. Include the time, authority and means to use it. For several decision makers, check their rules together on the information each will have in time. For simultaneous results, check the joint use of resources ([C.43 §4.3](146-c-43---control-a-process-coordinate-planning-and-correction.md#c4343---construct-possible-continuations-including-conditional-future-actions)). At the first unmet condition return to the choice that could still change it. For acceptance match what was due to what was actually produced (Annex C §C.2).
 
-#### C.3.A:4.4 - “Guard_MaskedUse” — exact “RoleMask” use?
+#### C.3.A:4.4 - Guard_KindUseAdaptation — check a local use of a kind
 
 Use `Guard_KindUseAdaptation` to check a local use of a kind. Earlier accounts called this check `Guard_MaskedUse` and its declaration a `RoleMask`. Check `candidate` under the stated `KindUseAdaptationDeclaration` in `TargetSlice` (C.3.4 §8.4).
 
@@ -143,7 +143,7 @@ If lines quantify over different kinds, normalize through separately justified k
 6. apply only justified scope- and kind-bridge consequences to R and complete required freshness and policy checks; and
 7. make the separate allow/refuse decision.
 
-Use an earlier judgment for the target only when its conditions apply or its result entails the answer under the receiving criterion. Carry out any separately required assessment. For declaration-level use, omit step 5 and complete the use without forming a candidate judgment.
+To check whether a candidate kept a property across a transfer, establish which matches are possible without assuming the property was retained. Could swapping two candidates preserve the matching records yet change the answer? If so, trace the candidate independently of the disputed property (§9, E2). Use an earlier judgment for the target only when its conditions apply or its result entails the answer under the receiving criterion. Carry out any separately required assessment. For declaration-level use, omit step 5 and complete the use without forming a candidate judgment.
 
 ### C.3.A:5 - Evaluation semantics and order (normative)
 
@@ -204,17 +204,17 @@ Use §4.5 for independent lines supporting the same claim. Keep the exact suppor
 
 1. Recover what stopped the use. Distinguish a skipped check from one performed without settling the matter. A check never performed supplies neither `false` nor a judgement of `unknown`.
 2. Follow E-01 under the new terms. Reuse an earlier result only with its applicable grounds. One surviving disqualifier suffices to refuse. Removing one clears only that objection. For a change in which additional properties a candidate must have, see [C.3.4 §5](18-c-3-4---kinduseadaptationdeclaration-tailor-the-use-of-an-ex.md#c345---solution--declaration-correspondence-and-judgment). For a new decision on an old occurrence, seek evidence about that occurrence. A fresh trial can answer a different question.
-3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Take an actual omission if known. Otherwise compare the receiving criterion with what the producer can supply and earlier filters pass. Try a newly eligible case if possible. Also try varying a feature that both the old and new criteria leave open but the producer or a filter restricts. Follow the case to the first step that could keep it out. Check whether the cause still applies. Find who can change the admission rule, selection or production step in time. Make the change within your remit or bring the missing case and its consequences to the person who can decide. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
+3. If responsible for **every** eligible case, look before the old selection too (C.3 §5). Could a case now needed have been refused at entry, filtered out before the guard or impossible for the old producer to offer? Take an actual omission if known. Otherwise compare the receiving criterion with what the producer can supply and earlier filters pass. Try a newly eligible case if possible. Also try varying a feature that both the old and new criteria leave open but the producer or a filter restricts. Follow the case to the first step that could keep it out. Check whether the cause still applies. Find who can change the admission rule, selection or production step in time. Make the change within your remit or bring the missing case and its consequences to whoever can decide. If the producer cannot supply the missing result, work back from what the recipient must be able to accept and by when (§4.3). Who else could supply it, or what input or operation would let this producer do so? Check that they have the means and authority in time. Recheck both the newly admitted cases and the promise to cover the whole receiving domain (§4.3).
 
-For example, a shop examined brake readings only for vehicles fitted with ABS. Removing that condition can leave a newly eligible vehicle without a reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
+A missing report may call for recovering an existing result, arranging a check that was never made or finding a producer that can handle the candidate. Establish where the loss occurred before asking for a repeat (§9, E1).
 
 ### C.3.A:8 - Guard anti-patterns and remedies (informative)
 
 | Anti-pattern | Why it is wrong | Remedy |
 | --- | --- | --- |
 | Widening G to repair kind mismatch | applicability is not typed compatibility | repair the order/bridge/adapter or refuse |
-| Asking whether an unnamed candidate “counts” | hides candidate identity and signature edition | stay at declaration level or name the exact candidate and four inputs |
-| Treating unavailable support as `false` | loss of one reading need not settle the result | Keep a result established on other grounds. Use `unknown` only if unsettled (EA-3). Decide admission separately. |
+| Asking whether an unnamed candidate “counts” | hides candidate identity and signature edition | stay at declaration level or pin the candidate, kind, signature edition and slice. For a tailored use pin the local declaration edition too (§4.4) |
+| Treating unavailable support as `false` | loss of one reading need not settle the result | Keep a result established on other grounds. Use `unknown` only for an admissible candidate whose classification is unsettled (EA-3). If applicability is uncertain, withhold judgement (§3). Decide admission separately. |
 | Treating a local use label as a kind | hides the declaration and constraints | identify the exact declaration edition and check applicability before evaluating `J_kindUse` (§4.4) |
 | Copying source classification through a bridge | bridge evidence is not target truth | establish what the source result warrants under the target declaration for this candidate and slice |
 | Gating on KindAT | the facet is not a guard Characteristic | use the declaration, judgment, scope, evidence, and policy predicates |
@@ -225,6 +225,8 @@ For example, a shop examined brake readings only for vehicles fitted with ABS. R
 **E1 — Same-context braking claim.** A universal policy for `Vehicle` pins `VehicleSignature@v4`; the receiver pins `PassengerCarSignature@v3`. Declaration admission establishes `SubkindOfObtains(PassengerCar, Vehicle; plantVehicleScheme)`.
 
 Applying the policy to VIN-17 evaluates `J(VIN-17, PassengerCar, v3, S-plant)`; on `true`, C.3.1 monotonicity supplies the Vehicle-side consequence needed by the universal claim. If axle data are missing and the remaining facts do not settle this VIN’s classification, the judgement is `unknown` and the guard separately refuses the use.
+
+**Where did the reading go (§7, D5)?** Suppose the shop previously supplied brake readings only for vehicles with ABS. After that restriction is lifted, a newly eligible vehicle may have no reported reading. If the shop recorded readings for all vehicles but forwarded only accepted ones, ask for the omitted results. If it never ran the test, arrange the required examination where still possible. If its rig accepts only vehicles with ABS, changing the report or the guard cannot supply the test.
 
 **E2 — Cross-plant reuse.** An obtaining KindBridge relates source `Vehicle` to target `TransportUnit`; its assertion records a collapse of the EV/ICE distinction for passenger cars (C.3.3 §9.1). The target signature is independently authored.
 
@@ -296,11 +298,11 @@ Use §4.2 from the authority claim to the named local candidate, substituting §
 
 **Age criteria across jurisdictions.** In this example the authority’s `AdultPerson@RegY` threshold is 18 and the hospital’s `AdultPatient` threshold is 21. Apply the age comparison of C.3.3 §9.3 with these local kinds and the dated formulary. For admissible P-44, suppose the bridge preserves age on that date. A source pass on the same date alone leaves the target age condition `unknown`. Refuse a use requiring positive classification. A supported lower bound of 21 would settle that condition.
 
-**GDPR and CCPA.** Two source kinds relate to independently identified product-context kinds through separate bridges/assertions. Each policy has its own jurisdiction/time Scope. For the data item, establish classification under the applicable target criterion. A table of corresponding names leaves differences in membership conditions open.
+**Data policies in two jurisdictions.** Check which policies apply to this use of the data item at this date. Compare each applicable category with the local definition. If two distinct correspondences are needed, justify each separately. The very same item may need two classification judgements even when the table uses one name.
 
 **Product classification and shipping.** Evaluate the product against its category in the target signature edition. The shipping policy uses that judgement together with the particular shipment, destination, intended use and date. Establish the kind correspondence or scope translation where each is needed. If the shipment exceeds the policy’s residual-risk threshold for automatic release, the policy may call for manual review even when the product classification is settled.
 
-**IFRS and US GAAP Lease.** Each authority kind and local corporate kind remains independently identified. The bridge assertion records the short-term-exception loss. Test planning targets boundary candidates under pinned target declarations rather than treating one shared label as truth.
+**Lease exceptions.** A local register omits the lease term. Check the short-term exception against the definitions in force. Can two leases agreeing on the available fields fall on opposite sides of the exception? If so, record that loss for the affected use. If the term affects membership, apply the target definition. If it affects only the obligation, retain the lease classification and check the obligation separately. A bound that puts every possible term on the same side of the cutoff can settle that test. Obtain the term itself if required, or seek further grounds where the answer is still open.
 
 
 
@@ -414,7 +416,7 @@ Both checks can use direct inputs or accessible exact references.
 
 | Anti-pattern | Remedy |
 | --- | --- |
-| one golden case stands for a kind | state the declaration-level claim and plan explicit subkind/boundary coverage |
+| one golden case stands for a kind | state the claim and plan coverage of subkinds and boundaries. Could a failure escape selection, observation or reporting? Establish what carries over to untested cases or limit the claim (§B.3) |
 | a matrix row is treated as classification | name exact candidates and judgments in candidate-bearing cells |
 | “latest data” | pin freshness and time policy |
 | trusted tool substitutes for content support | recover the proof and premises or other support for the claim, including candidate facts when the claim concerns an individual candidate |
@@ -471,7 +473,7 @@ A conforming Method–Work check SHALL:
 5. use exact local use declarations and, where applicable, judgements under them (§4.4) when procedural tailoring is used;
 6. apply any justified bridge consequence to R, then check capability measures, qualification/currentness, and fit as separately governed predicates before deciding entry or acceptance;
 7. for prospective entry, return only the entry disposition for the proposed execution and keep W absent. Account separately for the forecast and any work already done.
-8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to what was due under step 1, including any required input-to-result relation. A check confined to submitted outputs can pass even when a required result is absent (§4.3);
+8. after execution, establish which outputs W actually delivered for these inputs. Before acceptance match them to what was due under step 1, including any required input-to-result relation. For a calculated result, identify the inputs used and recover what the order allows for the required inputs. Where a rule fixes the result, compare with that result or use a valid verification. Where a range or several combinations are allowed, check the delivered values against all the applicable limits together. If the procedure itself is prescribed, establish which rule and version were actually applied and check that they meet that obligation too (§C.4). A check confined to submitted outputs can pass even when a required result is absent (§4.3);
 9. keep W, inputs, outputs, JobSlice, capability, plan, logs, and assertions distinct; and
 10. refuse the affected use when a prerequisite for that entry or acceptance fails or remains unestablished. Preserve the actual finding (E-04).
 
@@ -510,7 +512,7 @@ After execution, actual `W = RiskScoreRun-2026-07-22T10:03Z-884 : U.Work` is ind
 | --- | --- |
 | widening Work scope to hide an input mismatch | repair declaration compatibility, adapter, local use declaration, or bridge; otherwise refuse |
 | calling JobSlice or WorkPlan the work | before execution keep W absent; after execution identify the independently grounded dated W |
-| treating a log or result row as W | keep it distinct from W; when it is a claim-bearing episteme, its content designates W |
+| treating a log or result row as W | check which occurrence, if any, the record identifies. Establish W on its own grounds (§C.2). A row can report a result without identifying the work that produced it |
 | omitting the exact candidate or signature edition | pin all four classification inputs and, for a tailored use, the local use declaration edition (§4.4) |
 | converting unavailable support to `false` | preserve any independently settled result (EA-3). Decide admission separately. |
 | treating bridge or adapter records as target truth | use the target declarations and establish any required candidate judgments on their applicable grounds |

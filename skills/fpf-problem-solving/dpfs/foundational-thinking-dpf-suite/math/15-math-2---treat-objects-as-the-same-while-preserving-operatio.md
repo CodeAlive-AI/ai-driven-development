@@ -202,13 +202,13 @@ A counterexample closes a failed proposed identification. It does not require a 
 
 ### MATH.2:8 - Common Anti-Patterns and How to Avoid Them
 
-**Use a resemblance as if it partitioned the set.** The distance-at-most-one example fails transitivity. Establish the relation being used before computing with its classes.
+**Use a resemblance as if it partitioned the set.** Check reflexivity, symmetry and transitivity (§4.2). To challenge transitivity, look for two objects related through a third but unrelated to each other.
 
-**Check outputs but ignore availability.** In the permission case, the absence of one output is the failure. Include the domain condition when operations are partial.
+**Check outputs but ignore availability.** For a partial operation, test whether changing representatives can turn a permitted application into an unavailable one (§4.3). Where both are defined, compare their output classes too.
 
-**Treat any valid quotient as adequate for every query.** Parity supports addition of classes while losing the numerical sum. Check the value the receiver asks for.
+**Treat any valid quotient as adequate for every query.** Within each relevant class vary the representative. A required exact value must stay fixed. If one acceptable action will do, group the possibilities by all the information available when acting. Seek a common action within each resulting group (§4.5).
 
-**Impose one equation but ignore its consequences under composition.** Identifying `a^2` with the empty path also identifies `a^3` with `a`. Carry the equation through the retained operation, or keep the objects distinct.
+**Impose one equation but ignore its consequences under composition.** Carry the equation through the retained operation (§4.3). With concatenation retained, identifying `a^2` with the empty path also identifies `a^3` with `a`. Keeping the latter two distinct then requires giving up the first identification. If both concatenation and the first identification are required, show which answers the quotient cannot supply (§5.3).
 
 ### MATH.2:9 - Consequences
 

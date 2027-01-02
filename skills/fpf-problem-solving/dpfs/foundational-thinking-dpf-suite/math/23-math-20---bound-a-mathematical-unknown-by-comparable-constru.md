@@ -60,9 +60,9 @@ Choose a construction whose relation to the unknown can be proved with available
 
 Other constructions can use symmetry, a conserved quantity, a norm inequality or a comparison theorem. Select the property that supplies the missing direction. A familiar shape or similar-looking value is a candidate for investigation until that relation is established.
 
-**How can local comparisons bound every path?** For additive path cost assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To raise a whole set excluding s, use the edges entering it. A path attaining the bound proves optimality (§5.1).
+**How can local comparisons bound every path?** For additive costs, use the proposed minima as potentials on the priced vertices. Check that the start has price zero. Every arrow from a priced vertex must lead to a priced vertex, and the rise in price must be at most the cost of that arrow. From the start, follow only arrows with equality and check that you reach every priced vertex ([MATH.1 §4.4](14-math-1---build-a-mathematical-structure-of-composable-paths.md#math144---use-the-path-at-the-needed-level)). To find a bound before we have a row, assign a potential to each vertex. Require each edge cost to be at least the rise in potential along the edge. Summing gives a lower bound `p(t)−p(s)` for every path from s to t because all intermediate values cancel. For a finite graph with nonnegative costs start with zero potentials. The slack of an edge from u to v is its cost minus the rise `p(v)−p(u)`. At a vertex other than s with incoming edges from other vertices, raise its value by at most the smallest slack on those edges. This preserves their inequalities and relaxes outgoing ones. Self-loops are unchanged. To tighten the bound, trace edges with equality backwards from t, marking all vertices reached, including t. If s is marked, a path of such edges attains the bound by cancellation (§5.1). Otherwise a path from s to t would have to enter the marked set. If no edge enters, report that no such path exists. Otherwise every entering edge has positive slack, since equality would have brought its source into the marked set. Raise the whole set by the smallest such slack. Internal differences stay fixed and at least one more vertex can now be marked. Repeat only as far as needed.
 
-**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. For a compatible vector and induced operator norm, `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. For a matrix in the maximum norm, subtract the sum of off-diagonal magnitudes in each row from its diagonal magnitude. If the least difference d is positive, take K=1/d. At an index of largest absolute error, the diagonal contribution outweighs any cancellation by at least d times that error. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
+**What does a small discrepancy buy?** For an invertible linear system `Ax=b` form `r=A xhat−b=A(xhat−x)`. Apply the inverse to get `xhat−x=A⁻¹r`. The induced operator norm bounds the factor by which a matrix can enlarge a vector in the chosen norm. Thus `||A⁻¹||≤K` gives `||xhat−x||≤K||r||`. To bound the largest absolute error in any coordinate, measure both the error and the residual by their largest absolute coordinate. For this vector norm, subtract the sum of off-diagonal magnitudes in each row from its diagonal magnitude. If the least difference d is positive, take K=1/d. At an index of largest absolute error, the diagonal contribution outweighs any cancellation by at least d times that error. Work back from the allowed error to a sufficient residual tolerance. A large K can leave the judgement open even at a small residual.
 
 #### MATH.20:4.3 - Establish the bound over its claimed domain
 
@@ -76,9 +76,9 @@ Where the comparison cannot be established, return the condition that is missing
 
 #### MATH.20:4.4 - Propagate the comparison through the needed operations
 
-For an order-preserving map F, `L≤q≤U` implies `F(L)≤F(q)≤F(U)`. For an order-reversing map, the endpoints exchange roles. Establish the relevant behavior on the admitted domain.
+For an order-preserving map F, `L≤q≤U` implies `F(L)≤F(q)≤F(U)`. For an order-reversing map, the endpoints exchange roles. Establish the relevant behavior on the admitted domain. If neither rule applies, bound the whole image. Where possible, split the domain into pieces on which one rule works, then enclose the union of their images.
 
-For example, multiplication by a nonnegative scalar preserves numerical order, while multiplication by a negative one reverses it. Squaring is increasing on nonnegative inputs; an interval crossing zero needs its minimum and maximum square computed on that interval. From `-2≤x≤1`, the bound is `0≤x²≤4`.
+For example, multiplication by a nonnegative scalar preserves numerical order, while multiplication by a negative one reverses it. Squaring is increasing on nonnegative inputs. On a closed bounded interval crossing zero the smallest square is zero and the largest is the larger endpoint square. Use whichever bound the question needs. From `-2≤x≤1`, the bound is `0≤x²≤4`.
 
 For sets, image and preimage under a fixed function preserve inclusion; complement reverses it in a fixed ambient set. Thus an enclosure can be carried into a subsequent transformation without requiring the original set to be enumerated.
 
@@ -90,7 +90,7 @@ A bound computed with approximate arithmetic must preserve the claimed direction
 
 Inspect where the proof introduces slack. It may enlarge the feasible set, forget a dependency, replace a quantity by a worst-case value, or use one norm for effects that could be bounded separately.
 
-Improve the part that can change the receiving result. For an optimum, try solving the equality conditions of a bound together with the original constraints. To improve a feasible candidate, vary a quantity in the objective and work out which changes to other quantities would keep the candidate feasible (MATH.10 §§4.2–4.3). To strengthen a bound, try sharpening the inequality, splitting the domain, restoring a lost relation or adding a justified premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible.
+Improve the part that can change the receiving result. For an optimum, try solving the equality conditions of a bound together with the original constraints. To improve a feasible candidate, vary a quantity in the objective and work out which changes to other quantities would keep the candidate feasible (MATH.10 §§4.2–4.3). To strengthen a bound, try sharpening the inequality, splitting the domain, restoring a lost relation or adding a justified premise. A bound on a requested component can be enough when a bound on the whole object is costly or impossible. For a consistent real system `Ax=b`, try forming the requested quantity `c^T x` by combining the rows (MMP.12 §4.2). Solve `A^T w=c`. Then the approximation minus the true value is `w^T r` for the residual in §4.2, since `w^T A=c^T`. Multiply each absolute residual bound by the absolute value of its weight and add. This works even for singular A. If no such weights exist, check whether other restrictions still bound changes in the target along directions that A sends to zero.
 
 Check attainability and equality conditions. When a feasible value meets a proved bound in the opposite direction, the optimum is established. When equality conditions conflict, the current bound can remain valid while failing to identify an attainable result. A sequence approaching a bound can establish an infimum or supremum without an attaining object.
 
@@ -136,15 +136,7 @@ Follow edges attaining equality back from t to obtain s-a-b-t. It has length 4, 
 
 #### MATH.20:5.2 - Convert a residual to the error actually requested
 
-Suppose `Ax=b` has an invertible linear map A, and an available approximation is xhat. Define its residual by `r=A xhat-b`. Then
-
-`xhat-x=A⁻¹r`.
-
-If the chosen vector norm and induced operator norm give `||A⁻¹||≤K`, it follows that
-
-`||xhat-x||≤K||r||`.
-
-The bound K is the missing comparison between residual and solution error. It can come from a proved estimate of the inverse action; forming the entire inverse is unnecessary when a cheaper bound is available.
+For an approximation `xhat` to `Ax=b`, §4.2 gives `||xhat−x||≤K||r||` with `r=A xhat−b` and a proved upper bound K on the induced norm of the inverse. How much does the direction of the residual matter when we only have a tolerance on its norm?
 
 For a concrete case, A is diagonal with entries 1 and 0.001, b=(1,1), and xhat=(1,999). Use the maximum absolute coordinate as the vector norm. The inverse scales the coordinates by 1 and 1000, so its operator norm is 1000. The residual is (0,-0.001); the bound on solution error is 1. The actual solution (1,1000) attains that error.
 
@@ -191,11 +183,11 @@ For the comparison being used:
 
 ### MATH.20:8 - Common Anti-Patterns and How to Avoid Them
 
-**One attainable value used as a universal bound in the wrong direction.** A path of length 7 bounds the shortest length from above. The potential inequalities supply the lower bound.
+**One attainable value used as a universal bound in the wrong direction.** A feasible value bounds a minimum from above and a maximum from below. For the opposite bound prove a comparison valid for every feasible candidate (§§4.2–4.3).
 
 **The comparator's optimizer used as an original solution.** The square's maximizing point in :5.3 is outside the disk. Check membership in the original feasible set before using it as a candidate.
 
-**An operation applied without its order conditions.** Squaring an interval crossing zero requires inspecting zero and both endpoints; simply squaring endpoints in their original order gives the wrong enclosure.
+**An operation applied without its order conditions.** Check which endpoint, if either, gives the required bound throughout (§4.4). For endpoints of opposite signs, the larger square gives an upper bound. The smaller square fails as a lower bound because the interval contains zero.
 
 **A discrepancy used as the requested error.** In :5.2 the inverse action amplifies the residual, and singularity removes the full-solution bound. Derive the relation or restrict the requested output.
 

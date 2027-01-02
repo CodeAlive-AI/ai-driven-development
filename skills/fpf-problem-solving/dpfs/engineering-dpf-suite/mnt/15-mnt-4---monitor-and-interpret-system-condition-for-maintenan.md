@@ -55,7 +55,7 @@ Now change only the speed to 1,750 r/min within a second operating point already
 
 In a different branch, the dashboard predicts “30 days remaining” using an assumed steady duty. Operation proposes a materially heavier cycle next week. The forecast cannot settle that use without an applicable relation. The team can still report today's observed condition and the forecast limitation; it need not invent a new life model to give that smaller answer.
 
-At programme scale, a proposed online monitor is compared with the existing periodic inspection by what response each alarm permits. A higher prediction score alone does not answer whether service loss, unnecessary interventions or total effort will improve.
+For the choice between online monitoring and periodic assessment, see MNT.14 §§4–5.
 
 ### MNT.4:6 - Bias-Annotation
 
@@ -85,7 +85,7 @@ Select a new monitoring arrangement by its contribution to the intended maintena
 
 ### MNT.4:11 - SoTA-Echoing
 
-For the question “Does this monitoring arrangement improve the maintenance decision?”, this pattern adapts the consequence-oriented evaluation line in Dadfarnia, Sharp and Herrmann's 2025 review. Against prediction-score-only comparison, the Method uses the alarm-to-action and full-burden reasoning in the Solution and programme example. This accepts the effort of connecting signals to actual maintenance outcomes while allowing an adequate existing interpretation to finish. The review reports results from heterogeneous settings. They establish neither a gain for every maintenance use nor a requirement to run a new study for each one. Reopen when the failure, operating duty, observation process or feasible response changes. See [NIST's publication and source return](https://www.nist.gov/publications/comprehensive-evaluations-condition-monitoring-based-technologies-industrial).
+For the question “Does this monitoring arrangement improve the maintenance decision?”, this pattern adapts the consequence-oriented evaluation line in Dadfarnia, Sharp and Herrmann's 2025 review. Against prediction-score-only comparison, the Method uses the alarm-to-action and full-burden reasoning in §4 and MNT.14 §§4–5. This accepts the effort of connecting signals to actual maintenance outcomes while allowing an adequate existing interpretation to finish. The review reports results from heterogeneous settings. They establish neither a gain for every maintenance use nor a requirement to run a new study for each one. Reopen when the failure, operating duty, observation process or feasible response changes. See [NIST's publication and source return](https://www.nist.gov/publications/comprehensive-evaluations-condition-monitoring-based-technologies-industrial).
 
 ### MNT.4:12 - Relations
 

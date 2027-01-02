@@ -46,7 +46,7 @@ Work back from that use to the region, material or interacting bodies whose beha
 
 Include the preparation, forcing, spatial range and observation interval when they affect that answer. For example, the first moment after switching can include a motion that has already decayed when a later reading is taken. A question about a wave's arrival concerns a propagating disturbance and the wavelengths present in it.
 
-Use the working question to choose adequate resolution. If a bound already determines the choice, recovering a detailed trajectory may add nothing to that choice. C.11.DUA helps when the value of further inquiry is uncertain. B.5.MPC connects the mathematical result and its conditions to the physical question.
+Use the working question to choose adequate resolution. If a bound already determines the choice, recovering a detailed trajectory may add nothing to that choice. C.11.DUA helps when the value of further inquiry is uncertain. B.5.MPC connects the mathematical result and its conditions to the physical question. For a relative tolerance, identify the value the allowance is a fraction of. Compare the discrepancy with that allowance, carrying any uncertainty in the reference value through the comparison (§5.2).
 
 #### PHY.5:4.2 - Locate the interactions and compare their scales
 
@@ -81,7 +81,7 @@ An effective coefficient can be obtained from a more detailed description, exist
 
 Use MMP.9 for the mathematical elimination or retained-state evolution. Keep the physical assumptions that permit the construction alongside its result.
 
-For a rapidly relaxing state, examine its initial departure and response to changing inputs. Replacing it by a steady response is useful when the remaining departure has sufficiently little effect on the requested consequence. The motor calculation below derives that departure instead of assigning it zero at the initial instant.
+For a rapidly relaxing state, examine its initial departure and response to changing inputs. Replacing it by a steady response is useful when the remaining departure has sufficiently little effect on the requested consequence. To obtain the departure, subtract the moving steady response from the actual state and follow the difference through the interaction. For a scalar law `τu′=q−u` with constant positive relaxation time τ and differentiable instantaneous steady value q, the departure `e=u−q` obeys `τe′=−e−τq′`. Use the initial departure and the history of the rate of change of q as the two inputs to this decay equation (MMP.9 §4.2). If q itself depends on the retained motion, justify any bound on its change in the coupled account. Carry the resulting error in the exchange through the balance for the quantity of interest. Early errors can matter even after the departure dies away.
 
 For a spatial or energy expansion, choose the ratio in which the description is expanded and compare the first omitted contribution with the retained ones. To guarantee accuracy bound the whole remainder. The ratio and its powers come from the physical relations. In the chain example, expansion in the small ratio of lattice spacing a to wavelength lambda, or equivalently in `q*a=2*pi*a/lambda`, yields a continuum wave description and its leading correction.
 
@@ -204,7 +204,7 @@ Time-scale separation is especially convenient and can dominate the choice too e
 | Delete a fast part and its coupling together | The motor loses the torque and damping supplied by its adjusting current. | Substitute the part's response into the retained interaction. |
 | Apply the settled response at every instant | The initial current and switching response disappear. | Carry the transient and propagate its effect into the requested output. |
 | Match one propagation speed and assume the other matches | A continuum approximation can misstate the arrival of a wave packet. | Compare the dispersion and the output the disturbance uses. |
-| Replace unresolved motion by its mean | The Brownian particle loses its displacement spread. | Retain the fluctuation contribution when the question uses that distribution. |
+| Replace unresolved motion by its mean | The Brownian particle loses its displacement spread. | Follow fluctuations through to the observable. Retain their contribution if it affects the statistic you need (§4.5). |
 | Use a successful position reduction for a thermodynamic observable | A limiting position process can omit entropy production. | Reduce the observable and its physical exchanges with the dynamics. |
 
 ### PHY.5:9 - Consequences

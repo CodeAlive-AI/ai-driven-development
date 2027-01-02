@@ -30,7 +30,7 @@ These labels are **claim-classification labels for statements**, not MVPK face d
 
 **Statement identifiers (recommended).** Classifiable statements **SHOULD** be given stable IDs with a quadrant prefix: `L-*`, `A-*`, `D-*`, `E-*`. Other sections and views **SHOULD** reference these IDs or the canonical claim locations. A faithful explanation may accompany the reference under §6.1.
 
-**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If this is a readability hazard in your program, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
+**Non-collision note (informative).** The `A-*` prefix here is “Admissibility”, not Part-A numbering and not MVPK’s `AssuranceLane` face designator. If the local notation and context leave more than one of these readings open, prefer an explicit `G-*` (“Gate”) local convention while keeping the quadrant name “Admissibility”. Also avoid introducing single-letter mnemonics for MVPK face designators inside this cluster; spell face designators in full to reduce collisions.
 
 **Atomic claim.** An **atomic claim** is a sentence (or bullet) that performs exactly one logical role and is classifiable under exactly one quadrant. If a sentence mixes roles, it is **not atomic** and **MUST** be split before it can be classified.
 
@@ -64,7 +64,7 @@ A boundary needs a minimal, stable classification that:
 
 | Force                              | Tension                                                                                        |
 | ---------------------------------- | ---------------------------------------------------------------------------------------------- |
-| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Can the reader do both?                        |
+| **Precision vs readability**       | A predicate can make the comparison exact yet leave the reader unable to find the values. An account of the work can identify them yet leave the comparison open. Trace each input to what the reader has when the comparison is due, then apply the predicate to those inputs (§4.4).                        |
 | **Evolvability vs enforceability** | Stable laws should not embed volatile runtime gates; governance needs enforcement hooks. |
 | **Auditability vs simplicity**     | Evidence makes claims adjudicable; evidence also introduces operational design obligations.    |
 | **Local meaning vs reuse**         | Boundaries must be local; reuse must be explicit via IDs and references, not duplicated prose. |
@@ -103,7 +103,7 @@ The quadrants have canonical placements in the boundary stack:
 * **L → Signature layer:** `U.Signature.Laws` (and mechanism‑local semantic laws if present).
 * **A → Admission layer:** keep the condition in its governing rule's canonical source. Mechanism applications use `U.Mechanism.AdmissibilityConditions`; A.21 gates use the applicable profile rule.
 * **D → Deontics & Commitments layer:** atomic claims about a generic prescription or about one separately obtaining individual duty, recommendation-as-duty, prohibition, or commitment. When permission wording is live, §4.5 decides whether its claim also belongs here.
-* **E → Work-Effects & Evidence layer:** truth-conditional claims whose satisfaction requires actual work, evaluation, observation, or produced carriers.
+* **E → Work-Effects & Evidence layer:** reports of occurrences, findings, observed conditions or evidence support (§5.4).
 
 A publication face **MUST NOT** introduce new semantic claims outside this L/A/D/E-classified claim set. **E.17 (MVPK)** enforces this rule for publication faces and their selected profiles.
 
@@ -123,7 +123,7 @@ When [designing behavior at a boundary](../../dpfs/engineering-dpf-suite/syse/23
 
 **For a duty, compare what counts as fulfilment.** Hold the bearer, conditions and time fixed. Could the bearer fulfil the duty as stated in the source yet fall short of what the explanation requires? Could the explanation count something the source rules out? Check in both directions for whole combinations of actions. At each choice compare who can still choose what, by when and on what information ([A.2.3 §4.1.1](../05-part-a---kernel-architecture-cluster/11-a-2-3---u-promisecontent-promised-outcomes-and-acceptance-cr.md#a23411---outcomespec---promised-work-a-state-at-an-agreed-time-or-both)). The same final outcomes can be possible with the choice in different hands. Restore any lost option or restriction. [Try changing who chooses the record](03-a-6-b-boundary-norm-square.md#a6b82---show-1-effect-signature-vs-handler-post2015-effect-systems).
 
-**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first establish that the parties can meet the terms together in every case the agreement must cover. For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](04-a-6-c-contract-unpacking-for-boundaries.md#a6c431---could-everyone-keep-their-promises-and-still-leave-the-recipient-unable-to-decide)). If we need to [restrict the reporting options](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro45---what-agreement-would-let-several-suppliers-choose), who can [make the new terms effective](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro46---can-we-use-the-agreement)? Distinguish a proposed restriction from a duty already in force.
+**Would fulfilment suffice?** Suppose all parties do what they owe. For a guarantee, first show how the parties can meet the terms together across all covered cases. At each commitment, the choice has to work for every case the party making it could still face on the information then available (§4.5). For each combination of reports the recipient might receive, include their other timely evidence. Could two situations still fit that would require different answers? For a choice of action apply §4.5. A failure here can reveal a missing term even when everyone complied ([A.6.C §4.3.1](04-a-6-c-contract-unpacking-for-boundaries.md#a6c431---could-everyone-keep-their-promises-and-still-leave-the-recipient-unable-to-decide)). If we need to [restrict the reporting options](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro45---what-agreement-would-let-several-suppliers-choose), who can [make the new terms effective](11-a-6-ro---choose-which-reporting-options-to-offer-together.md#a6ro46---can-we-use-the-agreement)? Distinguish a proposed restriction from a duty already in force.
 
 **5. Return the text to the reader's work.** Follow the intended interpretation or decision using the explanation. Identify any consequential premise the reader would have to invent, obtain that premise or state the precise unresolved question, and revise the affected connection. Consider a relevant change of condition: show which claim must be reconsidered and which grounds remain usable. Stop when the text supports the assigned understanding or decision with its limits. A later question can require a different selection from the same canonical claims.
 
@@ -201,7 +201,7 @@ Keep that predicate distinct from the episteme carrying the claim.
 
 **Intent.** State one atomic deontic claim. A generic prescription states what one policy or other normative episteme requires; it does not create an individual duty bearer or commitment occurrence. A claim that one actual System or separately governed party has that duty instead cites one separately obtaining A.2.8 `U.Commitment`. When a sentence sounds permissive, use §4.5; only its **Grant or norm** row enters D. Writing the `D-*` sentence alone neither institutes a relation nor establishes compliance.
 
-**Adjudication.** For a generic prescription, inspect the normative source, its applicable rule content, scope, and current edition. For an individual duty, apply A.2.8 to the separately obtaining commitment and its actual basis. The wording alone establishes neither obtaining nor compliance.
+**Adjudication.** For a generic prescription, inspect the normative source, its applicable rule content, scope, and current edition. To decide whether a party owes a duty, apply [A.2.8 §4.5](../05-part-a---kernel-architecture-cluster/16-a-2-8---u-commitment-individual-duties-to-act-or-refrain.md#a2845---assertion-record-and-adjudication) to the proposed undertaking and its instituting conditions. Until the commitment has been identified, state the question or finding about an independently identified subject. Which condition failed or is still unknown? The individual-duty D form below asserts that the duty obtains and requires its actual basis. The wording alone establishes neither obtaining nor compliance.
 
 **Canonical form.** First choose the route. A generic D claim names the normative episteme and the rule content being stated, without inventing an individual bearer.
 
@@ -241,14 +241,14 @@ The assertion states and supports a claim about the relation. Fields, publicatio
 
 #### A.6.B:5.4 — Quadrant E: Work‑Effects & Evidence
 
-**Intent.** State an actual occurrence, evaluated finding, observed condition or evidence-support claim. Settle it from the actual work, evaluation, observation, or carrier conditions required by its predicate.
+**Intent.** State an actual occurrence, evaluated finding, observed condition or evidence-support claim.
 
-**Adjudication.** From actual work, evaluation or observation under the claim’s subject predicate. A record can support that judgment through its evidence relation; its presence alone does not settle the claim.
+**Adjudication.** Establish the facts the subject predicate requires. For an actual change apply A.3.4. For Work, an evaluation or an observation, establish the occurrence that the claim needs. When the claim concerns a record itself, check its existence or the condition asserted of it. For a claim about what the record reports, establish how the record supports that judgement.
 
 **Canonical form.** Write the ordinary result first, then make recoverable only what settles it:
 
 1. the predicate and object that the claim concerns;
-2. the participants, work or evaluation occurrence, scope/window, comparison frame, and other conditions required by that predicate; and
+2. the participants, occurrence (including Work or evaluation when applicable), scope/window, comparison frame, and other conditions required by that predicate; and
 3. the evidence or source-use relation when the receiving use needs that support; identify the supporting carrier only when carrier identity matters to that use. A carrier may support the claim but does not create the work, effect, or finding.
 
 When permission wording is current, use the branch in §4.5 for the occurrence or finding, its failure test, predicate, and subject-pattern locator; do not repeat that subject-question catalogue here.
@@ -263,7 +263,7 @@ When permission wording is current, use the branch in §4.5 for the occurrence o
 
   If the attribution finding questions a premise consumed by Work admission, recheck that premise and the dependent claims. If a duty or commitment is also claimed, express it separately in `D-*`.
 
-**A.7 EntityOfConcern binding.** An `E-*` claim episteme concerns the work effect, evaluated finding, evidence relation, or carrier condition named by its predicate. A record or carrier is a separate object and becomes the concern only when its existence or condition is itself the claim.
+**A.7 EntityOfConcern binding.** An `E-*` claim episteme concerns the occurrence, work effect, observed condition, evaluated finding, evidence relation, or carrier condition named by its predicate. A record or carrier is a separate object and becomes the concern only when its existence or condition is itself the claim.
 
 **Required references.**
 
@@ -319,7 +319,7 @@ When a generic prescription or individual obligation relies on precise term or m
 
 * `D-*` references `L-*` that define the terms or metrics it uses.
 
-Compare what falls under the definition with what the prose covers. Try changing one qualifying fact, including a value at a limit or the condition for an exception. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
+Compare what falls under the definition with what the prose covers. Try a value at a limit or the condition for an exception. Include admissible combinations of changes when comparing coverage in both directions. Would applying the prose instead change who owes what, or what would count as fulfilment? If so, restore the intended meaning (§4.4).
 
 ##### A.6.B:6.2.6 - (A → D/E) Normative or evaluated input to a gate
 
@@ -388,7 +388,7 @@ Guidance (informative):
 
 #### A.6.B:8.1 - Tell (universal rule)
 
-When a rule changes, the reader must be able to find which other claims relied on it. Break each normative statement into claims that can be assessed separately. Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim needs one from another quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
+When a rule changes, the reader must be able to find which other claims relied on it. Separate claims with different jobs, keeping conditions, exceptions and choices attached to the claims they govern (§4.2). Classify each in exactly one quadrant of the Boundary Norm Square. Where a claim materially depends on another, even in the same quadrant, refer to that claim by ID or canonical location. A later change can then be followed across the boundary and its effect checked at the point of use.
 
 #### A.6.B:8.2 - Show #1: Effect signature vs handler (post‑2015 effect systems)
 
@@ -445,12 +445,12 @@ Use this procedure to express the claims selected through §§4.4–4.5.
 * **L** if the claim is **truth‑conditional** and adjudicable *in‑description* (inspection, proof or type validation, or model reasoning **over declared assumptions**): definitions, invariants, typing and well-formedness constraints.
   **Guardrails:** `L-*` MUST NOT (i) use RFC deontic keywords as operators, (ii) encode runtime entry predicates (those are `A-*`), or (iii) assert evidence existence or measurement outcomes (those are `E-*`).
 * **A** if it declares a **gate predicate**: when a named action or application is admitted under its governing rule (“admissible iff …” for a full rule as in §5.2). If entry is ruled out whenever the condition fails, write “admissible only if …”. If the condition secures entry in every covered case, write “admissible if …” (§5.2). State the condition as a predicate; a duty to satisfy or enforce it is a separate D claim.
-  **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) assign responsibility or enforcement (that is `D-*`).
+  **Guardrails:** `A-*` SHOULD be written in predicate form and MUST NOT (i) use RFC deontic keywords as if it were an agent obligation, (ii) claim that evidence carriers exist (that is `E-*`), or (iii) impose a duty to enforce the gate (that is `D-*`). For responsibility, establish the separate relation under §5.3.
   *(Do not confuse this with `Signature.Applicability`: applicability scopes intended meaning and intended use; it is not a runtime entry gate.)*
 * **D** for a generic prescription, individual duty, recommendation-as-duty, prohibition, commitment or entitlement under the **Grant or norm** row in §4.5.
   **Guardrails:** The rule can be stated without inventing an individual relation. Establish the individual duty or permission on its own grounds (§5.3). A system-role kind or assignment can help determine eligibility.
 * **E** if it reports an actual occurrence, evaluated finding, observed condition or evidence support under §5.4. A claim stating the normative content or obtaining duty or entitlement itself follows D; an evaluation or occurrence concerning it has its separate E claim.
-  **Predicate-specific minimum:** name the `E-*` predicate and object, then the actual work, evaluation, or observation, scope/window, comparison frame, and other settling conditions that this predicate needs. Add an evidence or source-use relation when the receiving use needs that support; identify a carrier, schema, viewpoint or consumer only when that item matters to the use.
+  **Predicate-specific minimum:** name the `E-*` predicate and object, then any occurrence (including Work, evaluation or observation), scope/window, comparison frame, and other settling conditions that this predicate needs. Add an evidence or source-use relation when the receiving use needs that support; identify a carrier, schema, viewpoint or consumer only when that item matters to the use.
   **Guardrails:** `E-*` SHOULD NOT use RFC deontic keywords and MUST NOT hide a gate predicate (that is `A-*`). A reference to `D-*` follows §6.4: identify the evidence target or normative evaluation input, then establish the E result under its own predicate.
   *(If the source sentence is “Role SHALL measure, retain, or expose …”, first decide whether it is a generic prescription about a system-role kind or a claim about one actual bearer. Classify either as **D**, but assert an individual commitment only on the second route.)*
 
@@ -487,7 +487,7 @@ exception for L references to A/D/E. Same-quadrant references remain available.
   Bind an individual-duty **D** claim to its actual duty-bearing System or separately governed party and `U.Commitment`; cite an assignment only when the constitutive rule uses it as a ground.
 
   State responsibility and authority, when claimed, through their own admitted direct relations or missing governors. Prefer ID or canonical-location references rather than restating `L-*` or `A-*` content.
-* Bind each **E** claim first to its predicate/object and to the actual work, evaluation, observation, scope/window, comparison frame, and other conditions that settle that predicate. Add a carrier/schema, evidence or source-use relation, viewpoint, and consumer only when a receiving reliance decision depends on them; a claim about a carrier's own existence or condition names the carrier as its object.
+* Bind each **E** claim first to its predicate/object and to any occurrence (including Work, evaluation or observation), scope/window, comparison frame, and other conditions that settle that predicate. Add a carrier/schema, evidence or source-use relation, viewpoint, and consumer only when a receiving reliance decision depends on them; a claim about a carrier's own existence or condition names the carrier as its object.
 
 **Optional drift-control.** Add each L/A/D/E-classified claim verbatim to a Claim Register row (A.6.B:7) with its canonical location and references when this helps maintain faithful faces.
 
@@ -618,7 +618,7 @@ First recover which assertion *ensures* is meant to express. In this constructed
 The boundary relation involves shaft, bushing, datum axis, tolerance class, temperature window, assembly procedure class.
 *(Signature-level arity recovery / slots.)*
 
-**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. Measure as specified and compare the result with that zone. Whether the assembly works in use also depends on whether this test captures the needed behavior. [Test that assumption in the enclosing system](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together).
+**Return to the interpretation question.** The two definitions tell the assembly engineer what to look up. For the shaft and bushing in **L-FIT-02**, obtain the applicable drawing and measurement procedure. Which datum, instrument and tolerance zone apply under **L-FIT-01**? Establish the required temperature and assembly conditions. This identifies what to measure. To assess conformity to this condition, obtain the measurements made as specified and compare the results with that zone. For a claim about performance in use, [check whether this test captures the behaviour needed in the enclosing system](../../dpfs/engineering-dpf-suite/syse/23-syse-2---develop-linked-use-and-system-concepts.md#syse243---develop-the-use-claim-and-candidate-system-concept-together) (A.4 §4).
 
 **Changed question: determine what was established for lot L123.** The author obtains the evaluation rule and the dated measurement facts. The admissible process envelope and actual evaluation connect the geometric meaning to this lot. Their source recovery supplies the next three claims:
 
@@ -676,7 +676,7 @@ With only the draft, ask which approval is claimed and whether the reader needs 
 The separately obtaining coordinator duty is needed for the broader question of who is bound to maintain this arrangement; it is also supplied in the constructed case below.
 
 **L-PRJ-01 (Definition).**
-For this case, the project-entry policy defines `RequiredProjectApproval(project)` as sponsor sign-off on the identified project. Risk-review completion, budget availability and staffing are separate prerequisites.
+For this case, the project-entry policy defines `RequiredProjectApproval(project)` as sponsor sign-off on the identified project. The separate prerequisites here are completion of the risk review, existence of a budget line and staffing of key roles.
 
 **A-PRJ-01 (Gate predicate: stage entry).**
 For starting execution work, `ExecutionAdmissible(project)` holds iff `RequiredProjectApproval(project)` and the required prerequisites are satisfied: risk review completed, budget line exists and key roles staffed.
@@ -716,7 +716,7 @@ A changed budget check returns the reader to the affected admission decision. Th
 * The A.21 gate result is `E-PRJ-01`; its bounded A.10 evidence support is `E-PRJ-02`.
 
 **Plain paragraph:**
-“The sponsor approval defined in **L-PRJ-01** and the separate risk, budget and staffing prerequisites determine whether **A-PRJ-01** holds. Under **D-PRJ-01**, `ProjectCoordinator-A` must keep the approval registry current, retain or make available the evidence in **E-PRJ-02** and refrain from starting execution unless **A-PRJ-01** holds. At snapshot `t`, the current A.21 profile mapped every required check result to `pass`. **E-PRJ-01** records the decision to allow `StartExecution-P` within the stated window. **E-PRJ-02** supplies the evidence for relying on that decision.”
+“The sponsor approval defined in **L-PRJ-01** and the separate risk, budget and staffing prerequisites determine whether **A-PRJ-01** holds. Under **D-PRJ-01**, `ProjectCoordinator-A` must keep the approval registry current, retain or make available the evidence in **E-PRJ-02** and refrain from starting execution unless **A-PRJ-01** holds. At snapshot `t`, the current A.21 profile mapped every required check result to `pass`. **E-PRJ-01** records the decision to allow `StartExecution-P` under this gate within the stated window. Recheck if any prerequisite, the profile, the scope or the window changes. **E-PRJ-02** supplies the evidence for relying on that decision.”
 
 ###### A.6.B:8.4.5.4 - Filled permission case (each sentence classified)
 
@@ -767,17 +767,17 @@ The result records `decisionValue=block`, action consequence “hold `Calibratio
 Select the source claims needed for the receiving question through §4.4. Cite
 claim IDs or canonical locations. For a measurement account, connect the value
 to its definition, conditions and actual basis; for an entry answer, connect the
-entry rule to its evaluated inputs and current decision. Use the broader forms
+entry rule to its evaluated inputs and current decision if the reader needs the outcome. For the rule alone, preserve which conditions are necessary, sufficient or both (§5.2). Use the broader forms
 below when the question also needs the normative arrangement and its evidence.
 Use separate Tech and Plain forms when their readers need them.
 
 ###### A.6.B:8.4.6.1 - Tech register
 
-> “**L-…** defines [term]. **A-…** gives the admission condition for [action]. **D-…** states the prescription or the duty of [actual bearer]. **E-…** reports [observation or evaluation] for `Γ_time=…`. Cite supporting evidence as needed.”
+> “**L-…** defines [term]. **A-…** gives the admission condition for [action]. **D-…** states the prescription, the duty of [actual bearer] or the right of [beneficiary] under [terms]. **E-…** reports [observation or evaluation] for `Γ_time=…`. Cite supporting evidence as needed.”
 
 ###### A.6.B:8.4.6.2 - Plain register
 
-> “By [term] we mean … (**L-…**). To start [action] we need … (**A-…**). The policy requires …, or [bearer] is required to … (**D-…**). In [interval] we observed … (**E-…**).” Add the basis for reliance where needed. Establish any responsibility separately.
+> “By [term] we mean … (**L-…**). Under [rule], [action] is admissible [if / only if / exactly when] … (**A-…**). [Select the wording for each claim.] The policy requires … (**D-…**). [Bearer] must … (**D-…**). Under [terms], [beneficiary] may … (**D-…**). For [interval], [source] reports [observation or evaluation] (**E-…**).” Add the basis for reliance where needed. Establish any responsibility separately.
 
 ### A.6.B:9 — Bias‑Annotation
 
@@ -793,9 +793,9 @@ Scope: **Universal** for boundary descriptions.
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------- |
 | **CC‑A.6.B.1 (Atomicity).**              | A conforming boundary text **SHALL** decompose mixed sentences into **atomic claims** such that each atomic claim belongs to exactly one quadrant **L/A/D/E**.                                                    | Makes L/A/D/E classification unambiguous; prevents mixing claim jobs.       |
 | **CC‑A.6.B.2 (Quadrant classification).** | Each atomic claim **MUST** be classified by its job under §4 and have its own adjudication basis recovered, rather than taking a quadrant from its subject-pattern family. When permission wording is present, the single branch in §4.5 **MUST** select the claim's job before assigning L/A/D/E. | Prevents one pattern catalogue from replacing the square's decision. |
-| **CC‑A.6.B.3 (Form and obtaining constraints).** | `L-*` and `A-*` claims **MUST NOT** use RFC deontic keywords as operators. A generic-prescription `D-*` claim **MUST** name its normative source and applicable rule content without inventing an individual occurrence; an individual-duty `D-*` claim **MUST** name its actual bearer and separately obtaining `U.Commitment`; a permission `D-*` claim **MUST** satisfy §4.5. Claim text alone does not make the claimed relation obtain. Responsibility uses its direct predicate or missing governor. An `E-*` claim **MUST** name the work, evaluation, or observation that settles it and any evidence used for reliance. | Keeps normative content, individual institution, responsibility, and evaluated results distinct. |
+| **CC‑A.6.B.3 (Form and obtaining constraints).** | `L-*` and `A-*` claims **MUST NOT** use RFC deontic keywords as operators. A generic-prescription `D-*` claim **MUST** name its normative source and applicable rule content without inventing an individual occurrence; an individual-duty `D-*` claim **MUST** name its actual bearer and separately obtaining `U.Commitment`; a permission `D-*` claim **MUST** satisfy §4.5. Claim text alone does not make the claimed relation obtain. Responsibility uses its direct predicate or missing governor. An `E-*` claim **MUST** identify the occurrence, finding, observed condition or support relation it reports, what establishes it and any evidence used for reliance. | Keeps normative content, individual institution, responsibility, and evaluated results distinct. |
 | **CC‑A.6.B.4 (Explicit references).** | Where a claim materially depends on another L/A/D/E-classified claim, that dependency **MUST** be expressed by explicit ID or canonical-location reference. An accompanying explanation must preserve the referenced meaning. | Makes the governing claim recoverable across layers and faces. |
-| **CC‑A.6.B.5 (E‑claim adjudicability).** | Each `E-*` claim names its predicate and object plus the actual work, evaluation, or observation, scope/window, comparison frame, and other conditions required to settle that predicate. It adds an evidence or source-use relation when the receiving use needs that support, and identifies a carrier, schema, viewpoint or consumer only when that item matters to the use. | Makes work-effects adjudicable without forcing unrelated carrier apparatus into every result claim. |
+| **CC‑A.6.B.5 (E‑claim adjudicability).** | Each `E-*` claim names its predicate and object plus any occurrence (including Work, evaluation or observation), scope/window, comparison frame, and other conditions required to settle that predicate. It adds an evidence or source-use relation when the receiving use needs that support, and identifies a carrier, schema, viewpoint or consumer only when that item matters to the use. | Makes work-effects adjudicable without forcing unrelated carrier apparatus into every result claim. |
 | **CC‑A.6.B.6 (Gates and laws).**      | Operational admissibility predicates **MUST NOT** appear as `L-*` laws in the signature layer; they **MUST** be `A-*` claims in the canonical source of their governing admission rule.                                                             | Preserves substitution and signature stability.          |
 | **CC‑A.6.B.7 (Dependency grounds).** | `L-*` claims **MUST NOT** reference `A-*`, `D-*`, or `E-*`, except for purely informative notes marked informative. An `A-*` reference to `D-*` or `E-*` **MUST** meet §6.4's input and scope/currentness conditions. An `E-*` reference to `D-*` **MUST** meet §6.4's evidence-target or evaluation-input rule and **MUST NOT** treat the D claim alone as an E result. | Keeps reusable laws stable and makes gate inputs and evaluation grounds explicit. |
 
@@ -803,7 +803,7 @@ Scope: **Universal** for boundary descriptions.
 
 | Anti‑pattern                 | Symptom                                            | Why it fails                                                | Repair (square‑consistent)                                                                  |
 | ---------------------------- | -------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
-| **Gate‑as‑law**              | Preconditions written as “laws”                    | Confuses law and admission condition; breaks substitution | Move to `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism); reference `L-*` terms.                  |
+| **Gate‑as‑law**              | An admission rule presented as a law                    | Confuses law and admission condition; breaks substitution | Use §5.2 to distinguish the scope of a declaration from an entry condition. Put the entry condition in `A-*` in the canonical source of the admission rule (`Mechanism.AdmissibilityConditions` for a mechanism). Reference `L-*` terms.                  |
 | **Deontics in predicates**   | “MUST” inside definitions or gates                 | Confuses governance with truth or admissibility                | Rewrite the definition or gate as `L-*`/`A-*`; add a generic `D-*` prescription or an independently established individual-duty claim when current. |
 | **Unresolved duty bearer** | “The API promises” is used for an individual duty without its actual bearer and commitment | The institutional claim cannot be settled from the interface wording | Recover the policy and generic prescription, or the actual bearer and separately obtaining `U.Commitment` when an individual duty is claimed. Keep measured property (`E-*`) and metric definition (`L-*`) separate; use `A.6.C` when ambiguity changes interpretation or use. |
 | **Unestablished operational-result guarantees** | An asserted p95 result lacks its actual evaluation | The operational-result claim lacks the basis needed to settle it | Use `A.6.C:4.3` when the guarantee's meaning is ambiguous. For an operational result, state the actual Work, evaluation, or observation, predicate and object, scope/window, and result; if that basis is absent, leave the result unestablished. Add A.10 support and a `D-* → E-*` link only when the receiving reliance and duty claims need them. A carrier-existence observation alone does not complete the measured claim. |
@@ -840,7 +840,7 @@ For a small boundary, ordinary atomic prose and its existing contract or policy 
 * **Requires A.7:** identifies each claim's EntityOfConcern separately from the
   episteme carrying it. The concern may itself be a Description episteme or
   publication carrier.
-* **Interacts with MVPK/E.17:** faces are projections that cite L/A/D/E-classified claims and introduce no new semantics. When the permission-word branch is selected, its row names the subject pattern and obtaining or failure test; A.6.B only classifies the statement, and wording or a carrier alone does not make the referenced object obtain.
+* **Interacts with MVPK/E.17:** use the selected publication form to explain and cite the governing L/A/D/E claims. Preserve their meaning in the published expression (§6.1). When the permission-word branch is selected, its row names the subject pattern and obtaining or failure test; A.6.B only classifies the statement, and wording or a carrier alone does not make the referenced object obtain.
 
 ### A.6.B:15a - Probe-coupled boundary claim classification
 
@@ -856,7 +856,7 @@ Action classification:
 1. Copy the boundary sentence being used for a decision.
 2. Split it into its atomic claims before judging it, retaining only the classes
    present in the source: definition or law, runtime admissibility, generic
-   prescription, individual duty or grant, work effect or evaluated result, and any
+   prescription, individual duty or grant, occurrence, work effect, observed condition or evaluated result, and any
    separate evidence-support claim.
 3. Give each atomic claim its quadrant and any identifier required by a later reference.
 4. Apply `A.6.P` when a relation or its participants remain unclear; use `F.18` only when recovered terms
@@ -877,7 +877,7 @@ set must survive reuse or dispute.
 | The term, variable, state, frame, or relation being defined | `L-*` law or definition claim | Definition or invariant, without agent obligation language |
 | The admission condition for using a probe, metric, question, or bridge at the decision point; declaration-level intended-use scope remains in `Signature.Applicability` | `A-*` runtime-admissibility claim | Entry predicate and its required inputs; include failure behavior or a neighboring-pattern continuation when the declared rule or receiving use requires it |
 | What policy prescribes about applying, retaining, exposing, or avoiding overuse of the probe result; or which actual bearer has that individually instituted duty or which rule or grant currently permits the action; and, if separately claimed, who bears responsibility | generic `D-*` prescription or individual `D-*` duty or permission claim; separate direct responsibility claim or missing governor | Normative source and rule content for the generic branch; actual duty bearer and `U.Commitment` for an individual duty; the rule and facts or the grant, beneficiary, action and terms under §4.5; L/A/E claim IDs or canonical locations for material dependencies; responsibility predicate and participants only when that relation independently obtains |
-| The actual work effect or observed before-state or after-state, plus any separate evidence relation or carrier used for reliance | `E-*` work-effect or evaluated-result claim; separate evidence-support claim when current | Predicate and object, actual Work, evaluation, or observation, conditions and window, and result; add evidence support under §5.4 when the receiving use needs it |
+| The actual occurrence, work effect or observed before-state or after-state, plus any separate evidence relation or carrier used for reliance | `E-*` occurrence, observed-condition, work-effect or evaluated-result claim; separate evidence-support claim when current | Predicate and object, any occurrence the predicate requires (including Work, evaluation or observation), conditions and window, and result; add evidence support under §5.4 when the receiving use needs it |
 
 Useful outputs:
 

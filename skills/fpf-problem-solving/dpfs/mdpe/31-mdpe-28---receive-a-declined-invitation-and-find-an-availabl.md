@@ -45,11 +45,11 @@ Follow the rules of the event. For example, NAWCSA:2.1 rules out asking the same
 
 #### MDPE.28:4.2 - Obtain a next action from what is actually available
 
-After disengaging, identify what the answer establishes. “Ren declined this invitation” states the event. “Nobody here wants to perform with me” adds a claim about other people. A reason Ren offered can be reported as Ren’s explanation. Otherwise leave the reason open where the evidence does.
+After disengaging, take the answer as evidence about this invitation. Report a reason the person gave as their account. Leave the reason open where the evidence does. Their answer alone tells you neither what others will choose nor what the rest of the evening holds.
 
-Choose what you want and can currently do. You might listen, take a break, talk with someone who wants company, make another appropriate invitation or leave. Identify any place, means or permission the particular action needs. “Sit in the available chair and listen to the next piece” gives an action a person can take. A different invitation still gives its recipient an independent choice.
+If you want to do something next, look at what you can do where you are, what you can reach and who is willing to join or help. Check access, means and permission when you would act. You can take an available option, change your mind or identify what is missing (§4.3). A further invitation leaves the answer to its recipient.
 
-If the seat is accessible and you are free to use it, the break may already be available. Take it if you want to. A reliable observation or account of your taking the break can establish what you did, and you can decide again afterwards. If a wanted action remains beyond reach, identify what is missing. Disappointment may continue during a perfectly usable break.
+Use observations or an account of the action to establish what happened. You can take that action and still feel disappointed (§5).
 
 #### MDPE.28:4.3 - Find out what help is wanted, available or needed
 
@@ -81,7 +81,7 @@ When the task is learning, agree on the aim with the learner. To establish that 
 
 Alex invites Ren, who says “No, thank you.” Alex replies, “Why? Just one piece.” That response keeps the invitation open. In an agreed role-play, a teacher demonstrates a brief acknowledgement, stepping away from the exchange and leaving Ren free to choose what to do. Alex tries again and ends the invitation.
 
-Alex then says, “That proves the evening is a failure.” The teacher and Alex distinguish Ren’s answer from that wider interpretation. Alex chooses to sit at the edge and listen to one piece. The seat is available, Alex takes the break and still feels disappointed. This establishes a continuation Alex actually used and preserves Alex’s account of the feeling.
+Alex then says, “That proves the evening is a failure.” The teacher and Alex distinguish Ren’s answer from that wider interpretation. Alex chooses to sit at the edge and listen to one piece. The seat is available, Alex takes the break and reports still feeling disappointed. This establishes a continuation Alex actually used and preserves Alex’s account of the feeling.
 
 In another attempt Alex knows the wanted action but stays near Ren rehearsing what to say. Alex wants help leaving the exchange, and a willing friend offers to walk together to the seat. They take the break. Alex could instead decline the offer and choose to stay and listen. If Alex still wants the break and cannot take it, identify what remains unavailable and ask whether Alex wants a different contribution.
 
@@ -125,7 +125,7 @@ Examine whether the chosen action has any place, route or willing help it needs.
 
 ### MDPE.28:11 - SoTA-Echoing
 
-The community guidance in MDPE.27:11 concerns participation. WSDC describes accepting a refusal and offers possible reasons. NAWCSA limits repeated invitations and addresses outward behaviour, including pouting. VLDA preserves voluntary participation. Use Ren’s actual answer for Ren’s stated choice and evidence about Alex’s own experience for Alex’s feelings.
+The community guidance in MDPE.27:11 concerns participation. WSDC describes accepting a refusal and offers possible reasons. NAWCSA limits repeated invitations and addresses outward behaviour, including pouting. VLDA preserves voluntary participation. Use the invited person’s answer to establish their stated choice. To report how the inviter felt, use evidence of the inviter’s own experience (§§4.1–4, 5).
 
 A polite reply followed by an end to the demand can settle the invitation while leaving the inviter without a usable next step. Identify what the person wants, whether the action is available and the contribution it needs. An offered arrangement can be considered with the person. Its use and its effect can then be established on their own evidence.
 

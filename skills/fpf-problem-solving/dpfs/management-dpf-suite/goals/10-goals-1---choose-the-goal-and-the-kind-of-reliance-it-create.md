@@ -7,7 +7,7 @@
 
 **Use this when** you have been asked to choose what to improve or preserve, an assignment needs interpreting, or participants use the same goal words with different expectations. Recover the decision entrusted to you. A recommendation gives its recipient an aim and grounds for adopting it. A decision made under an effective mandate can set the aim. If the aim is already settled, work from its actual terms.
 
-Use an adequate existing goal directly. To frame or revise one, seek access to the work, to people it affects and to whoever can decide its purpose. If access is limited, say which conclusions still need grounds. For an operating target and comparison, use OPS.21. Return here if a wider question about the goal or reliance on it remains.
+Use an adequate existing goal directly. To frame or revise one, seek access to the work, to those it affects and to whoever can decide its purpose. If access is limited, say which conclusions still need grounds. For an operating target and comparison, use OPS.21. Return here if a wider question about the goal or reliance on it remains.
 
 ### GOALS.1:2 - Problem
 
@@ -21,7 +21,7 @@ A goal needs enough stability to orient action and enough revisability to respon
 
 #### GOALS.1:4.1 - Recover the desired condition and its grounds
 
-Use an obligation or an adopted purpose directly where it settles the choice. Otherwise start with the work. If you know the operation or decision, trace an attempt or plan from the inputs to what the user can do afterwards. Compare what each step needs with what actually arrives. If you know only the product, trace where it goes or what operation could use it. Include what the recipient has to add or redo, even on a successful handover. To look for other users, consider the same job with less help, time or access. Find who faces those limits and whether the result would help them. Check a proposed benefit against the work of the people who would receive it. If the contribution itself is still to be found, [STR.5 §4.1](../str/23-str-5---generate-strategic-directions.md#str541---start-from-the-contribution-purpose-and-horizon) offers other ways to look for it.
+Use an obligation or an adopted purpose directly where it settles the choice. Otherwise start with the work. If you know the operation or decision, trace an attempt or plan from the inputs to what the user can do afterwards. Compare what each step needs with what actually arrives. If you know only the product, trace where it goes or what operation could use it. Include what the recipient has to add or redo, even on a successful handover. To look for other users, consider the same job with less help, time or access. Find who faces those limits and whether the result would help them. Check a proposed benefit against what its intended recipients could do with the result. If the contribution itself is still to be found, [STR.5 §4.1](../str/23-str-5---generate-strategic-directions.md#str541---start-from-the-contribution-purpose-and-horizon) offers other ways to look for it.
 
 Keep the local result fixed. Work back from when the user could put the result to use. Check any deadline. Compare the time, access and help each step requires with what the user can secure. Establish what any applicable agreement obliges you to provide. For any shortfall, find who controls the missing provision and what it takes to obtain it in time. When several recipients may rely on the result, identify the combinations of claims the work must support ([§5](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals15---archetypal-grounding)).
 
@@ -56,7 +56,7 @@ The immediate result may be a task, a request for a missing contribution, a boun
 
 #### GOALS.1:4.4 - Make the interpretation usable and revisable
 
-For a proposal, identify which decisions and contributions would make it workable. To put an adopted goal into effect, give those who must act the intended result, its terms and their next action. Which means does the decision put at their disposal? Secure any further contribution or option they need from the people who control it ([§5](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals15---archetypal-grounding)). Seek individual agreement where the decision depends on it. Use an existing assignment or conversation when it suffices.
+For a proposal, identify which decisions and contributions would make it workable. To put an adopted goal into effect, give those who must act the intended result, its terms and their next action. Which means does the decision put at their disposal? Secure any further contribution or option they need from those who control it ([§5](10-goals-1---choose-the-goal-and-the-kind-of-reliance-it-create.md#goals15---archetypal-grounding)). Seek individual agreement where the decision depends on it. Use an existing assignment or conversation when it suffices.
 
 Pass achievement questions to GOALS.2 and joint feasibility to GOALS.3. State what would call for reconsideration: a changed need, a failed assumption about the means, lost provision or altered participation. When you also have to pursue the goal, [try the means against the evidence and the need to intervene (GOALS.12 §4.2)](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1242---choose-a-way-that-can-deliver-substantiate-and-correct-the-result).
 

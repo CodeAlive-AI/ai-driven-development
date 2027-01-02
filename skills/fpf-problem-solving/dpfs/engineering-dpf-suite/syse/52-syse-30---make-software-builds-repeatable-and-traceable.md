@@ -123,7 +123,7 @@ Successful builds on a familiar worker can hide dependence on its local state. A
 | Misuse | Repair |
 | --- | --- |
 | A source commit is treated as the complete build input. | Work back from the output through the steps that produce it (§4.6). For an actual build, use evidence from that run to establish which dependencies each step resolved, which generated inputs it used and the environment conditions that could affect the result (§4.2). Identify what you cannot recover. |
-| Two successful exits are called reproducibility. | Compare the specified outputs under an explicit criterion. |
+| Two successful exits are called reproducibility. | Establish independent build executions with the declared inputs, environment and instructions. Compare the specified outputs byte for byte (§§4.1, 4.4). Retrieving the same finished package twice cannot establish a second build. |
 | A build report names an available version but its bytes cannot be recovered. | Preserve the identified input or state the unavailable reconstruction dependency. |
 | Equal digests are accepted as proof of safe software. | Use the separate behavior and trust questions for the actual artifact. |
 

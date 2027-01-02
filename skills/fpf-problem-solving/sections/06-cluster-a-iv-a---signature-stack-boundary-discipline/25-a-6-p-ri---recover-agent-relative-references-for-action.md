@@ -8,7 +8,7 @@
 
 Use this pattern when an instruction or account depends on who says, reads or acts on it, and copying its words could change the intended object or action. “My left”, “our account”, “here”, “now” and an omitted actor can remain understandable to their originator while becoming ambiguous or misleading for another participant.
 
-The subject is the interpretation and use of such an expression. Find what the expression refers to at the source and what the recipient is to do. Reporting the speaker’s words, reaching the place the speaker meant and following the same rule from another position can require different words (§2). When the recipient must act from their own position, establish the correspondence before deriving the instruction.
+The subject is the interpretation and use of such an expression. Find what the recipient is to do. Which source references does that require you to resolve? Reporting the speaker’s words, reaching the place the speaker meant and following the same rule from another position can require different words (§2). For the same destination, establish how to reach it from the recipient’s position. For the same relative rule, apply it at that position (§4.5).
 
 The first useful result is an interpretable account or instruction for the receiving work, or a specific missing reference or transfer condition. When passing on a report, it can suffice to identify who said what about whom. Another performer may need a different instruction to obtain the same result.
 
@@ -34,7 +34,7 @@ Copied words can refer to a different person, place or occasion for a new recipi
 
 ### A.6.P.RI:4 - Solution
 
-Recover the source reference, establish the receiving purpose, then derive only the interpretation or instruction that those conditions support.
+Try passing the words on unchanged. Where the reading could shift, establish what the recipient must report, achieve or repeat. Recover the source reference to the extent that task requires, then derive only the interpretation or instruction those conditions support.
 
 #### A.6.P.RI:4.1 - Find the expression whose reference matters
 
@@ -46,11 +46,11 @@ Choose the smallest explicit account that removes the consequential ambiguity. A
 
 #### A.6.P.RI:4.2 - Recover the source conditions
 
-Establish the source participant and only the conditions needed to interpret the expression. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
+Establish whose position governs this use (§4.3). Identify the source participant and the original circumstances wherever the required interpretation or attribution depends on them. Direction can depend on orientation; “here” can depend on location; “now” on the time of utterance; “our account” on the organization and account relation.
 
 C.2.1 supplies the distinction between the content and the rules used to designate its objects and interpret its expressions. Use the available records, communication setting or the participant's clarification to recover those values. A timestamp or sender field helps only if it identifies the relevant occurrence or speaker.
 
-Keep unknown conditions visible. Where several interpretations permit the same safe continuation, that continuation may proceed without settling every detail. Where they lead to materially different actions, obtain the missing condition or give the conditional alternatives instead of silently selecting one.
+Keep unknown conditions visible. If one safe continuation serves the task under every interpretation still possible, it can proceed without settling every detail. If none does, or the task calls for identifying the referent itself, obtain the missing condition or give the conditional alternatives.
 
 #### A.6.P.RI:4.3 - Find out what the recipient has to report, achieve or repeat
 
@@ -61,7 +61,7 @@ Ask what the recipient is being asked to do with the source. For example:
 - obtain the same external result through the recipient's own action; or
 - apply the same relative rule afresh to the recipient.
 
-Compare what two people taking turns would have to say or do under the same instruction. The occasion may change as well as the person. For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same person resumes work.
+Compare what two participants taking turns would have to say or do under the same instruction. What changes with the participant, what changes with the occasion, and what depends on both? For example, in “test our designs”, whose designs count? Even with the team settled, does a design it adds tomorrow belong in the test? Replaying yesterday's comparison fixes its candidate list. Testing the team's latest designs can change it even when the same participant resumes work.
 
 A change of performer can also change how to achieve the same result. For example, to move a crate one metre to the speaker's left, a performer facing the speaker may have to move it to their own right. “Repeat the movement to your own left” can reverse the displacement.
 
@@ -85,11 +85,11 @@ Before acting, check what the recipient is authorised to do under the rules that
 
 #### A.6.P.RI:4.6 - Check the difference that could defeat the transfer
 
-Vary one relevant condition, such as orientation or organization. To separate receiver and time effects, change the receiver on the same date, then change the date for the original receiver. Finally check the actual receiver at the time of use. Would the action still serve its purpose? Use a small safe case if needed.
+Vary a condition the reference depends on, such as orientation or organisation. Where possible, compare recipients on the same occasion and occasions for the same recipient. Check joint changes too. Derive what the instruction directs the actual recipient to do at the time of use. Would that serve the purpose (§§4.3–4.5)? Cover every combination claimed. One mismatch can refute the transfer. A small safe trial may help where existing evidence leaves performance in doubt.
 
 If unchanged wording now directs the recipient to the wrong action, check the reference and purpose. If the recipient understands the action but cannot perform it, look for missing capability or support.
 
-Stop once the recipient can proceed or knows which condition blocks the work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
+For the instruction, stop once you have shown how the recipient can proceed with the available means or identified the condition blocking that use. For a claim that the recipient actually understood or acted, look for evidence in the exchange or work. An ordinary clarification can suffice. Keep a written rule when later uses need it.
 
 ### A.6.P.RI:5 - Archetypal Grounding
 
@@ -173,11 +173,11 @@ An interpreter can resolve a reference from the earlier situation, evidence abou
 
 ### A.6.P.RI:11 - SoTA-Echoing
 
-The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. The method recovers the source reference, distinguishes the job of reporting the speaker’s meaning from the jobs of achieving an outcome or repeating a relative rule, and locates the recipient in the account. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
+The practice question is how an explicit shared account becomes usable by an agent whose position differs from its source. First distinguish reporting what the speaker meant, achieving an outcome and repeating a relative rule. Then recover the source reference and the recipient’s position to the extent that the chosen task requires. Its serious alternative is to make all participants explicit and assume that this alone determines the receiving instruction.
 
 **Adapt the distinction between common descriptions and agent-relative use.** [Partridge and colleagues, Ontology then Agentology (2018)](https://biblio.ugent.be/publication/8547739), §§2–4 and Figure 2, distinguish the reusable form of an account from its agent-dependent content and add a link identifying the system itself. This supports the self-identification required in §§4.2 and 4.5. It is a conceptual source, not evidence about human learning or current robot performance.
 
-Section 4.3 adds a choice that self-identification leaves open. In §5.1, a person moving a crate can follow the direction the speaker indicated or move it to their own left. This pattern develops the test for which task the instruction assigns.
+Section 4.3 adds a choice that self-identification leaves open. Read the assignment for what must stay fixed. If the result is fixed, work back to an action that can achieve it from the new position. If the relative rule is fixed, apply it from there and check what result that would give (§5.1).
 
 **Reuse representation and retargeting methods under their own conditions.** A.6.3.RT is sufficient when the receiving use needs only a representation change under already available bindings. A.6.4 is needed when the independently identified EntitiesOfConcern differ.
 

@@ -31,13 +31,13 @@ The aim is to distinguish a usable change from a product regression, a broken te
 
 #### SYSE.31:4.1 - Connect a check to the decision
 
-Identify who needs the answer. Follow the proposed change to a step in the user’s task. Vary what reaches the user there and trace what the user can still do. Involve the people who know that work where possible. Follow the change beyond the caller to anyone who relies on the result or could be affected by it. State any improvement sought and what people must still be able to do or have protected. Vary the timing, load or other circumstances that can put that outcome at risk. Describe what you would observe if the changed system supported the intended use in each case. Check separately what the parties have agreed to accept. When the changed version is available, compare its behaviour with that prediction. A proposed improvement may need a trial with users even when every agreed check passes. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
+Identify who needs the answer. Follow the proposed change to a step in the user’s task. Vary what reaches the user there and trace what the user can still do. Use the task description and records of use. Ask practitioners about steps or effects those sources leave open. Follow the change beyond the caller to anyone who relies on the result or could be affected by it. State the improvement sought, if any. What must each user or affected party still be able to do, and what must remain protected for them? Vary the timing, load or other circumstances that can put that outcome at risk. Describe what you would observe if the changed system supported the intended use in each case. Check separately what the parties have agreed to accept. When the changed version is available, compare its behaviour with that prediction. If all agreed checks can pass while a promised option disappears, compare the promised options with those that satisfy all the restrictions together. For an improvement that depends on what users actually do, look for comparable attempts. Consider a trial where further evidence about that behaviour could change the decision. A test that repeats the implementation's mistaken assumption is not an independent answer to the user question.
 
 Bind each result to the source or artifact actually exercised, relevant configuration, test input and conditions. Distinguish a test description from a completed run. A missing run, lost observation or wrong artifact cannot be reported as a pass.
 
-To choose a check before you know what will fail, ask what someone must still be able to do after the change. Where could two changes together remove that possibility? Establish which restrictions apply to the same use at the same time. Identify what each would leave available. If the user needs one option that satisfies both restrictions, try to find such an option in the combination. If users were promised continued access to particular options, check each of those. An alternative may keep the service operating while leaving a promise unfulfilled.
+To choose a check before you know what will fail, ask what someone must still be able to do after the change. Which changes can take effect together? For each use apply all their restrictions together. If the user needs one working option, look for a choice they can make in time on the information available to them. A different option for each pair of restrictions might leave none for the whole set. If the user may choose later, check that the same preparation leaves each promised option available until then (SYSE.53 §4.5). An alternative may keep the service operating while leaving a promise unfulfilled.
 
-Begin with the checks that distinguish the failures that matter for this decision. When the team still has to settle what behavior to support, take that question to the people who can decide it. Earlier tests can show what previous versions did.
+Begin with the checks that distinguish the failures that matter for this decision. When the team still has to settle what behavior to support, establish who has the authority to decide it and seek their decision. Earlier tests can show what previous versions did.
 
 #### SYSE.31:4.2 - Put feedback where it can change the next action
 
@@ -53,7 +53,7 @@ Retain the tested revision/artifact, inputs, relevant environment and failure ob
 
 Investigate variable outcomes. Shared mutable fixtures, uncontrolled clocks, order dependence and unavailable services can corrupt feedback. A nondeterministic product race is still a product defect; calling a test “flaky” does not settle which object failed.
 
-Control a suspected source of interference and repeat a discriminating case. Change only what the comparison can account for. A rerun may help diagnosis, but a later pass does not erase an earlier failure under supported conditions.
+Control a suspected source of interference and repeat a discriminating case. Change only what the comparison can account for. Before treating the change as a test repair, check that the test can still expose the product failure. Preserve interactions that belong to the test (SYSE.33 §4.4). A rerun may help diagnosis, but a later pass does not erase an earlier failure under supported conditions.
 
 #### SYSE.31:4.4 - Decide who repairs which failure
 
@@ -100,7 +100,7 @@ Measure the interval to an actionable result across all the checks the change ne
 
 #### SYSE.31:4.7 - Verify that the arrangement improves useful feedback
 
-Use evidence from a known passing case, a meaningful failing change and a failure of the feedback mechanism. Exercise any missing case. Check that the responsible participants or systems can distinguish the outcomes and recover the tested subject. Inspect late-discovered defects: did the arrangement omit a needed question, use the wrong conditions, or fail to deliver its result in time?
+Use evidence from a known passing case, a meaningful failing change and a failure of the feedback mechanism. Trace the identity of the tested subject and the feedback each responsible participant or system receives. If a product failure and a broken check can give the same report, find what else lets the recipient tell them apart in time. Exercise cases still needed to establish actual behaviour or required by the test programme. Inspect late-discovered defects: did the arrangement omit a needed question, use the wrong conditions, or fail to deliver its result in time?
 
 Return the checks, the questions and conditions they cover, any missing evidence and how each failure will be handled, including who can act and which use must wait. Compare when the old and proposed checks expose and help repair comparable faults, including faults first seen in use. Follow changes that received no answer in time too. If the mix of changes or repair resources also changed, separate their effects or limit the claim about the new checks.
 
@@ -120,7 +120,7 @@ The next example illustrates how to choose a test of the combined change. The se
 | B combined with already integrated A | 8..5 | The invariant fails despite no textual merge conflict. |
 | Withdraw B while retaining A | 8..10 | The rebuilt integrated result passes the invariant again. |
 
-Testing B against the current mainline would stop B before integration. If the team used stale branch results, the post-integration check finds the empty range and blocks qualification of the combined result. In this example the application team has authority to withdraw B and verifies the restored range. The restored revision again admits weights from 8 through 10 kg. Ask the people who set the service terms which weights customers are entitled to send before trying a new combination.
+Testing B against the current mainline would stop B before integration. If the team used stale branch results, the post-integration check finds the empty range and blocks qualification of the combined result. In this example the application team has authority to withdraw B and verifies the restored range. The restored revision again admits weights from 8 through 10 kg. Before trying a new combination, compare that range with the weights the service terms entitle customers to send. Take any gap or conflict in those terms to the parties entitled to settle it.
 
 Change the offer. Suppose the service carries only standard packs of 2, 5 and 10 kg. Limits of 6 and 9 kg pass the comparison, but none of those packs fits. Check the list against both limits. If customers were promised the 5 kg pack, the restored range of 8 through 10 kg would also fail that promise. In that case test the 5 kg pack explicitly and recover a range that includes it. Derive the check from the choices the service is meant to preserve.
 
@@ -146,8 +146,8 @@ Teams can optimize the measured feedback time by excluding slow but necessary qu
 | Misuse | Repair |
 | --- | --- |
 | Rerun until green. | Keep the failure and its conditions. For varying outcomes, compare inputs, order, timing and shared state. Where a difference could explain the failure, try varying it under otherwise comparable conditions (§4.3). Explain what the evidence establishes and what remains open. |
-| Delete the slowest test to meet a time target. | Recover the claim it answered and retain an adequate result or explicit limitation. |
-| Two green branches imply a green mainline. | Exercise the current combined revision and restore it when the integration fails. |
+| Delete the slowest test to meet a time target. | Find what the test establishes and who depends on it. Keep any agreed check unless the agreement changes. Where evidence is missing, leave the affected conclusion open (§4.6). |
+| Two green branches imply a green mainline. | Check the current combination. Reuse qualified results for that combination and run the missing checks. If integration fails, restore a usable mainline and verify it (§4.5). |
 | Infrastructure failure is reported as product success because no assertion failed. | Mark the product observation missing and repair the feedback mechanism. |
 
 ### SYSE.31:9 - Consequences

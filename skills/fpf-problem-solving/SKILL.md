@@ -177,7 +177,7 @@ citations and editions, and `library/CHANGELOG.md` for upstream changes.
 ## Attribution and license
 
 Adapted from the *FPF Library* by Anatoly Levenchuk ([ailev/FPF](https://github.com/ailev/FPF), upstream
-commit `6a375bdab676e8d89d906c3377cf0b31203b27ba`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
+commit `9524ab2d1c42fb2b6c297191a2ceb2d44d37b96b`), licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/):
 split into section files with generated indexes and local links; routing and an extended Map C based on
 Anatoly Levenchuk's cheatsheet added. Not endorsed by the FPF author. Full
 notice and the list of changes: [README.md](README.md#license). Skill packaging and scripts: MIT.

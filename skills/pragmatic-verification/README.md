@@ -35,12 +35,16 @@ the same across languages and tools.
    of a seeded fault, what a whole cut list would lose without a re-run, and what a named
    witness does not run or detect. `thanos_gate.py` checks the workers' records: a verdict for
    every case, quotes that exist, witnesses that are not cut themselves.
+5. **Faster checks that stay honest.** The agent finds where the wait goes, removes repeated work,
+   splits the longest item, runs side by side and only then adds cores. It knows when a larger
+   machine costs the same per run, and how to notice a quick green run that checked nothing.
 
 ## When to use it
 
 - Planning or building a new feature.
 - Fixing a bug: a regression test that is shown to fail on the old defect.
 - Repairing failing, flaky or slow tests.
+- Making a slow suite, gate or CI run faster, and choosing machines for it.
 - Cutting a bloated suite down: say "Thanos" or ask to purge the project's tests.
 - Reviewing tests someone (or some agent) wrote.
 - Deciding whether the evidence is enough to call a task done.
@@ -65,7 +69,9 @@ pragmatic-verification/
     ├── test-quality.md          oracles, self-confirming and weak tests, TDD in its place
     ├── ui-automation.md         permanent component, browser and e2e tests
     ├── exploratory-qa.md        passes through the running product
-    ├── flaky-and-brittle.md     intermittent tests, quarantine, slow suites
+    ├── flaky-and-brittle.md     intermittent and brittle tests, quarantine
+    ├── faster-checks.md         speeding checks up: measuring, splitting, parallel runs, selection
+    ├── verification-infrastructure.md machines and their price, queues, builds, caches
     ├── evidence-and-closeout.md when to stop, review findings, the final report
     ├── suite-audit.md           auditing a project's tests and gates
     ├── suite-audit-worker.md    the brief for audit workers

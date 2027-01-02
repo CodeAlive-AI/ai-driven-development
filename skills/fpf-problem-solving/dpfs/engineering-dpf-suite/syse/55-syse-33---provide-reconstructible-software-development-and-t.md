@@ -81,7 +81,7 @@ Follow one input to the result the test must establish and then to the observati
 
 When several tests need the same conditions, make them available as a supported environment profile. State what the tests can establish there. Derive profiles from shared configuration where feasible and retain the differences that affect the conclusion. Compare the cost of one environment for all the tests with the risk that differences between environments invalidate a comparison.
 
-Treat reconstruction as convergence from a known starting condition. Establish how the mechanism identifies an existing resource, inspects its actual state and chooses create, change, leave, or stop. Declarative desired state is useful only when those operations are supported for the relevant resource and state. A tool's state record can help associate resources with requests, but it is not the resource itself. If the record is lost while the resource survives, recover that association before creating another resource with the same business purpose.
+Treat reconstruction as convergence from a known starting condition. Establish how the mechanism identifies an existing resource, inspects its actual state and chooses create, change, leave, or stop. For a claim that the procedure will finish, trace each possible next state. For a fixed target keep the facts that determine which continuations are possible, including pending requests, waits, retries, failures and interference. In a finite diagram of those states, can any run stop or stall short of readiness? Can it reach a cycle without first reaching readiness, and stay short of readiness around that cycle? Excluding stops, stalls and such cycles guarantees arrival. In a finite diagram an endless run would have to visit some state twice, tracing a cycle between visits. To infer possible failure from a cycle, establish that its steps can repeat indefinitely under the actual scheduling rules. If the diagram allows extra paths, check whether the suspected failure can really occur. Check any deadline separately. Declarative desired state is useful only when those operations are supported for the relevant resource and state. A tool's state record can help associate resources with requests, but it is not the resource itself. If the record is lost while the resource survives, recover that association before creating another resource with the same business purpose.
 
 Choose how to handle drift. Replacing a disposable worker is often simpler than understanding every manual change it accumulated. A shared stateful dependency may require an in-place repair that retains information and service continuity. Reconcile only the resources the mechanism is authorized and responsible for managing. When emergency work deliberately changes a managed value, either adopt the new intended value through the supported change path or restore the former value after mitigation; two competing controllers must not keep undoing one another. Continuing reconciliation adds value when ongoing drift matters; an observed one-shot construction is sufficient for many short-lived tests.
 
@@ -135,10 +135,10 @@ A familiar workstation can become an accidental standard, while a production-lik
 
 | Misuse | Repair |
 | --- | --- |
-| Clone the one working machine indefinitely. | Recover required conditions and exercise a clean construction. |
+| Clone the one working machine indefinitely. | Trace the task to the conditions it needs (§4.6). Use qualified evidence from a matching clean construction or perform one if still needed or owed (§4.5). |
 | Declare the environment in Git and report it ready. | Establish the required state and its use from applicable evidence. Run the named task when its performance was ordered or its result is needed to settle readiness. |
-| Treat infrastructure recreation as data restoration. | Obtain and exercise the separate information-recovery procedure. |
-| Retry all creation after timeout. | Recover partial effects and repeat only qualified operations. |
+| Treat infrastructure recreation as data restoration. | Identify the information the task needs. Check whether the recovery procedure can restore it. For a claim of actual restoration, compare the recovered state with what the task requires. Run the procedure if still needed or owed (§§4.2, 4.5–6). |
+| Retry all creation after timeout. | Retry only if permitted and qualified for every state still possible, including effects still to come. Otherwise establish the relevant effects and reassess, or hold that step (§4.5). |
 
 ### SYSE.33:9 - Consequences
 
@@ -146,7 +146,7 @@ Reconstructible environments can reduce hidden dependencies and make failures ea
 
 ### SYSE.33:10 - Rationale
 
-Readiness depends on conditions available for the task. Separate the desired configuration, resources observed in use and information that must survive reconstruction. Use the representative task result to establish usability, or identify the missing prerequisite. For a claim that prior information has been restored, compare the recovered state with what the task requires.
+Readiness depends on conditions available for the task. Separate the desired configuration, resources observed in use and information that must survive reconstruction. Check whether the evidence for the provision covers the task (§4.5). Use a representative execution where needed or owed and identify any missing prerequisite. For a claim that prior information has been restored, compare the recovered state with what the task requires.
 
 ### SYSE.33:11 - SoTA-Echoing
 

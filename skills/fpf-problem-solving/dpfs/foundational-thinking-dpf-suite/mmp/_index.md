@@ -22,7 +22,7 @@ To cite this edition: Anatoly Levenchuk, *Mathematical Modeling DPF*, [FPF Libra
 
 | Unit | Title | Use |
 | --- | --- | --- |
-| Readme | [Mathematical Modeling - Readme](_index.md#mathematical-modeling---readme) | Follow worked connections between modeling methods. |
+| Readme | [Mathematical Modeling - Readme](_index.md#mathematical-modeling---readme) | Start with the question, even before choosing variables. Follow how one modeling result supplies the next operation. |
 | Architectural Reference | [Mathematical Modeling DPF Architectural Reference](_index.md#mathematical-modeling-dpf-architectural-reference) | Understand the connected methods, their rationale, sources and limits. |
 | MMP.Reference:1 | [Problem frame - Make a mathematical question useful](01-mmp-reference-1---problem-frame---make-a-mathematical-questi.md) |  |
 | MMP.Reference:2 | [Problem and forces - Choose what the model must retain](02-mmp-reference-2---problem-and-forces---choose-what-the-model.md) |  |
@@ -106,7 +106,7 @@ Use an adequate model, theorem or argument where its premises hold. Which choice
 You can ask an assisting agent: “Explain the result and give feedback in the language of my work, without framework jargon.”
 
 
-If a composed physical model cannot continue after a diode switches or a rope becomes taut, use [MMP.20](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md). Start with the old and new equations and the values inherited at the event. Obtain a consistent next state and computable segment, or identify what prevents continuation, such as a missing law or incompatible constraints. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
+If the active constraints of a coupled physical model change, check whether the state reached at the event satisfies the new equations. When the continuation is in doubt, use [MMP.20](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md). Start with the old and new equations and the values inherited at the event. Obtain a consistent next state and computable segment, or identify what prevents continuation, such as a missing law or incompatible constraints. Its circuit and rope examples include executable code and show what changes when the impact law or event changes.
 
 ### MMP-OBSERVATION-TO-ACTION - Turn an observing model into a workable instruction
 
@@ -192,7 +192,7 @@ To apply the bound to another population or physical decay process, establish th
 
 **4. Recover the comparison if the question changes.** A later inquiry may ask which cases would have benefited from the other response, rather than which response minimizes future expected loss. [MMP.19](21-mmp-19---construct-and-bound-a-mathematical-counterfactual-c.md) constructs the relation between a case's alternative responses. For an observed case, MMP.7 and MMP.13 first recover what its factual record implies about the underlying conditions; C.28.MR then changes the mechanism while retaining that case information.
 
-Check what the available laws determine. In MMP.19:5.2, two models have identical action-specific success probabilities and identical randomized records, but give different answers about the same observed case under the other action. MMP.19 returns that ambiguity; a feasible observation is considered through MMP.16 only if it could resolve a useful distinction. Returning to the future expected-outcome criterion can make the unresolved same-case relation irrelevant. The earlier choice is then usable without that extra inquiry.
+Check what the available laws determine. In MMP.19:5.2, two models have the same success probability for each action and give every action–outcome pair the same probability under fair random assignment. Yet for a case observed to succeed under action 1, they give different probabilities of success under action 0. MMP.19 returns that ambiguity; a feasible observation is considered through MMP.16 only if it could resolve a useful distinction. Returning to the future expected-outcome criterion can make the unresolved same-case relation irrelevant. When the expected outcomes already settle the choice, no such inquiry is needed for it.
 
 The connection can stop at a sufficient existing choice. The needed comparison determines whether to construct a report, a continuing instruction or a same-case counterfactual.
 
@@ -279,7 +279,7 @@ A change of question can change what the two models must exchange. Suppose the r
 - **Situation:** A request can be left unassigned or assigned option 0 or 1. The data format uses a presence bit and an option bit.
 - **Question:** Does counting the records count the intended assignments?
 - **First useful result or blocker:** A representation with three possibilities per request, or weights that correct duplicate representations. When the presence bit is zero, either option bit denotes the same absent assignment.
-- **Start with:** [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md), especially :5.2. Construct a valid representation, then determine whether its multiplicities preserve the requested count or sampling law.
+- **Start with:** [MMP.10 - Construct and Revise a Mathematical Constraint Formulation](12-mmp-10---construct-and-revise-a-mathematical-constraint-form.md), §4.3 (worked case in §5.2). For records that each represent one object, check that every intended object is covered. Add the weights of the records for each object and compare with its required weight. For counting, give each object unit weight.
 - **Stop or return:** Use a sufficient count or representation. Reopen the translation when requirements or the requested operation change; a representation adequate for finding an assignment can still distort counting.
 
 ---
@@ -312,7 +312,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 ### B. Infer, distinguish and revise
 
-- [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) (223 lines)
+- [MMP.7 - Construct a Probability Model of the Recorded Data](16-mmp-7---construct-a-probability-model-of-the-recorded-data.md) (227 lines)
 - [MMP.12 - Formulate an Inverse Problem and Choose Whether and How to Use Regularization](17-mmp-12---formulate-an-inverse-problem-and-choose-whether-and.md) (283 lines)
 - [MMP.13 - Infer Unknowns Statistically under a Stated Observation Model](18-mmp-13---infer-unknowns-statistically-under-a-stated-observa.md) (292 lines)
 - [MMP.14 - Find and Repair a Mathematical Model's Failed Predictions](19-mmp-14---find-and-repair-a-mathematical-model-s-failed-predi.md) (281 lines)
@@ -325,7 +325,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 - [MMP.9 - Derive a Reduced Mathematical Model of State Evolution](23-mmp-9---derive-a-reduced-mathematical-model-of-state-evoluti.md) (276 lines)
 - [MMP.17 - Construct a Surrogate for Selected Model Responses](24-mmp-17---construct-a-surrogate-for-selected-model-responses.md) (274 lines)
 - [MMP.18 - Couple Models with Compatible Exchanges and Scales](25-mmp-18---couple-models-with-compatible-exchanges-and-scales.md) (253 lines)
-- [MMP.20 - Obtain a Computable Continuation When Physical Constraints Change](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md) (377 lines)
+- [MMP.20 - Obtain a Computable Continuation When Physical Constraints Change](26-mmp-20---obtain-a-computable-continuation-when-physical-cons.md) (387 lines)
 
 ### D. Compare and construct ways of working mathematically
 

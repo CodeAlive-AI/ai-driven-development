@@ -4,7 +4,7 @@
 > **Status:** Stable.
 > **Normativity:** Normative [A] (Core).
 
-**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Cite their governing specifications and state an order where one operation depends on another being performed first.
+**Use this when.** You need several distinct mechanism declarations to serve one or more uses under shared conditions. Work back from what the users must obtain to the contracts that supply it. Follow the results forward from the available inputs. Can the contracts supply what the users need together? Establish what must agree across operations (§4.2) and what happens if one cannot proceed (§4.4). Cite their governing specifications and state an order where one operation depends on another being performed first.
 
 **First useful result.** The distinct member declarations, their joint conditions and required specification references are recoverable. Each declared protocol step also resolves to one member declaration edition and one operation in that declaration. Two implementations of the same declaration do not become two members.
 
@@ -166,7 +166,7 @@ Changing declaration content, EntityOfConcern or effective reference scheme foll
 
 A MechSuiteDescription may state additional shared conditions within the member contracts and applicable FPF rules. The names in §4.1 are reusable examples, not an exhaustive inventory.
 
-Use `SuiteConditions` to state each applicable condition once. To choose the clauses, trace the work from one operation to the next. Which inputs, meanings and decisions about eligibility have to stay the same for the next operation to use this result? Which can change under a stated conversion or correspondence? Check the combination as well. Where operations share one input, check whether any one version of it works for all of them. When each can use a separate version, test the correspondence that the receiving decision relies on. Select the relevant clauses from §4.1 and state any additional conditions explicitly.
+Use `SuiteConditions` to state each applicable condition once. To choose the clauses, trace the work from one operation to the next. Which inputs, meanings and decisions about eligibility have to stay the same for the next operation to use this result? Which can change under a stated conversion or correspondence? Check the combination as well. Where operations share one input, check that the same version works for all of them. If you can choose it, find one you can select in time. For a guarantee with the version supplied by others, cover every version they may supply and the responses available then (§4.4). When each can use a separate version, test the correspondence that the receiving decision relies on. Select the relevant clauses from §4.1 and state any additional conditions explicitly.
 
 **How to interpret the clauses.**
 
@@ -236,7 +236,7 @@ SuiteSpecPins := ⟨
 
 A suite MAY describe allowed protocols. If an operation uses another’s result, identify the result it requires and the conditions under which it can use it. Express the resulting order in the `SuiteProtocol`. Independently usable operations can also have a joint constraint, such as both referring to the same edition. A shared edition alone leaves the order open. If a step may be skipped, trace what would then supply any result that is still required. For each required use, state which earlier outcomes it needs and what must agree across steps. Record these conditions as protocol invariants where the list alone is insufficient. If the list excludes an intended order, revise it or provide another protocol.
 
-**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? A cycle of promises may supply no starting input. Carry each possible outcome to its uses. When two steps use the same result, vary it once for both. Retain joint restrictions on the other outcomes. Follow permitted skips and any branch where a guard abstains or requires a change. Check which results would still reach their users in time and which prescribed actions would still occur. Test the protocol invariants on each branch. For example, if two steps must use the same edition, trace which edition each would use. A later choice can depend on the outcome only to the extent that the chooser [can tell what happened in time](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4342---build-the-account-of-the-situation-needed-for-the-choice). For a finite protocol, where you can prescribe a response, [choose one for each history distinguishable to the participant](../09-part-c---kernel-extension-specifications/151-c-45---design-how-signs-guide-thought-and-action.md#c4542---work-back-from-a-choice-that-can-still-help). Follow all branches reachable under those rules, including every permitted exercise of a choice left to another participant. Any failure rules out that combination for a guarantee. Try the alternatives, keeping each participant’s response the same wherever their own information is the same. To check a particular run, recover the outcomes and choices it actually used.
+**Can this protocol deliver the result?** Start with the available inputs. Which operations can run? A cycle of promises may supply no starting input. Carry each possible outcome to its uses. When two steps use the same result, vary it once for both. Retain joint restrictions on the other outcomes. Follow permitted skips and any branch where a guard abstains or requires a change. Check which results would still reach their users in time and which prescribed actions would still occur. Test the protocol invariants on each branch. For example, if two steps must use the same edition, trace which edition each would use. A later choice can depend on the outcome only to the extent that the chooser [can tell what happened in time](../09-part-c---kernel-extension-specifications/146-c-43---control-a-process-coordinate-planning-and-correction.md#c4342---build-the-account-of-the-situation-needed-for-the-choice). For a finite protocol, where you can prescribe a response, [choose one for each history distinguishable to the participant](../09-part-c---kernel-extension-specifications/153-c-45---design-how-signs-guide-thought-and-action.md#c4542---work-back-from-a-choice-that-can-still-help). Follow all branches reachable under those rules. At each choice that must stay open, check that whoever is entitled to decide can still exercise every promised option from the same preparation. Follow each option through to the result. Any failure rules out that combination for a guarantee. Try the alternatives, keeping each participant’s response the same wherever their own information is the same. To check a particular run, recover the outcomes and choices it actually used.
 
 The protocol description:
 
@@ -264,7 +264,7 @@ ProtocolStep := ⟨
 
 #### A.6.7:4.5 - SuiteAuditConditions
 
-What will someone later need to establish about the joint operation? Specify which source references let that person reconstruct the inputs, decisions and results. [Could two different inputs have led to the same decision](../07-cluster-a-v---constitutional-principles-of-the-kernel/01-a-7---distinction-repair-conflations-of-fpf-objects.md#a755---episteme-vs-publication-carrier-and-source-currentness-record)? If the distinction matters, preserve it where the input is still available. Check the actual values when examining a run. The references can include:
+Who will need to check the joint operation later, and what will they need to establish? Specify the source references they can use to reconstruct the inputs, decisions and results. [Could two different inputs have led to the same decision](../07-cluster-a-v---constitutional-principles-of-the-kernel/01-a-7---distinction-repair-conflations-of-fpf-objects.md#a755---episteme-vs-publication-carrier-and-source-currentness-record)? If the distinction matters, preserve it where the input is still available. Check the actual values when examining a run. The references can include:
 
 * required `UTS` + `Path` pins,
 * required crossing-surface visibility pins for any crossing relevant to suite use,
@@ -276,7 +276,7 @@ What will someone later need to establish about the joint operation? Specify whi
 
 **Norm.** A suite must never publish a `DecisionLog` or `GateDecision`. If the suite requires guard pins, it requires their **presence** as anchors so that the gate-level owner can aggregate `GuardFail`s and decide `degrade|block` per gate profile.
 
-#### A.6.7:4.6 - Examples
+#### A.6.7:4.6 - Joint use and actual applications (worked comparison for §5)
 
 **Example 1 — compare two offers and retain the nondominated set.** Discard an offer if another is at least as good on both cost and quality and better on at least one. The buyer wants to keep every offer left, including tied offers and those still incomparable. In this case the buyer also requires a selection result based on the comparison returned under the agreed policy. Comparing the two offers supplies their relation. The selector uses that relation to return the required candidate set. This determines which two declarations belong in the suite. An order confined to comparing the offers can end with the comparison. The following specifications and applications are stipulated for this mathematical example.
 
@@ -336,7 +336,7 @@ Gate decisions remain at the gate; acceptance clauses, task signatures or gate p
 
 ### A.6.7:5 - Archetypal Grounding
 
-Read §4.6 from the question of which offers to retain. Leaving out comparison loses the basis for selection. Leaving out selection still lets the buyer compare the offers. The suite description is the mechanism-suite “passport”:
+Which part of the buyer’s request would still be met if the selector were omitted (§4.6)? The comparison survives. Omit the comparison instead and the selector loses the basis the buyer requires. Now keep both declarations but remove B’s quality value. The suite still describes the protocol. Under that protocol the guards return `abstain` and selection cannot proceed. None of these outcomes follows from the list of members alone. The suite description serves these purposes:
 
 * It answers **what mechanisms exist in the bundle** and **what shared invariants** make their composition lawful.
 * It provides **shared governing spec anchors** (pins) that downstream planning and work must cite.
@@ -424,7 +424,7 @@ A `MechSuiteDescription` is conformant iff all applicable items hold:
 
 ### A.6.7:10 - Rationale
 
-Characterization and admissibility-gated selection pipelines are unified by:
+Several operations can each admit an input without admitting the same input together. Trace which results and choices they share to find the conditions that make joint use possible (§§4.2, 4.4). For example, characterization and admissibility-gated selection pipelines can share the following provisions.
 
 * shared governing spec refs (e.g., CN‑Spec / CG‑Spec),
 * shared conditions for actual semantic, kind and plane relations, independently governed flow/gate crossings, and loss assessed under the receiving-use rule,

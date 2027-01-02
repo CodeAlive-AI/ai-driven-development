@@ -37,10 +37,10 @@ Recover source semantics at the smallest grain that can change the receiving ans
 
 #### SIE.2:4.1 - Pattern-Use Unfolding
 
-1. **Take the source cut from the use contract.** Add another source only when it can change an answer claim, test, loss, or stop condition.
+1. **Take the source cut from the use contract.** Include the sources due under the contract. Add others where they can affect an answer, its grounds, a test, a permitted loss or a decision to stop.
 2. **Identify the source asset and carrier.** Record publisher or owning System, title or endpoint, profile/module, version or edition, publication and effectivity, retrieval location, and carrier kind. Keep the asset distinct from the concepts and claims it carries.
 3. **Recover the local scheme and scope.** State the domain, population, lifecycle state, configuration, jurisdiction, or Work context in which the source definitions apply.
-4. **Recover exact meanings.** For every load-bearing endpoint, record the designation, definition or operative rule, type/relation role, units or codes, and unresolved ambiguity. Try a case on which two proposed meanings would give different entries, such as stock already reserved for another order. Compare the predictions with the operative definition and, for claims about practice, with observations of how such entries were made. Use source-local language before normalizing it.
+4. **Recover exact meanings.** For every load-bearing endpoint, record the designation, definition or operative rule, type/relation role, units or codes, and unresolved ambiguity. Where meanings compete, vary the object or event under the two proposed rules. They may give different entries, as for stock already reserved for another order, or support different inferences from the same entry. Compare the predictions with the operative definition and, for claims about practice, with observations of how such entries were made. Use source-local language before normalizing it.
 5. **Resolve an identifier for this use.** Identify the entry, the kind and grain of entity it can designate, and the restrictions on its use. For an issued identifier, recover the applicable assignment, its authority and its interval. For a designation resolved by a rule, establish that rule and the context in which it picks out an entity. If the sources form or resolve entries differently for this use, compare their [languages of designations](../../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/16-e-5-2-l---languages-expressions-and-interpretation.md). When the rules agree, use that agreement and examine the particular bindings. State what remains unknown.
 6. **Separate claims, data, and provenance.** Record which claim a data item represents, its scope and time, how it was derived, who or what supplied it, and which uncertainty or status accompanies it. Trace how the source obtained the entry, including defaults and corrections. Try producing the same entry under another permitted history, including one in which the supposed event never happened. Establish what the source would record, revise or omit under the rules then in force. To infer that the event occurred, check the reliability of that process for this use. Before inferring absence from a missing entry, check whether every qualifying event would have appeared in the material examined (§11).
 7. **Recover authority and access.** Identify who sets the source conventions, who can issue or reassign an identifier, who decides authoritative values and who may approve extensions, grant access or authorize receiving use. Mark unsupported assumptions.
@@ -54,7 +54,7 @@ Recover source semantics at the smallest grain that can change the receiving ans
 | --- | --- |
 | source identity | owning/publishing System, asset or endpoint, profile/module, carrier, location |
 | edition and applicability | version/edition, publication, effectivity/configuration/interval, local extension status |
-| local semantic endpoints | designation, definition or operative rule, type/relation role, scope, examples/counterexamples, units/codes |
+| local semantic endpoints | designation, definition or operative rule, type/relation role, scope, a discriminating example or counterexample where ambiguity matters, units/codes |
 | identifiers | entry and applicable syntax, resolution rule and context or assignment and its authority, use restrictions, entity grain, relevant interval and supported or unresolved referent |
 | claims and data | source claim, represented data item, scope/time, uncertainty/status, derivation and provenance |
 | authority and access | meaning, identifier, value, extension, access, and receiving-use authority scopes |
@@ -85,12 +85,12 @@ The inventory marks an unresolved local AP242 extension used by one feature clas
 | Governance | Custody or access is mistaken for semantic or value authority. | Record each authority scope and the evidence for it separately. |
 | Architecture | The inventory mirrors the integration platform rather than governed sources. | Identify source assets and meanings independently of the selected realization. |
 | Ontology/Epistemology | Term, concept, type, relation, identifier, claim, data, and referent collapse into one “field”. | Trace the value to its definition and the event or object it describes (§4.1). Keep the results distinct in the inventory and preserve unresolved senses. |
-| Pragmatics | Exhaustive documentation delays the use without changing it. | Inspect only premises that can change an answer, loss, test, or stop. |
+| Pragmatics | Exhaustive documentation delays the use without changing it. | Keep required sources and the premises needed together to support the answer, its use, the loss assessment, tests and stopping decisions (§4.1). |
 | Didactics | A standards citation is read as proof that the local export conforms or is current. | Record the local profile, occurrence, evidence, extension, and effectivity separately. |
 
 ### SIE.2:7 - Conformance Checklist
 
-- [ ] Every included source can change a named contract position.
+- [ ] Each included source serves a named contract term or contributes to the grounds for meeting it.
 - [ ] Source asset, carrier, local scheme, semantic endpoint, identifier, claim, data item, and referent remain distinguishable.
 - [ ] Edition, profile/module, effectivity/configuration/interval, and local extensions are explicit where load-bearing.
 - [ ] Definitions or operative rules include scope and at least one discriminating example or counterexample where ambiguity matters.
@@ -104,7 +104,7 @@ The inventory marks an unresolved local AP242 extension used by one feature clas
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Data dictionary by column name | Add source-local definition, scope, edition, units/codes, examples, and authority. |
+| Data dictionary by column name | Add the source-local definition, scope, edition, units or codes and authority. Where competing meanings matter, show a case in which they would yield different entries or different readings of the same entry (§4.1). |
 | Standards title as implementation evidence | Inspect the local profile, export, extension, occurrence, and conformance evidence. |
 | “Same ID format means same object.” | Recover each entry’s resolution rule and context or assignment and issuer, and state the supported entity, grain and interval. Use `SIE.5` for cross-source identity. |
 | Provenance equals truth | Keep derivation and source authority separate from domain truth and receiving acceptance. |
@@ -119,7 +119,7 @@ The cost is source-local reading and coordination with publishers, stewards, dom
 
 ### SIE.2:10 - Rationale
 
-When constructing an integration, recover what a recipient must be able to decide from the combined sources. Determine whether their assertions concern the same object and conditions, overlapping populations, different states, or different relations the decision needs together. For each mapping used, establish what the source permits the recipient to infer. A correct inventory may supply one missing premise. When commissioned to design the integration, also select how the mapping, an additional observation or bounded separate uses will make the result dependable under allowed changes. Keep local sources and their authority identifiable.
+For each source, trace the assertion back to the local rule and the subject it describes. Two entries can look alike while different rules govern what they establish. A qualified inventory can settle that question. To use the sources together, check whether their assertions concern the same object and conditions, overlapping populations, different states, or different relations needed together. For each mapping used, establish what the sources permit the recipient to infer. When commissioned to design the integration, also select how the mapping, an additional observation or bounded separate uses will make the result dependable under allowed changes. Keep local sources and their authority identifiable.
 
 ### SIE.2:11 - SoTA-Echoing
 

@@ -110,7 +110,7 @@ Candidate state or a later slice can change an extension without changing the si
 
 **Who is missing after the rule changes?** Ask who supplied the candidates and what made each appear. A complete list of old confirmations can omit an unexamined case or an `unknown`. Neither means the case failed. On the common domain, if the new condition implies the old one, a known old failure still fails. If the old implies the new, an established old member still qualifies. Reuse only facts that still hold. Check new admissions separately (§8).
 
-For example, a maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey found every pump that circulated coolant then, check seals on the pumps it identified. But suppose the supplier checked only the day shift. A pump might circulate coolant only at night. Ask who can recover its night use. A fresh run might settle what it can do now without settling what it did last night.
+For a criterion about an earlier interval, compare the coverage of the surviving records with the times and candidates the criterion covers. Could a qualifying occurrence have gone unrecorded? Seek evidence from that interval or establish what the later evidence implies about it (C.2.6 §4.1.1). A present capability alone leaves past performance open (§9.1).
 
 **Can totals identify the members?** Establish what was counted. If reports count confirmations, apply the reconstruction below to confirmations. What would establish coverage of actual membership? For two exact breakdowns of one finite inventory, check that each candidate occurs in exactly one group in each breakdown. Both reports must count the same yes-or-no result for that candidate over the same interval. Subtract each known contribution from both totals that include it. A group with one candidate left settles that candidate. Repeat from either grouping.
 
@@ -122,7 +122,7 @@ Whenever `SubkindOfObtains(k1,k2)` holds under C.3.1, its practical consequence 
 
 > For the same candidate and slice, an admissible `true` judgment for `k1` must not coexist with an admissible `false` judgment for `k2` within the relation's declared applicability.
 
-C.3.1 decides whether exact criterion entailment or exhaustive evaluation over a deliberately closed finite domain makes the relation obtain. Non-exhaustive classifications support its assertion or expose a counterexample; they do not establish an open-domain relation. A `not-applicable` request is outside the comparison.
+C.3.1 decides whether exact criterion entailment or exhaustive evaluation over a deliberately closed finite domain makes the relation obtain. One admissible candidate with established `true` for `k1` and `false` for `k2` on that slice refutes inclusion. On a closed finite inventory, account for every candidate. Even totals can rule out exceptions if they show that every candidate qualifies for `k2` (§7). For an open domain, show why the criteria exclude exceptions throughout the intended range (C.3.1 §5). A `not-applicable` request is outside the comparison.
 
 Cross-local use first compares kind identities: reuse the same kind directly when its membership distinction continues; only distinct kinds with an obtaining correspondence use C.3.3. A bridge never transfers source classification truth.
 
@@ -144,6 +144,8 @@ Keep these changes distinct:
 
 `CoolingPumpSignature-2` admits physical pump candidates and applies in plant slice `S-14`. Pump #14 is independently identified as a physical pump, so the request is admissible. Governed flow, heat-transfer, and operating-state conditions satisfy the criterion; a calibrated measurement result supports that claim without becoming the pump or its performance. The result is `true`. A maintenance-query extension may represent Pump #14 but does not create its classification.
 
+**Does the old survey cover the new selection (§7)?** A maintenance team needs the pumps that circulated coolant in the last 24 hours and have replaceable seals. If the old survey identified exactly the pumps that circulated coolant then, check their seals. If the supplier checked only the day shift, look for night records that could identify pumps used only at night. A fresh run might settle what a pump can do now without settling what it did last night.
+
 **Can we identify which pumps circulated coolant?** Use [§7](16-c-3-2---kind-intent-membership-judgment-and-extension.md#c327---extension-as-representation). We know each pump’s circuit and model and which pumps have replaceable seals. We have exact counts of pumps that circulated coolant through the required part of their circuit in the last 24 hours, once by circuit and once by model. Which pumps with replaceable seals circulated coolant?
 
 * A circuit with one pump settles that pump. Subtract its contribution from the model count.
@@ -152,7 +154,7 @@ Keep these changes distinct:
 
 #### C.3.2:9.2 - Episteme and publication form
 
-Maintenance-instruction episteme `MI-22` is admissible for `DiagnosticInstructionKind` and is evaluated through its claim-bearing content and governed subject. `MI-22-PDF-Layout` and `MI-22-HTML-Layout` are different publication forms for the chosen episteme edition; files that bear them are presentation carriers. Arrangement, form, carrier, or encoding alone changes neither the episteme, criterion satisfaction, kind, nor judgment.
+Maintenance-instruction episteme `MI-22` is admissible for `DiagnosticInstructionKind` and is evaluated through its claim-bearing content and governed subject. `MI-22-PDF-Layout` and `MI-22-HTML-Layout` are different publication forms for the chosen episteme edition; files that bear them are presentation carriers. Suppose the criterion asks whether the instruction tells a maintainer how to distinguish two faults. Find the observation it calls for and how its result distinguishes them. Changing only layout or carrier preserves the episteme and kind. With the same access to the relevant claims and the same grounds, the judgement stands. A reader unable to access the relevant part may still have to withhold a positive judgement (§§6, 8).
 
 #### C.3.2:9.3 - Non-entity temperature value
 
@@ -195,7 +197,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 
 ### C.3.2:12 - Authoring Rhythm
 
-1. Start with one readable classification sentence and its practical use.
+1. State in ordinary words what the classification must settle. If you must devise the distinction, use §5. For a declaration alone specify the domain and criterion there and check any proposed reuse under step 3. For a particular judgement continue with step 2. For a list or count start with §7 and check individual candidates as needed.
 2. Recover the candidate and the governed criterion conditions before discussing support.
 3. Reuse an existing signature edition only when it governs candidate ValueKind, criterion, applicability, scheme, and dependencies.
 4. Check admissibility. Stop with `not-applicable` when candidate or slice lies outside the declaration. Resolve uncertainty about applicability before judging.
@@ -217,7 +219,7 @@ A kind may classify an already identified W. A kind symbol, work label, plan, or
 | `CC-C32-8` | Subkind checks compare admissible judgments and use C.3.1's criterion-entailment or exhaustive closed-domain branch; a sample can expose a counterexample but cannot prove inclusion beyond the cases covered. |
 | `CC-C32-9` | Locality change triggers kind-definition comparison. Only independently identified distinct kinds with an obtaining correspondence use C.3.3; establish receiving membership under the target definition for the candidate and slice, using an applicable prior judgement when it settles that question. |
 | `CC-C32-10` | The kind carries no scope; the slice is an evaluation input and declaration/assertion scopes stay on their epistemes. |
-| `CC-C32-11` | Physical, episteme/publication, value, schema, unavailable-support, not-applicable, registration-status, and Work cases respect the same architecture. |
+| `CC-C32-11` | In the physical, episteme/publication, value, schema, unavailable-support, not-applicable, registration-status and Work cases, check what the criterion classifies and whether it applies before deciding what the evidence establishes (§§6, 9–11). Apply the same test to other candidates. |
 | `CC-C32-12` | Ordinary use stays readable, and declarations or extensions appear only for named receiving uses. |
 
 ### C.3.2:14 - Common Anti-Patterns and Remedies
@@ -246,7 +248,7 @@ An old classification can remain sound even when it no longer answers the questi
 
 ### C.3.2:17 - SoTA-Echoing
 
-Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. A complete answer about the day shift alone leaves the night shift open.
+Refusal can settle the guard decision. For further action, distinguish an unsuitable request, an undecided case and a known failure (§6). For a complete selection, check whether the available sources cover the question. [Corman, Nutt and Savković](https://arxiv.org/abs/2407.20932) study complete approximations to conjunctive queries. Trace how cases entered the records. Could a qualifying case fall outside the time or population they cover (§7)? Section 9.1 shows what a survey limited to one shift can miss.
 
 ### C.3.2:18 - Relations
 

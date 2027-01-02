@@ -24,7 +24,7 @@ To cite this edition: Anatoly Levenchuk, *Physical Thinking DPF*, [FPF Library r
 
 | Unit | Title | Use |
 | --- | --- | --- |
-| Readme | [Physical Thinking - Readme](_index.md#physical-thinking---readme) | Follow worked connections between physical methods. |
+| Readme | [Physical Thinking - Readme](_index.md#physical-thinking---readme) | Choose the physical distinctions a prediction, measurement or explanation needs. Follow how results pass between methods. |
 | Architectural Reference | [Physical Thinking DPF Architectural Reference](_index.md#physical-thinking-dpf-architectural-reference) | Understand the connected methods, their rationale, sources and limits. |
 | PHY.Reference:1 | [Problem frame - Construct a physical account you can use and change](01-phy-reference-1---problem-frame---construct-a-physical-accou.md) |  |
 | PHY.Reference:2 | [Problem and forces - Keep the physical question through the calculation](02-phy-reference-2---problem-and-forces---keep-the-physical-que.md) |  |
@@ -67,7 +67,7 @@ When you are to build the physical account, start with the prediction, measureme
 
 Use the Table of Contents and each pattern's title and Problem frame for other questions or direct help. The bodies explain their methods, prerequisites, examples and return conditions. Each case states the physical theory and mathematics it uses.
 
-You can ask an assisting agent, “Explain this and give me your comments in the language of my work, without framework jargon.” For an assigned calculation, use or obtain the calculation itself and establish its physical meaning. A capable assistant may derive how long a sensor takes to respond under a given heat-transfer law. If the missing work is to choose the appropriate law or measurement, entrust that choice to a contributor with the required physical grounds and access. To practise constructing the physical account, start from the actual question, available facts and permitted operations before looking at a completed model. Choose the boundaries, quantities and couplings yourself, then ask which admissible change would challenge that choice.
+You can ask an assisting agent, “Explain this and give me your comments in the language of my work, without framework jargon.” For an assigned calculation, use or obtain the calculation itself and establish its physical meaning. A capable assistant may derive how long a sensor takes to respond under a given heat-transfer law. To choose a law or measurement, trace the interaction that could affect the prediction or the indication (§1 of the Architectural Reference). Where the physical grounds or access are missing, obtain them or enlist a contributor who has them. To practise constructing the physical account, start from the actual question, available facts and permitted operations before looking at a completed model. Choose the boundaries, quantities and couplings yourself. Vary an omitted interaction or the preparation within the admitted range and follow its effect on the prediction (PHY.5 §§4.1–4.2).
 
 ### PH-PREDICT-AND-DISTINGUISH - Develop a physical prediction and the test it needs
 
@@ -123,11 +123,11 @@ For a trajectory, simulate the Poisson reversals and motion between them. For a 
 
 ### PH-LIMIT - Use a physical bound before designing a mechanism
 
-- **Situation:** A proposed cyclic device promises 60 J of work from 100 J of heat taken from a 600 K reservoir, rejecting heat only to a 300 K reservoir.
+- **Situation:** You need to rule out or bound a proposed performance across possible mechanisms. For example, a proposed cyclic device promises 60 J of work from 100 J of heat taken from a 600 K reservoir, rejecting heat only to a 300 K reservoir.
 - **Question:** Can a different mechanism achieve this with the same resources and restoration conditions?
-- **First useful result or blocker:** The stated second-law comparison bounds net work by 50 J, excluding the 60 J proposal within these conditions.
-- **Start with:** [PHY.3:5.1](18-phy-3---derive-a-physical-limit-from-permitted-transformatio.md#phy351---bound-a-proposed-engine-without-designing-its-mechanism), which constructs the comparison from complete exchanges.
-- **Stop or return:** Use the exclusion without designing every possible engine. Reopen the exchange account if an extra resource or a different end condition is allowed.
+- **First useful result or blocker:** A limit common to the admitted mechanisms, or a premise still needed to derive it. In the cyclic example the second law bounds net work by 50 J under the assumptions below, excluding the 60 J proposal.
+- **Start with:** PHY.3 §§4.1–4.3. Trace the output back to its possible supplies. Include what the surroundings and auxiliaries give up and what must be restored. Apply a restriction that covers every mechanism in question. [PHY.3:5.1](18-phy-3---derive-a-physical-limit-from-permitted-transformatio.md#phy351---bound-a-proposed-engine-without-designing-its-mechanism) works through the comparison for a cyclic device.
+- **Stop or return:** Use a sufficient bound or exclusion without designing each mechanism. Reopen the exchange account if an extra resource or a different end condition is allowed.
 
 The reservoirs have fixed absolute thermodynamic temperatures, the device returns to its initial state, and no other resource is consumed. Under the supplied classical second-law account, `W <= (1-300/600)*100 J = 50 J`. Energy balance alone would allow the proposed 60 J and therefore would not settle the question. The bound restricts net work; it neither supplies an attaining design nor its power or cost. External work, a nonthermal resource or an unrestored auxiliary changes the account to be compared, not the arithmetic of the original bound.
 
@@ -153,7 +153,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [PHY.4 - Constrain an Unknown Physical Law by Transforming the Situation](09-phy-4---constrain-an-unknown-physical-law-by-transforming-th.md) (220 lines)
 - [PHY.5 - Choose an Effective Physical Description by Scales and Couplings](10-phy-5---choose-an-effective-physical-description-by-scales-a.md) (246 lines)
-- [PHY.6 - Construct Physical Evolution from Balances and Response Laws](11-phy-6---construct-physical-evolution-from-balances-and-respo.md) (252 lines)
+- [PHY.6 - Construct Physical Evolution from Balances and Response Laws](11-phy-6---construct-physical-evolution-from-balances-and-respo.md) (254 lines)
 - [PHY.7 - Obtain Motion from a Physical Variational Principle](12-phy-7---obtain-motion-from-a-physical-variational-principle.md) (242 lines)
 - [PHY.8 - Infer Macroscopic Physical Behavior from Microscopic Alternatives](13-phy-8---infer-macroscopic-physical-behavior-from-microscopic.md) (267 lines)
 
@@ -161,6 +161,6 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [PHY.1 - Construct Physical Similarity Across Changed Conditions](14-phy-1---construct-physical-similarity-across-changed-conditi.md) (239 lines)
 - [PHY.2 - Construct a Physical Analogue from Interactions](15-phy-2---construct-a-physical-analogue-from-interactions.md) (222 lines)
-- [PHY.9 - Construct a Measuring Interaction for a Physical Distinction](16-phy-9---construct-a-measuring-interaction-for-a-physical-dis.md) (232 lines)
+- [PHY.9 - Construct a Measuring Interaction for a Physical Distinction](16-phy-9---construct-a-measuring-interaction-for-a-physical-dis.md) (234 lines)
 - [PHY.10 - Construct a Physical Test That Separates Rival Accounts](17-phy-10---construct-a-physical-test-that-separates-rival-acco.md) (233 lines)
 - [PHY.3 - Derive a Physical Limit from Permitted Transformations](18-phy-3---derive-a-physical-limit-from-permitted-transformatio.md) (212 lines)

@@ -7,7 +7,7 @@
 
 Use this pattern when a request such as “get the owners' approval”, “the group will guarantee it”, or “improve governance” leaves unclear whose act is needed and which rules make it effective. It helps a director, company secretary, owner, executive or adviser turn that request into a corporate matter that the relevant participants can decide or investigate.
 
-When the action is already specified, start with it and the corporation whose rights, obligations or arrangements it affects. For a request such as “improve governance”, ask participants to show a recent difficulty or describe a result they want to obtain. Work back from it to the action someone needs to take. Compare what that person needs with what the current arrangement lets them do. A missing corporate decision, a missing operational arrangement and a decision already taken can call for different work. Use the information that distinguishes those situations to select the matter. A purchase covered by an effective delegation may need only ordinary execution.
+When the action is already specified, start with it and the corporation whose rights, obligations or arrangements it affects. For a request such as “improve governance”, look in the request and the available record of the work for a difficulty or a desired result. If the choice of matter still depends on what the participants encountered or want, ask them to describe it. Work back from it to the action someone needs to take. Compare what the holder needs to perform that act with what the current arrangement permits and supports. If a body must act, how could its members produce a valid decision together? A missing corporate decision, a missing operational arrangement and a decision already taken can call for different work. Use the information that distinguishes those situations to select the matter. A purchase covered by an effective delegation may need only ordinary execution.
 
 ### CGOV.1:2 - Problem
 
@@ -27,7 +27,7 @@ Starting with the needed outcome, ask whose act could give it effect. If a board
 
 Identify the corporation for each act. Use its legal identity and form rather than a trading name alone. In a group, ask which entity owns the asset, incurs the obligation or has the organ being asked to decide. Include other entities only where a relation between them matters to the proposed act.
 
-Establish when the act occurs or occurred and which terms, appointments or transfers were effective then. The due date for the answer can be later. If all dates still possible give the same authority for that act, the question can be answered without choosing between them.
+Establish when the act occurs or occurred and which terms, appointments or transfers were effective then. The due date for the answer can be later. For a reported act, keep every date consistent with the evidence of when it happened, including a date on which it might have been unauthorised. Apply the provisions then in force to each possibility. For a proposed act, check the dates under consideration. If no account fits the evidence, resolve the discrepancy or state the limit it leaves. If at least one fits and the authority for this act is the same throughout, answer that question without choosing a date.
 
 #### CGOV.1:4.2 - Find the rules that can change the answer
 
@@ -65,7 +65,7 @@ The most powerful participant's framing can make a group benefit appear to settl
 
 ### CGOV.1:7 - Conformance Checklist
 
-Can the recipient identify the act, corporation and time in question and use the rule or bound that settles it? For an assignment to frame a disputed matter, state whose power or which condition still needs to be established. For a decision about the act, determine whether any remaining uncertainty could change its effect. Reuse sufficient existing work.
+From the information available to the recipient, trace the answer to the act, corporation and applicable rule at the relevant time. If the date or interpretation is open, show which part of the answer holds across all the remaining possibilities (§§4.1–4.2). For an assignment to frame a disputed matter, state whose power or which condition still needs to be established. For a decision about the act, determine whether any remaining uncertainty could change its effect. Reuse sufficient existing work.
 
 ### CGOV.1:8 - Common Anti-Patterns and How to Avoid Them
 
@@ -86,7 +86,7 @@ The proposed act determines which entities, rules and rights matter. Starting fr
 
 The practice question is how to enter a corporate matter without importing a universal governance model. The [G20/OECD Principles, About the Principles](https://www.oecd.org/en/publications/g20-oecd-principles-of-corporate-governance-2023_ed750b30-en/full-report/component-3.html) supplies the comparative, nonbinding frame; the [IFC methodology](https://www.ifc.org/en/what-we-do/sector-expertise/corporate-governance/cg-methodology-tools) distinguishes company and ownership settings. This pattern adapts those contributions into act-specific framing.
 
-A standard corporate document list remains useful for an appraisal whose scope demands it. For a bounded matter, the selected method instead asks which provision changes the next act. If the local legal rule is missing, obtain the applicable provision or its interpretation. Reopen the frame when the corporation, act, relevant rule or effective date changes.
+A standard corporate document list remains useful for an appraisal whose scope demands it. For a bounded matter, establish which provisions could change the answer, its grounds or a dependent act. Honour any independent duties to obtain or retain evidence. If the local legal rule is missing, obtain the applicable provision or its interpretation. Reopen the frame when the corporation, act, relevant rule or effective date changes.
 
 ### CGOV.1:12 - Relations
 

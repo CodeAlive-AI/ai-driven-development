@@ -10,7 +10,7 @@
 
 Choose the operating subject and boundary events, construct the relevant intervals or counts, and aggregate them under a common clock and population rule. The first useful result can be a corrected comparison or a supported value or bound, including one that settles a decision despite an unknown event.
 
-**Start with one case.** Identify the events that would start and end the proposed measurement, then locate what the records actually establish about them. A database timestamp can mark entry of a record rather than occurrence of the work event.
+**Start with the quantity and its boundaries.** Identify what enters the measurement. Follow one case if cases are available. For an aggregate, check how it counts entries, exits or amounts within those boundaries (§§4.3–4.4). A database timestamp can mark entry of a record rather than occurrence of the work event.
 
 **Practical gain.** The practitioner can tell a change in service from a change in counting, find which records are needed for the requested result, and use partial observations without inventing a complete history.
 
@@ -84,9 +84,7 @@ For a subject known to remain present through v, use v as the overlap endpoint w
 
 Add these overlaps to obtain the population-time area. The same area is available directly by integrating a complete time series of the population count over the window. Divide by v-u to obtain the mean population. This is the area under the population count: each present subject contributes one unit for each unit of time it remains present.
 
-For a fixed counting unit without splitting or merging, an empty-to-empty interval gives a useful relation. Its population-time area equals the sum of residence times of all episodes that leave. With at least one departure, mean population equals departure rate multiplied by mean residence of those same episodes. The departure rate is the successful completion rate only when every departure meets the chosen completion condition. If no episode occurs, the area and mean population are zero; a mean residence over zero departures is undefined.
-
-For example, three cases enter at zero. One is cancelled at hour one; the others complete successfully at hours two and three. Area is 1+2+3=6 case-hours over three hours, so mean population is two. All three departures contribute to that relation. The two successful completions remain a separate result count.
+For a fixed counting unit without splitting or merging, an empty-to-empty interval gives a useful relation. Its population-time area equals the sum of residence times of all episodes that leave. With at least one departure, mean population equals departure rate multiplied by mean residence of those same episodes. The departure rate is the successful completion rate only when every departure meets the chosen completion condition. If no episode occurs, the area and mean population are zero; a mean residence over zero departures is undefined. Compare the two windows in §5.1.
 
 On an arbitrary cut window, the departed-episode mean and departure rate alone generally omit the partial intervals. Use overlaps that include unfinished episodes, or a complete population-time area for the same window and counting unit.
 
@@ -100,7 +98,7 @@ Choose the weighting from the question. A case-weighted mean gives each counted 
 
 To compare policies, use the same recipient boundary unless changing that boundary is the point of the decision. If internal admission moves later, report upstream waiting together with internal residence before concluding that customers receive results sooner.
 
-When the time of an event is uncertain, ask how early and how late it could have occurred. For a duration, use the start and end times that can occur together to work out its bounds. Compare the result with the limit in question. If the interval crosses the limit, check whether durations on either side fit the observations, including any shared event. If both are possible, identify an observation that could tell them apart. Use C.11.DUA to decide whether it is worth obtaining. Keep any separate reporting or verification commitment in view.
+When the time of an event is uncertain, ask how early and how late it could have occurred. For a duration, use the start and end times that can occur together to work out its bounds. Compare the bounds with the limit, including whether equality counts. If they do not settle the question, check whether the observations allow both a duration meeting the limit and one missing it. When the same uncertain event ends one interval and starts the next, give it the same time in both. In the sum of the two elapsed durations on the same clock that time cancels. To check either interval against its own deadline, keep the event. Apply the same discipline to the possible times of separate events tied to one clock error. If both meeting and missing the limit are still possible, look for an observation that could distinguish them. Use C.11.DUA to decide whether it is worth obtaining. Keep any separate reporting or verification commitment in view.
 
 #### OPS.15.1:4.6 - Report the quantity for its intended use
 
@@ -114,7 +112,9 @@ When a check fails, localize the repair: a subject was counted twice, a boundary
 
 #### OPS.15.1:5.1 - A window cuts through unfinished work
 
-This example shows how much of an unfinished visit counts towards the mean number of cases present. Observe an operation from hour zero to hour eight. Case A arrived at minus three and leaves at two. B arrives at one and leaves at four. C arrives at six and is still present at eight.
+First compare a window that starts and ends empty. Three cases enter at zero. One is cancelled at hour one. The others complete successfully at hours two and three. Area is 1+2+3=6 case-hours over three hours, so mean population is two. All three departures contribute to that relation. The two successful completions remain a separate result count.
+
+The next window shows how much of an unfinished visit counts towards the mean number of cases present. Observe an operation from hour zero to hour eight. Case A arrived at minus three and leaves at two. B arrives at one and leaves at four. C arrives at six and is still present at eight.
 
 | Case | Full known residence | Residence inside [0,8] |
 | --- | --- | ---: |
@@ -189,9 +189,9 @@ General measurement and inference methods supply the epistemic conditions. The o
 
 ### OPS.15.1:11 - SoTA-Echoing
 
-When a decision needs comparable quantities from shared events or a cut observation window, derive the interval contributions before averaging. Adopt the sample-path area construction from [Sigman's notes on Little's Law](https://www.columbia.edu/~ks20/stochastic-I/stochastic-I-LL.pdf) and adapt the shared-event representation of [OCEL 2.0, §§2–4](https://www.ocel-standard.org/2.0/ocel20_specification.pdf). This is preferable to a completed-only average when a window cuts through visits: :5.1 obtains 7/8 for mean population where the departure shortcut gives one. Sections :4.3–4.4 retain partial exposure and all relevant exits. Sigman's area argument supports that finite calculation; estimating an unseen tail or a long-run regime requires additional premises.
+When a decision needs comparable quantities from shared events or a cut observation window, derive the interval contributions before averaging. Adopt the sample-path area construction from [Sigman's notes on Little's Law](https://www.columbia.edu/~ks20/stochastic-I/stochastic-I-LL.pdf) and adapt the shared-event representation of [OCEL 2.0, §§2–4](https://www.ocel-standard.org/2.0/ocel20_specification.pdf). For the mean population in a window, a completed-only average can include time outside the window and omit time already spent by unfinished visits. For instance, :5.1 obtains 7/8 for mean population where the departure shortcut gives one. Sections :4.3–4.4 retain partial exposure and all relevant exits. Sigman's area argument supports that finite calculation; estimating an unseen tail or a long-run regime requires additional premises.
 
-Summing a shared processing interval once per part overstates machine time. In :5.2 this would turn thirty machine-minutes into ninety. Keeping the common cycle identifiable while following its three parts preserves both the machine occupation and part residence. OCEL supplies qualified event-to-object and object-to-object relations and changing attributes. Its instantaneous records still require the interval interpretation in :4.2–4.3; the standard does not establish how much work occurred or whether a policy improved service.
+Count a shared interval once for each resource occupied, but once per subject when adding their residence times (§4.3). Summing a shared processing interval once per part overstates machine time. In :5.2 this would turn thirty machine-minutes into ninety. Keeping the common cycle identifiable while following its three parts preserves both the machine occupation and part residence. OCEL supplies qualified event-to-object and object-to-object relations and changing attributes. Its instantaneous records still require the interval interpretation in :4.2–4.3; the standard does not establish how much work occurred or whether a policy improved service.
 
 The added effort is to recover a shared relationship or an interval boundary when the receiving quantity depends on it. A simple case table remains sufficient when events belong to one case and the table retains the boundaries needed for the calculation. A few shared-event references can handle a small batch. Sections :4.2–4.5 retain only the relationships, window contributions and weighting needed by the question.
 

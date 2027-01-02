@@ -74,7 +74,7 @@ $$
 
 These constraints reserve physical room and actuator authority for correction. For an output constraint use the actual output map, including the mismatch term in CAD.2:4.1.
 
-For example, if $X=\lbrace x:Lx\leq b\rbrace$ and E is the ellipsoid above, each row must satisfy
+To find the correction needed in a row with error term $he$, put $p=M^{1/2}e$. Then $\lVert p\rVert_2\le\varepsilon$ and $he=hM^{-1/2}p$. Its largest value over that ball is $\varepsilon\lVert hM^{-1/2}\rVert_2$. Cauchy–Schwarz gives the bound. For a nonzero row and positive radius, take $p$ of length $\varepsilon$ along $(hM^{-1/2})^\mathsf{T}$. A zero row needs no allowance. This worst value is exact for the ball, which may include unreachable errors. For example, if $X=\lbrace x:Lx\leq b\rbrace$ and E is the ellipsoid above, each row must satisfy
 
 $$
 L_iPz+\varepsilon\sqrt{L_iM^{-1}L_i^\mathsf{T}}\leq b_i.
@@ -95,7 +95,7 @@ Enforce these conditions at every instant covered by the claim. If z evolves bet
 
 The proposed command domain determines d, while the resulting E restricts the command domain. Solve for a compatible pair. Start with a desired command envelope, construct a valid E, then test the state and input inclusions. If these sufficient tests fail, try a tighter joint bound or revise the envelope, interface, gains, model or timing. Check which of the originally required operations remain achievable. Obtain a decision from the mission holder if the proposed revision changes what the system must deliver.
 
-A more direct formulation searches for S and E satisfying the error inclusion and the physical constraints together. For finite-dimensional parameterizations this can be an optimization or feasibility problem. No generic solver or convergence guarantee follows from writing that problem.
+For a finite list of nested nonempty bounded sets $S$ of permitted pairs $(z,v)$, suppose you can evaluate the finite suprema in §4.1 and check the rows in §4.2 throughout each set. Keep the model, gain, initial set, disturbance set and norm in §4.1 fixed, with $q<1$. Start with the smallest set. For each set take the least radius given by that formula, using the supremum for $d$. Try the row tests in §4.2. Enlarging the set cannot reduce this radius or remove a command that failed a row, so stop at the first failure of these tests. Check the duty and continuation separately on the candidates you kept. A later candidate might still work under a sharper argument. A more direct formulation searches for S and E satisfying the error inclusion and the physical constraints together. For finite-dimensional parameterizations this can be an optimization or feasibility problem. No generic solver or convergence guarantee follows from writing that problem.
 
 Do not treat repeated tightening as automatic convergence. A mapping that sends candidate planning sets to newly permitted sets can reverse inclusion: larger commands produce larger errors and smaller permitted commands. Alternating bounds may remain separated. Establish a nonempty self-consistent pair and its inclusions; do not use a numerically stationary iteration as the proof.
 

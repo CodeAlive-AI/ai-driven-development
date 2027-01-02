@@ -6,7 +6,7 @@
 
 **Name.** Separate production work, when this entity first exists, and when production was completed.
 
-**At a glance.** A build may produce an identifiable binary before the runner finishes. A store history can show when it appeared even if the record of who wrote it is lost. Decide which of these claims you need before rejecting a history as incomplete.
+**At a glance.** Establish which work constituted production or formed part of it. To date first existence, find when the applicable identity rule was first met. To say which work brought that about, trace its effects. To date completion, check when the product met the completion criterion and what else, if anything, the rule for closing the work required. Ask only the questions you need. A history can establish a date or bound even when attribution remains open (§§4.3–4.6, §5.9).
 
 Call one specification or criterion an edition of another only when their C.2.1 `EpistemeEditionRelation` obtains.
 
@@ -34,7 +34,7 @@ The practitioner **MUST NOT** substitute one branch's conclusion for another bra
 
 **What goes wrong if missed.** The first observation becomes the date of creation. A timestamp alone is taken to prove which Work made the change. A later rejection appears to undo earlier completion.
 
-**What this buys.** Identify the contribution of a finishing operation on a product that already existed. Keep the date of completion when deciding whether damage calls for rework.
+**What this buys.** You can establish what a finishing operation contributed even if the product already existed. A later change can call for rework while leaving the earlier completion finding intact under the criterion that applied then.
 
 **Cross-domain recognition test.** Try the questions on these reports.
 
@@ -44,7 +44,7 @@ The practitioner **MUST NOT** substitute one branch's conclusion for another bra
 | A culture run or spontaneous biological process is said to have "produced Batch B17". | Does the user need the first time the batch existed, the time it met a state criterion, or attribution to particular Work? For attribution, apply the performer and Work route in section 4.2. | Growth or reaction may ground a transformation, while production through Work requires independently admitted Work and its own attribution basis. |
 | A build pipeline is said to have "produced ReleaseBinary 12". | Which dated build work and governed effects first established the artifact identity, or satisfied the build-completion criterion? | Build success, publication, release, deployment, and availability remain different claims. |
 
-**First worked replay — Car 42.** Apply the common performer/Work route in section 4.2 to `FasteningCell-7`, `NutFasteningWork-42`, and their enacted fastening Method. The named Work-to-change predicate, finishing-state criterion, and separate closure rule establish that the Work completed the required fastening; Car 42 already existed. A missing Work-to-change or Work-closure governor returns the blocker shown in case 5.1 while preserving the independently established Work, transformation, or state-satisfaction claim.
+For the difference between a missing link to the change and a missing rule for closing the work, see §5.1.
 
 **So-what adoption test.** If the distinction changes what you can schedule, accept, release, audit or reopen, you **SHOULD** recover the separate answers.
 
@@ -162,9 +162,7 @@ Plain: **when this entity first exists**. `inceptionBoundary` is a case-local bo
 
 **When did it first exist?** Read the identity rule for this candidate. Trace each required condition to what could establish or end it, including a change in the rule’s applicability. Look for the relevant events in the production history. Where the list may be incomplete, test whether an earlier qualifying state could have come and gone between observations. A first boundary must itself qualify and precede every other qualifying boundary under the declared order. In a partial order several minimal boundaries may be incomparable. If the order gives no first member, report what it does establish. If the earliest evidence only shows existence at a particular time, say “by then”. A complete state history can settle the time even if the worker is unknown.
 
-**When must several conditions hold together?** Use the rule for the same candidate throughout. For example, suppose a bilingual issue first exists when both approved versions of the same edition are available together. Match the edition before comparing dates. If approval for the first version expired before the other appeared, the later release date alone tells you too little. Check for renewed approval.
-
-For each condition, establish when it holds, including renewals, as far as needed to locate or bound the first common time. Make the comparison within one possible history at a time. For example, one issue may have approval only on Monday or only on Tuesday. If a second approval always follows a day later and each lasts just that day, Tuesday is possible for each but never for both together. Within each history keep only the times at which all required conditions, including applicability, hold together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If alternatives qualify, take the union of the results for the compatible combinations before finding the first time. Check coverage of every possible earlier boundary (§4.7).
+**When must several conditions hold together?** Match the candidate, the applicable rule and the versions to which the conditions refer. Within each admissible history intersect the times when all required conditions hold, including renewals and the rule’s own applicability. A time possible for each condition in different histories need never be possible for all of them together. For instance, if each condition holds on a single interval `[sᵢ, eᵢ)` on the same timeline, take `s = max sᵢ` and `e = min eᵢ` over the finite, nonempty list. The joint times are exactly those at least `s` and below `e`. The first is `s` if `s < e`. Otherwise there is no common time. If the rule allows alternatives, take the union of the qualifying times for compatible alternatives **within that history** before finding its first time. Under the declared order check every possible earlier or incomparable boundary (§4.7). Could any of them also qualify? Establish that at least one history fits the evidence. If none does, resolve the discrepancy before deciding when this entity first existed. Otherwise compare the findings across all histories that fit. Give a definite first boundary only if every such history has that same first boundary. Otherwise report what holds across them, such as a supported bound, and what remains open.
 
 **Which Work brought it about?**
 
@@ -186,7 +184,7 @@ Without that relation assess applicability independently. Reject continuity only
 
 If applicability changes, qualify a new claim or identify its blocker. Preserve the earlier indexed claim.
 
-In the bilingual example, establish what each publisher released. If the two releases jointly met the rule, you can credit both even when you lack grounds for treating their works as parts of a single Work. Keep incomparable minimal work composites separate unless a selection rule applies.
+If separately established contributions together first meet the rule, credit each on the evidence for its effect, even when the works have not been shown to form one composite Work (§5.3). Keep incomparable minimal work composites separate unless a selection rule applies.
 
 **Regulated-identification boundary.** Identifier allocation and entity inception are separate claims. If the applicable subject-identity rule makes allocation constitutive, apply that rule. When a practice keeps allocation at build or registration separate from entity status, the identifier helps identify the candidate again. Establish continuity separately. First existence then requires a separate applicable identity rule; its absence yields the identity-governor blocker.
 
@@ -204,7 +202,7 @@ The **state-satisfaction claim** names:
 
 When persisted, this C.2.1 episteme has `completionSubject` as its EntityOfConcern. It says nothing yet about whether Work is complete.
 
-The separate **production-work-completion claim** names `productionWork`, the state-satisfaction claim, the same boundary, and the declared closure predicate or filled local A.6.RCD claim that makes this criterion satisfaction sufficient to close that Work. Its EntityOfConcern is `productionWork`.
+The separate **production-work-completion claim** names `productionWork`, the state-satisfaction claim, the same boundary, and the declared closure predicate or filled local A.6.RCD claim. Show how that rule closes the Work on this state finding together with any other facts the rule requires. Its EntityOfConcern is `productionWork`.
 
 If no closure governor is available, keep the positive state-satisfaction claim and return `missing-governor[production-work-completion]`; do not apply a subject-state predicate to Work by metonymy.
 
@@ -409,7 +407,7 @@ A negative claim additionally needs the applicable non-obtaining criterion or co
 
 **Stop.** If the affected vessel or process already exists and no production-completion criterion is current, the result records the Work, the transformation, and their obtaining Work-to-change predicate. The production-work-participation, entity-inception, and completion branches remain unopened.
 
-#### A.15.PROD:5.5 - PumpSkid assembly before PumpSkid identity
+#### A.15.PROD:5.5 - Can we date first existence without composing the PumpSkid changes?
 
 **Actual Work and change.** Mounting, wiring, fluid-connection, and whole-configuration changes may each be independently identified under A.3.4, and work parts may be grounded under A.15.1.
 
@@ -506,7 +504,7 @@ In the failing variant this constructor lacks the change-to-identity conjunct an
 | `CC-A15.PROD-7` | `productIdentitySpecification` is identified as a C.2.1 episteme without a surrogate future `producedEntity`. A named applicability predicate or filled local claim applies it to the candidate basis, subject context, and `inceptionBoundary`, and the entity is designated only once that applicable rule first holds. Distinguish this boundary from the time the claim is recorded. Publication availability, when required, is a separate E.24.PUB occurrence. Any claim that this is an edition of another specification names an obtaining C.2.1 `EpistemeEditionRelation`. |
 | `CC-A15.PROD-8` | Apply `A15PROD-D1` to `producedEntity` under `productIdentitySpecification` and its applicability basis. Establish first satisfaction at `inceptionBoundary` across the admissible history, including alternatives. For attribution also identify the contributing Work and effects under §4.5. |
 | `CC-A15.PROD-9` | For separately admitted Work occurrences whose effects jointly first satisfy the identity rule, establish each contribution, their joint sufficiency and the boundary. For a claim that these works constitute one identity-closing Work, establish the composite and its A.15.1 work-part relations. Incomparable minimal composites remain plural. Retain the applicable identity specification in each account. |
-| `CC-A15.PROD-10` | A completion use first names `completionSubject`, criterion episteme, applicability, boundary-state facts, and state-satisfaction predicate. A separate Work-completion claim names `productionWork` and the closure predicate or local claim that makes that satisfaction sufficient to close it. Missing closure semantics blocks only Work completion. |
+| `CC-A15.PROD-10` | A completion use first names `completionSubject`, criterion episteme, applicability, boundary-state facts, and state-satisfaction predicate. A separate Work-completion claim names `productionWork` and the closure predicate or local claim that closes it on that finding and any additional grounds the rule requires. Missing closure semantics blocks only Work completion. |
 | `CC-A15.PROD-11` | Historical state-satisfaction and Work-completion claims retain their criterion episteme, applicability basis, boundary, and boundary-state facts. Rework, a later criterion, damage, loss, delivery, acceptance, release, publication, or availability receives a separate claim. |
 | `CC-A15.PROD-12` | Each separately identified local assertion is one C.2.1 episteme with one truthful `EntityOfConcern`, claim content, effective reference scheme, and decided positive or negative polarity; no union concern is manufactured, and unresolved information sufficiency or reliance remains separately evaluated. |
 | `CC-A15.PROD-13` | An unresolved basis is returned as the missing-information, missing-governor, work-granularity, criterion, applicability, boundary-state, or transformation-composition blocker, not as a third predicate value. |
@@ -565,7 +563,7 @@ For the joint timing calculation in §4.5, [Abo Khamis et al., *The Complexity o
 | Borgo and Righetti, ["Towards Applied Constructional Ontology"](https://doi.org/10.3233/FAIA250480), 2025. **Ontology-design analogy about givens, constructors, dependence, mereology, and identity choices.** | The Rationale and the construction-label and composition anti-patterns retain only the caution that a chosen ontology construction or label does not settle a product-construction fact. The paper supplies no production-work, project-world inception, or production-completion practice answer. | **Retain as a limited design analogy, not SoTA-bearing product-construction evidence.** Lexical proximity between constructional ontology and constructing products supplies no support for sections 4.3-4.6 or case 5.5. |
 | The historical [W3C PROV-DM Recommendation](https://www.w3.org/TR/prov-dm/), 2013. **Historical lineage for provenance generation and availability.** | Sections 4.1, 4.5, and 4.6 separate production-work participation, entity-identity inception, production completion, and later availability so each can have its own work, rule, boundary, and evidence. | **Reject wholesale; retain as lineage.** PROV remains useful for provenance interchange, but its generation bundle is not imported as FPF's universal production ontology. |
 
-Use Scrum to test a product state, NASA guidance to distinguish realization from transition and IMO regulation to check designation. Each answers a different question about production.
+For each claim, check what the applicable practice source can settle. In the uses above, Scrum supplies an Increment criterion, NASA guidance distinguishes realization from transition and the IMO scheme governs ship identification numbers. To establish when the work ended, find the rule that closed that work (§4.6).
 
 ### A.15.PROD:12 - Relations
 

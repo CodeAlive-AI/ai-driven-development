@@ -103,7 +103,7 @@ When a change from an earlier intention matters, identify the earlier plan, what
 
 Distinguish a missed observation from a recorded value that was later excluded. A failed run, an inaccessible source and a revised interpretation each call for different evidence. Trace where the intended contribution became unavailable or changed meaning ([§5.2](35-rmp-4---preserve-a-criticism-ready-research-trace.md#rmp452---pump-p4-distinguish-absence-exclusion-and-interpretation)).
 
-If the outcome was known when a choice was made, retain that timing and the grounds for the choice under the method used. An advance commitment needs earlier evidence. Date any later sensitivity analysis or independent criticism separately.
+If the outcome was known when a choice was made, retain that timing and the grounds for the choice under the method used. To establish an advance commitment, identify what had to be settled and by when (§4.2). For a plan required before sampling or before access to the data, place the commitment before that event. Could the chooser have known the outcome by then? Compare the time of that choice with when each source could be used. Bring together everything the chooser could use by then, including earlier records, the choice of material and help. Could that combination reveal the outcome? If it could not, the chooser could not have learnt it from those sources. To establish that they actually knew it, look for evidence from that choice. If a dated prior record is itself required, check for it separately. Date any later sensitivity analysis or independent criticism separately.
 
 Identify the researchers, teams, AI agents or service providers that actually contributed, the operations each carried out and the tools used. For AI-assisted work, preserve the following details when they matter to the examination.
 
@@ -138,7 +138,7 @@ Give the reader enough information to locate the material and understand its con
 - The examination, research question and study portion, with the design as far as it is known.
 - The surviving plans and the grounds for claims about what took place.
 - The material used and the selections or transformations that affected it.
-- The timing of consequential changes and the contributions of people, tools or services.
+- The timing of consequential changes, who made them, and what tools or services supplied. Which decisions, if any, did a service make on someone’s behalf?
 - What can be inspected or reconstructed and which conclusions access restrictions or losses limit.
 
 One record can support several parts of the account. Link to suitable records and specify their identities or versions where later changes could make a reference ambiguous.
@@ -214,7 +214,7 @@ Use this checklist for the package's declared receiving examination.
 - Consequential material can be followed through selection and transformations to its receiving use, at the granularity that examination requires.
 - For a consequential change, the account identifies the earlier intention, timing, reason, effect and information available at the time to the extent supported.
 - The account distinguishes the consequences of missing observations, exclusions, failed runs, inaccessible sources and revised interpretations where they occur.
-- The account identifies significant contributions from people, teams, tools or services, the checks performed and the applicable responsibility, at the detail needed and permitted for the examination.
+- The account identifies who made each significant contribution, what they chose and what the tools or services supplied, the checks performed and the applicable responsibility, at the detail needed and permitted for the examination.
 - The account distinguishes surviving material, actual permitted access, public views, reconstruction and loss.
 - The material and permitted access support each examination described as criticism-ready. When an examination is prevented, the account identifies the limiting condition, any narrower supported use and a further source or change of design if one is needed and available.
 - A rerun or a later observation is identified by its own date, inputs and conditions.

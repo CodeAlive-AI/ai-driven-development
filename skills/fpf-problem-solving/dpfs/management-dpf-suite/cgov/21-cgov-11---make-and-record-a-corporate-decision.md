@@ -33,7 +33,7 @@ For an earlier decision, identify what the authorized holder actually did under 
 
 Use CGOV.3 when the power or its holder is unclear. Otherwise use the adequate existing answer. Establish the applicable procedure and cumulative conditions: for example, a board decision plus a class consent, rather than treating either as sufficient. A delegation may settle the route for a routine act.
 
-When several procedures are permitted, hold the matter and the time available fixed. For each procedure identify who can be reached, what they must learn from one another and whose agreement is needed. Allow time to answer an objection and put any resulting change to the required participants. A written procedure may save the work of convening a meeting but require every eligible director’s agreement. A meeting may permit a majority decision but require notice and actual participation. Choose a procedure that can meet the conditions (§5.3). Where several can, weigh what each lets the participants examine and resolve against the work and delay it entails.
+When several procedures are permitted, hold the matter and the time available fixed. For each procedure identify who can be reached, what they must learn from one another and whose agreement is needed. Allow time to answer an objection and put any resulting change to the required participants. A written procedure may save the work of convening a meeting but require every eligible director’s agreement. A meeting may permit a majority decision but require notice and actual participation. Work back from the deadline. For a meeting look for a time when an eligible quorum can take part together. For written approval trace how the same proposal can reach everyone whose assent is needed and how each assent can take effect in time. Choose a procedure that can meet its conditions. Putting the matter to a vote leaves the votes open (§5.3). Where several can, weigh what each lets the participants examine and resolve against the work and delay it entails.
 
 Identify how this procedure produces an effective decision. In one setting, votes at a meeting make the decision and minutes record it. In another, completion of a written resolution constitutes the decision.
 
@@ -65,7 +65,7 @@ If a material procedural defect is discovered, identify the affected act and the
 
 Make the record the procedure requires or retain a suitable existing one. Preserve the decision, relevant participation, conditions, material reasons and dissent to the extent required for its use.
 
-Communicate the usable decision to those who must act on it. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration.
+Tell those who must act what the decision allows and requires. Apply the message and the decision to the same proposed act. Compare permissions in both directions. Does either authorise an act the other leaves undecided or rules out? Compare duties separately. Does either require an act the other does not require? Include changes that could occur together. For a conditional approval, could each participant needed to commit the company tell in time when their part is authorised or due? Would their acts together bind the company only when all the conditions hold? Correct any difference in what the recipient could take as authorized or obligatory within the scope of the message. Identify who may sign or implement it where that remains a separate question, what must happen first and which change must return for reconsideration.
 
 If an objection arrives after the decision, check what was known or required at the time and what can still be changed. Who can suspend implementation, address a defect or reconsider the decision? Establish which duties and permissions remain in force before continuing the affected work. Provide the follow-up conditions needed by CGOV.13.
 
@@ -91,7 +91,7 @@ Lena compares the available offer as needed, decides and signs under the existin
 
 #### CGOV.11:5.3 - The same deadline under two procedures
 
-Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director is unavailable until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
+Suppose three directors are eligible to decide a proposal. Under the supplied rules, written approval requires all three. Two form a quorum at a meeting and a majority of votes cast carries the proposal. All have had the required notice and papers. One director has yet to give the required assent and cannot do so until after the deadline. The other two can meet in time and question the analyst together. Written approval cannot come in time. The meeting gives them a way to decide. Whether they will approve remains open.
 
 Now suppose all three can exchange views in writing, but no two can attend a meeting together before the deadline. If they can resolve their questions and agree to the same terms, they can approve in writing. If one proposes a change, check the new terms under §4.3 before relying on any earlier assent.
 
@@ -114,7 +114,7 @@ A well-supported proposal can make procedural defects less noticeable. Conversel
 
 | Question | What can go wrong | Useful correction |
 | --- | --- | --- |
-| Can we announce the recommendation as approval? | Check whether the authorized holder has performed the corporate act. | Use the recommendation in the applicable decision procedure. |
+| Can we announce the recommendation as approval? | Participants may act on a proposal the competent body never adopted. | Check what the authorized holder decided and on which terms. If a decision is still needed, put the recommendation through the applicable procedure. |
 | Does everyone present count for every matter? | Conflict or participation conditions can alter eligibility and quorum. | Establish the eligible participants for this act. |
 | Can the minutes omit a condition on the decision? | An implementer could miss the condition and treat the decision as unconditional. | Restore the condition the decision imposed and correct affected communication. |
 | Do we need another meeting if the existing delegation already suffices for this act? | Repeating the delegation adds no authority. | Use the effective delegated route within its limits. |
@@ -129,7 +129,7 @@ This requires attention to both judgement and institutional procedure. A valid a
 
 Preparation, deliberation, the corporate act and its record have different roles. Combining them without distinction lets evidence masquerade as power or a record masquerade as an act. Separating them without reconnecting them leaves decision makers with reports they cannot use.
 
-The method connects these contributions through the act being attempted. It accommodates different permitted procedures and uses current authority directly. Its output is the actual corporate decision with its usable conditions.
+The method connects these contributions through the act being attempted. It accommodates different permitted procedures and uses current authority directly. For a new act, return the decision and its conditions or the obstacle to making it. For an inquiry into a past act, return what the evidence establishes and what remains open (§§4.1 and 4.5).
 
 ### CGOV.11:11 - SoTA-Echoing
 
@@ -139,7 +139,7 @@ Under the [UK model articles for private companies limited by shares, arts. 5 an
 
 For a routine act within an effective delegation, using that power can spare the board a new decision (§5.2). Where the board must act, compare who could complete each permitted procedure in time (§4.1). Written exchanges can preserve reasons at little scheduling cost. A meeting can make questions and revisions easier, or allow a quorum to act when unanimity is out of reach (§5.3).
 
-Reopen the affected participation and advice when interests, authority, information or the proposal change (§§4.2–4.3). Follow the resulting conditions through the record to the person who can act (§4.5).
+Reopen the affected participation and advice when interests, authority, information or the proposal change (§§4.2–4.3). Follow the resulting conditions through the record to those who can act (§4.5). Will they know in time what they may or must do and on what conditions?
 
 ### CGOV.11:12 - Relations
 

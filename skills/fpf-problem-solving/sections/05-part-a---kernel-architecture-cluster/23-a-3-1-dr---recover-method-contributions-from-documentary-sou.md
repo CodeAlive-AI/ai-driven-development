@@ -66,7 +66,7 @@ Build the dossier around what you must establish or decide. In the simplest case
 7. **Prepare the downstream subjects.** A.3.1.QM receives only identified Methods and individually scoped candidate Method accounts, each with a dependency slice sufficient to judge contribution, inputs/results, applicability, burden, capability, support, authority/access, and evidence.
 
    B.1.5.CM receives a proposed-whole account when whole identity and relations are the question; retain its proposed semantics, participant statuses, relation boundary, and source slices. Other kinds remain in the dossier or accompany those subjects without becoming Methods.
-8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. You have recovered enough when the recipient can identify the subjects and trace the grounds needed for each required finding or decision. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue where the answer remains useful. State the limits of what you recovered.
+8. **Return the dossier and any blocking gaps.** Use open navigation sections when they help retrieval. For each required finding or decision, trace the subject and the grounds back through the dossier using only what the recipient can access in time (§4.1.2). Check what the retained material still warrants. If edition, role, receiving use, a needed current comparator, source return, kind, relation, or evidence is missing, name the affected contribution and the missing basis. Continue where the answer remains useful. State the limits of what you recovered.
 
 ##### A.3.1.DR:4.1.1 - Select the Recovery Profile Per Source
 
@@ -189,7 +189,7 @@ Change the example. Now eligibility also requires a valid supplier certificate. 
 - [ ] Navigation sections can be added, split, or omitted; membership in one does not establish a type.
 - [ ] Every direct relation has a source or evidence basis independent of layout.
 - [ ] Identified Methods and candidate accounts are distinguishable from descriptions, Systems, capabilities, assignments, evidence, and relations.
-- [ ] For each subject passed to A.3.1.QM the recipient can trace the grounds for the intended judgement and tell which choices the source settled. The dependency slice omits material the recipient can spare.
+- [ ] For each subject passed to A.3.1.QM, trace the intended judgement to the retained grounds. Show which choices follow from the source and which remain open. Remove what the recipient can spare after checking the changes they may face (§4.1.2).
 - [ ] Missing source access, kind, relation, or evidence remains visible.
 - [ ] No package, chapter, list, view, or section creates Method candidacy, family membership, composition, or `methodPartOf`.
 
@@ -197,7 +197,7 @@ Change the example. Now eligibility also requires a valid supplier certificate. 
 
 | Anti-pattern | Repair |
 | --- | --- |
-| Six local sections become six ontology kinds. | Call them open navigation and keep each entry's existing kind. |
+| Treating the sections used to find contributions as kinds of contribution. | Establish each contribution’s kind from what the source says about it. Reorganising the sections need not change any of those claims (§4.1). |
 | Everything actionable becomes a Method candidate. | Require a reusable way-of-doing account; keep support, capability, evidence, and authority under their direct kinds. |
 | The package is reduced to a procedure. | Recover rationale, framing, intended use, inputs/results, support, evidence, and authority where they could change the answer, its grounds or a decision (§4.1.2). |
 | The whole package is copied for provenance. | Attach a bounded dependency slice to each Method/account and retain a source return to the package edition. |
@@ -205,7 +205,7 @@ Change the example. Now eligibility also requires a valid supplier certificate. 
 
 ### A.3.1.DR:9 - Consequences
 
-The package becomes selectively reusable while its provenance and the kinds of its contributions remain explicit. Later qualification can inspect one Method or account together with the dependencies that make its use meaningful.
+For a single instruction as well as a whole package, you can distinguish the rule a source supplies, the choice its author made for one case and the work left to you. Before shortening the account, check which choices the recipient can still justify when circumstances change (§4.1.2). Later qualification can inspect one Method or account with its sources and the support it needs.
 
 The cost is explicit kind and relation recovery. Important support, authority, or evidence conditions may become more visible than the source's headline procedure.
 

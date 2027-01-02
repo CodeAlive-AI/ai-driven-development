@@ -40,7 +40,7 @@ You can work back from a question to what you need from the theory, or follow a 
 
 #### B.5.TU:4.1 - Choose an application worth constructing
 
-**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, read the account of the job, watch an attempt or ask the person who needs the answer to show where they would use it. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
+**If the question is set,** say what someone needs to understand, explain, predict, obtain, rule out or change. For an application in practice, find the step in the job that would use the answer. From the task and any available account, follow what the step does back to the information or means it needs. If the use still matters and remains unclear, check what the recipient has to do next and what the answer could supply. Consult the recipient if possible. For a claim about actual use, look for evidence from the work. Which claim needs support? What must the next operation be able to use? Look in the theory for a rule with that conclusion or a construction that could supply what is missing. To compare unfamiliar terms, match who or what acts on what, under which conditions and with what effect (§4.3).
 
 If you try a smaller case, say what operation or inference you could take back to the assignment. The question “Can these two operations use the same input?” can expose a missing composition rule. Permission to use a formal input twice still leaves open whether a particular implementation can supply both operations.
 
@@ -127,7 +127,7 @@ If free to design the reading, assign one mark to each distinct pair of answers.
 
 Before committing the only specimen to a destructive assay, establish whether the assay can deliver the required distinctions. If the order requires both assays themselves, the tables cannot replace them. Dividing the specimen may supply both inputs if the assays admit the resulting portions.
 
-The common method discovers the needed theory operation and returns its consequence to use. The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
+Trace each use of a shared input. Check whether the theory permits the required reuse and whether the practitioner can supply it. When only the answers are due, test what can be recovered from a result that can be shared (§4.3). The cartesian construction and its contrast with tensor composition come from [Baez and Stay, §2.3](https://arxiv.org/html/0903.0340v3); the input-count argument makes the stated restricted case inspectable.
 
 #### B.5.TU:5.2 - Use variational mechanics to answer a motion question
 
@@ -179,12 +179,12 @@ Familiar terminology can make a supplied interpretation look independently recov
 
 ### B.5.TU:8 - Common Anti-Patterns and How to Avoid Them
 
-| Observed difficulty in the method's cases | Repair |
+| Difficulty in applying a theory | Repair |
 | --- | --- |
-| Reuse a composition while overlooking how many inputs it consumes. | Recover the permitted operations and supply their inputs; in the cartesian case in §5.1, copying the input `x` supplies both arguments. |
-| Evaluate a familiar-looking expression before filling its arguments. | Construct the path, derivative and substitution required by the operation, as in :5.2. |
-| Improve the calculation of a path while overlooking how the carriage has to start and finish. | Work the proposed calculation back to the motion it permits. Compare the velocities as well as the positions at the start and finish. The undriven model rules out the requested trip from rest to rest. A design for making the trip must account for how the motion changes. |
-| Discard an infeasible optimizer together with its valid bound. | Interpret each result separately; :5.3 retains the exclusion of value 7. |
+| Reuse a composition while overlooking how many inputs it consumes. | Trace what each operation needs, what remains after use and what the rules and available means let you copy (§§4.3, 5.1). |
+| Evaluate a familiar-looking expression before filling its arguments. | Recover the operation from its definition. Work back from each argument to what supplies it, including any intermediate operation such as differentiation in §5.2. |
+| Refine a calculation before checking whether the model permits the result you need. | Compare what the rules imply with all the conditions on an acceptable result. If they conflict, find the assumption a new design would have to change (§§4.3–4.5). In §5.2 the required endpoint velocities rule out the proposed motion without a force. |
+| Discard an infeasible optimizer together with its valid bound. | Check that every eligible choice is covered. A target above an upper bound is then excluded. To claim a maximum, also show that an eligible choice attains the claimed value and none exceeds it (§§4.5, 5.3). |
 | Require the same depth of study for using and altering a result. | Locate the contribution the work needs, then recover or obtain the reasoning that enables it. |
 
 ### B.5.TU:9 - Consequences

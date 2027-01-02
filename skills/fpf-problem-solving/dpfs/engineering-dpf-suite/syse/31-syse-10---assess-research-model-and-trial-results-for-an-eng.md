@@ -119,8 +119,8 @@ separately applies `C.11` and records the choice.
    explanations, hypotheses, heuristics, models, mathematical lenses, observations, accounts of prior Work, and contradictory
    results. State their currentness and transfer limits. Identify the receiving claim separately from the sources' own claims.
 3. **State what each result can distinguish.** Name the rival claims or alternatives, applicable conditions,
-   inputs and controls, measurements, sensitivity, uncertainty, and the result that would leave the decision
-   unchanged. If the live problem is choosing one further probe, use `C.11`; for an experiment set or sequence,
+   inputs and controls, measurements, sensitivity, uncertainty, and how each possible finding would affect the decision
+   or its grounds. If the live problem is choosing one further probe, use `C.11`; for an experiment set or sequence,
    use a specialist experimental-design Method.
 4. **Qualify model and representation use.** State the modeled subject, purpose, assumptions, omissions,
    parameters, boundary conditions, solver or inference Method, verification, calibration, validation,
@@ -158,7 +158,7 @@ do not require the other assurance activities when no assurance claim is being m
 
 **Work backward from the needed claim.** Which conclusion about use does the decision depend on? When a measurement of one part stands for the performance of the whole, ask what could still go wrong for the recipient even if the measured value were ideal. Trace how that property of the part contributes to the result in use. Look for an interaction or operating circumstance that could break it. When an agreement uses the measurement itself for acceptance, apply the agreed rule. A claim about the wider benefit still needs the connection.
 
-Set one source aside. Try to reach the needed claim from what remains. Repeat for each proposed argument, tracing its premises back to any shared observations (§4.6 of SYSE.4). A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
+Set one source aside together with the conclusions that depend on it. Can any of them be obtained another way? Try to reach the needed claim from what remains. If the same assumption or observation supports several sources, also remove that common support from all of them together. Repeat for each proposed argument, tracing its premises back to any shared observations (§4.6 of SYSE.4). A source may instead suggest a design or explain a phenomenon. Use it for that contribution.
 
 **Follow each contribution forward.** State what its Method and performed Work directly establish under their
 own conditions. Then explain the consequential step to the receiving claim. For a qualified measurement of the
@@ -178,7 +178,7 @@ not supply those bounds. Do not add uncertain quantities or multiply confidence 
 measurement or probability relation. Two accounts copied from one trace do not add an independent observation.
 Preserve shared premises so that a correction can reach every dependent use.
 
-**Challenge the claim at its stated reach.** Start with the way the System could approach a limit in use. Can the adverse influences occur together, in the stated configuration under an allowed way of operating it? If a conservative range covers all such cases and stays within the limit, it can settle the guarantee. If the range extends beyond the limit, check whether the System could actually reach that region. One attainable failure refutes a prediction of success in every case. To rule out every permitted design or response, examine what could still work after that failure or identify a constraint that rules them all out.
+**Challenge the claim at its stated reach.** Start with the way the System could approach a limit in use. Can the adverse influences occur together, in the stated configuration under an allowed way of operating it? If a conservative range covers all such cases and stays within the limit, it can settle the guarantee. If the range extends beyond the limit, check whether the System could actually reach that region. One attainable failure refutes a prediction of success in every case. To rule out every permitted design or response, establish a failure for each or find a constraint that excludes them all. The load that defeats one design need not defeat another. If the design can adapt, check what the operator could know and still change before the failure (§4.1 of SYSE.17).
 
 **Find the observation that would matter.** Ask which decision you could take on the present evidence. Where one uncertain contribution prevents a conclusion, work back from the limit to the precision, coverage or timing the missing evidence would need. Could a proposed test supply that result? A trial can establish what happened on one occasion. A failure can refute a claim about every occasion if this one falls within the stated range. To support that wider claim, explain how the findings cover the other uses and configurations. If both favourable and adverse findings would leave the same choice open for the same reason, identify that obstacle. Would the finding help together with another result obtainable in time (`SYSE.9:4.1`)? Honour any agreed test or delivery independently.
 
@@ -214,7 +214,7 @@ necessary contributions hold together. It can therefore retain a valid result wh
 that depended on a failed transfer or shared premise.
 
 Different inputs change different parts of the decision. For example, a theory can generate an alternative, a
-heuristic can guide search, a simulation result can reject an infeasible region, a failed trial can expose an
+heuristic can guide search. One failure can refute a guarantee that the design works throughout the modelled range. Establish that the situation and response belong to the model and that numerical error cannot account for the failure. To exclude a region of designs, explain why each fails (§4.1.1). A failed trial can expose an
 interface assumption, and an operating observation can reopen a model-use claim. Each input keeps its governed
 kind and epistemic status. A routine observation or a result from another investigation can supply additional evidence. Establish what produced it, which configuration it concerns and what claim it can support. When the question calls for a new probe, choose a suitable design and obtain the authorization its execution requires. An assignment to perform a new trial also requires that trial to take place.
 
@@ -231,7 +231,7 @@ The project uses several unlike results:
 | Method and Work | Result used | Supported and unsupported use |
 | --- | --- | --- |
 | analytic control reasoning | Stability and sampling claims for a linearized plant region. | Supports local stability under the stated approximation; does not cover nonlinear storage behavior, sensor faults, or installed performance. |
-| Modelica simulation | Plant and controller traces over selected weather, load, and tariff situations. | Rejects several storage-dispatch candidates and supports one timing range; does not provide observed physical performance or cover unmodeled installation effects. |
+| Modelica simulation | Plant and controller traces over selected weather, load, and tariff situations. | Reject several storage dispatch rules. For each, establish a violation in an attainable case in the model after allowing for numerical error. The timing range covers the runs examined. Use §4.1.1 to extend the claim to other situations or to the installation. |
 | software-in-the-loop checks | Repeatable results for controller logic, state transitions, and selected properties. | Supports correspondence for the tested software edition; does not establish hardware timing, sensor behavior, actuator response, or building benefit. |
 | controller-in-the-loop trial | Measurements from controller hardware, sensor emulation, inverter interface, and selected fault injections. | Supports timing, I/O, fallback, and selected cycling claims for the bench configuration; does not establish installed hydraulic, acoustic, or occupant effects. |
 | installed-plant trial | Calibrated temperature, power, state, and fault observations during a bounded low-ambient interval. | Supplies observations and configuration grounds for the first increment's assessment; the receiving claim needs the inference and joint conditions below. It does not establish seasonal reliability, another compressor variant, or every tariff policy. |
@@ -326,8 +326,7 @@ the observations that would reopen it.
       affected-System evidence have been sought in proportion to the decision consequence.
 - [ ] The assessment states what is supported, contradicted, narrowed, or unresolved and what that means for the decision;
       it is not treated as authority or acceptance.
-- [ ] The stopping and reopening conditions are stated. Keep required tests. Where a choice or design remains, use `C.11` to choose a local probe
-      or a specialist Method for a set or sequence of experiments.
+- [ ] The stopping and reopening conditions are stated. Keep required tests. Where inquiry is optional, the authorized Agent uses `C.11` to compare a further local probe with acting on the present evidence or other available options. Use a specialist Method to design a set or sequence of experiments.
 
 ### SYSE.10:8 - Common Failures and Repairs
 

@@ -35,6 +35,8 @@ Start at the point where a reader will need to draw an inference, make a choice 
 
 **What could change the order?** Hold the reported events fixed. Would the reader’s judgement change if a different reason explained the same outcome? Find what would tell those reasons apart. Give the reader access to it before they must decide, or show what remains open. If the reader must discover the reason, check whether a heading, the selection of details or the order of two clues gives it away. Try delaying the cue until after the attempt. Keep the evidence available. For a moment of suspense, try the same change and ask what the reader could still hope or fear (NSTD.5).
 
+**Can I give the reader enough to follow the scene and still leave the outcome open?** Choose the point where both readings should still be possible. What is the least you must have told the reader to make sense of the action by then? For fixed passages with only strict requirements about which must come first, take those passages and all their prerequisites. Can you order them, then continue with the rest (A.6.3.NAR §4.3.1)? If so, try giving just that much. With the reader’s background, can you still tell two consistent stories that agree with all those disclosures and differ about the outcome? Check the clues together. If no account fits, resolve the inconsistency first. If at least one fits and the required disclosures already settle the outcome, adding more facts consistent with them cannot reopen the question. Try a different way to establish what the scene needs, change the scene or move the intended pause. Where a silence, the order itself or a narrator's reliability can change what a clue means, check the actual telling up to that point (NSTD.4).
+
 Compare the result with the source. Use the note below when another worker or a later comparison needs the choices.
 
 ```text
@@ -52,7 +54,7 @@ NarrativeOrderingRule@Context:
   additionalClaimReferences?:
 ```
 
-A sequence can follow chronology, causal or logical dependency, discovery, teaching prerequisites, tension, viewpoint or the grounds for a decision. Choose the relation the account needs to foreground. If learners should try a choice unaided and practitioners need an immediate answer, separate the task from the explanation (NSTD.3). To compare orders alone keep the content fixed (§5). Explain a departure when an otherwise plausible reading would confuse that order with another.
+A sequence can follow chronology, causal or logical dependency, discovery, teaching prerequisites, tension, viewpoint or the grounds for a decision. Choose the relation the account needs to foreground. A reader trying a choice unaided needs the task before the answer. A reader checking a decision may need the answer at once. Give readers separate access to the task and its explanation when serving both uses (NSTD.3). To compare orders alone keep the statements fixed and change their positions (§5.5). The repairs in §§5.2–5.3 change the content too. To establish why the author chose an order, seek evidence of that choice. The passage itself shows the order used. Explain a departure when an otherwise plausible reading would confuse that order with another.
 
 If the choice is unclear, compare the passage using the questions below.
 
@@ -65,7 +67,7 @@ If the choice is unclear, compare the passage using the questions below.
 
 Follow the inferences at the points where someone must use them. If a second reader has to act partway through the account, establish what is already available to that reader. A disclosure at the end may explain in retrospect an action that could not have been chosen on those grounds earlier. For an interpretation requested after the whole reading, use what is then available. A later disclosure can give grounds to revise an earlier interpretation. A whole story can also support several readings. Use NSTD.9 if those interpretations need developing or comparison. For a claim about what a particular reader understood, or when they understood it, use NSTD.6 with evidence from the relevant reading and point in time. An anticipated response is sufficient for planning its examination.
 
-A lesson can introduce an example, recount the discovery that made a distinction interesting and then supply its proof. A live account can follow observed events in time, while a later recap examines causes. A story can show effects before revealing their cause. Make the transition recognizable when the reader’s task depends on which relation the order expresses. For a decision made before a later update, reconstruct when the fact was observed, when the decision holder could have received it and when the choice was made. A dated observation can establish what happened. A receipt or another warranted account of access can establish what was knowable to that actor. What reached the reader in the opening scene may have reached the actor only after the choice.
+When one order gives way to another, make the transition recognizable wherever the reader’s task depends on which relation the order expresses (§5.5). For a decision made before a later update, reconstruct when the fact was observed, when the decision holder could have received it and when the choice was made. A dated observation can establish what happened. A receipt or another warranted account of access can establish what was knowable to that actor. What reached the reader in the opening scene may have reached the actor only after the choice.
 
 For a constraint-governed unfolding structure (CGUS), follow the path the account presents. At each choice compare what the rule then allowed with what the reader could take to be allowed from the order alone. Show a branch, return, exit or stop when the reader needs it to explain what happened or determine what could happen. A demonstration of one path need not prescribe that sequence for future work.
 
@@ -155,7 +157,7 @@ The account identifies the observed sequence and a specific remaining question a
 | The sequence is readable but a necessary relation disappears. | Restore that relation or change the order. |
 | The order has a name, but a reader reports a different dependency. | Check the passage and what informed the response. If the passage obscures the intended dependency, revise the wording or order. |
 | The reader recovers the relations needed for this use. | The result supports the sequence for that reader under the observed conditions. Retain it where adequate. Consider a change if its expected contribution warrants the effort. |
-| The route will be reused with changed material or audience preparation. | Find where the new readers first need a relation or clue. Compare what they could know by then with what made the earlier order work (§4). Where sufficient evidence is already available, apply it. Where the changed use leaves a consequential question open, compare a representative case. |
+| The route will be reused with changed material or audience preparation. | Find where the new readers first need a relation or clue. Compare what they could know by then with what made the earlier order work (§4). Derive the needed step from what is available then, including the assumed preparation. To challenge the order, look for material in the new range for which a needed premise would arrive late. For a question about actual use, check existing work before seeking a further observation. |
 
 Use `NSTD.6` when the task requires an evaluation of the order for a particular reader and use.
 
@@ -219,7 +221,7 @@ A chronological, dramatic or slide order that feels natural to its author can hi
 | `CC-NSTD2-1` | The chosen sequence serves the reader's task; an explanation of its rule is available where the choice matters. |
 | `CC-NSTD2-2` | The relations needed for the reader’s task are recoverable by the time they must be used. For a promised independent attempt, the order also leaves the choice open. A later disclosure can complete a retrospective interpretation. |
 | `CC-NSTD2-3` | Narrative order is not treated as physical time, proof order, work order, or decision authority without source support. |
-| `CC-NSTD2-4` | If reliance calls for a return to the source, the reader can recognize the occasion and reach the pertinent material in time. |
+| `CC-NSTD2-4` | If reliance calls for a return to the source, identify what signals that need before the next inference. Follow the route with the access and time available to the intended reader. |
 | `CC-NSTD2-5` | Use `C.34` for architecture-specific preservation claims and `A.6.3.CSC` for a claimed coarsening. Use `C.2.8` through `NSTD.6` for reader-relative structural amount, and `C.33` for architecture-description adequacy. Ordinary source comparison needs no such additional claim. |
 
 ### NSTD.2:8 - Common Anti-Patterns and How to Avoid Them
@@ -250,9 +252,9 @@ These sources contribute distinct operations to the comparison.
 - From narrative planning, distinguish the order of events from their presentation. Mark a divergence when it could mislead the reader about causality or dependency.
 - For an architecture explanation, compare the account with the relevant structures and views. Use `C.30.ASV`, `C.33` or `C.34` only for the architecture question each defines.
 
-For a short account of the incident in the Readme, try two versions. One can report the change at 14:00, failures at 14:02, rollback at 14:05 and recovery at 14:07. The other can use the same chronology and add that the log leaves open what caused the failures and whether the rollback produced the recovery. Choose the detail the reader needs to reconstruct the sequence or assess a causal claim.
+For the incident in the Readme, adding a qualification about what the log leaves unresolved changes the content even if the chronology stays fixed. Choose the detail the reader needs to reconstruct the sequence or assess a causal claim.
 
-The two incident accounts differ in what they say. To isolate what order contributes, keep the statements and vary their positions (§5.5). Ask what the reader can infer where the disputed connection first matters. If both sequences leave the question open, look for missing grounds or a change of wording that would make an existing connection clear (NSTD.3). For an ordinary passage, a direct comparison of the relevant relations may suffice. For suspense or aesthetic rhythm, consider an order that serves that aim while preserving the relations the work needs. Reconsider the choice when the task changes, an observed difficulty concerns the order, or another equally economical arrangement would make the needed relations clearer.
+To isolate what order contributes, keep the statements and vary their positions (§5.5). Ask what the reader can infer where the disputed connection first matters. If both sequences leave the question open, look for missing grounds or a change of wording that would make an existing connection clear (NSTD.3). For an ordinary passage, a direct comparison of the relevant relations may suffice. For suspense or aesthetic rhythm, consider an order that serves that aim while preserving the relations the work needs. Reconsider the choice when the task changes, an observed difficulty concerns the order, or another equally economical arrangement would make the needed relations clearer.
 
 ### NSTD.2:12 - Relations
 

@@ -36,7 +36,7 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 | § | ID & Title | Status | Keywords & Search Queries | Dependencies |
 | :--- | :--- | :--- | :--- | :--- |
 | 4 | [CB.4 - Design a Space and Shared Activity for Its Purpose](14-cb-4---design-a-space-and-shared-activity-for-its-purpose.md) | Stable | Meeting, platform or shared space; activity and next use | The intended contribution; professional inputs when needed |
-| 5 | [CB.5 - Obtain and Return Useful Contributions from Participants](15-cb-5---obtain-and-return-useful-contributions-from-participa.md) | Stable | Case clinic, demonstration, joint work, project review | Prepared work and capable contributors; domain methods |
+| 5 | [CB.5 - Obtain and Return Useful Contributions from Participants](15-cb-5---obtain-and-return-useful-contributions-from-participa.md) | Stable | Replies arrive but who can use them? Deliver advice, make a resource available or obtain a response to a proposal | Access to recipients, willing contributors and the relevant professional judgement |
 | 6 | [CB.6 - Recognise a Contribution and Choose a Meaningful Response](16-cb-6---recognise-a-contribution-and-choose-a-meaningful-resp.md) | Stable | Whom should we thank and how? Unwanted awards and work a prize might discourage | A contribution and what is known of its use |
 | 7 | [CB.7 - Prepare and Sustain Distributed Organising](17-cb-7---prepare-and-sustain-distributed-organising.md) | Stable | Founder overload; prepare hosts; shared attention; absence and backup | Willing performers, access and preparation |
 | 8 | [CB.8 - Make Participation Rules Usable and Resolve Incidents](18-cb-8---make-participation-rules-usable-and-resolve-incidents.md) | Stable | Rules, reporting an incident, appeal and correction. Is return still possible? | Actual authority; CB.13 when mandate is missing |
@@ -49,7 +49,7 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 | 10 | [CB.10 - Understand the Value of Participation and Cultural Work](20-cb-10---understand-the-value-of-participation-and-cultural-w.md) | Stable | What value occurred? Stories, observations, failure and burden | Particular uses; C.28/RMP for stronger causal inquiry |
 | 11 | [CB.11 - Continue, Change, Transfer or End a Community Arrangement](21-cb-11---continue-change-transfer-or-end-a-community-arrangem.md) | Stable | Continue, reduce, transfer, split, pause or end | Receiving work, provision and a valid decision |
 | 12 | [CB.12 - Support a Useful Repeated Action of Participation](22-cb-12---support-a-useful-repeated-action-of-participation.md) | Stable | Useful repeat action; occasion, friction and return | A wanted action; HCD when capability is missing |
-| 13 | [CB.13 - Establish a Workable Mandate for Shared Decisions](23-cb-13---establish-a-workable-mandate-for-shared-decisions.md) | Stable | Who may decide? Common mandate, delegation and challenge | The affected people, common subject and permissions |
+| 13 | [CB.13 - Establish a Workable Mandate for Shared Decisions](23-cb-13---establish-a-workable-mandate-for-shared-decisions.md) | Stable | Who may decide? Common mandate, delegation and challenge | Affected parties, common subject and permissions |
 
 ## Part D - Develop practice and connect its contributions
 
@@ -67,20 +67,26 @@ CB is this framework's reference code; its numeric local locators give CB.1–CB
 | [Community Management Principles Framework Sources and Edition Notes](_index.md#community-management-principles-framework-sources-and-edition-notes) | Recover source limits, external contributions and changed-use returns. |
 | [CB.Edition - Edition and use](_index.md#edition-and-use) | Identify and cite this edition; find licensing terms. |
 
+## Links from earlier editions
+
+### “CB.11:4.5 - Transfer through receiving use”
+
+[CB.11:4.5 - Establish what transfers and check the uses promised](21-cb-11---continue-change-transfer-or-end-a-community-arrangem.md#cb1145---establish-what-transfers-and-check-the-uses-promised).
+
 # Community Management Readme
 
 ## Practical entries
 
-Use this framework when people need useful participation, relationships or joint contributions: help one another, take part in a valued activity, keep shared work feasible, or make their experience useful elsewhere. A community organiser, participant, practitioner, sponsor or assisting agent can enter at the difficulty already present. When the proposed community is meant to support a wider cultural purpose, CB.1 also helps decide whether that purpose needs a community contribution at all.
+Use this framework to help participants work together, develop relationships, take part in an activity they value or make their experience useful elsewhere. Who can contribute, and whose own participation does the result require? A community organiser, participant, practitioner, sponsor or other agent can enter at the difficulty already present. When the proposed community is meant to support a wider cultural purpose, CB.1 also helps decide whether that purpose needs a community contribution at all.
 
 Choose an entry or a method in the [Table of Contents](_index.md#table-of-contents) by the result you need. Read the Problem frame to check when the method fits and the Solution to work out how to apply it. Establish who must receive, perform or help develop the practice in question. A worked case can show how participants reached their result. Return to the roles, contributions and conditions that matter for yours. If you need assistance, commission the work it can supply. A membership service might recover the terms the chapters adopted or arrange a handover under those terms. To establish whether a volunteer wants another season, use that volunteer’s own decision.
 
 ### OFFER — Choose what would help
 
 - **Situation:** You have been asked to start or grow a community, but people may need an existing resource, independent practice, expert help or company with one another.
-- **Question:** Which contribution is worth making for these people under the available conditions?
-- **First useful result or blocker:** A credible offer and a bounded action to obtain a response, or the particular missing contribution that prevents an honest offer.
-- **Start with:** [CB.1](11-cb-1---choose-a-useful-cultural-or-community-contribution.md). People can learn a shared practice without exchanging messages or meeting one another. If you already solve the problem, what might someone else's way let you try? See [CB.14 §4.2](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md#cb1442---use-differences-to-find-a-useful-exchange) for choosing a comparison.
+- **Question:** Which contribution is worth making for the intended recipients under the available conditions?
+- **First useful result or blocker:** A credible offer with a first step if a response is needed, a reason to keep what works or the missing contribution that prevents an honest offer.
+- **Start with:** [CB.1](11-cb-1---choose-a-useful-cultural-or-community-contribution.md). Practitioners can acquire and use a shared practice without exchanging messages or meeting one another. If you already solve the problem, what might someone else's way let you try? See [CB.14 §4.2](24-cb-14---develop-and-maintain-a-shared-repertoire-of-practice.md#cb1442---use-differences-to-find-a-useful-exchange) for choosing a comparison.
 - **Stop or return:** Keep an adequate existing arrangement. When the offer is sound and the remaining task is a first exchange, move to CB.2; when a professional method or permission is missing, obtain it from a source that can provide the method or grant the permission.
 
 ### EXCHANGE — Make one request lead to useful help
@@ -88,7 +94,7 @@ Choose an entry or a method in the [Table of Contents](_index.md#table-of-conten
 - **Situation:** People have joined a group, but a shareable question still has no relevant, willing contributor or useful answer.
 - **Question:** How can this particular exchange be completed?
 - **First useful result or blocker:** The recipient gets the agreed introduction, answer or next step, or the organiser identifies the missing contribution. When the order includes a report of use, agree who will return it and when.
-- **Start with:** [CB.2](12-cb-2---arrange-the-first-useful-exchanges.md). Use CB.5 when the difficulty is choosing and carrying out a richer contribution such as a case clinic or project review.
+- **Start with:** [CB.2](12-cb-2---arrange-the-first-useful-exchanges.md). Use [CB.5](15-cb-5---obtain-and-return-useful-contributions-from-participa.md) when contributors are ready to help but you still need to work out what the recipient can use, obtain it or arrange a promised reply.
 - **Stop or return:** An urgent accountable answer may require a service. Reconsider the offer through CB.1 when the central contribution repeatedly cannot be obtained.
 
 ### CONTINUE — Carry a voluntary activity through a change of organiser
@@ -101,7 +107,7 @@ Choose an entry or a method in the [Table of Contents](_index.md#table-of-conten
 
 ## How to use the language
 
-Use the method that answers your present difficulty. Choose a contribution that can answer the situation with the available skills, time and means, and whose total burden is acceptable to those undertaking it. Obtain the inputs it needs, perform the relevant work, and inspect what reached the intended recipient or activity. The [Architectural Reference](_index.md#community-management-principles-framework-architectural-reference) explains how to connect methods and why the alternatives matter. The [Applications](27-applications.md) show complete constructed uses across unlike settings.
+Use the method that answers your present difficulty. Choose a contribution that can answer the situation with the available skills, time and means, and whose total burden is acceptable to those undertaking it. Follow the proposed contribution from the inputs available to what recipients could obtain. Carry out the work entrusted to you. For delivery or an account of use, establish what reached them. The [Architectural Reference](_index.md#community-management-principles-framework-architectural-reference) explains how to connect methods and why the alternatives matter. The [Applications](27-applications.md) show complete constructed uses across unlike settings.
 
 The four Parts group related questions so you can start where you need help. You can begin with a resource dispute, an incident, a missing contribution or a useful existing practice. Follow another pattern when you need its result. Permission refused, unavailable expertise or a burden that nobody accepts can stop the proposed action.
 
@@ -129,7 +135,7 @@ Generated by the skill's splitter: one file per section, in reading order.
 
 - [CB.1 - Choose a Useful Cultural or Community Contribution](11-cb-1---choose-a-useful-cultural-or-community-contribution.md) (218 lines)
 - [CB.2 - Arrange the First Useful Exchanges](12-cb-2---arrange-the-first-useful-exchanges.md) (223 lines)
-- [CB.3 - Make Entry and Changes of Participation Workable](13-cb-3---make-entry-and-changes-of-participation-workable.md) (196 lines)
+- [CB.3 - Make Entry and Changes of Participation Workable](13-cb-3---make-entry-and-changes-of-participation-workable.md) (198 lines)
 
 ### Part B - Make shared participation useful
 

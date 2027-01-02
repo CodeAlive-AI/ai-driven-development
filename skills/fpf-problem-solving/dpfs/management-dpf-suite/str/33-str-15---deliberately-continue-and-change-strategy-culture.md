@@ -46,11 +46,11 @@ Identify the participants or population, organization or community, setting, per
 
 For an account of current or past practice, establish what happened under the stated conditions. Label a prospective account as a proposal or hypothesis. A claim about a wider population or period needs evidence at that scope.
 
-A short account might say, “In this team, experienced analysts teach the alternative-comparison routine. Meeting notes retain its grounds, but the next decision discussion omits unresolved cost claims.” Each of these claims needs evidence of the relation it describes.
+Establish each claim about the practice from evidence of that relation. Where a contribution seems to disappear, check the work that could have used it outside the exchange you observed (§5.1).
 
 #### STR.15:4.2 - Separate the relations that can change the answer
 
-Start with a contribution or distinction that matters to the question. Trace it through the stages relevant to the question, such as a proposal, discussion and later choice. For past work, use permitted records, observations or participant accounts to compare what was available with what participants said, changed or relied on. For a proposal, check how the next participant could obtain and use it. The questions below help locate a gap.
+Start with a contribution or distinction that matters to the question. Trace it through the stages relevant to the question, such as a proposal, discussion and later choice. For past work, use permitted records, observations or participant accounts to compare what was available with what participants said, changed or relied on. For a proposal, follow the route available to the next participant. Using the material that would reach them in time, the skills assumed and any help still available, derive the next step or locate the missing premise or operation. If they are meant to raise objections themselves, check whether a prompt already names the objection or suggests where to look. To examine a proposal that relies on unaided discovery, leave the evidence in place and withdraw any such hint. Could they still discover the objection and get it considered before commitment? To attribute the discovery to them, look for their work before the hint. The questions below help locate a gap.
 
 | Cultural relation | Practical question |
 | --- | --- |
@@ -80,7 +80,7 @@ A sufficient account can justify continuation. An independently adequate archive
 
 When a response is requested, compare feasible alternatives that bear on the question. They may include retaining the arrangement, a narrow change, a branch for different conditions or stopping a burdensome intervention. Identify the relation each change could affect and the work and authority it would require.
 
-Possible changes include demonstrating how a serious alternative affects a decision, retaining an objection with the premise it challenges, allowing more discussion time, making reasoning accessible, or changing which contributions the decision holder recognizes. Select changes by the relation the inquiry established.
+To propose a change, trace how a contribution could reach the work that needs it. Where could a participant introduce it, consider its grounds, recognise it or act on it? If a contribution was lost, look for what could change at that point. Compare with keeping what already serves its purpose (§5.1).
 
 Compare each proposal’s attainable contribution, evidence, full cost, delay, participant effort, exposure, displaced work and reversibility. Include the work of designing the intervention. Use C.11.DUA when further observation could improve the requested account or choice enough to justify its burden.
 
@@ -90,7 +90,7 @@ For a chosen intervention, establish the authority, participation, access and pr
 
 For an intervention, state what is proposed or authorized, who will perform each part and within what scope, the expected contribution, and which observations would support, narrow or overturn that expectation. Use organization-change or learning methods when their results are needed to carry it out.
 
-When examining what followed, establish separately what work occurred and what changed in transmission, recognition, selection or retention. A revised agenda establishes a change in the document. Evidence from a meeting can establish whether people used the new arrangement. Continued use and an effect on decision quality require evidence suited to those claims.
+When examining what followed, establish separately what work occurred and what changed in transmission, recognition, selection or retention. For a change to instructions or tools, check what participants actually did with the changed version (§§5.1, 5.3). Continued use and an effect on decision quality require evidence suited to those claims.
 
 Use appropriate evidence of the relation in the relevant period, including suitable observations already available. Where essential evidence is missing, state the resulting limit. For an intervention, compare what occurred with the expected contribution and any serious alternative explanation. An adverse result can justify changing or stopping it while retaining independently useful practice.
 
@@ -138,7 +138,7 @@ For the present question, the evidence identifies no material loss or use beyond
 
 A team moves an old strategic-method example into an easily found shared collection. That establishes a change in the example's availability under the supplied access conditions.
 
-Establish receipt from the transmission or retrieval record where sufficient. For influence, trace what the practitioner took from the example into their work. The old horizon, customer conditions and permissions may affect what the new reader can rely on. Improving access, assessing current applicability and developing ability to use the method are separate tasks.
+Establish receipt from the transmission or retrieval record where sufficient. For influence, trace what the practitioner took from the example into their work. To check present applicability, identify where the argument used the old horizon, customer conditions or permissions. Repeat that inference under current conditions and retain only the conclusions their grounds support. Improving access, assessing current applicability and developing ability to use the method are separate tasks.
 
 The useful immediate result may be the accessible, qualified example. A claim about actual transmission or cultural persistence can remain unresolved without blocking that result.
 
@@ -174,7 +174,7 @@ Recover the grounds for any claim of worth based on criticism, visibility or con
 
 ### STR.15:9 - Consequences
 
-Practitioners can identify where a strategic practice was preserved and where it was lost. They can keep a useful archive while proposing a change to a meeting that overlooks documented objections.
+Practitioners can trace what reached a strategic choice, what those responsible used and what remained available for later work. They can retain a working part of the practice and propose a change where a useful contribution was lost. Absence from one exchange can leave use elsewhere open (§§4.1–2).
 
 The evidence may support a local account or an authorized intervention before adoption, persistence or improved performance can be established. A recipient can use the supported result and its limits.
 
@@ -188,7 +188,7 @@ A project can influence a cultural relation when it can change a condition of th
 
 **Which cultural relation answers the strategic question?** C.36 distinguishes generation, transmission, enactment, recognition, selection and memory. Sections 4.1–4.3 use the relations needed to establish the requested conclusion. C.36 also identifies how mediating systems can affect selection. Trace the participants, exchanges or selections that bear on the claimed result. Where a platform mediates the practice, establish what it made available and how its operation affected the relevant relation.
 
-The handoff of reasoning, alternatives and criticism can change what reaches a strategic decision. Sections 4.3 and 4.6 and the SensorCo example show how to find the relation that failed. Keeping the current arrangement, repairing access or clarifying an instruction can each be sufficient under the appropriate conditions.
+The handoff of reasoning, alternatives and criticism can change what reaches a strategic decision. Trace a contribution through the places where it could have been considered, including work outside the discussion (§§4.1–3 and the SensorCo example in §5.1). Keeping the current arrangement, repairing access or clarifying an instruction can each be sufficient under the appropriate conditions (§§4.4–6).
 
 **What can an intervention establish?** C.36 distinguishes a project’s choice from the wider evolution of a practice. Sections 4.4–4.5 connect claims about performance, changed relations, persistence and effects to their own evidence. The observations in SensorCo are stipulated. Reconsider a conclusion when a change in the population, receiving use, recognition, source or observed continuation affects its grounds.
 

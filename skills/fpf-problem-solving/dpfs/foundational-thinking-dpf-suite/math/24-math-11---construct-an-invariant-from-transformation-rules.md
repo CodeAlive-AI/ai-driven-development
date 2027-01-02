@@ -57,11 +57,11 @@ Look at what the transformations add, remove or combine. For states represented 
 
 The unknown weights let different kinds contribute differently. For additive changes x → x+d, the change in that total is `w1*d1+...+wn*dn`.
 
-If the update combines variables or changes an accumulated sum, try a few expressions suggested by those operations. For example, an update containing n can make n² useful because `(n+1)^2-n^2=2*n+1`. Write a candidate as `I(x)=c1*p1(x)+...+ck*pk(x)`, where the expressions pi are chosen and the coefficients ci are unknown.
+Start with a quantity the answer uses. Look for expressions whose changes under the same update could cancel the terms in its change. For a running sum s with an increment linear in n and a counter n advancing by one, try s together with n and n². Their changes include 1 and `(n+1)^2−n^2=2*n+1`. To recover s, look for coefficients that cancel the changes and let you solve for s in the chosen arithmetic. Write a candidate as `I(x)=c1*p1(x)+...+ck*pk(x)`, where the expressions pi are chosen and the coefficients ci are unknown.
 
 A known invariant, a calculated short sequence or an equation needed at the target can suggest these expressions. Choose only as large a family as the next question warrants. A larger polynomial degree adds unknowns and substitution work.
 
-Choose the value arithmetic too. If the question concerns a remainder, calculate modulo the relevant integer. For a reachability question about integer counts, look for an integer greater than one that divides every permitted integer increment. Check whether it also divides the difference from the start to the target. If it does not, remainders modulo that divisor separate them. That can preserve a distinction which an ordinary rational-valued linear expression misses.
+Choose the value arithmetic too. If the question concerns a remainder, calculate modulo the relevant integer. For integer counts, try one count or an integer-weighted total. Look for a divisor greater than one common to every permitted change in that quantity. Check whether it also divides the difference in that same quantity from the start to the target. If it does not, remainders modulo that divisor separate them. That can preserve a distinction which an ordinary rational-valued linear expression misses.
 
 #### MATH.11:4.3 - Derive and solve the preservation equations
 
@@ -75,7 +75,7 @@ For polynomial updates and a rational-coefficient polynomial family, expand the 
 
 For example, let X={0,1}, T(x)=x² and I(x)=c\*x+d. Requiring the polynomial identity `c*(x²-x)=0` over all rational x forces c=0. On X the two allowed pairs are 0→0 and 1→1; checking them admits I(x)=x. Starting at 0, this invariant excludes 1. Here inspecting the allowed pairs produces a useful invariant within the same linear family.
 
-The simultaneous equations can be solved by substitution in a small case or by linear algebra for a larger one. If several independent solutions are useful, keep them together as a tuple of invariants. A constant solution can be discarded for a target-separation question because it has the same value at every state.
+**How can we choose the free coefficients?** For a small linear system over the reals or rationals, choose an equation and solve it for one coefficient whose multiplier is nonzero. Keep the expression for that coefficient. Substitute it into all remaining equations and restrictions. When you seek to distinguish one start from one target, substitute it into the difference of their proposed invariant values too. Repeat while a pivot is available. A false constant equation rules out the branch. Otherwise consider the remaining free values. If no further restrictions apply and you need a nonzero affine difference, first set all free values to zero. A nonzero result suffices. If the result vanishes, try setting one free value with a nonzero multiplier in the difference to one. This makes the difference nonzero. If the constant term and every multiplier vanish, no solution distinguishes that pair. With restrictions, check which joint choices are allowed. Recover the other coefficients in reverse order. Each substitution works both ways because the eliminated coefficient had exactly one value for any fixed choice of the others. With rational weights on rational quantities, there is a shortcut if the only restrictions on weights are homogeneous linear equations. To distinguish a start from a target, set the difference of their weighted totals to one. Any distinguishing weights can be divided by that nonzero rational difference. They remain rational and the equations still hold. For an irrational difference the division can take us outside the allowed weights. Use the test for a nonzero difference instead. If several independent solutions are useful, keep them together as a tuple of invariants. A constant solution can be discarded for a target-separation question because it has the same value at every state.
 
 If a tool proposes coefficients, substitute the resulting expression into the original rules. This confirms the identity and the arithmetic to which it applies. A few numerical trials can reveal an error; a proof for all allowed steps needs the corresponding algebraic argument or an exhaustive finite check.
 
@@ -87,9 +87,9 @@ Let a=x0 → x1 → ... → xm be any finite allowed sequence. Preservation give
 
 Equivalently, use induction on the number of steps: the zero-step state has value I(a), and one more preserving step keeps that value.
 
-Now use the relation. If `I(b)≠I(a)`, no finite allowed sequence reaches b. If an invariant equation determines an output quantity from other known quantities, derive that output under the equation's conditions. When several invariants are retained, every component must agree.
+Now use the relation. If `I(b)≠I(a)`, no finite allowed sequence reaches b. If an invariant equation determines an output quantity from other known quantities, derive that output under the equation's conditions. When several invariants are retained, every component must agree. To interpret a conserved expression as a particular quantity in the work, establish how its terms, weights and units correspond to that quantity (§5.1).
 
-For a set of initial states, compare the target's invariant value with the values of I on that set.
+For a set of initial states, compare the target's invariant value with the values of I on that set. To exclude the target by this comparison alone, its value must differ from each starting value. For several invariants compare their tuples at the same start. Matching each component at a different start need not give a match.
 
 #### MATH.11:4.5 - Resolve what equality leaves open
 
@@ -97,7 +97,7 @@ If the target and start have the same invariant value, the invariant has supplie
 
 Inspect a failed continuation. A rule may be irreversible, lack the required input units or require an order the invariant ignores. Refine the state or expression when that can answer the question. MATH.1 constructs paths with their intermediate conditions; MATH.8 generates a family when the available transformations form the relevant symmetry action.
 
-When the coefficient calculation yields only constants, state the family exhausted. Changing from linear to polynomial expressions or from rational values to residues can change what is found. General polynomial-invariant search has its own algorithms and scope conditions; it is worthwhile when the simpler construction leaves a consequential question open.
+When the coefficient calculation yields only constants, state the family exhausted. Before expanding the family, ask whether any function unchanged along every step could separate these states. Try joining them by a chain of permitted steps read in either direction. Equality of values goes both ways even on a one-way step. Along such a chain every invariant agrees. Conversely, mark all states so connected to any allowed start. The mark is itself unchanged on every step, since either end of the step connects the other to the same start. An unmarked target is therefore separated. With a finite table use the search in MATH.1 §4.3, following each listed step both ways for this test. To test reachability itself follow only its permitted direction. Changing from linear to polynomial expressions or from rational values to residues can change what is found within the chosen family of expressions. General polynomial-invariant search has its own algorithms and scope conditions; it is worthwhile when the simpler construction leaves a consequential question open.
 
 Stop with the established formula, impossibility result, useful restriction or identified next construction. A request for one of these results need not expand into finding every invariant.
 
@@ -183,7 +183,7 @@ For the construction and use at hand:
 3. The preservation equations cover all allowed rules, with any stronger polynomial-identity requirement visible.
 4. The constructed expression satisfies those equations. For an initial-value claim, it gives the stated value on the specified starting state.
 5. The finite-sequence argument supplies the reach of the conclusion.
-6. To prove impossibility by this invariant, exhibit distinct values. To establish reachability, give a sequence or a sufficient theorem.
+6. To prove impossibility by this invariant, show that the target value occurs at none of the allowed starts (§4.4). To establish reachability, give a sequence or a sufficient theorem.
 7. A failed invariant search retains the family and scope searched.
 8. Changes to initial data, target, transformations or arithmetic reopen the corresponding calculation.
 

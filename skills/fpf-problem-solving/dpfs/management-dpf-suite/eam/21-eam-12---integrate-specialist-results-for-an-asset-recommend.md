@@ -33,7 +33,7 @@ Give the commissioned recipient the supported option, reasons, conditions and di
 
 The authorized decision maker selects an asset option within the actual spending, service and other applicable conditions. State what was selected and the conditions of its use. If asked whether a specified action is authorized, check which rule or decision applies, to whom and on what terms. If entrusted with granting or withholding permission, apply those terms within your authority and make the decision known as required. Maintenance and operating authorities separately settle the permissions for protected work and resumption when that work is to occur.
 
-State whether you are giving advice, making or reporting a choice or permission decision, or identifying a decision still to be made. Reopen the affected choice when a relied-on result, authority, configuration, duty or condition changes.
+State whether you are giving advice, making or reporting a choice or permission decision, or identifying a decision still to be made. When a relied-on result, authority, configuration, duty or condition changes, identify the work it affects, what the decision still permits and what must wait. Does the decision itself provide for a stop or a change? If a further act is required, take the affected choice to whoever can amend or withdraw the decision while there is still time. Trace any changed instruction to those about to commit resources or interrupt service.
 
 ### EAM.12:5 - Archetypal Grounding
 
@@ -49,7 +49,7 @@ A powerful specialist or committee can make its preferred criterion appear unive
 
 ### EAM.12:7 - Conformance Checklist
 
-Do all relied-on results apply to the same option and use? Is the result advice, selection or authorization, with its actual recipient and scope? Are financial evidence, spending allocation, service obligation and technical support distinct? Can the recipient see the remaining condition that changes implementation?
+Do all relied-on results apply to the same option and use? Is the result advice, selection or authorization, with its actual recipient and scope? Are financial evidence, spending allocation, service obligation and technical support distinct? Using the recommendation and the terms available to the recipient, which steps could go ahead and which still need evidence or permission?
 
 ### EAM.12:8 - Common Anti-Patterns and How to Avoid Them
 

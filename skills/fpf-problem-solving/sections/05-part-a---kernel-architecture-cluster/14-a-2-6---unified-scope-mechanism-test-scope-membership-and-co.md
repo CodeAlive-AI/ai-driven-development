@@ -3,13 +3,13 @@
 > **Type:** Ontic pattern
 
 
-> **One-line summary.** A.2.6 lets a practitioner test one `U.ContextSlice` against one set-valued scope. For a claim, `member(slice, claimScope)` is `true` or `false`: `true` admits the claim-scope condition and `false` stops that use. An evaluation returns `unknown` when its available basis cannot determine membership. The predicate is not a `U.Relation` occurrence.
+> **One-line summary.** Test which conditions a claim, capability or publication covers. Membership of a `U.ContextSlice` is true or false even when the evaluation returns `unknown`. It creates no `U.Relation` occurrence. To combine scopes, distinguish conditions on one input, successive stages and arguments covering different cases (§§7.1–7.3).
 
-**Use this pattern when** a receiving action needs to decide whether a claim, capability, or publication use covers one combination of standards, environment, local sense, platform, cohort, or time selectors.
+**Use this pattern when** you need to decide whether a claim, capability or publication covers a proposed use, establish where a combination applies or compare coverage before and after a change. The answer can depend on standards, environment, local senses, platform, cohort or time.
 
 **First useful move.** What would you rely on for the proposed job? Identify which jobs, settings or uses the report, qualification or publication covers. Compare those limits with what is known about the proposed job, for example by inspecting the installed version where one exists. For a new declaration see §16.2. If you cannot yet tell which `U.ContextSlice` describes the job, use §7.1. Use `U.ClaimScope` for a claim, `U.WorkScope` for the work conditions covered by a qualified ability claim, and `U.PublicationScope` for use of a publication. Test the slice against the selected scope. A `false` result rules out relying on that coverage. On `unknown`, obtain the missing input, use the grounds available for a narrower conclusion, or leave the membership question open. Add a result episteme or table only when the receiving use needs one. If exact local senses must be translated, follow §7.5: name the obtaining F.9 Bridge and separate affirmative C.2.1 claim for this translation, then establish the A.10 evidence basis and applicable reliance condition before using the translated scope.
 
-For example, a workshop report supports a claim about checks made with a specified gauge, drawing revision and inspection period. Take the proposed job's values for these selectors as one slice and ask whether that slice is in the report's claim scope. The stool identified on the job card is the object being inspected. It can belong to the furniture kind used by the drawing, irrespective of whether this report covers the inspection. Two accepted checking methods might both work under the proposed conditions, or neither might work. A method can also work on jobs represented by several slices. Establish applicability from each method's rule, then compare what each would establish with what the job calls for and the means available. Check whether any applicable rule prescribes a method. If that method cannot do the job, raise the conflict with whoever can resolve it. Where the choice is open, use the comparison to choose between suitable methods. Establish separately which method the technician used. Even a scope containing just one slice represents coverage. Its membership test does not perform any of these selections.
+**What does membership settle?** A scope containing even one slice tells us where something applies. It leaves open which objects qualify as members of a kind and which method to use. Compare each applicable method's result and the means it requires with what the job calls for and what is available. If an applicable rule prescribes a method that cannot do the job, take the conflict to those who can resolve it. Where the choice is open, use the comparison to choose among suitable methods. Establish what was actually used separately.
 
 **What goes wrong if missed.** Teams infer coverage from a document, table, “current context” label, or selected structure; treat an unevaluated slice as excluded; or mint `ScopeDelimitationRelation` occurrences for included and excluded slices. Those moves collapse predicate truth, evaluation, representation, and structure.
 
@@ -39,7 +39,7 @@ Use source terms such as *applicability*, *envelope*, *generality*, and *capabil
 
 ### A.2.6:1 - Problem frame - Purpose and Audience
 
-This pattern gives practitioners one question: *does this slice belong to the scope needed by this use?* It applies first to claim scope and reuses the same value algebra for work and publication scopes.
+The common starting question is *does this slice belong to the scope needed by this use?* To establish coverage beyond one slice, trace the dependencies between conditions and the arguments for the cases you need (§7). The same set operations apply to claim, work and publication scopes.
 
 A claim-bearing episteme designates a `U.ClaimScope`. A qualified claim about a holder’s ability designates a `U.WorkScope`. A publication view or form can designate a `U.PublicationScope`. The membership predicate, evaluation work, result episteme, gate, and evidence claim also remain separate.
 
@@ -323,12 +323,12 @@ These guard conditions accompany the scope membership test. B.3 applies when an 
 
 **Meaning.** The set of `U.ContextSlice` where a **publication** (a view, card, or lane about some object or morphism) is **admissible for use** within its underlying Claim scope or Work scope.
 
-**Relation to other scopes (normative).**
+**Relation to other scopes (normative).** Compare scopes on common slices (§7.2). An audience restriction can narrow use on those slices. Adding an audience selector to a schema changes the slices themselves (§6.1).
 * For use of **a view relying throughout on claim `c` in episteme `E`**:
   `PublicationScope(view_E) ⊆ ClaimScope(c)`.
 * For use of **a view relying throughout on a qualified holder-ability claim `C`** for work admission:
   `PublicationScope(view_C) ⊆ WorkScope(C)`, where `WorkScope(C)` is the work-condition basis designated by that claim. Any relied-on episteme ClaimScope remains a separate constraint; stating the ability in an episteme does not turn its WorkScope into ClaimScope.
-* For a view with different grounds for different uses, check each use against the premises it needs. Apply the E.17 §5.2 bounds to the scope of each such use. When publication use requires **all contributing claims or capabilities to apply together on the same slice**, its scope is a subset of their intersection. For a chain, check which outcomes reachable from the original input each later stage can use (§7.2). A case argument can support the union of the cases under their common premises (§7.3). For **independent support lines for the same claim or capability**, establish the supported SpanUnion under §7.3 and bound publication use by that resulting scope. When exact local senses require translation, use section 7.5 for each affected source scope: obtaining F.9 Bridge, separate affirmative C.2.1 use claim, and current A.10 or B.3 reliance before the returned scopes are combined under the applicable rule.
+* For a view with different grounds for different uses, check each use against the premises it needs. Apply the E.17 §5.2 bounds to the scope of each such use. When publication use requires **all contributing claims or capabilities to apply together on the same slice**, its scope is a subset of their intersection. For a chain, check which outcomes reachable from the original input each later stage can use (§7.2). A case argument can support the union of the cases under their common premises (§7.3). For **independent support lines for the same claim or capability**, establish the supported SpanUnion under §7.3 and bound publication use by that resulting scope. When exact local senses require translation, decide which scope the use depends on (§7.5). For each translation establish which F.9 Bridge relates the two local senses, which separate affirmative C.2.1 claim covers that direction, rule and tolerance, and whether you may rely on it under A.10 and, where applicable, B.3 (§7.5). Combine separately translated scopes where the use requires separate grounds. If the view relies on one conclusion proved by cases in the source, check the translation of the supported scope of that conclusion.
 
 **Expression.** Declare `U.PublicationScope` as an exact predicate over only the `U.ContextSlice` selectors that restrict publication use: for example versioned standards, environment, audience, interface availability, exact local senses, or `gammaTime` when time changes membership. It may be narrower than the resulting supported scope but must not be wider.
 
@@ -350,17 +350,17 @@ For exact slice `x` and scope `S`, evaluate `member(x, S)`.
 
 For a finite target set `T : ContextSliceSet`, `coversSet(S,T)` abbreviates `for every x in T, member(x,S)`. Scope-to-scope `scopeSubset(S1,S2)` instead means `for every x, member(x,S1) implies member(x,S2)`. A target set is neither a scope nor a substitute for one. There is no “close enough” membership and no implicit widening.
 
-**What is still unknown?** First ask whether you can identify the slice. For example, suppose all the selectors of an installation are known except which of two interface editions it used. Test both candidate slices against the claim scope. If both are members, the claim covers either installation condition. If neither is a member, neither permits you to rely on the claim. If one is a member and one is excluded, find which edition the installation used or state the conditional answers. If a check itself is undecided, keep that possibility open.
+**What is still unknown?** If you cannot identify the exact slice, find the combinations of selector values consistent with the evidence and the dependencies between selectors. If none fits, stop and resolve or report the conflict. Otherwise coverage follows if all are members, exclusion if all are outside. A bound may settle this for a whole range. Keep undecided cases open. Where answers differ, give them with their conditions or seek the distinguishing fact. For instance, coverage may depend on which of two interface editions an installation used.
 
-This argument by cases can establish coverage. If the receiving rule also requires the installation's actual edition, identify it separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
+This argument by cases can establish coverage. If the receiving rule also requires the actual selector values, establish them separately. Each application of `evaluateMembership` requires one exact slice, scope and interpretation basis (§6.0). The result for a bound slice can be `unknown` if the evaluator lacks a required interpretation input. A missing binding prevents that application.
 
 For a decision about several jobs, follow each unresolved fact through all the jobs it affects. For example, if the installation ran only one edition throughout a shift, identifying the edition used for one job settles that question for every job there during that shift. In your own count of missed jobs, preserve any such dependence (F.12 §6.2).
 
 Membership evaluation work, its inputs and A.6.1 bindings, an optional C.2.1 result episteme, and a C.29 table remain neighboring objects.
 
-#### A.2.6:7.2 - Serial Composition (Intersection)
+#### A.2.6:7.2 - Serial Composition — When to Intersect and How to Trace Successive Stages
 
-**Rule S‑INT (serial).** Identify the original slice and what the chain must deliver. When each essential condition `Ci` is already expressed on that same slice, all must hold there. The scope defined by these conditions is
+**Rule S‑INT (serial).** Identify the original slice and what the chain must deliver. If the descriptions use different selector schemas, identify what each original condition tests. Where a common input determines each local slice, map it to that slice and apply the local test there. Use as the corresponding scope on common inputs exactly those inputs that pass. Justify the mapping, including any claim that extra fields leave applicability unchanged (§7.5 for different local senses). These scopes on common inputs can differ from the originals. When each essential condition `Ci` is already expressed on that same slice, all must hold there. The scope defined by these conditions is
 
 ```
 Scope_serial = ⋂_{i=1..k} Scope(Ci)
@@ -424,6 +424,10 @@ Observed mismatch, calibration error, and counterexamples are evidence about the
 
 **Which receiving conditions keep a guarantee?** Start with a proposed receiving slice. Under the supported correspondence, recover all source slices that could account for it. Keep dependencies between selectors. If no source slice corresponds, seek other grounds. If the receiving rule requires the guarantee in every compatible case, exclude the receiving slice as soon as one compatible source slice falls outside the supported scope. To include it on these grounds, establish coverage of the entire nonempty set. An unresolved correspondence can leave the decision open.
 
+**Can different arguments supply that coverage?** Under the same correspondence, take each compatible source slice and look for grounds for the same conclusion there (§7.3). If every slice is covered, the conclusion follows whichever slice applies. Translating the separate areas first and then taking their union can lose this result. It asks for one area that covers every compatible slice. If the holder must actually choose how to act, group the possibilities by what the holder will know at that choice. Can one permitted course serve the whole group, and can the holder follow the resulting choices together (§7.2, [A.2.2 §2.1](10-a-2-2---system-capability-conditions-measures-and-fit.md#a2221---method-relative-capability-the-structure-the-holder-can-use))? A different workable action for each hidden case alone gives no such guarantee.
+
+If the receiving process changes, check whether the translated scope covers it. To establish performance separately, trace the reported result back to the quantities and comparisons that determine it. Establish which of them the new process preserves under the receiving conditions. For any that may change, check whether their combined effect can change the decision at the required bound, including equality. A bound that settles the decision can suffice even if the reported value changes.
+
 For a closed source interval `[L,U]`, suppose the source values compatible with reading `t` fill `[t−a,t+b]`, with fixed nonnegative allowances. The lower end must reach at least `L` and the upper end at most `U`. Thus keep exactly `L+a ≤ t ≤ U−b` within the calibrated domain, holding the other conditions fixed. If `a+b > U−L`, no reading qualifies by this rule. If the supplied interval merely encloses the possibilities, fitting it inside the limits suffices. An overhang alone then leaves failure unproved.
 
 #### A.2.6:7.6 - Δ‑Operations (Widen, Narrow, Refit)
@@ -477,7 +481,7 @@ When a standard, interface, or schema edition affects membership, name the exact
 
 #### A.2.6:8.4 - Determinism of evaluation
 
-For a fixed scope, slice, and available evaluation inputs, the evaluation method returns one reproducible result. `false` stops the attempted use. `unknown` also blocks admission but does not assert non-membership.
+For fixed arguments, interpretation basis and rules, a completed membership evaluation gives one reproducible result. A stopped calculation may have no result (§19.3). `false` stops the attempted use. `unknown` cannot establish coverage. Follow §10.1 for the receiving decision.
 
 #### A.2.6:8.5 - Interaction with R (freshness & decay)
 
@@ -667,7 +671,7 @@ USM counters three recurring biases. First, a vague domain phrase can imply univ
 
 | ID | Requirement |
 | --- | --- |
-| **CC-USM-1 Exact values.** | Name one exact scope and one exact `U.ContextSlice`; do not substitute a context label, domain phrase, table, or selected structure. |
+| **CC-USM-1 Exact values.** | For each membership test name one exact scope and one exact `U.ContextSlice` (§7.1 for coverage by cases); do not substitute a context label, domain phrase, table, or selected structure. |
 | **CC-USM-2 Sole delimitation predicate.** | `member(slice, scope)` is the primitive delimitation semantics. `ScopeDelimitationRelation`, `ScopeDelimitationMode`, and `ScopeDelimitationInterval` are absent. |
 | **CC-USM-3 Included, excluded, unknown.** | True admits the scope condition, false stops it, and unknown reports an undecided evaluation rather than exclusion. |
 | **CC-USM-4 Evaluation separation.** | The acting system, method, dated evaluation work, direct relation or A.6.1 binding, optional C.2.1 result episteme, and evidence use remain separate from predicate truth. An `unknown` result binding does not require that episteme; A.15.PROD applies only to a separately current identity-inception claim. |
@@ -706,7 +710,7 @@ A correct USM use makes scope checks reproducible: every judgment names an exact
 #### A.2.6:16.1 - Using a scope
 
 1. **Name the claim and exact scope.** If you have only a label or table, follow it back to the rule that put a job there (§14). Find the claim and its stated limits before judging coverage. If those limits are missing, distinguish any proposed scope from what the author actually claimed.
-2. **Name the target slice.** Bind the full independently identified slice as `targetSlice`; put the selector resolutions and translation inputs needed by this evaluation in `interpretationBasis`.
+2. **Identify the possible target slices.** For an uncertain target, establish what holds across the possibilities (§7.1). Identify the actual slice when needed. For each application of `evaluateMembership`, bind one full independently identified slice as `targetSlice` and put the selector resolutions and translation inputs needed by this evaluation in `interpretationBasis`.
 3. **Translate only when needed.** Use ordinary designation resolution first. If the membership predicate needs translation between exact local senses, name the obtaining F.9 Bridge and the separate affirmative C.2.1 claim for this translation's direction, rule, and tolerance. Derive the scope for the target reference scheme and establish its A.10 or B.3 reliance branch before using the returned scope.
 4. **Evaluate membership.** Use the returned translated scope when step 3 derived one; otherwise use the named scope. True admits the scope condition; false stops it; unknown calls for abstention, obtaining the missing input, or narrowing the attempted use.
 5. **Keep other checks separate.** Evaluate any required freshness, formality, time-currentness and assurance conditions separately, along with capability measures and qualification when required. The gate decision remains under A.21.
@@ -716,7 +720,7 @@ A correct USM use makes scope checks reproducible: every judgment names an exact
 
 * **Make membership conditions explicit.** Start with the claim or use you want to cover. Trace the proposed or observed work, the argument for the claim or the intended publication back to the conditions each requires. Include restrictions on who may use the publication (§6.5). Vary conditions together where necessary. Recheck any premise that could fail. Supply other grounds there or limit the claim. Name the parameters, ranges and standard editions that affect membership. Ordinary prose can express the predicate when its meaning is recoverable; name `gammaTime` only when time affects membership.
 * **Factor common conditions.** Use Refit to normalize units and factor shared predicates while preserving membership.
-* **Partition support lines.** If you plan a **SpanUnion**, document independence up front.
+* **Combine scopes for the claim you need.** Intersect conditions on the same original slice. Where one stage feeds another, trace reachable outputs and check completion for a promised delivery (§7.2). To cover cases, justify the same conclusion in each, retaining any common premises. For a **SpanUnion** also establish and document independence (§7.3).
 * **Publish supported scope.** Identify lost uses and justify every added slice (ΔG+), including in a revision that also removes slices.
 * **Prepare needed translations.** When the receiving use needs a translation, establish the F.9 Bridge, then state the proposed use with its direction, mapping rule, tolerated loss and evidence plan. Establish the §7.5 reliance condition before using the mapping.
 
@@ -772,7 +776,7 @@ When a scope-aware decision needs durable audit evidence, its C.2.1 result epist
 
 The following descriptions identify different uses; select the one needed by the receiving task.
 
-* **USM-Ready.** Exact scope and slice values are declared; editors can distinguish membership from evaluation, evidence, representation, and structure.
+* **USM-Ready.** Exact scope and slice values are declared; use the declarations to determine what belongs. Identify any claim about an evaluation, its evidence, the representation or a selected structure from the additional facts it needs (§6.3).
 * **USM-Guarded.** Guards evaluate exact Claim scope or Work scope membership, including `gammaTime` in the scope predicate only when time changes membership. Measures, qualification, and freshness remain separate checks.
 * **USM-Auditable.** Durable result epistemes identify the exact scope, slice, and evaluation result. When translation was triggered, they cite the obtaining F.9 Bridge, separate bounded-use claim, and current A.10 or B.3 reliance.
 * **USM‑Composed.** Serial intersection and SpanUnion are implemented in composition tooling.
@@ -809,7 +813,7 @@ Formalization alone does not widen scope. Widening requires a changed extension 
 Not normatively. G is set‑valued. You MAY attach an **informative**, explicitly declared **`CoverageMetric(G)`** (e.g., a proportion under a pinned policy) to aid **R** assessment, but guards use set membership and **`CoverageMetric(G)` MUST NOT replace `G`**.
 
 **Q6. How do we handle “latest data” scopes?**
-First decide what “latest” is doing. If it means that evidence or data must be no older than 90 days, do not put it in Claim scope: require the A.10 evidence-provenance path to satisfy its exact 90-day relevance or currentness window at the receiving use time. Put `gammaTime` in the scope only when claim applicability itself changes with the slice time, and state the membership boundary—for example, slices whose observation time falls outside the declared interval are non-members. The word “latest” alone supplies neither boundary.
+First decide what “latest” is doing. If 90 days limits the age of the evidence you can rely on, apply that window to the A.10 evidence-provenance path at use time. If the claim itself covers only jobs using input data at most 90 days old, include that condition in its scope. Both limits can apply. Put `gammaTime` in the scope only when claim applicability itself changes with the slice time, and state the membership boundary—for example, slices whose observation time falls outside the declared interval are non-members. The word “latest” alone supplies neither boundary.
 
 **Q7. How do we use a scope with differently named slice selectors?**
 First resolve whether the designations refer to the same values under the effective reference scheme. If exact local senses differ and membership must be expressed across them, name the obtaining F.9 Bridge. Then state the separate affirmative C.2.1 claim for the proposed translation's direction, mapping rule, and tolerated loss, establish the exact A.10 or B.3 reliance branch, and evaluate the scope returned by `deriveTranslatedScope`.
@@ -975,7 +979,7 @@ Use these conditional paraphrases with the source distinctions in §20.1.2.
 
 #### A.2.6:21.1 - With F–G–R (C.2.2)
 
-* **G is Claim scope.** Use set algebra (∩ / SpanUnion).
+* **G is Claim scope.** Intersect conditions on the same original slices (§7.2). Take the union for coverage by cases, retaining shared premises. Reserve `SpanUnion` for independently supported areas (§7.3).
 * **F** remains the expression rigor (C.2.3); **R** describes warrant strength under the declared scope, evidence and use conditions (C.2.2). Observed loss may bear on the translation-use claim; its permitted-loss tolerance remains in that claim rather than in G or the Bridge profile.
 * **Composition.** F follows C.2.3:15.1: the essential content and connecting inferences must provide the expression properties claimed for the whole. R follows the justified support-composition model or non-aggregate synthesis under C.2.2. G follows §7.2–§7.3 (set rules).
 

@@ -87,10 +87,10 @@ scripts/            split_spec.py (регенерация), find_pattern.py (п�
 | 06 | A.IV.A — Signature Stack & Boundary | 37 |
 | 07 | A.V — Constitutional Principles | 52 |
 | 08 | Part B — Trans-disciplinary Reasoning | 45 |
-| 09 | Part C — Kernel Extensions | 155 |
+| 09 | Part C — Kernel Extensions | 158 |
 | 10 | Part D — Ethics & Conflict | 7 |
 | 11 | Part E — Constitution & Authoring | 71 |
-| 12 | Part F — Unification Suite | 24 |
+| 12 | Part F — Unification Suite | 25 |
 | 13 | Part G — SoTA Patterns Kit | 15 |
 | 14 | Part H — Reserved | 0 |
 
@@ -132,7 +132,7 @@ Splitter заменяет `sections/`, `dpfs/`, `library/` и `PATTERN-INDEX.md`
 
 Упаковка скилла и скрипты: MIT. Адаптировано из *FPF Library* Анатолия Левенчука — ядра *First
 Principles Framework (FPF)*, доменных фреймворков и документов библиотеки —
-[ailev/FPF](https://github.com/ailev/FPF), коммит источника `6a375bdab676e8d89d906c3377cf0b31203b27ba`.
+[ailev/FPF](https://github.com/ailev/FPF), коммит источника `9524ab2d1c42fb2b6c297191a2ceb2d44d37b96b`.
 Текст библиотеки распространяется под [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); см.
 [область действия лицензии источника](https://github.com/ailev/FPF/blob/main/LICENSING.md). Изменения:
 публикации разделены на файлы секций с генерируемыми навигационными индексами, их ссылки переписаны на

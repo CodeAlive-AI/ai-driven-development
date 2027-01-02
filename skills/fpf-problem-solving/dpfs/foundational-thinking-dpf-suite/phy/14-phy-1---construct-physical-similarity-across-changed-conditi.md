@@ -62,11 +62,11 @@ For a quantity q, choose a positive reference magnitude Q with the same units an
 
 Substitute the scaled quantities into the physical relations. Transform derivatives and integrals too: if `x=L*x_hat` and `t=T*t_hat`, then a time derivative contributes a factor 1/T and a spatial derivative a factor 1/L. Divide each equation by an appropriate nonzero reference contribution. The remaining coefficients show which relative effects must be compared.
 
-For example, in a flow whose speed varies by order U over distance L, characteristic convective acceleration is `U^2/L`, viscous acceleration is `nu*U/L^2`, and gravitational acceleration is g. Their ratios to that convective contribution are `nu/(U*L)` and `g*L/U^2`. These estimates compare scales. Evaluate the derivatives to check whether a term vanishes in the actual flow. A different physical account can introduce another contribution and another condition.
+For a product, scale each factor by the physical quantity it represents. A field’s magnitude and its change over the chosen distance may have different scales (§5.1). Check whether the actual derivatives or their combination vanish. A different physical account can introduce another contribution and another condition.
 
 Scale the geometry and preparation as well as the equations. A prescribed forcing history is compared at corresponding scaled times; a boundary profile at corresponding scaled positions. Keep a separately imposed forcing duration as an independent condition unless the work makes it proportional to the chosen response time.
 
-For many quantities, dimensional analysis can construct dimensionless combinations systematically. Choose a combination whose physical interpretation makes the comparison useful. MATH.11 supports the construction of quantities unchanged by stated transformations. Dimensionless dependence still needs the physical premises that selected the quantities and relations; it can leave an unknown function to be obtained through MMP.11 or other subject work.
+To find dimensionless products of positive scales, write the powers of the base units in each scale. Give each scale an unknown exponent in the product. For each base unit multiply its powers by those exponents, add and set the sum to zero. Solve these equations together. Every such product is unchanged by a consistent change of base units. To compare two terms, try their ratio after substitution. Use the competing effects to select a physically informative combination. Changing the actual apparatus can change the ratio even when changing units cannot. MATH.11 supports the construction of quantities unchanged by stated transformations. Dimensionless dependence still needs the physical premises that selected the quantities and relations; it can leave an unknown function to be obtained through MMP.11 or other subject work.
 
 #### PHY.1:4.4 - Construct settings that supply the needed correspondence
 
@@ -106,7 +106,7 @@ Follow how the requested output determines which scale factors must agree.
 
 A team proposes a quarter-size free-surface water experiment to investigate a flow in which inertia, gravity and viscosity may affect the result. The proposed geometry is similar, gravitational acceleration is unchanged, and the same liquid is initially intended. Use an incompressible Newtonian-fluid account. A relevant surface-tension, compressibility or other omitted effect would add a condition to this account.
 
-Let L be characteristic length, U speed, g gravitational acceleration and nu kinematic viscosity. Comparing the acceleration contributions from :4.3 gives the Froude and Reynolds numbers:
+Let the advecting velocity and the variation of velocity over the characteristic length L both have scale U. With kinematic viscosity nu and gravitational acceleration g, the convective, viscous and gravitational acceleration scales are `U^2/L`, `nu*U/L^2` and g (§4.3). Their ratios to the convective scale are `1`, `nu/(U*L)` and `g*L/U^2`. These comparisons give the Froude and Reynolds numbers below.
 
 ~~~text
 Fr = U/sqrt(g*L)
@@ -171,7 +171,7 @@ c(x,t) = c0*sin(pi*x/L)*exp(-(pi^2*D/L^2 + k)*t).
 
 Use `x=L*xi` and the diffusion time `T=L^2/D`. At scaled time tau=t/T, the equation becomes `partial c/partial tau = partial^2 c/partial xi^2 - Da*c` on 0<xi<1, where `Da=k*L^2/D` compares reaction with diffusion. The midpoint concentration relative to c0 is `exp(-(pi^2+Da)*tau)`.
 
-After L'=L/4 at unchanged D and k, the diffusion time is T/16 but Da becomes Da/16. If the original Da is 1, then at tau=1 the smaller experiment has a midpoint concentration exp(15/16), approximately 2.55, times the original normalized value. At that corresponding time, the smaller experiment has lost less substance to reaction.
+After L'=L/4 at unchanged D and k, the diffusion time is T/16 but Da becomes Da/16. If the original Da is 1, then at tau=1 the midpoint concentration divided by its own initial value in the smaller experiment is exp(15/16), approximately 2.55, times the corresponding ratio in the original. At this scaled time both have the factor `exp(-pi^2)` from diffusion, while reaction multiplies the smaller experiment’s concentration by `exp(-1/16)` and the original’s by `exp(-1)`.
 
 To reproduce the dimensionless evolution with the same D, the smaller model would require `k'=16*k`, together with the corresponding initial and boundary conditions. A physical change intended to obtain that rate may change D too; solve using the resulting pair of properties. If the question instead concerns diffusion during an interval when consumption has a negligible effect, derive and use that shorter-time approximation. The reaction can re-enter when the requested duration changes.
 
@@ -183,7 +183,7 @@ The worked comparisons need the physical laws and the algebra that relates the t
 
 ### PHY.1:7 - Conformance Checklist
 
-- The original question identifies the result and the proposed physical change.
+- Identify the result needed in the original situation and the proposed change. If the comparison still has to be designed, derive a candidate change from a practical limit on construction or observation (§4.1).
 - The relations and preparation contain the effects that can alter that result, with unresolved physical premises visible where used.
 - Reference scales have physical meanings and compatible units; substitution covers the relevant spatial and temporal conditions.
 - The comparison settings satisfy the required conditions together and can be supplied by the proposed arrangement, or their unresolved feasibility is stated.
@@ -225,7 +225,7 @@ The working question is how to obtain a useful physical result after changing sc
 
 An alternative to a single matched comparison is reconstructing a result from several scales. [Davey and Ochoa-Cabrero (2023), section 2.2](https://doi.org/10.1007/s10665-023-10296-1), derive finite-similitude combinations under additional assumptions about scale dependence. This keeps the multiple-experiment return in :4.5 available when simple matching fails. Their higher-order construction has its own assumptions; the present method does not supply its full calculus or infer them from several measured points.
 
-To design a scaled experiment, derive which physical contributions must match for the requested output. If matching the entire field is infeasible, try to construct a loading that preserves the output. Identify which other predictions you lose. Revisit the selected account when a new regime, source result or failed comparison changes a physical premise, available setting or valid approximation. New material or computation can make a previously infeasible comparison useful.
+To design a scaled experiment, derive which physical contributions must match for the requested output. If matching the entire field is infeasible, derive how the requested output depends on the settings you can change. Solve for a combination that preserves that output (§4.4). Identify which other predictions you lose. Revisit the selected account when a new regime, source result or failed comparison changes a physical premise, available setting or valid approximation. New material or computation can make a previously infeasible comparison useful.
 
 ### PHY.1:12 - Relations
 

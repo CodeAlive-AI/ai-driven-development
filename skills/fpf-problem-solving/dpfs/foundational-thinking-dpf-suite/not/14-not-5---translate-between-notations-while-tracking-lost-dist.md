@@ -58,7 +58,7 @@ For a mathematical interpretation, MATH.18 develops preservation and reflection 
 
 #### NOT.5:4.3 - Perform the receiving operation and recover its answer
 
-For one expression, perform the target operation and interpret its result. Relate each part of the answer back to the corresponding source item (§5.1). Show the return on an expression the recipient can follow. If the target numbers the parts, let the reader trace those numbers to the parts they identify. A reusable translation must give this return for every admitted expression, including where expressions are combined. If it gives only a bound or a set of possibilities, state what that still lets the recipient conclude.
+For one expression, perform the target operation and interpret its result. Relate each part of the answer back to the corresponding source item (§5.1). Give the return rule and show how to apply it to the expression. If the target numbers the parts, use the numbering convention or a retained key to identify the source part for each number. Check the correspondence after combining expressions, especially if numbering starts again in each part. A reusable translation must give this return for every admitted expression, including where expressions are combined. If it gives only a bound or a set of possibilities, state what that still lets the recipient conclude.
 
 Compare this result with what follows from the source under its declared interpretation. A mismatch locates a failed translation rule, a missing premise or a target operation that answers a different question. Repair the affected correspondence before relying on that answer.
 
@@ -182,7 +182,7 @@ What would defeat a mark that just records the source of the date? I could get t
 
 Suppose I see only the date note now. Two histories could differ just in the surname's source and leave me the date note again. I could neither mark them differently now nor distinguish them later. The two-mark construction depended on my access to both notes when writing.
 
-If the reader is to discover whether Ben used different sources, a mark that says “same” or “different” would give the discovery away. Keep the original notes for comparison. Offer the reader that evidence and retain the first attempt before showing the mark. If only one note survives and nothing else bears on the other entry, the reader cannot establish the connection unaided (NOT.7 §4.5).
+If the reader is to discover whether Ben used different sources, a mark that says “same” or “different” would give the discovery away. Leave both labelled notes available for comparison. With just one and no other evidence, the other entry could have either source. Thus the surviving note alone cannot settle the question. To assess who actually discovered the relation, look for the first attempt before the mark was shown and what help was available then (NOT.7 §4.5).
 
 #### NOT.5:5.5 - How many marks suffice for one acceptable action?
 

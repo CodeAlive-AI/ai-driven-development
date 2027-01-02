@@ -23,11 +23,11 @@ Preserve access and flexibility while avoiding unnecessary idle capacity or expe
 ### FIN.12:4 - Solution
 
 1. Recover the applicable agreement, borrower, tested quantities, accounting definitions, exclusions, currency conversion, test dates and reporting or certification requirements. Obtain qualified interpretation for an ambiguity that affects reliance.
-2. Calculate current and projected tests using those definitions. State headroom in an interpretable form: distance to a ratio threshold, amount of additional debt permitted, or deterioration in the denominator before breach. Inspect both numerator and denominator behavior.
+2. Calculate current and projected tests using those definitions. State headroom in an interpretable form: distance to a ratio threshold, amount of additional debt permitted, or deterioration in the denominator before breach. Inspect both numerator and denominator behavior. For the amount the borrower can rely on, test all limits on the same terms and distinguish a draw fixed now from a choice the borrower can still make after receiving information (§4.3).
 3. Connect the tests to the cash plan, proposed borrowing, acquisitions, distributions and collateral use. Test the adverse states and timing that can remove access before the nominal maturity. Where ratings or collateral valuations affect terms or access, examine those effects separately; passing the covenant does not by itself preserve that access.
 4. Recover the consequences under the applicable terms, notice requirements and available cure rights or consent procedures. Do not assume that a breach universally accelerates debt or that every agreement permits an equity cure.
 5. Compare obtainable actions: modify the operating or funding plan, repay or refinance, preserve collateral, request waiver or amendment, or invoke an available cure. Include cost, delay, restrictions and the risk of non-consent.
-6. Return the action or conditional advice with its latest useful date. A waiver under discussion is an alternative dependent on consent. If ordinary responses cannot restore a viable financing path, use FIN.22.
+6. Return the action or conditional advice with the time still available to act. If a step must finish strictly before a cutoff, work back through its duration and allow for reaching the lender in time. Starting exactly at the resulting limit would be too late. A waiver under discussion is an alternative dependent on consent. If ordinary responses cannot restore a viable financing path, use FIN.22.
 
 
 
@@ -53,7 +53,7 @@ Does the action change both sides of the test? With the same limit and a positiv
 
 For a minimum coverage test, preserve both sides of the definition. An earnings-to-interest ratio can deteriorate because rates rise even if principal stays fixed. Test every service payment in FIN.2, including principal excluded from the ratio. The covenant calculation answers compliance on its own terms. Passing several ratios does not turn an unfunded payment into a funded one.
 
-Project headroom across the affected horizon and relevant states. Explain the drivers of changes: earnings, draws, repayments, currency translation, acquisitions, distributions, collateral values or newly active conditions. Work back from each test date to the last time a remedy could take effect. For protection against a breach, recalculate the test for the adverse changes in reported amounts or operations that the plan must cover before help could arrive. Compare the loss of headroom with the margin available. The desired margin is a policy choice based on consequences and response time, not a second legal threshold invented by the analyst.
+Project headroom across the affected horizon and relevant states. Explain the drivers of changes: earnings, draws, repayments, currency translation, acquisitions, distributions, collateral values or newly active conditions. For each test date establish when a remedy could still count under the terms. Carry any strict cutoff back through notice, agreement and execution as in step 6. For protection against a breach, recalculate the test for the adverse changes in reported amounts or operations that the plan must cover before help could arrive. Compare the loss of headroom with the margin available. The desired margin is a policy choice based on consequences and response time, not a second legal threshold invented by the analyst.
 
 
 
@@ -62,7 +62,7 @@ Project headroom across the affected horizon and relevant states. Explain the dr
 
 Compare commitment room, borrowing-base room, covenant room, collateral or guarantee availability and dated service capacity. Express each condition for the same financing plan. Include any effect of the draw on rates, denominators, due dates and later obligations. What security, approvals and other terms must be settled together? Keep those choices with the amount while testing the plan. An amount may pass each test with a different pledge when no single pledge passes them all.
 
-For a choice fixed now, keep the plans that pass every applicable test on every required date in every situation still possible. Each excluded plan fails at least one test. Only then read off the amounts available under those plans. If only the amount varies and every test simply caps a nonnegative draw at a fixed nonnegative amount, the smallest cap is the maximum draw they permit (§5.1).
+For a choice fixed now, keep the plans that pass every applicable test on every required date in every situation still possible. One failed test rules out that plan. Where applicability or the result is unresolved, retain the conditional answer (§§4.1, 4.5). Only then read off the amounts available under those plans. If only the amount varies and every test simply caps a nonnegative draw at a fixed nonnegative amount, the smallest cap is the maximum draw they permit (§5.1).
 
 For a later choice, first fix one feasible preparation. At each point when the borrower must act to keep an option open or instruct the lender, compare the amounts and terms allowed in each case that still fits what the borrower will know. Keep only choices that work in all those cases. For inclusive intervals of draw amounts on otherwise identical terms, a common draw must be at least every lower limit and at most every upper limit. For finitely many cases compare the largest minimum need with the smallest permitted maximum (§5.1). The interval between them is available only if the former does not exceed the latter. Where choices across groups are independent, one such choice per group gives a rule for the draw. Otherwise check which choices can be promised together. At several dates carry the earlier commitments forward and require one feasible continuation on the information available at each decision. Compare complete rules across preparations. Where terms change in steps, solve within each range and check which terms apply at its endpoints. A largest permitted amount may fail to exist if the upper boundary is excluded.
 
@@ -134,11 +134,11 @@ A single ratio can conceal minimum liquidity, collateral or reporting conditions
 
 ### FIN.12:7 - Conformance Checklist
 
-Are definitions and dates taken from the applicable terms? Can the current and changed headroom be replayed? Are all restrictions and remedy conditions that can change the action included? Does the plan distinguish requested consent from obtained consent?
+Are definitions and dates taken from the applicable terms? Trace the present margin and the margin after the action to the amounts that count under each test at its own date (§§4.1–4.3). Are all restrictions and remedy conditions that can change the action included? Does the plan distinguish requested consent from obtained consent?
 
 ### FIN.12:8 - Common Anti-Patterns and How to Avoid Them
 
-Using an analyst's EBITDA instead of the tested definition answers a different question; reconcile the definitions. Reporting “20% headroom” without its denominator obscures the stress; state the ratio or permitted amount. Counting a waiver as available finance before agreement hides a remaining choice by the lender.
+Using an analyst's EBITDA instead of the tested definition answers a different question; reconcile the definitions. Reporting “20% headroom” without its denominator obscures the stress; state the ratio or permitted amount. A requested waiver still depends on consent. Even an effective waiver only changes the conditions it covers. Check separately whether the funds are available in time (§4.4).
 
 ### FIN.12:9 - Consequences
 

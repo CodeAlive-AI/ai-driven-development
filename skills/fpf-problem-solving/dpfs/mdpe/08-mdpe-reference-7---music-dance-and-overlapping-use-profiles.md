@@ -86,7 +86,7 @@ Connect relevant performance and teaching results with recognition, selection, t
 support. Development can build capability and the means of reproduction. The practice environment
 shapes what participants encounter and select. Over time, variants can be transmitted,
 recombined, retained or lost. These processes can coincide in one event and differ over longer
-periods. If a change is commissioned, trace how a performer obtains or develops the variant and where others encounter and select it. Who controls those occasions? Check which conditions the project can change (MDPE.21 §§2.3–4).
+periods. If a change is commissioned, trace how a performer obtains or develops the variant and where others encounter and select it. Who controls those occasions? Follow a choice of repertoire into what the next musicians or dancers learn to make or recognise. Which of their variations can now reach the next selection? If a once neglected variation becomes teachable, who could now include it in the repertoire? [Trace the return from selection to production](21-mdpe-21---design-how-a-music-or-dance-style-is-produced-and.md#mdpe2122---recover-the-current-reproduction-architecture) and check which conditions the project can change (MDPE.21 §§2.3–4).
 
 In `MDPE.21:4.1`, a Zouk project compares a choreography-and-showcase arrangement with one that supports
 recurring partner work. The intended use is social dancing. The team selects a trial with rotating

@@ -1,6 +1,6 @@
 ## EXD.Edition:3 - Public term row
 
-The [FPF F.17](../../sections/12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/22-f-17---make-a-settled-naming-decision-recoverable-for-reuse.md) public row gives the designation and prefix needed to cite the framework. Its six method titles retain their ordinary action names. The row states identity, sense, basis, use and currentness claims. The row and the naming settlement are distinct epistemes about the same framework.
+The [FPF F.17](../../sections/12-part-f---the-unification-suite-concept-sets-sensecells-and-system-role/23-f-17---make-a-settled-naming-decision-recoverable-for-reuse.md) public row gives the designation and prefix needed to cite the framework. Its six method titles retain their ordinary action names. The row states identity, sense, basis, use and currentness claims. The row and the naming settlement are distinct epistemes about the same framework.
 
 | Row field | Value |
 | --- | --- |

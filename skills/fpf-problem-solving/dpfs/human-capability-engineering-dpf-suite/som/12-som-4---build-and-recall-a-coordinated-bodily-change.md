@@ -23,15 +23,15 @@ Detailed observation helps the performer build a coordination but takes attentio
 
 #### SOM.4:4.1 - Select the needed combination
 
-Identify the actions that must occur together in the chosen interval. Use SOM.1 if the relevant relation is unclear. A writer might need to guide the pen while maintaining contact. A dancer might need to balance, step and keep the relation to a partner.
+Identify the actions that must occur together in the chosen interval. Use SOM.1 if the relevant relation is unclear.
 
-Start with the action or judgement the recipient needs to make, whether it concerns a finished mark or the next movement. Trace the actions that contribute to that result as they unfold. Look where one begins before another ends or they both need the same support or attention. Compare what the performer can do separately with what happens when the actions overlap. A partner who must wait for the turn to finish may need its timing while the writer who receives a finished drawing may need only an unbroken line. Choose the detail that lets that particular recipient act or that lets the performer explain the requested coordination.
+Start with the action or judgement that depends on the movement. Trace the actions that contribute to the required result as they unfold. Look where one begins before another ends or both need the same support or attention. Compare what the performer can do separately with what happens when the actions overlap. If the question concerns the finished result, check what it shows of the movement. If someone has to respond while it unfolds, find what they can notice in time. Keep the detail needed to act or explain the coordination (§5).
 
 A cue about the movement’s effect may already give the required action. Use it when it works, or try a suitable cue if its contribution is open. If it leaves the coordination unresolved, examine the uncertain parts in the conditions in which they must work together. Use SOM.2 for a missing distinction and SOM.3 for missing regulation. Success with each part under different conditions leaves their combination to be established.
 
 #### SOM.4:4.2 - Assemble from a workable portion
 
-If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. If adding the change interferes with the movement, locate the interference. To simplify practice, remove a competing demand or shorten the movement only where the performer will still have to coordinate the actions being learnt. In writing, shorten the drawing if that helps, but keep the support transition when the failure occurs there.
+If the whole combination is already available, practise recalling it in the required movement. To extend a partial combination, add a needed change and observe its effect on the actions already working together. If adding the change interferes with the movement, locate the interference. To simplify practice, remove a competing demand or shorten the movement only where the performer will still have to coordinate the actions being learnt. Keep the transition where the interference occurs (§5).
 
 If checking every part during one movement interrupts it, distribute observations over comparable attempts. Attend to a bodily relation in one attempt and observe a concurrent contribution or movement result in another. Retain differences between attempts and identify any help received from an observer.
 

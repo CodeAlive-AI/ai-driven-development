@@ -6,7 +6,7 @@
 
 ### E.13:0 - Use This When
 
-Use this pattern when a project treats a visible measure, score, proxy, benchmark, dashboard, quality value, review result, release posture, or evidence volume as if it were the practical value or objective itself.
+Use E.13 when a project treats a visible measure, score, proxy, benchmark, dashboard, quality value, review result, release posture, or evidence volume as if it were the practical value or objective itself. You can also ask in advance whether a rule using those measures could preserve all the approvals and refusals the work requires. Use §4.5.1 to trace what each assessor would have to accept, construct such a rule where possible or show which verdicts conflict.
 
 Look for situations such as these:
 
@@ -16,7 +16,7 @@ Look for situations such as these:
 - a model, method, pattern, or system is formally better while users or operators are worse off, or safety, maintainability, learning, or decision quality worsens;
 - an evaluation loop adds apparatus to satisfy the evaluator instead of improving the object of concern.
 
-**First useful move.** Name the intended value or objective and the proxy or visible measure. State how the proxy is used now: measure, target, incentive, gate, release argument, decision driver, reputation signal, repair target, or orientation cue.
+**First useful move.** If you have only the measure, trace a change in its reading to the decision it could affect and to the work it affects (§4.1). Establish who depends on that work and what they need from it, or say what remains unknown. Name the intended value and the measure separately. State how the proxy is used now: measure, target, incentive, gate, release argument, decision driver, reputation signal, repair target, or orientation cue.
 
 **What goes wrong if missed.** The team optimizes the proxy and loses the value. It can produce a better score, cleaner review proof, larger source packet, or more complete record while practical utility gets worse.
 
@@ -88,7 +88,9 @@ Record only the fields needed for the current conclusion, repair, stop, or later
 
 #### E.13:4.1 - Name the Value Before the Proxy
 
-Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If you have only a score, look for a rule or decision that uses it. Trace what would change at another score. Look for the intended gain and who depends on it in the original request, the rule or the work the change would affect. Ask the people involved where possible. Compare any proposed purpose with the available evidence of the original aim and with that work (§4.3). If only the proxy can still be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
+Name the intended value, objective, or practical payoff in terms of the work it is supposed to improve. If you have only a score, look for a rule or decision that uses it. Trace what would change at another score. Look for the intended gain and who depends on it in the original request, the rule or the work the change would affect. Compare any proposed purpose with the available evidence of the original aim and with that work (§4.3). Which obligations and consequences can you already establish? Seek the views of those involved where their aims or judgements matter and respect their right to take part. If only the proxy can still be named, report that the project has a measure. Its connection to the intended value has yet to be shown.
+
+If a project uses a state-of-the-art claim to choose a method, what was compared? A method can lead on a benchmark while requiring help the team cannot obtain. It can also belong on the [current front](21-e-8---fpf-authoring-conventions-style-guide.md#e811---sota-echoing-normative-typed-comparison-to-contemporary-best-known-practice) with other methods and still make a trade-off the user would decline. Recover what each intended user needs and the means each would have in time. Keep any comparison that still bears on their choice.
 
 #### E.13:4.2 - Type the Proxy Use
 
@@ -129,7 +131,7 @@ A worked illustration can explain how a proposed repair would serve that value; 
 
 **Could missing observations reverse the decision?** For a fixed population with one binary outcome per member, add the number of unverified outcomes to the verified successes for an upper limit. The verified successes give a lower limit. For a success rate divide by the same positive population size. Compare both limits with the threshold for that count or rate. Check how the rule treats equality. If they suggest different decisions, look for shared records or limits on the totals, match them to the same members and period, and check which assignments of the missing outcomes remain possible together. Only feasible assignments giving opposite answers establish that the evidence leaves the decision open.
 
-When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. For a later population, establish which comparisons carry over (§5).
+When relying on a reduction in loss, what change in the frequency of error would justify the proposed effort? Check whether differences in reporting or selection alone could account for the observed change. A mechanism that could prevent a failure leaves open how often it would do so. To go from an observed group to a later population, as in the question left open at the end of §5, compare which people or cases enter, the conditions of the work and which outcomes are observed. Could the mix alone change the answer? For a mean over a finite partition, weight the group means by the later shares. Justify the mean for each group with positive share in that population. Where a group lacks support, try bounding its contribution. For a causal comparison check the grounds for carrying the effect across settings (C.28 §§4.4, 4.6).
 
 #### E.13:4.5 - Repair by Value Movement
 
@@ -149,7 +151,7 @@ After any such repair, resume reliance when the repaired use is justified within
 
 **Build a rule from the approvals owed.** For a guarantee include all ways a proposal can reach its assessors with what they would know by decision time. Trace each proposal through the observations, summaries and handovers that supply the checks. Enter one line per proposal and possible joint report, including errors, delays and missing readings as they can occur together. If an assessor can also see an earlier reading, include it in that assessor’s report. Use the same local report wherever that assessor sees the same information. For this finite calculation hold the reports and the path through the checks fixed. Work stops at the first refusal. Include what later checks would see if reached. Each check can use any rule on its own reports consistent with the promised comparisons. There are no quotas.
 
-Mark the lines that must pass. Follow what those approvals commit the assessors to ([closure under joint implications](../09-part-c---kernel-extension-specifications/109-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms44---establish-the-gain-and-its-reach)). Here a case is one line in the review.
+From the commitments and protected limits, independently of the proposed rule on the readings, derive which lines must pass and which must fail. If the verdict is required for a proposal whatever the report, include every possible line for it. Mark the required passes. Keep the required refusals for the conflict check below. Follow what those approvals commit the assessors to ([closure under joint implications](../09-part-c---kernel-extension-specifications/109-c-39-sms---build-and-revise-a-methodological-synthesis-acros.md#c39sms44---establish-the-gain-and-its-reach)). Here a case is one line in the review.
 
 * A marked case requires approval of each of its local reports. The same report at the same check always gets the same verdict.
 * Starting from each marked local report, mark every report at that check that the comparison rule treats as at least as good and requires to pass. Where improvement concerns the **work**, mark each required successor of a marked case even if all its readings change.
@@ -173,7 +175,7 @@ Marking a case that must fail proves impossibility. Otherwise approve exactly th
 
 | Case | Proxy pressure | E.13 repair |
 | --- | --- | --- |
-| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use the ordinal judgements in `E.21` to locate possible improvements. Revise the pattern where content or access can improve practice. Check what the change costs the reader. |
+| Pattern quality loop | All-`5` pattern-quality posture becomes the target. | Use the ordinal judgements in `E.21` to locate possible improvements. Revise the pattern where content or access can improve practice. Compare what a reader with the same preparation would have to find, learn or do under each wording. For a claim about actual effort, use evidence of comparable work (§4.4). |
 | DRR review | Source rows and selected-locus tables grow while the decision remains vague. | Use `E.9.DA`; the DRR improves only when selected answer, source payload, or first drafting action improves. |
 | Safety dashboard | A lower incident count is used as proof of safety. | Split measure, reporting behavior, unreported hazard, and safety assurance; use the safety/assurance pattern for the stronger claim. |
 | AI reward model | A model gets higher reward or judge score by exploiting the specification. | Treat the score as proxy; inspect unmeasured intended outcome and blocked value dimensions. |
@@ -210,7 +212,7 @@ In evaluator-satisfaction bias, a team adds apparatus to satisfy an evaluation s
 | Score as value | A higher score is reported as practical improvement. | Name intended value, proxy use, and value slice. |
 | All-`5` targeting | A pattern or DRR is rewritten to make every coordinate defensible as `5`. | Use each judgement to locate what needs improvement. Check what the change would cost the other qualities you need to protect. |
 | Source-count proof | More citations or source rows are treated as better decision quality. | Ask what changed in the substance of the decision. |
-| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Compare the work people depend on with what the dashboard counts (§4.3). What loss would call for action, what could reveal it and who could act in time? |
+| Dashboard myopia | A visible dashboard metric improves while unmeasured harm rises. | Who depends on the work? Compare what happens to them with what the dashboard counts. Who might be turned away before counting starts, or bear a cost the figures leave out (§4.3)? What loss would call for action, what could reveal it and who could act in time? |
 | Proxy as gate authority | A proxy is treated as authority for release or gate passage without satisfying the rule that governs that decision. | Apply the governing release rule for release, `A.21` for gate passage, and `B.3` for an assurance claim; keep proxy use bounded. |
 | Unsupported payoff | A passage promises a gain without showing why it follows for the recipient or what happened in use. | Supply the missing connection or observation. Limit the conclusion to what those grounds support. |
 

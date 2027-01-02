@@ -159,8 +159,10 @@ When a substitute carries real weight in the proof, answer five questions:
   data and controlled cleanup can be cheaper.
 - **Rollback wrappers:** a test wrapped in a rolled-back transaction never exercises the real
   commit, deferred constraints or after-commit processing.
-- **Engine:** an in-memory substitute proves nothing about the production dialect, types,
-  constraints, collation or transactions.
+- **Engine:** a different engine in memory proves nothing about the production dialect, types,
+  constraints, collation or transactions. The real engine embedded in the process, such as PGlite, keeps
+  the dialect and constraints for one session. Locks, races, extensions and a running application still
+  need a server.
 
 ## Concurrency and idempotency
 

@@ -41,7 +41,7 @@ Choose the starting link by what the recipient needs from you in the situation d
 
 **First useful result.** A feasible combination, or the precise incompatible commitment or missing professional result that prevents one.
 
-**Start with.** [HRM.1](08-hrm-1---construct-and-revise-a-coherent-hr-arrangement.md). The [Reference](_index.md#human-resource-management-principles-framework-architectural-reference) explains the whole and the reasons to select its parts. To find out [what you can keep if you decline](08-hrm-1---construct-and-revise-a-coherent-hr-arrangement.md#hrm142---obtain-the-conditions-that-constrain-feasible-participation), start from the terms that apply to you. For a particular move, return or exit, see [HRM.5](12-hrm-5---arrange-continuing-participation-and-work-transition.md).
+**Start with.** [HRM.1](08-hrm-1---construct-and-revise-a-coherent-hr-arrangement.md). Trace the proposed work through to its result. Compare what each person would have to do with what the offer actually provides and what they can decline. The [Reference](_index.md#human-resource-management-principles-framework-architectural-reference) explains the whole and the reasons to select its parts. To find out [what you can keep if you decline](08-hrm-1---construct-and-revise-a-coherent-hr-arrangement.md#hrm142---obtain-the-conditions-that-constrain-feasible-participation), start from the terms that apply to you. For a particular move, return or exit, see [HRM.5](12-hrm-5---arrange-continuing-participation-and-work-transition.md).
 
 **Stop or return.** Use an adequate existing instruction directly for an ordinary case. A routine pay correction does not require a workforce strategy.
 
@@ -89,7 +89,7 @@ Choose the starting link by what the recipient needs from you in the situation d
 
 **First useful result.** An arrangement connecting real work, support and terms to the person's response and applicable constraints.
 
-**Start with.** [HRM.5](12-hrm-5---arrange-continuing-participation-and-work-transition.md). Serious functional difficulty calls for access to medical assessment and the resulting work response even when output remains excellent.
+**Start with.** [HRM.5](12-hrm-5---arrange-continuing-participation-and-work-transition.md). Compare what the person can now do and obtain under the terms in force with what they want, what has become possible and what the parties must provide (§4.1). Serious functional difficulty calls for access to medical assessment and the resulting work response even when output remains excellent.
 
 **Stop or return.** A manager or agent does not diagnose the cause. Obtain qualified clinical or safety help for its own result, and implement the resulting work restrictions through the actual work and personnel arrangements.
 

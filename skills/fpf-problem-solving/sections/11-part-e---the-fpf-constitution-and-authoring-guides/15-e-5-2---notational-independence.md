@@ -39,7 +39,7 @@ A definition can depend on unstated conventions of one glyph set or diagram gram
 
    First check that the display, its conventions and the other information available to the recipient fit at least one possible situation. If they conflict, resolve the conflict before relying on the display. For a value or a yes-or-no decision, start with the answer the recipient needs. Could two situations consistent with everything the recipient gets yield the same display and different answers to that question? If so, locate the missing information or limit the use. A display can determine whether a limit was exceeded even when it gives only a range for the value. To rely on it, show that every value still possible gives the same decision. Count any independent information used in that argument among the prerequisites.
 
-   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. To guarantee the result on this information, cross out any choice that fails in a situation the recipient cannot rule out. For a choice with later steps, try continuing after every permitted outcome, using only what the next person could tell then. While the outcomes still look alike, keep looking for a step that works for all of them. If there is no common choice, look for an observation the recipient could obtain in time. Group cases by what they could then tell, including a late or missing reply where possible. Try one choice per group and repeat from the next person’s position.
+   The recipient may instead need any one acceptable choice. The display can support a choice that works in every situation still possible, even when the complete lists of acceptable choices differ. Check which explanations, records or tests are required before choosing and which can follow. To guarantee the result on this information, cross out any choice that fails in a situation the recipient cannot rule out. For a choice with later steps, try continuing after every permitted outcome, using only what the next decision maker could tell then. While the outcomes still look alike, keep looking for a step that works for all of them. If there is no common choice, look for an observation the recipient could obtain in time. Group cases by what they could then tell, including a late or missing reply where possible. Try one choice per group. At each later choice regroup all the paths still possible by what the agent choosing then can tell. Paths that a previous participant could distinguish may now require one common response. Check the choices together through completion ([C.39.SMS.MP §4.2](../09-part-c---kernel-extension-specifications/110-c-39-sms-mp---decide-which-models-to-supply-and-whom-to-teac.md#c39smsmp42---will-either-contribution-do)).
 
    Show how the intended reader obtains the determined answer or makes the supported choice with the preparation and resources available. Use A.6.3.RT.OE when the expression needs to support a calculation, comparison or edit. Use B.5.MR to compare models when the substitution also changes what they say is possible about the same subject.
 
@@ -74,7 +74,7 @@ A project instruction permits a motor to start only while both the clamp-closed 
 
 The sketch shows an event order but omits the required overlap: it does not rule out the clamp reopening before pressure arrives.
 
-To replace this instruction, show the overlap at start and preserve the permitted starts. Either signal can arrive first and both must still hold. An ordered trace can instead show one compliant run if it establishes both signals at start.
+To replace this check, require both signals to hold at start. This check alone rules out neither arrival order. Retain any further conditions for permission to start. An ordered trace can instead show one run satisfying this check if it establishes both signals at start.
 
 ### E.5.2:6 - Conformance Checklist
 
@@ -87,7 +87,7 @@ To replace this instruction, show the overlap at start and preserve the permitte
 
 ### E.5.2:7 - Consequences
 
-The explanation and mapping let a reader follow named claims between the compared expressions. Stated losses show where a substitution needs a narrower use or a repair, as in the heatmap and timing examples.
+A replacement can preserve what a claim says yet make an operation impractical. It can also lose information while still settling a particular question. Check what the intended reader can recover and do. Where a difference matters, repair the expression or narrow its use (§4, items 1–2).
 
 Authors must explain the correspondences needed for that use. Keep the comparison to the expressions and distinctions the use requires. Reuse a mapping when it covers the expressions, interpretation rules and claims needed for the present use.
 
@@ -106,7 +106,7 @@ A second alternative is to require one canonical notation. This can provide shar
 
 Compare these choices for the same content, operation and reader preparation. The selected rule accepts the cost of explaining local conventions and mapping compared expressions in exchange for allowing the expression suited to the work. It claims no universal advantage in learning time or performance.
 
-**Effect on this pattern.** Section 4, item 1 and CC-NI.2 require guidance for an operation-bearing expression. Item 2 and CC-NI.3 require comparison when content is carried between expressions. The pump and timing cases in §5 show preservation and consequential loss. The heatmap case limits a coarsened expression's use. These moves keep interpretation and usable operations together. Subject Methods supply the reasoning or construction.
+**Effect on this pattern.** Section 4, item 1 and CC-NI.2 require guidance for an operation-bearing expression. Item 2 and CC-NI.3 require comparison when content is carried between expressions. In §5, compare what remains identifiable with what a reader needs to trace a connection, decide whether conditions hold together or classify a value. A distinction lost in one use can be immaterial to another. Subject Methods supply the reasoning or construction.
 
 **Source roles and limits.** Macbeth's [paper-and-pencil analysis](https://doi.org/10.1093/philmat/nkr006) (2011, especially pp. 16-18 and 31-42) supplies the constructive argument from prepared expressions and shared parts.
 

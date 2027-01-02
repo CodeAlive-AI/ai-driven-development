@@ -42,7 +42,7 @@ Identify the decision the participants want to influence. Develop their position
 
 Recover the proposed change or recurring exclusion from a source such as a decision proposal, current arrangement, invitation or account of the work. Identify who can decide, what is still open, the constraints and the time by which a contribution can matter. Where access permits, ask the recipient to clarify any uncertainty about the decision.
 
-Ask practitioners what difference they need. Describe the receiving task or result and how the current arrangement helps or defeats it. “Include the technical writer before the interface is fixed so that operating instructions can influence its design” gives a recipient more to assess than “recognise the importance of writers”.
+Ask practitioners what difference they need. Describe the receiving task or result and how the current arrangement helps or defeats it. Work back to the choice that could put that result out of reach. What could the practitioners supply while it is still open? Identify who could use their contribution and how early it would have to arrive (§5.1).
 
 Use STR.5 when the contribution itself is unclear. It connects a recipient's need with a worthwhile result and the capability and resources that could sustain provision. Compare a serious alternative, such as an earlier bounded review, a later specialist service or a different provider. Keep the conditions each proposal needs.
 
@@ -52,11 +52,11 @@ If the decision is already closed, establish what can still change: implementati
 
 #### CB.16:4.2 - Recover positions and affected differences
 
-Define whose position is needed for this contribution. Use actual membership and constituency arrangements where they exist. Include the interests of those affected by the proposed action, even when they have no representative at ordinary meetings. CB.1 and OCE.2 help recover missing participants and different interests.
+Define whose position is needed for this contribution. Who can speak for whom, on which questions and with what authority? Check the mandate. Participation or influence alone leaves the right to represent someone else open. Where representation depends on membership, [check who qualified on the relevant date](13-cb-3---make-entry-and-changes-of-participation-workable.md#cb341---recover-where-entry-becomes-difficult) and which members the mandate covers. Include the interests of those affected by the proposed action, even when they have no representative at ordinary meetings. CB.1 and OCE.2 help recover missing participants and different interests.
 
-Provide enough of the proposal and its consequences for people to respond. Ask for the change they want, the case or reason behind it, what they can accept and what would make the proposal unworkable. Choose accessible routes and timing proportionate to the decision; one open meeting may not reach dispersed or less confident contributors.
+Give those whose views are needed enough of the proposal and its consequences to respond. Allow time for any decision or instructions their representatives need. Ask for the change they want, the case or reason behind it, what they can accept and what would make the proposal unworkable. Choose accessible routes and timing proportionate to the decision; one open meeting may not reach dispersed or less confident contributors.
 
-Separate agreement, disagreement and absence of a response. Silence leaves that person’s own position open. A collective decision can nevertheless bind its constituency if its effective rule and procedures give the decision that force. A well-attended discussion supplies useful positions, but its participants do not automatically represent every practitioner in the field.
+Separate agreement, disagreement and absence of a response. Silence alone leaves the participant’s own position open. A collective decision can nevertheless bind its constituency if its effective rule and procedures give the decision that force. A well-attended discussion supplies useful positions, but its participants do not automatically represent every practitioner in the field.
 
 Investigate differences that could change the request, its grounds or whose views it can represent. Some may concern the same aim under different conditions; others involve competing priorities or a cost one group is asked to bear. Preserve the consequential difference in the proposal or in a clearly attributed dissent.
 
@@ -70,7 +70,7 @@ Compare materially different options when the choice remains open. Include the u
 
 Make the resource implications visible. State what the community can offer within its actual commitments and what must come from the recipient or another owner. A group of practitioners can propose protected review time; it cannot create that allocation by promising enthusiasm.
 
-Compare what each group can accept with what it needs to keep doing (§4.2). Try attaching a condition that protects a threatened use and check with the affected group whether the revised offer works. Keep any remaining disagreement visible. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
+Compare what each group can accept with what it needs to keep doing (§4.2). Try adding a condition that protects a threatened use. Follow the revised offer through the work of all groups that would rely on it. Check whether they can still obtain what they need together and who can provide it. Seek the affected groups’ judgement where acceptance remains open. Keep any remaining disagreement visible. Depending on the group's rules, it may be a supported majority proposal with a minority account, a common minimum with stated unresolved questions, or several attributed alternatives. Use a joint position only at the scope the participants have authorised.
 
 If the contribution is advice, say what it can establish and which decision remains with its receiver. A request to be consulted may be justified by a useful professional contribution; it does not by itself establish an exclusive right to represent the domain.
 
@@ -78,7 +78,7 @@ If the contribution is advice, say what it can establish and which decision rema
 
 Use the existing decision arrangement or obtain the needed one through CB.13. Establish who may approve the position, which participants it represents, the authorised spokesperson, the subject and duration, and how members can correct or withdraw the mandate.
 
-Give the representative workable discretion. State what they may clarify or negotiate, the conditions they must preserve and which changes must return for a further decision. A mandate that only says “speak for us” leaves both the speaker and members exposed to incompatible expectations.
+Work back from what each group needs to protect (§4.3). Try varying the proposed terms while staying within the position it approved. Could that change whom the offer serves, what anyone has to provide or what the evidence supports? Agree with those granting the mandate what the speaker may clarify or negotiate, which conditions to preserve and when to return for a further decision. Can the speaker spot such a change with the information available at the table? Allow time for consultation and a reply before accepting a deadline. Where the speaker cannot tell, agree what they may still say or do without binding the group (§4.5).
 
 Distinguish approval of the position from approval of commitments. The community may authorise a request while each employer, site or individual retains the right to provide its own time or resources. Obtain those decisions when the negotiated action depends on them.
 
@@ -90,9 +90,9 @@ When a collective mandate cannot be obtained within the decision window, find ou
 
 Check the route and deadline for submission. To influence a choice, allow the recipient time to consider the contribution and act on it. Present the request with its practical reason, represented constituency and mandate. Provide the evidence needed for the decision at a level the recipient can inspect.
 
-Identify the authorized route for submission and the person or body empowered to decide. Receipt at the proper office can complete the representative’s order to file, while a substantive response is pending. If the rule gives an unanswered filing an effect at a deadline, apply its conditions. If no timely route remains, return the limitation to the participants.
+Identify the authorized route for submission and whoever is empowered to decide. If a service receives or processes the filing, check whether the mandate lets it make the decision too. Receipt at the proper office can complete the representative’s order to file, while a substantive response is pending. If the rule gives an unanswered filing an effect at a deadline, apply its conditions. If no timely route remains, return the limitation to the participants.
 
-Use the exchange to test understanding. Ask the recipient to identify the question they can decide and any missing condition. Recover objections from the work: an unavailable resource, another affected interest, an unsupported claim or a different decision boundary may each require a different response.
+Compare the request with the recipient’s powers and with the conditions for the action requested. Where an exchange is possible and the recipient’s understanding or a missing condition matters, check their reply and ask for any clarification still needed. Recover objections from the work: an unavailable resource, another affected interest, an unsupported claim or a different decision boundary may each require a different response.
 
 Work within the authorised discretion. A representative can clarify the case or compare an allowed option. A materially different commitment or claim goes back to those with authority to approve it. State the pending condition to the recipient so that a provisional discussion is not mistaken for an agreement.
 
@@ -108,7 +108,7 @@ Give dissenting or previously absent participants a usable opportunity to correc
 
 Take implementation work to those responsible for it. Use OCE.14 for a bounded revision of an existing arrangement and OCE.6 for needed assignments and enabling conditions. CB.14 supplies a new practice contribution; HCD supplies a learning result when a person needs to develop a capability. If the community has only obtained an invitation to further work, preserve that bounded gain and the unfinished result.
 
-To find out whether the expected practical change occurred, agree which observation would show it. Use an existing observation if it suffices. For example, check whether writers were included before the specified decision and whether their contribution was usable. CB.10 can connect those observations with the community's value question. A causal claim about the whole intervention still requires suitable evidence.
+To find out whether the expected practical change occurred, agree which observation would show it. Use an existing observation if it suffices. If the proposal depended on a timely contribution, trace when the recipient could use it, whether it arrived in usable form by then and what they did with it (§5.1). CB.10 can connect those observations with the community's value question. A causal claim about the whole intervention still requires suitable evidence.
 
 Close the representation episode when the receiving parties can establish the commissioned result and know the commitments or further work still open. A refusal or a bounded agreement may complete this episode even though the community's wider aim remains open.
 
@@ -171,7 +171,7 @@ For reliance on a collective contribution, establish:
 - Affected positions, meaningful dissent and missing responses remain distinguishable.
 - The position has the approval the commissioning group requires. For an external submission or negotiation, the representative holds the appropriate mandate, with its discretion and return conditions.
 - Those who can commit the promised work or resources have agreed to provide them.
-- The participants know what was submitted or decided, which event establishes it under the applicable terms and what remains open.
+- The participants can establish what the group approved and what remains open. Where filing or a decision is part of the order, report its status and what establishes it under the applicable terms.
 - Misrepresentation, new conditions and expired authority can reopen the affected contribution.
 
 A recurring exclusion or an external invitation is enough to recognise the opportunity. It does not supply the authority or evidence required for reliance.
@@ -199,11 +199,11 @@ The work takes time to recover positions, prepare a feasible request and obtain 
 
 A collective voice gains practical value through the work it helps change and the constituency it can legitimately represent. Evidence, mandate and receiving authority answer different questions. Keeping them distinct lets a technically strong proposal remain advice when authority is absent, or an authorised position remain uncertain where evidence is weak.
 
-The return completes the connection. Without it, participants cannot distinguish influence from visibility, correct a misrepresentation or decide whether the effort remains worthwhile. Bounded discretion lets a representative act between meetings while members retain the ability to revise or withdraw the mandate.
+The return tells participants what was submitted, how far it got and what is still open. Check what they can establish through other channels too. They may be able to correct a misrepresentation before a reply arrives. A report of receipt alone still leaves the effect on the decision open. Bounded discretion lets a representative act between meetings while members retain the ability to revise or withdraw the mandate.
 
 ### CB.16:11 - SoTA-Echoing
 
-The practice question is how a community can make its expertise and shared interests count in another party's decision. The selected line joins an actionable contribution, a position that preserves differences, a valid mandate and a returned answer. Personal expert comment remains sufficient when no collective representation is needed.
+The practice question is how a community can make its expertise and shared interests count in another party's decision. Develop a position that gives the decision maker something they can act on and preserves differences within the group. For representation, establish the speaker’s mandate and return the result the group commissioned. This may be confirmation of filing while a response is pending (§4.5). Personal expert comment remains sufficient when no collective representation is needed.
 
 | Source or developed treatment | Choice and effect in this pattern | Limit and accepted cost |
 | --- | --- | --- |

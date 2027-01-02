@@ -122,8 +122,8 @@ Use the note only when the repair must remain inspectable. A local rewrite is en
    - stratification wording or source-label wording such as `layer`, `level`, `tier`, `stack`, `ladder`, `rung`, `block`, `expert`, `cache`, `router`, or `gate` -> `C.30.STRAT` while the label's technical meaning remains unclear, before choosing the final subject pattern;
    - named C.30 subcase -> that subpattern.
 5. **Assign non-architecture claims to their subject patterns.** If the sentence uses architecture wording to carry relation, function or functionality, mathematical-lens, characteristic and scale, quality, evidence, assurance, gate, work, decision, causal-use, release, or method claim, apply the subject pattern for that claim and keep this pattern only for the architecture or structure wording repair.
-6. **Return to the reader's job.** Use the revised sentence to reach each conclusion the earlier account warranted. State what the reader can now do and on what grounds. Add a blocked interpretation only when a plausible reader could take it here and the distinction changes the conclusion or action.
-7. **Stop when the reader can use the repaired claim.** If plausible readings still change the conclusion, its grounds or what to do, state what would distinguish them and what remains supported meanwhile. Direct an open question to the method for resolving it.
+6. **Return to the reader's job.** Read the revision through to the point where the recipient must use it. From the connected account, the available sources and the knowledge assumed for this job, derive each conclusion the earlier account warranted. Can the recipient still find how to make the choices left to them, including after a change the account is meant to cover? Trace any newly permitted inference or action to its grounds in the work or the sources. State what the reader can now do and on what grounds. Warn against a reading only if you can identify what here would suggest it to someone with that preparation and how it would change the conclusion or action (F.19 §4.4).
+7. **Stop when those grounds supply the conclusion or action the job needs.** If plausible readings still change the conclusion, its grounds or what to do, state what would distinguish them and what remains supported meanwhile. Direct an open question to the method for resolving it.
 
 ### C.30.P:5 - Subject pattern assignments
 
@@ -181,7 +181,7 @@ If the receiving task only needs that runtime comparison and its measurement bas
 
 ### C.30.P:7 - Reduced SoTA row
 
-Architecture-description, model, view, and decision-record practice treats architecture as distinct from architecture descriptions, models, views, viewpoints, diagrams, and decision records. FPF adopts that line only where it changes action guidance: examples, non-use boundaries, subject-pattern assignments, source-return conditions, and conformance checks.
+Architecture-description, model, view, and decision-record practice treats architecture as distinct from architecture descriptions, models, views, viewpoints, diagrams, and decision records. Use this distinction where it changes what to examine or do. Check whether the proposed conclusion concerns the arrangement itself, how it is described or a decision about it. Use the corresponding grounds (§4.1).
 
 | Practice source | Source-use relation and currentness | What `C.30.P` adopts or adapts | FPF import boundary |
 | --- | --- | --- | --- |
@@ -206,6 +206,8 @@ These distinctions block diagram-as-architecture, graph-as-proof, view-as-struct
 | `CC-C30P-8` | The repaired wording answers the commissioned question or shows what the narrower supported result contributes and which grounds the original use still requires. |
 
 ### C.30.P:9 - Common anti-patterns
+
+For each repair below, try the next step on the plausible readings of the original sentence (§4.1). Keep the result that the evidence supports. For a stronger conclusion, trace how the reported relation or measurement bears on what the recipient needs to establish.
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |

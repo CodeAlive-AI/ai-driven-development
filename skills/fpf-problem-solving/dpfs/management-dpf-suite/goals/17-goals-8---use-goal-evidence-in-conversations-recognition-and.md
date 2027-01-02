@@ -31,7 +31,7 @@ Use a conversation when it is part of the undertaking or can settle something th
 
 Identify who can take any further action. If that work needs help, establish what contribution is needed, who can provide it and when it will be useful. Agree a further response if the undertaking calls for one. A clearer assignment, a resource decision, a subject answer, a changed method or a learning opportunity can require different providers. A manager's advice cannot on its own change another team's commitment or supply a teacher's missing competence. If the conversation settles the work, end there.
 
-For development, distinguish supported practice from performance used for consequential appraisal. Use HCD when the person needs a new capability and agree the use of its observations. To find out whether the learner spots a problem, [observe an attempt](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md#goals943---learn-and-exercise-the-needed-operations) before naming the problem. Give help when due. If it conflicts with practice promised for this occasion, [involve those who can change the commitments](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1244---put-the-next-choice-in-reach-of-the-performer). A later attempt can show what the person can do then. To judge what they could do before the help, look for evidence from that time. Feedback should let the learner change an operation and try again under suitable conditions. A conversation about learning is not evidence that learning occurred.
+For development, distinguish supported practice from performance used for consequential appraisal. Use HCD when the person needs a new capability and agree the use of its observations. To find out whether the learner spots a problem, look for their response before anyone pointed it out. If you still need direct evidence, [observe an attempt](18-goals-9---acquire-sustain-or-replace-the-practice-of-working.md#goals943---learn-and-exercise-the-needed-operations) before naming the problem. Give help when due. If it conflicts with practice promised for this occasion, [involve those who can change the commitments](09-goals-12---pursue-a-goal-from-agreement-to-revision.md#goals1244---put-the-next-choice-in-reach-of-the-performer). A later attempt can show what the person can do then. To judge what they could do before the help, look for evidence from that time. Feedback should let the learner change an operation and try again under suitable conditions. A conversation about learning is not evidence that learning occurred.
 
 #### GOALS.8:4.3 - Recognize an evidenced contribution
 
@@ -67,7 +67,7 @@ Visible output can conceal helping, care, coordination and unequal opportunity. 
 
 ### GOALS.8:7 - Conformance Checklist
 
-- Is the purpose and material use of the conversation or evidence clear to participants?
+- From what participants have been told, who may use the conversation or evidence, for what purpose and with what consequences? Where their actual understanding matters, what establishes it?
 - Does the feedback give the recipient the finding they need? If a change is sought, can they act on it with the means and help available?
 - Is recognition supported and appropriately attributed?
 - For a personnel conclusion, do the rule, evidence and authority establish what was asked, such as an entitlement, a discretionary decision or a payment already made?

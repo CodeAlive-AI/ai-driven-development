@@ -71,7 +71,7 @@ If the base substrate cannot be identified directly or through the source-set or
 | "Which palette-first or tradition-facing atlas reading should I use?" | `G.2` over this family | That is one local specialization of atlas interpretation. |
 | "What do we publish, ship, keep live, or plan next?" | The pattern governing the remaining question; see §4.10. | Distinguish selector outcomes, SoTA-pack shipping, view/episteme availability, live-pool policy and action planning. |
 
-Common confusion to kill early: one visible atlas or metric note does not make atlas form automatically necessary. Thin interpretation is already a complete admissible answer.
+A thin interpretation is a complete answer when readers can draw the required conclusion directly, even if they need a metric. Choose atlas form when they need to see how several views, spaces, maps or qualifications fit together (§4.4).
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:1 - Problem frame
 
@@ -175,7 +175,7 @@ When declaring one interpretive view, proceed in this order:
 4. **Keep the base source/result recoverable.** Name the active source set, and if the view is over one declared front, archive, shortlist, palette, or other set result drawn from that source, keep that active set result recoverable too.
 5. **Recover derived-view and palette structure when it matters.** If the view depends on one derived tradition or palette reading, state `DerivedViewKind` and `BasePaletteRef`.
 6. **Add the actual qualifiers.** Add `TypedSetViews`, cited spaces, declared map refs, metrics, transition qualifiers, or distortion notes only when the current reading truly depends on them.
-7. **Can the reader recover the answer?** Try the inference using only what the view and its accessible sources supply. Take the 0.3 neighbourhood limit in §5.1. Try two other distances. A distance of 0.29 qualifies and 0.31 does not. Both round to 0.3 to one decimal place. For that membership question give the reader the unrounded distance or the result of applying the threshold before rounding. Check the underlying relation separately. If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
+7. **Can the reader recover the answer?** Try the inference using the reader’s stated preparation, the view and the sources they can use together in time. Where the display merges inputs, compare the conclusions warranted before that step. If they differ, expose the needed distinction or, when the reader just needs the result, supply the justified conclusion obtained before the loss. Retain its grounds when the reader needs to check it (§5.1). If discovering the comparison is the reader’s job, work back to what they could consult before anyone suggested it (A.15.10 §4.6). Check the underlying relation separately. If the proposed view changes the underlying source-to-outcome relation or its distortion, uncertainty or error conditions, identify the different substrate the claim uses. Follow the source-set pattern’s §4.8 for an alternative mapping or for a change to a shared declaration.
 8. **Run the boundary check.** If the prose starts changing the EntityOfConcern, minting new generic view law, publishing selected sets, shipping outputs, or deciding policy, apply the pattern that governs that question.
 
 **Incomplete declaration.** Missing base recovery or an unresolved change to the underlying relation prevents the dependent interpretive-view claim. Preserve independently established content and resolve the missing basis. Split out any separate publication or policy decision and apply its governing pattern.
@@ -264,15 +264,15 @@ For a different EntityOfConcern, follow the pattern that governs the new questio
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.1 - System
 
-One QD archive has a declared substrate. A reader asks which members of this archive are neighbors of candidate p under its declared metric.
+The QD archive identifies the tested configurations of a system (§5.1 of A.19.SOURCE-SET-SPACE-SUBSTRATE). A reader asks which members of this archive are neighbors of candidate p under its declared metric.
 
-In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable.
+In this constructed case, `Archive-12` uses `BehaviorCharacteristicSpace@ed=12` and `ArchiveNeighborhoodMetric@ed=4`. The archive lists q and r as its only members besides p. The declared neighborhood criterion is distance at most 0.3. Distances from p to q and r are 0.2 and 0.8 respectively. An ordinary `DeclaredSubstrateInterpretiveView` groups q with p and leaves r outside that neighborhood, showing the criterion alongside the grouping. The source Coordinates and metric remain recoverable. Now try distances of 0.29 and 0.31 instead. Only the first qualifies. Both round to 0.3 to one decimal place. Give the reader the unrounded distance or the result of applying the threshold before rounding (§4).
 
 This grouping answers the neighborhood question. No fuller atlas is needed. Now ask which candidate the developer could produce from p in one edit. The same distances fit a generator offering only q and one offering only r. Show the permitted edits alongside the distances (§4.9). A permitted edit producing the target establishes one-step reachability. To exclude it in one step, bound or characterise all direct successors. To exclude a target even after several steps, compare p with the target. Look for a difference none of the permitted edits can remove. For instance, if edits only swap two tests, each test keeps its number of occurrences. A target with one extra test is then unreachable. More generally, prove that some condition holds at p, survives every permitted edit and fails at the target. Absence from a sample of edits leaves the question open.
 
 #### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:5.2 - Episteme
 
-One synthesis line already keeps a base SoTA palette and one derived tradition-facing reading. The reader now needs one fuller atlas-form interpretive view that keeps the base palette recoverable while showing how several tradition-facing views and cross-scale notes sit together.
+What can readers infer only by connecting several views of the same source set? Here they want to know where a profile from a SoTA palette appears in the archive or on the front and which estimate of adoption outcomes, if any, applies to it. To match the entries, trace each to its source profile and how the entry was derived (§4.5). An atlas can show these links and the qualifications on comparisons across scales while keeping the palette accessible.
 
 The active interpretive head is `DeclaredSubstrateAtlasView`. It reads one declared palette-facing substrate line whose source-set family remains `TraditionPalette`, whose active derived view remains `TraditionFront`, and whose base palette remains recoverable through `SoTAPaletteDescriptionId`. The cited spaces stay explicit as `TraditionComparisonSpace@ed=3` and `AdoptionOutcomeSpace@ed=2`. The atlas reading keeps together the declared set views `TraditionFront` and `TraditionArchive`, the `OutcomeMapRef` value `PaletteToAdoptionOutcomeMap@ed=1`, the distortion note `CrossTraditionComparisonLossNote@ed=1`, and the local `G.2` specialization `TraditionAtlasView`.
 
@@ -302,7 +302,7 @@ Use the interpretive-view family this way across different working situations:
 - **Gov bias.** The pattern prefers explicit reuse of existing view law over local convenience talk about one `view`.
 - **Arch bias.** The pattern keeps substrate, interpretive reading, publication, and policy separated even when one merged story would sound simpler.
 - **Prag bias.** The pattern prefers thinner interpretive views by default and treats atlas form as one fuller option rather than a universal baseline.
-- **Did bias.** The pattern insists on recoverability of the base palette or base source set because readers otherwise over-trust the most salient visible interpretive form.
+- **Did bias.** Keep the base palette or source set recoverable. A view can show the same selected members for two different source sets. To establish what was left out, trace the selection back to the members it drew on.
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:7 - Conformance Checklist
 
@@ -319,7 +319,7 @@ Apply these checks to the interpretation and claims actually made.
 | `CC-A19IV-7` | Is each qualification attached to the relation it qualifies? | A view qualification silently changes the source-to-outcome relation, or a material substrate qualification disappears. | Preserve substrate qualifications; state any view-only loss separately. Identify an alternative substrate or the duly changed shared declaration when the claim uses a different relation. |
 | `CC-A19IV-8` | If `TraditionAtlasView` is used, is it kept as one `G.2` specialization rather than the common family head? | The local specialization is treated as if every interpretive case were already palette-first atlas work. | Restore the split between `DeclaredSubstrateAtlasView` and `TraditionAtlasView`. |
 | `CC-A19IV-9` | Does the line stay out of publication and policy work? | The prose starts deciding who survives, what is published, or what is shipped. | Separate the interpretation from the remaining decision and apply the corresponding pattern in §4.10. |
-| `CC-A19IV-10` | Could a cold reader choose thin interpretation versus atlas interpretation and fill one interpretive view declaration without hidden invention? | The reader still needs surrounding memo knowledge to know which head to use, what fields matter, or why atlas is or is not needed. | Use the content requirements in §4.2 and sequence in §4.5; show the composite inspection need if atlas form is necessary. |
+| `CC-A19IV-10` | From the inspection question, the reader’s stated preparation and the accessible entries, derive the answer or locate the gap. Which connections does that take, and can the reader use §§4.2–4.5 to construct the corresponding thin or atlas view? | The reader still needs surrounding memo knowledge to know which head to use, what fields matter, or why atlas is or is not needed. | Use the content requirements in §4.2 and sequence in §4.5; show the composite inspection need if atlas form is necessary. |
 | `CC-A19IV-11` | Is the inspection question explicit enough to tell the reader what this view helps inspect now? | The view mostly restates the base theory, but the practical inspection load stays unnamed. | State the inspection question directly and keep the base line recoverable beside it. |
 | `CC-A19IV-12` | When specialization, naming repair, publication, or policy becomes the next question, is the governing neighbor explicit? | The prose answers a specialization, naming, publication or policy question as if it were part of the interpretation. | Split the line and cite the governing neighbor instead of stretching interpretive-view prose across that boundary. |
 
@@ -332,7 +332,7 @@ Apply these checks to the interpretation and claims actually made.
 | Treating qualifier refs as the view's semantic center | Metrics, transitions, or distortion notes then replace the base substrate. | Keep the base substrate and inspection question explicit, and keep qualifier refs optional. |
 | Letting a derived tradition view replace its base palette | The reader loses palette-first recoverability and mistakes one local interpretation for the default ontology. | Keep `DerivedViewKind` and `BasePaletteRef` visible together. |
 | Turning the interpretive view into publication or pool policy | The reader can no longer tell whether the text is helping interpret the line or deciding what survives and gets published. | Separate the interpretation from selector, publication and live-pool decisions; apply their governing patterns in §4.10. |
-| Forcing atlas form into every first reading | Simple cases become over-typed and harder to use. | Start with the thinner interpretive-view form and widen only when the current need genuinely requires it. |
+| Forcing atlas form into every first reading | Simple cases become over-typed and harder to use. | Try answering directly from the entries the reader can consult. If the answer depends on matching entries across views, show the connections in an atlas. If the matches are uncertain, check what follows under every admissible match (§4.5). |
 
 ### A.19.DECLARED-SUBSTRATE-INTERPRETIVE-VIEW:9 - Consequences
 
@@ -340,7 +340,7 @@ Apply these checks to the interpretation and claims actually made.
 
 - Readers can inspect the source sets, spaces and relations while keeping their declarations recoverable.
 - FPF keeps one common interpretive-view family without forcing `G.2` or another local specialization to carry the whole interpretive requirement.
-- Atlas-form interpretation remains available where it helps, but thinner interpretive views stay lawful.
+- A direct explanation can answer a question about one relation. An atlas can show which entries in several views concern the same candidates and what the reader can infer from them together.
 
 **Trade-offs**
 

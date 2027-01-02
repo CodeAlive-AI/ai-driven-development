@@ -31,7 +31,7 @@ The task is to preserve useful participation while resolving the specific conduc
 | Common expectations meet different circumstances. | Language, accessibility, role and prior conduct can change what a fair response requires. |
 | Explanation and privacy interact. | People need reasons without unnecessary exposure of reports or personal details. |
 | Familiarity helps and can bias judgement. | A moderator's relationship to the people or dispute can require another decision-maker. |
-| Someone must be available to handle concerns. | An appeal promise fails when the same unavailable or conflicted person receives every route. |
+| Someone must be available to handle concerns. | Can a challenge reach an independent decision maker in time? Different addresses can all lead back to the same unavailable or conflicted reviewer. |
 | Criticism can be uncomfortable and useful. | Distinguish the subject claim from conduct that prevents others participating. |
 
 ### CB.8:4 - Solution
@@ -42,11 +42,11 @@ Connect each needed rule to the activity it supports and an action participants 
 
 #### CB.8:4.1 - Explain the expectations needed for the activity
 
-Follow a participant through the activity they came for. Imagine a step omitted, access blocked or a confidence betrayed. Where participation would suffer, draft a rule about the conduct responsible. Test its wording on a sharp but relevant objection as well as the conduct you want to prevent.
+Follow a participant through the activity they came for. Imagine a step omitted, access blocked or a confidence betrayed. Where participation would suffer, draft a rule about the conduct responsible. Look for a legitimate contribution the proposed wording could also stop. If you find one, compare what applying the rule would do in both cases. What could participants tell apart in time to follow it? For rules on disagreement, include a sharp but relevant objection (§5.4).
 
 State what a participant should do, the relevant boundary and why it matters. Show participants how the expectation applies on both sides of a difficult boundary (§5.1). For an exception, what would a participant have to recognise before acting? If they cannot tell the cases apart in time, arrange a way to ask in advance or choose a rule that works across them. Consider what a blanket restriction would cost the activity.
 
-Distinguish the grounds for accepting a claim from the rules governing conduct. Examine each on its own evidence. A correction can leave conduct unobjectionable, and a sound contribution can still require action to protect others (§§5.3–5.4). Keep both questions with the people able to settle them.
+Distinguish the grounds for accepting a claim from the rules governing conduct. Examine each on its own evidence. A correction can leave conduct unobjectionable, and a sound contribution can still require action to protect others (§§5.3–5.4). Find who can settle each question and on what grounds.
 
 Make the expectations available before participants need to act. Explain the consequential conditions before an event, including any access or equipment rules needed to take part. Provide a route to the guidance when people enter and at the point of action. Explain how to ask, which information others can see, and the limits on privacy.
 
@@ -56,13 +56,13 @@ Retain adequate existing rules. Revise an unclear or ineffective rule through th
 
 Identify who receives a concern, what action the receiver can take immediately and who may make a consequential decision. Give participants a private reporting route and an alternative for urgent reports when the usual receiver is unavailable. Give a realistic response window.
 
-Test access from the position of a person who has been excluded, has left the venue or does not use the main platform. A route outside the restricted space can be essential. State who sees a report and the practical limits of confidentiality before inviting sensitive details.
+After exclusion or departure, start with the notice and contacts the excluded or departing participant can still obtain. Can they find the receiver, send a report and get a reply in time? Trace the same steps for someone who does not use the main platform. A route outside the restricted space can be essential. State who sees a report and the practical limits of confidentiality before inviting sensitive details.
 
-Choose people able to understand the context and make the relevant judgement. Provide preparation, time, backup and permission to step away through CB.7. A person receiving hostility should be able to transfer the case.
+Who can understand the context and make the relevant judgement? Where the rules require a person to hear the case, keep that hearing available. Provide preparation, time, backup and permission to step away through CB.7. A person receiving hostility should be able to transfer the case.
 
 Provide a way to disclose and handle a consequential conflict of interest. Identify separately who can supply evidence and who can judge the case. Examine participation in the incident, relationships and competing interests when choosing a decision maker (§5.1). Identify a replacement or an agreed external route under CB.13.
 
-Match the number, preparation and availability of the people needed to the likely demands and consequences of delay (§5.2). If no adequate route exists for the claimed level of protection or review, tell participants which cases the available route can handle. Obtain the missing provision or an authorised change to the arrangement on which participants rely.
+Work back from when each response must reach those affected. Allow for reports that can arrive together and for a usual contact being unavailable or unable to judge that case. Who could receive the reports, who could judge each case and who could act? Check their preparation, availability, authority and the time to pass on the result. Allow for any review due. For a continuing promise, try the same assignment in all cases the participant making it cannot yet tell apart. Can those choices work together for every permitted combination of demands? Check later assignments in the same way (CB.9 §4.5, §5.2 below). If no adequate route exists for the claimed level of protection or review, tell participants which cases the available route can handle. Obtain the missing provision or an authorised change to the arrangement on which participants rely.
 
 #### CB.8:4.3 - Establish what happened and what needs action now
 
@@ -70,7 +70,7 @@ Receive the concern without deciding its truth from the reporter's status or ton
 
 Separate what was observed, what someone reports, their interpretation and what remains disputed. Retain enough context for later review. Restrict access to sensitive material and avoid reproducing it in a public discussion of the case.
 
-Ask what must be protected while the issue is examined. Where the available authority permits it, a temporary pause, removal of exposed private information, separation of an interaction or alternate contact can preserve participation. State the scope, reason, responsible person and next review point. A temporary protection measure does not by itself establish responsibility for the alleged conduct.
+Ask what must be protected while the issue is examined. Where the available authority permits it, a temporary pause, removal of exposed private information, separation of an interaction or alternate contact can preserve participation. State the scope, reason, who is responsible and when the action will be reviewed. A temporary protection measure does not by itself establish responsibility for the alleged conduct.
 
 Choose the next contribution from the question that needs to be settled:
 
@@ -86,17 +86,17 @@ When several questions arise together, preserve the useful contribution while pr
 
 #### CB.8:4.4 - Select and carry out a proportionate response
 
-Give the person whose conduct is in question enough of the concern and relevant basis to respond, subject to the protection needed for others. Ask for missing context and correct factual mistakes. Where an immediate action had to precede this hearing, provide the opportunity as soon as the conditions permit.
+Give the party whose conduct is in question enough of the concern and relevant basis to respond, subject to the protection needed for others. Ask for missing context and correct factual mistakes. Where an immediate action had to precede this hearing, provide the opportunity as soon as the conditions permit.
 
 Choose the response from the difficulty, seriousness, recurrence and foreseeable effect. Useful responses include clarification, a request to change or repair the action, a warning with an understandable next expectation, a bounded restriction or ending access to the activity. Follow the applicable decision rule. A serious incident may justify a stronger permitted response immediately; a fixed ladder of warnings cannot decide every case.
 
 **What has to change before the next decision?** Identify how the harm could recur while the facts remain open. For each permitted response, check which of those routes it would interrupt, when it would take effect and what participation it would prevent. Compare the responses that provide the needed protection. Blocking further disclosure can still matter after someone has learnt the information. Address the consequences of the earlier disclosure separately. Preserve unrelated participation and a way to repair harm wherever possible. If every available measure leaves a serious exposure, identify what remains and who could provide further protection (§4.3).
 
-If protection cannot wait for attribution, act on the grounds already available. State what evidence, time limit or decision will end or revise the temporary measure. Establish what an authorised reviewer would need to see later. Preserve that evidence within the applicable access and retention terms. Check that the response itself leaves the people concerned a way to be heard (§§5.2–5.3).
+If protection cannot wait for attribution, act on the grounds already available. State what evidence, time limit or decision will end or revise the temporary measure. Establish what an authorised reviewer would need to see later. Preserve that evidence within the applicable access and retention terms. Check that the response itself leaves the parties concerned a way to be heard (§§5.2–5.3).
 
 **Could anyone still show that the restriction can end?** Start with the finding that would change the decision. Who could still make the attempt, observe it, report the result and act on it in time? If the rule requires several observations, what counts separately? One occasion may supply several observations. Several submissions may amend just one answer. Follow each required attempt under the conditions the preceding one would leave in force. If the restriction itself prevents the demonstration, look for a protected trial or other admissible evidence. Obtain authority for any change of terms. Silence during exclusion gives little basis for inferring changed conduct (§5.5). See [DTM.9 §4.5](../../dtm/17-dtm-9---model-damage-and-feedback-from-protective-responses.md#dtm945---compare-regimes-transients-and-changed-variants) when the response changes what can be observed next.
 
-Check whether participants could find, interpret and follow the rule with the support available. Correct a defect in the arrangement alongside any justified individual response. A communication difficulty alone leaves intent open.
+Use the guidance and support available at the time (§4.1). Trace how participants could find the rule and distinguish what it allowed from what it barred before acting. Use evidence of the episode for what they actually knew or did. Correct a defect in the arrangement alongside any justified individual response. A communication difficulty alone leaves intent open.
 
 Explain the decision to the affected participants. State the conduct or uncertainty on which it rests, the rule and scope, what changes now, how long a restriction lasts or what condition ends it, and how review can be requested. Give practical instructions for continuing permitted participation where that remains possible.
 
@@ -112,7 +112,7 @@ Have the challenge examined by a reviewer with the authority and ability to reco
 
 Compare the decision with the relevant rule, facts and protected interests. The outcome may retain, change or reverse it, or return a missing inquiry. Explain the result and any further review route available. Repeated identical submissions need not reopen settled facts indefinitely; a material new fact or a newly established conflict can reopen the affected question.
 
-Trace the effects of the mistake. Correct the record, withdraw any unsupported attribution and notify those who relied on it through a channel they can still use in time to act. Restore the participation that should have remained possible. Before restoring access, check what else the same action would expose. Where full restoration would breach a protection still in force, provide the useful contribution in a corrected form the participants may receive, if possible (§§5.1, 5.3).
+When a decision was mistaken, trace its effects. Correct the record, withdraw any unsupported attribution and notify those who relied on it. Where they can still act, reach them in time through a channel they can use. Restore participation where you can. If an opportunity has passed, explain what was lost and what remedy is available, if any (§5.2). Before restoring access, check what else the same action would expose. Where full restoration would breach a protection still in force, provide the useful contribution in a corrected form the participants may receive, if possible. Identify what a recipient needs to check or use it. If the original support must stay private, see whether a permitted account can supply those grounds and limit the restored claim to what it supports (§§5.1, 5.3).
 
 Where return after a justified restriction is offered, agree the next expected conduct and support from the participation problem that led to it. Apply the agreed condition for return. If the evidence falls short, distinguish lack of an opportunity from failure to meet the standard on an available occasion. Take an unworkable condition back to whoever can revise it. A time-limited restriction may expire of its own accord. For a technical access change or a return conditional on specified conduct, establish the change or conduct on which the affected participant’s next action depends. Retain the original reason where it still holds; a useful return need not reverse the earlier judgement. If access ends, state the scope and settle remaining practical matters through the applicable arrangements.
 
@@ -122,7 +122,7 @@ Keep a proportionate account sufficient to explain consequential decisions, supp
 
 Inspect whether the response restored the wanted participation or displaced its burden. Ask which obstacles could also make the problem less visible. If people stopped reporting problems, restoring the channel can help while the cause remains open. If the cause matters to the response or to an explanation you owe, [check which obstacles in the organisation could account for the change](../oce/32-oce-10---choose-a-response-to-participation-or-working-cultu.md#oce1042---distinguish-explanations-that-imply-different-actions). Seek any missing accounts you need from affected participants through a route they can still use (§§5.2, 5.5).
 
-When cases reveal an unclear rule, incompatible decisions or missing support, establish who can clarify the rule, reconcile the decisions or provide the missing support. Take the cases to them for action. Compare similar relevant cases while preserving their consequential differences. Prepare moderators on the revised expectation and confirm that participants can discover and use it.
+When cases reveal an unclear rule, incompatible decisions or missing support, establish who can clarify the rule, reconcile the decisions or provide the missing support. Take the cases to them for action. Compare similar relevant cases while preserving their consequential differences. Prepare moderators on the revised expectation and follow the revised rule from each affected point of entry to the first choice it changes (§§4.1–4.2). Check that participants can still obtain any clarification they would need before acting.
 
 Explain a community-wide change at the level people need: the working difficulty, the changed expectation, when it applies and how to ask or challenge. Protect case details that are unnecessary for that explanation.
 
@@ -172,7 +172,7 @@ A complete posting block would prevent either demonstration. The administrator e
 
 The first customer can wait three days from the first submission. The member explains which repair their service cannot perform and supplies a relevant alternative. The moderator asks them to disclose their connection to the service. The member adds the disclosure and resubmits within twelve hours of that request. With two reviews of up to 24 hours each, the answer can reach the customer within 60 hours. The moderator approves and publishes the revised answer. One request now counts.
 
-After the first exchange a second customer asks for a technical comparison. The member can still submit privately. The customer can wait 48 hours after submission and the moderator confirms the same review times. A repeat of the first exchange could take too long. Before promising a reply within 48 hours, they would need a shorter agreed turnaround or an alternative provider. Here the member removes an unrelated discount and discloses their commercial interest before submitting. The moderator approves the first submission, publishes the comparison within 24 hours and confirms that both requests now have qualifying answers. The administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the account of the case.
+After the first exchange a second customer asks for a technical comparison. The member can still submit privately. The customer can wait 48 hours after submission and the moderator confirms the same review times. Two reviews can use all 48 hours, leaving no time to revise. The earlier twelve hours were one member’s turnaround on that occasion. To promise the customer an approved answer, establish how to get one in time even if a revision is needed or refused. A shorter agreed schedule can cover a successful revision. If approval may fail, secure another source of an answer or limit the promise. Here the member removes an unrelated discount and discloses their commercial interest before submitting. The moderator approves the first submission, publishes the comparison within 24 hours and confirms that both requests now have qualifying answers. The administrator restores ordinary posting. The earlier advertising and its justified restriction remain in the account of the case.
 
 Further unrelated advertising would reopen the response from the new conduct and its effect. If the promised moderation support becomes unavailable, the reviewer and member need another workable arrangement before relying on it. A quieter feed could reflect restored usefulness, members leaving or a lost reporting route. Ask what members can do now (§§4.4–4.6).
 
@@ -190,7 +190,7 @@ For the present rule or case, ask:
 - Does each temporary protection measure have a stated scope and a reachable review at a specified time or under a specified condition?
 - Where a return depends on evidence, what counts under the agreed terms? Can that evidence still be obtained and acted on under the restriction?
 - Does the selected response address the difficulty, and has it taken effect?
-- Can the affected person obtain an intelligible reason and a reachable, suitably independent review?
+- Can each affected party obtain an intelligible reason? Can those entitled to seek review get their challenge examined in time with the independence the decision requires?
 - Has an error been corrected in the access, material or understanding it changed?
 
 Recognising a possible participation difficulty can be quick. The evidence, hearing and review needed for a consequential restriction depend on its actual consequences and governing arrangement.

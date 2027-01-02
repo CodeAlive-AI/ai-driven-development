@@ -62,16 +62,7 @@ Novelty, diversity, usefulness, recognition, embodied accessibility, technical f
 
 Variation, performance, repair, recombination, teaching, selective use, forgetting and rediscovery can all shape a practice. An early choice can simplify today's work and narrow what later practitioners can do.
 
-Local settings can favor particular differences. For example,
-
-- competition criteria can favor differences judges can perceive,
-- platform promotion can favor easily recognizable or visible work,
-- teachers can favor readily teachable differences,
-- production teams can favor reliable arrangements,
-- a model can favor features represented in its data, objective or interface, and its users can favor particular outputs,
-- performers can favor alternatives within their current skill and access.
-
-A winner under one of these criteria can be worth retaining. Other branches may preserve an embodied or minority practice, a source, access for another performer, a useful comparison or a route to a later combination. Explain their contribution to the intended use.
+Identify which distinctions the current way of selecting makes visible or rewards and which it could lose (§§3.4, 4.3). Retaining the winner can be worthwhile. Other branches may preserve an embodied or minority practice, a source, access for another performer, a useful comparison or a route to a later combination. Explain their contribution to the intended use.
 
 Keeping alternatives takes resources. A catalogue can survive the loss of players, rights, venues, tools or instruction. Find what the evidence establishes about each relevant branch. For a maintenance decision, compare the value and cost of keeping or restoring it with limiting its use, archiving, suspending or removing it.
 
@@ -117,6 +108,8 @@ Identify what counts as a distinct alternative for the receiving job. Two author
 
 A score or recording may supply material, a dancer or robot may perform, and a method or event format may organize the work. Compare proposed or existing branches as different ways to answer one question, including those whose feasibility remains open. Separate genuinely different questions, and examine components together when their joint contribution matters.
 
+**Which ways of creating a variation should we keep?** Compare what musicians or dancers can vary as they make a passage with what reaches the listener, partner or jury. Follow a change of technique, instrument or cue through the performance and its presentation. Where could two ways of making the passage become indistinguishable? Try varying it again from each starting point. If only one way allows that next variation, today’s sound or appearance gives no grounds for dropping it. Could performers still recover the means in time (§3.3)? If the choice of variation belongs to them later, check which options they can keep open together (§§3.6, 3.8). A line worth retaining for further exploration can differ from the leading performances under today's criteria (C.18).
+
 To find a missing alternative, start with an occasion a current branch cannot serve or can serve only at a cost. Trace the limit back to a part, cue, performer or arrangement. Try changing how that contribution is supplied (MDPE.9 §2.2). Consider, for example,
 
 - a locally reliable branch and a more distant exploratory branch;
@@ -153,7 +146,7 @@ Enrolment, views, bookings, a competition result or declining use can support mo
 | causal hypothesis | Identify why an arrangement may have supported retention or loss, plausible alternatives and what the available evidence leaves open. Consider another comparison if it could distinguish the alternatives at a worthwhile cost. A present choice may be supportable under more than one explanation. |
 | bounded causal finding under `C.28` | Identify the attributable effect, the conditions it covers and any material limit. A further decision belongs to its authorized holder. |
 
-For example, suppose the electronic branch appeared at only one of four recent events. Equipment, venue rules, readiness, curation, audience response and sampling could all matter. A venue rule can establish an access constraint. A claim that latency led curators to reject the branch needs supporting evidence of that relation. The event count or a bounded availability finding may already answer the question.
+For the difference between a record of use, a restriction in force and evidence for why a branch was passed over, see §4.3.
 
 Follow a score, model output or count back to what it records. With the same count of events, try varying whether a performer had access, was offered a place or could use the equipment in time. If the alternatives would mean different upkeep decisions, look for booking records, setup checks or performers’ accounts that can distinguish them. A different representation may change the finding about a branch or what is worth maintaining. Use a further comparison when its likely contribution warrants the participants' work, expense and delay.
 
@@ -186,7 +179,7 @@ Use the direct domain method for any selected trial. Distinguish its plan, execu
 
 #### MDPE.16:3.8 - Remove only for a supported reason
 
-Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Test proposed withdrawals together. Which promised use would lose its last playable version or way to recover one in time? Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal.
+Before removing or merging a branch, identify the use it would leave, why that is warranted and whether the decision can be reversed. Test proposed withdrawals together. Which promised use would lose its last playable version or way to recover one in time? Consider who would lose source access, a minority practice, a comparison or a route to a later combination. Preserve useful source material in the archive and identify any condition that would warrant reconsidering removal. When an earlier choice has to keep several later uses open, repeat the joint check in §3.6 on the branches left. Each use can retain a playable version while the remaining versions require incompatible preparations.
 
 
 
@@ -323,7 +316,7 @@ For assurance, check the distinctions on which the finding relies.
 | “The maintenance record says it is preserved.” | Examine what the record establishes about the branch, performer, configuration and dependencies for this use. An existing record may show the needed work and its result. |
 | “These files are our repertoire.” | For a performance repertoire, identify the material, performers, method, intended work and evidence of availability. For an archive question, the files may already answer it. |
 | “Its use declined, so the platform removed it.” | State the observed change. Use an existing causal finding within its scope, or `C.28` if the causal question still needs work. A rule in force can establish an access constraint. The availability question may be settled while the cause remains open. |
-| “The top-scoring candidates are the answer.” | Identify what was scored. Check what each candidate would let people do in the intended setting, which conditions could rule it out and where the comparison leaves them unordered. For a selection still to be made, use `C.11`. |
+| “The top-scoring candidates are the answer.” | Identify what was scored. Check what each candidate would let the participants do in the intended setting, which conditions could rule it out and where the comparison leaves them unordered. For a selection still to be made, use `C.11`. |
 | “Not selected means eliminated.” | Establish separately what was selected and what remained usable for performance, source access, later combination or another task. |
 | “Popular means culturally retained.” | For a claim of cultural retention, examine evidence of reception and reproduction. A popularity measure can establish the particular response it counts. |
 | “All named styles belong to one space.” | Try substituting one for another in the task. Compare different ways to run a party separately from different ways to dance a phrase. When the event needs both a track and a movement, check how they work together (§4.5). |

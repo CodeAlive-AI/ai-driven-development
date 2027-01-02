@@ -6,7 +6,7 @@
 
 An engineer asks whether a decision still holds. A supplier corrected a limit, a trial challenged an assumption, or the work in service has changed. Which uses can continue, and on what grounds? The immediate result is a decision about the affected uses, including where a missing fact blocks the answer.
 
-Start with the premise in doubt. Find a decision that used it. Substitute what you know now. If the decision can stand, identify what still supports it. If it cannot, find the observation, change or restriction that would let the work continue. If only the address or presentation changed, check that the meaning is intact, that everyone covered still has access and that any duties triggered by republication are met. Updating the reference may suffice (§5.4). Use SYSE.7 to reconcile the descriptions needed for one decision.
+What did the decision rely on? If you have only an unexpected result, compare it with the predicted behaviour for that use and trace the difference back to the assumptions it challenges (§4.1). Find the uses of each disputed premise (§4.1.3). Substitute what you know now in each affected argument. If the decision can stand, identify what still supports it. If it cannot, see whether other evidence, a change or a restriction could let the work continue. If only the address or presentation changed, check that the meaning is intact, that everyone covered still has access and that any duties triggered by republication are met. Updating the reference may suffice (§5.4). Use SYSE.7 to reconcile the descriptions needed for one decision.
 
 Use [SYSE.13](38-syse-13---establish-configuration-identity-variants-and-effe.md) to establish what is installed and [SYSE.14](39-syse-14---make-a-release-decision-for-named-engineering-work.md) to decide release. For an FPF pattern edition use E.15.
 
@@ -102,7 +102,7 @@ When a decision turns on a limit for the whole system, use the model that relate
 | --- | --- |
 | A parameter changed but the model and its use remain applicable | Recompute the affected output or sensitivity bound with the new parameter; compare it with the same required result. |
 | Existing observations are valid but the old interpretation changed | Reanalyse the original observations under the current interpretation, if they contain the required quantities and conditions. A missing measurement cannot be supplied by reinterpretation. |
-| Support is absent for a particular unit or operating range | Obtain a suitable calibration, experiment or trial on those units and conditions; establish how its observations support the intended range and duration. |
+| Support is absent for a particular unit or operating range | Which differences could defeat a result from another unit or condition? Use a qualified transfer or bound where it settles the question. If needed or required, obtain a suitable calibration, experiment or trial on those units and conditions. Establish how its observations support the intended range and duration. |
 | The relied-on Method or model is unsuitable | Use `SYSE.15` for a changed Method choice or `SYSE.7` for a changed decision-usable description. Obtain any missing professional Method-development result before relying on it, then qualify its evidence through `SYSE.10`. Repeating the old operation does not fix its failed premise. |
 | Applicability, obligation or permission is unsettled | Obtain the relevant source or decision from its responsible holder. A successful engineering test supplies neither that interpretation nor that authority. |
 
@@ -139,7 +139,7 @@ If the evidence changes what can proceed together or when, revisit [the order of
 
 #### SYSE.19:4.2 - Record the Result
 
-Keep the decision with the use, configuration, interval and evidence it covers. Could the next engineer recover what changed, which premise each decision now uses and what still needs work ([§5.3](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1953---follow-the-returns-through-the-engineering-decision))? Include search limits, reasons for excluding uses and duties on publication where relevant. Distinguish a proposed check from the work performed and the result it returned. Retain the previous sources and decisions for their original intervals. A corrected reference alone may suffice for a move to another address.
+Keep the decision with the use, configuration, interval and evidence it covers. From what the next engineer will have, trace each decision to the premises now supporting it. Compare them with the earlier ones and identify the work still due. If the same record fits different changes, grounds or outstanding duties, keep the distinction that settles which applies ([§5.3](40-syse-19---revalidate-engineering-decisions-when-a-relied-on.md#syse1953---follow-the-returns-through-the-engineering-decision)). Include search limits, reasons for excluding uses and duties on publication where relevant. Distinguish a proposed check from the work performed and the result it returned. Retain the previous sources and decisions for their original intervals. A corrected reference alone may suffice for a move to another address.
 
 #### SYSE.19:4.3 - What Changes in Practice
 
@@ -290,7 +290,7 @@ claim or decision, and authority remains with the Agent who holds it.
 | A small text diff is assumed harmless | Substitute the revised premise in a calculation or instruction that used it. Check a case near the limit and the grounds for the result even if the answer stands (§4.1.2). |
 | A new file is treated as a new source meaning | Compare the claims, conditions and evidence in the two copies. Check which edition each carries and who can still use it. A new address alone can trigger notice (§4.1). |
 | A trace link is treated as reliance | Inspect the receiving content and state the direct-reliance relation. |
-| No physical change is treated as no impact | Recheck the epistemic basis of engineering decisions. |
+| No physical change is treated as no impact | Put the corrected claim into the argument for using the same equipment. Which uses, combinations and limits still have support, and what must you now keep up to date (§§4.1.2–4.1.3)? |
 | A passing test is treated as the decision | Ground evidence-producing Work, evidence use, decision Work, and authority separately. |
 | The latest official source wins automatically | Compare applicability and evidence for the named use. |
 | `Pending review` hides the blocker | Name the missing source, claim content, applicability fact, evidence, capability, or authority. |

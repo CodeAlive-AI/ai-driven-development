@@ -42,7 +42,7 @@ Specify the target and the intended uncertainty claim. Combine the record law wi
 
 #### MMP.13:4.1 - Fix the target before choosing a fitting routine
 
-Write q=g(theta), where theta denotes the unknowns in the observation model. It can index a distribution or unknown function, not just a finite vector. State the population, conditions and time range that make q meaningful. Distinguish unknowns needed only to explain the records from the target being returned. When the target aggregates contributions, choose their weights from the population and quantity requested. A mean giving equal weight to each site and a mean giving equal weight to each person can differ when site sizes vary. When people occur at several sites, establish how often each is to contribute. A site average can answer a site question directly.
+Write q=g(theta), where theta denotes the unknowns in the observation model. It can index a distribution or unknown function, not just a finite vector. State the population, conditions and time range that make q meaningful. Distinguish unknowns needed only to explain the records from the target being returned. When the target aggregates contributions, choose their weights from the population and quantity requested. A mean giving equal weight to each site and a mean giving equal weight to each person can differ when site sizes vary. When people occur at several sites, establish how often each is to contribute. A site average can answer a site question directly. Before reusing group estimates with new weights, trace how the mix could affect each group’s outcome or how it was observed. If the earlier estimates no longer apply, obtain the affected terms for the new conditions (§5.3).
 
 For prediction, instead name the new outcome Y_new and its observing conditions. A conditional mean of Y_new is a function of theta; the realized Y_new also varies under the model. A proposed intervention requires a supplied causal identification argument before a fitted association can be interpreted as its effect.
 
@@ -62,7 +62,7 @@ If the same data choose a model, tuning value or prior hyperparameter, include t
 
 #### MMP.13:4.3 - Construct an estimator and its frequentist uncertainty when needed
 
-An estimator is a rule q_hat=T(Y), chosen before its repeated-use properties are assessed. Derive it from the target and observation law: for example, invert an observable expectation, solve an estimating equation, or maximize a likelihood and obtain the required function of the fitted values. State the selected property, such as a controlled error probability or mean squared error. Likelihood maximization alone supplies no interval.
+An estimator is a rule q_hat=T(Y), chosen before its repeated-use properties are assessed. Derive it from the target and observation law: for example, invert an observable expectation, solve an estimating equation, or maximize a likelihood and obtain the required function of the fitted values. State the selected property, such as a controlled error probability or mean squared error. Likelihood maximization alone supplies no interval. For a fixed group whose observed members are chosen by a draw, MMP.7 §4.3 shows when to divide each observed contribution by its chance of inclusion. That calculation gives the right total on average over draws. For the spread of the estimate, work out which cases can be observed together. On a small finite list, calculate the estimate each feasible draw would give at the same underlying values and weight its squared deviation from the total by that draw’s probability. For unknown values, check which of those comparisons the data or further assumptions can support.
 
 One general confidence construction chooses, for each admitted theta, an acceptance region A_theta of possible records such that
 
@@ -72,7 +72,7 @@ After observing y, retain those theta for which y lies in A_theta, and map them 
 
 `P_theta(g(theta) in C(Y)) >= 1-alpha`
 
-under the stated law. To construct such a region, choose a statistic sensitive to the target and use its distribution at each theta. For an upper bound on a rate, for example, small counts can argue against high rates. For discrete counts, exclude the largest lower tail with probability below alpha, keeping ties together. A target-specific statistic can make this much cheaper than constructing a set for every nuisance parameter. The binomial inversion in :5.1 is a small example.
+under the stated law. To construct such a region, try the estimator from the start of this section as a statistic. Compare its distributions under parameter values giving different targets. Which outcomes would count against the proposed target in the direction that matters? Keep the excluded probability within alpha at each admitted theta. For an upper bound on a rate, check how the count changes with the rate. In §5.1 higher rates make small counts less likely. For each proposed rate in that model, exclude the largest lower tail with probability below alpha, keeping ties together. If you count the complementary events instead, reverse the tail. A target-specific statistic can make this much cheaper than constructing a set for every nuisance parameter. The binomial inversion in :5.1 is a small example.
 
 Coverage describes the procedure across repetitions allowed by the model, at fixed theta. It does not assign posterior probability to the parameter in the one observed interval. Nor is a confidence set the set of all logically possible values: a value outside it may still assign a small positive probability to these records.
 
@@ -119,7 +119,7 @@ This includes both uncertainty in unknowns and the modeled variation of a new ou
 
 `Var(Y_new|y) = E[Var(Y_new|theta,y)|y] + Var(E[Y_new|theta,y]|y).`
 
-The second term alone concerns uncertainty in the conditional mean. It is not the full predictive variance.
+The second term alone concerns uncertainty in the conditional mean. It gives the full predictive variance only if the expected conditional variance is zero.
 
 For a frequentist prediction set, construct a region of past and future records with at least the required probability under each admitted parameter value. Given the observed past, return the future values paired with it in that region. The set covers the future exactly when the pair belongs to the region. This gives repeated-sampling coverage over the pair. Coverage conditional on a particular past needs a separate argument.
 
@@ -141,7 +141,7 @@ If predictions fail, use MMP.14 to locate the discrepancy and test a revision. D
 
 #### MMP.13:4.7 - Return the conclusion at its established meaning
 
-Return the target, the estimate or distribution, the meaning of its uncertainty, and the assumptions whose variation changes its use. Identify a numerical approximation limit separately. Give the receiver enough to distinguish a frequentist coverage claim, a posterior probability and a predictive claim without consulting the fitting software.
+Return the target, the estimate or distribution, the meaning of its uncertainty, and the assumptions whose variation changes its use. Identify a numerical approximation limit separately. Say whether the claim concerns an unknown quantity or a future outcome. For either target, state what varies across repetitions in a coverage claim or what prior and records a posterior probability depends on (§§4.3–4.5).
 
 Use the sufficient result. C.11.DUA helps compare another observation, a changed formulation, more computation or action with remaining uncertainty when that choice is live. B.5.RR carries a changed premise through the reasoning; MMP.8 receives inference when a choice needs its consequences and preferences.
 
@@ -209,7 +209,7 @@ B is independent of the individual errors, shared by all readings in one setup, 
 
 `Var(mean(Y))=1+1/4.`
 
-The confidence interval for mu widens to [7.809,12.191]. Treating B as a fresh independent error on each row would instead give variance 2/4 and understate the uncertainty. More readings in this same setup reduce the individual-noise term but leave the calibration term.
+The confidence interval for mu widens to approximately [7.809,12.191]. Treating B as a fresh independent error on each row would instead give variance 2/4 and understate the uncertainty. More readings in this same setup reduce the individual-noise term but leave the calibration term.
 
 Prediction also depends on what stays shared. A new reading in the same setup has the same B, which cancels in `Y_new-mean(Y)`; the prediction-error variance remains 1+1/4. A reading in a new setup with independent B_new has variance `1+1+1+1/4=3.25` for that error, giving approximately [6.467,13.533].
 
@@ -241,7 +241,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 
 ### MMP.13:7 - Conformance Checklist
 
-- The unit, weighting where relevant, conditions and scope of the inferential target fit its receiving use. Nuisance unknowns and the subsequent decision remain identifiable separately.
+- The unit, weighting where relevant, conditions and scope of the inferential target fit its receiving use. Distinguish the target from the other unknowns in the observation model and from any later choice of action. Check whether uncertainty in those unknowns affects the target (§§4.1–4.2).
 - The observation law retains consequential recording, dependence and stopping assumptions.
 - The estimator's repeated-use claim or the posterior's conditioning assumptions are recoverable; normalization or coverage has an applicable basis.
 - Joint uncertainty is propagated to the target. Parameter uncertainty, future-observation variation and numerical error are distinguished.
@@ -255,7 +255,7 @@ Bayesian and frequentist results are compared by the conclusions they support. A
 | A confidence interval is read as posterior probability for the observed interval. | State which object varies under the probability law and which claim the construction supports. |
 | A likelihood curve or penalized optimum is treated as a posterior distribution. | Supply and normalize the prior-likelihood construction before using posterior probabilities. |
 | A derived result is computed only from parameter means or separate standard errors. | Transform the joint inference; retain nonlinear effects and covariance. |
-| More readings are assumed to remove a shared uncertainty. | Derive the variance under the actual dependence, as in :5.2. |
+| More readings are assumed to remove a shared uncertainty. | Trace the shared term through the quantity you need. It may cancel in a difference or persist in an average. If it is random, use its joint law. For an unknown fixed offset, check what the observations can distinguish (§§4.2, 4.5 and §5.2). |
 | Smaller Monte Carlo error is reported as less subject uncertainty. | Qualify the computed summary separately from the distribution it summarizes. |
 | The prior or fitted model is changed without recalculating the receiving conclusion. | Carry the revised assumption through the target and uncertainty calculation. |
 
@@ -275,7 +275,7 @@ This preserves the distinction from inverse-problem regularization, numerical co
 
 **Carrying fitting into the required conclusion.** **Adopt** target-specific propagation of joint uncertainty rather than reporting a coefficient table or substituting parameter means. [Gelman, Vehtari and McElreath, *Statistical Workflow*, §§1.3–1.6 and 1.10, author manuscript dated 5 December 2025 for the 2026 article](https://sites.stat.columbia.edu/gelman/research/published/Statistical_Workflow_article.pdf) explains how dependencies, derived quantities and calibration affect both Bayesian and non-Bayesian workflows. This changes :4.1 and :4.5–4.6. A claim that the chosen model fits the subject still needs evidence for that model. In :5.1 and :5.3 the extra calculation is small and produces the requested probability or workload estimate. Reopen when another construction gives the same target meaning and uncertainty at lower effort, or when changed dependencies defeat the propagation.
 
-**Uncertainty near a parameter boundary.** A common default is the normal standard-error interval, which collapses in :5.1. **Adopt** binomial tail inversion when its fixed-sample coverage is the requirement; **retain** a posterior alternative when its prior-conditional probability is wanted. [NIST/SEMATECH e-Handbook, §7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) supplies the explicit comparator and small-sample construction. The few tail calculations cost little here and repair the degenerate result; discreteness can make coverage conservative. A posterior requires the additional prior and can change materially with it. This comparison governs :4.3–4.4 and :5.1, not a universal preference for exact intervals. Reopen for a changed sampling law or a justified approximation that meets the same coverage need more efficiently.
+**Uncertainty near a parameter boundary.** A common default is the normal standard-error interval, which collapses in :5.1. Check the distribution of the statistic at and near the boundary under the actual observation plan (§4.3). For a fixed number of independent trials with one common event probability, **adopt** binomial tail inversion when its coverage is wanted. **Retain** a posterior alternative when the requested probability conditions on the data under a stated prior. [NIST/SEMATECH e-Handbook, §7.2.4.1](https://www.itl.nist.gov/div898/handbook/prc/section2/prc241.htm) supplies the explicit comparator and small-sample construction. The few tail calculations cost little here and repair the degenerate result; discreteness can make coverage conservative. A posterior requires the additional prior and can change materially with it. This comparison governs :4.3–4.4 and :5.1, not a universal preference for exact intervals. Reopen for a changed sampling law or a justified approximation that meets the same coverage need more efficiently.
 
 **Inference when observations determine stopping.** **Adapt** the simultaneous coverage construction in :4.3 when the observation plan allows a data-dependent stopping time. The guarantee concerns the chance that the intervals each contain their respective target simultaneously over the times considered. [Howard et al., *Time-uniform, nonparametric, nonasymptotic confidence sequences*, §1 and equation (1), arXiv:1810.08240v9](https://arxiv.org/html/1810.08240v9) supplies the stronger guarantee and its cost in interval width. Check that the sampling process meets the assumptions of the particular sequence you use. A fixed-time method can suffice for the observation plan it covers. Reopen when the actual stopping rule changes or a narrower valid construction improves the needed inference at comparable effort.
 

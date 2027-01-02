@@ -65,13 +65,7 @@ Revisit a distinction when new evidence changes the question or the answer that 
 
 #### MDPE.8:2.1 - Begin with the question or decision
 
-If you have only a name or a request such as “save this dance”, follow a performer, teacher or listener through an occasion they would like to keep or make possible. From their account, a record or your proposed occasion, pick out what they need to do or experience and what might prevent it. Check that interpretation against the request. State the question in the terms of the work. For a decision, identify the choice and who will use the result. For example, ask one of the following.
-
-- Which Zouk teaching and partnering change should we trial next?
-- Can this robot–instrument configuration perform the selected material under live tempo changes?
-- What limited the pair’s use of this figure in the recorded social improvisation?
-- Should this festival change its judging and presentation arrangement?
-- What must be rebuilt before this nearly lost repertoire can be performed again?
+If you have only a name or a request such as “save this dance”, follow a performer, teacher or listener through an occasion they would like to keep or make possible. From their account, a record or your proposed occasion, pick out what they need to do or experience and what might prevent it. Check that interpretation against the request. State the question in the terms of the work. For a decision, identify the choice and who will use the result. For the difference between explaining one performance and deciding what to change, see §§4.1–4.3. For a record intended for reuse, see §4.4.
 
 If the subject remains unclear, say which ambiguity prevents an answer. A record that already settles what happened can complete a question about that performance.
 
@@ -179,7 +173,13 @@ continues the taught sequence when the unfamiliar partner pauses. The immediate
 question is whether the learner recognized that cue and what the response shows. The
 observed balance and familiar-sequence performance remain available as evidence.
 
-The teachers use MDPE.10 to examine recognition of the cue and ability to
+When could the dancer have felt or seen the pause? Was there still time to
+change the movement (MDPE.10 §2.3)? If the cue came too late, consider an earlier
+cue or a different preparation. A dancer can notice a pause too late to act. Look for evidence of recognition in this phrase that
+does not depend on executing the movement. Could the order of the exercise have
+given away the answer (MDPE.23 §§2.2–2.3)? Recognising a pause in a separate task
+still leaves open what the dancer noticed in this phrase. The teachers use
+MDPE.10 to examine recognition of the cue in the dance and the ability to
 enact a suitable response. If the learner needs more practice, the teachers can help them
 develop that part. If the partners used incompatible cue conventions,
 MDPE.3 helps assess their joint configuration. The observed response leaves
@@ -211,7 +211,7 @@ In *The Call*, what can the record of a finished exhibition tell a later choir? 
 | Proposal and occurrence | A brief, course, score or model is cited as proof of performance. | State what the proposal specifies. Use evidence of the event or its outcome for a claim about what occurred. |
 | Performer and other contributors | The credited participant differs from the one that acted. | Name who did what and which instrument, software, record or venue contributed. Give the technical system or assignment when attribution depends on it. |
 | Relation among scales | The order of a list is taken for a performance sequence. | Establish which actions occur together, which constitute the whole, which precede or enable another, and where capability is developed. |
-| Alternatives and uncertainty | The first explanation obscures another that matters. | Compare any live accounts and give the supported answer. If no account can yet be formulated, identify the missing information. If several remain, identify what could distinguish them. |
+| Alternatives and uncertainty | The first explanation obscures another that matters. | Trace a disputed action back to what the performer could sense or do. Could a difference in the opportunity explain it as well as a difference in response (§2.5)? Compare the live accounts, give the supported answer and identify what could resolve any remaining uncertainty. |
 | Result | Describing the material leaves the question unanswered. | Give the supported finding, design or available next action. Where the answer depends on missing evidence, identify the specific gap. |
 
 

@@ -35,7 +35,7 @@ Trace the earlier result to the job that exercised the package, image or other d
 
 Start with the consumer’s decision. What might make one package suitable and another unsuitable? For each reason, identify what was checked and what would change the answer. A behavior test might concern the executable with a particular configuration. A vulnerability report might identify a library version present in several packages. Check which packages contain it and where the affected operation is available. A rule about the producing job concerns the build that supplied this copy. Recover the relevant test, dependency check, build record, policy decision or evidence of origin. A source test can leave the behavior of the packaged binary open.
 
-When evidence is absent or attributed only to an ambiguous label, return that gap. The team may re-establish evidence for the selected artifact or select the artifact already covered. Relabeling the new output with the old version is not a repair.
+When a label leaves the tested package uncertain, compare all the assignments still consistent with the records. If none fits, investigate the conflict. Otherwise keep a conclusion that holds under every one of them. If the named package itself is required, establish its identity. Return any unresolved attribution or missing evidence. The team may re-establish evidence for the selected artifact or select the artifact already covered. Relabeling the new output with the old version is not a repair.
 
 #### SYSE.32:4.2 - Separate the artifact from destination configuration
 
@@ -65,7 +65,7 @@ Distinguish missing provenance, invalid verification, an unexpected but correctl
 
 Use the selected artifact where it is already available to the consumer, or make it available there. Give the consumer the artifact’s identity, its applicable evidence, any separately specified configuration it requires, and any unresolved conditions. An existing delivery mechanism or record can supply these facts.
 
-Use applicable results for the consequential substitution and missing-evidence cases, or exercise the cases that remain unresolved for the chosen mechanism. Establish that the consumer obtains the intended bytes and can distinguish failure from a completed verification. Reuse a result while its subject, required claim and material conditions remain the same.
+Use applicable results for the consequential substitution and missing-evidence cases, or exercise the cases that remain unresolved for the chosen mechanism. Establish that the consumer obtains the intended bytes. Compare the reports and records available there for each outcome in §4.4. Can the consumer tell a successful check from rejection or a check that could not run, and identify what still needs attention? Reuse a result while its subject, required claim and material conditions remain the same.
 
 If the next use requires deployment, give its operator the selected artifact, its verification results and the limits of any authorized exception for use with SYSE.41. For that deployment, establish the target's effective configuration, dependencies and observed behavior. Use SYSE.14 when a separately authorized release decision is needed; artifact promotion does not widen exposure by itself.
 
@@ -127,10 +127,10 @@ Teams can mistake familiar version names, a green pipeline or a prestigious buil
 
 | Misuse | Repair |
 | --- | --- |
-| Rebuild the same source in every stage and reuse the first test result. | Carry the tested artifact, or qualify each different output on its own basis. |
+| Rebuild the same source in every stage and reuse the first test result. | Carry the tested artifact or establish which results still apply to each rebuild. Even for identical bytes, check any terms about the job that supplied this copy (§4.2). |
 | Compare two mutable labels. | Compare the delivered artifact against a qualified expected identity. |
 | Accept any correctly signed provenance. | Apply the consumer's expected origin, build and trust conditions as well. |
-| Treat a missing verifier result as a successful control. | Expose the missing assurance and its dependent stop or authorized limitation. |
+| Treat a missing verifier result as a successful control. | Check whether existing evidence covers this delivery and whether another verification is due. If assurance is missing, hold the affected use or follow an authorized exception. |
 
 ### SYSE.32:9 - Consequences
 

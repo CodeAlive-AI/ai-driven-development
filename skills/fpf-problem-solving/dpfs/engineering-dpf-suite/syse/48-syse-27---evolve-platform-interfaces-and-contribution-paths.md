@@ -63,13 +63,13 @@ Compare the shared core with a maintained adapter, a separate supported profile 
 
 #### SYSE.27:4.3 - Make contribution possible at the supported boundary
 
-For an assessment alone, return the evidence that settles the stated use. When contributors are to make changes at this boundary, state what they may change and what the provider controls. Supply a reproducible way to exercise the interaction, examples of supported old and new use, relevant acceptance checks, and enough failure information for a contributor to repair a rejected proposal.
+For an assessment alone, return the evidence that settles the stated use. When contributors are to make changes at this boundary, state what they may change and what the provider controls. Supply a reproducible way to exercise the interaction, acceptance checks covering supported old and new uses, and enough failure information for a contributor to repair a rejected proposal.
 
 Make dependencies explicit: a contribution may require a toolchain, resource, permission or domain Method not yet supplied. Preserve the distinction between a technically valid proposal, an accepted contribution and a deployed provision. A contribution test should not expose release credentials or unrestricted provider access.
 
 Choose a maintained extension point only where independently changing use justifies it. A small parameter or documented composition may be enough; an open-ended plugin system can cost more to secure, qualify and support than the variants it enables.
 
-When preparing a boundary for independent contributions, explain to contributors which user result the boundary protects, why the fixed conditions matter and which alternatives remain acceptable. Provide a small example they can adapt and a way to see whether their proposed result can be consumed. When a proposal fails, return the failed condition and the observed case so that the contributor can revise the technical idea.
+When preparing a boundary for independent contributions, explain to contributors which user result the boundary protects, why the fixed conditions matter and which alternatives remain acceptable. Give contributors a way to check whether consumers can use their result. To devise a change, trace the wanted difference back to a value, operation or connection the contributor can vary. Try producing the difference there. Follow the effect into other uses. Where it would defeat one of them, find what could distinguish the uses before that choice or move the change to a point where they can be served separately. If none of the available distinctions or variations suffices, take that limit back to the provider. Where it helps, show a small change contributors can adapt and trace its effect on old and new uses. When a proposal fails, return the failed condition and the observation or argument showing where the proposal violates it so that the contributor can revise the technical idea.
 
 Agree the continuing work before offering a new supported extension. The contributor may supply domain implementation and examples while the platform provider supplies integration, distribution and first-line diagnosis. Establish who handles an incompatible update, an absent maintainer or an urgent failure. An experimental contribution can remain available under an explicit experimental scope until those conditions are supplied. Acceptance into a repository and a promise of continued support are different decisions.
 
@@ -133,8 +133,8 @@ Active consumers and easy demonstrations are easier to see than dormant recovery
 
 - Actual consumers and their relied-on behavior are identified at the grain that can change the decision.
 - When choosing a change, the relevant alternatives are compared by their effects on the receiving use. For an assessment of a given change, the evidence supports the compatibility decision for the versions and behaviors in question.
-- Where the decision supports independent contributions, contributors can exercise the promised interaction and understand the grounds for a rejection.
-- For each direction of use covered by the offer, the consumer can express the necessary choices, obtain the intended effects and distinguish outcomes that call for different responses. Where participants adapt separately, each can select a compatible response with the information available in time. Evidence covers the relevant versions and adverse conditions.
+- Where the decision supports independent contributions, trace how contributors could exercise the interaction with the means provided and derive the grounds for rejection from the returned evidence or argument and the acceptance rules.
+- For each direction of use covered by the offer, the consumer can express the necessary choices, obtain the intended effects and distinguish outcomes that call for different responses. Where participants adapt separately, give a rule for each using only the information that participant can get in time. Show that these rules work together for every combination of choices left open to them (§4.2). Evidence covers the relevant versions and adverse conditions.
 - The team distinguishes what users rely on from what parties have undertaken. Technical acceptance, assignment, authority to change the terms or deploy a version, and the configuration in use can be established separately.
 - Each migration need, outside-provider decision or missing specialist Method is returned to the practice or holder that can address it.
 
@@ -142,7 +142,7 @@ Active consumers and easy demonstrations are easier to see than dormant recovery
 
 | Misuse | Repair |
 | --- | --- |
-| A matching signature is called compatible. | Compare units, defaults, failure behavior and the user's returned result. |
+| A matching signature is called compatible. | For each supported direction of change, check what the consumer must still be able to build, exchange, select and obtain (§4.4). Compare units, defaults, timing, failure behaviour and effects in use. |
 | Every variation becomes a central-team ticket. | Compare a requested variation with the work as it stands. Which parameter or procedure could a contributor change without losing a result other users rely on (§4.2)? Support changes at a defined boundary if the benefit warrants maintaining it (§4.3). |
 | Every variation becomes a plugin. | Compare a small parameter, composition or outside route before adding an open-ended mechanism. |
 | A passing contribution test licenses rollout. | Identify who can accept the technical change and who can authorize rollout, the support conditions, and which configuration will reach the consumer. |

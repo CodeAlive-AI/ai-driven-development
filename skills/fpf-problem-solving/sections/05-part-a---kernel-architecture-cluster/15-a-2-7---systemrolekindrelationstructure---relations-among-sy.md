@@ -165,7 +165,7 @@ For a release-action species, identify the artifact edition, target environment,
 
 The kind relation can obtain under its constituting policy before any prohibited allocation occurs.
 
-Actual or proposed assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; where missing facts could change the result, leave that decision open or defer under A.21. Any independent authority and other gate conditions remain separate.
+Actual or proposed assignments, their holders, the proposed action and intended allocation windows are receiving-test inputs. A known prohibited same-holder/action/overlap case supports rejection; where missing facts could change the finding of incompatibility, leave that finding open. Apply the rule for deciding with missing information (A.21 for a gate). Any independent authority and other gate conditions remain separate.
 
 Once performance occurs, identify its Work under A.15.1 and match it to prior permission through the policy's actual action-match rule. The actual-Work species and §4.6 continuity law remain unchanged.
 
@@ -275,7 +275,7 @@ This recovery introduces no system-role mereology. Recover kinds, relations, ass
 
 #### A.2.7:4.9 - Representation, Model-Use, and Cross-Scheme Boundaries
 
-A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. For a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open, including whether one holder may cover both jobs (§4.5).
+A graph, table, matrix, algebra, embedding, policy file, taxonomy, or organization chart may describe a `SystemRoleKindRelationStructure` or support a C.29 mathematical-lens use. It is not the selected structure or any selected relation occurrence by form. Follow one mark back to the rule for putting it there and forward to the check that uses it. Keeping the mark and its meaning fixed, could the rule or its application give a different answer? Establish whatever the mark leaves open from the applicable clause and the facts of the allocation (§4.8). For example, on a chart of seniority, ask who may stand in for whom, for which jobs and when. Can a senior technician be barred from a pressure test while the same arrow stays on the chart? Compare the chart with the admission rule and the assignments it covers. If the arrow shows only grade, look for the rule on substitution and test it separately (§4.2). Check any permission to act on its own grounds. For each comparison your decision needs, state what you can infer from the representation and what it leaves open. For joint admission, check whether one holder may cover both jobs (§4.5).
 
 Reference an independently selected `BoundedModelUseStructure` only when interpretation depends on that model-use organization. Keep it with the receiving assertion or use unless one direct relation predicate depends on its edition; only then does that edition enter the predicate's semantic basis.
 
@@ -285,7 +285,7 @@ Apply the direct rule for each claim of bounded-use suitability, an A.2.7 relati
 
 #### A.2.7:4.10 - Lightweight Path
 
-Once the rule supports the proposed substitution, ordinary prose can state the relation directly.
+Give the relation, its direction where relevant and the limits of the rule in ordinary prose (§4.8). For example, a rule permitting substitution can be stated as follows.
 
 ```text
 For pump pressure tests at Plant A in 2026H2, a SeniorHydraulicsTechnicianSystemRole assignment
@@ -300,7 +300,7 @@ Add a direct-species `RelationSignature` when reusable participant typing matter
 
 Start with the work for which someone seeks admission. Which assignment does the entry rule require, which assignment does the candidate hold, and on what grounds may one satisfy the requirement for the other? Look for a rule that permits this direction of substitution for the work and time in question. A more senior title alone gives no such permission.
 
-For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: an assignment to the senior kind may satisfy the condition written for the technician kind only for `PumpPressureTestMethodFamily` and only while the candidate assignment satisfies A.2.5 predicate `PressureTestReady`.
+For example, Plant A admits `SeniorHydraulicsTechnicianSystemRole` and `HydraulicsTechnicianSystemRole` as local kinds. During 2026H2, the pressure-test admission Method uses this rule: the senior assignment satisfies this technician requirement exactly for work in `PumpPressureTestMethodFamily` while the candidate assignment meets A.2.5 predicate `PressureTestReady`.
 
 The direct species uses the local `PlantMaintenanceSystemRoleKindDomain`:
 
@@ -421,11 +421,11 @@ The lab proposes:
 RoboticsEngineerSystemRole U.SubkindOf EngineerSystemRole
 ```
 
-Under the aligned `KindSignature` editions and effective reference-scheme edition, does qualifying as a robotics engineer require every engineering qualification? If so the criteria establish inclusion. For inclusion limited to a closed finite roster the lab can also check that roster exhaustively. Classify Vasya and the other candidates independently of the proposed edge.
+Under the aligned `KindSignature` editions and effective reference-scheme edition, does every way of qualifying as a robotics engineer satisfy the engineering criterion? If so the criteria establish inclusion, even when different candidates qualify by different routes. For inclusion limited to a closed finite roster the lab can also check that roster exhaustively. Classify Vasya and the other candidates independently of the proposed edge.
 
 A known robotics-engineer `true` with engineer `false` refutes the relation. A missing broader dependency can leave an individual judgment `unknown`. It leaves the proposed order unresolved when that gap could conceal a counterexample and the aligned criteria do not already establish inclusion. A restriction concerning only one Method family, project phase, or allocation condition that fails monotonicity uses a residual qualification relation instead.
 
-Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `MusicianSystemRole`. Those assignment identities and extents remain under A.2.1. Robot-engineering Work, music-performance Work, and teaching-robots-music Work remain A.15 occurrences. Establish capability and admission substitution separately when the receiving use needs them.
+Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `MusicianSystemRole`. Check each assignment and its extent under A.2.1. Neither assignment establishes what work Vasya performed (A.15). Establish capability and admission substitution separately when the receiving use needs them.
 
 ### A.2.7:6 - Conformance Checklist
 
@@ -457,7 +457,7 @@ Vasya may separately hold assignments to `RoboticsEngineerSystemRole` and `Music
 | Job-title or taxonomy order used for admission | The order states neither the receiving rule nor its applicability. | Recover a directional admission-substitution predicate for the use. |
 | `RoboticsEngineerSystemRole` treated as a subkind because of its name | A proposed edge is used as its own membership premise. | Establish inclusion independently under C.3.1 by entailment or exhaustive comparison within a closed finite domain. |
 | Non-monotonic restriction forced into `U.SubkindOf` | A true narrower judgment can coexist with a false broader judgment. | A known narrower-true/broader-false case refutes the proposed order. Leave it unresolved only when required information is missing; use a separately predicated residual relation if that non-monotonic restriction remains useful. |
-| Independence asserted without a joint condition | The checker cannot determine which holders, actual Work or proposed action, and windows make the allocation incompatible. | Put the holder rule, the species' actual-Work or proposed-action identity condition, temporal test, applicability and basis into the incompatibility predicate. |
+| Separation between two kinds asserted without a joint condition | The checker cannot determine which holders, actual Work or proposed action, and windows make the allocation incompatible. | Put the holder rule, the species' actual-Work or proposed-action identity condition, temporal test, applicability and basis into the incompatibility predicate. For independent holders of the same kind, apply the receiving rule to their assignments and work (§4.5). |
 | Bundle name treated as one kind | Holder allocation and independent assignments disappear. | Keep an order-insensitive kind-set relation and allocation predicate. |
 | Taxonomy or scheme made a permanent participant | Interpretation support is turned into world-side relation identity even when meaning does not change. | Keep only kind participants and predicate; include an edition in semantic basis only when the rule depends on it. |
 | Positive assertion reference used to create an occurrence | A reference and interval appear before predicate truth and individuation. | Establish truth, apply the identity rule when needed, then designate the occurrence. |
@@ -491,7 +491,7 @@ Direct predicates determine obtaining, and identity laws determine whether the s
 | [gUFO 2026](https://arxiv.org/abs/2603.20948) | A foundational-ontology comparator with explicit type and relation reification distinctions. | Keep relation obtaining, occurrence individuation, assertion episteme, and representation separate without importing gUFO's upper taxonomy. |
 | [OpenFGA role-modeling guidance](https://openfga.dev/docs/best-practices/modeling-roles) | Distinguishes static role-like relations, user-defined role forms, and instance-specific assignments in authorization models. | Use it as a software stress case for separating kind relations, assignment inputs, and outcomes; do not make authorization the universal ontology. |
 | [Cedar policy construction](https://docs.cedarpolicy.com/policies/syntax-policy.html) | Evaluates concrete principal, action, resource, scope, and additional conditions. | Keep structure as one premise while the checking system, assignments, action condition, and outcome remain visible. |
-| Separation-of-duties practice across safety, clinical work, governance, and authorization | Useful independence claims depend on the holder rule, actual-Work or proposed-action identity condition, temporal test and applicability rather than title intuition. | Put those conditions in the symmetric incompatibility predicate and test actual assignments separately. |
+| Separation-of-duties practice across safety, clinical work, governance, and authorization | When the rule forbids a combination of assignments to two kinds, applicability depends on the holder rule, actual-Work or proposed-action identity condition, and temporal test rather than title intuition. | Put those conditions in the symmetric incompatibility predicate and test actual assignments separately. Other independence requirements can apply to holders of a single kind (§4.5). |
 | FPF `C.3.1`, `A.6.REL`, `A.6.5`, and `A.22` | Supply monotonic kind order, relation occurrence identity, declaration-local SlotSpecs, and dependent structure identity. | Reuse the existing apparatus instead of creating another role taxonomy or relation-record ontology. |
 
 The software sources are stress cases, not the universal subject. Their transferable contribution is the separation of kind definitions, instance assignments, evaluation inputs, and outcomes.

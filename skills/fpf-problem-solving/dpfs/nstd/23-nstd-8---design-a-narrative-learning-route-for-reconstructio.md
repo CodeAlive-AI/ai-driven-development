@@ -10,7 +10,7 @@
 
 Use this method to design or assess a narrative learning route for a complex subject. Start from what learners will need to reconstruct or do. A source publication may already serve a lookup or professional decision directly.
 
-Begin at one consequential transition. What question is open, what material has the learner encountered and what will the next task require? Inspect the support available there. A missing prerequisite can be visible in the material. To find out how someone used it, examine a suitable earlier attempt or arrange one if the question warrants it.
+Begin at one consequential transition. What question is open, what material has the learner encountered and what will the next task require? Inspect the support available there. A missing prerequisite can be visible in the material. To find out how someone used it, examine work from that occasion. A new attempt can show how they use it now if that still matters.
 
 Choose the learning order from the learner's next action and intended later use. The source organization can support lookup, a first explanation, or a comparison of what several cases share. When later work requires choosing among similar cases, a route that names the topic for every task can leave that choice unpractised. Keep the source organization available and select the comparisons, mixed tasks, or later returns that the learning purpose requires.
 
@@ -39,9 +39,9 @@ A topic heading can tell learners which method to use. Success inside that block
 
 Design the transition the learner needs and connect it to its next use. If learners must interpret unfamiliar material, teach them how to develop and compare interpretations through NSTD.9. When independent selection is the aim, leave that choice to them and give them an opportunity to use feedback on their reasoning. For story construction, use NSTD.10. A workable scene under fixed premises may fulfil the assignment. Let learners revise the scene under a changed premise when that is part of what they must learn. A narrative lesson on a proof or technical method takes its operations and criteria from that subject.
 
-When learners need to discover the next move themselves, let them encounter the question while its answer is still open. A story that gives a professional the right answer first can leave a newcomer guessing which idea prompted the search, which objects to inspect and how the evidence decided the issue. For example, in a course on making commitments, a scene could open with a planner asked to promise two deliveries. Find what counts as delivery for each job. Follow the work from preparation through that point. Mark when it needs a person, space or equipment. Match these demands by what can actually serve them. If both jobs need the only loading bay, trace when each would occupy it. A feasible joint schedule supports both dates under its assumptions. If both schedules call for exclusive use of the same bay at overlapping times, those schedules cannot justify both promises together. Moving one job might still allow both deliveries. At a later point give the reader a different commission before identifying its common difficulty: can a music school promise two rehearsals that afternoon? The reader can investigate who or what each rehearsal actually requires, consider whether either time can move and explain what would warrant the promise. The author’s choice is where in the sequence to reveal the shared dependency. The music school’s staffing and timetable supply the grounds for its own answer. [E.7, showing how a practitioner finds the relevant things and relations](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
+When learners need to discover the next move themselves, let them encounter the question while its answer is still open. A story that gives a professional the right answer first can leave a newcomer guessing which idea prompted the search, which objects to inspect and how the evidence decided the issue. Start from the judgement the learner will need to make. Trace it back to the objects and relations that warrant it and establish how learners can find them in the material at hand (§4.1). Demonstrate the step if they need help performing it. In a later task, leave the correspondence with the earlier work for learners to discover when that is the skill they need. Check that they have grounds for deciding whether the earlier reasoning applies (§5.5). [E.7, showing how a practitioner finds the relevant things and relations](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
 
-**Back to the lesson as a whole.** What does the reader have to recognize for the first time when moving between situations? If the two stories each announce the same kind of difficulty, readers can succeed without deciding which earlier reasoning to use. To distinguish following a demonstration from having learned when to reason that way, use [HCD.6.1:4.4](../human-capability-engineering-dpf-suite/hcd/23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd6144---change-incidental-features-and-then-combine-contributions).
+**What does the reader have to recognize for the first time when moving between situations?** If the tasks each announce the same kind of difficulty, readers can succeed without deciding which earlier reasoning to use. To distinguish following a demonstration from having learned when to reason that way, use [HCD.6.1:4.4](../human-capability-engineering-dpf-suite/hcd/23-hcd-6-1---help-a-learner-discern-a-needed-distinction-in-pra.md#hcd6144---change-incidental-features-and-then-combine-contributions).
 
 A course team may want a note connecting several lessons, comparing versions or keeping their source relations traceable. Use the fields its work needs.
 
@@ -111,7 +111,7 @@ Choose the continuation that fits the transition.
 
 - **The connection is missing.** Show how the block or aid bears on the current question and the next use. Correct a misleading diagram edge or a link to the wrong passage.
 - **The task needs support that is absent.** Check the expected prerequisite and permitted help. Supply the relevant contrast, map, worked operation, recap or accessible representation, or introduce it earlier. Preserve the subject relation the learner must use.
-- **The initial attempt prepares subsequent instruction.** Can learners already produce alternatives worth comparing, even if they cannot yet choose between them? Give them a bounded problem that brings those alternatives out. Keep their attempts and use the subsequent teaching to compare and resolve them. If they cannot yet make a meaningful start, demonstrate or teach the missing operation first. A later response can establish what the learner then did. To determine how the preparation contributed, use evidence that distinguishes its contribution, such as an applicable comparison.
+- **The initial attempt prepares subsequent instruction.** From the task material and the operations learners already know, work out how they could obtain different proposals and what the later explanation would let them compare. They may lack the means to settle the choice yet. Give them a bounded problem that brings those alternatives out. Keep their attempts and use the subsequent teaching to compare and resolve them. If they cannot yet make a meaningful start, demonstrate or teach the missing operation first. A later response can establish what the learner then did. To determine how the preparation contributed, use evidence that distinguishes its contribution, such as an applicable comparison.
 
 A supported initial case can help a learner form the distinction. To teach the learner to select what a whole narrative must explain, give them the material and the next reader’s question. Before suggesting the units or a plot, let them decide which changes belong to one episode, which differences the telling must preserve and why. A suggested grouping can still leave the order of disclosure or its justification for them to choose. Use their attempt to show what each choice lets the reader infer and let them repair a consequential loss. Earlier work can show what a learner already does with the permitted help.
 
@@ -135,7 +135,7 @@ Select a task that can reveal the outcome in question.
 
 Keep a story, rhythm, example or analogy when it serves the learning task. If a learner remembers it and misses the relation, check how the device, prior knowledge and available support bear on that difficulty before changing the material.
 
-A short attempt or an earlier account of a learner’s difficulty may answer a local question. For a comparison across runs, preserve the versions, learners, task, assistance and result needed to interpret it. Obtain any observation due under the assignment. Seek additional observations when they could change a conclusion enough to justify obtaining them. To claim that the route evolved through repeated operation, use B.4.
+A short attempt or an earlier account of a learner’s difficulty may answer a local question. For a comparison across runs, preserve the versions, learners, task, assistance and result needed to interpret it. Obtain any observation due under the assignment. Seek additional observations when they could change a conclusion enough to justify obtaining them. To attribute performance on a new task to earlier learning, establish what the learner could do earlier and what the new task changed. Use HCD.12 §§4.1–4.4 to judge what transferred under the help available. For a claim that the lesson produced the gain, examine what else could account for it (§§5.2, 5.7). To claim that the route evolved through repeated operation, use B.4.
 
 For improvement across runs, use a suitable NSTD.6 assessment of the affected version. E.22 helps define the intended benefit, minimum acceptable result, qualities to protect or evidence needed when any remains unclear. Use E.23 to select and compare a worthwhile change to the content, order, tasks, material, engagement or evaluation. Use G.11 when changed sources, learner observations, teaching results, generated practice or a new FPF edition could alter the route’s basis. B.4 addresses a claim that the route evolved as a whole through repeated operation.
 
@@ -146,9 +146,9 @@ For improvement across runs, use a suitable NSTD.6 assessment of the affected ve
 #### NSTD.8:5.1 - Worked learning route: FPF onboarding
 
 
-A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action. One opening scene can make *EntityOfConcern* useful in dialogue. A resident asks a technician, “Does this test result cover the valve we installed?” To a fellow resident she explains, “The number under *valve tested* belongs to the one we removed. We need a passing result for the one we fitted. I’ll look for its test.” The technician can answer the practical question.
+A seminar, tutorial or exercise sequence could use the design below. Each teaching move prepares an identifiable learner action. To introduce *EntityOfConcern*, ask which valve a test result covers. The number under *valve tested* identifies the one removed. Suppose acceptance calls for a passing test of the one installed. The learner has a reason to look for a result covering that valve.
 
-What if the old number appears under *replaces*? The same number can appear on the new valve’s sheet. Match the number under *valve tested* to the installed valve’s marking. Check the acceptance rule for which valve and test it covers. The *replaces* entry alone can identify the removed valve without saying which one passed. The fellow resident can take that question to another project. Naming the relevant category lets learners practise its use. A fresh, unlabelled question can leave its selection to them.
+What if the old number appears under *replaces*? The same number can appear on the new valve’s sheet. Match the number under *valve tested* to the installed valve’s marking. Check the acceptance rule for which valve and test it covers. The *replaces* entry alone can identify the removed valve without saying which one passed. Naming the relevant category lets learners practise its use. A fresh, unlabelled question can leave its selection to them.
 
 ```text
 LearningNarrativeRoute@FPFOnboarding:
@@ -162,8 +162,8 @@ LearningNarrativeRoute@FPFOnboarding:
     - conformance and checking
     - neighboring exits
     - quality and improvement loop
-  unfoldingStructureRefs: A.22.CGUS when the route teaches unfolding from source to next use
-  demonstrativeSliceRefs: first pattern-use route through one selected project case
+  unfoldingStructureRefs: for the review in NSTD.1 §5.5, DesignReviewAlternatives@DR-27 in A.22.CGUS §5
+  demonstrativeSliceRefs: the account of the failed check and the finding that repair is available once the proposal is known to concern this design
   learningRouteArchitectureRule: revisit one pattern through several cases, keeping its source organization available
   learningStepOrder:
     - failed ordinary use
@@ -195,7 +195,7 @@ For example, NSTD.2 changes presentation order while preserving the needed relat
 
 Suppose a learner answers, “Put the change before the failure, so the cause is clear.” The answer gets the dates in order and infers cause from their order. If the distinction was unavailable, keep the recorded times and try a failure due to another event, such as a separate outage. Both explanations fit the order. To choose between them, trace which requests depended on the changed component and seek a comparison that separates the two effects. If the attempt was part of the preparation, use the answer in the ensuing instruction. If both methods were already accessible, return to what the log establishes. A later mixed case can test whether the learner recognizes a new connection claim without a supplied choice.
 
-Connect a later diagram or recap to the next task. A wrong figure link can often be corrected locally. Inspect the new link to establish where it leads. To assess what learners can now recover, use evidence of their work with the revised material and the intended help. The answer above is part of the design example.
+Connect a later diagram or recap to the next task. A wrong figure link can often be corrected locally. Follow the new link with the access and time allowed. Derive the needed relation from the figure, its key and the stated preparation, then use it in the task. For what learners actually recovered, examine their work with that material and help. The answer above is part of the design example.
 
 For a seminar, add timing, facilitation notes and complete exercises suited to the participants and the intended next use.
 
@@ -302,12 +302,18 @@ One short course uses an FPF seminar, a franchise continuation and a homotopy ex
 
 The four rows are the instructor’s plan. A displayed method name, or a prompt asking specifically for a definition or a source, has already directed part of the search. Use such a prompt while teaching the operation. Later, after work on a different subject, open an episode with what the recipient actually needs: “Can we publish this account of how the concert ended?” Leave the editor’s choice open. Give access to the recording, programme and accounts of participants without marking one as decisive. Ask how the learner would start and what they would look for. A question about who could observe the ending can guide the search towards the witness’s location and the limits of the recording. If the accounts instead agree about the ending and differ about why it happened, another inquiry may be appropriate. Have the learner revise the passage on the grounds they find.
 
-Return again later, this time with a reader who cannot follow a construction in a new technical manual. Give the learner access to the parts of the manual and the people involved. They decide whether to investigate the order of the steps, a missing relation, a change of viewpoint or some other difficulty. The author can then compare the chosen inquiry, the evidence sought and the resulting repair. Credit an independently selected approach only on those occasions where the topic, the materials presented and the facilitator’s words left the choice to the learner. HCD.10:4.4 guides the spacing of these opportunities. [E.7, grounding a transferable judgement](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
+Return again later to a reported difficulty following a construction in a new technical manual. Give the learner the manual and the available account of the attempt. Make the stated prerequisites available. Let the learner consult the people involved for facts their work leaves open. Leave it to the learner to decide whether to investigate the order of the steps, a missing relation, a change of viewpoint or some other difficulty. The author can then compare the chosen inquiry, the evidence sought and the resulting repair. Credit an independently selected approach only on those occasions where the topic, the materials presented and the facilitator’s words left the choice to the learner. HCD.10:4.4 guides the spacing of these opportunities. [E.7, grounding a transferable judgement](../../sections/11-part-e---the-fpf-constitution-and-authoring-guides/20-e-7---archetypal-grounding-show-how-a-practitioner-can-apply.md#e741---show-which-things-and-relations-instantiate-the-rule)
 
 
 
 
 
+
+#### NSTD.8:5.5 - When to reveal a shared dependency
+
+In a course on making commitments, a scene could open with a planner asked to promise two deliveries. Find what counts as delivery for each job. Follow the work from preparation through that point. Mark when it needs a person, space or equipment. Match these demands by what can actually serve them. If both jobs need the only loading bay, trace when each would occupy it. A feasible joint schedule supports both dates under its assumptions. If both schedules call for exclusive use of the same bay at overlapping times, those schedules cannot justify both promises together. Moving one job might still allow both deliveries. At a later point give the reader a different commission without naming the difficulty. Can a music school promise two rehearsals that afternoon? The reader can investigate who or what each rehearsal actually requires, consider whether either time can move and explain what would warrant the promise. The author’s choice is where in the sequence to reveal the shared dependency. The music school’s staffing and timetable supply the grounds for its own answer.
+
+If no resource is shared, the first conflict may never arise. Ask learners what in the new work warrants keeping or changing the reasoning. Use §4.1 to check whether the exercise itself revealed what to look for.
 
 #### NSTD.8:5.6 - Evaluating the learning route
 
@@ -362,7 +368,7 @@ The following example plan connects subject content, the immediate teaching move
 
 The last column gives possible later work when the goal includes delayed retrieval or method selection. A response can establish what a learner did at that time and with that support. For a learning claim, establish a change from earlier capability. To credit the route, also establish how it contributed to that change.
 
-Different courses can use the same design questions.
+Different courses can use the same design questions. For the last column, first trace a way to perform the stated task with the available material, preparation and help. For a claim about what someone did, examine their work under those conditions.
 
 | Course | Source material | Possible narrative devices | What to examine |
 | --- | --- | --- | --- |
@@ -387,8 +393,8 @@ Modular source publications support reference. Reusing the modules as lessons ca
 | Check | Passing condition |
 | --- | --- |
 | `CC-NSTD8-1` | The design names the intended learner action and the source relations it requires. |
-| `CC-NSTD8-2` | The order serves the learner’s task, and the learner can reach the sources needed for it. |
-| `CC-NSTD8-3` | The task lets the learner perform the action promised. For reconstruction, the required source relations can be recovered. For application, the learner can use them to obtain the result the task calls for, making any choice assigned to them. For design, the learner makes the choices entrusted to them with the permitted help. A prescribed method can leave the correspondence or adaptation open. A worked example can leave the reader to decide how far its reasoning applies. Look for the learner’s own grounds when justification is part of the task. |
+| `CC-NSTD8-2` | Check the order against the task. From the first need for each source, identify the cue to consult it and check the route with the time and access allowed. |
+| `CC-NSTD8-3` | Trace the promised action from the learner’s starting knowledge and permitted help. For reconstruction, derive the required source relations. For application, show how to use them to obtain the result while leaving the assigned choices open. For design, show what supports each decision and check that it is still for the learner to make. A prescribed method can leave the correspondence or adaptation open. A worked example can leave the reader to decide how far its reasoning applies. Look for the learner’s own grounds when justification is part of the task. |
 | `CC-NSTD8-4` | Lessons, exercises and other learning materials make their needed source relations and tasks available at the point of use. |
 | `CC-NSTD8-5` | The comparison supports a claimed improvement on the affected outcome, at acceptable cost and with protected qualities preserved. Use NSTD.6 for the assessment and E.22 or E.23 for the improvement work the case requires. |
 | `CC-NSTD8-6` | Distinguish source organization, episode order and reasoning within episodes. The intended learner action determines what to compare, what should remain accessible together and what help is appropriate. For independent selection, check whether the sequence itself gives the choice away. For a spaced return, choose separately when it occurs and what learners must retrieve. |
@@ -425,7 +431,7 @@ Mengelkamp and colleagues compared factual and inferential responses under diffe
 
 In [Sinha and Kapur’s meta-analysis (2021)](https://journals.sagepub.com/doi/10.3102/00346543211019105), with many studies in mathematics and physics, problem solving before instruction was favoured overall. Estimates for grades two to five and for learning general skills across domains favoured instruction first. In §4.1 we ask what the learner can already attempt and how the subsequent explanation will use that work. The overall result alone cannot choose the order for a particular class.
 
-In [Krieglstein et al. (2025)](https://doi.org/10.1007/s10648-024-09980-0), the first of three ratings of intrinsic cognitive load best predicted the overall rating of that load after the sequence. The researchers found no significant difference in the overall rating between the two orders of complexity. To locate a difficult transition, obtain evidence there. Identify who rated what, when and with which instrument.
+In [Krieglstein et al. (2025)](https://doi.org/10.1007/s10648-024-09980-0), the first of three ratings of intrinsic cognitive load best predicted the overall rating of that load after the sequence. The researchers found no significant difference in the overall rating between the two orders of complexity. To locate a missing prerequisite, trace the next step back to what the lesson and assumed preparation supply. To locate experienced difficulty, use evidence from that transition. Identify who rated what, when and with which instrument.
 
 Apply these findings to the particular teaching aim.
 
@@ -433,7 +439,7 @@ Apply these findings to the particular teaching aim.
 - Compare a learner’s judgement of understanding with their reconstruction or application when the accuracy of that judgement matters.
 - Give learners a way back to a needed source relation across a long narrative. Use a recurring prompt when it helps them recover that relation.
 - For later retrieval, consider distributing practice and examine performance after the relevant delay, under the stated support.
-- Where a topic label normally supplies the choice, compare similar cases or mix problem types to give learners practice selecting the appropriate method.
+- When learners will need to choose a method without the topic label that guided practice, compare similar cases or mix problem types. Leave the choice open and make the grounds for it available (§4.1).
 - Keep the source organization accessible for lookup. Retain its order where it serves the learner. A contrast may require bringing two cases together. A later return can revisit them in the same order.
 - Preserve an open scientific question when current evidence leaves it open. The tension can itself be part of the teaching.
 - Compare the relevant course versions and outcomes when claiming an improvement. A worthwhile change can improve an already adequate result.

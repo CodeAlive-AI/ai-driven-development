@@ -17,7 +17,7 @@ Independence and competence answer different questions. Corporate authority answ
 
 ### CGOV.7:3 - Forces
 
-The decision needs useful judgement within its time and resource constraints. Interested participants may hold essential information, while controlling the review through that information defeats its purpose. A mandatory safeguard must be satisfied or the dependent act limited; discretionary investigation should be chosen for the decision it can improve.
+The decision needs useful judgement within its time and resource constraints. Interested participants may hold essential information, while controlling the review through that information defeats its purpose. A mandatory safeguard must be satisfied or the dependent act limited; weigh what a discretionary inquiry could add to the finding, the decision or the grounds for either against its full burden (§4.1).
 
 ### CGOV.7:4 - Solution
 
@@ -37,7 +37,7 @@ Reuse an existing result when its qualifications meet the need and the applicabl
 
 #### CGOV.7:4.2 - Choose reviewers and eligible decision participants
 
-Identify whose influence could impair this judgement. Consider the counterparty, proposer, interested director, controlling holder and anyone else specified by the applicable rules. Examine appointments, fees, prior involvement, material relationships and dependence where they affect the judgement. Who could determine the terms of an outside engagement, restrict a search, suppress an objection or penalize the person raising it? Meet the applicable independence criteria and establish how the reviewer can exercise judgement under those conditions.
+Identify whose influence could impair this judgement. Consider the counterparty, proposer, interested director, controlling holder and anyone else specified by the applicable rules. Examine appointments, fees, prior involvement, material relationships and dependence where they affect the judgement. Who could determine the terms of an outside engagement, restrict a search, suppress an objection or penalize whoever raised it? Meet the applicable independence criteria and establish how the reviewer can exercise judgement under those conditions.
 
 Select the needed competence and capacity as well. A disinterested reviewer who cannot examine the technical or financial claim does not supply that examination. A specialist can supply analysis to eligible directors without acquiring their decision power.
 
@@ -59,7 +59,7 @@ Give eligible decision participants the findings with their conditions and mater
 
 Establish separately what each finding supports, whether eligible participants may decide and what they actually decide. Preserve a condition on the opinion wherever participants rely on it (§5.1).
 
-A design for the review can be delivered before the review takes place. An independent opinion can finish the reviewer’s assignment before the board votes. If the assignment includes a decision, establish the act of the authorized participants. Where the board must exercise its own judgement, establish the decision it reached. A required opinion may have been obtained even when the board rejects the transaction on another sufficient ground. Trace its use where the procedure requires it or the question asks what informed the decision.
+A design for the review can be delivered before the review takes place. An independent opinion can finish the reviewer’s assignment before the board votes. If the assignment includes a decision, establish the act of the authorized participants. Where the board must exercise its own judgement, identify the choice left to it and trace how the directors assessed the grounds and reached their decision. The same decision could follow simply from copying a recommendation. A required opinion may have been obtained even when the board rejects the transaction on another sufficient ground. Trace its use where the procedure requires it or the question asks what informed the decision.
 
 ### CGOV.7:5 - Archetypal Grounding
 
@@ -93,14 +93,14 @@ More reviewers can appear safer even when they examine the same assumption and d
 
 ### CGOV.7:7 - Conformance Checklist
 
-Can the recipient identify the independent judgement and the corporate decision, including who may make each? Are the competence, information, independence and participation conditions established to the extent needed for the commissioned design, opinion or act? After a withdrawal, who can still challenge the proposal, and who can still decide?
+Trace who may give the independent judgement and who may decide for the corporation, even if one body can do both. What does the judgement establish on its stated assumptions? Are the competence, information, independence and participation conditions established to the extent needed for the commissioned design, opinion or act? After a withdrawal, who can still challenge the proposal, and who can still decide?
 
 ### CGOV.7:8 - Common Anti-Patterns and How to Avoid Them
 
 - **External means independent.** Examine the relationships and incentives relevant to this matter.
 - **An opinion is recorded as approval.** Establish what power the reviewer held and what the reviewer actually did. Where the reviewer only advises, the competent organ still has to decide.
 - **Eligibility is treated as competence.** Obtain the missing specialist contribution or change the arrangement.
-- **Every unresolved question generates another report.** Identify the conclusion that additional work could change and its attainable value.
+- Every unresolved question generates another report. Obtain the review the rules or the commission require. For any further report, compare what it could change in the finding, its grounds or the decision with its full burden.
 - **Conditional advice becomes an unconditional board-paper conclusion.** Preserve the condition through its receiving use.
 
 ### CGOV.7:9 - Consequences

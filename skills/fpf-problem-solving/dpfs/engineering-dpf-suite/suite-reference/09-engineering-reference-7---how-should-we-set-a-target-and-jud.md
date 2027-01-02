@@ -44,7 +44,7 @@ The cooperative receives the advance before both the reservation deadline and th
 
 ### Engineering.Reference:7.3 - Respond when the work changes and the new outlook is unwelcome
 
-Before materials are bought, inspection shows that three of the twelve repairs need five hours each rather than three. The same count now requires 6 + 9 × 3 + 3 × 5 = 48 hours. Only 44 are available before the promised dates, and another block cannot arrive in that window.
+Before materials are bought, inspection shows that three of the twelve repairs need five hours each rather than three. The same count now requires 6 + 9 × 3 + 3 × 5 = 48 hours. Only 44 are available before the promised dates, and another block cannot arrive in that window. Suppose only whole repairs can move, setup is still needed and neither the method nor the available provision can change.
 
 Which dates could the cooperative still meet, and which customers could use a later slot? Deferring one three-hour repair leaves 45 hours of work. Deferring one five-hour repair would leave 43, so eleven repairs could fit the labour bound if their actual windows permit it. Suppose the coordinator asks about later slots. All three customers with complex repairs need their agreed dates and decline a delay. Two customers with standard repairs can use a later qualified window. The coordinator offers them those slots, verifies the schedule of the other ten and obtains both customers’ agreement. The ten now due this month need 6 + 7 × 3 + 3 × 5 = 42 hours. The two deferred cases retain their agreed work, payment and service conditions. The forecast changes with the arrangement. The ambition against which this month will be assessed remains twelve.
 

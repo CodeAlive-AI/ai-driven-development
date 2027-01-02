@@ -15,11 +15,7 @@ Reuse understood connections. Stop when no further detail is needed for the requ
 
 ### B.1.5.EW:2 - Problem
 
-A sequence answers “what happens after what?”. It can leave out “what is being done through what?”. While a person adjusts a step to a partner, they can already be performing a coordinated figure and the phrase containing it. They do not first finish adjusting and only later start dancing the figure.
-
-The relation matters for action. A step that is correct in a solo exercise may be wrong in this partnered phrase. Improving the isolated movement can reinforce the failure if the needed change concerns coordination or the encompassing intention.
-
-The reverse mistake is to call every concurrent or indispensable activity a constituent. Music reproduction can support a dance without being part of the dancer's Work as that Work is bounded. A planning decision made yesterday can still constrain today's action without being performed again now.
+A sequence answers “what happens after what?”. It can leave out “what is being done through what?”. An action can constitute ongoing work before that work is complete (§5.1). Meeting an isolated criterion may defeat the encompassing purpose. Conversely, a concurrent activity may supply the work from outside it, and an earlier result can still govern it (§§5.2–5.3).
 
 ### B.1.5.EW:3 - Forces
 
@@ -36,7 +32,7 @@ The reverse mistake is to call every concurrent or indispensable activity a cons
 
 #### B.1.5.EW:4.1 - Choose an action and the work being explained
 
-Identify the action or encompassing work the recipient asks about and the interval relevant to its use. For an actual occurrence, ground the account in the performance. For a proposal, say what would occur under its conditions. When learners are to make an independent choice, leave the choice of action or whole in the assessed situation to them. A worked case from another situation can precede their attempt if it leaves that choice open. To assess unaided recognition, give them the situation before a cue that supplies the choice. For a lesson on analysing given work, the instructor may supply the starting point and assess the reasoning the learner performs.
+Identify the action or encompassing work the recipient asks about and the interval relevant to its use. For an actual occurrence, ground the account in the performance. For a proposal, say what would occur under its conditions. When learners are to make an independent choice, leave the choice of action or whole in the assessed situation to them. A worked case from another situation can precede their attempt if it leaves that choice open. For unaided recognition, look first for work that shows the learner’s choice before any cue supplied it. If that remains open and matters to the assessment, present the situation before giving such a cue. For a lesson on analysing given work, the instructor may supply the starting point and assess the reasoning the learner performs.
 
 Use ordinary verbs first. If the description gives only a name, take a moment when the job required a change, a finding or continued service. Find what each participant was doing, what they acted on or monitored, what the others could notice and how they actually responded (§5.1). Use a recording, an account from the participants or observation of the work. If only a plan survives, say which responses it calls for and leave actual performance open.
 
@@ -111,7 +107,7 @@ During one beat, a dancer transfers weight while adjusting the direction and siz
 
 A step the dancer can perform alone pulls the partner off the shared line. Here a shorter step keeps both partners on the line through the turn at the required time. That is why the partnered figure calls for a smaller step. A slower phrase changes when weight transfer must finish and how long the connection must last.
 
-A different dancer has adequate strength and static axis control and knows the figure, but cannot maintain balance during its rotation. The missing performance lies between available muscular actions and the known figure. More strength practice or sequence recall need not repair this stipulated gap. If the dancer needs to maintain balance during the turn themselves, develop that coordination in practice and return to the figure under the relevant variations. If a supported turn meets the performance brief, establish how the partners maintain it together. The supported turn can meet the joint aim while leaving each dancer’s unaided balance open.
+For the separate question of unaided balance during the turn see A.22.CGUS §5.1. A supported turn can meet the joint aim while leaving each dancer’s unaided balance open.
 
 The selected Work structure here connects the performed movement, coordinated figure and phrase through their constituent–whole relations. Playing the recording is external support under this boundary. If the recital notes list only “coordination”, ask what the dancer adjusted in response to the partner (§4.1). To change the step, recover the demand of this turn at the new tempo (§4.4).
 
@@ -147,7 +143,7 @@ In either history, inspect which version the developer actually used to construc
 
 ### B.1.5.EW:6 - Bias-Annotation
 
-An observer can recognize their specialist operation while missing the connection needed by another participant. Ask the receiver what the encompassing work requires. Equally, do not presume that a manager's broad description supplies the constituent expertise. Constraints can invalidate the requested whole.
+An observer can recognize their specialist operation while missing the connection needed by another participant. Trace the contribution to what the receiver does with it (§§4.2–4.4). If you still lack a purpose or constraint that could change what to supply, ask the receiver for it. Equally, do not presume that a manager's broad description supplies the constituent expertise. Constraints can invalidate the requested whole.
 
 ### B.1.5.EW:7 - Conformance Checklist
 
@@ -186,7 +182,7 @@ Craver and Bechtel's [mechanistic account](https://mechanism.ucsd.edu/bill/resea
 
 [Matni, Ames and Doyle](https://arxiv.org/html/2401.15185v1) explain interacting control functions at different rates. Their analysis helps distinguish a reference update from continuing regulation under that reference. Combine this with the mechanistic question in §4.2. Which contribution performs the enclosing work? What must that contribution achieve now? Across both accounts, compare the required contribution with what the parts can do together and what they actually do. This can locate the intervention in execution, coordination or the demand itself (§§4.4–4.5).
 
-A lifecycle account preserves preparation, delivery and precedence. It leaves open why a smaller partnered step performs the figure better than a larger solo step at the same moment. Sections 4.2 and 4.4 recover organized participation and vary a condition of the whole. For an earlier-result dependency alone, keep the lifecycle account and stop.
+A lifecycle account preserves preparation, delivery and precedence. It can leave open why a change in the joint performance calls for a different action even when the sequence stays the same. Trace what the larger job needs from the action and try keeping the action fixed as that need changes (§§4.2, 4.4). The change in a partner’s step illustrates this test (§5.1). For an earlier-result dependency alone, keep the lifecycle account and stop.
 
 Where the controller, reference and plant are identified, §4.4 lets a designer ask which reference still governs an action at the faster rate. A control diagram alone cannot show which work an action performs. For other subjects establish the organizing connection independently and use their own grounds for feasible performance.
 

@@ -12,7 +12,7 @@ The working reader is a Method engineer or domain-framework author. Start with a
 
 The first useful result is a brief account of how to organize the language. State the problem that brings the user to the language, each needed contribution and what it concerns, the relation between contributions that matters for this use, and where to stop or return.
 
-One direct MethodDescription can be the correct answer. Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
+One direct MethodDescription can be the correct answer. For a mathematical method, first try [expressing the reasoning in the language of the work](../09-part-c---kernel-extension-specifications/155-c-47---explain-a-mathematical-method-in-natural-language.md). Use A.3.2.DE without a language when it already serves the use. Use E.11.PFP alone when only public arrangement or navigation is missing.
 
 ### E.8.ML:2 - Problem
 
@@ -101,7 +101,7 @@ B.1.5.RS supplies the distinct comparison when a constituent is replaced across 
 
 Work back to what the patterns must supply. A prerequisite needs a way to obtain it. Alternatives need grounds for choosing. A specialization needs the conditions under which the inherited step still works. A conflict needs to be visible before the reader combines the methods. A change to a shared justification calls for checking the conclusions that depend on it. Follow each dependence in the direction in which the reader needs help.
 
-**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each entry that reader may use, can that reader recognise the need, reach the supplier and apply the answer in time? Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
+**Try all the omissions together.** For each finding, explanation or decision the reader must supply, set aside every copy you propose to remove. From each permitted entry, trace what signals the need and how someone with the stated preparation can obtain and apply the answer in time. If one route fails, check the remaining routes before concluding that the answer is out of reach. Repeat for each intermediate arrangement that users may encounter during the change. If an earlier removal would cut off the last route, make the replacement available and discoverable first. Where readers cannot use it, preserve enough of the explanation locally.
 
 **What freedom do the authors need?** To retain every usable arrangement and let groups [combine their choices freely](../09-part-c---kernel-extension-specifications/75-c-31---modularity-and-reusable-structure-characteristics.md#c31411---which-choices-can-remain-independent), try recombining the choices of different groups. If a reader could lose the explanation, find which choices must stay together. Check whole combinations even when every pair can occur (§5.3).
 
@@ -117,7 +117,7 @@ Use all twelve substantive E.8 functions for the connected account: working situ
 
 E.11.PFP governs where readers reach those answers. An inherited answer can be cited precisely; shared whole conditions and profile-specific consequences still need an explanation.
 
-If a language is claimed to expose more structure to its reader, use C.37.CF with [C.2.8](../09-part-c---kernel-extension-specifications/12-c-2-8---extractablestructuralinformation-structure-this-read.md) to test that claim. Select the dependencies, alternatives or stops the reader needs, and distinguish new content from a different expression of the same claims.
+If a language is claimed to expose more structure to its reader, use C.37.CF with [C.2.8](../09-part-c---kernel-extension-specifications/12-c-2-8---extractablestructuralinformation-structure-this-read.md) to compare the two accounts. With the same preparation and access, derive which dependencies, alternatives or stops each account lets the reader recover (C.37.CF §§4.1–2). Distinguish new content from a different expression of the same claims. Use evidence from readers’ work for claims about what they actually recover (§4.3 of that pattern).
 
 Identify the actual preparation, help and source returns. More patterns or links do not establish more extractable structure, and a larger amount does not establish that the language is worth its reading burden. Keep the direct description or smaller language when it suffices.
 

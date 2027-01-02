@@ -3,7 +3,7 @@
 > A standards-style pattern language for making reasoning in difficult engineering, research, management, and mixed human/AI work explicit, reviewable, and improvable.
 
 - **Author:** Anatoly Levenchuk, with AI-assisted development and review
-- **Version:** December 2026
+- **Version:** January 2027
 - **License:** [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) for original framework content; third-party material retains its own terms.
 - **DocID:** `FPF` within **FPF Library**.
 - **Status:** Normative Core, eternal alpha: already used in working projects and development programs, while still evolving.

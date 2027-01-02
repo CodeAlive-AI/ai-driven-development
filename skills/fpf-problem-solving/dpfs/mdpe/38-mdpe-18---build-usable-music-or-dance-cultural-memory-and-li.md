@@ -124,14 +124,16 @@ State whether the finding comes from observation, attribution to a source, corro
 
 Identify the aspect of lineage the question concerns. Relevant histories can include
 
-- musical or movement material;
+- musical or movement material and the uses people made of it;
 - bodily or instrumental technique;
 - Method or teaching line;
 - event, venue, platform, or participation form;
 - name, institutionalization, or publication line; or
 - population transmission and continuation.
 
-Date the proposed source and the performer’s use of the feature. Trace contact, lessons or circulating copies before that use. Look for earlier versions on both sides. A correction appearing after a shared lesson may point to borrowing. Check whether an earlier teacher already taught it to both or the same physical limit might have prompted each to make it independently. Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. A tree can represent descent where each branch has one immediate predecessor. If material from one branch was also adopted on another, show that connection.
+For a claim of functional continuity, ask what the earlier form enabled and for whom. What did the performers, organisers or systems involved actually do? Which part played the role in question and how? Look for other ways later participants achieved that result. Different groups can take up different functions of one repertoire. Establish separately whether they drew on it. An unrelated solution can serve the same purpose, and quoting the earlier material can serve a new one.
+
+Date the proposed source and the performer’s use of the feature. Trace contact, lessons or circulating copies before that use. Look for earlier versions on both sides. A correction appearing after a shared lesson may point to borrowing. Check whether an earlier teacher already taught it to both or the same physical limit might have prompted each to make it independently. Material may derive from one line, combine several, arise independently under similar constraints, branch deliberately or be reconstructed from surviving records. To draw one tree for a trait, follow the supported links of descent back from each version. Within the history shown, each version except the starting one must have a single immediate predecessor and each chain must reach that same start. Keep unconnected lines separate. Two possible teachers can represent rival accounts or two contributions to the same performance. In a proposed history, follow the teaching and use dates along the whole chain. Can the intermediate performer have learnt the feature in time to pass it on in that form? Check the same dates and commitments at every link. If none fits, check the dating and the proposed links. If several histories still fit, mark the alternatives and what they agree on. Show borrowing between branches where the evidence supports that connection.
 
 Return the supported attribution or relation and any uncertainty that affects its use. A single well-supported local finding may answer the question. For an inquiry into how an identified method changed and who took up a feature from whom, use [RMP.11](../rmp/42-rmp-11---explain-method-history-with-discriminating-evidence.md).
 
@@ -147,7 +149,7 @@ Examine what the records can support about the relations relevant to the questio
 - software, model, prompt, data, or control configuration; and
 - present holders, access, transmission opportunities, recognition, selection, and reproduction.
 
-Identify any gap that changes what the recipient can conclude. Existing performance evidence can already establish a past enactment or documented continuation. If further evidence matters, identify an available source, demonstration or other observation that could supply it. Use `MDPE.17` to examine a receiver’s performance and `MDPE.19` for reproduction in the specified population and period.
+Identify any gap that changes what the recipient can conclude. If a record is all that survives of the action, try reconstructing the relation from it. Could another cue, effort or response have left the same trace? A present reconstruction can settle what is possible now. For the earlier event, seek evidence about that occasion (§4.4). Existing performance evidence can already establish a past enactment or documented continuation. If further evidence matters, identify an available source, demonstration or other observation that could supply it. Use `MDPE.17` to examine a receiver’s performance and `MDPE.19` for reproduction in the specified population and period.
 
 #### MDPE.18:3.6 - Return the supported historical account
 

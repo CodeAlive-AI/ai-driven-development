@@ -59,15 +59,15 @@ resource demand per unit time =
     (class arrival rate * expected resource time used by one arrival)
 ```
 
-Expected resource time includes the modeled visits, setups and recovery attributable to that arrival. A return may require another visit without producing another delivered order. If return behavior depends on congestion or policy, recover that dependence before reusing the old expectation.
+For each class use the arrival rate and the average resource time per arrival under the same demand and service rules, including arrivals that use none of this resource. Include the visits, setups and recovery those orders would require. If several orders share a visit, count its time once. For example, divide that time among the orders it serves before averaging. Include standing duties separately where the calculation has yet to account for them. A return may require another visit without producing another delivered order. If return behavior depends on congestion or policy, recover that dependence before reusing the old expectation.
 
-Divide this demand by the usable resource time supplied per unit time to obtain an offered-load ratio. A ratio above one means that offered work exceeds this capacity. The observed fraction of time busy remains at most one. Both measures can be useful, but they answer different questions.
+When the usable resource time supplied per unit time is positive, divide demand by it to obtain an offered-load ratio. With no usable time, any positive demand for that resource exceeds supply. Report the shortfall directly and leave the ratio undefined. A ratio above one means that offered work exceeds this capacity. The observed fraction of time busy remains at most one. Both measures can be useful, but they answer different questions.
 
 Define service time for the chosen server. Include an interruption in effective service when the model treats it as extending that server's service; otherwise represent the unavailable interval separately. Count its loss once. Waiting for another team or for permission is not automatically occupancy of this server. A batch's shared machine time is also different from the sum of its parts' elapsed times. OPS.11.1 and OPS.15.1 supply these resource and event constructions.
 
 #### OPS.10.1:4.3 - Build the finite or changing-regime account
 
-For a continuously available single server, first-come service, known arrivals and service durations, construct each start and finish in arrival order:
+For a continuously available single server with first-come service, known arrivals and service durations, put the jobs in arrival order. Resolve ties by the operating rule. If the order is open, compare the permitted orders that can affect the service result. For each chosen order calculate:
 
 ```text
 start[i]  = max(arrival[i], finish[i-1])
@@ -75,11 +75,11 @@ finish[i] = start[i] + service[i]
 wait[i]   = start[i] - arrival[i]
 ```
 
-The initial finish represents the server's remaining occupied time; it is zero for an empty system available at zero. This recurrence obtains the earliest schedule under that fixed policy. It does not choose a better job order.
+Set the initial finish to the time the server becomes free for this list, on the same clock as the arrivals. Starting at zero, use the remaining duration of prior work, or zero if free. This recurrence obtains the earliest schedule under that fixed policy. It does not choose a better job order.
 
 When a job needs an uninterrupted usable interval, replace the proposed start by the first interval that fits its duration and required resources. If work can pause, account for the work completed before each interruption and the permitted restart, including lost setup or recovery. Construct precedence and resource choices explicitly when several activities interact. OPS.10.2 develops this finite schedule, including calendar windows and conditional time reserve. A feasible placement shows that the schedule fits the modeled conditions. Distinguish a search that finds no schedule from a complete valid exclusion of every permitted placement.
 
-For a changing regime, begin with the actual initial state and advance arrivals, completions, failures, returns and control actions using their event rules. A model of continuous aggregate quantities can use fewer variables when amounts and rates are the required outputs: start with the amount left, add what comes in and subtract what goes out over the same interval. Establish how the output rate depends on the work remaining and on available service. Retain any capacity, nonnegativity and delay constraints of that rule. Section 5.3 shows why a proportional outflow and a constant service rate give different completion accounts.
+For a changing regime, begin with the actual initial state and advance arrivals, completions, failures, returns and control actions using their event rules. A model of continuous aggregate quantities can use fewer variables when amounts and rates are the required outputs: start with the amount left, add what comes in and subtract what goes out over the same interval. Establish how the output rate depends on the work remaining and on available service. Retain any capacity, nonnegativity and delay constraints of that rule. Recover how each plotted value was obtained. Does it measure work left in one run or an average across possible runs? For one initially unfinished job with no further arrivals, cancellations, other exits or returns, the unfinished count is one until completion and zero afterwards. Its expectation is therefore the probability of still being unfinished. For a fixed set of several jobs, keep counting each until completion. At the deadline, any miss leaves at least one and at most the whole set unfinished. So the chance of a miss is at most the expected number left, and at least that number divided by the size of the set. Compare those limits with the risk allowed. They can settle the decision even when the exact chance is still open. Match the event counted to the result the recipient can use. Section 5.3 shows why a proportional outflow and a constant service rate give different completion accounts.
 
 A feedback policy can be part of either an event or continuous model. Its requested capacity change must correspond to an obtainable operating change, such as an available shift, machine setting or additional resource.
 
@@ -87,7 +87,7 @@ A feedback policy can be part of either an event or continuous model. Its reques
 
 First establish the modeled regime: arrival process, service order, number of servers, availability, initial transients, return behavior and relevant dependence. Long-run parameters do not describe an arbitrary finite overload merely because their units fit.
 
-For one continuously available first-come server, consider independent, identically distributed interarrival intervals and independent, identically distributed service times, with the two sequences independent. Let `lambda` be the arrival rate, `E[S]` the mean service duration and `rho = lambda * E[S]`. With finite second moments and `rho < 1`, a useful two-moment approximation is:
+For one continuously available first-come server, consider independent, identically distributed interarrival intervals and independent, identically distributed service times, with the two sequences independent. Let `lambda` be the arrival rate, `E[S]` the mean service duration and `rho = lambda * E[S]`. With positive mean interarrival and service times, finite second moments and `rho < 1`, a useful two-moment approximation is:
 
 ```text
 mean queue wait ≈ ((ca² + cs²) / 2) * rho / (1-rho) * E[S]
@@ -118,7 +118,7 @@ For each alternative, change how the model represents the work each job takes, r
 
 Compare the relevant results separately: completion, waiting, resource demand, cost, burden and recovery. Use the existing finite-comparison or portfolio methods when these consequences compete. A faster nominal operation can lose to a more predictable one on mean residence, yet remain preferable at another arrival rate or cost.
 
-Distinguish waiting moved before admission from service made faster by reduced interference. The first can improve an internal measure without earlier delivery; the second needs the changed service mechanism in the model. Return the result to admission, release/protection or commitments together with the conditions that can change it. A modeled resource does not establish that it has been provided or authorized.
+Distinguish waiting moved before admission from service made faster by reduced interference. The first can improve an internal measure without earlier delivery; the second needs the changed service mechanism in the model. When admission, release, protection or a commitment depends on this result, give its user the conclusion and what could change it. A modeled resource does not establish that it has been provided or authorized.
 
 Give the estimate, comparison, bound or feasibility finding the recipient needs. If you cannot establish it, state what remains unresolved and why. Reopen the affected calculation when arrivals, mix, service, access, dependence or the requested service criterion changes.
 
@@ -190,7 +190,7 @@ A familiar formula can survive after its regime disappears. Reconstruct the chan
 4. Does a continuing-regime calculation retain its arrival, service, dependence and stability premises?
 5. Is the probability or bound supported under the permitted dependence, and a protective bound from its stated disturbance family?
 6. Does the comparison distinguish a changed service mechanism from a changed measurement boundary?
-7. Can admission, protection or commitment use the result and identify what would reopen it?
+7. Does the calculation answer the service question within its stated limits? Can anyone relying on it for admission, protection or a commitment tell when to revisit it?
 
 **Recognition and assurance.** A reproducible conditional calculation is a model result. For reliance on actual service, establish the resource availability and input assumptions on which the service claim or decision depends, at the assurance level the work requires. Missing information may leave a probability unknown while a resource bound still settles the decision.
 
@@ -198,7 +198,7 @@ A familiar formula can survive after its regime disappears. Reconstruct the chan
 
 | Tempting move | Consequence | Repair |
 | --- | --- | --- |
-| Replace the utilization factor by the busy fraction alone. | The rise in waiting near saturation disappears from the mean calculation. | Retain `rho/(1-rho)` with the selected model's premises. |
+| In the mean-wait formula in §4.4 replace the saturation factor by the busy fraction alone. | The rise in waiting near saturation disappears from the mean calculation. | Retain `rho/(1-rho)` in that formula when its assumptions hold. Rebuild the calculation if they fail. |
 | Put mean durations into one schedule and report its deadline as assured. | Different uncertain paths collapse into an unrepresentative outcome. | Apply the operating rule to the joint possibilities, using only information available at each choice. Check the event in question, such as delivery of all the orders by the deadline. Use the joint probabilities for a probability claim or a sufficient bound when it settles the question (§§4.5, 5.2). |
 | Deduct interruption time after already including it in effective service. | The same capacity loss is counted twice. | Choose a consistent service/availability representation. |
 | Apply the old one-server model after pooling resources or changing service dependence. | The mathematical account no longer describes the proposal. | Reconstruct the affected service mechanism before comparing its result. |

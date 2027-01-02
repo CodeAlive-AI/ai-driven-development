@@ -48,7 +48,7 @@ For example, proving that a claimant has an effective assignment does not prove 
 
 #### ADM.7:4.2 - Match available evidence to the claim
 
-Use an applicable existing result when it suffices. Carry out any prescribed check. Before commissioning an additional one, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns this person, expense, grant or provider attempt.
+Use an applicable existing result when it suffices. Carry out any prescribed check. Before commissioning an additional one, establish what evidence is missing. Identify the actual subject, source, criterion, relevant time and stated limitations. Establish enough correspondence to know that the result concerns the participant, expense, grant or provider attempt at issue. To rule out an effect, establish which attempts or routes could have produced it and whether the evidence excludes it across them. If you will rely on its continued absence, check what could still take effect before, alongside or after the proposed action, for as long as a later effect could matter (§5.1, ADM.10 §4.4).
 
 Distinguish the source's identity from the truth of its content. A signed record can support an origin claim while leaving scope, effective date or substantive correctness disputed. [FPF A.10][A10] supplies source recovery and bounded reliance when that account needs to remain inspectable; it does not perform the domain check.
 
@@ -110,13 +110,13 @@ These cases require different next actions despite each sometimes being displaye
 
 Available data and automated scores can dominate the question even when they concern convenient proxies. Start with the actual claim and inspect what the selected check can establish.
 
-The pattern assumes access to applicable criteria and qualified sources. It cannot infer those from institutional prestige, a familiar interface or an applicant's ability to produce more documents. Collect further information only for a consequential gap in the claim or its use, under the applicable information rules.
+The pattern assumes access to applicable criteria and qualified sources. It cannot infer those from institutional prestige, a familiar interface or an applicant's ability to produce more documents. Follow the applicable information rules. Obtain what a prescribed check requires (§4.2). Otherwise collect further information only to resolve a consequential gap in the claim or its use.
 
 ### ADM.7:7 - Conformance Checklist
 
-**Recognition.** A reader can recover the claim, intended use, applicable criterion, subject correspondence and substantive outcome. Existing adequate evidence has an explicit scope of reuse.
+**Recognition.** Trace the claim from its intended use and criterion to the subject the evidence actually covers and the outcome it supports. Identify the scope for reuse.
 
-**Assurance for reliance.** Examine the actual source and check for this claim. Use applicable results for the substitution, timing or unavailability cases that bear on reliance. Exercise an unresolved case when its result is needed. Confirm that each produces the correct limitation or next action under the rule. Use the qualified domain procedure for consequential correctness; a well-filled evidence table alone cannot establish it.
+**Assurance for reliance.** Examine the actual source and check for this claim. For a change of subject or time, check whether the same evidence still supports the claim. If the check is unavailable, derive the response from the rule for missing evidence. Identify any fact or decision it leaves open. Carry out prescribed checks. Use the qualified domain procedure for consequential correctness; a well-filled evidence table alone cannot establish it.
 
 ### ADM.7:8 - Common Anti-Patterns and How to Avoid Them
 

@@ -7,11 +7,11 @@
 
 **Use this when** a strategic practitioner must choose, retain, adapt or retire a way of doing strategic work, or when later users cannot recover which method variant fits their situation and what supports that judgement.
 
-A team runs a large scenario workshop after an established constraint has settled eligibility. Another uses one forecast even though different plausible futures reverse its preference. A later practitioner finds an old comparison but cannot tell which assumptions, participants or permissions made it applicable. In each situation, examine the choice of technique, the instructions and support available for using it, and the grounds that earlier users preserved.
+Check whether the technique can distinguish the answers still open, what it takes to use it and which grounds a later user can recover. An answer may already follow from a constraint, or it may depend on how circumstances develop (§§5.1, 5.3).
 
 A strategic-method repertoire holds reusable ways of framing questions, generating and comparing options, committing to a course and reconsidering it. Distinguish the way of working from its description, the techniques or tools that support it and a particular occasion when someone used it.
 
-Distinguish the repertoire from the subject’s way of obtaining its contribution. SensorCo can use STR.6 to develop a way to explain inspection errors. Use this method to examine whether the team’s search routine can find credible ways to deliver that explanation. If the contribution itself remains open, STR.5 helps establish it. Delivering a diagnosis to a customer still requires the service work.
+If the contribution itself remains open, STR.5 helps establish it. STR.6 helps develop ways to obtain it. Use STR.13 to judge how well a search or comparison method serves that strategic work. Choosing a way to provide something still leaves the work of providing it.
 
 Return the supported choice or repertoire entry, with grounds that a later practitioner can use to judge whether it applies. Keeping the current method can settle the question.
 
@@ -44,7 +44,7 @@ Start with the strategic work for which someone needs a method. Use C.11.MV when
 
 State the strategic question, its horizon and the first result needed. It might be a defined problem, futures that distinguish the serious options, comparable options, a sufficient cost comparison or grounds to stop. For a decision, identify who can make it and by when. Use the uncertainty, stakes, available capability and support, and constraints that bear on the method.
 
-Try obtaining that result with what the team has, or trace an earlier attempt. Compare what each step supplied with what the next one needed. Locate any obstacle before proposing a new method. The team may lack a way to construct alternatives, an intelligible instruction or access to a qualified cost estimate. A description can clarify an operation. The customer’s permission and the shared capacity have to be established on their own grounds when the work requires them.
+Try obtaining that result with what the team has, or trace an earlier attempt. Compare what each step supplied with what the next one needed. Locate any obstacle. Even if the current method works, ask which new question, saving or choice another method might make possible. Compare that gain with the work of acquiring and maintaining it (§4.2). The team may lack a way to construct alternatives, an intelligible instruction or access to a qualified cost estimate. A description can clarify an operation. The customer’s permission and the shared capacity have to be established on their own grounds when the work requires them.
 
 Where a method is already in use, recover its operations, entry and stopping conditions and the grounds for using it. A working note may contain enough to answer the question.
 
@@ -67,7 +67,7 @@ Use the comparison to recommend keeping, revising, replacing, branching or endin
 
 #### STR.13:4.3 - Change the right thing
 
-Take the same strategic question before and after the proposed change, using the instructions or what you can recover of the work (§4.1). Include an early stop where one is allowed. Compare what each way requires or permits. Check separately what practitioners can do with the instructions and help available. A new order for applying decision rules may alter the reusable method. A clearer instruction may describe the same rule. Compare the operations, their dependencies and their entry and stopping conditions, as well as the description, representation or support that a practitioner would use.
+Take the same strategic question before and after the proposed change, using the instructions or what you can recover of the work (§4.1). Include an early stop where one is allowed. Compare what each way requires or permits. For each version, start with the information, skills and help available in the intended use. Derive the steps and grounds for a permitted result or stop. When comparing explanations, what can practitioners derive from the general account? What, if anything, does the illustration add? In a calculation, what do the quantities count, which can vary together and which choice must stay fixed? Follow the result into the next comparison, leaving out anything the instructions allow the practitioner to discard. Where practitioners must devise and justify their own alternatives, can they still do so with the same preparation and permitted help (for a mathematical method see [C.47 §4](../../../sections/09-part-c---kernel-extension-specifications/155-c-47---explain-a-mathematical-method-in-natural-language.md#c474---solution))? Can they keep all promised choices available together until each decision is due? Look also for an unsupported action the revision now appears to allow. If the instructions leave a step open, check what other available means could supply it. A new order for applying decision rules may alter the reusable method. A clearer instruction may describe the same rule. Compare the operations, their dependencies and their entry and stopping conditions, as well as the description, representation or support that a practitioner would use.
 
 For a proposed variant, identify the earlier way or its description, the changes and their reason, the features retained and the intended situations. Determine which earlier evidence still applies and where the changed way lacks support. An entry that identifies the proposal and this basis can complete the maintenance task.
 
@@ -75,7 +75,7 @@ When later users need an identified FPF U.Method, use A.3.1.MV’s independent a
 
 When the method stays the same, identify the affected description, support or use, the claim or edition concerned and the repair needed. If an instruction was ambiguous, revise it and inspect the uses that relied on it.
 
-Use the relevant Core construction or qualification method if the question concerns how to build the method, whether its operations fit together or whether it can be used under the proposed conditions. A suitable existing result may settle that question. Section 4.2 compares practical worth.
+At a gap in the strategic work, use C.39 §4.3 to look for an operation that could supply what is missing. For a proposed combination, trace what each operation produces to what the others need (B.1.5.CM). For fit, check which conditions of use hold here (A.3.1.FT). Reuse adequate results. Section 4.2 compares practical worth.
 
 #### STR.13:4.4 - Preserve a repertoire that supports the next use
 
@@ -119,11 +119,11 @@ The board has authorized four preparation days. If a stronger comparison exceeds
 
 #### STR.13:5.2 - A wording repair and a candidate branch
 
-A strategy note says “approve the portfolio” where the established method distinguishes retaining a shortlist from authorizing joint work. Readers repeatedly use the shortlist as an allocation. The maintainer names the intended result in the instruction and checks how readers now use it. Find who acted on the shortlist and return unsupported allocations to the decision holder. The method and its allocation rule remain the same.
+A strategy note says “approve the portfolio” where the established method distinguishes retaining a shortlist from authorizing joint work. Readers repeatedly use the shortlist as an allocation. The maintainer writes “Retain these alternatives for later choice. For work assignments, check the separate authority in force, including any standing terms and the event that triggers them.” With the shortlist alone, a planner can keep the proposals in consideration. With an applicable allocation already in force, the planner can still act within it. Find who acted on the shortlist and return unsupported allocations to the decision holder. The method and its allocation rule remain the same.
 
 The team also proposes changing a routine that starts every direction inquiry with a full scenario workshop. Under the proposed branch, practitioners check decisive eligibility constraints first and use scenarios when they can distinguish the remaining choices. Record this change of order, the operations retained, its intended situations and limits.
 
-The wording repair can be assessed by what readers now recover. A later use of the proposed branch can show what happened under that team’s conditions. A claim that it works for a different team, decision or allocation of authority needs grounds for that transfer.
+The wording now gives the planner grounds to retain alternatives and directs them to the authority for any allocation. To find out whether unsupported allocations continued, check later assignments against the decisions in force. A later use of the proposed branch can show what happened under that team’s conditions. A claim that it works for a different team, decision or allocation of authority needs grounds for that transfer.
 
 #### STR.13:5.3 - Retrieve the reason, not just the old answer
 
@@ -144,7 +144,7 @@ A polished description can also hide weak transfer evidence. Preserve candidate 
 - Result, uncertainty, burden, capability, support, authority and reversibility inform comparison.
 - Observations, estimates, contribution and causal claims retain their different reach.
 - A semantic variant is separated from description, support and local Work changes.
-- A later practitioner can retrieve the reason for retaining an entry and judge whether it applies.
+- Starting with the problem as a later practitioner would know it, follow the available references or search terms to the entry, its grounds and the conditions to compare with the new use (§4.4).
 - Candidate status and evidence remain bound to the method or candidate and the conditions they concern.
 - A refresh identifies affected uses and preserves the grounds for independently adequate entries.
 - A justified keep, bounded repertoire result or stop can complete the question.
@@ -153,7 +153,7 @@ A polished description can also hide weak transfer evidence. Preserve candidate 
 
 **Annual method replacement.** A date or trend substitutes for a receiving problem. Retain an adequate method until a material choice warrants comparison.
 
-**More analysis is always better.** A workshop continues after a sufficient constraint settles the decision. Compare attainable decision benefit with its full burden.
+**More analysis is always better.** Once a constraint settles eligibility, check which conclusions or grounds are still needed. Weigh what further discretionary analysis could add against its full burden (§4.2).
 
 **New template, new Method.** A wording or layout revision creates false variants. Before declaring a new variant, compare what practitioners using each version are supposed to do, when they may stop and on what grounds (§4.3).
 

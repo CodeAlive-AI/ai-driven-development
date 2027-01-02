@@ -77,11 +77,11 @@ A disliked recommendation can invite a search for a disqualifying motive. A fami
 
 ### CGOV.6:7 - Conformance Checklist
 
-Can the receiver identify the matter, participant, contribution, duty and relevant interest? Does the rule used answer this participation or reporting question? Are established facts, uncertain concerns and allegations distinguished? Are the necessary safeguards and their actual performance kept separate? Does additional inquiry have a defined contribution and an attainable scope?
+For this matter, show from the available evidence how the participant’s other interest or duty could affect the contribution in question, or where that connection remains unproved. Does the rule used answer this participation or reporting question? Are established facts, uncertain concerns and allegations distinguished? Are the necessary safeguards and their actual performance kept separate? Does additional inquiry have a defined contribution and an attainable scope?
 
 ### CGOV.6:8 - Common Anti-Patterns and How to Avoid Them
 
-- **Disagreement is treated as disqualification.** Identify the relevant duty, interest and influence or return to comparison of preferences.
+- Disagreement is treated as disqualification. Identify the relevant duty and any other interest or duty that could affect the contribution. Apply the participation rule. A difference in preferences alone leaves the merits to compare.
 - **A conflict is ignored until misconduct is proven.** Apply the preventive rule to the relation it governs.
 - **Disclosure is treated as curing every conflict.** Check which other conditions the applicable rule retains.
 - **One related-party definition is used for every purpose.** Recover the definition and threshold for the present use.

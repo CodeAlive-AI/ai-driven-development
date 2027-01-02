@@ -56,9 +56,7 @@ primary subject of this brief. Identify any other undertaking whose result or us
 
 At the scale the brief concerns, ask whether the outcome depends on how parts are organized or used together. Follow those relations as far as they can change what the recipient must explain, design or do. A brief confined to one event can stop at that event. Two briefs about the same performance might concern a player’s entrance or how the ensemble keeps its shared entrance while the player varies a phrase. Where possible hold the player’s part fixed and vary the others. If they must change together, trace why. A new tempo may change everyone’s preparation time. Compare feasible versions and keep the shared constraint in the brief. If the answer changes, include the relation that accounts for the change. At the chosen scale decide what the model must distinguish. The sounding order can suffice to describe the entrance. To design how the players find it, the model may also have to show which cue each can perceive in time. Follow a contribution from another practice as far as the commission needs it.
 
-A festival project may change the system that produces one event while investigating whether its curation
-and teaching support development of a style. Results from that event concern the specified
-occasion. A claim about the whole series or the style needs evidence at the corresponding scale.
+A finding about one occasion supports a claim about a series or a style only to the extent that the evidence covers that claim. An earlier activity can use up an opportunity the later work needs. Trace what each participant will have done by then. If the assessment needs a first encounter, check that one will still be possible on the agreed terms (§4.1).
 
 For an engineered system, use an existing suitable engineering result or obtain the one
 the project still needs. The table locates the corresponding systems engineering methods.
@@ -101,7 +99,7 @@ where their conditions match. A proposal can answer a design brief before that w
 
 Identify what the project must preserve and what it may vary. Rhythm, timing, sound, movement
 quality, partner response, form, improvisational freedom, instrument relations, participation,
-social function, authorship, lineage or another characteristic may matter differently to different projects. Take a response or experience the brief requires and trace what makes it possible. Try substituting another figure or instrument in the plan or in performance. For a cue that disappears, look for a motion or sound another part could supply in time. Check what the change would let the partner or listener do and which commitments it might break.
+social function, authorship, lineage or another characteristic may matter differently to different projects. Take a response, experience or other result the brief calls for and trace what makes it possible. Try changing one contribution within the brief, together with any others that must change with it. If two performers can vary their parts independently, can their choices together use up the same time or space? For a promise to honour every choice, include every permitted combination or find a limit that covers them all. Check what the performers must leave open for each other when they prepare (MDPE.3 §2.6). If the result would be lost, look for another way to supply the missing contribution in time. Check what the performers and recipients could still do, and which commitments each version respects.
 
 Holding one version fixed can prevent the variation a living practice requires. Broad variation
 can also erase the distinction the project seeks to retain. Use MDPE.12 to examine an
@@ -128,7 +126,7 @@ When recognition matters to the brief, specify who is expected to distinguish or
 and what could show whether they do so or the brief needs to change. A label, press notice, official listing or favourable response can document
 that particular occurrence. A claim about recognition by other participants needs evidence from the intended use.
 
-The brief is usable when its intended recipients can identify what is proposed or promised, what would satisfy it and which limits apply. When a new commitment is needed, establish who can make or decline it. Reconsider the affected part if representative
+Use the brief and the terms available to each recipient to distinguish proposals from promises. For each proposed or promised result, work out what would fulfil it and which limits apply. If two readings would let the same work pass on different grounds, or disagree on whether it suffices, make the intended grounds explicit or take the difference back to the parties. When a new commitment is needed, establish who can make or decline it. Reconsider the affected part if representative
 work, participant response, feasibility, authority, safety, recognition, cost or another relied-on condition changes.
 
 ### MDPE.1:3 - First Useful Result
@@ -224,7 +222,7 @@ MDPE.1 if an unresolved question about the work, a repeatable practice or a new 
 
 | Check | Failure it prevents | Repair |
 | --- | --- | --- |
-| Subject, scale and model | A project names the right subject but funds work on a different whole or leaves out a consequential relation. | Can the recipient identify what can change, which parts or related practices the conclusion depends on, and what the model has to distinguish to settle the commission? A question about one passage can end with that passage. |
+| Subject, scale and model | A project names the right subject but funds work on a different whole or leaves out a consequential relation. | Trace the promised result to the parts or related practices it needs. Vary a contribution and any others tied to it. Check also the combinations the brief lets performers choose for themselves (§2.4). If this can change the answer or its grounds, show where the brief lets the recipient tell the versions apart (§2.1). A question about one passage can end with that passage. |
 | Linked subjects retain their identities | A result for one subject is taken to settle another undertaking, or a shared condition is overlooked. | State each intended result and establish how a contribution or a shared condition affects the work. |
 | Proposal and realization | The brief is cited as evidence that its proposal has been implemented. | State what it specifies and use the appropriate evidence for any claimed delivery or use. |
 | Preservation and variation are explicit | The project either freezes a practice or erases its distinction. | State what must survive and what may change for the receiving use. |

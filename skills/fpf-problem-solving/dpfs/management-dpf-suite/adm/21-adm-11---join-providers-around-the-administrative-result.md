@@ -8,7 +8,7 @@
 
 Use this pattern when you need to establish, assess or repair how several providers together supply an administrative condition to its recipient. A new colleague may have an appointment, identity confirmation and an access approval while still being unable to use the required archive.
 
-Start where one provider depends on another. What does the receiver need for its next action, and which contribution is available? Identify the working connection and any responsibility for recovery. If the service cannot yet deliver, identify the missing contribution or undertaking and, where known, who can provide it.
+If you still need to find the providers, work back from what the recipient must be able to do (§4.1). Where one provider depends on another, follow the handoff. What does the receiver need for its next action, and which contribution is available? Identify the working connection and any responsibility for recovery. If the service cannot yet deliver, identify the missing contribution or undertaking and, where known, who can provide it.
 
 Use an adequate existing connection directly. If you need to compare complete ways to supply the administrative result, take the provider conditions and gaps to [FPF C.38](../../../sections/09-part-c---kernel-extension-specifications/104-c-38---construct-comparable-ways-to-obtain-one-result.md) as described in §4.5. Use [SYSE.24][SYSE] if the project must choose how to obtain a supporting engineering result.
 
@@ -50,7 +50,7 @@ If nobody has undertaken to resolve a combined-service failure, identify the mis
 
 At a consequential join, state the receiving action and the input it can use. Match the input to the intended participant, case, resource, configuration and effective conditions where those distinctions matter.
 
-Use the next-action readiness rule in [OPS.8][OPS]. An identity check can begin when its required information, capable checker and permission are available; the identity result is an output of that action. The later grant decision may need that result. Requiring the final grant before the check would create a false circular dependency.
+Use the next-action readiness rule in [OPS.8][OPS]. Ask what must already be available to start the action and which result the action itself will supply (§5.1). Do not make a later decision that needs this result a prerequisite for obtaining it.
 
 Read the local completion notice to see what it confirms. Check whether the receiver has the evidence, decision, resource or actual condition needed next. Retain legitimate participant descriptions and use ADM.4 or SIE when their correspondence is unresolved.
 
@@ -64,7 +64,7 @@ Distinguish transferred work from transferred responsibility. A provider may fin
 
 #### ADM.11:4.4 - Arrange continuity and recovery where failure matters
 
-Identify the failure that can defeat the combined result: a missing specialist answer, invalid scope, delayed provider, lost correspondence or uncertain earlier effect. Establish what the next action needs and who can supply it with the required competence, authority and timing. Several providers can resolve a failure together when each receives the contribution they need. Use existing assignments and obtain any missing one from its holder.
+Identify the failure that can defeat the combined result: a missing specialist answer, invalid scope, delayed provider, lost correspondence or uncertain earlier effect. Establish what the next action needs and who can supply it with the required competence, authority and timing. If several providers depend on one another, start with the contributions already available. Which authorised repair can now proceed? Add the results it will actually supply in time, charge the resources it takes and reconsider what comes next. Where every route waits for a result that only a later step could supply, arrange another starting contribution or report the gap. Use existing assignments and obtain any missing one from its holder.
 
 Keep completed contributions available within the conditions they still meet. Independent work can proceed under its own permission, as when a price inquiry is ready while booking authority is pending.
 
@@ -74,7 +74,7 @@ If an earlier effect is uncertain, use ADM.9–ADM.10 to identify what the avail
 
 #### ADM.11:4.5 - Establish what the connection supports
 
-Terms and capacity can settle feasibility. Trace the handoff where the connection is uncertain. To assess whether the receiving provider can identify the next action, examine their choice with the intended help. Reuse an earlier check if it covers that choice. Examine a failing connection when its handling matters. For a deadline, establish when access became usable. A supported latest time can settle that question. For continuous access, check when the grant, account, resource and means of access each became and remained usable. Compare their common coverage with the whole promised interval, allowing for outages and any permitted alternative channels. One successful use leaves other times open. A claim that timely service can be promised in future cases uses the terms and feasible responses established above. Timely configuration and continuing availability can establish readiness even if first use came later. If use itself was promised, establish the required use at the relevant time. The recipient’s account may supply either result under the appropriate conditions.
+Terms and capacity can settle feasibility. Trace the handoff where the connection is uncertain. To check what the receiving provider can work out, derive the next action or available options from the terms, information, skills and help available then (§4.4). Follow any failure that matters through recovery. For a judgement about what providers actually recognise or do, use evidence of their choices with that help. Reuse an earlier check within its scope. For provision by a deadline, it can suffice to show that the recipient will have an opportunity to use the service by then. If the bound on the opening time coincides with the deadline, check whether access will already be usable and whether the terms count that instant. For continuous provision, find when all the contributions needed together for each permitted way of providing the service are usable. Check whether a feasible continuation covers the promised interval, including any interruption while switching between them. One successful use leaves other times open (§5.1). A claim that timely service can be promised in future cases uses the terms and feasible responses established above. Timely configuration and continuing availability can establish readiness even if first use came later. If use itself was promised, establish the required use at the relevant time. The recipient’s account may supply either result under the appropriate conditions.
 
 A bounded operational trial can establish actual transfer, performance and use under its observed conditions. A reliability claim needs evidence covering the providers and conditions to which it applies.
 
@@ -90,7 +90,7 @@ The appointment office supplies a decision effective on 1 October. The identity 
 
 The first three contributions are adequate within their stated conditions. The missing input is the correspondence between M and the account that will actually read D. The coordinator sends the bounded mapping question to the assigned access provider, which can recover the account binding through its authorized directory procedure.
 
-After establishing that binding, the archive provider configures the permitted account. At 09:55 on 2 October Mira opens D with that account, establishing access by 10:00. An opening observed only at 10:20 would establish access by 10:20. It could also support the earlier deadline if records established that the usable configuration and other necessary conditions already held at 10:00. The original appointment, identity result and grant remain applicable to Mira and D.
+After establishing that binding, the archive provider configures the permitted account. At 09:55 on 2 October Mira opens D with that account, establishing access by 10:00. An opening observed only at 10:20 would establish access by 10:20. It could also support the earlier deadline if records established that the usable configuration and other necessary conditions already held at 10:00. The original appointment, identity result and grant remain applicable to Mira and D. For continuous access, check when the grant, account, resource and means of access were usable together, allowing for outages and any permitted alternative channels.
 
 | Join | What the receiver actually uses |
 | --- | --- |

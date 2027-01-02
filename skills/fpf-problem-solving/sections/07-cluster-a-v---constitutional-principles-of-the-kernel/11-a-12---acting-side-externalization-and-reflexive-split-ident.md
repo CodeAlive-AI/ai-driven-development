@@ -17,7 +17,7 @@ Typical moments:
 - "the system verifies that its own change succeeded";
 - "the lathe makes the workpiece, therefore the workpiece is part of the lathe during manufacturing".
 
-**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. For an attribution, work back from the affected subject. What could have reached it and produced that response? If an actor is proposed, trace the contribution from that end too. Check which actions took place and what connects them to the response (§§4.1–4.2). In the robot case below that question leads from the sensor suite to the calibration controller. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
+**First useful move.** Identify the subject that may have changed and what you need to establish about it. Observations of the same subject before and after can establish a change while its cause remains open. For an attribution, work back from the affected subject. What could have reached it and produced that response? If an actor is proposed, trace the contribution from that end too. Check which actions took place and what connects them to the response (§§4.1–4.2). One System can act on its own state. Look for distinct internal parts only if the question needs that explanation (§4.2). The robot in §5.1 illustrates both scales. Keep ordinary wording when the answer is clear. Use §4.1 for a precise account of a System, change, Work or evidence claim.
 
 **What goes wrong if missed.** A controller and controlled part can collapse into one object, an automated publication update can hide its performer, and the performer’s output can be mistaken for sufficient evidence of success. Changing another holon can also be mistaken for containing it.
 
@@ -143,7 +143,7 @@ A temporal phase, system-role assignment, parthood occurrence, software-module d
 The minimal rule is:
 
 ```text
-actingPartOrSubsystemRef != changedPartOrSubsystemRef
+entity identified by actingPartOrSubsystemRef != entity identified by changedPartOrSubsystemRef
 ```
 
 for a Reflexive Split into two internal parts. A claim about what one continuing whole does to change its own condition can remain at that whole’s scale when the internal distinction does no work for the answer.
@@ -154,7 +154,7 @@ An updater installing a poor setting can satisfy Reflexive Split; whether the up
 
 #### A.12:4.3 - Episteme And Publication Cases
 
-If a source says "the document updates itself", identify the acting participant and decide which changed-object reading the claim needs:
+For a claim such as “the document updates itself”, trace the update to its performer as far as the evidence allows. What would have to be different for the claim to hold? Compare what the carrier yields, what the reader can infer and which publication or other relation holds before and after. Check each relevant reading separately.
 
 - **Carrier-change reading.** One exact publication file, representation carrier, or source-record carrier continues through a separately grounded change under its direct carrier identity rule. It may fill `changedSubjectRef` as that exact carrier, not as a `U.Holon` merely by carrier form; use A.3.4 only when the bounded change of that same referent is independently admitted.
 - **Episteme-edition reading.** Changed claim content identifies another episteme, with the predecessor, successor, and exact edition relation governed separately. Do not call it transformation of one unchanged episteme.
@@ -225,7 +225,7 @@ ActingSideExternalization@DocumentBuild:
 
 ```
 
-A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents.
+A.10 governs source recovery and bounded reliance on the build log for the following carrier-history claims; A.7 keeps the carrier distinct from the episteme it presents. Here continuity is given. To infer it from a silent log, first establish that every replacement the identity rule excludes would have been detected, recorded and reported for this file throughout the build (A.10 §4.6b). Check where each write went and whether the same file object still existed when the build closed.
 
 Before the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-26)` obtains. CrossReferenceExpression-26 is the independently identified ordered text containing the stale link addresses. During the boundary, the same open file object remains in place while its link-address state is rewritten; the build log records no replacement event. After the boundary, `PublicationExpressionBearingRelation(PublicationFile-17, CrossReferenceExpression-27)` obtains; the changed address strings identify another ordered-text expression.
 
@@ -288,7 +288,7 @@ This explanatory claim does not supply an occurrence identity for `holonBoundary
 
 | Anti-pattern | Symptom | Repair |
 | --- | --- | --- |
-| Self-action literalism | "The system fixed itself" is accepted as one undivided claim. | Identify the acting and changed participants. Use `ReflexiveSplit@Context` only when §4.2’s two-entity-part and one-holon conditions hold. |
+| Self-action literalism | "The system fixed itself" is accepted as one undivided claim. | Establish the change and the contribution separately. The same System can occupy both positions. Use `ReflexiveSplit@Context` only when §4.2’s two-entity-part and one-holon conditions hold. |
 | Transformer kind inflation | The acting side is modeled as `U.Transformer`, as a special system kind, or as a provisional phrase placed in a `U.System` slot. | When System recognition is needed, retain the `U.Entity` and A.1 disposition or blocker until `actingSystemRef` can identify that same entity as a System. Add a local `TransformerSystemRole` classification only after A.2/C.3 establishes the system-role kind from its system-candidate domain, work-facing membership distinction, member/non-member boundary and continuity rule. Add participation or assignment only when that relation is claimed. |
 | Boundary as object by word | Boundary or interaction words become durable root objects. | Identify the relation actually claimed: holon delimitation, boundary crossing, transformation, signaling, evidence, source use or publication use. Apply its defining or testing rule; §4.1 gives the condition for recovering an identity-bearing ClaimGraph. |
 | Work success by action | Because a system acted, the work is treated as successful. | Check performed Work under A.15.1 and success under the subject criterion, with evidence for each. |
@@ -320,8 +320,8 @@ The acting/changed distinction helps trace an internal control loop, locate the 
 | Source or practice | Contribution to the distinction | FPF use |
 | --- | --- | --- |
 | Control practice | Distinguishing controller, controlled object, feedback and plant structure helps inspect regulation. | Use Reflexive Split for internal regulation when the two-entity-part and one-holon conditions hold. |
-| [Constructor theory: introductory account](https://www.constructortheory.org/what-is-constructor-theory/) | A substrate undergoes a specified possible task; a constructor retains the capacity to perform the task again. | Keep the changed substrate and proposed acting entity distinct. FPF separately requires A.1 for a System claim and A.3.4 for a bounded change claim. |
-| Assurance and evidence practice | A produced result and evidence supporting a claim about it are different objects. | Use A.10 for the claim’s evidence and provenance; use B.3 when an assurance conclusion is requested. |
+| [Constructor theory: introductory account](https://www.constructortheory.org/what-is-constructor-theory/) | A substrate undergoes a specified possible task; a constructor retains the capacity to perform the task again. | Identify the actor and the affected entity. They may coincide at this scale. A Reflexive Split requires distinct parts (§4.2). FPF separately requires A.1 for a System claim and A.3.4 for a bounded change claim. |
+| Assurance and evidence practice | Producing a result leaves open which claims about it the result itself can support. Apply the evidence rule for the particular claim. | Use A.10 for the claim’s evidence and provenance. Use B.3 when an assurance conclusion is requested. |
 | Software and automation practice | An automated-update sentence can hide the distinction between the executing entity, script and changed object. | Identify the acting entity and apply A.1 before calling it a System. Apply A.3.2 before treating the script as a MethodDescription; keep change, Work and evidence claims separate. |
 
 ### A.12:11 - Relations

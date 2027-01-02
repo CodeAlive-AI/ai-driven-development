@@ -52,7 +52,7 @@ State which questions the proposed arrangement can decide, which remain local an
 
 Obtain the current basis for relevant decision rights: an applicable agreement, an appointment under an established rule, members' adopted constitution, a resource owner's permission or an institutional decision. Check the subject, scope, holder and effective term against the proposed use. A former office holder may still have knowledge while lacking a current decision right.
 
-Compare the stated arrangement with what people actually do and can obtain. OCE.2 supplies that recovery where the formal account is inadequate. Separate missing authority from missing access, an unavailable executor or disagreement with an otherwise valid decision.
+Compare the stated arrangement with what each participant actually does and can obtain. OCE.2 supplies that recovery where the formal account is inadequate. Separate missing authority from missing access, an unavailable executor or disagreement with an otherwise valid decision.
 
 Where no common mandate exists, identify who can enter a limited agreement about their own participation and contributions. Invite them to construct that agreement, stating who is included and what it will govern. A founding group can organise the activity of those who join on that basis; it cannot bind a wider population merely by claiming to speak for it.
 
@@ -65,7 +65,7 @@ Compare workable alternatives, including an adequate existing arrangement. Choos
 | Form | Construction needed | Useful boundary |
 | --- | --- | --- |
 | Consultation followed by an authorised organiser's decision. | State what input is wanted, when it can affect the choice, who decides and how the result will be explained. | Suitable where that organiser already has the decision right. Participants are giving input, not casting a binding ballot. |
-| Direct decision by the eligible participants. | Define eligibility, access to the proposal, discussion and the rule for reaching a result. | Useful when the relevant people can take part and bear the decision work; a busy meeting alone does not define the electorate. |
+| Direct decision by the eligible participants. | Define eligibility, access to the proposal, discussion and the rule for reaching a result. | Useful when eligible participants can take part and bear the decision work; a busy meeting alone does not define the electorate. |
 | Representatives with bounded mandates. | Establish who selects each representative, what they may decide, how they obtain views and return reasons, and how they can be replaced. | Useful where direct participation is burdensome or distinct groups need a continuing voice. |
 | Local autonomy with a limited common body. | Assign local subjects, common subjects and the route for questions affecting more than one group. | Useful when local groups can act independently except for named shared commitments or constraints. |
 
@@ -73,7 +73,7 @@ These forms can be combined. For example, local groups may select representative
 
 For each serious option, follow one ordinary question from proposal through information, discussion, decision, execution and return. Then follow a dispute, including a dispute involving the decision-maker. Identify who performs each step, what time and support they need to do it, and what happens if they cannot act.
 
-Compare the costs of the complete alternatives. Broad participation may improve the available account but require time and accessible preparation. Delegation can reduce repeated decision work while requiring explanation and a way to replace the delegate. Select these trade-offs from the local question; neither concentration nor distribution has a universal advantage.
+Ask who would still bring an unwelcome fact or propose a different course under each arrangement. Work back from when that contribution could still change the proposal or its adoption. Would they still have reason and means to investigate the matter, raise it and reach those making the choice? Account for lost proposals and evidence as well as the costs of the complete alternatives. Broad participation may improve the available account but require time and accessible preparation. Delegation can reduce repeated decision work while requiring explanation and a way to replace the delegate. Select these trade-offs from the local question; neither concentration nor distribution has a universal advantage.
 
 #### CB.13:4.4 - Make representation and local autonomy usable
 
@@ -89,7 +89,7 @@ For local autonomy, state the decisions retained by each group and the specific 
 
 #### CB.13:4.5 - Define a decision and challenge method people can perform
 
-For each kind of decision, take the rights and limits from §4.2 and the proposed division of work from §§4.3–4.4. Walk through an ordinary proposal and a challenge to the person deciding it. Where a step has no one to perform it, seek a willing participant with the time, access and authority it takes, or revise the proposal. Use these questions to check the result:
+For each kind of decision, take the rights and limits from §4.2 and the proposed division of work from §§4.3–4.4. Trace an ordinary proposal and a challenge to whoever decides it. For a collective decision, follow the members’ actions through the rule that gives the group its answer. If a member acts through a delegate, whose vote counts? Which choices may the delegate make, and what happens if instructions arrive too late? Where a step has no one to perform it, seek a willing participant with the time, access and authority it takes, or revise the proposal. Use these questions to check the result:
 
 - Who can propose a matter and receive the relevant information?
 - Who must have a chance to contribute before the choice, and through what accessible route?
@@ -97,11 +97,11 @@ For each kind of decision, take the rights and limits from §4.2 and the propose
 - Who records and explains the result, and who makes it effective?
 - Who receives a challenge or a proposed amendment, including one against the decision-makers?
 
-Choose the result rule explicitly. An authorised decision-maker may decide after consultation; a group may use an agreed voting threshold; another group may seek agreement and have a defined way to handle a remaining objection. State what happens when required participation is absent, the result is tied or agreement is not reached. Delay, a further proposal, a limited interim action and referral are different outcomes.
+Make the result rule explicit. Start with any rule in force. For a new rule, identify whose consent is required and what powers participants can delegate. Consider a decision after consultation, a vote or a procedure for reaching agreement. Could a coalition pass a proposal without a required consent? Who could block it by staying away or objecting, and what would that mean for the work? For a vote, specify who counts towards participation, which votes count for each option and the total used for the threshold. Allow for permitted absences and abstentions. State what happens if participation falls short, votes tie, an objection remains or agreement fails. Distinguish delay, a further proposal, limited interim action and referral.
 
 Make the decision period realistic. Give affected participants the information and time needed for the consequential choice, and define a smaller route for genuinely urgent matters. Any interim authority needs a subject, limits and review point. Obtain that authority before relying on the shorter route.
 
-Separate disagreement with the result from a challenge to its basis or conduct. A review may examine relevant new facts, failure to follow the adopted rule, a conflict of interest or a decision beyond the mandate. Identify a recipient capable of changing the affected decision. For a reversible decision identify what the reviewer can still restore. Identify the first irreversible commitment. Allow time to challenge, review and halt it before then. If the deciding body itself is implicated, provide the agreed alternate, appointing constituency or outside arrangement.
+Separate disagreement with the result from a challenge to its basis or conduct. A review may examine relevant new facts, failure to follow the adopted rule, a conflict of interest or a decision beyond the mandate. Identify a recipient capable of changing the affected decision. For a reversible decision identify what the reviewer can still restore. Identify the first irreversible commitment. Allow time to raise and receive a challenge and to block that commitment. Where review could take longer, establish who can suspend the commitment pending review and what the delay would cost. If no one can hold it, check whether review and intervention can finish in time. If the deciding body itself is implicated, provide the agreed alternate, appointing constituency or outside arrangement.
 
 Plan what happens when no qualified or independent reviewer is available. Obtain one by agreement, limit or pause the dependent decision where the applicable arrangements permit it, or return the unresolved dispute to the body that can establish a valid route. Do not advertise independent appeal while relying on the same challenged decision-maker.
 
@@ -117,13 +117,13 @@ Select this option only where those participation terms and limits on discussion
 
 #### CB.13:4.6 - Adopt the arrangement and make it effective
 
-For a design or adoption decision, establish how the proposed arrangement handles ordinary questions and consequential disputes. Rehearse or try a case where the workings remain open or a trial has been commissioned. Check whether the named participants can carry it out with available time, information, access and support. Repair a missing contribution or revise the option.
+For a design or adoption decision, establish how the proposed arrangement handles ordinary questions and consequential disputes. For each proposed rule, hold the proposal and responses fixed. What would determine the result? If several outcomes remain possible, identify the further event or authorised choice that settles the matter, or clarify the rule. Then vary the proposals and responses the arrangement permits, including changes a representative would have to refer back (§4.4). Trace the information, time, access and support each participant will have through execution or suspension (§4.5). Carry out a commissioned trial. Otherwise consider rehearsal or a trial only if available evidence leaves a question about actual performance that it could settle for this decision. Repair a missing contribution or revise the option.
 
 Present the resulting proposal and its consequences to those who can adopt it under the existing basis. Show the scope of the proposed authority, what remains with participants or local groups, the commitment required and how it can change or end. Delivery of the proposal and its grounds can complete a design commission. If adoption is due, follow the applicable procedure to obtain the required agreement or decision.
 
-If this is the first limited voluntary agreement, make acceptance and its boundary explicit. Provide a way to decline. Record whose activity and contributions it governs and what happens to a person who leaves. Leave external obligations with their holders. A discussion of a proposal is not its adoption.
+If this is the first limited voluntary agreement, make acceptance and its boundary explicit. Provide a way to decline. Record whose activity and contributions it governs and what happens when a participant leaves or replaces a representative. Leave external obligations with their holders. A discussion of a proposal is not its adoption.
 
-For a commission to introduce the arrangement, complete the required appointment or acceptance, provide access, obtain the promised resource contribution and tell participants where decisions and challenges go. Use OCE.6 for assignments and enabling relations when needed. A person can be selected while an essential condition remains unavailable; tell users which service is available and refer any proposed change in their entitlement to whoever has the mandate to decide it.
+For a commission to introduce the arrangement, complete the required appointment or acceptance, provide access, obtain the promised resource contribution and tell participants where decisions and challenges go. Use OCE.6 for assignments and enabling relations when needed. A participant can be selected while an essential condition remains unavailable; tell users which service is available and refer any proposed change in their entitlement to whoever has the mandate to decide it.
 
 Keep the usable rule and current appointments discoverable. A short agreement can suffice for a small joint activity. A larger association may need its established constitutional and decision records. Use the existing form that preserves the needed scope, term, result and amendment route.
 

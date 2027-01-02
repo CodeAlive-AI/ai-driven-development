@@ -5,7 +5,7 @@
 
 ### OPS.19:0 - Use This When
 
-Use this Method when several kinds of operating Work are present together and a locally sensible choice can harm another case or service, worsen an operating result, or move a result into a horizon where its consequence changes. Typical moments include keeping a busy resource utilized while incident coverage is thinning, completing one case sooner by moving delay to a shared acceptance queue, or starting improvement Work while current commitments and human recovery still need protection.
+Use this Method when operating Work across cases, scopes or horizons must be considered together and a locally sensible choice can harm another case or service, worsen an operating result, or move a result into a horizon where its consequence changes. Typical moments include keeping a busy resource utilized while incident coverage is thinning, completing one case sooner by moving delay to a shared acceptance queue, or starting improvement Work while current commitments and human recovery still need protection.
 
 The first useful result is a short account of the choices that must work together and the operating judgement they support. It names the local choice, the simultaneous Work and relations on which it depends, the conflicting results and measures on their own subjects, feasible alternatives, authority and protection conditions, the selected reconfiguration or bounded continuation, and the condition that reopens the decision. For a feasibility inquiry the answer can also be that the requested combination is impossible under the given terms. Show what excludes every permitted arrangement. A missing fact or authority can instead leave the choice open.
 
@@ -80,7 +80,9 @@ A compact working account can use these positions:
 
 State each decision-relevant result on the subject and scale it actually concerns. Case completion, total flow, service, current-constraint protection, resilience, cash, participant recovery, quality, and improvement evidence do not become one result because they appear on the same dashboard.
 
-For every relied-on measure or claim, name its subject, scheme or interpretation, time window, evidence basis, and receiving use. Distinguish a direct observation from an association, contribution claim, forecast, or causal claim. Keep an unavailable result as a gap rather than filling it with a nearby proxy.
+For each measure or claim, what does it mean? Which work and period does it cover, on what evidence and for whose decision? Distinguish a direct observation from an association, a claim about a contribution, a forecast or a causal claim. If the evidence leaves the question open, identify what is missing.
+
+If the work might need a correction, [work back from when it could still help](47-ops-13---align-commitments-resources-and-service-outcomes.md#ops1345---observe-early-enough-to-act). Who can detect the change and who can act? What needs to pass between them, and by when? Allow for obtaining and checking the information. Place the interruptions where they would actually fall. With the same total load, would a person still have enough uninterrupted time for the work and for recovery? Trace any change in delivery through acceptance to the payments it could bring forward or delay.
 
 Use `OPS.12` for human-condition evidence, `OPS.14` for operating and financial consequences, `OPS.15` for a decision-specific account, and `OPS.18` for a quality or reliability control decision when their questions are current. Their results constrain this choice; they retain their own subjects and authority.
 
@@ -102,9 +104,9 @@ Use `C.11` for the bounded choice when the chooser, option set, rule, evidence, 
 
 **Who needs to know, and when?** Distinguish the time by which another party has to act from the time by which the next performer needs to know the outcome. Suppose a partner can take any one of several agreed sets of untouched jobs. Under that promise, exclude from an early start every job in any such set. Starting even one would deprive the partner of a choice. Starting other jobs leaves every set intact if it changes nothing else about the handover. Check how much work must be done before the choice to leave enough time afterwards. Can we do that much on the jobs left to us for certain?
 
-For a sequence of equal jobs taking one slot each at a single station, suppose all are ready and due together. The partner takes the same number in every case and finishes them in time. If the station has to fill every slot to finish the rest, a dispatcher issuing one job at a time without news can cover at most as many slots as there are jobs certain to stay. Any order of those jobs works up to that limit when there are no other restrictions. For the next slot the dispatcher must be able to name a remaining job. A performer who can see what is left may instead be authorized to skip absent jobs in a list agreed earlier. Check [how long each can act](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2342---what-can-we-leave-to-local-decisions-between-changes-of-plan) and [what this changes at the station](54-ops-19---reconcile-simultaneous-operating-work-across-cases.md#ops1954---what-can-the-print-shop-start-before-the-contractor-chooses).
+For a sequence of equal jobs taking one slot each at a single station, suppose all are ready and due together. The partner takes the same number in every case and finishes them in time. If the station has to fill every slot to finish the rest, a dispatcher issuing one job at a time without news can cover at most as many slots as there are jobs certain to stay. Any order of those jobs works up to that limit when there are no other restrictions. If another job is due in the next slot, the dispatcher must be able to name one. With spare slots, when must news arrive? Suppose a single notice will identify all the jobs the partner takes, leaving the dispatcher free to schedule the rest. Until the notice can be used, assume that even its absence tells the dispatcher nothing about which jobs the partner could take. Count the jobs the station will have to do and subtract those certain to stay. Keep at least that many slots after the news can be used. Earlier starts cannot cover that difference. Conversely, start the certain jobs first as needed. With no other restrictions the remaining slots then suffice, provided there were enough slots in all. A performer who can see what is left may instead be authorized to skip absent jobs in a list agreed earlier. Check [how long each can act](28-ops-23---connect-operational-reasoning-the-operational-mantr.md#ops2342---what-can-we-leave-to-local-decisions-between-changes-of-plan) and [what this changes at the station](54-ops-19---reconcile-simultaneous-operating-work-across-cases.md#ops1954---what-can-the-print-shop-start-before-the-contractor-chooses).
 
-If a reply might be late or never come, what could the team still do without it? Work back from the last time an alternative could still help. Who may authorize it? When would that person have to learn that the team is still waiting? Arrange how to return to the pending decision while the other work goes on (OPS.8.2:4.5). Start only what this check supports. Take any remaining conflict to whoever can resolve it, stating what is at risk and by when.
+If a reply might be late or never come, what could the team still do without it? When could an alternative still help? Who can authorize it? How would they find out that the team is still waiting? Allow time to get that news, decide and act. If the opportunity could close without warning, what could we arrange in advance or trigger while there is still time? Arrange how to return to the pending decision while the other work goes on (OPS.8.2:4.5). Start only what this check supports. Take any remaining conflict to whoever can resolve it, stating what is at risk and by when.
 
 #### OPS.19:4.7 - Return the operating decision and its conditions
 
@@ -121,7 +123,7 @@ Send the result to `OPS.16` when trial feasibility or a protected trial conditio
 
 #### OPS.19:4.8 - Keep the result short enough to use
 
-The practitioner should be able to state the conflict, alternatives, decision, and reopen condition in a brief account. Add structural detail only when it changes feasibility, consequence, authority, or evidence reach.
+The practitioner should be able to state the conflict, alternatives, supported assessment or decision, and what would change it in a brief account. Add structural detail only when it changes feasibility, consequence, authority, or evidence reach.
 
 Recognition is the ability to spot when a local operating choice is exporting harm or consuming another scope's protected condition. Assurance requires supported Work and relation claims, qualified consequences, current authority, and explicit evidence limits.
 
@@ -153,9 +155,7 @@ This result does not decide the later Method change. It supplies `OPS.16` only w
 
 #### OPS.19:5.2 - Public-hospital emergency flow: bed occupancy is not the whole decision
 
-A public-hospital emergency function can have a locally attractive bed-occupancy or diagnostic-throughput proposal while patient priority, diagnostic queues, room constraints, shift coverage, clinician recovery, and safety conditions recommend a different action. Use the applicable clinical and staffing judgments for those conditions.
-
-The practitioner identifies the patient cases, current clinical decisions, queue and room relations, service commitments, staffing and recovery conditions, and the exact authority needed for the proposed change. A bounded result can reconfigure admissions or support only where those inputs permit it. If clinical priority, consent, safety, or staffing authority is missing, the result is the exact blocked decision and what can continue safely, not a utilization-driven substitute.
+Clinical priority can rule out a change in admissions even when the rooms and staff are available. Check the authority for the change and the consent, safety, staffing and recovery conditions it needs. With priority unresolved, return the affected admission decision to the clinician and identify what can continue under current authority.
 
 #### OPS.19:5.3 - AI-assisted software operation: generation rate is not release capacity
 
@@ -229,7 +229,7 @@ The cost is explicit recovery of several subjects, relations, evidence windows, 
 
 Simultaneous operating Work creates a domain decision beyond generic several-structure synthesis. `C.32.MWA` can produce the architecture evidence, but it does not select the operating reconfiguration, apply Operations commitments and protected conditions, or return the service, cash, quality, recovery, and authority consequences.
 
-The Method also remains distinct from `OPS.11`. Interacting-structure coordination can settle one concrete coupling, while `OPS.19` opens when several otherwise valid operating results conflict across subjects, scopes, or horizons and must be reconciled in one authorized Operations decision.
+The Method also remains distinct from `OPS.11`. Interacting-structure coordination can settle one concrete coupling, while `OPS.19` opens when several otherwise valid operating results conflict across subjects, scopes, or horizons and need a joint assessment of what can be done and, when due, an authorized operating decision.
 
 
 

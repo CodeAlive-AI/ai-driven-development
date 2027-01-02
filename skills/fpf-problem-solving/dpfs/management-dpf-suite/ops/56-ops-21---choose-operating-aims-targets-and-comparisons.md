@@ -37,7 +37,7 @@ An ambitious target creates a different difficulty. It can identify a worthwhile
 
 Name the recipients, continuing work and time horizon. Ask what should become better for them, what is already adequate and what must remain protected. Trace the team’s contribution through to what the recipient can then do. What else must happen in between? Use a recent case where it helps. [OPS.1](29-ops-1---identify-the-operating-system-commitments-and-flow-u.md) supplies a missing operating boundary.
 
-Translate the wider direction through the actual contribution. Set a local aim by following the effect of the team’s work on the service. Establish how the proposed contribution helps neighboring work and what it requires there. Use existing evidence or observe the receiving work. Obtain any missing judgement or commitment from the contributor or authority able to supply it.
+Translate the wider direction through the actual contribution. Set a local aim by following the effect of the team’s work on the service. Establish how the proposed contribution helps neighboring work and what it requires there. From the service terms and the way the next team can work, derive what a change in your contribution could let them do. Would an earlier handover help if their other inputs still came at the old time? Check actual use against records or observations where it matters. Obtain any missing judgement or commitment from the contributor or authority able to supply it.
 
 When a condition is adequate, it may be enough to monitor it. Set an improvement aim if a changed need, a deterioration or an attainable opportunity makes improvement worthwhile.
 

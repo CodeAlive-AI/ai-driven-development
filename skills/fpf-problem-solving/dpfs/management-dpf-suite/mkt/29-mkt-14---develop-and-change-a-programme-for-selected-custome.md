@@ -68,7 +68,7 @@ Establish who will apply the shared contribution. Use or obtain the means to rec
 
 #### MKT.14:4.4 - Join each opportunity to its next meaningful action
 
-For every live opportunity, identify the next useful result and who can act on it. If the same signal could call for different actions, can one first step serve them all? Check that the people involved can choose and carry out a suitable continuation on what each will know in time (MKT.11 §4.3). Where the next action depends on a distinction, obtain it in time or pause that action. Keep simultaneous demands visible across the organisation (§5.2).
+For every live opportunity, identify the next useful result and who can act on it. If the same signal could call for different actions, can one first step serve them all? Check that the participants can choose and carry out a suitable continuation together on what each will know in time (MKT.11 §4.3). Where the next action depends on a distinction, obtain it in time or pause that action. Keep simultaneous demands visible across the organisation (§5.2).
 
 Use MKT.3 for a suitable contact and meaningful response, MKT.4 for choice and acquisition, MKT.6 for obtaining the useful result, and MKT.7 for continuation, restoration or ending. The programme relates these contributions across opportunities; it does not replace them with a count of meetings.
 
@@ -80,7 +80,7 @@ When software selects or performs actions, specify the needed information, selec
 
 Compare alternatives against the same useful results and period. Include research, qualification, common preparation, adaptation, team learning, contacts, coordination, provision, support, exceptions, updates and closure where required. Start with separate provision. For each shared arrangement, subtract only the work it would actually replace and add the work of sharing and adapting it. Count each operation once at the scope at which it will be done. Preserve the time, capability and permissions it requires (§5.1).
 
-If several groupings can meet the brief, consider the compatible combinations of common and local work. A saving calculated for two different groupings may depend on removing the same work. Compare the complete arrangements afresh. For a finite choice with one preparation per opportunity, take any uncovered opportunity and try each eligible group containing it, including separate provision where possible. With each choice continue on the uncovered opportunities, retaining the requirements on the whole. This reaches every partition because in each partition the chosen opportunity belongs to one such group. If a contribution can serve overlapping groups, select the contributions and check their combined coverage and costs directly ([OPS.11.2 §4.2](../ops/45-ops-11-2---decide-which-requests-can-share-a-job.md#ops11242---choose-the-work-to-share)).
+If several groupings can meet the brief, consider the compatible combinations of common and local work. A saving calculated for two different groupings may depend on removing the same work. Compare the complete arrangements afresh. When the choice of customers is also open, try the permitted combinations of opportunities, keeping every existing commitment. Include the work needed to obtain the orders and check which offers would bring different customers. For a fixed finite list with one preparation per opportunity, take any uncovered opportunity and try each eligible group of still uncovered opportunities containing it, including separate provision where possible. With each choice continue on the uncovered opportunities, checking what the whole programme must still deliver within the shared budget and what combinations the commitments allow. This reaches every partition because in each partition the chosen opportunity belongs to one such group. If a contribution can serve overlapping groups, select the contributions and check their combined coverage and costs directly ([OPS.11.2 §4.2](../ops/45-ops-11-2---decide-which-requests-can-share-a-job.md#ops11242---choose-the-work-to-share)).
 
 Check the contributors' available capacity and the timing of simultaneous work. Use OCE.11 to preserve continuing service while preparing or changing the programme. A total within the available hours does not establish compatible calendars, capability, access or cash. Use [STR.8](../str/26-str-8---relate-capabilities-dependencies-business-models-and.md) for the sustaining contribution and [MA.8](../ma/_index.md) for dated economic flows, shared resources and obligations.
 
@@ -124,7 +124,7 @@ The team compares complete alternatives for the same result. Forty additional pe
 | Coordination, handover and updates through the window | 7 hours | 9 hours |
 | Total | 44 hours | 40 hours |
 
-Sharing saves six hours of preparation while adding two hours of coordination, a net saving of four. The individual alternative needs four more hours or a revised window. The shared alternative reaches the available ceiling without reserve. It can be chosen only after the relevant people confirm compatible timing, adequate capability, effective permissions and actual allocation. Use MA.8 to compare returns. Follow each trial into the customer’s work to establish benefit. To reproduce the comparison in §4.5, start at 44, remove 16, add 10 and add the two extra hours of coordination. Keeping the same 12 hours of trial work assumes the common preparation still permits both local adaptations.
+Sharing saves six hours of preparation while adding two hours of coordination, a net saving of four. The individual alternative needs four more hours or a revised window. The shared alternative reaches the available ceiling without reserve. Before choosing it, match each assignment to the confirmed time, capability, permission and allocation. Obtain any missing commitment from whoever can make it (§4.5). Use MA.8 to compare returns. Follow each trial into the customer’s work to establish benefit. To reproduce the comparison in §4.5, start at 44, remove 16, add 10 and add the two extra hours of coordination. Keeping the same 12 hours of trial work assumes the common preparation still permits both local adaptations.
 
 Suppose an additional mandatory exception would require eight hours. The shared alternative now needs 48 hours. The team reduces scope by agreement, reschedules or obtains another qualified contribution before making the affected promise. Automatically generating cheaper emails does not remove the eight hours needed to handle the exception.
 
@@ -149,14 +149,14 @@ Prestigious names, easy contacts and visible engagement can displace less conspi
 - Shared preparation has stated application conditions, local adaptations, permitted information use and prepared performers.
 - Every promised continuation has an effective receiver and adequate delivery conditions.
 - Alternatives preserve the same required results and include complete burden, timing, economics and current obligations where consequential.
-- Observed progress supports the receiving decisions without treating contact as purchase or purchase as benefit.
+- Can each recipient use the available information in time to make or explain the decisions the programme calls for, or to establish what happened (§4.6)? Contact alone does not establish purchase. Purchase alone does not establish benefit.
 - Changes, exceptions and endings revise the affected opportunity and preserve other valid results.
 
 ### MKT.14:8 - Common Anti-Patterns and How to Avoid Them
 
 | Anti-pattern | Correction |
 | --- | --- |
-| Treating one organisation as one buyer with one state. | Which results can people accept separately (§4.1)? Distinguish the opportunities and who participates in each. Keep track of simultaneous demands wherever they affect what you do or must explain (§§4.4, 4.6). |
+| Treating one organisation as one buyer with one state. | Which results can each party accept separately (§4.1)? Distinguish the opportunities and who participates in each. Keep track of simultaneous demands wherever they affect what you do or must explain (§§4.4, 4.6). |
 | Calling a sector list a justified programme. | Establish the common useful contribution and conditions of use. |
 | Sharing a message while repeating or omitting all preparation. | Construct the reusable work, local adaptations and prepared receiving teams. |
 | Comparing communication costs while omitting service and exceptions. | Compare complete alternatives for the same result and period. |

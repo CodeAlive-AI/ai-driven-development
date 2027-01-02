@@ -51,7 +51,7 @@ Respect the domains and arities. A binary operation needs two admitted inputs; a
 
 Extend the interpretation through constructed expressions. Interpret each input, then interpret the operation applied to those inputs. A composite expression is handled by repeating this rule through its construction. MATH.5 develops the extension from generators when the source is presented that way.
 
-An assertion also has a construction. Translate equality, conditions and quantifier ranges. For `there exists x in A with P(x)`, the target must express both the interpreted domain A and the interpreted condition P. Enlarging that range can admit a solution that the original problem excludes; :5.2 works this failure.
+An assertion also has a construction. Translate equality, conditions and quantifier ranges. Keep track of which choices can depend on which variables. A witness for each input may vary with that input. To translate a claim that one witness works for all inputs, keep it fixed while the input varies. For `there exists x in A with P(x)`, the target must express both the interpreted domain A and the interpreted condition P. Enlarging that range can admit a solution that the original problem excludes; :5.2 works this failure.
 
 When an interpretation uses a basis, representative or another choice, supply it or a means of obtaining it. Determine whether changing the choice changes the result, or only changes a representation with a known comparison.
 
@@ -166,15 +166,15 @@ For the comparison being used:
 - Needed preservation, reflection and recovery claims have arguments at that scope.
 - Two-way claims inspect both composites and the compatibility required by the allowed operations.
 - A failed claim identifies a changed answer or unavailable construction and determines the retained use or repair.
-- The receiver can perform the intended transfer with the supplied result and conditions.
+- Starting with what the receiver knows and the supplied interpretation, derive the intended consequence or construct the required operation in the other account. If the receiver must recover a solution, show how to obtain it in the original domain (§§4.2–4.5).
 
 ### MATH.18:8 - Common Anti-Patterns and How to Avoid Them
 
-**Matching objects while silently widening maps.** The order-and-join comparison recovers the objects, but its operation-preserving maps form a narrower class than all monotone maps. Select the class required by the next construction.
+**Matching objects while silently widening maps.** Identify the operations or relations the next construction uses. For each kind of map admitted on the receiving side, establish that it respects them or restrict the construction to maps that do (§§4.3–4.4).
 
 **Solving the translated equation in an enlarged domain.** The integer solution in :5.2 fails the original domain condition. Translate the quantifier range and check the return of any computed candidate.
 
-**Using an equivalence for added structure.** The linear comparison in :5.3 supports linear operations. A length question adds an inner product and the obligation to carry it through the coordinate change.
+**Using an equivalence for added structure.** Trace the new question to the operations or relations it uses. For any that the equivalence leaves open, give the additional interpretation and check the transfer again. In :5.3 the length calculation needs the inner product in the chosen coordinates.
 
 ### MATH.18:9 - Consequences
 

@@ -5,7 +5,7 @@
 | HCD.1 | Derive human capability demand from representative later Work. | Demand account, prospective hypothesis, outside-HCD return or discriminated evidence blocker. |
 | HCD.3 | Diagnose whether a capability, misconception or behaviour limits Work. | A supported target, an external constraint or evidence gap, or both findings. |
 | HCD.4 | Architect a balanced profile across simultaneous Work. | Profile comparison, recommendation, unresolved question, bounded choice or exact blocker. |
-| HCD.2 | Compose and compare capability-development programmes for later Work. | Same-holder programme comparison, exact missing input, or learning-product design return when the person is not yet known; no programme choice. |
+| HCD.2 | Compose and compare capability-development programmes for later Work. | Assessment or design of a route for this person, comparison of alternatives, a missing input or a return to learning-product design when the person is unknown. Adoption is a separate decision. |
 | HCD.5 | Select a capability-development Method. | Bounded Method selection or shortlist, non-training return, or exact missing input; no effectiveness claim. |
 | HCD.6 | Design representative practice, including preparation for a later explanation. | A whole task with criteria, support, critical errors, correction and meaningful variation within the available means. §§4.2.2 and 5.7 show how two preparations can lead to the same explanation and a fresh attempt. |
 | HCD.6.1 | Make a needed distinction discernible in practice. | An accessible contrast and an action that can reveal what the learner notices. After an attempt, use the response to guide correction, variation or whole-task use. |

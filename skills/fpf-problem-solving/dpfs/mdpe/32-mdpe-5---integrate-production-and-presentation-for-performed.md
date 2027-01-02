@@ -57,7 +57,7 @@ perform and receive one another’s actions. A question about their communicatio
 
 Distinguish three questions when reading a production report.
 
-- **Readiness.** A rehearsal demonstrates work under rehearsal conditions. To establish that the intended performance took place, use evidence of its execution on that occasion.
+- Readiness. Compare what has been established in rehearsal or by other means with what the performers and recipients need under the intended production conditions (§§2.1–4). Use evidence of execution on the occasion to say whether the performance took place.
 - **Recording.** A file, photograph, sensor trace or stream can document aspects of the performance. Identify the event it represents and what it records.
 - **Access and response.** Admission and view counts can establish access or a counted use. An
 inference about recognition, artistic value, selection or retention needs grounds for that particular judgement or activity.
@@ -83,9 +83,7 @@ process or use a recording. For a past use, ask what the arrangement made possib
 - The musical, movement, interaction, authorship or participation qualities that matter to that use.
 - Where relevant, who may make artistic or safety decisions, what permissions apply and who may refuse or stop.
 
-Choose an extent that fits the question. A festival organizer may coordinate a
-programme of several performances. A pair can investigate one dance at a party.
-A recording team may trace one take into a later release. For a programme, establish what the promise covers and which performances share a constraint. Two simultaneous sets may each require the same sound operator at a different stage throughout the interval. Their requirements and the operator’s availability can settle that scheduling question before either set plays.
+Choose an extent that fits the question. For a programme, establish what the promise covers. Follow each contribution across the performances the programme covers. When several need it, compare their combined demands with what can be supplied, including preparation and changeovers. If the acts can vary, check the combinations the programme admits. Work back from each combination to the bookings and setup it needs. For choices still open when the crew must commit, find one setup that leaves the crew able to serve any of them, including the changes they can make in time once they know the acts. Incompatible demands on a fixed resource can rule out that promise before rehearsal. If you can choose the programme first, one feasible combination may suffice.
 
 #### MDPE.5:2.2 - Find the specialist results relevant to the use
 
@@ -112,7 +110,7 @@ already be answerable from a drawing, operating limit or observation. Examples i
 - Does recording or streaming preserve the relation needed by its later use, or only a visually or audibly
   convenient fragment?
 
-Follow the movement or signal from its source to where someone needs it. Compare the space, view or time required with what is available there. To design an alternative, work back from the shortfall. Try moving the source, changing the route or freeing a shared resource. Check who would lose space, attention or a cue as a result. If you have to choose, compare the alternatives you could carry out.
+Follow the movement or signal from its source to where someone needs it. Compare the space, view or time required with what is available there. For access through captions, description or another channel, work out which passages the recipient can tell apart by the time it matters. If they must know who entered first, two different answers with the same information defeat that promise (§6). If they need to join in, try a single way of entering that would fit all the passages they cannot yet tell apart. Check what others could do with it (MDPE.3 §2.6). To design an alternative, work back from the shortfall. Try moving the source, changing the route or freeing a shared resource. Check who would lose space, attention or a cue as a result. If you have to choose, compare the alternatives you could carry out.
 Establish who may make the artistic decisions, what safe performance entails, which rules and permissions apply and what rights the participants have.
 
 For an ending or invitation to voluntary partnered performance, [MDPE.27](30-mdpe-27---end-voluntary-partnered-performance.md) helps identify how the dance ended and [MDPE.28](31-mdpe-28---receive-a-declined-invitation-and-find-an-availabl.md) how a declined invitation was received. A record of the exchange may show that the partners disengaged, yet the exit remained blocked. Examine the floor, a place to pause or available support when the practical question concerns event provision.
@@ -122,15 +120,13 @@ For an ending or invitation to voluntary partnered performance, [MDPE.27](30-mdp
 First examine the available layout, earlier rehearsals and observations for the stated conditions. They may establish compatibility, identify a conflict or leave a specific question open. For that question, compare what a rehearsal,
 sound check, floor trial, costume run, camera or network test, or access walk-through could establish with the cost of obtaining it. Use a representative test when justified and feasible, with the required safety and permissions.
 
-A floor trial may show whether dancers could change direction at the intended density. A sound check can reveal whether a performer hears a cue
-at event volume. A camera test can show whether the frame includes the live code, and an existing recording can show whether the rhythmic event
-required for a later lesson was captured. Claims about what an audience saw or a learner understood need evidence about those recipients.
+Match the reach of each observation to the claim. Which positions, times and interactions could differ in ways the test leaves open? For a claim about the combined arrangement, establish those relations together or narrow the finding (§4.3). Claims about what an audience saw or a learner understood need evidence about those recipients.
 
 Report what the available evidence establishes under its conditions, including the result of any probe. For a production decision, compare what performers and audiences could do or perceive with the artistic aim. Check what the crew can provide and which terms and permissions apply (§2.3). The authorized decision maker may accept the arrangement, request a change or stop.
 
 #### MDPE.5:2.5 - Carry out the performance or establish what happened
 
-For delivery, agree how the people operating sound, lights or other support will recognise when to act and how performers can tell the support is ready. Follow a change into the next affected entry. If a cue fails, use a fallback the participants can coordinate or stop as agreed (MDPE.3 §2.6). Respond to conditions during
+For delivery, agree how each operator or control system will detect when to act and how the performers can tell the support is ready. Check who can change or stop an automatic response. Follow a change into the next affected entry. If a cue fails, use a fallback the participants can coordinate or stop as agreed (MDPE.3 §2.6). Respond to conditions during
 the work within the relevant scope of authority. A plan specifies intended actions. A missed cue, an unsafe floor or someone declining
 to continue can change what should happen next. To study an earlier occasion, examine its records and other suitable evidence.
 
@@ -152,7 +148,9 @@ the report. If someone is considering another performance, identify the conditio
 
 ### MDPE.5:3 - First Useful Result
 
-> **Production and presentation result**
+> Production and presentation result
+>
+> For delivery, coordinate the performance and its support through the agreed cues, changes and any recovery or stop (§2.5). For a plan, assessment or report, use the relevant details below.
 >
 > - **Performance and use.** Identify the intended or past performance or programme, its period and what recipients need from it. For a programme, include the shared arrangements and connections that affect the result across performances.
 > - **Performers and method.** State who is to perform or who performed and the relevant music or dance method.
@@ -241,10 +239,7 @@ For the production account, credit Shimon with the marimba performance described
 
 #### MDPE.5:4.7 - Direct-Method stop
 
-A small acoustic duo uses its established performance-and-venue method. The existing result identifies the
-performers, material, room, permissions, safety, performance, recording, audience access and relevant limits. It
-can answer a question about the concert or inform the next choice directly. Return to MDPE.5 when a change of medium,
-participating group, specialist contribution or intended use leaves a question about the combined arrangement.
+Use a suitable production result directly. Return to §2.3 if a change of medium, participants, provision or purpose leaves the combined effect open.
 
 ### MDPE.5:5 - Checks and Common Repairs
 
@@ -282,7 +277,7 @@ when it answers the question. Where several results must work together, examine 
 | --- | --- | --- | --- |
 | Live music sound checks and Algorave event programming | An input list, stage plot, checked signals and monitors, plus a programme and brief | Can recipients encounter the intended sound or see how a code change shapes it under the assembled conditions? | Use MDPE.5:2.3–2.5 to inspect the arrangement and existing observations. If an important condition remains uncertain and a trial is justified, test that condition. Use evidence of the occasion for a report of performance or reception. |
 | WSDC social-floor guidance and CDSS event preparation | Slot orientation, adaptation, partner attention, freedom to refuse and stop, and provision for floor, access, sound, capacity, staffing, equipment and contingencies | At the intended density, can the partners hear the timing, read and respond to one another’s movement, and use their slot safely? | Under MDPE.5:2.4, use an applicable floor, sound or pair-work result. When their interaction still leaves an important question open, consider a representative check. Report the extent of any observation. |
-| Accessible live, recorded and online provision | Accommodations, media forms, technical checks, captions, transcripts or audio description | Which relation does this recipient need and has the chosen medium preserved it? | In MDPE.5:2.1 identify the use. Try recovering the needed difference from what the medium supplies. For a comparison of when two voices enter, for instance, a transcript may name both voices yet omit their overlap. In MDPE.5:2.5 distinguish access to the relevant material from evidence of a recipient’s actual use or recognition. |
+| Accessible live, recorded and online provision | Accommodations, media forms, technical checks, captions, transcripts or audio description | Which relation does this recipient need and has the chosen medium preserved it? | In MDPE.5:2.1 identify the use. Show how to recover the needed difference from the material and conventions available to that recipient. To show a loss, find two performances that give the recipient the same information but differ on the point at issue. For a comparison of when two voices enter, for instance, a transcript may name both voices yet omit their overlap. In MDPE.5:2.5 distinguish access to the relevant material from evidence of a recipient’s actual use or recognition. |
 | NDT guest-choreographer production | A premiere and results from costume, set, light, sound, stage, touring, film and archive work | How did these choices affect what the dancers could do and the audience could encounter? | Use MDPE.5:2.2–2.4 to trace how set, costume and stage arrangements could support or restrict the dancers’ movements and the audience’s view. Compare those expectations with the evidence from the production. |
 
 

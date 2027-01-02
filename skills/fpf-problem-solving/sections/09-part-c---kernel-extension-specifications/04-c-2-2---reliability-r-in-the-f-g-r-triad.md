@@ -1,6 +1,6 @@
 ## C.2.2 - Reliability R in the F–G–R triad
 
-> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). For example, two reports each give a 90% pass rate on the same lot. How many units passed both tests? Section 4.3 shows what the separate reports settle and which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
+> Use this pattern to decide how strongly the evidence supports one claim in its stated scope (G). Identify what must hold together, what supplies an alternative argument and which sources depend on the same observation or assumption. Find what still follows across the possibilities the evidence leaves open (§4.3). For two tests on one lot, this gives bounds on how many units passed both and can tell you which comparison to request while the records can still be matched. A numerical R needs a model for the receiving use. Apply any justified loss on reuse to R. Changes in expression (F) and scope have their own rules.
 
 > **Type:** Architectural (A)
 > **Status:** Stable
@@ -73,7 +73,7 @@ For claim `c`, distinguish required premises, sufficient alternatives, complemen
 
 **What difference could dependence make?** If the conclusion needs a quantity, express it in terms of the contributions. Use compatible scales and a justified model (B.3). Trace repeated observations, data and common causes of error back to their sources. Keep each shared unknown the same wherever it enters the calculation. Can it cancel? If it remains, find how far it can change the result and which comparison could settle the question.
 
-For two conditions, count occasions when neither holds. Subtracting both failure probabilities from one subtracts simultaneous failures twice, so add their probability `q` back. With each condition holding with probability 0.9, both hold with probability `0.8 + q`. Independence gives 0.81. The marginals alone give [0.8, 0.9]. A target of at least 0.85 for the conjunction thus requires `q ≥ 0.05`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice ([B.1.3 §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/04-b-1-3---knowledge-aggregation-synthesis-and-target-scheme-co.md#b1343---invariant-standard-how-the-quintet-applies)).
+For two conditions, count occasions when neither holds. Subtracting both failure probabilities from one subtracts simultaneous failures twice, so add their probability `q` back. For marginal probabilities `p` and `r` the overlap is `p + r − 1 + q`. To reach `h`, `q` must be at least `h + 1 − p − r`. Independence would give overlap `pr`. To infer the same lower bound for success from the conjunction alone, establish that the two conditions together suffice ([B.1.3 §4.3](../08-part-b---trans-disciplinary-reasoning-cluster/04-b-1-3---knowledge-aggregation-synthesis-and-target-scheme-co.md#b1343---invariant-standard-how-the-quintet-applies)).
 
 **What can you still find out about a particular lot?** Now take two tests A and B, each intended for one application to each of the same *n* units. Check this against the lot roster and the rules for missing results and retests. For an incomplete list, check whether a missing result leaves an unknown outcome or means the test never took place. Apply the lot rule to untested units. For each test, bound the total on a fixed roster by counting unknown outcomes first as failures, then as passes. For the paired results, count confirmed passes on both as a lower bound for the overlap. For an upper bound count units that could still have passed both, including confirmed joint passes. With only bounds for the two totals, use their lower limits in the lower bound below and their upper limits in the upper one. Joint constraints may tighten these bounds. For the following calculation suppose both tests cover all *n* units once. Given *a* passes on A and *b* on B, what is the number *x* of units that passed both? At most the smaller count. Even if all *n − a* units failing A passed B, at least *b − (n − a)* B passes would still have to be among the A passes. Hence
 
@@ -83,11 +83,11 @@ If any pairing is possible, every integer in this interval works. Put *x* of the
 
 You can use the same return to failures on a fixed lot. Let *y* count units failing both tests. Then `x = a + b − n + y`. To decide whether `x ≥ h`, compare *y* with `h + n − a − b`. When the bounds leave this open, a list of failures on one test lets you look up the other result for just those units. With only the totals, opening paired results can take all but one unit ([C.29.1 §4.4.1](61-c-29-1---mathematical-result-transfer.md#c291441---which-groups-should-we-count-to-test-a-later-threshold)).
 
-For 90 passes on each test out of 100, at least 85 passed both exactly when at least five failed both. The list of ten A failures cuts the worst case from 99 paired reads to ten B lookups. If all failures are known to lie within one batch of 15, the other 85 passed both and no lookup is needed. A probability for future production needs its own grounds.
+If all failures lie in a known subset, every unit outside it passed both tests. Apply the bounds to the subset and include the known passes. A probability for future production needs its own grounds.
 
 **Before access ends**, find who can still make the comparison and what they can return. To apply that one threshold, a warranted verdict suffices. To answer for any threshold chosen later, retain *x* or a way to recover it. Two possible counts separated by a later threshold require different answers. For separate decisions by batch retain that information per batch. To identify a failed unit retain the relevant links. Credit the choice of comparison, the match and the use of the result separately (C.2.P §4.1.3).
 
-**Must we recalculate everything after a revision?** Start with the verdict. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
+**Must we recalculate everything after a revision?** Trace the verdict to the inputs it depends on. Carry each change through every use of that input (B.5.RR §4.3). Check that at least one revision fits the evidence. If none fits, examine the conflicting premises. If all the revisions still possible give the same verdict, that can settle the comparison. A request for the revised value still needs that value. For a ratio `N/D` with `D > 0`, reaching threshold `t` means `N − tD ≥ 0`. Treat a possible zero denominator separately. If the difference is additive, keep the unchanged subtotal `s`. For every remaining term bound its revised contribution `cᵢ` between `lᵢ` and `uᵢ`, accounting for its effects on numerator and denominator together. Include every use of a changed input and count each term once. Adding the inequalities gives `s + Σ lᵢ ≤ N − tD ≤ s + Σ uᵢ` even when the extremes cannot occur together. A nonnegative lower bound establishes a pass. A negative upper bound establishes failure. Otherwise the bounds leave the verdict open. To settle it, try joint constraints or obtain the additional information needed. You can settle the verdict while the revised score remains unknown (§5.2).
 
 **Other support.** A maximum can select the strongest sufficient argument on a common scale. Corroboration requires checking what the sources add. Different methods may exclude different rivals or share a bias. Neither a universal minimum nor a ceiling at the strongest source follows. Keep the `G_path` slices distinct (A.2.6). Where `p` and `¬p` conflict, separate cases only on established grounds. Preserve contrary evidence. Narrow, qualify or withhold a conclusion where needed. A study that tells us little, insufficient support overall and evidence against the claim have different consequences.
 
@@ -117,7 +117,7 @@ A reused claim may traverse more than one independently governed relation. Befor
 
 **Invariant INV-C2.2-1 (R-only penalty routing).** For each traversed relation `r` whose rule declares a congruence loss:
 
-- `F_out = F_in`.
+- `F_out = F_in` for the penalty alone. If reuse also changes the expression or the properties required of it, assess the resulting F separately (C.2.3).
 - `G_out = translate(r, G_in)` only when `r` is an applicable A.2.6 scope translation; otherwise `G_out = G_in`.
 - `R_out ≤ R_in` on the named ordered warrant scale for a loss-only transformation, with any numerical penalty justified by that relation's receiving model.
 
@@ -125,18 +125,11 @@ Translate scope explicitly (A.2.6). Any widening needs grounds of its own. A sem
 
 Record the relations on each path. Stop the affected reuse if a required relation or operation is missing, unresolved or inapplicable.
 
-#### C.2.2:4.4.A - Worked micro-example: scope revision and evidence reuse
+#### C.2.2:4.4.A - Scope revision and evidence reuse
 
-A materials-lab claim says:
+Compare the conditions of the revised claim with those under which the evidence was obtained. For each part of the new scope, find what the evidence establishes directly and justify any extension. Qualify or withhold conclusions where the connection is missing (§4.5).
 
-> `c_lab:` "Adhesive X on Al6061 retains at least 85% of its initial tensile strength throughout exposure at 120–150 °C for up to two hours."
-
-The lab accepts tests from rig `Calib-v3` for one year after testing. How can an engineer use the claim at Plant B?
-
-1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, a reported temperature confined to [122,148] °C throughout exposure keeps actual temperatures in range. With readings only at intervals, account for possible excursions between them. For instance, suppose that over any `t` minutes the temperature can rise or fall by at most `vt` °C. If each moment is within `d` minutes of a reading, allow `2 + vd` °C either way from that reading. It then suffices for every reading used for coverage to lie in `[122 + vd, 148 − vd]` °C. Include both ends of the exposure when finding `d`. Without coverage between readings, limit the temperature inference to the times observed. The claim about strength throughout exposure would still lack that premise. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To infer from a reading of 149 °C that the temperature did not exceed 150 °C at that instant, establish that the instrument read low by at most 1 °C (C.16.IR §4.3). For the upper limit at nearby times, upper bounds on the underreading and on the rise from the time of the reading suffice if they sum to at most 1 °C. If they sum to more, check which errors and changes can occur together before concluding that the temperature could exceed 150 °C. Restricting [122,148] °C to [125,145] °C for safety would be a separate ΔG− decision. For intermittent readings keep the coverage check as well.
-2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
-
-If reuse depends on a correspondence between local senses of a material term in different semantic contexts, establish the F.9 Bridge between the exact F.17 cells and check its suitability for the proposed use. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
+Does the scope cover a whole interval? A claim at the observation times may leave intermediate values open. Cover each instant, including the endpoints, by a reading within time `d`. If the reading error is at most `e` and the quantity can change by at most `v` times the elapsed time in either direction, its deviation from that reading is at most `e + vd` by addition of the two bounds. Allow that margin inside each applicable limit. For a one-sided limit, bound only the deviations towards it. If this test fails, check which deviations can occur together before inferring a possible breach (C.16.IR §4.3). Establish the evidence for the claim within that scope separately (§5.3).
 
 #### C.2.2:4.5 - Effective reliability under reuse: a justified loss model
 
@@ -162,7 +155,7 @@ For a loss-only interpretation on an ordered scale, worsening fit cannot by itse
 Use B.3.3 to select the assurance contributions needed by the claim and receiving use. In this KD-CAL account, these labels distinguish contributions when reporting them is useful:
 
 * **TA** (Typing assurance): establish the types and semantic correspondences needed for this transport or composition. Use B.3.3’s Concept-Bridge Assurance when the conclusion depends on whether meanings, referents or conditions correspond across descriptions. When the argument also relies on a tool, establish separately whether that tool is qualified for the operation it performed.
-* **VA** (Verification assurance): logical/algorithmic checking, proof, model checking, static guarantees.
+* **VA** (Verification assurance): logical/algorithmic checking, proof, model checking, static guarantees. For model checking, which behavior can the model represent? If you checked only up to a given length, what would force a violation to appear by then (A.3.3.TR §§4.4–4.5)? If the method explores all allowed starts and sequences to that length and the question concerns those prefixes, keep that narrower result. A delay of that length leaves eventual delivery open.
 * **LA** (Validation assurance): empirical adequacy under declared conditions, tests, benchmarks, telemetry.
 
 Keep each contribution interpretable in the form the use needs, such as SCR, notes or lane tags. Combining them numerically requires the model in §4.3.
@@ -172,7 +165,7 @@ Keep each contribution interpretable in the form the use needs, such as SCR, not
 Establish the kinds of the claim subjects before combining their scopes.
 
 **Well-formedness constraint WFC‑C2.2‑1 (Type before scope).**
-Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K2`. A scope operation that combines them—such as `G1 ∩ G2` for serial intersection or `SpanUnion({G_i})` for parallel coverage—is defined only if:
+Let `G1` and `G2` be claim scopes for claims about entities of kinds `K1` and `K2`. For conditions that must hold on the same occasion, express each on a common description of that occasion before taking `G1 ∩ G2`. For successive stages, find which outputs of the first stage can actually reach the second and apply its conditions there ([C.2 §4.3](01-c-2---epistemic-holon-composition.md#c243---composition-γ_epist-and-propagation)). Use `SpanUnion({G_i})` for independently supported areas. In each case the operation is defined only if:
 
 * `K1 = K2`; or
 * an established inclusion (C.3.1), correspondence (C.3.3) or justified conversion makes this operation well typed for these participants and this direction. Show which premises it preserves. A cast alone supplies no such grounds.
@@ -241,6 +234,19 @@ Pass if the lower bound reaches zero. Fail if the upper bound falls short. Other
 Who chose P and the scoring rule? Who implemented them, who ran the comparison and who used the score? Can the recipient change P and rerun the classifier, or only ask for the old score? To develop a better version, find where earlier work stopped, if known. Trace a misclassification or costly step back through the data and operations. Even after a successful run, try a new input or condition the intended use includes. Which step would it put to the test? Vary a choice you can still change and compare the results under the same scoring rule. If earlier proposals survive, can you also vary a rejected proposal and test the result (C.40 §4.2, C.39.MC §4.4.1)?
 
 For production, check dataset and preprocessing applicability, assess loss on reuse for R and revise G separately if the claim changes. Apply B.3.4 to material shifts and required review or validity windows. An unchanged use with current support needs no new freshness rule.
+
+#### C.2.2:5.3 - Check the exposure throughout the interval (§4.4.A)
+
+A materials-lab claim says:
+
+> `c_lab:` "Adhesive X on Al6061 retains at least 85% of its initial tensile strength throughout exposure at 120–150 °C for up to two hours."
+
+The lab accepts tests from rig `Calib-v3` for one year after testing. How can an engineer use the claim at Plant B?
+
+1. **Restrict the scope** `G_lab` under A.2.6. Assume `|T_actual − T_reported| ≤ 2 °C` throughout operation (C.16). With Al6061 and the same exposure limit, a reported temperature confined to [122,148] °C throughout exposure keeps actual temperatures in range. With readings only at intervals, account for possible excursions between them. For instance, suppose that over any `t` minutes the temperature can rise or fall by at most `vt` °C. If each moment is within `d` minutes of a reading, allow `2 + vd` °C either way from that reading. It then suffices for every reading used for coverage to lie in `[122 + vd, 148 − vd]` °C. Include both ends of the exposure when finding `d`. Without coverage between readings, limit the temperature inference to the times observed. The claim about strength throughout exposure would still lack that premise. A reading of 149 °C could mean 151 °C. Two copies of that reading leave the same possibility. To infer from a reading of 149 °C that the temperature did not exceed 150 °C at that instant, establish that the instrument read low by at most 1 °C (C.16.IR §4.3). For the upper limit at nearby times, upper bounds on the underreading and on the rise from the time of the reading suffice if they sum to at most 1 °C. If they sum to more, check which errors and changes can occur together before concluding that the temperature could exceed 150 °C. Restricting [122,148] °C to [125,145] °C for safety would be a separate ΔG− decision. For intermittent readings keep the coverage check as well.
+2. **Judge support.** Which tests used that rig? Are they current and applicable to the material, load and measurement conditions at the plant? The temperature argument establishes coverage. Strength still needs evidence. A fit of `CL=2` describes the reuse relation. State its actual limitation. A numerical change to `R_eff` needs a model for that quantity and loss. Otherwise keep the separate grounds and qualified conclusion.
+
+If reuse depends on a correspondence between local senses of a material term in different semantic contexts, establish the F.9 Bridge between the exact F.17 cells and check its suitability for the proposed use. Keep its semantic loss separate from calibration and from the judgement about the tests. In general, revise each assessment only on its own grounds.
 
 ### C.2.2:6 - Bias-Annotation
 
