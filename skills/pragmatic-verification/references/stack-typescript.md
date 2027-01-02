@@ -17,7 +17,7 @@ repository's existing tools win. These are defaults for a role that nothing fill
 | Kills per test, for a Thanos pass | StrykerJS with `coverageAnalysis: perTest`, `disableBail` and the JSON reporter | Without `disableBail` a mutant's run stops at the first failing test. `perTest` records which tests cover a mutant, not which code a test runs. Then `suite_overlap.py import mutation-report` |
 | Coverage per test file, for a Thanos pass | One test file alone with the `lcov` coverage reporter, one tracefile per file | Then `suite_overlap.py import lcov-dir`. The sets are per file: they compare files, never cases or rows. Without a recorder per case, report coverage per case as not measured |
 | Coverage per case of a Node server, for a Thanos pass | Start the server with `NODE_V8_COVERAGE=<dir>` and call `v8.takeCoverage()` from a test-only hook after each case, and once before the first | Each call writes one report and resets the counters, and the process writes one more when it exits. The first report is start-up and the last is what ran after the last case: discard both. The rest are one per case, in the order written. They are V8's JSON: convert each with the reporter the project uses for V8 coverage, and check that it names files as the unit run does, source maps included. A lower suite recorded per file is enough as the level below, and so is its whole run, given to `--suite-cover` |
-| Static | `tsc --noEmit`, ESLint | A type check is not a behaviour test |
+| Static | `tsc --noEmit`, ESLint | A type check is not a behaviour test. A type-aware linter may report compiler errors in the same pass; see "Speed" below |
 
 ## Traps
 
@@ -57,3 +57,41 @@ repository's existing tools win. These are defaults for a role that nothing fill
   reads through `fs` are not tracked, so neither replaces a gate's own selection.
 - **Snapshots:** large component snapshots pin markup nobody promised. Keep them small, or assert
   the roles and the text.
+- **Runtime:** run the tests on the runtime production uses, and its version. Code green on Node
+  broke dates on Bun. The same runtime can differ between
+  systems too, for instance in locale data. If it is missing, report "not checked" and do not fall back.
+
+## Speed
+
+General method: `faster-checks.md`. Numbers are single runs from one repository.
+
+- **A file is the unit of parallelism** for workers and shards. `test.concurrent` only overlaps waiting
+  inside one worker. Split a file that dwarfs the rest. `--shard` gives each
+  shard an equal number of files, not equal time. To balance by recorded seconds supply a custom
+  `sequence.sequencer` ([an example](https://github.com/pingdotgg/t3code/blob/main/apps/server/src/testUtils/weightedShardSequencer.ts)).
+- **Workers:** set `maxWorkers` from a measurement of time and memory. On a large machine one Vitest
+  process may flatten early. Compare it with several processes that each take a shard.
+- **Database files:** migrate once in global setup, dump a snapshot, and let each file open a copy.
+  Publish the snapshot by writing a temporary file and renaming it. Six PGlite files went from 28 to
+  16 s. PGlite keeps the SQL dialect but has one session, so locks, races and a running
+  application need a server.
+- **Cleaning PostgreSQL:** `TRUNCATE … CASCADE` creates new files for every table and index it
+  reaches. Deleting only from non-empty tables took a cleanup from 575 to 218 ms. Read the table
+  list from the catalogue, but test emptiness with `EXISTS`: row statistics lag and would leave data
+  behind. `DELETE` also differs from `TRUNCATE`: it fires delete triggers, obeys row-level security,
+  so clean up as a role that sees every row, and does not wait for open readers, so look for
+  forgotten transactions or take the lock yourself. Order by foreign keys. Restart sequences of
+  empty tables too: a rolled-back insert moves them. Keep the lock order and set a lock timeout.
+  Large tables still favour `TRUNCATE`. Recording the tables a test wrote to and truncating only
+  those keeps most of its guarantees, and is the simpler choice where `CASCADE` does not pull in the
+  rest.
+- **Async waits:** the 1 s default of Testing Library measures the load of the machine. Set
+  `asyncUtilTimeout` once for the tier, below the test limit, and add a test that fails if the
+  setting stops applying.
+- **Types in the lint pass:** if the linter already builds types, let it report compiler errors and
+  drop the separate pass. Plant type errors to prove it, and check the files the linter ignores.
+- **Generated histories:** run fewer in the gate with the same seed and assert that the key actions
+  happened. Keep the full search elsewhere.
+- **Second runner:** compare the file list, global setup, default time limits, mocks and guards
+  before trusting it. One pilot was faster on a laptop and was still removed: it cost a full
+  extra pass and never met its own condition for replacing the first.

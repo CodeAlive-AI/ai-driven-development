@@ -94,6 +94,15 @@ Behind Thanos mode. The numbers come from the studied projects and set no univer
 - Apple: [Running your app on simulated or physical devices](https://developer.apple.com/documentation/xcode/running-your-app-on-simulated-or-physical-devices), [Testing a release build](https://developer.apple.com/documentation/xcode/testing-a-release-build), [Performing accessibility audits for your app](https://developer.apple.com/documentation/accessibility/performing-accessibility-audits-for-your-app).
 - W3C, [WCAG-EM 2.0](https://www.w3.org/TR/2026/NOTE-wcag-em-2-20260723/). Representative samples, complete processes, revising the sample by findings; the method itself concerns accessibility.
 
+## Speed, parallel runs and cost
+
+- Check, [Taking Pipelines from Four Hours to Eight Minutes](https://www.checkhq.com/resources/blog/taking-pipelines-from-four-hours-to-eight-minutes). One large warm machine instead of 25 shards; a company's own account.
+- Buildkite, [Beyond basic test splitting](https://buildkite.com/resources/blog/beyond-basic-test-splitting-buildkite-s-approach-to-test-suite-parallelization). Overhead per worker as the floor, splitting slow files; a vendor's view.
+- Vitest, [Improving performance](https://vitest.dev/guide/improving-performance) and [a report of a 32-core machine that gained nothing past about 8 workers](https://github.com/vitest-dev/vitest/issues/4269). Shards split files by number.
+- T3 Code, [CI workflow](https://github.com/pingdotgg/t3code/blob/main/.github/workflows/ci.yml). Shards weighted by recorded time, a result cache per test file with sampled re-runs, bypassed for releases.
+- pytest-xdist, [Distribution modes](https://pytest-xdist.readthedocs.io/en/stable/distribution.html). `load`, `loadfile`, `worksteal`.
+- GitHub, [Runner pricing](https://docs.github.com/en/billing/reference/actions-runner-pricing). In January 2027, 96 Linux cores cost 42 times as much as 2. AWS, [EC2 on demand](https://aws.amazon.com/ec2/pricing/on-demand/). Billing by the second with a 60 s minimum.
+
 ## AI-assisted development
 
 These are case studies, small experiments and preprints, collected in a research pass in

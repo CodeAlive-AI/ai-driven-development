@@ -1,6 +1,7 @@
-# Brittle, flaky and heavy tests
+# Brittle and flaky tests
 
-Read when a test fails intermittently, breaks on refactoring, or the suite is too slow.
+Read when a test fails intermittently or breaks on refactoring. For a slow suite start with
+`faster-checks.md`.
 
 ## Contents
 
@@ -43,13 +44,15 @@ new requirement, not because the test is in the way.
 | Ports, files, processes | Unique resources and guaranteed release |
 | First run of an executable the test just wrote (a stub on `PATH`, a generated script) | Run no file the test wrote, or write it once per suite: macOS scans a new executable on its first exec through a machine-wide queue, so beside other such tests the first run waits seconds |
 | Visual comparison | Stable sizes, fonts, data, animations and baseline |
+| Starved or broken machine: CPU quota or steal, full disk, slow sync to disk | Look at the machine before the test; disk sync may be off only in a disposable database whose tests do not check durability |
 | A race in the product | A real fix of synchronization or atomicity |
 
 - A seed makes inputs reproducible. It does not control threads, the network or OS scheduling.
-- Raise a timeout only after establishing the real budget of the operation: its stated limit, or
-  its observed duration on the target environment plus a margin. It must not hide that the needed
-  state never arrives. Fail at once on a terminal error state instead of waiting it out, and on
-  timeout report the last observed state.
+- A limit that only catches hangs can be generous and set once for the tier. This rule is about the
+  limit of a particular operation: raise a timeout only after establishing the real budget of the
+  operation: its stated limit, or its observed duration on the target environment plus a margin. It
+  must not hide that the needed state never arrives. Fail at once on a terminal error state instead
+  of waiting it out, and on timeout report the last observed state.
 - Parallel runners can hide leakage between tests. Run the suspects serially, in shuffled order
   and from a clean checkout to expose it.
 
@@ -78,37 +81,12 @@ new requirement, not because the test is in the way.
 
 ## Heavy suites
 
-**Typical sources of weight:**
+Typical sources of weight: a unit table replayed through e2e, a container or a full application
+start per test, the whole stack started to check one piece of logic, a real provider inside the inner
+loop, fixtures that set up far more than the scenario needs.
 
-- A unit table replayed through e2e.
-- A container or a full application start per test.
-- The whole stack started to check one piece of logic.
-- A real provider inside the inner loop.
-- Deep fixture graphs that set up far more than the scenario needs.
-
-**What to do:**
-
-- Before restructuring tests for speed, see where the runner's time goes (environment setup,
-  import, transform, the tests themselves) and try runner settings that keep per-file isolation,
-  such as worker threads instead of processes. Turning isolation off trades correctness for speed:
-  module mocks and module state from one file reach the next.
-- Prove a speed-up with something that does not depend on the machine's load. On a shared host one
-  run of the same code can vary by a quarter, more than most optimisations save. Count the work
-  (modules transformed, environments created, processes started), or compare many interleaved runs.
-- For each heavy check choose one action: keep, simplify, move to a fitting level, replace, or
-  delete after checking the remaining risk. Do not delete a heavy test only for its duration, and
-  do not rewrite the whole suite for a new classification. A move down has to be shown lossless:
-  "Moving an existing test to a cheaper level" in `levels-and-doubles.md`. For a cut across the
-  whole suite the user turns on Thanos mode (`thanos.md`).
-- Separate the fast local loop, the required checks of a change and the rarer checks of a real
-  environment. This is no licence to push critical checks to a nightly run: when a change touches
-  that risk, they run before acceptance.
-- Run the relevant set first, not the whole repository by reflex. Widen the run according to the
-  possible regressions.
-- **Automatic test selection:** account for new and changed tests, freshness of dependency data
-  and known gaps. With insufficient data, run wider. For critical changes across components,
-  selection by file paths may not be enough.
-- **Skips in CI:** know whether a skipped job counts as passed in the pipeline.
+How to find the real cost, cut it, run side by side and select tests without losing defects is in
+`faster-checks.md`. Machines, queues, builds and caches are in `verification-infrastructure.md`.
 
 ## Signals worth tracking
 

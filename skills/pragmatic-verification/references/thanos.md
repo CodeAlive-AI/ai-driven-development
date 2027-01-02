@@ -93,8 +93,8 @@ Plan: <no workers | about N worker runs>, guarded cuts reviewed by <model>.
 ```
 
 - **Read the pain before the tests.** When the time sits in environment setup, imports or the
-  runner, cutting tests returns little: say so now and point to "Heavy suites" in
-  `flaky-and-brittle.md`. A thousand tests of two milliseconds cost upkeep, not time.
+  runner, cutting tests returns little: say so now and point to
+  `faster-checks.md`. A thousand tests of two milliseconds cost upkeep, not time.
 - **Baseline.** Record the executed and skipped counts, the suite time and where it goes, the
   flake records. The same numbers are taken after the cut, by the same command.
 - **Reading order.** Expensive cases are judged one by one, most costly first. Cheap ones are cut
