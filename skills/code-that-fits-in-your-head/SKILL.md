@@ -1,6 +1,6 @@
 ---
 name: code-that-fits-in-your-head
-description: "Heuristics for the shape of code inside one code base, after Mark Seemann's Code That Fits in Your Head (2021), updated for coding agents: units small enough to hold in mind, invariants in types, APIs hard to misuse, explicit effects. Use when writing or reviewing code, refactoring accidental complexity or a Big Ball of Mud, controlling technical debt in generated code, designing a type, an invariant or an in-code API, decomposing a long function or a tangled module, replacing a method or class side by side (Strangler), reading or measuring an unfamiliar code base, debugging a defect by hypothesis and bisection, setting up a maintainable code base, or turning a recurring finding into a lint or CI gate. Not for choosing, writing or repairing tests, TDD included (pragmatic-verification), choosing a design, state ownership, migration or rollout, or threat modelling (pragmatic-architecture), security audits, production incident response, performance profiling, or language and framework tutorials."
+description: "Heuristics for the shape of code inside one code base. Use when writing any code, even one function, reviewing or refactoring it, designing a type, an invariant or an in-code API, splitting a long function or a tangled module, reading unfamiliar code, or debugging by hypothesis and bisection. Not for tests (pragmatic-verification) or choosing a design (pragmatic-architecture)."
 ---
 
 # Code That Fits in Your Head

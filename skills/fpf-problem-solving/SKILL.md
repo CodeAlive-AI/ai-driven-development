@@ -1,6 +1,6 @@
 ---
 name: fpf-problem-solving
-description: "Apply the First Principles Framework (FPF) Library, Core and 38 domain frameworks (DPFs), offline. Use for FPF, DPF, fpf.tools, Levenchuk and named patterns (F.19, C.11.DUA, A.15.10, GOALS.7, STR.18). Also use when a hypothesis becomes a constraint, tests pass but users still struggle, alternatives look alike, a decision needs revisiting, evidence or causality is disputed, or delegated work loses the original question. Check what a score or progress signal guarantees, why the same settings give different results, whether replacing a slow component will help, or why an urgent fix did not hold. Supports bounded contexts, assurance, systems and software architecture, control loops, method improvement, agent handoffs, operational parsimony, strategy, OKR, research, knowledge access, explanation, precise rewriting and human capability. Skip routine planning, simple lookups, general philosophy and unrelated Agile questions."
+description: "First Principles Framework (FPF) and its domain frameworks (DPF), offline. Use for FPF, DPF, Levenchuk or a named pattern (F.19, A.15.10), and when tests pass but users still struggle, evidence or causality is disputed, alternatives look alike, a decision needs revisiting, or an urgent fix did not hold. Not for routine planning."
 ---
 
 # First Principles Framework (FPF) Library

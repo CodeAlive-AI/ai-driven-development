@@ -1,6 +1,6 @@
 ---
 name: skills-management
-description: Search, find, install, remove, update, revise, sync, review, deduplicate, list, move, and optimise skills across Antigravity (App, IDE, CLI agy), Claude Code, Codex, Cursor, OpenCode, Grok, Devin, Gemini CLI, Qwen, Kimi, Hermes, Oh My Pi (omp), Mastra, and LangGraph. Use when user asks "find a skill for X", "install skill", "remove skill", "update skills", "list skills", "revise skills", "sync skills", "clean broken symlinks", "deduplicate skills", "why are two skills shown", "choose canonical skill", "check for skill conflicts", "review skill quality", "audit progressive disclosure", "agent experience (AX)", "move skill", "check for updates", "optimise skill", "trigger test skill", or "transfer skill across agents". Includes duplicate-free install preflight, topology reconciliation with undo, porch usage telemetry, and SkillOpt loops. Not for creating new skills from scratch (use /skill-creator instead).
+description: "Find, install, remove, update, list, move, sync, deduplicate, review and optimise skills across coding agents (Claude Code, Codex, Antigravity, Cursor, OpenCode and others). Use for any request about installed skills, duplicates, broken links, the startup list or skill quality. Not for writing a new skill (skill-creator)."
 ---
 
 # Skills Manager

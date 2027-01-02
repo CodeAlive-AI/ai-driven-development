@@ -1,6 +1,6 @@
 ---
 name: ux-best-practices
-description: Design, audit and improve UX for websites, mobile apps, SaaS, forms, onboarding, navigation, search, data tables, checkout and AI features. Use for UX/UI reviews of screenshots, prototypes, specs or code; user flows and interface states; accessibility against WCAG 2.2 AA; UX writing; usability validation; or when asked to "review my UI", "audit design", "review UX", "check accessibility", "check my site against best practices" or for Vercel Web Interface Guidelines compliance. Grounds findings in Laws of UX, WCAG, platform guidance and research, and separates confirmed defects from risks and hypotheses. Not for legal compliance certification or page-speed tuning.
+description: "Design, audit and improve UX of websites, apps, SaaS, forms, onboarding, search, tables, checkout and AI features. Use to review a screen, prototype, spec or UI code, user flows and states, accessibility (WCAG 2.2 AA), UX writing or Vercel Web Interface Guidelines. Not for page speed."
 argument-hint: <file-or-pattern>
 ---
 

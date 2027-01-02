@@ -1,7 +1,7 @@
 ---
 name: maintaining-macos-health
 version: 1.4.0
-description: Hands-on playbook for macOS disk cleanup, dev-machine optimization, and proactive health alerting. Use when the Mac is full or slow, when a process persistently burns CPU, when a kernel panic / watchdog timeout / vm-compressor-space-shortage / Jetsam event happened, when the user asks to free disk space, audit storage, set up disk/memory/CPU alerts, or restore the same monitoring on a new Mac. Built around Mole (`mo` CLI) for safety guards plus a custom LaunchAgent-based alerter for active warnings. Covers Apple Silicon laptops with heavy AI/Docker workloads. Not for general macOS support, hardware diagnostics, networking issues, GUI / window-manager bugs, Time Machine recovery, or broken app installs.
+description: "Playbook for a healthy Mac. Use when the Mac is full or slow, to free its disk («почисти диск на маке»), when a process burns CPU, after a kernel panic, watchdog timeout or Jetsam event, or to set up disk, memory and CPU alerts. Not for hardware, network, GUI or Time Machine problems."
 ---
 
 # Maintaining macOS Health

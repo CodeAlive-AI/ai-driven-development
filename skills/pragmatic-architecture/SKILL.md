@@ -1,6 +1,6 @@
 ---
 name: pragmatic-architecture
-description: "Design method for simple solutions that are not fragile, from the choice of model, state ownership and boundaries down to the order of implementation steps, built on Kent Beck's 'make the change easy, then make the easy change'. Use when a change has more than one reasonable design, when deciding where state, an invariant or a side effect should live, when shaping a module boundary, contract or data model, when preparing code so that a hard change becomes easy, when a design must survive retries, concurrency, partial failure, migration or a hostile caller, or when comparing alternatives and trade-offs. Not for code-level style and refactoring mechanics (code-that-fits-in-your-head), choosing tests (pragmatic-verification), visual or UX design, or a clear local fix."
+description: "Design method for simple solutions that are not fragile. Use when a change has more than one reasonable design, to decide where state, an invariant or a side effect lives, to shape a boundary, contract or data model, or when a design must survive retries, concurrency, partial failure or migration. Not for code style, tests or a clear local fix."
 ---
 
 # Pragmatic Architecture

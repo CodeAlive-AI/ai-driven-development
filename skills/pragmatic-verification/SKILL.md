@@ -1,6 +1,6 @@
 ---
 name: pragmatic-verification
-description: "Choose and assess evidence for software changes. Use when planning or building features, fixing bugs, writing, reviewing or pruning tests, diagnosing flaky checks, speeding up slow suites and CI, auditing tests and gates, or deciding whether a task is done. Covers examples, property-based testing (PBT), metamorphic relations, stateful tests and races at unit, integration, contract and e2e levels, when to mock, and exploratory QA by browser, computer or phone. Includes Thanos mode for reducing a whole suite and moving checks to cheaper levels. Excludes tool syntax, load testing, security audits and LLM output evals."
+description: "Choose and assess evidence for software changes. Use when building features, fixing bugs, writing, reviewing or pruning tests, diagnosing flaky or slow suites, auditing tests and gates, or deciding whether a task is done. Covers property-based and stateful tests, mocks, exploratory QA and Thanos mode. Not for load tests or LLM evals."
 ---
 
 # Pragmatic Verification

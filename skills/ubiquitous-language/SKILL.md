@@ -1,16 +1,6 @@
 ---
 name: ubiquitous-language
-description: |
-  Maintain a project thesaurus (domain glossary) following DDD ubiquitous language
-  principles. Use PROACTIVELY when naming anything: variables, functions, classes,
-  modules, database fields, API endpoints, events, files, or directories. Also use
-  when the user asks to "create thesaurus", "update glossary", "add term", "rename
-  to match domain", "check naming consistency", "what should I call this", "domain
-  language", "ubiquitous language", or "naming conventions". Ensures all names in
-  the codebase are consistent, descriptive, and aligned with the shared domain
-  vocabulary. Also mines git history to resolve naming ambiguities — when a name
-  was born, which name replaced which, which spelling is dying. Not for general
-  code style or linting — only for domain term consistency.
+description: "Project thesaurus (domain glossary) after DDD. Use PROACTIVELY when naming anything: variables, functions, classes, modules, database fields, endpoints, events, files. Also to create or update a glossary, check naming consistency or find which name replaced which. Not for code style."
 metadata:
   version: "2.1.0"
   thesaurus-format: "2.0"
